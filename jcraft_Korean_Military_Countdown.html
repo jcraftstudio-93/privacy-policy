@@ -4,14 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
-
+  <meta name="robots" content="index, follow">
   <meta name="description"
-        content="전역계산기 앱의 개인정보처리방침입니다. Privacy Policy for the Korean Military Discharge Calculator.">
+        content="전역계산기 앱의 개인정보처리방침입니다. Privacy Policy for the Korean Military Discharge Calculator by JCraft Studio.">
 
   <title>개인정보처리방침 | 전역계산기</title>
 
   <style>
     :root {
+      color-scheme: light;
       --bg: #f5f7fb;
       --card: #ffffff;
       --text: #1f2937;
@@ -24,6 +25,10 @@
 
     * {
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -40,6 +45,7 @@
         Arial,
         sans-serif;
       line-height: 1.75;
+      overflow-wrap: break-word;
     }
 
     .container {
@@ -72,12 +78,14 @@
       margin-bottom: 12px;
       color: var(--primary);
       font-size: 21px;
+      line-height: 1.45;
     }
 
     h3 {
       margin-top: 24px;
       margin-bottom: 8px;
       font-size: 17px;
+      line-height: 1.5;
     }
 
     p {
@@ -95,6 +103,17 @@
     a {
       color: var(--primary);
       overflow-wrap: anywhere;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 3px;
     }
 
     .sub {
@@ -119,6 +138,13 @@
       font-size: 14px;
       font-weight: 600;
       cursor: pointer;
+      transition:
+        background .2s ease,
+        color .2s ease;
+    }
+
+    .language-buttons button:hover {
+      background: var(--primary-light);
     }
 
     .language-buttons button.active {
@@ -142,12 +168,43 @@
       margin: 18px 0;
     }
 
+    .notice p:last-child,
+    .highlight p:last-child {
+      margin-bottom: 0;
+    }
+
     .language-section {
       display: none;
     }
 
     .language-section.active {
       display: block;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 16px 0;
+    }
+
+    .data-table {
+      width: 100%;
+      min-width: 440px;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .data-table th,
+    .data-table td {
+      border: 1px solid var(--border);
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .data-table th {
+      background: var(--primary-light);
+      color: var(--primary);
     }
 
     .footer {
@@ -157,6 +214,10 @@
       color: var(--sub-text);
       font-size: 13px;
       text-align: center;
+    }
+
+    .footer p {
+      margin: 5px 0;
     }
 
     @media (max-width: 640px) {
@@ -177,23 +238,69 @@
       h2 {
         font-size: 19px;
       }
+
+      h3 {
+        font-size: 16px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .language-buttons button {
+        transition: none;
+      }
     }
   </style>
+
+  <noscript>
+    <style>
+      .language-section {
+        display: block !important;
+      }
+
+      .language-buttons {
+        display: none;
+      }
+
+      #en {
+        margin-top: 40px;
+        padding-top: 30px;
+        border-top: 2px solid #e5e7eb;
+      }
+    </style>
+  </noscript>
 </head>
 
 <body>
+
 <div class="container">
 <div class="card">
 
+  <!-- HEADER -->
+
   <header class="header">
-    <h1>개인정보처리방침 / Privacy Policy</h1>
+
+    <h1 id="pageHeading">
+      개인정보처리방침 / Privacy Policy
+    </h1>
 
     <p class="sub">
       전역계산기 · Korean Military Discharge Calculator
     </p>
 
     <p class="sub">
-      시행일 / Effective Date: 2026-11-04
+      Developer / 개발자: JCraft Studio
+    </p>
+
+    <p class="sub">
+      최초 시행일 / Original Effective Date: 2026-11-04
+    </p>
+
+    <p class="sub">
+      최종 수정일 / Last Updated: 2026-11-30
     </p>
 
     <nav class="language-buttons"
@@ -202,29 +309,35 @@
       <button id="btn-ko"
               class="active"
               type="button"
-              onclick="setLanguage('ko')">
+              aria-pressed="true"
+              aria-controls="ko">
         한국어
       </button>
 
       <button id="btn-en"
               type="button"
-              onclick="setLanguage('en')">
+              aria-pressed="false"
+              aria-controls="en">
         English
       </button>
+
     </nav>
+
   </header>
 
   <!-- ================================= -->
   <!-- KOREAN PRIVACY POLICY             -->
   <!-- ================================= -->
 
-  <section id="ko" class="language-section active">
+  <main id="ko"
+        class="language-section active"
+        lang="ko">
 
     <p>
       본 개인정보처리방침은
       <strong>JCraft Studio</strong>가 제공하는
       <strong>전역계산기</strong>
-      (이하 "앱")의 정보 처리 방식과
+      (이하 "앱")의 개인정보 처리 방식과
       이용자의 개인정보 보호 권리를 설명합니다.
     </p>
 
@@ -237,21 +350,66 @@
     </p>
 
     <div class="notice">
+
       <strong>비공식 애플리케이션 안내</strong>
+
       <p>
         본 앱은 대한민국 정부, 국방부,
         병무청, 대한민국 육군, 해군, 공군,
         해병대 또는 기타 정부 및 공공기관에서
         제작하거나 승인한 공식 앱이 아닙니다.
       </p>
+
+      <p>
+        앱에서 제공하는 계산 결과는 참고용 정보이며,
+        실제 군 복무 및 전역 관련 중요 사항은
+        반드시 관계 기관의 최신 공식 정보를
+        확인하시기 바랍니다.
+      </p>
+
     </div>
+
+    <div class="highlight">
+
+      <strong>중요 개인정보 보호 안내</strong>
+
+      <p>
+        본 앱은 회원가입이나 사용자 계정 생성을
+        요구하지 않습니다.
+      </p>
+
+      <p>
+        이용자가 입력한 입대일, 복무 유형,
+        전역일 계산 결과 및 휴가 일정은
+        기본적으로 이용자의 기기 내부에서
+        처리됩니다.
+      </p>
+
+      <p>
+        Unity LevelPlay 및 Meta Audience Network는
+        이러한 군 복무 일정 정보와 별도로
+        광고 관련 기술 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        본 앱은 관련 법령 준수 및 연령에 적합한
+        앱 이용 환경 제공을 위해
+        Google Play Age Signals API를
+        이용할 수 있습니다.
+      </p>
+
+    </div>
+
+    <!-- 1. INFORMATION -->
 
     <h2>1. 앱에서 처리하는 정보</h2>
 
+    <h3>1.1 이용자가 입력하거나 저장하는 정보</h3>
+
     <p>
-      앱은 주요 기능 제공을 위해
-      이용자가 직접 입력하거나 선택한
-      다음 정보를 기기 내부에 저장할 수 있습니다.
+      앱은 주요 기능 제공을 위해 이용자가 직접
+      입력하거나 선택한 다음 정보를
+      기기 내부에 저장할 수 있습니다.
     </p>
 
     <ul>
@@ -264,6 +422,7 @@
       <li>다크 모드 등 앱 환경설정</li>
       <li>기타 앱 기능을 위한 로컬 설정값</li>
       <li>홈 화면 위젯 표시를 위한 계산 결과 및 설정값</li>
+      <li>광고 표시 주기 및 제한 관련 로컬 상태값</li>
     </ul>
 
     <p>
@@ -272,20 +431,88 @@
     </p>
 
     <p>
-      개발자는 해당 정보를 별도의
-      개발자 운영 서버로 직접 전송하거나
-      개발자 계정 데이터베이스에 저장하지 않습니다.
+      개발자는 해당 정보를 별도의 개발자 운영
+      서버로 직접 전송하거나 개발자 계정
+      데이터베이스에 저장하지 않습니다.
     </p>
 
     <p>
-      앱의 핵심 기능을 이용하기 위한
-      별도의 회원가입은 요구하지 않습니다.
+      입대일, 복무 유형, 복무 진행률,
+      예상 전역일 및 휴가 일정은 광고 타기팅,
+      마케팅, 사용자 프로파일링 또는
+      광고 수익 최적화를 위한 데이터로
+      사용하지 않도록 앱을 설계했습니다.
     </p>
+
+    <h3>1.2 개발자가 직접 요구하지 않는 정보</h3>
+
+    <p>
+      앱의 핵심 기능을 이용하기 위한 별도의
+      회원가입이나 사용자 계정 생성은
+      요구하지 않습니다.
+    </p>
+
+    <p>
+      개발자는 앱의 기본 기능을 제공하기 위해
+      다음 정보를 필수적으로 요구하지 않습니다.
+    </p>
+
+    <ul>
+      <li>이용자의 실제 이름</li>
+      <li>이메일 주소 및 전화번호</li>
+      <li>주소 및 주민등록번호</li>
+      <li>군번 및 군 신분증 정보</li>
+      <li>소속 부대의 구체적인 위치 정보</li>
+      <li>정확한 생년월일 및 신분증 사진</li>
+      <li>결제정보 및 금융정보</li>
+      <li>정부기관 또는 군 내부 시스템의 로그인 정보</li>
+    </ul>
+
+    <p>
+      이용자는 앱의 입력 항목에 군사기밀,
+      작전 관련 정보, 부대 내부 정보 또는
+      타인의 불필요한 개인정보를
+      입력하지 않아야 합니다.
+    </p>
+
+    <h3>1.3 연령 관련 정보</h3>
+
+    <p>
+      본 앱은 관련 법령 준수 및 연령에 적합한
+      앱 이용 환경 제공을 위해 Google Play
+      Age Signals API에서 제공하는 연령대,
+      연령 확인 상태 및 관련 상태 정보를
+      필요한 범위에서 처리할 수 있습니다.
+    </p>
+
+    <p>
+      Google Play를 통해 연령 관련 정보를
+      확인할 수 없는 경우, 관련 법령 및 플랫폼
+      요구사항이 허용하는 범위에서 이용자에게
+      성인 여부를 직접 확인하도록 요청할 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 이러한 확인을 위해 정확한 생년월일,
+      주민등록번호, 신분증 또는 신분증 사진을
+      직접 요구하지 않습니다.
+    </p>
+
+    <p>
+      연령 관련 정보의 처리 목적 및 사용 제한에
+      대한 자세한 내용은 본 개인정보처리방침
+      제10조를 참고하시기 바랍니다.
+    </p>
+
+    <!-- 2. PURPOSE -->
 
     <h2>2. 개인정보의 이용 목적</h2>
 
+    <h3>2.1 앱 기능 및 로컬 데이터</h3>
+
     <p>
-      앱 내 정보는 다음 목적으로 사용됩니다.
+      앱에서 처리하는 로컬 정보는 다음 목적으로
+      사용될 수 있습니다.
     </p>
 
     <ul>
@@ -296,87 +523,157 @@
       <li>휴가 일정 및 관련 기록 관리</li>
       <li>Android 홈 화면 위젯 표시</li>
       <li>사용자 설정 및 언어 선택 유지</li>
+      <li>광고 표시 간격 및 제한 관리</li>
       <li>앱 기능 제공 및 정상 동작 유지</li>
+      <li>앱 안정성 및 보안 유지</li>
     </ul>
+
+    <h3>2.2 광고 서비스 관련 정보</h3>
+
+    <p>
+      제3자 광고 서비스에서 처리되는 광고 관련
+      기술 정보는 다음 목적으로 사용될 수 있습니다.
+    </p>
+
+    <ul>
+      <li>광고 요청 및 광고 제공</li>
+      <li>광고 성과 측정</li>
+      <li>광고 표시 빈도 관리</li>
+      <li>광고 부정행위 방지</li>
+      <li>광고 서비스 운영 및 안정성 유지</li>
+      <li>서비스 보안 및 기술적 오류 확인</li>
+    </ul>
+
+    <h3>2.3 연령 관련 정보</h3>
+
+    <div class="highlight">
+
+      <strong>연령 정보 이용 목적 제한</strong>
+
+      <p>
+        개발자는 Google Play Age Signals API를 통해
+        제공받은 연령 관련 정보를 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위한
+        목적으로만 처리하며, 그 밖의 목적으로
+        사용하지 않습니다.
+      </p>
+
+      <p>
+        앱의 미성년자 보호 조치 및 연령 관련 정보의
+        구체적인 사용 제한은 본 방침 제10조에
+        설명되어 있습니다.
+      </p>
+
+    </div>
+
+    <!-- 3. ADVERTISING -->
 
     <h2>3. 광고 서비스 및 제3자 SDK</h2>
 
     <p>
-      본 앱은 광고 미디에이션을 위해
-      <strong>Unity LevelPlay</strong>를 사용하며,
-      광고 제공을 위해
-      <strong>Unity Ads</strong>를 사용합니다.
+      본 앱의 현재 광고 구성은
+      <strong>Unity LevelPlay</strong>를
+      광고 미디에이션 플랫폼으로 사용하고,
+      <strong>Meta Audience Network</strong>를
+      광고 제공 네트워크로 사용하는 방식입니다.
     </p>
 
     <p>
-      Unity LevelPlay는 광고 요청과
-      광고 네트워크 연결을 관리하는
-      광고 미디에이션 서비스이며,
-      Unity Ads는 앱 내 광고 제공을
+      Unity LevelPlay는 광고 요청과 광고 네트워크
+      연결을 관리하는 광고 미디에이션 서비스이며,
+      Meta Audience Network는 앱 내 광고 제공을
       담당하는 광고 네트워크입니다.
     </p>
 
     <p>
-      이들 서비스는 광고 제공,
-      광고 성과 측정, 서비스 분석,
-      보안 및 부정행위 방지를 위해
-      일부 정보를 자동으로 처리할 수 있습니다.
+      이들 서비스는 광고 제공, 광고 성과 측정,
+      광고 개인화, 서비스 안정성, 보안 및
+      부정행위 방지를 위해 일부 정보를
+      자동으로 처리할 수 있습니다.
     </p>
 
     <h3>3.1 처리될 수 있는 광고 관련 정보</h3>
 
     <p>
       기기 설정, SDK 구성, 지역,
-      사용자의 동의 및 적용 법령에 따라
-      다음 정보가 처리될 수 있습니다.
+      이용자의 개인정보 보호 선택 및 적용 법령에
+      따라 다음 정보가 처리될 수 있습니다.
     </p>
 
-    <ul>
-      <li>
-        IP 주소 및 IP 주소를 통해
-        추정되는 대략적인 위치 정보
-      </li>
+    <div class="table-wrap">
 
-      <li>
-        Android 광고 식별자
-        (Advertising ID)
-      </li>
+      <table class="data-table">
 
-      <li>
-        기타 허용된 기기 및 앱 식별자
-      </li>
+        <thead>
+          <tr>
+            <th scope="col">정보 유형</th>
+            <th scope="col">처리될 수 있는 정보</th>
+            <th scope="col">처리 목적</th>
+          </tr>
+        </thead>
 
-      <li>
-        기기 제조사, 모델,
-        운영체제 및 버전 정보
-      </li>
+        <tbody>
 
-      <li>
-        앱 실행 및 광고 관련
-        상호작용 정보
-      </li>
+          <tr>
+            <td>광고 식별자</td>
+            <td>Android 광고 ID 및 기타 허용된 식별자</td>
+            <td>광고 제공, 측정 및 빈도 관리</td>
+          </tr>
 
-      <li>
-        광고 노출, 클릭 및
-        광고 성과 정보
-      </li>
+          <tr>
+            <td>기기 정보</td>
+            <td>기기 제조사, 모델, 운영체제 및 버전</td>
+            <td>광고 제공 및 호환성 확인</td>
+          </tr>
 
-      <li>
-        앱과 광고 SDK의 성능 및
-        진단 정보
-      </li>
+          <tr>
+            <td>앱 정보</td>
+            <td>앱 식별 정보, 버전 및 실행 관련 정보</td>
+            <td>광고 제공 및 서비스 운영</td>
+          </tr>
 
-      <li>
-        오류, 충돌 및
-        비정상적인 광고 활동 관련 정보
-      </li>
-    </ul>
+          <tr>
+            <td>네트워크 정보</td>
+            <td>IP 주소 및 IP 기반 대략적인 위치</td>
+            <td>광고 제공 및 서비스 보안</td>
+          </tr>
+
+          <tr>
+            <td>광고 상호작용</td>
+            <td>광고 요청, 노출, 클릭 및 관련 이벤트</td>
+            <td>광고 성과 측정</td>
+          </tr>
+
+          <tr>
+            <td>진단 정보</td>
+            <td>SDK 오류, 충돌, 성능 및 진단 정보</td>
+            <td>안정성 및 오류 확인</td>
+          </tr>
+
+          <tr>
+            <td>보안 관련 정보</td>
+            <td>부정행위 방지를 위한 기술 정보</td>
+            <td>서비스 보안 및 부정행위 방지</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
 
     <p>
       실제 처리되는 데이터는 SDK 버전,
       광고 서비스 설정, 운영체제,
       이용자의 개인정보 보호 설정 및
       관련 법령에 따라 달라질 수 있습니다.
+    </p>
+
+    <p>
+      이러한 광고 관련 정보는 이용자가 입력한
+      입대일, 예상 전역일, 복무 진행률,
+      휴가 일정 및 기타 군 복무 기록과
+      구분됩니다.
     </p>
 
     <h3>3.2 Unity LevelPlay</h3>
@@ -388,46 +685,204 @@
 
     <p>
       광고 요청 관리, 광고 송출,
-      광고 성과 측정 및
-      부정행위 방지 등을 위해
+      광고 성과 측정 및 부정행위 방지 등을 위해
       기술적인 정보를 처리할 수 있습니다.
     </p>
 
-    <h3>3.3 Unity Ads</h3>
+    <h3>3.3 Meta Audience Network</h3>
 
     <p>
-      Unity Ads는 앱 내에서 표시되는
-      광고를 제공하는 서비스입니다.
+      Meta Audience Network는 앱 내에서
+      표시되는 광고를 제공하는
+      제3자 광고 서비스입니다.
     </p>
 
     <p>
-      광고 제공, 측정, 보안 및
-      부정행위 방지를 위해
-      광고 식별자, 기기 정보,
-      IP 주소 및 광고 상호작용
-      정보를 처리할 수 있습니다.
+      Meta 및 관련 광고 기술 협력사는
+      광고 제공, 광고 성과 측정, 광고 개인화,
+      서비스 보안 및 부정행위 방지를 위해
+      광고 식별자, 기기 정보, IP 주소 및
+      광고 상호작용 정보를 처리할 수 있습니다.
     </p>
 
     <p>
-      관련 법령과 개인정보 보호 선택에 따라
-      개인화 광고 또는 비개인화 광고가
-      표시될 수 있습니다.
+      Meta의 개인정보 처리 방식은 Meta의
+      공식 개인정보처리방침 및 관련 정책에
+      따릅니다.
     </p>
 
-    <h3>3.4 Unity 개인정보처리방침</h3>
+    <h3>3.4 광고 유형</h3>
 
     <p>
-      Unity 및 관련 광고 기술 협력사의
-      데이터 처리 방식에 관한 자세한 내용은
-      아래 공식 문서를 참고하시기 바랍니다.
+      앱에서는 다음 광고 유형이 제공될 수 있습니다.
     </p>
 
     <ul>
+      <li>배너 광고</li>
+      <li>전면 광고</li>
+    </ul>
+
+    <p>
+      광고 표시 여부 및 표시 간격은 앱의 설정,
+      이용자 보호 조치, 광고 제공 가능 여부,
+      관련 법령 및 광고 서비스 정책에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <p>
+      광고 기능이 제한되거나 광고를 불러오지
+      못하는 경우에도 전역일 계산, D-Day 확인,
+      휴가 일정 관리 및 위젯 등 앱의 기본 기능은
+      계속 이용할 수 있습니다.
+    </p>
+
+    <h3>3.5 광고 개인화 및 개인정보 보호 선택</h3>
+
+    <p>
+      광고는 관련 법령, 기기 설정, 이용자의 지역 및
+      개인정보 보호 선택에 따라 개인화 또는
+      비개인화 방식으로 제공될 수 있습니다.
+    </p>
+
+    <p>
+      이용자는 Android에서 제공하는 광고 ID
+      삭제 또는 재설정 기능과 광고 관련
+      개인정보 보호 설정을 이용할 수 있습니다.
+    </p>
+
+    <p>
+      일부 국가 또는 지역에서는 광고 관련
+      개인정보 처리에 이용자의 동의 또는
+      추가적인 개인정보 보호 조치가
+      요구될 수 있습니다.
+    </p>
+
+    <p>
+      광고 개인화를 제한하더라도 모든 광고가
+      중단되는 것은 아니며, 비개인화 광고가
+      계속 표시될 수 있습니다.
+    </p>
+
+    <div class="notice">
+
+      <strong>연령 정보 보호 및 목적 외 사용 제한</strong>
+
+      <p>
+        개발자는 Google Play Age Signals API에서
+        제공받은 연령 신호 또는 연령 확인 상태를
+        Meta Audience Network, Unity LevelPlay
+        또는 기타 광고 네트워크에 직접 전달하지
+        않습니다.
+      </p>
+
+      <p>
+        해당 연령 신호를 이용하여 맞춤 광고를
+        선정하거나 광고 타기팅, 마케팅,
+        사용자 추적, 사용자 프로파일링,
+        연령별 광고 성과 분석 또는 광고 수익
+        최적화를 수행하지 않습니다.
+      </p>
+
+      <p>
+        연령 관련 정보의 처리는 제10조에 명시된
+        이용자 보호 목적 및 사용 제한을 따릅니다.
+      </p>
+
+    </div>
+
+    <h3>3.6 제3자 서비스 및 이용 목적</h3>
+
+    <div class="table-wrap">
+
+      <table class="data-table">
+
+        <thead>
+          <tr>
+            <th scope="col">서비스</th>
+            <th scope="col">이용 목적</th>
+            <th scope="col">공식 정책</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>Unity LevelPlay</td>
+            <td>광고 미디에이션</td>
+            <td>
+              <a href="https://unity.com/legal/privacy-policy"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                개인정보처리방침
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Meta Audience Network</td>
+            <td>배너 및 전면광고 제공</td>
+            <td>
+              <a href="https://www.facebook.com/privacy/policy/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                개인정보처리방침
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Google Play Age Signals</td>
+            <td>법령 준수 및 연령에 적합한 앱 환경 제공</td>
+            <td>
+              <a href="https://policies.google.com/privacy"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                개인정보처리방침
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Google Play 및 Android</td>
+            <td>앱 배포 및 플랫폼 기능</td>
+            <td>
+              <a href="https://policies.google.com/privacy"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                개인정보처리방침
+              </a>
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <h3>3.7 공식 개인정보처리방침</h3>
+
+    <p>
+      광고 및 플랫폼 서비스의 개인정보 처리 방식에
+      관한 자세한 내용은 다음 공식 문서를
+      참고하시기 바랍니다.
+    </p>
+
+    <ul>
+
       <li>
         <a href="https://unity.com/legal/privacy-policy"
            target="_blank"
            rel="noopener noreferrer">
           Unity Privacy Policy
+        </a>
+      </li>
+
+      <li>
+        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Unity Game Player and App User Privacy Policy
         </a>
       </li>
 
@@ -438,13 +893,54 @@
           Unity Game Player and App User Privacy FAQ
         </a>
       </li>
+
+      <li>
+        <a href="https://www.facebook.com/privacy/policy/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Meta Privacy Policy
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.facebook.com/audiencenetwork/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Meta Audience Network
+        </a>
+      </li>
+
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </li>
+
     </ul>
 
+    <h3>3.8 이전 앱 버전</h3>
+
     <p>
-      향후 추가 광고 네트워크가 연결되거나
-      데이터 처리 방식이 변경될 경우
-      본 방침을 검토하여 갱신합니다.
+      이전에 배포된 앱 버전에서는 Unity Ads 등
+      기존 광고 네트워크가 사용되었을 수 있습니다.
     </p>
+
+    <p>
+      이용자가 이전 버전을 계속 사용하는 경우
+      해당 버전에 포함된 광고 서비스의
+      개인정보처리방침 및 데이터 처리 방식이
+      적용될 수 있습니다.
+    </p>
+
+    <p>
+      향후 광고 네트워크 구성이나 데이터 처리 방식이
+      변경될 경우 관련 내용을 검토하여
+      본 방침을 갱신합니다.
+    </p>
+
+    <!-- 4. EXTERNAL LINKS -->
 
     <h2>4. 광고 및 외부 링크</h2>
 
@@ -455,23 +951,30 @@
     </p>
 
     <p>
-      외부 웹사이트 또는 서비스의
-      개인정보 처리 방식에는
-      해당 서비스의 개인정보처리방침과
+      외부 웹사이트 또는 서비스의 개인정보 처리
+      방식에는 해당 서비스의 개인정보처리방침과
       이용약관이 적용됩니다.
     </p>
 
     <p>
-      개발자는 외부 광고주 또는
-      제3자 웹사이트의 독립적인
-      데이터 처리 방식을 직접 통제하지 않습니다.
+      개발자는 외부 광고주 또는 제3자 웹사이트의
+      독립적인 데이터 처리 방식과 모든 콘텐츠를
+      직접 통제하지 않습니다.
     </p>
 
     <p>
-      다만 관련 법령에 따라
-      개발자가 부담해야 하는
+      이용자는 외부 서비스에서 개인정보를 입력하거나
+      결제 또는 기타 거래를 진행하기 전에
+      해당 서비스의 신뢰성과 관련 정책을
+      직접 확인하는 것이 좋습니다.
+    </p>
+
+    <p>
+      다만 관련 법령에 따라 개발자가 부담해야 하는
       책임은 제외되지 않습니다.
     </p>
+
+    <!-- 5. WIDGET -->
 
     <h2>5. 홈 화면 위젯</h2>
 
@@ -490,33 +993,74 @@
     </ul>
 
     <p>
-      위젯 표시를 위한 정보는
-      이용자의 기기 내에서 처리됩니다.
+      위젯 표시를 위한 정보는 이용자의
+      기기 내에서 처리됩니다.
     </p>
 
     <p>
-      개발자는 위젯에 사용되는
-      입대일, 전역일 및 휴가 일정을
-      별도의 개발자 운영 서버로
-      전송하거나 저장하지 않습니다.
+      개발자는 위젯에 사용되는 입대일,
+      전역일 및 휴가 일정을 별도의 개발자 운영
+      서버로 전송하거나 저장하지 않습니다.
     </p>
+
+    <p>
+      위젯 표시를 위한 군 복무 일정 정보는
+      광고 타기팅, 마케팅 또는 사용자 프로파일링을
+      위한 데이터로 사용하지 않습니다.
+    </p>
+
+    <div class="notice">
+
+      <strong>위젯 정보 노출 주의</strong>
+
+      <p>
+        홈 화면 위젯에 표시되는 정보는
+        기기를 사용하는 다른 사람에게
+        노출될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 개인적인 군 복무 일정 또는
+        휴가 정보의 노출이 우려되는 경우
+        위젯을 제거하거나 기기의 화면 잠금 및
+        개인정보 보호 설정을 확인할 수 있습니다.
+      </p>
+
+    </div>
+
+    <!-- 6. DATA SHARING -->
 
     <h2>6. 개인정보의 제3자 제공 및 공유</h2>
 
+    <h3>6.1 개발자의 데이터 공유 및 판매</h3>
+
     <p>
-      개발자는 이용자가 입력한
-      입대일, 복무 유형, 휴가 일정 및
-      기타 로컬 기록을 별도의
-      개발자 운영 서버를 통해
-      제3자에게 판매하거나 제공하지 않습니다.
+      개발자는 이용자가 입력한 입대일,
+      복무 유형, 예상 전역일, 휴가 일정,
+      기타 로컬 기록 또는 연령 확인 정보를
+      제3자에게 판매하지 않습니다.
     </p>
 
     <p>
+      또한 이러한 군 복무 관련 로컬 정보를
+      광고 제공업체에 광고 타기팅 목적으로
+      직접 전달하지 않습니다.
+    </p>
+
+    <p>
+      Google Play Age Signals API에서 제공받은
+      연령 신호 및 앱에서 확인한 연령 상태는
+      개발자의 별도 외부 서버에 전송하거나
+      광고 네트워크에 직접 전달하지 않습니다.
+    </p>
+
+    <h3>6.2 제3자 광고 서비스</h3>
+
+    <p>
       다만 광고 서비스 제공을 위해
-      Unity LevelPlay, Unity Ads 및
-      관련 광고 기술 협력사가
-      다음 정보를 처리하거나
-      공유할 수 있습니다.
+      Unity LevelPlay, Meta Audience Network
+      및 관련 광고 기술 협력사가
+      다음 정보를 처리하거나 공유할 수 있습니다.
     </p>
 
     <ul>
@@ -524,50 +1068,91 @@
       <li>IP 주소 및 기기 정보</li>
       <li>광고 노출 및 클릭 정보</li>
       <li>광고 성과 및 부정행위 방지 정보</li>
-      <li>기타 광고 서비스 운영에 필요한 기술 정보</li>
+      <li>광고 서비스 운영에 필요한 기술 정보</li>
     </ul>
 
     <p>
       광고 데이터 처리 및 공유에는
-      해당 서비스 제공업체의
-      개인정보처리방침 및
-      관련 법령이 적용됩니다.
+      해당 서비스 제공업체의 개인정보처리방침
+      및 관련 법령이 적용됩니다.
+    </p>
+
+    <h3>6.3 이용자가 직접 공유하는 정보</h3>
+
+    <p>
+      이용자가 직접 앱 화면을 캡처하거나
+      정보를 복사하여 다른 사람 또는 외부 서비스에
+      전달하는 경우, 해당 정보는 앱 내부 저장소와
+      별도로 처리될 수 있습니다.
     </p>
 
     <p>
+      외부 서비스로 공유된 정보에는 해당 서비스의
+      개인정보처리방침이 적용될 수 있습니다.
+    </p>
+
+    <h3>6.4 데이터의 국외 처리</h3>
+
+    <p>
+      Unity, Meta 및 Google 등 글로벌 서비스
+      제공업체는 각자의 개인정보처리방침 및
+      적용 법령에 따라 이용자가 거주하는 국가
+      이외의 지역에서 관련 정보를 처리할 수 있습니다.
+    </p>
+
+    <p>
+      데이터 처리 지역, 보관 방식 및 보호 조치에
+      대한 자세한 내용은 각 제공업체의
+      공식 개인정보처리방침을 참고하시기 바랍니다.
+    </p>
+
+    <h3>6.5 법률상 의무</h3>
+
+    <p>
       법률상 의무 또는 적법한 요청에
-      대응해야 하는 경우에는
+      대응해야 하는 경우에는 필요한 범위에서
       관련 법령에 따른 정보 처리가
       이루어질 수 있습니다.
     </p>
+
+    <!-- 7. RETENTION -->
 
     <h2>7. 데이터 보관 및 삭제</h2>
 
     <h3>7.1 앱 내부 데이터</h3>
 
     <p>
-      이용자가 입력한 정보와
-      앱 설정값은 기본적으로
-      기기 내 로컬 저장소에 보관됩니다.
+      이용자가 입력한 정보와 앱 설정값은
+      기본적으로 기기 내 로컬 저장소에
+      보관됩니다.
     </p>
 
     <p>
-      이용자는 앱에서 제공하는
-      수정, 삭제 또는 초기화 기능을
-      사용할 수 있습니다.
+      해당 데이터는 앱 기능 제공에 필요한 기간 동안
+      또는 이용자가 삭제하거나 앱을 제거할 때까지
+      기기 내부에 남아 있을 수 있습니다.
     </p>
 
     <p>
-      Android 기기 설정에서
-      앱 저장공간을 삭제하거나
-      앱을 제거하면 일반적으로
+      이용자는 앱에서 제공하는 수정, 삭제 또는
+      초기화 기능을 사용할 수 있습니다.
+    </p>
+
+    <p>
+      Android 기기 설정에서 앱 저장공간을
+      삭제하거나 앱을 제거하면 일반적으로
       해당 앱의 로컬 데이터가 삭제됩니다.
     </p>
 
     <p>
-      다만 Android 백업 및 복원 기능에
-      따라 일부 데이터가 다시
-      복원될 가능성이 있습니다.
+      다만 Android 백업 및 복원 기능에 따라
+      일부 데이터가 다시 복원될 가능성이 있습니다.
+    </p>
+
+    <p>
+      이용자가 별도로 복사하거나 외부 서비스에
+      공유한 정보는 앱을 제거하더라도
+      별도로 남아 있을 수 있습니다.
     </p>
 
     <p>
@@ -576,44 +1161,106 @@
       저장하지 않습니다.
     </p>
 
-    <h3>7.2 광고 서비스 데이터</h3>
+    <h3>7.2 광고 및 플랫폼 서비스 데이터</h3>
 
     <p>
-      Unity 및 관련 광고 제공업체가
-      독립적으로 처리하는 정보는
-      해당 업체의 데이터 보관 및
-      삭제 정책에 따라 관리됩니다.
+      Unity, Meta 및 Google 등 제3자 서비스
+      제공업체가 독립적으로 처리하는 정보는
+      해당 업체의 데이터 보관 및 삭제 정책에
+      따라 관리됩니다.
     </p>
 
     <p>
-      광고 데이터의 열람 및 삭제 등
-      개인정보 관련 요청은
-      Unity의 공식 개인정보 보호
-      절차를 참고할 수 있습니다.
+      광고 데이터의 열람 및 삭제 등 개인정보 관련
+      요청은 해당 서비스 제공업체의 공식
+      개인정보 보호 절차를 참고할 수 있습니다.
     </p>
+
+    <h3>7.3 연령 관련 정보의 보관</h3>
+
+    <p>
+      연령 확인 상태는 관련 법령 준수 및
+      연령에 적합한 앱 이용 환경 제공을 위해
+      필요한 범위에서 기기 내부에서 처리됩니다.
+    </p>
+
+    <p>
+      앱은 연령 확인 및 이용자 보호 조치에
+      필요한 경우 관련 상태 정보를 기기 내부에서
+      필요한 기간 동안 유지하거나 저장할 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 연령 신호를 보관하기 위한
+      별도의 외부 서버 또는 사용자 연령
+      데이터베이스를 운영하지 않습니다.
+    </p>
+
+    <h3>7.4 개인정보처리방침 웹페이지</h3>
+
+    <p>
+      본 개인정보처리방침 웹페이지는
+      이용자가 선택한 표시 언어를 기억하기 위해
+      브라우저의 Local Storage를 사용할 수 있습니다.
+    </p>
+
+    <p>
+      해당 언어 설정은 광고 타기팅,
+      이용자 추적 또는 사용자 프로파일링을
+      위해 사용되지 않습니다.
+    </p>
+
+    <p>
+      이용자는 브라우저의 사이트 데이터 삭제
+      기능을 이용하여 해당 언어 설정을
+      제거할 수 있습니다.
+    </p>
+
+    <p>
+      웹페이지를 제공하는 호스팅 서비스는
+      접속 처리 및 보안을 위해 IP 주소와
+      접속 관련 기술 정보를 처리할 수 있습니다.
+    </p>
+
+    <!-- 8. USER RIGHTS -->
 
     <h2>8. 이용자의 개인정보 보호 권리</h2>
 
     <p>
-      이용자는 다음 방법으로
-      개인정보 관련 선택권을
-      행사할 수 있습니다.
+      이용자는 적용되는 개인정보 보호 법령에 따라
+      다음과 같은 권리를 행사할 수 있습니다.
     </p>
 
     <ul>
+      <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+      <li>개인정보 정정 및 삭제 요청</li>
+      <li>개인정보 처리 제한 또는 반대 요청</li>
+      <li>동의를 근거로 처리하는 정보에 대한 동의 철회</li>
+      <li>해당하는 경우 개인정보 이동 요청</li>
+      <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+    </ul>
+
+    <h3>8.1 이용 가능한 개인정보 보호 방법</h3>
+
+    <ul>
+
       <li>
-        Android 개인정보 보호 설정에서
-        지원되는 광고 ID 삭제 기능 이용
+        Android 개인정보 보호 설정에서 지원되는
+        광고 ID 관리 또는 삭제 기능 이용
       </li>
 
       <li>
-        광고 서비스에서 제공하는
-        개인정보 보호 선택 기능 이용
+        Unity 및 Meta에서 제공하는 개인정보 보호
+        선택 기능 이용(지원되는 경우)
       </li>
 
       <li>
         앱에서 제공하는 로컬 데이터
         수정 및 삭제 기능 이용
+      </li>
+
+      <li>
+        홈 화면 위젯 제거를 통한 일정 정보 노출 제한
       </li>
 
       <li>
@@ -625,25 +1272,49 @@
       </li>
 
       <li>
+        브라우저의 사이트 데이터 삭제 기능을 통한
+        개인정보처리방침 표시 언어 설정 삭제
+      </li>
+
+      <li>
         Google Play 개발자 연락처를 통한
         개인정보 관련 문의
       </li>
+
     </ul>
 
     <p>
       광고 개인화 설정을 변경하더라도
       모든 광고가 중단되는 것은 아닙니다.
+      설정에 따라 개인화되지 않은 광고가
+      계속 표시될 수 있습니다.
     </p>
 
     <p>
-      설정에 따라 개인화되지 않은
-      광고가 계속 표시될 수 있습니다.
+      일부 국가 또는 지역에서는 광고 관련
+      개인정보 처리에 별도의 이용자 동의 및
+      개인정보 보호 선택 절차가 요구될 수 있습니다.
     </p>
 
     <p>
-      이용자의 권리는 관련 법령과
+      Unity, Meta 및 Google 등 제3자 서비스가
+      독립적으로 처리하는 정보에 관한 권리는
+      해당 서비스 제공업체의 공식 개인정보 보호
+      절차를 통해 행사할 수 있습니다.
+    </p>
+
+    <p>
+      개발자가 처리하는 개인정보에 대한 권리 행사
+      및 문의는 본 방침 제15조에 안내된
+      연락처를 이용하시기 바랍니다.
+    </p>
+
+    <p>
+      이용자의 구체적인 권리는 관련 법령과
       거주 지역에 따라 달라질 수 있습니다.
     </p>
+
+    <!-- 9. SECURITY -->
 
     <h2>9. 데이터 보안</h2>
 
@@ -653,46 +1324,292 @@
     </p>
 
     <p>
-      이용자가 입력한 주요 일정 및
+      이용자가 입력한 주요 군 복무 일정 및
       설정 정보는 기기 내부 저장소를
       통해 처리됩니다.
     </p>
 
     <p>
+      개발자는 개인정보 보호 및 안정적인
+      앱 운영을 위해 합리적인 수준의 기술적 및
+      관리적 보호 조치를 적용하기 위해 노력합니다.
+    </p>
+
+    <p>
       제3자 광고 서비스로 전달되는 정보에는
       해당 서비스 제공업체의 보안 정책과
-      기술적 보호 조치가 적용됩니다.
+      기술적 보호 조치가 적용될 수 있습니다.
+    </p>
+
+    <p>
+      외부 서비스와 통신하는 과정에서는
+      해당 서비스에서 제공하는 보안 통신 방식 및
+      Android 플랫폼의 보안 기능이
+      적용될 수 있습니다.
     </p>
 
     <p>
       다만 어떠한 전자적 저장,
-      인터넷 통신 또는 데이터 처리
-      방식도 절대적인 보안을
-      보장할 수는 없습니다.
+      인터넷 통신 또는 데이터 처리 방식도
+      절대적인 보안을 보장할 수는 없습니다.
     </p>
 
-    <h2>10. 아동의 개인정보</h2>
+    <h3>9.1 군 복무 관련 정보 보호</h3>
 
     <p>
-      본 앱은 일반적인 군 복무기간
-      계산 및 일정 관리 도구이며
-      아동을 대상으로 설계된 서비스가 아닙니다.
+      본 앱은 개인적인 복무기간 계산과
+      일정 관리를 위한 일반적인 유틸리티입니다.
     </p>
 
     <p>
-      개발자는 아동의 직접적인
-      개인정보를 고의적으로
-      수집하기 위한 별도 기능을
+      군사기밀, 작전 관련 정보, 보안이 요구되는
+      부대 내부 자료 또는 기타 보호 대상 정보를
+      저장하거나 관리하기 위한 보안 시스템으로
+      설계되지 않았습니다.
+    </p>
+
+    <p>
+      이용자는 관련 법령과 소속 기관의
+      보안 규정을 준수해야 하며,
+      앱에 불필요한 군사 정보 또는 타인의
+      개인정보를 입력하지 않아야 합니다.
+    </p>
+
+    <p>
+      공유 기기 또는 신뢰할 수 없는 기기에서
+      개인적인 복무 일정과 휴가 정보를
+      관리할 때에는 주의하시기 바랍니다.
+    </p>
+
+    <!-- 10. AGE SIGNALS -->
+
+    <h2>10. 아동 및 미성년자 개인정보 보호</h2>
+
+    <p>
+      본 앱은 일반적인 군 복무기간 계산 및
+      일정 관리 도구이며 아동을 주 대상으로
+      설계된 서비스가 아닙니다.
+    </p>
+
+    <p>
+      개발자는 아동의 직접적인 개인정보를
+      고의적으로 수집하기 위한 별도 기능을
       제공하지 않습니다.
     </p>
 
     <p>
-      광고 관련 데이터 처리는
-      이용자의 지역, 연령,
-      적용 법령 및 Google Play 정책,
-      Unity의 개인정보 보호 요건에
+      앱의 기본 기능을 이용하기 위해
+      아동의 이름, 연락처, 주소 또는 기타
+      직접 식별 가능한 개인정보를
+      요구하지 않습니다.
+    </p>
+
+    <h3>10.1 Google Play Age Signals API</h3>
+
+    <p>
+      본 앱은 관련 법령 준수 및 연령에 적합한
+      앱 이용 환경 제공을 위해 Google Play
+      Age Signals API를 이용할 수 있습니다.
+    </p>
+
+    <p>
+      Google Play에서 제공하는 연령대,
+      연령 확인 상태 및 관련 상태 정보는
+      필요한 범위에서 기기 내부에서 처리됩니다.
+    </p>
+
+    <p>
+      연령 신호의 제공 여부와 내용은 이용자의 지역,
+      Google Play 설정, 계정 상태 및 관련 법령에
       따라 달라질 수 있습니다.
     </p>
+
+    <h3>10.2 연령 확인 및 이용자 보호 조치</h3>
+
+    <p>
+      앱은 미성년자 보호를 목적으로
+      연령 확인 상태에 따라 광고 기능의
+      이용을 제한할 수 있습니다.
+    </p>
+
+    <p>
+      미성년자로 확인되거나 연령 확인이 필요한
+      상황에서 연령을 확인할 수 없는 경우,
+      앱은 광고 SDK 초기화 호출 및 광고 요청을
+      제한하도록 설계되었습니다.
+    </p>
+
+    <p>
+      Google Play를 통한 연령 확인이 불가능한 경우,
+      관련 법령 및 플랫폼 요구사항이 허용하는
+      범위에서 이용자에게 성인 여부를
+      직접 확인하도록 요청할 수 있습니다.
+    </p>
+
+    <p>
+      자체 확인은 이용자의 성인 여부에 대한
+      응답을 확인하는 방식이며, 법령상 요구되는
+      별도의 연령 확인 절차를 대신하지 않습니다.
+    </p>
+
+    <p>
+      이용자가 연령 확인을 완료하지 않거나
+      광고 기능이 제한된 경우에도 예상 전역일 계산,
+      복무기간 계산, D-Day 확인,
+      휴가 일정 관리 및 홈 화면 위젯 등
+      앱의 기본 기능은 계속 이용할 수 있습니다.
+    </p>
+
+    <h3>10.3 연령 관련 정보의 사용 목적 및 제한</h3>
+
+    <div class="highlight">
+
+      <strong>연령 정보의 목적 외 사용 금지</strong>
+
+      <p>
+        개발자는 Google Play Age Signals API를 통해
+        제공받은 연령 관련 정보를 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위한
+        목적으로만 처리하며, 그 밖의 목적으로
+        사용하지 않습니다.
+      </p>
+
+      <p>
+        앱에서 적용하는 연령 관련 보호 조치에는
+        제10.2조에서 설명하는 미성년자의
+        광고 노출 제한이 포함됩니다.
+      </p>
+
+    </div>
+
+    <p>
+      개발자는 연령 관련 정보의 처리 과정에서
+      다음과 같은 개인정보 보호 원칙을 적용합니다.
+    </p>
+
+    <ul>
+
+      <li>
+        정확한 생년월일, 주민등록번호,
+        신분증 또는 신분증 사진을
+        직접 수집하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 개발자의 별도 외부 서버로
+        전송하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 저장하기 위한 별도의
+        사용자 연령 데이터베이스를 운영하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호 또는 연령 확인 상태를
+        Meta Audience Network, Unity LevelPlay
+        또는 기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 광고 타기팅이나
+        맞춤 광고 선정에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 마케팅, 사용자 추적 또는
+        사용자 프로파일링에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여 연령별 광고 수익,
+        광고 클릭률 또는 광고 성과를
+        분석하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 일반적인 서비스 분석이나
+        상업적 사용자 통계 생성에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 광고 수익 최적화 또는
+        상업적 이용자 분류를 위한 데이터로
+        사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 판매하거나 별도의
+        상업적 데이터 상품으로 제공하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 입대일, 복무 유형,
+        예상 전역일, 휴가 일정 또는
+        기타 군 복무 관련 기록과 결합하여
+        상업적 프로파일을 생성하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여 예상 전역일,
+        복무기간, 복무 진행률 또는 휴가 일정의
+        계산 결과를 변경하거나 조작하지 않습니다.
+      </li>
+
+      <li>
+        연령 관련 정보의 처리를 법령 준수 및
+        이용자 보호에 필요한 범위로 제한합니다.
+      </li>
+
+    </ul>
+
+    <p>
+      개발자는 관련 법령 및 Google Play의
+      적용 가능한 요구사항에 따라 연령 관련
+      보호 조치를 운영하고, 정책 또는 법령이
+      변경되는 경우 필요한 범위에서
+      이를 개선할 수 있습니다.
+    </p>
+
+    <h3>10.4 보호자 및 법정대리인의 권리</h3>
+
+    <p>
+      보호자 또는 법정대리인이 아동이나
+      미성년자의 개인정보 처리와 관련된 문제를
+      발견한 경우, Google Play 스토어에 표시된
+      개발자 연락처를 이용하여 문의할 수 있습니다.
+    </p>
+
+    <p>
+      관련 문제가 확인되는 경우 개발자는
+      적용 가능한 법령 및 절차에 따라
+      필요한 조치를 검토합니다.
+    </p>
+
+    <h3>10.5 Google 공식 안내</h3>
+
+    <ul>
+
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </li>
+
+      <li>
+        <a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Play Age Signals API
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- 11. DISCLAIMER -->
 
     <h2>11. 예상 전역일 등 계산 결과 안내</h2>
 
@@ -700,21 +1617,28 @@
       앱에서 표시하는 예상 전역일,
       남은 복무기간, 복무 진행률,
       휴가 일정 및 기타 계산 결과는
-      이용자가 입력한 정보와
-      앱의 계산 기준을 바탕으로
-      제공되는 참고용 정보입니다.
+      이용자가 입력한 정보와 앱의 계산 기준을
+      바탕으로 제공되는 참고용 정보입니다.
     </p>
 
     <p>
       실제 복무기간 및 전역일은
-      개인별 상황, 복무 유형,
-      법령, 행정처분, 제도 및
-      정책 변경 등에 따라
+      개인별 상황, 복무 유형, 법령,
+      행정처분, 제도 및 정책 변경 등에 따라
       달라질 수 있습니다.
     </p>
 
+    <p>
+      앱에서 제공하는 복무 진행률, 휴가 일정 및
+      예상 전역일은 정부기관 또는 군 관계 기관의
+      공식 복무 기록이나 행정 결정에
+      해당하지 않습니다.
+    </p>
+
     <div class="highlight">
+
       <strong>중요 안내</strong>
+
       <p>
         입영, 복무기간, 전역일,
         휴가 및 기타 군 복무와 관련된
@@ -722,26 +1646,79 @@
         관계 기관에서 제공하는
         최신 공식 정보를 확인하시기 바랍니다.
       </p>
+
+      <p>
+        관계 기관의 공식 정보와 앱에서 제공하는
+        계산 결과가 일치하지 않는 경우에는
+        관계 기관의 공식 안내 및 행정 결정을
+        우선하여 확인하시기 바랍니다.
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://www.mnd.go.kr/"
+             target="_blank"
+             rel="noopener noreferrer">
+            대한민국 국방부
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.mma.go.kr/"
+             target="_blank"
+             rel="noopener noreferrer">
+            대한민국 병무청
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.law.go.kr/"
+             target="_blank"
+             rel="noopener noreferrer">
+            국가법령정보센터
+          </a>
+        </li>
+
+      </ul>
+
     </div>
 
     <p>
-      개발자는 계산 정보의 정확성과
-      최신성을 유지하기 위해 노력하지만,
-      모든 계산 결과의 완전성,
-      정확성 및 최신성을 보장하지 않습니다.
+      개발자는 계산 정보의 정확성과 최신성을
+      유지하기 위해 노력하지만 모든 계산 결과의
+      완전성, 정확성 및 최신성을 보장하지 않습니다.
+    </p>
+
+    <p>
+      본 앱은 입영일, 전역일 또는 휴가의
+      공식적인 승인, 변경 또는 확정을 위한
+      행정 서비스를 제공하지 않습니다.
+    </p>
+
+    <p>
+      이용자는 중요한 일정에 앱의 계산 결과를
+      활용하기 전에 실제 복무 정보 및
+      관계 기관의 안내를 직접 확인해야 합니다.
+    </p>
+
+    <p>
+      잘못된 사용자 입력, 계산 오류,
+      정책 변경 또는 서비스 중단 등으로
+      발생하는 책임은 관련 법령에 따라 판단됩니다.
     </p>
 
     <p>
       관련 법령에서 허용하는 범위 내에서
-      계산 오류, 정보 변경 또는
-      서비스 중단으로 발생한 손해에 대한
-      책임을 제한합니다.
+      개발자의 책임은 제한될 수 있습니다.
     </p>
 
     <p>
-      다만 법령상 제한하거나 면제할 수
-      없는 책임은 제외됩니다.
+      다만 법령상 제한하거나 면제할 수 없는
+      책임에는 해당 제한이 적용되지 않습니다.
     </p>
+
+    <!-- 12. GOVERNMENT RELATIONSHIP -->
 
     <h2>12. 정부기관과의 관계</h2>
 
@@ -752,346 +1729,713 @@
 
     <p>
       대한민국 정부, 국방부, 병무청,
-      대한민국 육군, 해군, 공군,
-      해병대 및 기타 정부·공공기관과
-      공식적인 제휴, 승인, 후원 또는
-      운영 관계에 있지 않습니다.
+      대한민국 육군, 해군, 공군, 해병대 및
+      기타 정부·공공기관과 공식적인 제휴,
+      승인, 후원 또는 운영 관계에 있지 않습니다.
     </p>
 
     <p>
       정부기관 및 군 관련 명칭은
-      앱 기능과 적용 범위를
-      설명하기 위해서만 사용됩니다.
+      앱 기능과 적용 범위를 설명하기 위해서만
+      사용됩니다.
     </p>
 
     <p>
-      이러한 명칭의 사용은
-      공식 기관의 승인이나 후원을
-      의미하지 않습니다.
+      이러한 명칭의 사용은 공식 기관의
+      승인이나 후원을 의미하지 않습니다.
     </p>
+
+    <p>
+      본 앱은 정부기관 또는 군 관계 기관을
+      대신하여 공식적인 행정 업무를
+      수행하지 않습니다.
+    </p>
+
+    <p>
+      본 앱의 계산 결과 및 화면 표시 내용은
+      공식 군 복무 확인서, 전역 증명서,
+      휴가 승인서 또는 기타 정부 발급 문서를
+      대체하지 않습니다.
+    </p>
+
+    <!-- 13. INTELLECTUAL PROPERTY -->
 
     <h2>13. 지식재산권</h2>
 
     <p>
-      앱 및 본 웹페이지에서
-      개발자가 독자적으로 제작한
-      프로그램 코드, UI 구성,
-      문구, 그래픽 및 기타 콘텐츠는
-      관련 지식재산권 법률의
-      보호를 받을 수 있습니다.
+      앱 및 본 웹페이지에서 개발자가
+      독자적으로 제작한 프로그램 코드,
+      UI 구성, 문구, 그래픽 및 기타 콘텐츠는
+      관련 지식재산권 법률의 보호를 받을 수 있습니다.
     </p>
 
     <p>
-      Google Play, Unity,
-      Unity LevelPlay, Unity Ads 및
-      기타 제3자의 상표, 서비스명,
-      제품명과 콘텐츠에 관한 권리는
-      각각의 권리자에게 있습니다.
+      이용자가 입력한 개인적인 복무 일정 및
+      기타 정보에 대해 개발자는 별도의
+      소유권을 주장하지 않습니다.
     </p>
 
     <p>
-      제3자의 명칭을 사용하는 것은
-      해당 서비스 또는 기능을
-      식별하거나 설명하기 위한 것이며,
-      별도 명시가 없는 한 제휴,
-      승인 또는 후원을 의미하지 않습니다.
+      Google Play, Google Play Age Signals,
+      Unity, Unity LevelPlay, Unity Ads,
+      Meta, Meta Audience Network 및 기타
+      제3자의 상표, 서비스명, 제품명과
+      콘텐츠에 관한 권리는 각각의 권리자에게 있습니다.
     </p>
+
+    <p>
+      제3자의 명칭을 사용하는 것은 해당 서비스
+      또는 기능을 식별하거나 설명하기 위한 것이며,
+      별도 명시가 없는 한 제휴, 승인 또는
+      후원을 의미하지 않습니다.
+    </p>
+
+    <p>
+      이용자는 관련 법령 및 제3자의 지식재산권을
+      침해하지 않는 범위에서 앱을 이용해야 합니다.
+    </p>
+
+    <!-- 14. POLICY CHANGES -->
 
     <h2>14. 개인정보처리방침 변경</h2>
 
     <p>
-      앱 기능, 광고 SDK,
-      개인정보 처리 방식,
-      관련 법령 또는 Google Play 정책이
-      변경되는 경우 본 개인정보처리방침이
-      수정될 수 있습니다.
+      앱 기능, 광고 SDK, 연령 관련 보호 조치,
+      개인정보 처리 방식, 관련 법령 또는
+      Google Play 정책이 변경되는 경우
+      본 개인정보처리방침이 수정될 수 있습니다.
     </p>
 
     <p>
-      변경 사항은 최신 시행일과 함께
+      변경 사항은 최신 수정일과 함께
       본 페이지에 게시됩니다.
     </p>
 
     <p>
       관련 법령에서 요구하는 경우
       중요한 변경 사항에 대하여
-      추가 안내 또는 동의 절차를
-      진행할 수 있습니다.
+      추가 안내 또는 동의 절차를 진행할 수 있습니다.
+    </p>
+
+    <p>
+      본 개정에서는 Unity LevelPlay 및
+      Meta Audience Network 광고 구성,
+      Google Play Age Signals API,
+      연령 정보의 사용 목적과 제한 및
+      이용자 보호 관련 내용을 반영했습니다.
+    </p>
+
+    <p>
+      <strong>최초 시행일:</strong>
+      2026년 11월 4일
     </p>
 
     <p>
       <strong>최종 수정일:</strong>
-      2026년 11월 4일
+      2026년 11월 30일
     </p>
+
+    <!-- 15. CONTACT -->
 
     <h2>15. 개발자 정보 및 문의</h2>
 
     <div class="notice">
+
       <p>
         <strong>개발자:</strong>
         JCraft Studio
       </p>
 
       <p>
-        본 앱의 최신 개발자 정보와
-        문의 가능한 연락처는
-        Google Play 스토어의
+        본 앱의 최신 개발자 정보, 이메일 주소 및
+        문의 가능한 연락처는 Google Play 스토어의
         전역계산기 앱 등록정보를
         참고하시기 바랍니다.
       </p>
 
       <p>
-        개인정보 처리, 데이터 삭제 및
+        개인정보 처리, 데이터 삭제,
+        개인정보 보호 권리, 연령 관련 보호 조치 및
         본 개인정보처리방침에 대한 문의는
         해당 개발자 연락처를 통해
         제출할 수 있습니다.
       </p>
 
       <p>
-        Unity 광고 관련 개인정보 문의는
-        Unity 공식 개인정보처리방침의
-        안내를 참고하시기 바랍니다.
+        Unity, Meta 및 Google에서 독립적으로
+        처리하는 개인정보에 관한 요청은
+        해당 서비스의 공식 개인정보 보호 문서에
+        안내된 절차를 이용할 수 있습니다.
       </p>
+
     </div>
 
-  </section>
+  </main>
 
   <!-- ================================= -->
   <!-- ENGLISH PRIVACY POLICY            -->
   <!-- ================================= -->
 
-  <section id="en" class="language-section">
+  <main id="en"
+        class="language-section"
+        lang="en">
 
     <p>
-      This Privacy Policy explains
-      how information is handled in
+      This Privacy Policy explains how information is
+      handled in
       <strong>Korean Military Discharge Calculator</strong>
-      ("the App"), provided by
+      (the "App"), provided by
       <strong>JCraft Studio</strong>
-      ("the Developer").
+      (the "Developer").
     </p>
 
     <p>
-      The App is an independent utility
-      designed to calculate and manage
-      estimated military discharge dates,
-      service periods, D-Day countdowns,
-      service progress, and leave schedules
-      relating to military service
-      in the Republic of Korea.
+      The App is an independent utility designed to
+      calculate and manage estimated military discharge
+      dates, service periods, D-Day countdowns,
+      service progress, and leave schedules relating
+      to military service in the Republic of Korea.
     </p>
 
     <div class="notice">
+
       <strong>Independent Application Notice</strong>
+
       <p>
-        This App is not an official application
-        developed, operated, approved, or
-        sponsored by the Government of
-        the Republic of Korea, the Ministry
-        of National Defense, the Military
-        Manpower Administration, any branch
-        of the armed forces, or any
-        government or public authority.
+        This App is not an official application developed,
+        operated, approved, or sponsored by the Government
+        of the Republic of Korea, the Ministry of
+        National Defense, the Military Manpower
+        Administration, any branch of the armed forces,
+        or any government or public authority.
       </p>
+
+      <p>
+        Calculated results are provided for reference only.
+        Important military service and discharge information
+        should be verified through the latest official
+        information provided by the relevant authorities.
+      </p>
+
     </div>
+
+    <div class="highlight">
+
+      <strong>Important Privacy Notice</strong>
+
+      <p>
+        The App does not require account registration
+        or the creation of a user account.
+      </p>
+
+      <p>
+        Enlistment dates, military service types,
+        discharge calculations, and leave schedules
+        entered by users are generally processed
+        locally on their devices.
+      </p>
+
+      <p>
+        Unity LevelPlay and Meta Audience Network may
+        process advertising-related technical information
+        independently of military service records.
+      </p>
+
+      <p>
+        The App may use the Google Play Age Signals API
+        to support compliance with applicable laws and
+        the provision of age-appropriate App experiences.
+      </p>
+
+    </div>
+
+    <!-- 1. INFORMATION -->
 
     <h2>1. Information Processed by the App</h2>
 
+    <h3>1.1 User-Entered and Locally Stored Information</h3>
+
     <p>
-      To provide its functionality,
-      the App may store information
-      entered or selected by the user
-      locally on the user's device.
+      To provide its functionality, the App may store
+      information entered or selected by the user
+      locally on the user's device, including:
     </p>
 
     <ul>
-      <li>Military enlistment date</li>
-      <li>Military service type and duration</li>
-      <li>Estimated discharge date</li>
-      <li>Leave schedules and related records</li>
-      <li>Discharge countdown and service progress</li>
-      <li>Language preferences</li>
-      <li>Dark mode and display preferences</li>
-      <li>Other locally stored App settings</li>
-      <li>Calculated values and home screen widget settings</li>
+      <li>Military enlistment and service start dates.</li>
+      <li>Military service type and duration settings.</li>
+      <li>Estimated discharge dates and calculated results.</li>
+      <li>Leave schedules and user-entered leave records.</li>
+      <li>Discharge countdown and service progress.</li>
+      <li>Language preferences.</li>
+      <li>Dark mode and display preferences.</li>
+      <li>Other locally stored App settings.</li>
+      <li>Calculated values and home screen widget settings.</li>
+      <li>Local values related to advertising intervals and restrictions.</li>
     </ul>
 
     <p>
-      This information is processed
-      through local device storage
-      to provide App functionality.
+      This information is processed through local
+      device storage to provide App functionality.
     </p>
 
     <p>
-      The Developer does not directly
-      transmit or store this information
-      on a separately operated
+      The Developer does not directly transmit or store
+      this information on a separately operated
       developer server or account database.
     </p>
 
     <p>
-      Account registration is not required
-      to use the App's core functions.
+      The App is designed not to use enlistment dates,
+      military service types, service progress,
+      estimated discharge dates, or leave schedules
+      for advertising targeting, marketing,
+      user profiling, or advertising revenue optimization.
     </p>
 
-    <h2>2. Purposes of Data Processing</h2>
+    <h3>1.2 Information Not Directly Required</h3>
 
     <p>
-      Locally stored information
-      may be used for:
+      Account registration or the creation of a user
+      account is not required to use the App's
+      core functionality.
+    </p>
+
+    <p>
+      The Developer does not require the following
+      information to provide the App's basic features:
     </p>
 
     <ul>
-      <li>Calculating estimated discharge dates</li>
-      <li>Calculating remaining service periods</li>
-      <li>Displaying D-Day countdowns</li>
-      <li>Calculating military service progress</li>
-      <li>Managing leave schedules and records</li>
-      <li>Displaying Android home screen widgets</li>
-      <li>Maintaining language and display settings</li>
-      <li>Providing and maintaining App functionality</li>
+      <li>Users' real names.</li>
+      <li>Email addresses or telephone numbers.</li>
+      <li>Postal addresses or government identification numbers.</li>
+      <li>Military identification numbers or military identity documents.</li>
+      <li>Specific locations of military units.</li>
+      <li>Exact dates of birth or photographs of identity documents.</li>
+      <li>Payment or financial information.</li>
+      <li>Login credentials for government or military internal systems.</li>
     </ul>
+
+    <p>
+      Users must not enter classified military information,
+      operational information, restricted internal military
+      records, or unnecessary personal information about
+      other individuals into the App.
+    </p>
+
+    <h3>1.3 Age-Related Information</h3>
+
+    <p>
+      To support compliance with applicable laws and
+      age-appropriate App experiences, the App may process
+      age ranges, age confirmation status, and related
+      information provided through the
+      Google Play Age Signals API.
+    </p>
+
+    <p>
+      If age-related information cannot be obtained
+      through Google Play, users may be asked to
+      confirm whether they are adults, where permitted
+      by applicable laws and platform requirements.
+    </p>
+
+    <p>
+      The Developer does not directly request exact
+      dates of birth, government identification numbers,
+      identity documents, or photographs of identity
+      documents for this purpose.
+    </p>
+
+    <p>
+      Further details regarding processing purposes
+      and limitations are provided in Section 10.
+    </p>
+
+    <!-- 2. PURPOSE -->
+
+    <h2>2. Purposes of Data Processing</h2>
+
+    <h3>2.1 App Functionality and Local Data</h3>
+
+    <p>
+      Locally stored information may be used for:
+    </p>
+
+    <ul>
+      <li>Calculating estimated discharge dates.</li>
+      <li>Calculating remaining service periods.</li>
+      <li>Displaying D-Day countdowns.</li>
+      <li>Calculating military service progress.</li>
+      <li>Managing leave schedules and records.</li>
+      <li>Displaying Android home screen widgets.</li>
+      <li>Maintaining language and display settings.</li>
+      <li>Managing advertising intervals and restrictions.</li>
+      <li>Providing and maintaining App functionality.</li>
+      <li>Maintaining App stability and security.</li>
+    </ul>
+
+    <h3>2.2 Advertising-Related Information</h3>
+
+    <p>
+      Advertising-related technical information processed
+      by third-party advertising services may be used for:
+    </p>
+
+    <ul>
+      <li>Requesting and delivering advertisements.</li>
+      <li>Measuring advertising performance.</li>
+      <li>Managing advertising frequency.</li>
+      <li>Preventing advertising fraud.</li>
+      <li>Maintaining advertising service operations and stability.</li>
+      <li>Maintaining service security and identifying technical errors.</li>
+    </ul>
+
+    <h3>2.3 Age-Related Information</h3>
+
+    <div class="highlight">
+
+      <strong>
+        Purpose Limitation of Age-Related Information
+      </strong>
+
+      <p>
+        The Developer processes age-related information
+        received through the Google Play Age Signals API
+        solely for compliance with applicable laws and
+        the provision of age-appropriate App experiences,
+        and does not use such information for any other purpose.
+      </p>
+
+      <p>
+        The App's protections for underage users
+        and specific limitations on age-related information
+        use are described in Section 10.
+      </p>
+
+    </div>
+
+    <!-- 3. ADVERTISING -->
 
     <h2>3. Advertising and Third-Party SDKs</h2>
 
     <p>
-      The App uses
+      The App's current advertising configuration uses
       <strong>Unity LevelPlay</strong>
-      for advertising mediation and
-      <strong>Unity Ads</strong>
-      for advertisement delivery.
+      as its advertising mediation platform and
+      <strong>Meta Audience Network</strong>
+      as its advertising delivery network.
     </p>
 
     <p>
-      Unity LevelPlay manages advertising
-      requests and mediation,
-      while Unity Ads provides
-      advertisements within the App.
+      Unity LevelPlay manages advertising requests
+      and mediation, while Meta Audience Network
+      provides advertisements within the App.
     </p>
 
     <p>
-      These services may process
-      certain information for advertisement
-      delivery, performance measurement,
-      service analytics, security,
-      and fraud prevention.
+      These services may automatically process certain
+      information for advertisement delivery, performance
+      measurement, personalization, service stability,
+      security, and fraud prevention.
     </p>
 
     <h3>3.1 Advertising-Related Information</h3>
 
     <p>
-      Depending on the device,
-      SDK configuration, region,
-      user privacy choices,
-      and applicable laws,
+      Depending on the device, SDK configuration,
+      region, user privacy choices, and applicable laws,
       processed information may include:
     </p>
 
-    <ul>
-      <li>
-        IP address and approximate
-        location derived from it
-      </li>
+    <div class="table-wrap">
 
-      <li>
-        Android Advertising ID
-      </li>
+      <table class="data-table">
 
-      <li>
-        Other permitted device
-        and application identifiers
-      </li>
+        <thead>
+          <tr>
+            <th scope="col">Category</th>
+            <th scope="col">Examples</th>
+            <th scope="col">Purpose</th>
+          </tr>
+        </thead>
 
-      <li>
-        Device manufacturer,
-        model, operating system,
-        and version information
-      </li>
+        <tbody>
 
-      <li>
-        Application launches and
-        advertising interaction information
-      </li>
+          <tr>
+            <td>Advertising identifiers</td>
+            <td>Android Advertising ID and other permitted identifiers</td>
+            <td>Ad delivery, measurement, and frequency management</td>
+          </tr>
 
-      <li>
-        Advertisement impressions,
-        clicks, and performance information
-      </li>
+          <tr>
+            <td>Device information</td>
+            <td>Device manufacturer, model, operating system, and version</td>
+            <td>Ad delivery and compatibility</td>
+          </tr>
 
-      <li>
-        Application and SDK performance
-        and diagnostic information
-      </li>
+          <tr>
+            <td>Application information</td>
+            <td>Application identifiers, version, and launch information</td>
+            <td>Ad delivery and service operations</td>
+          </tr>
 
-      <li>
-        Error, crash, and
-        fraud-prevention information
-      </li>
-    </ul>
+          <tr>
+            <td>Network information</td>
+            <td>IP address and approximate IP-based location</td>
+            <td>Ad delivery and service security</td>
+          </tr>
+
+          <tr>
+            <td>Advertising interactions</td>
+            <td>Ad requests, impressions, clicks, and related events</td>
+            <td>Advertising performance measurement</td>
+          </tr>
+
+          <tr>
+            <td>Diagnostic information</td>
+            <td>SDK errors, crashes, performance, and diagnostic information</td>
+            <td>Stability and troubleshooting</td>
+          </tr>
+
+          <tr>
+            <td>Security information</td>
+            <td>Technical information related to fraud prevention</td>
+            <td>Service security and fraud prevention</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
 
     <p>
-      Actual information processed
-      may vary depending on SDK versions,
-      advertising configuration,
-      operating system settings,
-      privacy preferences,
+      Actual information processed may vary depending on
+      SDK versions, advertising configuration,
+      operating system settings, privacy preferences,
       and legal requirements.
+    </p>
+
+    <p>
+      Advertising-related information is distinct from
+      user-entered enlistment dates, estimated discharge
+      dates, military service progress, leave schedules,
+      and other military service records.
     </p>
 
     <h3>3.2 Unity LevelPlay</h3>
 
     <p>
-      Unity LevelPlay provides
-      advertising mediation
+      Unity LevelPlay provides advertising mediation
       and monetization management.
     </p>
 
     <p>
-      Technical information may be
-      processed to manage advertisement
-      requests, delivery, measurement,
+      Technical information may be processed to manage
+      advertisement requests, delivery, measurement,
       and fraud prevention.
     </p>
 
-    <h3>3.3 Unity Ads</h3>
+    <h3>3.3 Meta Audience Network</h3>
 
     <p>
-      Unity Ads provides
-      advertisements within the App.
+      Meta Audience Network is a third-party advertising
+      service that provides advertisements within the App.
     </p>
 
     <p>
-      Unity Ads may process
-      advertising identifiers,
-      device information, IP addresses,
-      and advertisement interaction
-      information for advertising,
-      measurement, security,
+      Meta and relevant advertising technology partners
+      may process advertising identifiers, device
+      information, IP addresses, and advertisement
+      interaction information for advertisement delivery,
+      measurement, personalization, service security,
       and fraud prevention.
     </p>
 
     <p>
-      Personalized or non-personalized
-      advertising may be displayed
-      depending on applicable privacy
-      requirements and user choices.
+      Meta's processing practices are governed by
+      its official privacy policy and applicable policies.
     </p>
 
-    <h3>3.4 Unity Privacy Resources</h3>
+    <h3>3.4 Advertising Formats</h3>
 
     <p>
-      For more information about
-      how Unity and its advertising
-      technology partners process data,
-      please review:
+      The App may display the following advertisements:
     </p>
 
     <ul>
+      <li>Banner advertisements.</li>
+      <li>Interstitial advertisements.</li>
+    </ul>
+
+    <p>
+      Advertising availability and display intervals
+      may vary according to App settings,
+      user protection measures, advertising availability,
+      applicable laws, and advertising service policies.
+    </p>
+
+    <p>
+      If advertising functionality is restricted or
+      advertisements cannot be loaded, the App's basic
+      functionality, including discharge calculations,
+      D-Day countdowns, leave management, and widgets,
+      remains available.
+    </p>
+
+    <h3>3.5 Advertising Personalization and Privacy Choices</h3>
+
+    <p>
+      Personalized or non-personalized advertising may
+      be displayed depending on applicable privacy
+      requirements, device settings, user region,
+      and privacy choices.
+    </p>
+
+    <p>
+      Users may use Android's available advertising
+      privacy controls, including options to delete
+      or reset their advertising identifiers.
+    </p>
+
+    <p>
+      Certain jurisdictions may require user consent
+      or additional safeguards for advertising-related
+      data processing.
+    </p>
+
+    <p>
+      Restricting personalized advertisements does not
+      necessarily disable all advertisements.
+      Non-personalized advertisements may still appear.
+    </p>
+
+    <div class="notice">
+
+      <strong>
+        Protection and Purpose Limitation
+        of Age-Related Information
+      </strong>
+
+      <p>
+        The Developer does not directly provide age signals
+        or age-related status information received through
+        the Google Play Age Signals API to
+        Meta Audience Network, Unity LevelPlay,
+        or other advertising networks.
+      </p>
+
+      <p>
+        Such signals are not used for personalized
+        advertisement selection, advertising targeting,
+        marketing, user tracking, user profiling,
+        age-based advertising performance analysis,
+        or advertising revenue optimization.
+      </p>
+
+      <p>
+        The processing of age-related information is
+        subject to the user protection purposes and
+        limitations described in Section 10.
+      </p>
+
+    </div>
+
+    <h3>3.6 Third-Party Services and Their Purposes</h3>
+
+    <div class="table-wrap">
+
+      <table class="data-table">
+
+        <thead>
+          <tr>
+            <th scope="col">Service</th>
+            <th scope="col">Purpose</th>
+            <th scope="col">Privacy Policy</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>Unity LevelPlay</td>
+            <td>Advertising mediation</td>
+            <td>
+              <a href="https://unity.com/legal/privacy-policy"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Privacy Policy
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Meta Audience Network</td>
+            <td>Banner and interstitial advertising</td>
+            <td>
+              <a href="https://www.facebook.com/privacy/policy/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Privacy Policy
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Google Play Age Signals</td>
+            <td>Legal compliance and age-appropriate App experiences</td>
+            <td>
+              <a href="https://policies.google.com/privacy"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Privacy Policy
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Google Play and Android</td>
+            <td>Application distribution and platform functionality</td>
+            <td>
+              <a href="https://policies.google.com/privacy"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Privacy Policy
+              </a>
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <h3>3.7 Official Privacy Resources</h3>
+
+    <p>
+      For further information about how advertising
+      and platform service providers process information,
+      please review the following official resources:
+    </p>
+
+    <ul>
+
       <li>
         <a href="https://unity.com/legal/privacy-policy"
            target="_blank"
            rel="noopener noreferrer">
           Unity Privacy Policy
+        </a>
+      </li>
+
+      <li>
+        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Unity Game Player and App User Privacy Policy
         </a>
       </li>
 
@@ -1102,578 +2446,1183 @@
           Unity Game Player and App User Privacy FAQ
         </a>
       </li>
+
+      <li>
+        <a href="https://www.facebook.com/privacy/policy/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Meta Privacy Policy
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.facebook.com/audiencenetwork/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Meta Audience Network
+        </a>
+      </li>
+
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </li>
+
     </ul>
 
+    <h3>3.8 Previous App Versions</h3>
+
     <p>
-      If additional advertising
-      networks are integrated or
-      processing practices change,
-      this policy will be reviewed
-      and updated accordingly.
+      Previously distributed App versions may have used
+      legacy advertising networks, including Unity Ads.
     </p>
+
+    <p>
+      If users continue using an earlier version,
+      the privacy policies and data processing practices
+      of advertising services included in that version
+      may apply.
+    </p>
+
+    <p>
+      If advertising network configurations or
+      data processing practices change, this policy
+      will be reviewed and updated as necessary.
+    </p>
+
+    <!-- 4. EXTERNAL LINKS -->
 
     <h2>4. Advertising and External Links</h2>
 
     <p>
-      Selecting advertisements
-      displayed within the App may
-      open external websites,
-      Google Play listings,
+      Selecting advertisements displayed within the App
+      may open external websites, Google Play listings,
       or other third-party services.
     </p>
 
     <p>
-      External services operate under
-      their own privacy policies
-      and terms of service.
+      External services operate under their own
+      privacy policies and terms of service.
     </p>
 
     <p>
-      The Developer does not directly
-      control the independent
-      privacy practices of third-party
-      advertisers or websites.
+      The Developer does not directly control all external
+      content or the independent privacy practices of
+      third-party advertisers or websites.
     </p>
 
     <p>
-      This does not exclude any
-      responsibility imposed on
-      the Developer by applicable law.
+      Users are encouraged to review the reliability
+      and applicable policies of external services
+      before submitting personal information,
+      making payments, or conducting transactions.
     </p>
+
+    <p>
+      This does not exclude any responsibility imposed
+      on the Developer by applicable law.
+    </p>
+
+    <!-- 5. WIDGET -->
 
     <h2>5. Home Screen Widget</h2>
 
     <p>
-      If users enable the Android
-      home screen widget,
+      If users enable the Android home screen widget,
       it may display:
     </p>
 
     <ul>
-      <li>Military discharge D-Day</li>
-      <li>Remaining service days</li>
-      <li>Estimated discharge date</li>
-      <li>Military service progress</li>
-      <li>Upcoming leave schedules</li>
+      <li>Military discharge D-Day.</li>
+      <li>Remaining service days.</li>
+      <li>Estimated discharge date.</li>
+      <li>Military service progress.</li>
+      <li>Upcoming leave schedules.</li>
     </ul>
 
     <p>
-      Information required for
-      the widget is processed
+      Information required for the widget is processed
       on the user's device.
     </p>
 
     <p>
-      The Developer does not transmit
-      or store enlistment dates,
-      discharge dates, or leave schedules
-      on a separate developer-operated server
-      for widget functionality.
+      The Developer does not transmit or store enlistment
+      dates, discharge dates, or leave schedules on a
+      separate developer-operated server for
+      widget functionality.
     </p>
+
+    <p>
+      Military service schedule information used by
+      the widget is not used for advertising targeting,
+      marketing, or user profiling.
+    </p>
+
+    <div class="notice">
+
+      <strong>Widget Information Visibility Notice</strong>
+
+      <p>
+        Information displayed on a home screen widget
+        may be visible to other people who have
+        access to the device.
+      </p>
+
+      <p>
+        Users concerned about the visibility of personal
+        military service schedules or leave information
+        may remove the widget or review their device's
+        screen lock and privacy settings.
+      </p>
+
+    </div>
+
+    <!-- 6. DATA SHARING -->
 
     <h2>6. Sharing of Information</h2>
 
+    <h3>6.1 Data Sharing and Sale by the Developer</h3>
+
     <p>
-      The Developer does not sell
-      or provide locally entered
-      enlistment dates, service types,
-      leave schedules, or related records
-      to third parties through a
-      developer-operated server.
+      The Developer does not sell locally entered
+      enlistment dates, military service types,
+      estimated discharge dates, leave schedules,
+      other local records, or age confirmation
+      information to third parties.
     </p>
 
     <p>
-      However, Unity LevelPlay,
-      Unity Ads, and related
-      advertising technology partners
+      Such local military service information is not
+      directly provided to advertising services
+      for advertising targeting.
+    </p>
+
+    <p>
+      Age signals received through the Google Play
+      Age Signals API and age-related status information
+      confirmed within the App are not transmitted
+      to the Developer's separate external server
+      or directly provided to advertising networks.
+    </p>
+
+    <h3>6.2 Third-Party Advertising Services</h3>
+
+    <p>
+      However, Unity LevelPlay, Meta Audience Network,
+      and related advertising technology partners
       may process or share:
     </p>
 
     <ul>
-      <li>Advertising and permitted device identifiers</li>
-      <li>IP addresses and device information</li>
-      <li>Advertisement impression and click information</li>
-      <li>Advertising performance and fraud-prevention data</li>
-      <li>Other technical information required for advertising</li>
+      <li>Advertising and permitted device identifiers.</li>
+      <li>IP addresses and device information.</li>
+      <li>Advertisement impression and click information.</li>
+      <li>Advertising performance and fraud-prevention data.</li>
+      <li>Other technical information required for advertising.</li>
     </ul>
 
     <p>
-      Such processing is subject
-      to applicable privacy policies
-      and legal requirements.
+      Such processing is subject to applicable privacy
+      policies and legal requirements.
+    </p>
+
+    <h3>6.3 Information Shared by Users</h3>
+
+    <p>
+      When users capture screenshots, copy information,
+      or intentionally share information with other
+      individuals or external services, that information
+      may be processed independently of the App's
+      local storage.
     </p>
 
     <p>
-      Information may also be processed
-      when necessary to comply with
-      valid legal obligations
-      or lawful requests.
+      Information shared with external services may
+      be subject to their respective privacy policies.
     </p>
+
+    <h3>6.4 International Data Processing</h3>
+
+    <p>
+      Global service providers, including Unity,
+      Meta, and Google, may process relevant information
+      outside the user's country of residence
+      in accordance with their privacy policies
+      and applicable laws.
+    </p>
+
+    <p>
+      Please refer to each provider's official privacy
+      policy for details regarding processing locations,
+      retention practices, and safeguards.
+    </p>
+
+    <h3>6.5 Legal Obligations</h3>
+
+    <p>
+      Information may also be processed to the extent
+      necessary to comply with valid legal obligations
+      or lawful requests under applicable laws.
+    </p>
+
+    <!-- 7. RETENTION -->
 
     <h2>7. Data Retention and Deletion</h2>
 
     <h3>7.1 Local App Data</h3>
 
     <p>
-      User-entered information and
-      App preferences are generally
-      stored locally on the device.
+      User-entered information and App preferences
+      are generally stored locally on the device.
     </p>
 
     <p>
-      Users may modify, delete,
-      or reset relevant information
-      through available App functions.
+      Such information may remain on the device for
+      as long as necessary to provide App functionality
+      or until deleted by the user or through
+      App uninstallation.
     </p>
 
     <p>
-      Clearing App storage through
-      Android settings or uninstalling
-      the App generally removes
+      Users may modify, delete, or reset relevant
+      information through available App functions.
+    </p>
+
+    <p>
+      Clearing App storage through Android settings
+      or uninstalling the App generally removes
       locally stored App data.
     </p>
 
     <p>
-      However, Android backup and
-      restoration functionality may
-      restore certain information.
+      However, Android backup and restoration functionality
+      may restore certain information.
     </p>
 
     <p>
-      The Developer does not maintain
-      a separate user account database
+      Information separately copied or shared with
+      external services may remain after the App
+      has been uninstalled.
+    </p>
+
+    <p>
+      The Developer does not maintain a separate user
+      account database or developer-operated server
       containing this locally stored data.
     </p>
 
-    <h3>7.2 Advertising Data</h3>
+    <h3>7.2 Advertising and Platform Service Data</h3>
 
     <p>
-      Information independently processed
-      by Unity and advertising partners
-      is subject to their respective
-      retention and deletion practices.
+      Information independently processed by third-party
+      providers, including Unity, Meta, and Google,
+      is subject to their respective privacy policies
+      and retention and deletion practices.
     </p>
 
     <p>
-      Users may review Unity's
-      official privacy resources
-      for information about applicable
-      access, deletion, and privacy requests.
+      Users may review the relevant providers'
+      official privacy resources for information
+      about applicable access, deletion, and
+      other privacy requests.
     </p>
+
+    <h3>7.3 Age-Related Information Retention</h3>
+
+    <p>
+      Age-related status information is processed locally
+      to the extent necessary for compliance with
+      applicable laws and the provision of
+      age-appropriate App experiences.
+    </p>
+
+    <p>
+      The App may maintain or store relevant status
+      information locally for as long as necessary
+      for age confirmation and user protection measures.
+    </p>
+
+    <p>
+      The Developer does not operate a separate external
+      server or user age database for storing age signals.
+    </p>
+
+    <h3>7.4 Privacy Policy Website</h3>
+
+    <p>
+      This Privacy Policy webpage may use browser
+      Local Storage to remember the user's
+      preferred display language.
+    </p>
+
+    <p>
+      This language preference is not used for
+      advertising targeting, user tracking,
+      or user profiling.
+    </p>
+
+    <p>
+      Users may remove the saved language preference
+      by clearing browser site data.
+    </p>
+
+    <p>
+      The website hosting provider may process IP
+      addresses and technical access information
+      for website delivery and security.
+    </p>
+
+    <!-- 8. USER RIGHTS -->
 
     <h2>8. User Privacy Rights and Choices</h2>
 
     <p>
-      Users may exercise privacy choices
-      through supported device settings
-      and advertising privacy controls.
+      Depending on applicable privacy laws,
+      users may have the following rights:
     </p>
 
     <ul>
+      <li>Access information about personal data processing.</li>
+      <li>Request correction or deletion of personal data.</li>
+      <li>Request restriction of or object to processing.</li>
+      <li>Withdraw consent where processing is based on consent.</li>
+      <li>Request data portability where applicable.</li>
+      <li>Submit complaints to relevant privacy authorities.</li>
+    </ul>
+
+    <h3>8.1 Available Privacy Options</h3>
+
+    <ul>
+
       <li>
-        Use Android privacy settings
-        to manage or delete the
-        Advertising ID where supported.
+        Use supported Android privacy settings
+        to manage or delete the Advertising ID.
       </li>
 
       <li>
-        Use privacy controls provided
-        by advertising services
+        Use privacy controls offered by Unity and Meta,
         where available.
       </li>
 
       <li>
-        Modify or delete locally
-        stored App records.
+        Modify or delete locally stored App records.
       </li>
 
       <li>
-        Clear application data
-        through Android settings.
+        Remove home screen widgets to limit
+        the visibility of schedule information.
       </li>
 
       <li>
-        Uninstall the App.
+        Clear application data through Android settings.
       </li>
 
       <li>
-        Contact the Developer
-        through the Google Play
+        Uninstall the App to remove local application data.
+      </li>
+
+      <li>
+        Clear browser site data to remove
+        the Privacy Policy display language preference.
+      </li>
+
+      <li>
+        Contact the Developer through the Google Play
         developer contact information.
       </li>
+
     </ul>
 
     <p>
-      Limiting personalized advertising
-      does not necessarily prevent
-      advertisements from appearing.
+      Limiting personalized advertising does not necessarily
+      prevent advertisements from appearing.
+      Non-personalized advertisements may still be displayed.
     </p>
 
     <p>
-      Non-personalized advertisements
-      may still be displayed.
+      Certain jurisdictions may require separate user
+      consent and privacy choice procedures for
+      advertising-related data processing.
     </p>
 
     <p>
-      Available privacy rights may
-      depend on applicable laws
+      Privacy requests concerning information independently
+      processed by Unity, Meta, Google, or other third-party
+      providers may be submitted through those providers'
+      official privacy procedures.
+    </p>
+
+    <p>
+      For information processed by the Developer,
+      users may exercise their rights or submit inquiries
+      using the contact information described in Section 15.
+    </p>
+
+    <p>
+      Available privacy rights may depend on applicable laws
       and geographical location.
     </p>
+
+    <!-- 9. SECURITY -->
 
     <h2>9. Data Security</h2>
 
     <p>
-      The App is designed to process
-      information within the scope
-      reasonably necessary to provide
-      its functions.
+      The App is designed to process information within
+      the scope reasonably necessary to provide
+      its functionality.
     </p>
 
     <p>
-      Important schedules and
-      preferences entered by users
-      are processed using local
-      device storage.
+      Important military service schedules and preferences
+      entered by users are processed using local device storage.
     </p>
 
     <p>
-      Information processed by
-      third-party advertising services
-      is subject to their respective
-      security practices.
+      The Developer seeks to maintain reasonable technical
+      and organizational safeguards to protect personal
+      information and support stable App operation.
     </p>
 
     <p>
-      No electronic storage,
-      internet transmission,
-      or security system can guarantee
-      absolute protection.
-    </p>
-
-    <h2>10. Children's Privacy</h2>
-
-    <p>
-      The App is a general-purpose
-      military service calculation
-      and schedule management utility.
+      Information processed by third-party advertising
+      services may be subject to their respective
+      security practices and technical safeguards.
     </p>
 
     <p>
-      It is not specifically designed
-      for children.
+      Communications with external services may use
+      secure communication methods provided by those
+      services and Android platform safeguards.
     </p>
 
     <p>
-      The Developer does not intentionally
-      provide functionality to collect
-      children's direct personal information.
+      No electronic storage, internet transmission,
+      or security system can guarantee absolute protection.
+    </p>
+
+    <h3>9.1 Protection of Military Service Information</h3>
+
+    <p>
+      The App is a general-purpose utility intended for
+      personal military service calculations
+      and schedule management.
     </p>
 
     <p>
-      Advertising-related data processing
-      may vary according to applicable
-      laws, user age, geographical region,
-      Google Play policies,
-      and Unity privacy requirements.
+      It is not designed as a secure information system
+      for storing or managing classified military
+      information, operational information,
+      restricted internal military records,
+      or other protected information.
     </p>
+
+    <p>
+      Users must comply with applicable laws and relevant
+      organizational security regulations and must not
+      enter unnecessary military information or personal
+      information about other individuals into the App.
+    </p>
+
+    <p>
+      Users should exercise care when managing personal
+      military service schedules and leave information
+      on shared or untrusted devices.
+    </p>
+
+    <!-- 10. AGE SIGNALS -->
+
+    <h2>10. Children's and Underage Users' Privacy</h2>
+
+    <p>
+      The App is a general-purpose military service
+      calculation and schedule management utility.
+      It is not specifically designed for children
+      as its primary audience.
+    </p>
+
+    <p>
+      The Developer does not intentionally provide
+      functionality to collect children's
+      direct personal information.
+    </p>
+
+    <p>
+      The App does not require children's names,
+      contact information, postal addresses,
+      or other directly identifying personal information
+      for its basic functionality.
+    </p>
+
+    <h3>10.1 Google Play Age Signals API</h3>
+
+    <p>
+      The App may use the Google Play Age Signals API
+      to support compliance with applicable laws
+      and the provision of age-appropriate App experiences.
+    </p>
+
+    <p>
+      Age ranges, age confirmation status, and related
+      information provided by Google Play are processed
+      locally to the extent necessary.
+    </p>
+
+    <p>
+      The availability and contents of age signals may
+      depend on the user's region, Google Play settings,
+      account status, and applicable laws.
+    </p>
+
+    <h3>10.2 Age Checks and User Protection</h3>
+
+    <p>
+      The App may restrict advertising functionality
+      based on age-related status to protect
+      underage users.
+    </p>
+
+    <p>
+      When a user is identified as underage, or when
+      age confirmation is required but cannot be completed,
+      the App is designed to restrict advertising SDK
+      initialization calls and advertising requests.
+    </p>
+
+    <p>
+      If age confirmation through Google Play is
+      unavailable, the App may ask users to confirm
+      whether they are adults, where permitted by
+      applicable laws and platform requirements.
+    </p>
+
+    <p>
+      Self-reported age confirmation is based on the
+      user's response and does not replace separate
+      age verification procedures required by applicable law.
+    </p>
+
+    <p>
+      Users who do not complete age confirmation or whose
+      advertising functionality is restricted may continue
+      using the App's basic features, including discharge
+      date calculations, service period calculations,
+      D-Day countdowns, leave management,
+      and home screen widgets.
+    </p>
+
+    <h3>
+      10.3 Purpose and Limitations of Age-Related Information Use
+    </h3>
+
+    <div class="highlight">
+
+      <strong>
+        Purpose Limitation of Age-Related Information
+      </strong>
+
+      <p>
+        The Developer processes age-related information
+        received through the Google Play Age Signals API
+        solely for compliance with applicable laws and
+        the provision of age-appropriate App experiences,
+        and does not use such information for any other purpose.
+      </p>
+
+      <p>
+        The App's age-related protective measures include
+        restrictions on advertising exposure for
+        underage users, as described in Section 10.2.
+      </p>
+
+    </div>
+
+    <p>
+      The Developer applies the following privacy
+      principles when processing age-related information:
+    </p>
+
+    <ul>
+
+      <li>
+        No direct collection of exact dates of birth,
+        government identification numbers, identity documents,
+        or photographs of identity documents.
+      </li>
+
+      <li>
+        No transmission of age signals to the
+        Developer's separate external server.
+      </li>
+
+      <li>
+        No separate user age database for
+        storing age signals.
+      </li>
+
+      <li>
+        No direct provision of age signals or age-related
+        status information to Meta Audience Network,
+        Unity LevelPlay, or other advertising networks.
+      </li>
+
+      <li>
+        No use of age signals for advertising targeting
+        or personalized advertisement selection.
+      </li>
+
+      <li>
+        No use of age signals for marketing,
+        user tracking, or user profiling.
+      </li>
+
+      <li>
+        No use of age signals to analyze advertising
+        revenue, click-through rates, or advertising
+        performance by age group.
+      </li>
+
+      <li>
+        No use of age signals for general service analytics
+        or commercial user statistics.
+      </li>
+
+      <li>
+        No use of age signals for advertising revenue
+        optimization or commercial user segmentation.
+      </li>
+
+      <li>
+        No sale of age signals or provision of such
+        signals as a separate commercial data product.
+      </li>
+
+      <li>
+        No combination of age signals with enlistment dates,
+        military service types, estimated discharge dates,
+        leave schedules, or other military service
+        records to create commercial user profiles.
+      </li>
+
+      <li>
+        No use of age signals to alter or manipulate
+        estimated discharge dates, service periods,
+        service progress, or leave schedule calculations.
+      </li>
+
+      <li>
+        Processing of age-related information is limited
+        to what is necessary for legal compliance
+        and user protection.
+      </li>
+
+    </ul>
+
+    <p>
+      The Developer may operate and improve age-related
+      safeguards in accordance with applicable laws
+      and Google Play requirements, including necessary
+      adjustments when such laws or policies change.
+    </p>
+
+    <h3>10.4 Parents and Legal Guardians</h3>
+
+    <p>
+      Parents or legal guardians who have concerns
+      regarding the processing of children's or
+      underage users' personal information may contact
+      the Developer using the contact information
+      provided on Google Play.
+    </p>
+
+    <p>
+      Where a relevant concern is identified,
+      the Developer will consider appropriate measures
+      in accordance with applicable laws and procedures.
+    </p>
+
+    <h3>10.5 Official Google Resources</h3>
+
+    <ul>
+
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </li>
+
+      <li>
+        <a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Play Age Signals API
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- 11. DISCLAIMER -->
 
     <h2>11. Disclaimer Regarding Calculations</h2>
 
     <p>
-      Estimated discharge dates,
-      remaining military service periods,
-      service progress, leave schedules,
-      and other calculations are provided
-      for informational and convenience
-      purposes only.
+      Estimated discharge dates, remaining military
+      service periods, service progress, leave schedules,
+      and other calculations are provided for
+      informational and convenience purposes only.
     </p>
 
     <p>
-      Results are based on information
-      entered by the user and
-      calculation rules configured
+      Results are based on information entered by
+      the user and calculation rules configured
       within the App.
     </p>
 
     <p>
-      Actual service periods and
-      discharge dates may vary
-      according to individual circumstances,
-      military service types,
-      administrative decisions,
-      regulations, laws,
-      or policy changes.
+      Actual service periods and discharge dates may vary
+      according to individual circumstances, military
+      service types, administrative decisions,
+      regulations, laws, or policy changes.
+    </p>
+
+    <p>
+      Service progress, leave schedules, and estimated
+      discharge dates provided by the App do not
+      constitute official military service records
+      or administrative decisions issued by
+      government or military authorities.
     </p>
 
     <div class="highlight">
+
       <strong>Important Notice</strong>
+
       <p>
-        Always verify important information
-        concerning military enlistment,
-        service periods, discharge dates,
-        leave schedules, and related obligations
-        through the latest official information
-        provided by the Government of
-        the Republic of Korea and
-        relevant competent authorities.
+        Always verify important information concerning
+        military enlistment, service periods,
+        discharge dates, leave schedules, and related
+        obligations through the latest official information
+        provided by the Government of the Republic of Korea
+        and relevant competent authorities.
       </p>
+
+      <p>
+        If calculated results differ from official
+        information, users should refer to the
+        official guidance and administrative decisions
+        of the relevant authorities.
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://www.mnd.go.kr/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Ministry of National Defense
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.mma.go.kr/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Military Manpower Administration
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.law.go.kr/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Korean Law Information Center
+          </a>
+        </li>
+
+      </ul>
+
     </div>
 
     <p>
-      The Developer seeks to maintain
-      accurate and current calculations
-      but cannot guarantee the complete
-      accuracy, timeliness, or reliability
+      The Developer seeks to maintain accurate and
+      current calculations but cannot guarantee
+      the complete accuracy, timeliness, or reliability
       of all calculated results.
     </p>
 
     <p>
-      To the extent permitted by
-      applicable law, the Developer
-      limits liability for losses arising
-      from calculation errors,
-      information changes,
-      or service interruptions.
+      The App does not provide official administrative
+      services for approving, modifying, or confirming
+      enlistment dates, discharge dates, or leave schedules.
     </p>
 
     <p>
-      Nothing in this section excludes
-      liability that cannot lawfully
-      be excluded or limited.
+      Users should verify actual military service
+      information and official guidance before relying
+      on App calculations for important schedules.
     </p>
+
+    <p>
+      Responsibility for incorrect user input,
+      calculation errors, policy changes,
+      or service interruptions is determined
+      by applicable laws.
+    </p>
+
+    <p>
+      To the extent permitted by applicable law,
+      the Developer's liability may be limited.
+    </p>
+
+    <p>
+      Nothing in this section excludes or limits liability
+      that cannot lawfully be excluded or limited.
+    </p>
+
+    <!-- 12. GOVERNMENT RELATIONSHIP -->
 
     <h2>12. Relationship with Government Authorities</h2>
 
     <p>
-      The App is an independently
-      developed utility provided
-      by JCraft Studio.
+      The App is an independently developed utility
+      provided by JCraft Studio.
     </p>
 
     <p>
-      It is not officially affiliated
-      with, endorsed by, sponsored by,
-      approved by, or operated by
-      the Government of the Republic
-      of Korea, the Ministry of
-      National Defense, the Military
-      Manpower Administration,
-      the Republic of Korea Army,
-      Navy, Air Force, Marine Corps,
-      or any other public authority.
+      It is not officially affiliated with, endorsed by,
+      sponsored by, approved by, or operated by
+      the Government of the Republic of Korea,
+      the Ministry of National Defense,
+      the Military Manpower Administration,
+      the Republic of Korea Army, Navy, Air Force,
+      Marine Corps, or any other public authority.
     </p>
 
     <p>
-      References to government agencies,
-      military organizations,
-      and service categories are used
-      only to describe the App's
-      functionality and scope.
+      References to government agencies, military
+      organizations, and service categories are used
+      only to describe the App's functionality and scope.
     </p>
 
     <p>
-      Such references do not imply
-      official approval or sponsorship.
+      Such references do not imply official approval
+      or sponsorship.
     </p>
+
+    <p>
+      The App does not perform official administrative
+      duties on behalf of any government
+      or military authority.
+    </p>
+
+    <p>
+      Calculated results and information displayed
+      by the App do not replace official military
+      service certificates, discharge certificates,
+      leave authorizations, or other government-issued
+      documents.
+    </p>
+
+    <!-- 13. INTELLECTUAL PROPERTY -->
 
     <h2>13. Intellectual Property</h2>
 
     <p>
-      Original program code,
-      interface elements, text,
-      graphics, and other materials
-      created by the Developer
-      may be protected under applicable
-      intellectual property laws.
+      Original program code, interface elements,
+      text, graphics, and other materials created
+      by the Developer may be protected under
+      applicable intellectual property laws.
     </p>
 
     <p>
-      Google Play, Unity,
-      Unity LevelPlay, Unity Ads,
-      and other third-party names,
-      trademarks, services,
-      and content remain the property
-      of their respective owners.
+      The Developer does not claim separate ownership
+      of personal military service schedules
+      or other information entered by users.
     </p>
 
     <p>
-      References to third-party names
-      are made for identification
-      or descriptive purposes only
-      and do not imply affiliation,
-      approval, or sponsorship
-      unless expressly stated.
+      Google Play, Google Play Age Signals,
+      Unity, Unity LevelPlay, Unity Ads,
+      Meta, Meta Audience Network, and other
+      third-party names, trademarks, services,
+      and content remain the property of
+      their respective owners.
     </p>
+
+    <p>
+      References to third-party names are made for
+      identification or descriptive purposes only
+      and do not imply affiliation, approval,
+      or sponsorship unless expressly stated.
+    </p>
+
+    <p>
+      Users must use the App in accordance with
+      applicable laws and the intellectual property
+      rights of third parties.
+    </p>
+
+    <!-- 14. POLICY CHANGES -->
 
     <h2>14. Changes to This Privacy Policy</h2>
 
     <p>
-      This Privacy Policy may be updated
-      when App functionality,
-      advertising SDKs,
-      information processing practices,
-      applicable laws,
-      or Google Play policies change.
+      This Privacy Policy may be updated when
+      App functionality, advertising SDKs,
+      age-related safeguards, information processing
+      practices, applicable laws, or Google Play
+      policies change.
     </p>
 
     <p>
-      Changes will be published
-      on this page with an
-      updated effective date.
+      Changes will be published on this page
+      with an updated revision date.
     </p>
 
     <p>
       Where required by applicable law,
-      material changes may involve
-      additional notice or consent.
+      material changes may involve additional
+      notice or consent procedures.
     </p>
 
     <p>
-      <strong>Last updated:</strong>
+      This revision reflects the Unity LevelPlay
+      and Meta Audience Network advertising configuration,
+      the Google Play Age Signals API,
+      limitations on the use of age-related information,
+      and additional user protection disclosures.
+    </p>
+
+    <p>
+      <strong>Original Effective Date:</strong>
       November 4, 2026
     </p>
+
+    <p>
+      <strong>Last Updated:</strong>
+      November 30, 2026
+    </p>
+
+    <!-- 15. CONTACT -->
 
     <h2>15. Developer Information and Contact</h2>
 
     <div class="notice">
+
       <p>
         <strong>Developer:</strong>
         JCraft Studio
       </p>
 
       <p>
-        For current developer information
-        and contact details,
-        please refer to the
-        Korean Military Discharge Calculator
-        listing on Google Play.
+        For current developer information,
+        email address, and contact details,
+        please refer to the Korean Military
+        Discharge Calculator listing on Google Play.
       </p>
 
       <p>
-        Privacy inquiries,
-        data deletion requests,
-        and questions regarding
-        this Privacy Policy may be
-        submitted through the developer
-        contact information displayed
-        on the Google Play listing.
+        Privacy inquiries, data deletion requests,
+        privacy rights requests, age-related safeguards,
+        and questions regarding this Privacy Policy
+        may be submitted through the developer contact
+        information displayed on the Google Play listing.
       </p>
 
       <p>
-        For questions regarding
-        advertising-related information,
-        please also refer to Unity's
-        official privacy resources.
+        For information independently processed by
+        Unity, Meta, or Google, users may consult
+        the privacy procedures described in the
+        relevant provider's official privacy resources.
       </p>
+
     </div>
 
-  </section>
+  </main>
+
+  <!-- FOOTER -->
 
   <footer class="footer">
+
     <p>
-      © 2026 JCraft Studio. All rights reserved.
+      <strong>JCraft Studio</strong>
     </p>
+
     <p>
       전역계산기 · Korean Military Discharge Calculator
     </p>
+
+    <p>
+      Last Updated / 최종 수정일: 2026-11-30
+    </p>
+
+    <p>
+      &copy; 2026 JCraft Studio. All rights reserved.
+    </p>
+
   </footer>
 
 </div>
 </div>
 
+<!-- LANGUAGE SWITCHING -->
+
 <script>
-  function setLanguage(language) {
-    const selected = language === 'en' ? 'en' : 'ko';
+  (function () {
+    "use strict";
+
+    const STORAGE_KEY = "privacy-language";
 
     const koreanSection =
-      document.getElementById('ko');
+      document.getElementById("ko");
 
     const englishSection =
-      document.getElementById('en');
+      document.getElementById("en");
 
     const koreanButton =
-      document.getElementById('btn-ko');
+      document.getElementById("btn-ko");
 
     const englishButton =
-      document.getElementById('btn-en');
+      document.getElementById("btn-en");
 
-    koreanSection.classList.toggle(
-      'active',
-      selected === 'ko'
-    );
+    const pageHeading =
+      document.getElementById("pageHeading");
 
-    englishSection.classList.toggle(
-      'active',
-      selected === 'en'
-    );
+    function setLanguage(language, savePreference) {
 
-    koreanButton.classList.toggle(
-      'active',
-      selected === 'ko'
-    );
+      const selected =
+        language === "en" ? "en" : "ko";
 
-    englishButton.classList.toggle(
-      'active',
-      selected === 'en'
-    );
+      const isKorean =
+        selected === "ko";
 
-    koreanButton.setAttribute(
-      'aria-pressed',
-      String(selected === 'ko')
-    );
-
-    englishButton.setAttribute(
-      'aria-pressed',
-      String(selected === 'en')
-    );
-
-    document.documentElement.lang = selected;
-
-    document.title = selected === 'ko'
-      ? '개인정보처리방침 | 전역계산기'
-      : 'Privacy Policy | Korean Military Discharge Calculator';
-
-    try {
-      localStorage.setItem(
-        'privacy-language',
-        selected
+      koreanSection.classList.toggle(
+        "active",
+        isKorean
       );
-    } catch (error) {
-      // Language switching still works
-      // if local storage is unavailable.
-    }
-  }
 
-  document.addEventListener(
-    'DOMContentLoaded',
-    function() {
-      let savedLanguage = null;
+      englishSection.classList.toggle(
+        "active",
+        !isKorean
+      );
 
-      try {
-        savedLanguage =
-          localStorage.getItem('privacy-language');
-      } catch (error) {
-        savedLanguage = null;
+      koreanSection.setAttribute(
+        "aria-hidden",
+        String(!isKorean)
+      );
+
+      englishSection.setAttribute(
+        "aria-hidden",
+        String(isKorean)
+      );
+
+      koreanButton.classList.toggle(
+        "active",
+        isKorean
+      );
+
+      englishButton.classList.toggle(
+        "active",
+        !isKorean
+      );
+
+      koreanButton.setAttribute(
+        "aria-pressed",
+        String(isKorean)
+      );
+
+      englishButton.setAttribute(
+        "aria-pressed",
+        String(!isKorean)
+      );
+
+      document.documentElement.lang =
+        selected;
+
+      pageHeading.textContent =
+        isKorean
+          ? "개인정보처리방침"
+          : "Privacy Policy";
+
+      document.title =
+        isKorean
+          ? "개인정보처리방침 | 전역계산기"
+          : "Privacy Policy | Korean Military Discharge Calculator";
+
+      if (savePreference) {
+
+        try {
+
+          localStorage.setItem(
+            STORAGE_KEY,
+            selected
+          );
+
+        } catch (error) {
+
+          // Language switching remains available
+          // if local storage is unavailable.
+
+        }
+
       }
 
-      if (
-        savedLanguage === 'ko' ||
-        savedLanguage === 'en'
-      ) {
-        setLanguage(savedLanguage);
-        return;
+    }
+
+    function getInitialLanguage() {
+
+      try {
+
+        const savedLanguage =
+          localStorage.getItem(STORAGE_KEY);
+
+        if (
+          savedLanguage === "ko" ||
+          savedLanguage === "en"
+        ) {
+          return savedLanguage;
+        }
+
+      } catch (error) {
+
+        // Fall back to the browser language.
+
       }
 
       const browserLanguage =
-        (navigator.language || 'en').toLowerCase();
+        (navigator.language || "en").toLowerCase();
 
-      setLanguage(
-        browserLanguage.startsWith('ko')
-          ? 'ko'
-          : 'en'
-      );
+      return browserLanguage.startsWith("ko")
+        ? "ko"
+        : "en";
+
     }
-  );
+
+    koreanButton.addEventListener(
+      "click",
+      function () {
+        setLanguage("ko", true);
+      }
+    );
+
+    englishButton.addEventListener(
+      "click",
+      function () {
+        setLanguage("en", true);
+      }
+    );
+
+    setLanguage(
+      getInitialLanguage(),
+      false
+    );
+
+  })();
 </script>
 
 </body>
