@@ -7,6 +7,7 @@
   <meta name="robots" content="index, follow">
   <meta name="description"
         content="Morse Code Translator 개인정보처리방침 및 Privacy Policy">
+
   <title>Morse Code Translator - 개인정보처리방침 | Privacy Policy</title>
 
   <style>
@@ -43,19 +44,29 @@
       }
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       margin: 0;
       background: var(--background);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont,
-        "Segoe UI", "Noto Sans KR",
-        "Apple SD Gothic Neo", Arial, sans-serif;
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        "Noto Sans KR",
+        "Apple SD Gothic Neo",
+        Arial,
+        sans-serif;
       line-height: 1.75;
       word-break: keep-all;
+      overflow-wrap: break-word;
     }
 
     a {
@@ -64,7 +75,15 @@
       overflow-wrap: anywhere;
     }
 
-    button { font: inherit; }
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 4px;
+    }
+
+    button {
+      font: inherit;
+    }
 
     .page {
       width: min(calc(100% - 32px), var(--max-width));
@@ -160,7 +179,12 @@
       margin-bottom: 5px;
     }
 
-    .toc, .section {
+    .notice p:last-child {
+      margin-bottom: 0;
+    }
+
+    .toc,
+    .section {
       margin-top: 18px;
       padding: 22px;
       border: 1px solid var(--border);
@@ -169,7 +193,12 @@
       box-shadow: var(--shadow);
     }
 
-    .toc h2, .section h2 {
+    .section {
+      scroll-margin-top: 20px;
+    }
+
+    .toc h2,
+    .section h2 {
       margin: 0 0 12px;
       font-size: 1.25rem;
       line-height: 1.4;
@@ -180,14 +209,18 @@
       font-size: 1.05rem;
     }
 
-    .section p { margin: 8px 0; }
+    .section p {
+      margin: 8px 0;
+    }
 
     .section ul {
       margin: 10px 0;
       padding-left: 22px;
     }
 
-    .section li + li { margin-top: 7px; }
+    .section li + li {
+      margin-top: 7px;
+    }
 
     .toc ol {
       margin: 0;
@@ -201,14 +234,21 @@
       break-inside: avoid;
     }
 
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 14px;
+    }
+
     .data-table {
       width: 100%;
-      margin-top: 14px;
+      min-width: 450px;
       border-collapse: collapse;
       font-size: .95rem;
     }
 
-    .data-table th, .data-table td {
+    .data-table th,
+    .data-table td {
       padding: 12px;
       border: 1px solid var(--border);
       text-align: left;
@@ -227,6 +267,10 @@
       font-size: .9rem;
     }
 
+    .footer p {
+      margin: 5px 0;
+    }
+
     .language-panel[hidden] {
       display: none !important;
     }
@@ -242,291 +286,534 @@
         width: calc(100% - 20px);
         padding-top: 10px;
       }
-      .header { padding: 20px; }
-      .header-top { flex-direction: column; }
-      .language-switcher { width: 100%; }
-      .language-button { flex: 1; }
-      .toc ol { columns: 1; }
-      .section { padding: 18px; }
-      .data-table {
-        display: block;
-        overflow-x: auto;
+
+      .header {
+        padding: 20px;
+      }
+
+      .header-top {
+        flex-direction: column;
+      }
+
+      .language-switcher {
+        width: 100%;
+      }
+
+      .language-button {
+        flex: 1;
+      }
+
+      .toc ol {
+        columns: 1;
+      }
+
+      .section {
+        padding: 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
       }
     }
 
     @media print {
-      .language-switcher, .back-to-top {
+      :root {
+        color-scheme: light;
+        --background: #ffffff;
+        --surface: #ffffff;
+        --surface-soft: #f3f3f3;
+        --text: #000000;
+        --muted: #444444;
+        --primary: #222222;
+        --border: #cccccc;
+        --notice: #ffffff;
+        --notice-border: #cccccc;
+      }
+
+      .language-switcher,
+      .back-to-top {
         display: none;
       }
+
       body {
         background: #ffffff;
         color: #000000;
       }
-      .header, .toc, .section {
+
+      .header,
+      .toc,
+      .section {
         box-shadow: none;
       }
     }
   </style>
+
+  <noscript>
+    <style>
+      .language-panel[hidden] {
+        display: block !important;
+      }
+
+      .language-switcher {
+        display: none;
+      }
+    </style>
+  </noscript>
 </head>
 
 <body>
+
 <main id="top" class="page">
 
+  <!-- HEADER -->
+
   <header class="header">
+
     <div class="header-top">
+
       <div>
+
         <span class="app-label">
           Morse Code Translator
         </span>
 
-        <div class="language-panel" data-language="ko">
+        <div class="language-panel"
+             data-language="ko"
+             lang="ko">
+
           <h1>개인정보처리방침</h1>
+
           <p class="subtitle">
             Morse Code Translator의 개인정보 및
             기기 데이터 처리 방침입니다.
           </p>
+
         </div>
 
         <div class="language-panel"
-             data-language="en" hidden>
+             data-language="en"
+             lang="en"
+             hidden>
+
           <h1>Privacy Policy</h1>
+
           <p class="subtitle">
             This policy explains how Morse Code Translator
             handles user and device data.
           </p>
+
         </div>
+
       </div>
 
       <div class="language-switcher"
            role="group"
            aria-label="Language selector">
+
         <button id="ko-button"
                 class="language-button"
                 type="button"
                 data-set-language="ko"
-                aria-pressed="true">
+                aria-pressed="true"
+                aria-controls="ko-policy">
           한국어
         </button>
+
         <button id="en-button"
                 class="language-button"
                 type="button"
                 data-set-language="en"
-                aria-pressed="false">
+                aria-pressed="false"
+                aria-controls="en-policy">
           English
         </button>
+
       </div>
+
     </div>
 
     <div class="meta">
+
       <span>
-        <strong class="language-panel"
-                data-language="ko">시행일:</strong>
-        <strong class="language-panel"
-                data-language="en" hidden>
-          Effective date:
-        </strong>
-        2026-11-04
-      </span>
-      <span>
-        <strong class="language-panel"
-                data-language="ko">대상 앱:</strong>
-        <strong class="language-panel"
-                data-language="en" hidden>
-          Application:
-        </strong>
+        <strong>App / 앱:</strong>
         Morse Code Translator
       </span>
-      <span>JCraft Studio</span>
+
+      <span>
+        <strong>Developer / 개발자:</strong>
+        JCraft Studio
+      </span>
+
+      <span>
+        <strong>최초 시행일 / Original Effective Date:</strong>
+        2026-11-04
+      </span>
+
+      <span>
+        <strong>최종 수정일 / Last Updated:</strong>
+        2026-11-30
+      </span>
+
     </div>
+
   </header>
 
   <!-- ========================================= -->
   <!-- KOREAN PRIVACY POLICY                     -->
   <!-- ========================================= -->
 
-  <article class="language-panel" data-language="ko">
+  <article id="ko-policy"
+           class="language-panel"
+           data-language="ko"
+           lang="ko">
 
     <div class="notice">
-      <strong>중요 안내</strong>
-      본 방침은 Morse Code Translator의 기능과
-      Unity LevelPlay 및 Unity Ads 광고 구성을
-      기준으로 작성되었습니다.
-      향후 SDK, 서버 기능 또는 데이터 처리 방식이
-      변경되는 경우 본 방침과 Google Play 데이터
-      보안 공개 내용을 실제 구성에 맞게 갱신합니다.
+
+      <strong>중요 개인정보 보호 안내</strong>
+
+      <p>
+        본 방침은 Morse Code Translator의 기능과
+        Unity LevelPlay 및 Meta Audience Network
+        광고 구성을 기준으로 작성되었습니다.
+      </p>
+
+      <p>
+        이용자가 입력한 텍스트, 모스부호,
+        변환 기록 및 JSON 백업 데이터는
+        기본적으로 이용자의 기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        광고 서비스는 이러한 변환 내용과 별도로
+        광고 제공에 필요한 일부 기기 및
+        광고 관련 기술 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        본 앱은 관련 법령 준수 및 연령에 적합한
+        앱 이용 환경 제공을 위해
+        Google Play Age Signals API를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        향후 SDK, 서버 기능 또는 데이터 처리 방식이
+        변경되는 경우 본 방침과 Google Play
+        데이터 보안 공개 내용을 실제 구성에 맞게
+        갱신합니다.
+      </p>
+
     </div>
 
     <nav class="toc" aria-label="목차">
+
       <h2>목차</h2>
+
       <ol>
         <li><a href="#ko-1">총칙</a></li>
         <li><a href="#ko-2">앱이 직접 처리하는 정보</a></li>
         <li><a href="#ko-3">광고 서비스가 처리하는 정보</a></li>
         <li><a href="#ko-4">권한 및 기기 기능</a></li>
-        <li><a href="#ko-5">이용 목적</a></li>
+        <li><a href="#ko-5">정보 이용 목적</a></li>
         <li><a href="#ko-6">제3자 제공 및 처리</a></li>
         <li><a href="#ko-7">보관 및 삭제</a></li>
         <li><a href="#ko-8">보안</a></li>
-        <li><a href="#ko-9">아동의 개인정보</a></li>
+        <li><a href="#ko-9">아동 및 미성년자 개인정보 보호</a></li>
         <li><a href="#ko-10">국제적 데이터 처리</a></li>
-        <li><a href="#ko-11">이용자의 선택권</a></li>
+        <li><a href="#ko-11">이용자의 선택권 및 권리</a></li>
         <li><a href="#ko-12">외부 링크 및 제3자 서비스</a></li>
-        <li><a href="#ko-13">책임 제한</a></li>
+        <li><a href="#ko-13">책임 제한 및 안전 안내</a></li>
         <li><a href="#ko-14">지식재산권</a></li>
-        <li><a href="#ko-15">방침 변경</a></li>
-        <li><a href="#ko-16">개발자 및 문의</a></li>
+        <li><a href="#ko-15">개인정보처리방침 변경</a></li>
+        <li><a href="#ko-16">개발자 정보 및 문의</a></li>
       </ol>
+
     </nav>
 
+    <!-- 1. OVERVIEW -->
+
     <section id="ko-1" class="section">
+
       <h2>1. 총칙</h2>
+
       <p>
         본 개인정보처리방침은 JCraft Studio가 제공하는
         <strong>Morse Code Translator</strong>
-        (이하 "앱")의 정보 및 기기 데이터 처리 방식을
-        설명합니다.
+        (이하 "앱")의 개인정보 및 기기 데이터
+        처리 방식을 설명합니다.
       </p>
+
       <p>
         앱은 영문 텍스트와 국제 모스부호의 변환,
         모스부호 도감, 소리·진동·플래시 신호 재생,
         변환 기록, 설정 저장 및 JSON 백업·복원
         기능을 제공합니다.
       </p>
+
       <p>
         앱은 회원가입 또는 자체 사용자 계정을
         제공하지 않으며, 개발자가 운영하는 별도 서버에
         변환 내용이나 기록을 업로드하도록
         설계되지 않았습니다.
       </p>
+
+      <p>
+        본 방침은 앱의 로컬 데이터 처리,
+        기기 권한, 제3자 광고 서비스,
+        연령 관련 정보의 처리 목적 및 제한,
+        이용자의 개인정보 보호 권리를 안내합니다.
+      </p>
+
     </section>
 
+    <!-- 2. INFORMATION -->
+
     <section id="ko-2" class="section">
+
       <h2>2. 앱이 직접 처리하는 정보</h2>
 
       <h3>2.1 입력 텍스트 및 모스부호</h3>
+
       <p>
         변환을 위해 입력한 텍스트와 모스부호는
         이용자의 기기 내에서 처리됩니다.
+      </p>
+
+      <p>
         앱은 해당 내용을 개발자 운영 서버로
         직접 전송하지 않습니다.
       </p>
 
-      <h3>2.2 변환 기록 및 설정</h3>
       <p>
-        다음 정보는 기능 제공을 위해 기기 내부
-        저장공간에 저장될 수 있습니다.
+        개발자는 이용자가 입력한 텍스트,
+        모스부호, 변환 결과 및 변환 기록을
+        광고 타기팅, 마케팅, 사용자 추적,
+        사용자 프로파일링 또는 광고 수익 최적화를
+        위한 데이터로 사용하지 않습니다.
       </p>
+
+      <h3>2.2 변환 기록 및 설정</h3>
+
+      <p>
+        다음 정보는 앱 기능 제공 및 이용자 편의를 위해
+        기기 내부 저장공간에 저장될 수 있습니다.
+      </p>
+
       <ul>
         <li>선택한 화면 언어</li>
         <li>라이트 모드 또는 다크 모드 설정</li>
         <li>소리, 진동 및 플래시 사용 설정</li>
         <li>신호 재생 속도</li>
         <li>최근 변환 기록</li>
+        <li>텍스트 및 모스부호 변환 결과</li>
         <li>광고 표시 주기 계산을 위한 변환 횟수</li>
+        <li>광고 표시 제한 관련 로컬 상태값</li>
         <li>기타 앱 기능에 필요한 로컬 설정값</li>
       </ul>
 
-      <h3>2.3 JSON 백업 파일</h3>
+      <p>
+        이러한 정보는 앱 기능 및 사용자 설정을
+        유지하기 위한 목적으로 처리됩니다.
+      </p>
+
+      <h3>2.3 JSON 백업 및 복원</h3>
+
       <p>
         이용자가 백업 기능을 실행하면 기록과
         설정이 포함된 JSON 파일이 생성되어
         이용자가 선택한 저장 위치 또는
         공유 대상으로 전달될 수 있습니다.
       </p>
+
       <p>
         앱은 이용자가 직접 내보내기를 실행하지
         않는 한 백업 파일을 생성하지 않습니다.
       </p>
+
+      <p>
+        복원 기능을 이용하는 경우 이용자가 선택한
+        JSON 파일을 읽고 앱에서 지원하는 기록 및
+        설정 정보를 기기 내부에 복원할 수 있습니다.
+      </p>
+
       <p>
         내보낸 파일을 클라우드 저장소,
         메신저 또는 제3자 앱에 공유한 이후의
         데이터 처리는 해당 서비스 또는
         수신자의 개인정보처리방침에 따릅니다.
       </p>
+
+      <p>
+        JSON 백업 파일에는 이용자의 입력 내용과
+        변환 기록이 포함될 수 있으므로
+        이용자는 파일 저장 위치 및 접근 권한을
+        적절하게 관리해야 합니다.
+      </p>
+
+      <h3>2.4 개발자가 직접 요구하지 않는 정보</h3>
+
+      <p>
+        개발자는 앱의 기본 기능 제공을 위해
+        다음 정보를 필수적으로 요구하지 않습니다.
+      </p>
+
+      <ul>
+        <li>이용자의 실제 이름</li>
+        <li>전화번호 및 이메일 주소</li>
+        <li>주소 및 주민등록번호</li>
+        <li>정확한 생년월일</li>
+        <li>신분증 및 신분증 사진</li>
+        <li>사용자 계정 비밀번호</li>
+        <li>결제정보 및 금융정보</li>
+      </ul>
+
+      <p>
+        이용자는 텍스트 변환 기능에 불필요한
+        개인정보, 비밀번호, 인증정보 또는
+        민감한 기밀정보를 입력하지 않는 것이 좋습니다.
+      </p>
+
+      <h3>2.5 연령 관련 정보</h3>
+
+      <p>
+        본 앱은 관련 법령 준수 및 연령에 적합한
+        앱 이용 환경 제공을 위해 Google Play
+        Age Signals API에서 제공하는 연령대,
+        연령 확인 상태 및 관련 상태 정보를
+        필요한 범위에서 처리할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통해 연령 관련 정보를
+        확인할 수 없는 경우, 관련 법령 및 플랫폼
+        요구사항이 허용하는 범위에서 이용자에게
+        성인 여부를 직접 확인하도록 요청할 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 이러한 확인을 위해 정확한 생년월일,
+        주민등록번호, 신분증 또는 신분증 사진을
+        직접 요구하지 않습니다.
+      </p>
+
+      <p>
+        연령 관련 정보의 처리 목적 및 사용 제한에
+        대한 자세한 내용은 본 개인정보처리방침
+        제9조를 참고하시기 바랍니다.
+      </p>
+
     </section>
 
+    <!-- 3. ADVERTISING -->
+
     <section id="ko-3" class="section">
+
       <h2>3. 광고 서비스가 처리할 수 있는 정보</h2>
 
       <p>
-        본 앱은 광고 미디에이션을 위해
-        <strong>Unity LevelPlay</strong>를 사용하고,
-        광고 제공을 위해
-        <strong>Unity Ads</strong>를 사용합니다.
+        본 앱의 개선된 광고 구성은
+        <strong>Unity LevelPlay</strong>를
+        광고 미디에이션 플랫폼으로 사용하고,
+        <strong>Meta Audience Network</strong>를
+        광고 제공 네트워크로 사용하는 방식입니다.
       </p>
+
       <p>
         Unity LevelPlay는 광고 요청과 광고
         네트워크 연결을 관리하며,
-        Unity Ads는 앱 내 광고를 제공합니다.
-      </p>
-      <p>
-        광고 SDK 및 관련 서비스는 광고 제공,
-        성과 측정, 보안, 오류 진단 및
-        부정행위 방지를 위해 다음 정보를
-        처리할 수 있습니다.
+        Meta Audience Network는 앱 내 광고를 제공합니다.
       </p>
 
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>정보 유형</th>
-            <th>예시</th>
-            <th>주요 목적</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>기기 및 광고 식별자</td>
-            <td>
-              Android 광고 ID 및
-              허용된 기타 기기 식별자
-            </td>
-            <td>
-              광고 제공, 측정, 보안,
-              부정행위 방지
-            </td>
-          </tr>
-          <tr>
-            <td>네트워크 정보</td>
-            <td>
-              IP 주소 및 IP 기반
-              대략적 위치
-            </td>
-            <td>
-              광고 제공, 지역 판단, 보안
-            </td>
-          </tr>
-          <tr>
-            <td>기기 및 앱 정보</td>
-            <td>
-              기기 모델, 운영체제,
-              앱 식별 정보
-            </td>
-            <td>
-              광고 호환성, 서비스 운영
-            </td>
-          </tr>
-          <tr>
-            <td>광고 상호작용</td>
-            <td>
-              광고 노출, 클릭,
-              광고 관련 이벤트
-            </td>
-            <td>
-              광고 성과 측정 및 분석
-            </td>
-          </tr>
-          <tr>
-            <td>진단 정보</td>
-            <td>
-              충돌, 성능 및 SDK 진단 정보
-            </td>
-            <td>
-              안정성, 보안 및 오류 대응
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <p>
+        광고 SDK 및 관련 서비스는 광고 제공,
+        광고 성과 측정, 광고 개인화,
+        보안, 오류 진단 및 부정행위 방지 등을 위해
+        다음 정보를 처리할 수 있습니다.
+      </p>
+
+      <div class="table-wrap">
+
+        <table class="data-table">
+
+          <thead>
+            <tr>
+              <th scope="col">정보 유형</th>
+              <th scope="col">처리될 수 있는 정보</th>
+              <th scope="col">주요 목적</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>기기 및 광고 식별자</td>
+              <td>
+                Android 광고 ID 및 기타 허용된 식별자
+              </td>
+              <td>
+                광고 제공, 측정, 보안 및 부정행위 방지
+              </td>
+            </tr>
+
+            <tr>
+              <td>네트워크 정보</td>
+              <td>
+                IP 주소 및 IP 기반 대략적인 위치
+              </td>
+              <td>
+                광고 제공, 지역 판단 및 보안
+              </td>
+            </tr>
+
+            <tr>
+              <td>기기 및 앱 정보</td>
+              <td>
+                기기 모델, 제조사, 운영체제,
+                앱 식별 정보 및 버전
+              </td>
+              <td>
+                광고 호환성 및 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>광고 상호작용</td>
+              <td>
+                광고 요청, 노출, 클릭 및 관련 이벤트
+              </td>
+              <td>
+                광고 성과 측정 및 분석
+              </td>
+            </tr>
+
+            <tr>
+              <td>진단 정보</td>
+              <td>
+                충돌, 성능, 오류 및 SDK 진단 정보
+              </td>
+              <td>
+                안정성, 보안 및 오류 대응
+              </td>
+            </tr>
+
+            <tr>
+              <td>보안 관련 정보</td>
+              <td>
+                비정상 광고 활동 및 부정행위 방지를
+                위한 기술적 정보
+              </td>
+              <td>
+                서비스 보안 및 부정행위 방지
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
 
       <p>
         실제 처리되는 정보의 종류와 범위는
@@ -535,34 +822,219 @@
         관련 법령에 따라 달라질 수 있습니다.
       </p>
 
+      <p>
+        이러한 광고 관련 정보는 이용자가 입력한
+        텍스트, 모스부호, 변환 기록 및
+        JSON 백업 데이터와 구분됩니다.
+      </p>
+
       <h3>3.1 Unity LevelPlay</h3>
+
       <p>
         Unity LevelPlay는 광고 요청,
-        미디에이션, 광고 성과 보고 및
-        광고 수익화 관리를 위해
+        광고 미디에이션, 광고 형식 관리,
+        광고 성과 보고 및 광고 수익화 관리를 위해
         필요한 기술적 정보를 처리할 수 있습니다.
       </p>
 
-      <h3>3.2 Unity Ads</h3>
       <p>
-        Unity Ads는 광고 제공,
-        광고 성과 측정, 보안 및
-        부정행위 방지 등을 위해
-        광고 식별자와 기기 정보 등을
+        이 과정에서 기기 식별자, 네트워크 정보,
+        광고 이벤트 및 기술적 진단 정보 등이
+        처리될 수 있습니다.
+      </p>
+
+      <h3>3.2 Meta Audience Network</h3>
+
+      <p>
+        Meta Audience Network는 앱 내부에
+        광고를 제공하는 제3자 광고 서비스입니다.
+      </p>
+
+      <p>
+        Meta 및 관련 광고 기술 협력사는
+        광고 제공, 광고 성과 측정, 광고 개인화,
+        보안 및 부정행위 방지 등을 위해
+        광고 식별자와 기기 정보,
+        IP 주소 및 광고 상호작용 정보를
         처리할 수 있습니다.
       </p>
+
       <p>
-        관련 법령과 이용자의 개인정보
-        보호 선택에 따라 개인화 광고 또는
+        Meta의 개인정보 처리 방식은
+        Meta의 공식 개인정보처리방침 및
+        관련 정책에 따릅니다.
+      </p>
+
+      <h3>3.3 광고 유형</h3>
+
+      <p>
+        현재 광고 구성에서는 다음 광고 유형이
+        제공될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>배너 광고</li>
+        <li>전면 광고</li>
+      </ul>
+
+      <p>
+        광고 표시 여부 및 표시 간격은 앱의 설정,
+        이용자 보호 조치, 광고 제공 가능 여부,
+        관련 법령 및 광고 서비스 정책에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        광고 기능이 제한되거나 광고를 불러오지
+        못하는 경우에도 모스부호 변환,
+        모스부호 도감, 소리·진동·플래시 재생,
+        변환 기록 및 백업·복원 등 기본 기능은
+        계속 이용할 수 있습니다.
+      </p>
+
+      <h3>3.4 광고 개인화 및 개인정보 보호 선택</h3>
+
+      <p>
+        관련 법령, 이용자의 지역, 기기 설정 및
+        개인정보 보호 선택에 따라 개인화 광고 또는
         비개인화 광고가 제공될 수 있습니다.
       </p>
 
-      <h3>3.3 제3자 개인정보처리방침</h3>
       <p>
-        자세한 내용은 다음 Unity 공식
-        개인정보 보호 문서를 참고하시기 바랍니다.
+        이용자는 Android에서 제공하는
+        광고 ID 삭제 또는 재설정 기능과
+        광고 관련 개인정보 보호 설정을
+        이용할 수 있습니다.
       </p>
+
+      <p>
+        일부 국가 또는 지역에서는 광고 관련
+        개인정보 처리에 이용자의 동의 또는
+        추가적인 보호 조치가 요구될 수 있습니다.
+      </p>
+
+      <p>
+        광고 개인화 설정을 제한하더라도
+        모든 광고가 중단되는 것은 아닙니다.
+      </p>
+
+      <div class="notice">
+
+        <strong>
+          연령 정보 및 변환 내용의 광고 목적 사용 제한
+        </strong>
+
+        <p>
+          개발자는 Google Play Age Signals API에서
+          제공받은 연령 신호 또는 앱에서 확인한
+          연령 상태를 Meta Audience Network,
+          Unity LevelPlay 또는 기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          해당 연령 신호를 이용하여 맞춤 광고를
+          선정하거나 광고 타기팅, 마케팅,
+          사용자 추적, 사용자 프로파일링,
+          일반적인 서비스 분석, 연령별 광고 성과 분석
+          또는 광고 수익 최적화를 수행하지 않습니다.
+        </p>
+
+        <p>
+          이용자가 입력한 텍스트, 모스부호,
+          변환 기록 및 JSON 백업 데이터도
+          광고 타기팅이나 맞춤 광고 선정을 위해
+          사용하거나 광고 SDK에 전달하지 않습니다.
+        </p>
+
+        <p>
+          연령 관련 정보의 처리는 제9조에 명시된
+          이용자 보호 목적 및 사용 제한을 따릅니다.
+        </p>
+
+      </div>
+
+      <h3>3.5 제3자 서비스 및 이용 목적</h3>
+
+      <div class="table-wrap">
+
+        <table class="data-table">
+
+          <thead>
+            <tr>
+              <th scope="col">서비스</th>
+              <th scope="col">이용 목적</th>
+              <th scope="col">공식 정책</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Unity LevelPlay</td>
+              <td>광고 미디에이션</td>
+              <td>
+                <a href="https://unity.com/legal/privacy-policy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Meta Audience Network</td>
+              <td>배너 및 전면광고 제공</td>
+              <td>
+                <a href="https://www.facebook.com/privacy/policy/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play Age Signals</td>
+              <td>
+                법령 준수 및 연령에 적합한 앱 환경 제공
+              </td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play 및 Android</td>
+              <td>앱 배포 및 플랫폼 기능</td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <h3>3.6 공식 개인정보처리방침</h3>
+
+      <p>
+        자세한 내용은 다음 공식 개인정보 보호
+        문서를 참고하시기 바랍니다.
+      </p>
+
       <ul>
+
         <li>
           <a href="https://unity.com/legal/privacy-policy"
              target="_blank"
@@ -570,6 +1042,15 @@
             Unity Privacy Policy
           </a>
         </li>
+
+        <li>
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity Game Player and App User Privacy Policy
+          </a>
+        </li>
+
         <li>
           <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
              target="_blank"
@@ -577,387 +1058,1159 @@
             Unity Game Player and App User Privacy FAQ
           </a>
         </li>
+
+        <li>
+          <a href="https://www.facebook.com/privacy/policy/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.facebook.com/audiencenetwork/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Audience Network
+          </a>
+        </li>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
       </ul>
+
+      <h3>3.7 이전 앱 버전</h3>
+
       <p>
-        향후 추가 광고 네트워크가 연결되는 경우
-        실제 데이터 처리 방식에 맞게
+        이전에 배포된 앱 버전에서는 Unity Ads 등
+        기존 광고 네트워크가 사용되었을 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 이전 버전을 계속 사용하는 경우,
+        해당 버전에 포함된 광고 서비스의
+        개인정보처리방침과 데이터 처리 방식이
+        적용될 수 있습니다.
+      </p>
+
+      <p>
+        향후 광고 네트워크 구성 또는 데이터 처리 방식이
+        변경되는 경우 실제 구성에 맞게
         본 방침을 갱신합니다.
       </p>
+
     </section>
 
+    <!-- 4. PERMISSIONS -->
+
     <section id="ko-4" class="section">
+
       <h2>4. 권한 및 기기 기능</h2>
 
       <h3>4.1 인터넷</h3>
+
       <p>
-        인터넷 연결은 광고 요청, 광고 콘텐츠
-        로드 및 광고 서비스 통신을 위해
+        인터넷 연결은 광고 요청, 광고 콘텐츠 로드,
+        광고 서비스 통신 및 Google Play
+        연령 관련 서비스 이용을 위해
         사용될 수 있습니다.
       </p>
 
+      <p>
+        텍스트와 모스부호의 기본 변환 작업은
+        기기 내부에서 처리되도록 설계되었습니다.
+      </p>
+
       <h3>4.2 카메라 및 플래시</h3>
+
       <p>
         카메라 또는 플래시 관련 권한과 API는
         모스부호를 기기의 플래시로
         재생하기 위해 사용됩니다.
       </p>
+
       <p>
         앱의 해당 기능은 사진이나 동영상을
         촬영하거나 저장하거나 개발자 서버로
         전송하기 위한 목적으로 사용되지 않습니다.
       </p>
 
+      <p>
+        카메라 또는 플래시 관련 권한이
+        허용되지 않거나 기기가 해당 기능을
+        지원하지 않는 경우 플래시 신호 재생 기능이
+        제한될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 기기의 설정을 통해
+        관련 권한을 관리할 수 있습니다.
+      </p>
+
       <h3>4.3 진동</h3>
+
       <p>
         진동 기능은 모스부호 신호를
         기기 진동으로 재생하는 데 사용됩니다.
       </p>
 
-      <h3>4.4 파일 선택 및 공유</h3>
+      <p>
+        이용자는 앱 설정에서 진동 기능의
+        사용 여부를 선택할 수 있습니다.
+      </p>
+
+      <h3>4.4 소리 재생</h3>
+
+      <p>
+        소리 기능은 모스부호 신호를
+        음향으로 출력하기 위해 사용됩니다.
+      </p>
+
+      <p>
+        해당 기능은 이용자의 음성이나 주변 소리를
+        녹음하거나 개발자 서버로 전송하기 위한
+        목적으로 제공되지 않습니다.
+      </p>
+
+      <h3>4.5 파일 선택 및 공유</h3>
+
       <p>
         시스템 파일 선택기 및 공유 기능은
         이용자가 JSON 백업 파일을
         내보내거나 복원할 때 사용됩니다.
       </p>
+
       <p>
         앱은 이용자가 선택하지 않은 파일을
         임의로 탐색하거나 개발자 서버에
         업로드하지 않습니다.
       </p>
+
+      <p>
+        이용자가 외부 저장소, 클라우드 서비스
+        또는 다른 앱을 공유 대상으로 선택하는 경우
+        해당 서비스의 개인정보 처리 방식이
+        별도로 적용될 수 있습니다.
+      </p>
+
     </section>
 
+    <!-- 5. PURPOSES -->
+
     <section id="ko-5" class="section">
+
       <h2>5. 정보 이용 목적</h2>
+
+      <h3>5.1 앱 기능 및 로컬 데이터</h3>
+
       <p>
-        앱 및 관련 서비스는 다음 목적을 위해
-        필요한 정보를 처리할 수 있습니다.
+        앱에서 처리하는 로컬 정보는 다음 목적을
+        위해 사용될 수 있습니다.
       </p>
+
       <ul>
         <li>텍스트와 모스부호 변환</li>
+        <li>모스부호 도감 및 학습 기능 제공</li>
         <li>변환 기록 및 사용자 설정 유지</li>
         <li>소리, 진동 및 플래시 신호 재생</li>
         <li>JSON 백업 파일 생성, 공유 및 복원</li>
-        <li>광고 제공 및 광고 성과 측정</li>
+        <li>언어 및 화면 설정 유지</li>
+        <li>광고 표시 주기 및 제한 관리</li>
+        <li>앱 안정성 및 보안 유지</li>
+      </ul>
+
+      <p>
+        개발자는 이용자가 입력한 변환 내용을
+        판매하거나 개발자 자체 광고 프로필 구축에
+        사용하지 않습니다.
+      </p>
+
+      <h3>5.2 광고 서비스 관련 정보</h3>
+
+      <ul>
+        <li>광고 요청 및 광고 제공</li>
+        <li>광고 성과 측정</li>
+        <li>광고 표시 빈도 관리</li>
         <li>광고 서비스 안정성 유지</li>
         <li>보안 및 부정행위 방지</li>
         <li>관련 법적 의무 준수</li>
       </ul>
-      <p>
-        개발자는 이용자가 입력한 변환 내용을
-        판매하거나 개발자 자체 광고 프로필
-        구축에 사용하지 않습니다.
-      </p>
+
+      <h3>5.3 연령 관련 정보</h3>
+
+      <div class="notice">
+
+        <strong>연령 정보 이용 목적 제한</strong>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위한
+          목적으로만 처리하며, 그 밖의 목적으로
+          사용하지 않습니다.
+        </p>
+
+        <p>
+          앱의 미성년자 보호 조치 및 연령 관련 정보의
+          구체적인 사용 제한은 제9조에
+          설명되어 있습니다.
+        </p>
+
+      </div>
+
     </section>
 
+    <!-- 6. THIRD PARTIES -->
+
     <section id="ko-6" class="section">
+
       <h2>6. 제3자 제공 및 처리</h2>
+
+      <h3>6.1 광고 및 플랫폼 서비스</h3>
+
       <p>
         광고 제공을 위해 Unity LevelPlay,
-        Unity Ads 및 관련 광고 기술 협력사가
-        기기 식별자, 광고 정보 및
-        기술적 정보를 처리하거나
-        공유할 수 있습니다.
+        Meta Audience Network 및 관련 광고 기술
+        협력사가 기기 식별자, 광고 정보 및
+        기술적 정보를 처리하거나 공유할 수 있습니다.
       </p>
+
       <p>
-        이러한 데이터 처리에는 각 서비스
-        제공업체의 개인정보처리방침과
-        관련 법령이 적용됩니다.
+        이러한 데이터 처리에는 각 서비스 제공업체의
+        개인정보처리방침과 관련 법령이 적용됩니다.
       </p>
+
+      <h3>6.2 이용자가 직접 공유하는 정보</h3>
+
       <p>
         이용자가 백업 파일이나 변환 결과를
         공유하는 경우 선택한 메신저,
         이메일 서비스, 클라우드 저장소 및
         공유 대상이 정보를 처리할 수 있습니다.
       </p>
+
       <p>
-        개발자는 법적 의무 이행 또는
-        적법한 요청에 필요한 경우를 제외하고
-        앱의 로컬 변환 기록을 임의로
-        제3자에게 판매하거나 제공하지 않습니다.
+        이용자가 직접 외부 서비스로 전달한 정보는
+        앱 내부 저장소와 별도로 관리될 수 있습니다.
       </p>
+
+      <h3>6.3 개발자의 데이터 공유 및 판매 제한</h3>
+
+      <p>
+        개발자는 이용자의 입력 텍스트,
+        모스부호, 변환 결과, 변환 기록,
+        JSON 백업 데이터 또는 연령 확인 정보를
+        제3자에게 판매하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 이러한 로컬 정보를
+        광고 타기팅이나 마케팅을 위해
+        광고 제공업체에 직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        Google Play Age Signals API에서 제공받은
+        연령 신호 및 앱에서 확인한 연령 상태는
+        개발자의 별도 외부 서버로 전송하거나
+        Meta Audience Network, Unity LevelPlay
+        및 기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </p>
+
+      <h3>6.4 법률상 의무</h3>
+
+      <p>
+        법적 의무 이행 또는 적법한 요청에
+        대응해야 하는 경우 관련 법령 및
+        적용 가능한 플랫폼 요구사항에 따라
+        필요한 범위에서 정보가 처리될 수 있습니다.
+      </p>
+
     </section>
 
+    <!-- 7. RETENTION -->
+
     <section id="ko-7" class="section">
+
       <h2>7. 보관 및 삭제</h2>
 
       <h3>7.1 기기 내부 데이터</h3>
+
       <p>
-        변환 기록과 설정은 이용자가 삭제하거나
+        변환 기록과 설정은 앱 기능 제공에 필요한
+        기간 동안 또는 이용자가 삭제하거나
         앱을 제거할 때까지 기기 내부에
         저장될 수 있습니다.
       </p>
 
       <h3>7.2 기록 삭제</h3>
+
       <p>
         이용자는 앱의 기록 화면에서
-        개별 기록 또는 전체 기록을
-        삭제할 수 있습니다.
+        개별 기록 또는 전체 기록을 삭제할 수 있습니다.
       </p>
 
       <h3>7.3 앱 데이터 초기화 및 삭제</h3>
+
       <p>
-        Android 설정에서 앱 데이터를
-        삭제하거나 앱을 제거하면 일반적으로
-        앱의 로컬 데이터도 삭제됩니다.
+        Android 설정에서 앱 데이터를 삭제하거나
+        앱을 제거하면 일반적으로 앱의
+        로컬 데이터도 삭제됩니다.
       </p>
+
       <p>
         다만 Android 백업 및 복원 기능에 따라
         일부 데이터가 복원될 수 있습니다.
       </p>
+
       <p>
         이용자가 외부에 내보낸 JSON 백업 파일은
-        별도로 삭제해야 합니다.
+        앱 내부 데이터와 별도로 삭제해야 합니다.
       </p>
 
-      <h3>7.4 광고 관련 정보</h3>
       <p>
-        Unity 및 관련 광고 제공업체가
-        독립적으로 처리하는 정보의 보관과
-        삭제는 해당 업체의 정책 및
+        앱의 변환 기록을 삭제하더라도
+        이전에 외부로 내보낸 백업 파일이나
+        다른 서비스에 공유한 데이터는
+        계속 남아 있을 수 있습니다.
+      </p>
+
+      <h3>7.4 광고 및 플랫폼 관련 정보</h3>
+
+      <p>
+        Unity, Meta 및 Google 등 제3자 서비스가
+        독립적으로 처리하는 정보의 보관 및 삭제는
+        해당 업체의 개인정보처리방침 및
         관련 법령에 따릅니다.
       </p>
+
       <p>
-        광고 데이터의 열람 및 삭제 관련 요청은
-        해당 서비스 제공업체의 공식
-        개인정보 보호 절차를 통해
-        진행할 수 있습니다.
+        제3자 서비스가 처리하는 개인정보에 대한
+        열람 및 삭제 관련 요청은 해당 서비스
+        제공업체의 공식 개인정보 보호 절차를
+        참고할 수 있습니다.
       </p>
+
+      <h3>7.5 연령 관련 정보의 보관</h3>
+
+      <p>
+        연령 확인 상태는 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        필요한 범위에서 기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        앱은 연령 확인 및 이용자 보호 조치에
+        필요한 경우 관련 상태 정보를 기기 내부에서
+        필요한 기간 동안 유지하거나 저장할 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 연령 신호를 보관하기 위한
+        별도의 외부 서버 또는 사용자 연령
+        데이터베이스를 운영하지 않습니다.
+      </p>
+
+      <h3>7.6 개인정보처리방침 웹페이지</h3>
+
+      <p>
+        본 개인정보처리방침 웹페이지는 이용자가
+        선택한 표시 언어를 기억하기 위해
+        브라우저의 Local Storage를 사용할 수 있습니다.
+      </p>
+
+      <p>
+        해당 언어 설정은 광고 타기팅, 이용자 추적
+        또는 사용자 프로파일링을 위해 사용되지 않습니다.
+      </p>
+
+      <p>
+        이용자는 브라우저의 사이트 데이터 삭제
+        기능을 통해 해당 언어 설정을 제거할 수 있습니다.
+      </p>
+
+      <p>
+        웹페이지를 제공하는 호스팅 서비스는
+        접속 처리 및 보안을 위해 IP 주소와
+        접속 관련 기술 정보를 처리할 수 있습니다.
+      </p>
+
     </section>
 
+    <!-- 8. SECURITY -->
+
     <section id="ko-8" class="section">
+
       <h2>8. 보안</h2>
+
       <p>
-        개발자는 불필요한 데이터 접근을
-        최소화하고 앱 기능에 필요한
-        범위에서 권한을 사용하도록 노력합니다.
+        개발자는 불필요한 데이터 접근을 최소화하고
+        앱 기능에 필요한 범위에서 권한을
+        사용하도록 노력합니다.
       </p>
+
       <p>
         변환 기록과 설정은 기본적으로
-        이용자의 기기 내에 저장됩니다.
+        이용자의 기기 내부에 저장됩니다.
       </p>
+
       <p>
         제3자 광고 SDK의 데이터 통신에는
         해당 제공업체의 보안 정책과
-        기술적 보호 조치가 적용됩니다.
+        기술적 보호 조치가 적용될 수 있습니다.
       </p>
+
       <p>
-        다만 어떠한 전자적 저장 및
-        전송 방식도 절대적인 보안을
-        보장할 수는 없습니다.
+        개발자는 개인정보 보호와 안정적인
+        앱 운영을 위해 합리적인 수준의 기술적 및
+        관리적 보호 조치를 유지하기 위해 노력합니다.
       </p>
+
+      <p>
+        다만 어떠한 전자적 저장 및 전송 방식도
+        절대적인 보안을 보장할 수는 없습니다.
+      </p>
+
+      <h3>8.1 입력 정보 및 민감정보 보호</h3>
+
+      <p>
+        본 앱은 일반적인 모스부호 변환 및
+        학습을 위한 유틸리티입니다.
+      </p>
+
+      <p>
+        암호화된 전문 보안 통신 시스템이나
+        민감정보 보관을 위한 보안 저장소로
+        설계되지 않았습니다.
+      </p>
+
+      <p>
+        모스부호 변환은 정보의 표현 방식을
+        변경하는 기능이며 정보 암호화 또는
+        접근 권한 보호를 보장하지 않습니다.
+      </p>
+
+      <p>
+        이용자는 텍스트 입력란이나 변환 기록에
+        비밀번호, 금융정보, 인증정보,
+        민감한 개인정보 또는 기밀정보를
+        입력하지 않는 것이 좋습니다.
+      </p>
+
+      <h3>8.2 JSON 백업 파일 보호</h3>
+
+      <p>
+        내보낸 JSON 백업 파일에는 변환 기록과
+        사용자 설정이 포함될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 백업 파일이 암호화되어 있다고
+        가정해서는 안 되며, 저장 위치와
+        접근 권한을 적절하게 관리해야 합니다.
+      </p>
+
+      <p>
+        신뢰할 수 없는 사람이나 외부 서비스에
+        민감한 내용이 포함된 백업 파일을
+        공유하지 않도록 주의하시기 바랍니다.
+      </p>
+
     </section>
 
+    <!-- 9. AGE SIGNALS -->
+
     <section id="ko-9" class="section">
-      <h2>9. 아동의 개인정보</h2>
+
+      <h2>9. 아동 및 미성년자 개인정보 보호</h2>
+
       <p>
-        본 앱은 아동을 주된 대상으로
-        설계된 서비스가 아닙니다.
+        본 앱은 일반적인 모스부호 변환,
+        학습 및 신호 재생 도구이며 아동을 주된
+        대상으로 설계된 서비스가 아닙니다.
       </p>
+
       <p>
         앱은 회원가입 과정에서 이름,
-        전화번호, 이메일 주소 및
-        생년월일을 직접 입력받는
-        사용자 계정 기능을 제공하지 않습니다.
+        전화번호, 이메일 주소 및 생년월일을
+        직접 입력받는 사용자 계정 기능을
+        제공하지 않습니다.
       </p>
+
+      <p>
+        개발자는 앱의 기본 기능 제공을 위해
+        아동의 이름, 연락처, 주소 또는 기타
+        직접 식별 가능한 개인정보를
+        필수적으로 요구하지 않습니다.
+      </p>
+
       <p>
         보호자는 아동이 기기를 사용하는 경우
         필요한 개인정보 보호 설정과
         광고 관련 설정을 검토할 수 있습니다.
       </p>
+
+      <h3>9.1 Google Play Age Signals API</h3>
+
       <p>
-        아동과 관련된 개인정보 문제가
-        확인되는 경우 적용 법령에 따라
+        본 앱은 관련 법령 준수 및 연령에 적합한
+        앱 이용 환경 제공을 위해 Google Play
+        Age Signals API를 이용할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play에서 제공하는 연령대,
+        연령 확인 상태 및 관련 상태 정보는
+        필요한 범위에서 기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        연령 신호의 제공 여부와 내용은 이용자의 지역,
+        Google Play 설정, 계정 상태 및
+        관련 법령에 따라 달라질 수 있습니다.
+      </p>
+
+      <h3>9.2 연령 확인 및 이용자 보호 조치</h3>
+
+      <p>
+        앱은 미성년자 보호를 목적으로
+        연령 확인 상태에 따라 광고 기능의 이용을
+        제한할 수 있습니다.
+      </p>
+
+      <p>
+        미성년자로 확인되거나 연령 확인이 필요한
+        상황에서 확인을 완료하지 못한 경우,
+        앱은 광고 SDK 초기화 호출 및
+        광고 요청을 차단하도록 설계되었습니다.
+      </p>
+
+      <p>
+        Google Play를 통한 연령 확인이
+        불가능한 경우, 관련 법령 및 플랫폼 요구사항이
+        허용하는 범위에서 이용자에게 성인 여부를
+        직접 확인하도록 요청할 수 있습니다.
+      </p>
+
+      <p>
+        자체 연령 확인은 이용자의 응답을
+        확인하는 방식이며, 법령상 요구되는
+        별도의 연령 검증 절차를 대체하지 않습니다.
+      </p>
+
+      <p>
+        이용자가 연령 확인을 완료하지 않거나
+        광고 기능이 제한된 경우에도 다음과 같은
+        앱의 기본 기능은 계속 이용할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>영문 텍스트와 모스부호 변환</li>
+        <li>모스부호 도감</li>
+        <li>소리 신호 재생</li>
+        <li>진동 신호 재생</li>
+        <li>플래시 신호 재생</li>
+        <li>변환 기록 저장 및 관리</li>
+        <li>JSON 백업 및 복원</li>
+        <li>언어 및 앱 환경설정</li>
+      </ul>
+
+      <p>
+        각 기기 기능의 이용 가능 여부는
+        기기 지원 여부 및 관련 권한 상태에
+        따라 달라질 수 있습니다.
+      </p>
+
+      <h3>9.3 연령 관련 정보의 사용 목적 및 제한</h3>
+
+      <div class="notice">
+
+        <strong>연령 정보의 목적 외 사용 금지</strong>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위한
+          목적으로만 처리하며, 그 밖의 목적으로
+          사용하지 않습니다.
+        </p>
+
+        <p>
+          앱에서 적용하는 연령 관련 보호 조치에는
+          제9.2조에서 설명하는 미성년자의
+          광고 노출 제한이 포함됩니다.
+        </p>
+
+      </div>
+
+      <p>
+        개발자는 연령 관련 정보의 처리 과정에서
+        다음과 같은 개인정보 보호 원칙을 적용합니다.
+      </p>
+
+      <ul>
+
+        <li>
+          정확한 생년월일, 주민등록번호,
+          신분증 또는 신분증 사진을
+          직접 수집하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 개발자의 별도 외부 서버로
+          전송하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 저장하기 위한 별도의
+          사용자 연령 데이터베이스를 운영하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호 또는 연령 확인 상태를
+          Meta Audience Network, Unity LevelPlay
+          또는 기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 타기팅이나
+          맞춤 광고 선정에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 마케팅, 사용자 추적 또는
+          사용자 프로파일링에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 연령별 광고 수익,
+          광고 클릭률 또는 광고 성과를
+          분석하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 일반적인 서비스 분석이나
+          상업적 사용자 통계 생성에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 수익 최적화 또는
+          상업적 이용자 분류를 위한 데이터로
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 판매하거나 별도의
+          상업적 데이터 상품으로 제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 입력 텍스트, 모스부호,
+          변환 기록 또는 JSON 백업 데이터와
+          결합하여 상업적 프로파일을 생성하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 텍스트 변환 결과 또는
+          모스부호 신호 재생 내용을 변경하거나
+          조작하는 목적으로 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 관련 정보의 처리를 법령 준수 및
+          이용자 보호에 필요한 범위로 제한합니다.
+        </li>
+
+      </ul>
+
+      <p>
+        개발자는 관련 법령 및 Google Play의
+        적용 가능한 요구사항에 따라 연령 관련
+        보호 조치를 운영하고, 정책 또는 법령이
+        변경되는 경우 필요한 범위에서
+        이를 개선할 수 있습니다.
+      </p>
+
+      <h3>9.4 보호자 및 법정대리인의 권리</h3>
+
+      <p>
+        보호자 또는 법정대리인이 아동이나
+        미성년자의 개인정보 처리와 관련된 문제를
+        발견한 경우 제16조에 안내된
+        개발자 연락처를 이용하여 문의할 수 있습니다.
+      </p>
+
+      <p>
+        아동과 관련된 개인정보 문제가 확인되는 경우
+        적용 가능한 법령 및 절차에 따라
         필요한 조치를 검토합니다.
       </p>
+
+      <h3>9.5 Google 공식 안내</h3>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API
+          </a>
+        </li>
+
+      </ul>
+
     </section>
+
+    <!-- 10. INTERNATIONAL PROCESSING -->
 
     <section id="ko-10" class="section">
+
       <h2>10. 국제적 데이터 처리</h2>
+
       <p>
-        Unity 및 관련 광고 기술 협력사는
+        Unity, Meta 및 Google 등 글로벌 서비스
+        제공업체와 관련 광고 기술 협력사는
+        각자의 개인정보처리방침 및 적용 법령에 따라
         이용자의 거주 국가 이외의 국가에서
-        광고 관련 정보를 처리할 수 있습니다.
+        관련 정보를 처리할 수 있습니다.
       </p>
+
       <p>
         이러한 정보 처리에는 해당 업체의
-        개인정보 보호 정책과
-        적용 가능한 법적 보호 조치가 적용됩니다.
+        개인정보 보호 정책과 적용 가능한
+        법적 보호 조치가 적용됩니다.
       </p>
+
+      <p>
+        데이터 처리 지역, 보관 기간, 이전 방식 및
+        보호 조치에 대한 자세한 내용은
+        각 서비스 제공업체의 공식
+        개인정보처리방침을 참고하시기 바랍니다.
+      </p>
+
+      <p>
+        개발자는 이용자가 입력한 텍스트,
+        변환 기록, JSON 백업 데이터 또는
+        연령 신호를 별도의 개발자 운영 서버에
+        저장하기 위해 국외로 전송하지 않습니다.
+      </p>
+
     </section>
 
+    <!-- 11. USER RIGHTS -->
+
     <section id="ko-11" class="section">
-      <h2>11. 이용자의 선택권</h2>
+
+      <h2>11. 이용자의 선택권 및 권리</h2>
+
+      <h3>11.1 이용 가능한 개인정보 보호 방법</h3>
+
       <ul>
+
         <li>
           앱 설정에서 소리, 진동 및
           플래시 기능을 끌 수 있습니다.
         </li>
+
         <li>
           기기 설정에서 카메라 관련
           권한을 관리할 수 있습니다.
         </li>
+
         <li>
-          Android 설정에서 지원되는
-          광고 ID 관리 또는 삭제 기능을
-          이용할 수 있습니다.
+          Android 설정에서 지원되는 광고 ID
+          관리 또는 삭제 기능을 이용할 수 있습니다.
         </li>
+
         <li>
-          Unity 광고에서 개인정보 보호
-          선택 기능이 제공되는 경우
-          이를 이용할 수 있습니다.
+          Unity 및 Meta에서 개인정보 보호 선택 기능이
+          제공되는 경우 이를 이용할 수 있습니다.
         </li>
+
         <li>
           앱에서 변환 기록을 삭제할 수 있습니다.
         </li>
+
+        <li>
+          외부로 내보낸 JSON 백업 파일을
+          파일 관리자에서 직접 삭제할 수 있습니다.
+        </li>
+
         <li>
           앱 데이터 삭제 또는 앱 제거로
           로컬 데이터를 삭제할 수 있습니다.
         </li>
+
+        <li>
+          브라우저의 사이트 데이터 삭제 기능을 통해
+          개인정보처리방침 표시 언어 설정을
+          삭제할 수 있습니다.
+        </li>
+
         <li>
           Google Play 개발자 연락처를 통해
           개인정보 관련 문의를 제출할 수 있습니다.
         </li>
+
       </ul>
+
       <p>
-        지역별 법령에 따라 광고 동의가
-        필요한 경우 적용 가능한
-        동의 관리 절차가 제공될 수 있습니다.
+        지역별 법령에 따라 광고 동의가 필요한 경우
+        적용 가능한 동의 관리 절차가
+        요구될 수 있습니다.
       </p>
+
       <p>
         광고 개인화 설정을 제한하더라도
-        개인화되지 않은 광고가
-        계속 표시될 수 있습니다.
+        개인화되지 않은 광고가 계속 표시될 수 있습니다.
       </p>
+
+      <h3>11.2 개인정보 보호 권리</h3>
+
+      <p>
+        이용자는 적용되는 개인정보 보호 법령에 따라
+        다음과 같은 권리를 행사할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+        <li>개인정보 정정 및 삭제 요청</li>
+        <li>개인정보 처리 제한 또는 반대 요청</li>
+        <li>동의를 근거로 처리하는 정보에 대한 동의 철회</li>
+        <li>해당하는 경우 개인정보 이동 요청</li>
+        <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+      </ul>
+
+      <p>
+        Unity, Meta 및 Google 등 제3자 서비스가
+        독립적으로 처리하는 정보에 관한 권리는
+        해당 서비스 제공업체의 공식 개인정보 보호
+        절차를 통해 행사할 수 있습니다.
+      </p>
+
+      <p>
+        개발자가 처리하는 개인정보에 대한 권리 행사
+        및 문의는 본 방침 제16조에 안내된
+        연락처를 이용하시기 바랍니다.
+      </p>
+
     </section>
+
+    <!-- 12. EXTERNAL LINKS -->
 
     <section id="ko-12" class="section">
+
       <h2>12. 외부 링크 및 제3자 서비스</h2>
+
       <p>
         앱에 표시되는 광고를 선택하면
-        광고주 웹사이트 또는
-        외부 앱 스토어 페이지가
+        광고주 웹사이트 또는 외부 앱 스토어 페이지가
         열릴 수 있습니다.
       </p>
+
       <p>
-        본 페이지에는 Unity 개인정보처리방침
-        등 외부 사이트로 연결되는
+        본 페이지에는 Unity, Meta 및 Google의
+        개인정보처리방침 등 외부 사이트로 연결되는
         링크가 포함될 수 있습니다.
       </p>
+
       <p>
         외부 서비스에는 해당 제공업체의
-        개인정보처리방침 및
-        이용약관이 적용됩니다.
+        개인정보처리방침 및 이용약관이 적용됩니다.
       </p>
+
       <p>
-        개발자는 제3자의 독립적인
-        개인정보 처리 방식을 직접
-        통제하지 않지만, 관련 법령에서
-        요구하는 책임은 제외되지 않습니다.
+        이용자는 외부 서비스에서 개인정보를 입력하거나
+        파일을 공유하거나 결제 및 기타 거래를
+        진행하기 전에 해당 서비스의 신뢰성과
+        관련 정책을 확인하는 것이 좋습니다.
       </p>
+
+      <p>
+        개발자는 제3자의 독립적인 개인정보 처리 방식과
+        모든 외부 콘텐츠를 직접 통제하지 않지만,
+        관련 법령에서 요구하는 책임은 제외되지 않습니다.
+      </p>
+
     </section>
 
+    <!-- 13. LIABILITY AND SAFETY -->
+
     <section id="ko-13" class="section">
-      <h2>13. 책임 제한</h2>
+
+      <h2>13. 책임 제한 및 안전 안내</h2>
+
+      <h3>13.1 앱의 제공 목적</h3>
+
       <p>
-        본 앱은 모스부호 학습,
-        텍스트 변환 및 일반적인
-        신호 재생을 위한 편의 도구입니다.
+        본 앱은 모스부호 학습, 텍스트 변환 및
+        일반적인 신호 재생을 위한 편의 도구입니다.
       </p>
+
       <p>
-        긴급 통신, 구조 요청,
-        위치 확인, 항해, 의료 및
-        기타 안전 서비스의 제공이나
-        성능을 보장하지 않습니다.
+        긴급 통신, 구조 요청, 위치 확인,
+        항해, 의료 및 기타 안전 서비스의
+        제공이나 성능을 보장하지 않습니다.
       </p>
+
+      <p>
+        앱에서 SOS 등의 모스부호를 변환하거나
+        재생하더라도 공식 구조기관 또는
+        긴급 신고기관에 자동으로 신고되는 것을
+        의미하지 않습니다.
+      </p>
+
+      <div class="notice">
+
+        <strong>긴급 상황 및 구조 관련 안내</strong>
+
+        <p>
+          긴급 상황에서는 본 앱에만 의존하지 말고,
+          해당 지역의 공식 긴급 신고 및
+          구조 수단을 이용하시기 바랍니다.
+        </p>
+
+        <p>
+          본 앱은 긴급 통신 장비,
+          공식 구조 시스템 또는 전문적인
+          안전 장비를 대체하지 않습니다.
+        </p>
+
+      </div>
+
+      <h3>13.2 기기 기능 및 기술적 제한</h3>
+
       <p>
         플래시, 진동 및 소리 기능은
         기기 하드웨어, 운영체제 설정,
-        배터리 상태, 권한 상태 및
-        제조사 제한에 따라 달라질 수 있습니다.
+        배터리 상태, 권한 상태 및 제조사 제한에
+        따라 달라질 수 있습니다.
       </p>
+
       <p>
-        개발자는 관련 법령에서 허용하는
-        범위에서 기술적 오류 또는
-        서비스 중단으로 발생한
-        손해에 대한 책임을 제한합니다.
+        기기의 성능과 환경에 따라 신호 재생 간격,
+        속도, 지속시간 또는 출력 결과에
+        차이가 발생할 수 있습니다.
       </p>
+
       <p>
-        다만 법령상 제한할 수 없는
-        책임은 제외됩니다.
+        개발자는 모든 기기와 환경에서
+        오류 없는 변환 또는 신호 재생을
+        보장하지 않습니다.
       </p>
+
+      <h3>13.3 플래시 및 소리 사용 시 주의사항</h3>
+
+      <p>
+        반복적인 플래시 신호에 민감하거나
+        광과민성 반응이 우려되는 이용자는
+        플래시 기능을 사용하지 않는 것이 좋습니다.
+      </p>
+
+      <p>
+        플래시 또는 소리 재생 중 불편함,
+        어지러움 또는 기타 이상 증상이 발생하는 경우
+        즉시 재생을 중단하시기 바랍니다.
+      </p>
+
+      <p>
+        소리 기능은 주변 사람과 이용자의
+        청각에 영향을 주지 않는 적절한 음량으로
+        사용하는 것이 좋습니다.
+      </p>
+
+      <p>
+        운전, 위험한 작업 또는 집중이 필요한 상황에서
+        플래시와 신호 재생 기능을 사용하지 마십시오.
+      </p>
+
+      <h3>13.4 적법한 사용 및 개발자의 책임</h3>
+
+      <p>
+        이용자는 관련 법령 및 제3자의 권리를
+        침해하지 않는 범위에서 앱을 사용해야 합니다.
+      </p>
+
+      <p>
+        허위 구조 신호, 타인에 대한 괴롭힘,
+        불법적인 통신 방해 또는 기타 위법한 목적으로
+        앱의 기능을 사용해서는 안 됩니다.
+      </p>
+
+      <p>
+        이용자는 중요한 통신이나 활동에
+        앱의 변환 및 재생 결과를 사용하기 전에
+        해당 결과의 정확성과 적합성을
+        직접 확인하는 것이 좋습니다.
+      </p>
+
+      <p>
+        앱의 오용, 잘못된 사용자 입력,
+        부적절한 신호 재생, 기술적 오류 또는
+        서비스 중단으로 발생하는 책임은
+        관련 법령에 따라 판단됩니다.
+      </p>
+
+      <p>
+        개발자의 책임은 관련 법령에서
+        허용하는 범위 내에서 제한될 수 있습니다.
+      </p>
+
+      <p>
+        다만 법령상 제한하거나 면제할 수 없는
+        책임에는 해당 제한이 적용되지 않습니다.
+      </p>
+
     </section>
+
+    <!-- 14. INTELLECTUAL PROPERTY -->
 
     <section id="ko-14" class="section">
+
       <h2>14. 지식재산권</h2>
+
       <p>
         앱의 독창적인 프로그램 코드,
-        화면 구성, 그래픽 및 문구에 관한
-        권리는 개발자 또는 정당한
-        권리자에게 귀속됩니다.
-      </p>
-      <p>
-        국제 모스부호에 대한
-        일반적인 설명은 특정 기관이나
-        기업과의 제휴, 승인 또는
-        후원을 의미하지 않습니다.
-      </p>
-      <p>
-        앱은 특정 정부기관, 구조기관,
-        통신기관 또는 기기 제조사가
-        제공하는 공식 앱이 아닙니다.
-      </p>
-      <p>
-        Unity, Unity LevelPlay, Unity Ads,
-        Google Play 및 기타 제3자의
-        상표와 서비스명은 각 권리자에게
+        화면 구성, 그래픽 및 문구에 관한 권리는
+        JCraft Studio 또는 정당한 권리자에게
         귀속됩니다.
       </p>
+
+      <p>
+        이용자가 입력한 텍스트 및 콘텐츠에 대한
+        권리는 해당 권리자에게 귀속되며,
+        개발자는 이용자의 입력 내용에 대한
+        별도의 소유권을 주장하지 않습니다.
+      </p>
+
+      <p>
+        국제 모스부호에 대한 일반적인 설명은
+        특정 기관이나 기업과의 제휴,
+        승인 또는 후원을 의미하지 않습니다.
+      </p>
+
+      <p>
+        앱은 특정 정부기관, 구조기관,
+        통신기관 또는 기기 제조사가 제공하는
+        공식 앱이 아닙니다.
+      </p>
+
+      <p>
+        Unity, Unity LevelPlay, Unity Ads,
+        Meta, Meta Audience Network,
+        Google Play, Google Play Age Signals
+        및 기타 제3자의 상표와 서비스명은
+        각각의 권리자에게 귀속됩니다.
+      </p>
+
+      <p>
+        이러한 서비스명에 대한 언급은
+        앱에 사용되는 기술을 설명하기 위한 것으로,
+        별도의 명시가 없는 한 공식적인 제휴,
+        승인 또는 후원을 의미하지 않습니다.
+      </p>
+
     </section>
+
+    <!-- 15. POLICY CHANGES -->
 
     <section id="ko-15" class="section">
+
       <h2>15. 개인정보처리방침 변경</h2>
+
       <p>
-        앱 기능, 광고 SDK, 개인정보 처리 방식,
-        관련 법령 또는 Google Play 정책이
-        변경되는 경우 본 방침을
-        수정할 수 있습니다.
+        앱 기능, 광고 SDK, 연령 관련 보호 조치,
+        개인정보 처리 방식, 관련 법령 또는
+        Google Play 정책이 변경되는 경우
+        본 개인정보처리방침을 수정할 수 있습니다.
       </p>
+
       <p>
-        변경 사항은 본 페이지에 게시하며
+        변경 사항은 본 페이지에 게시하고
+        최종 수정일을 갱신합니다.
+      </p>
+
+      <p>
         관련 법령에서 요구하는 경우
-        추가 안내 또는 동의 절차를
-        진행할 수 있습니다.
+        중요한 변경 사항에 대한 추가 안내 또는
+        동의 절차를 진행할 수 있습니다.
       </p>
+
       <p>
-        <strong>최종 수정일:</strong>
+        본 개정에서는 Unity LevelPlay 및
+        Meta Audience Network 광고 구성,
+        Google Play Age Signals API,
+        연령 정보의 사용 목적과 제한,
+        JSON 백업 데이터 보호 및 신호 재생
+        관련 안전 안내를 반영했습니다.
+      </p>
+
+      <p>
+        <strong>최초 시행일:</strong>
         2026년 11월 4일
       </p>
+
+      <p>
+        <strong>최종 수정일:</strong>
+        2026년 11월 30일
+      </p>
+
     </section>
 
+    <!-- 16. CONTACT -->
+
     <section id="ko-16" class="section">
+
       <h2>16. 개발자 정보 및 문의</h2>
-      <p>
+
+      <div class="notice">
+
         <strong>개발자: JCraft Studio</strong>
-      </p>
-      <p>
-        개발자 연락처와 지원 이메일은
-        Morse Code Translator의
-        Google Play 스토어 등록정보에
-        게시된 개발자 연락처를 참고하시기 바랍니다.
-      </p>
-      <p>
-        개인정보 처리 및 데이터 삭제에 관한
-        문의도 해당 연락처를 통해
-        제출할 수 있습니다.
-      </p>
-      <p>
-        광고 관련 개인정보 처리에 대해서는
-        Unity의 공식 개인정보 보호
-        문서도 참고할 수 있습니다.
-      </p>
+
+        <p>
+          개발자 연락처와 지원 이메일은
+          Morse Code Translator의
+          Google Play 스토어 등록정보에 게시된
+          개발자 연락처를 참고하시기 바랍니다.
+        </p>
+
+        <p>
+          개인정보 처리, 데이터 삭제,
+          개인정보 보호 권리, 연령 관련 보호 조치
+          및 본 개인정보처리방침에 관한 문의도
+          해당 연락처를 통해 제출할 수 있습니다.
+        </p>
+
+        <p>
+          Unity, Meta 및 Google에서 독립적으로
+          처리하는 개인정보에 관한 요청은
+          해당 서비스의 공식 개인정보 보호 문서에
+          안내된 절차를 이용할 수 있습니다.
+        </p>
+
+      </div>
+
       <a class="back-to-top" href="#top">
         맨 위로 이동
       </a>
+
     </section>
 
   </article>
@@ -966,240 +2219,587 @@
   <!-- ENGLISH PRIVACY POLICY                    -->
   <!-- ========================================= -->
 
-  <article class="language-panel"
-           data-language="en" hidden>
+  <article id="en-policy"
+           class="language-panel"
+           data-language="en"
+           lang="en"
+           hidden>
 
     <div class="notice">
-      <strong>Important Notice</strong>
-      This policy reflects the App's functionality
-      and its Unity LevelPlay and Unity Ads
-      advertising configuration.
-      If SDKs, server functionality, or data
-      processing practices change, the policy
-      and Google Play Data safety disclosures
-      will be reviewed and updated accordingly.
+
+      <strong>Important Privacy Notice</strong>
+
+      <p>
+        This policy reflects the functionality of
+        Morse Code Translator and its Unity LevelPlay
+        and Meta Audience Network advertising configuration.
+      </p>
+
+      <p>
+        User-entered text, Morse code, conversion history,
+        and JSON backup data are generally processed
+        locally on the user's device.
+      </p>
+
+      <p>
+        Advertising services may process certain device
+        and advertising-related technical information
+        independently of conversion content.
+      </p>
+
+      <p>
+        The App may use the Google Play Age Signals API
+        to support compliance with applicable laws and
+        the provision of age-appropriate App experiences.
+      </p>
+
+      <p>
+        If SDKs, server functionality, or data processing
+        practices change, this policy and Google Play
+        Data safety disclosures will be reviewed and
+        updated accordingly.
+      </p>
+
     </div>
 
     <nav class="toc" aria-label="Table of contents">
-      <h2>Table of contents</h2>
+
+      <h2>Table of Contents</h2>
+
       <ol>
         <li><a href="#en-1">Overview</a></li>
-        <li><a href="#en-2">Data handled by the App</a></li>
-        <li><a href="#en-3">Advertising data</a></li>
-        <li><a href="#en-4">Permissions</a></li>
-        <li><a href="#en-5">Purposes</a></li>
-        <li><a href="#en-6">Third-party processing</a></li>
-        <li><a href="#en-7">Retention and deletion</a></li>
+        <li><a href="#en-2">Data Handled by the App</a></li>
+        <li><a href="#en-3">Advertising Data</a></li>
+        <li><a href="#en-4">Permissions and Device Features</a></li>
+        <li><a href="#en-5">Purposes of Processing</a></li>
+        <li><a href="#en-6">Third-Party Processing</a></li>
+        <li><a href="#en-7">Retention and Deletion</a></li>
         <li><a href="#en-8">Security</a></li>
-        <li><a href="#en-9">Children's privacy</a></li>
-        <li><a href="#en-10">International processing</a></li>
-        <li><a href="#en-11">Your choices</a></li>
-        <li><a href="#en-12">External links</a></li>
-        <li><a href="#en-13">Limitations</a></li>
-        <li><a href="#en-14">Intellectual property</a></li>
-        <li><a href="#en-15">Policy changes</a></li>
-        <li><a href="#en-16">Developer and contact</a></li>
+        <li><a href="#en-9">Children's and Underage Users' Privacy</a></li>
+        <li><a href="#en-10">International Processing</a></li>
+        <li><a href="#en-11">Your Choices and Rights</a></li>
+        <li><a href="#en-12">External Links and Third-Party Services</a></li>
+        <li><a href="#en-13">Limitations and Safety Notice</a></li>
+        <li><a href="#en-14">Intellectual Property</a></li>
+        <li><a href="#en-15">Policy Changes</a></li>
+        <li><a href="#en-16">Developer and Contact</a></li>
       </ol>
+
     </nav>
 
+    <!-- 1. OVERVIEW -->
+
     <section id="en-1" class="section">
+
       <h2>1. Overview</h2>
+
       <p>
         This Privacy Policy explains how
-        <strong>Morse Code Translator</strong>,
-        provided by JCraft Studio ("the App"),
-        accesses, uses, stores, and shares
-        user and device information.
+        <strong>Morse Code Translator</strong>
+        (the "App"), provided by JCraft Studio
+        (the "Developer"), accesses, uses, stores,
+        and shares user and device information.
       </p>
+
       <p>
-        The App provides English text and
-        International Morse code conversion,
-        a Morse reference guide,
+        The App provides English text and International
+        Morse code conversion, a Morse reference guide,
         sound, vibration, and flash playback,
         conversion history, settings storage,
         and JSON backup and restoration.
       </p>
+
       <p>
-        The App does not require account
-        registration or provide a
-        developer-operated user account.
-        It is not designed to upload conversion
-        content or history to a server
-        operated by the Developer.
+        The App does not require account registration
+        or provide a developer-operated user account.
       </p>
+
+      <p>
+        It is not designed to upload conversion content
+        or history to a server operated by the Developer.
+      </p>
+
+      <p>
+        This policy describes local data processing,
+        device permissions, third-party advertising services,
+        the purposes and limitations of age-related
+        information processing, and user privacy rights.
+      </p>
+
     </section>
 
+    <!-- 2. INFORMATION -->
+
     <section id="en-2" class="section">
+
       <h2>2. Data Handled Directly by the App</h2>
 
       <h3>2.1 Text and Morse Code</h3>
+
       <p>
-        Text and Morse code entered for
-        conversion are processed locally
-        on the device.
+        Text and Morse code entered for conversion
+        are processed locally on the user's device.
+      </p>
+
+      <p>
         The App does not transmit this content
         to a developer-operated server.
       </p>
 
-      <h3>2.2 Conversion History and Settings</h3>
       <p>
-        The following information may be
-        stored locally:
+        The Developer does not use user-entered text,
+        Morse code, conversion results, or conversion
+        history for advertising targeting, marketing,
+        user tracking, profiling, or advertising
+        revenue optimization.
       </p>
+
+      <h3>2.2 Conversion History and Settings</h3>
+
+      <p>
+        The following information may be stored locally
+        to provide functionality and maintain user preferences:
+      </p>
+
       <ul>
-        <li>Selected interface language</li>
-        <li>Light or dark display theme</li>
-        <li>Sound, vibration, and flash settings</li>
-        <li>Signal playback speed</li>
-        <li>Recent conversion history</li>
-        <li>Conversion counters for ad timing</li>
-        <li>Other settings needed for App functions</li>
+        <li>Selected interface language.</li>
+        <li>Light or dark display theme.</li>
+        <li>Sound, vibration, and flash settings.</li>
+        <li>Signal playback speed.</li>
+        <li>Recent conversion history.</li>
+        <li>Text and Morse code conversion results.</li>
+        <li>Conversion counters for ad timing.</li>
+        <li>Local values related to advertising restrictions.</li>
+        <li>Other settings needed for App functions.</li>
       </ul>
 
-      <h3>2.3 JSON Backup Files</h3>
+      <p>
+        This information is used to maintain App
+        functionality and user preferences.
+      </p>
+
+      <h3>2.3 JSON Backup and Restoration</h3>
+
       <p>
         When the user initiates an export,
         the App creates a JSON backup file
         containing history and settings.
       </p>
+
       <p>
-        The file may be saved or shared
-        through a destination selected by
-        the user.
+        The file may be saved or shared through
+        a destination selected by the user.
       </p>
+
       <p>
-        Once shared with a third-party App,
+        Backup files are created when users
+        intentionally initiate the export function.
+      </p>
+
+      <p>
+        When using the restoration function,
+        the App may read the JSON file selected
+        by the user and restore supported history
+        and settings locally on the device.
+      </p>
+
+      <p>
+        Once shared with a third-party application,
         cloud service, or another individual,
         the recipient's privacy practices apply.
       </p>
+
+      <p>
+        JSON backup files may contain user-entered content
+        and conversion history. Users should manage file
+        destinations and access permissions appropriately.
+      </p>
+
+      <h3>2.4 Information Not Directly Required</h3>
+
+      <p>
+        The Developer does not require the following
+        information to provide the App's basic functionality:
+      </p>
+
+      <ul>
+        <li>Users' real names.</li>
+        <li>Telephone numbers or email addresses.</li>
+        <li>Postal addresses or government identification numbers.</li>
+        <li>Exact dates of birth.</li>
+        <li>Identity documents or photographs of identity documents.</li>
+        <li>User account passwords.</li>
+        <li>Payment or financial information.</li>
+      </ul>
+
+      <p>
+        Users are encouraged not to enter unnecessary
+        personal information, passwords, authentication
+        credentials, or confidential information
+        into the conversion feature.
+      </p>
+
+      <h3>2.5 Age-Related Information</h3>
+
+      <p>
+        To support compliance with applicable laws and
+        age-appropriate App experiences, the App may
+        process age ranges, age confirmation status,
+        and related information provided through
+        the Google Play Age Signals API.
+      </p>
+
+      <p>
+        If age-related information cannot be obtained
+        through Google Play, users may be asked to
+        confirm whether they are adults, where permitted
+        by applicable laws and platform requirements.
+      </p>
+
+      <p>
+        The Developer does not directly request exact
+        dates of birth, government identification numbers,
+        identity documents, or photographs of identity
+        documents for this purpose.
+      </p>
+
+      <p>
+        Further details regarding processing purposes
+        and limitations are provided in Section 9.
+      </p>
+
     </section>
 
+    <!-- 3. ADVERTISING -->
+
     <section id="en-3" class="section">
+
       <h2>3. Data Handled by Advertising Services</h2>
 
       <p>
-        The App uses
+        The App's updated advertising configuration uses
         <strong>Unity LevelPlay</strong>
-        for advertising mediation and
-        <strong>Unity Ads</strong>
-        for advertisement delivery.
-      </p>
-      <p>
-        Unity LevelPlay manages advertising
-        requests and mediation.
-        Unity Ads provides advertisements
-        within the App.
-      </p>
-      <p>
-        Advertising SDKs and related services
-        may process certain information
-        for advertisement delivery,
-        measurement, security, diagnostics,
-        and fraud prevention.
+        as its advertising mediation platform and
+        <strong>Meta Audience Network</strong>
+        as its advertising delivery network.
       </p>
 
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>Data Category</th>
-            <th>Examples</th>
-            <th>Primary Purposes</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Device and advertising identifiers</td>
-            <td>
-              Android Advertising ID and
-              other permitted identifiers
-            </td>
-            <td>
-              Ad delivery, measurement,
-              security, fraud prevention
-            </td>
-          </tr>
-          <tr>
-            <td>Network information</td>
-            <td>
-              IP address and approximate
-              IP-based location
-            </td>
-            <td>
-              Ad delivery, regional relevance,
-              and security
-            </td>
-          </tr>
-          <tr>
-            <td>Device and App information</td>
-            <td>
-              Device model, OS version,
-              App identifiers
-            </td>
-            <td>
-              Compatibility and service operations
-            </td>
-          </tr>
-          <tr>
-            <td>Advertising interactions</td>
-            <td>
-              Ad impressions, clicks,
-              and advertising events
-            </td>
-            <td>
-              Ad performance measurement
-              and analytics
-            </td>
-          </tr>
-          <tr>
-            <td>Diagnostics</td>
-            <td>
-              Crash, performance, and
-              SDK diagnostic information
-            </td>
-            <td>
-              Stability, security,
-              and troubleshooting
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <p>
+        Unity LevelPlay manages advertising requests
+        and mediation, while Meta Audience Network
+        provides advertisements within the App.
+      </p>
 
       <p>
-        Actual data processing depends
-        on SDK versions, advertising settings,
-        the user's region and device settings,
-        privacy choices, and applicable laws.
+        Advertising SDKs and related services may process
+        certain information for advertisement delivery,
+        performance measurement, personalization,
+        security, diagnostics, and fraud prevention.
+      </p>
+
+      <div class="table-wrap">
+
+        <table class="data-table">
+
+          <thead>
+            <tr>
+              <th scope="col">Data Category</th>
+              <th scope="col">Examples</th>
+              <th scope="col">Primary Purposes</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Device and advertising identifiers</td>
+              <td>
+                Android Advertising ID and other permitted identifiers
+              </td>
+              <td>
+                Ad delivery, measurement, security, and fraud prevention
+              </td>
+            </tr>
+
+            <tr>
+              <td>Network information</td>
+              <td>
+                IP address and approximate IP-based location
+              </td>
+              <td>
+                Ad delivery, regional relevance, and security
+              </td>
+            </tr>
+
+            <tr>
+              <td>Device and App information</td>
+              <td>
+                Device model, manufacturer, OS version,
+                App identifiers, and version
+              </td>
+              <td>
+                Compatibility and service operations
+              </td>
+            </tr>
+
+            <tr>
+              <td>Advertising interactions</td>
+              <td>
+                Ad requests, impressions, clicks,
+                and advertising events
+              </td>
+              <td>
+                Advertising performance measurement and analytics
+              </td>
+            </tr>
+
+            <tr>
+              <td>Diagnostics</td>
+              <td>
+                Crashes, performance, errors,
+                and SDK diagnostic information
+              </td>
+              <td>
+                Stability, security, and troubleshooting
+              </td>
+            </tr>
+
+            <tr>
+              <td>Security information</td>
+              <td>
+                Technical information related to suspicious
+                advertising activity and fraud prevention
+              </td>
+              <td>
+                Service security and fraud prevention
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        Actual data processing depends on SDK versions,
+        advertising settings, the user's region and
+        device settings, privacy choices,
+        and applicable laws.
+      </p>
+
+      <p>
+        Advertising-related information is distinct from
+        user-entered text, Morse code, conversion history,
+        and JSON backup data.
       </p>
 
       <h3>3.1 Unity LevelPlay</h3>
+
       <p>
-        Unity LevelPlay may process technical
-        information for mediation, advertising
-        requests, reporting, performance
-        management, and fraud prevention.
+        Unity LevelPlay may process technical information
+        for advertising mediation, advertisement requests,
+        ad format management, reporting,
+        performance management, and monetization operations.
       </p>
 
-      <h3>3.2 Unity Ads</h3>
       <p>
-        Unity Ads may process advertising
-        identifiers, device information,
-        IP addresses, and ad interaction data
-        for advertising, measurement,
-        security, and fraud prevention.
-      </p>
-      <p>
-        Personalized or non-personalized
-        advertisements may be provided
-        depending on applicable requirements
-        and user privacy choices.
+        Device identifiers, network information,
+        advertising events, and technical diagnostics
+        may be processed during advertising operations.
       </p>
 
-      <h3>3.3 Unity Privacy Resources</h3>
+      <h3>3.2 Meta Audience Network</h3>
+
       <p>
-        For additional information,
-        please review:
+        Meta Audience Network is a third-party
+        advertising service that provides advertisements
+        within the App.
       </p>
+
+      <p>
+        Meta and relevant advertising technology partners
+        may process advertising identifiers, device information,
+        IP addresses, and ad interaction data for advertising,
+        measurement, personalization, security,
+        and fraud prevention.
+      </p>
+
+      <p>
+        Meta's processing practices are governed by
+        its official privacy policy and applicable policies.
+      </p>
+
+      <h3>3.3 Advertising Formats</h3>
+
+      <p>
+        The current advertising configuration may provide:
+      </p>
+
       <ul>
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
+      </ul>
+
+      <p>
+        Advertising availability and display intervals
+        may vary according to App settings,
+        user protection measures, advertising availability,
+        applicable laws, and advertising service policies.
+      </p>
+
+      <p>
+        If advertising functionality is restricted or
+        advertisements cannot be loaded, core features
+        remain available, including Morse code conversion,
+        the reference guide, sound, vibration and flash
+        playback, conversion history, and backup restoration.
+      </p>
+
+      <h3>3.4 Advertising Personalization and Privacy Choices</h3>
+
+      <p>
+        Personalized or non-personalized advertisements
+        may be provided depending on applicable laws,
+        user region, device settings, and privacy choices.
+      </p>
+
+      <p>
+        Users may use Android's available advertising
+        privacy controls, including options to delete
+        or reset advertising identifiers.
+      </p>
+
+      <p>
+        Certain jurisdictions may require consent
+        or additional safeguards for advertising-related
+        data processing.
+      </p>
+
+      <p>
+        Limiting personalized advertising does not
+        necessarily disable all advertisements.
+      </p>
+
+      <div class="notice">
+
+        <strong>
+          Restrictions on Advertising Use of Age Information
+          and Conversion Content
+        </strong>
+
+        <p>
+          The Developer does not directly provide age signals
+          received through the Google Play Age Signals API
+          or age-related status information confirmed
+          within the App to Meta Audience Network,
+          Unity LevelPlay, or other advertising networks.
+        </p>
+
+        <p>
+          Such signals are not used for personalized
+          advertisement selection, advertising targeting,
+          marketing, user tracking, user profiling,
+          general service analytics, age-based advertising
+          performance analysis, or revenue optimization.
+        </p>
+
+        <p>
+          User-entered text, Morse code, conversion history,
+          and JSON backup data are not used for advertising
+          targeting or personalized advertisement selection
+          and are not provided to advertising SDKs.
+        </p>
+
+        <p>
+          Age-related information processing is subject
+          to the user protection purposes and limitations
+          described in Section 9.
+        </p>
+
+      </div>
+
+      <h3>3.5 Third-Party Services and Their Purposes</h3>
+
+      <div class="table-wrap">
+
+        <table class="data-table">
+
+          <thead>
+            <tr>
+              <th scope="col">Service</th>
+              <th scope="col">Purpose</th>
+              <th scope="col">Privacy Policy</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Unity LevelPlay</td>
+              <td>Advertising mediation</td>
+              <td>
+                <a href="https://unity.com/legal/privacy-policy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Meta Audience Network</td>
+              <td>Banner and interstitial advertising</td>
+              <td>
+                <a href="https://www.facebook.com/privacy/policy/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play Age Signals</td>
+              <td>
+                Legal compliance and age-appropriate App experiences
+              </td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play and Android</td>
+              <td>App distribution and platform functionality</td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <h3>3.6 Official Privacy Resources</h3>
+
+      <p>
+        For additional information regarding advertising
+        and platform data processing, please review:
+      </p>
+
+      <ul>
+
         <li>
           <a href="https://unity.com/legal/privacy-policy"
              target="_blank"
@@ -1207,6 +2807,15 @@
             Unity Privacy Policy
           </a>
         </li>
+
+        <li>
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity Game Player and App User Privacy Policy
+          </a>
+        </li>
+
         <li>
           <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
              target="_blank"
@@ -1214,425 +2823,1199 @@
             Unity Game Player and App User Privacy FAQ
           </a>
         </li>
+
+        <li>
+          <a href="https://www.facebook.com/privacy/policy/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.facebook.com/audiencenetwork/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Audience Network
+          </a>
+        </li>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
       </ul>
+
+      <h3>3.7 Previous App Versions</h3>
+
       <p>
-        If additional advertising networks
-        are integrated in the future,
-        this policy will be updated
-        as necessary.
+        Previously distributed App versions may have used
+        legacy advertising networks, including Unity Ads.
       </p>
+
+      <p>
+        If users continue using an earlier version,
+        the privacy policies and data processing practices
+        of advertising services included in that version
+        may apply.
+      </p>
+
+      <p>
+        If advertising networks or data processing practices
+        change in the future, this policy will be updated
+        as necessary to reflect the actual configuration.
+      </p>
+
     </section>
 
+    <!-- 4. PERMISSIONS -->
+
     <section id="en-4" class="section">
+
       <h2>4. Permissions and Device Features</h2>
 
       <h3>4.1 Internet</h3>
+
       <p>
-        Internet access may be used to
-        load advertisements and communicate
-        with advertising services.
+        Internet access may be used to request and load
+        advertisements, communicate with advertising
+        services, and access Google Play age-related services.
+      </p>
+
+      <p>
+        Core text and Morse code conversion operations
+        are designed to occur locally on the device.
       </p>
 
       <h3>4.2 Camera and Flash</h3>
+
       <p>
-        Camera or flash-related permissions
-        and APIs are used to play
-        Morse signals through the device flash.
+        Camera or flash-related permissions and APIs
+        are used to play Morse signals through
+        the device flash.
       </p>
+
       <p>
-        These features are not intended
-        to capture, store, or send
-        photos or videos to the Developer.
+        These features are not intended to capture,
+        store, or send photos or videos to the Developer.
+      </p>
+
+      <p>
+        Flash playback may be unavailable if relevant
+        permissions are denied or the device does not
+        support the required hardware functionality.
+      </p>
+
+      <p>
+        Users may manage applicable permissions
+        through their device settings.
       </p>
 
       <h3>4.3 Vibration</h3>
+
       <p>
-        The vibration feature plays
-        Morse signals through
-        device vibration.
+        The vibration feature plays Morse signals
+        through device vibration.
       </p>
 
-      <h3>4.4 File Selection and Sharing</h3>
       <p>
-        The system file picker and sharing
-        features are used when the user
-        exports or restores JSON backups.
+        Users may enable or disable vibration
+        through available App settings.
       </p>
+
+      <h3>4.4 Sound Playback</h3>
+
       <p>
-        The App does not intentionally
-        access unselected files or
-        upload them to a
-        developer-operated server.
+        Sound functionality is used to output
+        audible Morse code signals.
       </p>
+
+      <p>
+        This feature is not intended to record users'
+        voices or surrounding sounds or transmit
+        such recordings to the Developer.
+      </p>
+
+      <h3>4.5 File Selection and Sharing</h3>
+
+      <p>
+        The system file picker and sharing features
+        are used when the user exports or restores
+        JSON backups.
+      </p>
+
+      <p>
+        The App does not intentionally access
+        unselected files or upload them
+        to a developer-operated server.
+      </p>
+
+      <p>
+        If users select external storage,
+        cloud services, or other applications
+        as sharing destinations, the privacy practices
+        of those services may separately apply.
+      </p>
+
     </section>
+
+    <!-- 5. PURPOSES -->
 
     <section id="en-5" class="section">
+
       <h2>5. Purposes of Processing</h2>
+
+      <h3>5.1 App Functionality and Local Data</h3>
+
       <p>
-        The App and related services may
-        process information for:
+        Locally processed information may be used for:
       </p>
+
       <ul>
-        <li>Text and Morse code conversion</li>
-        <li>Conversion history and preferences</li>
-        <li>Sound, vibration, and flash playback</li>
-        <li>JSON backup, sharing, and restoration</li>
-        <li>Advertisement delivery and measurement</li>
-        <li>Advertising service reliability</li>
-        <li>Security and fraud prevention</li>
-        <li>Compliance with legal obligations</li>
+        <li>Text and Morse code conversion.</li>
+        <li>Providing the Morse code reference and learning features.</li>
+        <li>Maintaining conversion history and user preferences.</li>
+        <li>Sound, vibration, and flash playback.</li>
+        <li>JSON backup, sharing, and restoration.</li>
+        <li>Maintaining language and display preferences.</li>
+        <li>Managing advertising intervals and restrictions.</li>
+        <li>Maintaining App stability and security.</li>
       </ul>
+
       <p>
-        The Developer does not sell
-        user-entered conversion content
-        or use it to create a
-        developer-operated advertising profile.
+        The Developer does not sell user-entered
+        conversion content or use it to create
+        a developer-operated advertising profile.
       </p>
+
+      <h3>5.2 Advertising-Related Information</h3>
+
+      <ul>
+        <li>Requesting and delivering advertisements.</li>
+        <li>Advertising performance measurement.</li>
+        <li>Managing advertising frequency.</li>
+        <li>Advertising service reliability.</li>
+        <li>Security and fraud prevention.</li>
+        <li>Compliance with applicable legal obligations.</li>
+      </ul>
+
+      <h3>5.3 Age-Related Information</h3>
+
+      <div class="notice">
+
+        <strong>
+          Purpose Limitation of Age-Related Information
+        </strong>
+
+        <p>
+          The Developer processes age-related information
+          received through the Google Play Age Signals API
+          solely for compliance with applicable laws and
+          the provision of age-appropriate App experiences,
+          and does not use such information for any other purpose.
+        </p>
+
+        <p>
+          The App's protections for underage users
+          and specific limitations on age-related
+          information use are described in Section 9.
+        </p>
+
+      </div>
+
     </section>
 
+    <!-- 6. THIRD PARTIES -->
+
     <section id="en-6" class="section">
+
       <h2>6. Third-Party Processing and Disclosure</h2>
+
+      <h3>6.1 Advertising and Platform Services</h3>
+
       <p>
-        Unity LevelPlay, Unity Ads, and
-        related advertising technology
-        partners may process or share
-        technical and advertising-related
-        information to provide advertising.
+        Unity LevelPlay, Meta Audience Network,
+        and related advertising technology partners
+        may process or share technical and advertising-related
+        information to provide advertising services.
       </p>
+
       <p>
-        Such processing is governed by
-        applicable privacy policies
-        and legal requirements.
+        Such processing is governed by applicable
+        privacy policies and legal requirements.
       </p>
+
+      <h3>6.2 Information Shared by Users</h3>
+
       <p>
-        If a user shares a backup file
-        or conversion result, the selected
-        messenger, email service,
+        If a user shares a backup file or conversion result,
+        the selected messenger, email service,
         cloud storage provider, or recipient
         may process that information.
       </p>
+
       <p>
-        The Developer does not intentionally
-        sell or disclose locally stored
-        conversion history to third parties,
-        except where legally required.
+        Information intentionally transferred to
+        external services by users may be managed
+        independently of the App's local storage.
       </p>
+
+      <h3>6.3 Restrictions on Data Sharing and Sale</h3>
+
+      <p>
+        The Developer does not sell user-entered text,
+        Morse code, conversion results, conversion history,
+        JSON backup data, or age confirmation information
+        to third parties.
+      </p>
+
+      <p>
+        Such local information is not directly provided
+        to advertising providers for advertising targeting
+        or marketing purposes.
+      </p>
+
+      <p>
+        Age signals received through the Google Play
+        Age Signals API and age-related status information
+        confirmed within the App are not transmitted
+        to the Developer's separate external server
+        or directly provided to Meta Audience Network,
+        Unity LevelPlay, or other advertising networks.
+      </p>
+
+      <h3>6.4 Legal Obligations</h3>
+
+      <p>
+        Information may be processed to the extent necessary
+        to comply with applicable legal obligations
+        or lawful requests, subject to applicable laws
+        and platform requirements.
+      </p>
+
     </section>
 
+    <!-- 7. RETENTION -->
+
     <section id="en-7" class="section">
+
       <h2>7. Retention and Deletion</h2>
 
       <h3>7.1 Local Data</h3>
+
       <p>
-        Conversion history and preferences
-        may remain on the device until
-        deleted by the user or until
-        the App is removed.
+        Conversion history and preferences may remain
+        on the device for as long as necessary
+        to provide App functionality or until deleted
+        by the user or through App removal.
       </p>
 
       <h3>7.2 Deleting History</h3>
+
       <p>
-        Users can delete individual
-        conversion history items
+        Users can delete individual conversion history items
         or all history through the App.
       </p>
 
       <h3>7.3 Clearing Data and Uninstalling</h3>
+
       <p>
-        Clearing application data
-        through Android settings
-        or uninstalling the App
-        generally removes local App data.
-      </p>
-      <p>
-        Certain information may be restored
-        through Android backup and
-        restoration mechanisms.
-      </p>
-      <p>
-        Previously exported JSON backup
-        files must be deleted separately.
+        Clearing application data through Android settings
+        or uninstalling the App generally removes
+        local App data.
       </p>
 
-      <h3>7.4 Advertising Data</h3>
       <p>
-        Information independently processed
-        by Unity and related advertising
-        providers is retained and deleted
-        according to their respective policies.
+        Certain information may be restored through
+        Android backup and restoration mechanisms.
       </p>
+
       <p>
-        Users may refer to the relevant
-        provider's official privacy procedures
-        for applicable access and
-        deletion requests.
+        Previously exported JSON backup files
+        must be deleted separately.
       </p>
+
+      <p>
+        Deleting conversion history within the App
+        does not necessarily remove previously exported
+        backups or data shared with external services.
+      </p>
+
+      <h3>7.4 Advertising and Platform Data</h3>
+
+      <p>
+        Information independently processed by Unity,
+        Meta, Google, and related service providers
+        is retained and deleted according to their
+        respective privacy policies and applicable laws.
+      </p>
+
+      <p>
+        Users may refer to the relevant provider's
+        official privacy procedures for applicable
+        access and deletion requests.
+      </p>
+
+      <h3>7.5 Age-Related Information Retention</h3>
+
+      <p>
+        Age-related status information is processed
+        locally to the extent necessary for compliance
+        with applicable laws and the provision of
+        age-appropriate App experiences.
+      </p>
+
+      <p>
+        The App may maintain or store relevant status
+        information locally for as long as necessary
+        for age confirmation and user protection measures.
+      </p>
+
+      <p>
+        The Developer does not operate a separate
+        external server or user age database
+        for storing age signals.
+      </p>
+
+      <h3>7.6 Privacy Policy Website</h3>
+
+      <p>
+        This Privacy Policy webpage may use browser
+        Local Storage to remember the user's
+        preferred display language.
+      </p>
+
+      <p>
+        This language preference is not used for
+        advertising targeting, user tracking,
+        or user profiling.
+      </p>
+
+      <p>
+        Users may remove the saved language preference
+        by clearing browser site data.
+      </p>
+
+      <p>
+        The website hosting provider may process IP addresses
+        and technical access information for website
+        delivery and security.
+      </p>
+
     </section>
 
+    <!-- 8. SECURITY -->
+
     <section id="en-8" class="section">
+
       <h2>8. Security</h2>
+
       <p>
-        The Developer seeks to minimize
-        unnecessary data access and
-        use permissions reasonably required
-        to provide App functionality.
+        The Developer seeks to minimize unnecessary
+        data access and use permissions reasonably
+        required to provide App functionality.
       </p>
+
       <p>
         Conversion history and settings
         are stored locally by default.
       </p>
+
       <p>
-        Security of network communication
-        performed by advertising SDKs
-        is governed by the relevant
-        providers' technical safeguards.
+        Security of network communication performed
+        by third-party advertising SDKs may be governed
+        by the relevant providers' security practices
+        and technical safeguards.
       </p>
+
       <p>
-        No electronic storage or
-        transmission method is
-        completely secure.
+        The Developer seeks to maintain reasonable
+        technical and organizational safeguards
+        to protect personal information and support
+        stable App operation.
       </p>
+
+      <p>
+        However, no electronic storage or transmission
+        method can guarantee absolute security.
+      </p>
+
+      <h3>8.1 Protection of Sensitive Information</h3>
+
+      <p>
+        The App is a general-purpose utility
+        intended for Morse code conversion and learning.
+      </p>
+
+      <p>
+        It is not designed as a professional encrypted
+        communication system or a secure storage system
+        for sensitive information.
+      </p>
+
+      <p>
+        Morse code conversion changes the representation
+        of information and does not provide encryption
+        or guarantee protection against unauthorized access.
+      </p>
+
+      <p>
+        Users are encouraged not to enter passwords,
+        financial information, authentication credentials,
+        sensitive personal information, or confidential
+        information into conversion fields or history.
+      </p>
+
+      <h3>8.2 JSON Backup File Protection</h3>
+
+      <p>
+        Exported JSON backup files may contain
+        conversion history and user preferences.
+      </p>
+
+      <p>
+        Users should not assume that exported JSON
+        backup files are encrypted and should manage
+        file locations and access permissions appropriately.
+      </p>
+
+      <p>
+        Users should exercise care not to share backups
+        containing sensitive information with untrusted
+        individuals or external services.
+      </p>
+
     </section>
+
+    <!-- 9. AGE SIGNALS -->
 
     <section id="en-9" class="section">
-      <h2>9. Children's Privacy</h2>
+
+      <h2>9. Children's and Underage Users' Privacy</h2>
+
       <p>
-        The App is not specifically
-        designed as a child-directed service.
+        The App is a general-purpose utility for
+        Morse code conversion, learning, and signal playback.
+        It is not specifically designed as a child-directed service.
       </p>
+
       <p>
-        It does not require registration
-        or directly request a name,
-        telephone number, email address,
-        or date of birth through
-        an account system.
+        It does not require account registration
+        or directly request names, telephone numbers,
+        email addresses, or dates of birth
+        through an account system.
       </p>
+
       <p>
-        Parents and guardians may review
-        advertising and privacy settings
-        when children use a device.
+        The Developer does not require children's names,
+        contact information, addresses, or other directly
+        identifying personal information
+        for the App's basic functionality.
       </p>
+
       <p>
-        Any identified concerns involving
-        children's information will be
-        considered in accordance with
-        applicable legal requirements.
+        Parents and guardians may review relevant
+        advertising and privacy settings when children
+        use a device.
       </p>
+
+      <h3>9.1 Google Play Age Signals API</h3>
+
+      <p>
+        The App may use the Google Play Age Signals API
+        to support compliance with applicable laws
+        and the provision of age-appropriate App experiences.
+      </p>
+
+      <p>
+        Age ranges, age confirmation status, and related
+        information provided by Google Play are processed
+        locally to the extent necessary.
+      </p>
+
+      <p>
+        The availability and contents of age signals
+        may depend on the user's region,
+        Google Play settings, account status,
+        and applicable laws.
+      </p>
+
+      <h3>9.2 Age Checks and User Protection</h3>
+
+      <p>
+        The App may restrict advertising functionality
+        based on age-related status to protect
+        underage users.
+      </p>
+
+      <p>
+        When a user is identified as underage,
+        or when required age confirmation cannot be
+        completed, the App is designed to block
+        advertising SDK initialization calls
+        and advertising requests.
+      </p>
+
+      <p>
+        If age confirmation through Google Play
+        is unavailable, the App may ask users
+        to confirm whether they are adults,
+        where permitted by applicable laws
+        and platform requirements.
+      </p>
+
+      <p>
+        Self-reported age confirmation is based on
+        the user's response and does not replace separate
+        age verification procedures required by applicable law.
+      </p>
+
+      <p>
+        Users who do not complete age confirmation
+        or whose advertising functionality is restricted
+        may continue using the App's core features,
+        including:
+      </p>
+
+      <ul>
+        <li>English text and Morse code conversion.</li>
+        <li>The Morse code reference guide.</li>
+        <li>Sound signal playback.</li>
+        <li>Vibration signal playback.</li>
+        <li>Flash signal playback.</li>
+        <li>Conversion history storage and management.</li>
+        <li>JSON backup and restoration.</li>
+        <li>Language and App preferences.</li>
+      </ul>
+
+      <p>
+        Availability of individual device features
+        may depend on hardware support and
+        applicable permission settings.
+      </p>
+
+      <h3>
+        9.3 Purpose and Limitations of Age-Related Information Use
+      </h3>
+
+      <div class="notice">
+
+        <strong>
+          Purpose Limitation of Age-Related Information
+        </strong>
+
+        <p>
+          The Developer processes age-related information
+          received through the Google Play Age Signals API
+          solely for compliance with applicable laws and
+          the provision of age-appropriate App experiences,
+          and does not use such information for any other purpose.
+        </p>
+
+        <p>
+          The App's age-related protective measures include
+          restrictions on advertising exposure for underage
+          users, as described in Section 9.2.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer applies the following privacy
+        principles when processing age-related information:
+      </p>
+
+      <ul>
+
+        <li>
+          No direct collection of exact dates of birth,
+          government identification numbers,
+          identity documents, or photographs of identity documents.
+        </li>
+
+        <li>
+          No transmission of age signals to the
+          Developer's separate external server.
+        </li>
+
+        <li>
+          No separate user age database
+          for storing age signals.
+        </li>
+
+        <li>
+          No direct provision of age signals or
+          age-related status information to
+          Meta Audience Network, Unity LevelPlay,
+          or other advertising networks.
+        </li>
+
+        <li>
+          No use of age signals for advertising targeting
+          or personalized advertisement selection.
+        </li>
+
+        <li>
+          No use of age signals for marketing,
+          user tracking, or user profiling.
+        </li>
+
+        <li>
+          No use of age signals to analyze advertising
+          revenue, click-through rates, or advertising
+          performance by age group.
+        </li>
+
+        <li>
+          No use of age signals for general service analytics
+          or commercial user statistics.
+        </li>
+
+        <li>
+          No use of age signals for advertising revenue
+          optimization or commercial user segmentation.
+        </li>
+
+        <li>
+          No sale of age signals or provision of such signals
+          as a separate commercial data product.
+        </li>
+
+        <li>
+          No combination of age signals with user-entered
+          text, Morse code, conversion history, or JSON
+          backup data to create commercial profiles.
+        </li>
+
+        <li>
+          No use of age signals to alter or manipulate
+          text conversion results or Morse code
+          signal playback content.
+        </li>
+
+        <li>
+          Processing of age-related information is limited
+          to what is necessary for legal compliance
+          and user protection.
+        </li>
+
+      </ul>
+
+      <p>
+        The Developer may operate and improve age-related
+        safeguards in accordance with applicable laws
+        and Google Play requirements, including necessary
+        adjustments when such laws or policies change.
+      </p>
+
+      <h3>9.4 Parents and Legal Guardians</h3>
+
+      <p>
+        Parents or legal guardians who have concerns
+        regarding the processing of children's or
+        underage users' personal information may contact
+        the Developer as described in Section 16.
+      </p>
+
+      <p>
+        Any identified concerns involving children's
+        information will be considered in accordance
+        with applicable legal requirements and procedures.
+      </p>
+
+      <h3>9.5 Official Google Resources</h3>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API
+          </a>
+        </li>
+
+      </ul>
+
     </section>
+
+    <!-- 10. INTERNATIONAL PROCESSING -->
 
     <section id="en-10" class="section">
+
       <h2>10. International Processing</h2>
+
       <p>
-        Unity and related advertising
-        technology partners may process
-        information outside the user's
-        country of residence.
+        Global service providers, including Unity,
+        Meta, Google, and relevant advertising technology
+        partners, may process relevant information
+        outside the user's country of residence in
+        accordance with their respective privacy policies
+        and applicable laws.
       </p>
+
       <p>
-        Such processing is subject
-        to the providers' privacy
-        policies and applicable
-        legal safeguards.
+        Such processing is subject to the providers'
+        privacy policies and applicable legal safeguards.
       </p>
+
+      <p>
+        Please refer to each provider's official privacy
+        policy for details regarding processing locations,
+        retention periods, transfer practices,
+        and applicable safeguards.
+      </p>
+
+      <p>
+        The Developer does not transmit user-entered text,
+        conversion history, JSON backup data, or age signals
+        internationally for storage on a separate
+        developer-operated server.
+      </p>
+
     </section>
+
+    <!-- 11. USER RIGHTS -->
 
     <section id="en-11" class="section">
-      <h2>11. Your Choices</h2>
+
+      <h2>11. Your Choices and Privacy Rights</h2>
+
+      <h3>11.1 Available Privacy Options</h3>
+
       <ul>
+
         <li>
-          Sound, vibration, and flash
-          can be disabled in the App.
+          Sound, vibration, and flash can be disabled
+          through available App settings.
         </li>
+
         <li>
-          Camera-related permissions
-          can be managed in device settings.
+          Camera-related permissions can be managed
+          in device settings.
         </li>
+
         <li>
-          Supported Android settings
-          may be used to manage or delete
-          the Advertising ID.
+          Supported Android settings may be used
+          to manage or delete the Advertising ID.
         </li>
+
         <li>
-          Unity advertising privacy controls
+          Privacy controls offered by Unity and Meta
           may be used where available.
         </li>
+
         <li>
-          Conversion history can be
-          deleted within the App.
+          Conversion history can be deleted within the App.
         </li>
+
         <li>
-          Local data can be removed by
-          clearing App data or uninstalling.
+          Exported JSON backup files can be deleted
+          separately using a file manager.
         </li>
+
         <li>
-          Privacy inquiries may be sent
-          using the Google Play
-          developer contact information.
+          Local data can be removed by clearing
+          App data or uninstalling the App.
         </li>
+
+        <li>
+          The Privacy Policy display language preference
+          can be removed by clearing browser site data.
+        </li>
+
+        <li>
+          Privacy inquiries may be submitted using
+          the Google Play developer contact information.
+        </li>
+
       </ul>
+
       <p>
-        Where legally required, applicable
-        consent management procedures
-        may be made available.
+        Applicable consent management procedures
+        may be required by regional privacy laws.
       </p>
+
       <p>
-        Limiting personalized advertising
-        does not necessarily disable ads.
-        Non-personalized advertisements
-        may still appear.
+        Limiting personalized advertising does not
+        necessarily disable all advertisements.
+        Non-personalized advertisements may still appear.
       </p>
+
+      <h3>11.2 Privacy Rights</h3>
+
+      <p>
+        Depending on applicable privacy laws,
+        users may have the following rights:
+      </p>
+
+      <ul>
+        <li>Access information about personal data processing.</li>
+        <li>Request correction or deletion of personal data.</li>
+        <li>Request restriction of or object to processing.</li>
+        <li>Withdraw consent where processing is based on consent.</li>
+        <li>Request data portability where applicable.</li>
+        <li>Submit complaints to relevant privacy authorities.</li>
+      </ul>
+
+      <p>
+        Privacy requests concerning information
+        independently processed by Unity, Meta,
+        Google, or other third-party providers
+        may be submitted through those providers'
+        official privacy procedures.
+      </p>
+
+      <p>
+        For information processed by the Developer,
+        users may exercise their rights or submit
+        inquiries using the contact information
+        described in Section 16.
+      </p>
+
     </section>
+
+    <!-- 12. EXTERNAL LINKS -->
 
     <section id="en-12" class="section">
+
       <h2>12. External Links and Third-Party Services</h2>
+
       <p>
-        Selecting advertisements may open
-        advertiser websites or
-        external application store pages.
+        Selecting advertisements may open advertiser
+        websites or external application store pages.
       </p>
+
       <p>
-        This page may also link to
-        Unity privacy resources.
+        This page may also contain links to
+        Unity, Meta, and Google privacy resources.
       </p>
+
       <p>
-        External services operate under
-        their respective privacy policies
-        and terms of service.
+        External services operate under their respective
+        privacy policies and terms of service.
       </p>
+
       <p>
-        The Developer does not directly
-        control independent third-party
-        privacy practices.
+        Users are encouraged to review the reliability
+        and applicable policies of external services
+        before submitting personal information,
+        sharing files, making payments,
+        or conducting other transactions.
+      </p>
+
+      <p>
+        The Developer does not directly control all external
+        content or independent third-party privacy practices.
+      </p>
+
+      <p>
         This does not exclude responsibilities
-        imposed by applicable law.
+        imposed on the Developer by applicable law.
       </p>
+
     </section>
+
+    <!-- 13. LIABILITY AND SAFETY -->
 
     <section id="en-13" class="section">
-      <h2>13. Limitations</h2>
+
+      <h2>13. Limitations and Safety Notice</h2>
+
+      <h3>13.1 Intended Purpose of the App</h3>
+
       <p>
-        The App is a general-purpose
-        utility for Morse code learning,
-        translation, and signal playback.
+        The App is a general-purpose utility for
+        Morse code learning, translation,
+        and ordinary signal playback.
       </p>
+
       <p>
-        It does not provide or guarantee
-        emergency communications, rescue,
-        location, navigation, medical,
-        or other safety services.
+        It does not provide or guarantee emergency
+        communications, rescue, location, navigation,
+        medical, or other safety services.
       </p>
+
       <p>
-        Flash, vibration, and sound
-        availability may depend on
-        device hardware, operating system
-        settings, battery state,
-        permissions, and manufacturer limits.
+        Converting or playing Morse code signals,
+        including SOS, does not mean that an emergency
+        report has automatically been submitted to
+        an official rescue or emergency service.
       </p>
+
+      <div class="notice">
+
+        <strong>Emergency and Rescue Notice</strong>
+
+        <p>
+          In emergencies, use official emergency
+          and rescue channels available in your region
+          rather than relying solely on this App.
+        </p>
+
+        <p>
+          The App does not replace emergency
+          communication equipment, official rescue systems,
+          or professional safety equipment.
+        </p>
+
+      </div>
+
+      <h3>13.2 Device and Technical Limitations</h3>
+
       <p>
-        To the extent permitted by law,
-        the Developer limits liability
-        for losses arising from
-        technical errors or
-        service interruptions.
+        Flash, vibration, and sound availability
+        may depend on device hardware,
+        operating system settings, battery state,
+        permissions, and manufacturer limitations.
       </p>
+
       <p>
-        Nothing in this policy excludes
-        liability that cannot lawfully
-        be excluded or limited.
+        Signal playback intervals, speed, duration,
+        and output may vary according to device
+        performance and operating conditions.
       </p>
+
+      <p>
+        The Developer does not guarantee error-free
+        conversion or signal playback on every
+        device or in every environment.
+      </p>
+
+      <h3>13.3 Flash and Sound Safety</h3>
+
+      <p>
+        Users who are sensitive to repeated flashes
+        or concerned about photosensitive reactions
+        should avoid using the flash playback feature.
+      </p>
+
+      <p>
+        If discomfort, dizziness, or other unusual
+        symptoms occur during flash or sound playback,
+        stop playback immediately.
+      </p>
+
+      <p>
+        Sound playback should be used at an appropriate
+        volume to avoid unnecessary effects on the user's
+        hearing or other people nearby.
+      </p>
+
+      <p>
+        Do not use flash or signal playback features
+        while driving, performing hazardous tasks,
+        or engaging in activities requiring concentration.
+      </p>
+
+      <h3>13.4 Lawful Use and Developer Liability</h3>
+
+      <p>
+        Users must use the App in accordance with
+        applicable laws and the rights of third parties.
+      </p>
+
+      <p>
+        The App must not be used for false distress signals,
+        harassment, unlawful communication interference,
+        or other unlawful purposes.
+      </p>
+
+      <p>
+        Users are encouraged to verify the accuracy
+        and suitability of conversion and playback results
+        before relying on them for important
+        communications or activities.
+      </p>
+
+      <p>
+        Responsibility for App misuse, incorrect user input,
+        inappropriate signal playback, technical errors,
+        or service interruptions is determined
+        by applicable laws.
+      </p>
+
+      <p>
+        To the extent permitted by applicable law,
+        the Developer's liability may be limited.
+      </p>
+
+      <p>
+        Nothing in this policy excludes or limits liability
+        that cannot lawfully be excluded or limited.
+      </p>
+
     </section>
+
+    <!-- 14. INTELLECTUAL PROPERTY -->
 
     <section id="en-14" class="section">
+
       <h2>14. Intellectual Property</h2>
+
       <p>
         Rights in original software code,
-        interface design, graphics,
-        text, and other materials
-        belong to the Developer
-        or the relevant lawful rights holder.
+        interface design, graphics, text,
+        and other original materials belong to
+        JCraft Studio or the relevant lawful rights holder.
       </p>
+
       <p>
-        Factual descriptions of
-        International Morse code
-        do not imply affiliation,
-        approval, or sponsorship
-        by any third party.
+        Rights in text and content entered by users
+        remain with their respective lawful rights holders.
+        The Developer does not claim separate ownership
+        of user-entered content.
       </p>
+
       <p>
-        The App is not an official
-        application of any government,
-        rescue, communications, or
-        device manufacturer organization.
+        Factual descriptions of International Morse code
+        do not imply affiliation, approval,
+        or sponsorship by any third party.
       </p>
+
       <p>
-        Unity, Unity LevelPlay,
-        Unity Ads, Google Play,
-        and other third-party trademarks
-        remain the property of
-        their respective owners.
+        The App is not an official application of
+        any government, rescue, communications,
+        or device manufacturer organization.
       </p>
+
+      <p>
+        Unity, Unity LevelPlay, Unity Ads,
+        Meta, Meta Audience Network, Google Play,
+        Google Play Age Signals, and other third-party
+        trademarks and service names remain the
+        property of their respective owners.
+      </p>
+
+      <p>
+        References to third-party services describe
+        technologies used by the App and do not imply
+        official affiliation, approval, or sponsorship
+        unless expressly stated.
+      </p>
+
     </section>
+
+    <!-- 15. POLICY CHANGES -->
 
     <section id="en-15" class="section">
+
       <h2>15. Changes to This Privacy Policy</h2>
+
       <p>
-        This policy may be updated
-        when App functionality,
-        advertising SDKs,
-        data processing practices,
-        laws, or Google Play policies change.
+        This Privacy Policy may be updated when App
+        functionality, advertising SDKs,
+        age-related safeguards, data processing practices,
+        applicable laws, or Google Play policies change.
       </p>
+
       <p>
-        Updates will be posted here.
-        Where required by law,
-        material changes may involve
-        additional notice or consent.
+        Updated versions will be published on this page
+        with the applicable revision date.
       </p>
+
       <p>
-        <strong>Last updated:</strong>
+        Where required by applicable law,
+        material changes may involve additional
+        notice or consent procedures.
+      </p>
+
+      <p>
+        This revision reflects the Unity LevelPlay
+        and Meta Audience Network advertising configuration,
+        the Google Play Age Signals API,
+        limitations on age-related information use,
+        JSON backup data protection,
+        and signal playback safety disclosures.
+      </p>
+
+      <p>
+        <strong>Original Effective Date:</strong>
         November 4, 2026
       </p>
+
+      <p>
+        <strong>Last Updated:</strong>
+        November 30, 2026
+      </p>
+
     </section>
 
+    <!-- 16. CONTACT -->
+
     <section id="en-16" class="section">
+
       <h2>16. Developer Information and Contact</h2>
-      <p>
+
+      <div class="notice">
+
         <strong>Developer: JCraft Studio</strong>
-      </p>
-      <p>
-        For current developer details,
-        support email, and contact information,
-        please refer to the Google Play
-        store listing for
-        Morse Code Translator.
-      </p>
-      <p>
-        Privacy and data deletion inquiries
-        may be submitted through
-        the developer contact information
-        published on Google Play.
-      </p>
-      <p>
-        Unity's official privacy resources
-        also provide information
-        concerning advertising data.
-      </p>
+
+        <p>
+          For current developer details, support email,
+          and contact information, please refer to
+          the Google Play Store listing for
+          Morse Code Translator.
+        </p>
+
+        <p>
+          Privacy inquiries, data deletion requests,
+          privacy rights requests, age-related safeguards,
+          and questions concerning this Privacy Policy
+          may be submitted through the developer contact
+          information published on Google Play.
+        </p>
+
+        <p>
+          For information independently processed by
+          Unity, Meta, or Google, users may consult
+          the privacy procedures described in the
+          relevant provider's official privacy resources.
+        </p>
+
+      </div>
+
       <a class="back-to-top" href="#top">
         Back to top
       </a>
+
     </section>
 
   </article>
 
+  <!-- FOOTER -->
+
   <footer class="footer">
-    <p>
-      © 2026 JCraft Studio.
-      All rights reserved.
-    </p>
+
+    <p><strong>JCraft Studio</strong></p>
+
     <p>Morse Code Translator</p>
+
+    <p>
+      Last Updated / 최종 수정일: 2026-11-30
+    </p>
+
+    <p>
+      &copy; 2026 JCraft Studio. All rights reserved.
+    </p>
+
   </footer>
 
 </main>
+
+<!-- LANGUAGE SWITCHING -->
 
 <script>
   (function () {
@@ -1649,20 +4032,36 @@
     );
 
     function supportedLanguage(value) {
+
       return value === "ko" || value === "en";
+
     }
 
     function detectInitialLanguage() {
+
+      const hash = window.location.hash;
+
+      if (hash.startsWith("#ko-")) {
+        return "ko";
+      }
+
+      if (hash.startsWith("#en-")) {
+        return "en";
+      }
+
       try {
-        const saved = window.localStorage.getItem(
-          storageKey
-        );
+
+        const saved =
+          window.localStorage.getItem(storageKey);
 
         if (supportedLanguage(saved)) {
           return saved;
         }
-      } catch (_) {
+
+      } catch (error) {
+
         // Continue when local storage is unavailable.
+
       }
 
       const browserLanguage =
@@ -1673,21 +4072,33 @@
       return browserLanguage
         .toLowerCase()
         .startsWith("ko") ? "ko" : "en";
+
     }
 
     function setLanguage(language, savePreference) {
+
       if (!supportedLanguage(language)) {
         language = "en";
       }
 
       document.documentElement.lang = language;
 
-      panels.forEach((panel) => {
-        panel.hidden =
-          panel.dataset.language !== language;
+      panels.forEach(function (panel) {
+
+        const selected =
+          panel.dataset.language === language;
+
+        panel.hidden = !selected;
+
+        panel.setAttribute(
+          "aria-hidden",
+          String(!selected)
+        );
+
       });
 
-      buttons.forEach((button) => {
+      buttons.forEach(function (button) {
+
         const selected =
           button.dataset.setLanguage === language;
 
@@ -1695,6 +4106,7 @@
           "aria-pressed",
           String(selected)
         );
+
       });
 
       document.title =
@@ -1703,35 +4115,121 @@
           : "Morse Code Translator - Privacy Policy";
 
       if (savePreference) {
+
         try {
+
           window.localStorage.setItem(
             storageKey,
             language
           );
-        } catch (_) {
-          // Language switching still works.
+
+        } catch (error) {
+
+          // Language switching remains available
+          // when local storage is unavailable.
+
         }
+
       }
+
     }
 
-    buttons.forEach((button) => {
-      button.addEventListener("click", () => {
+    function scrollToPageTop() {
+
+      const reducedMotion =
+        window.matchMedia &&
+        window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+      window.scrollTo({
+        top: 0,
+        behavior: reducedMotion ? "auto" : "smooth"
+      });
+
+    }
+
+    buttons.forEach(function (button) {
+
+      button.addEventListener("click", function () {
+
+        if (window.location.hash) {
+
+          try {
+
+            history.replaceState(
+              null,
+              "",
+              window.location.pathname +
+              window.location.search
+            );
+
+          } catch (error) {
+
+            // Language switching remains available.
+
+          }
+
+        }
+
         setLanguage(
           button.dataset.setLanguage,
           true
         );
 
-        window.scrollTo({
-          top: 0,
-          behavior: "smooth"
-        });
+        scrollToPageTop();
+
       });
+
+    });
+
+    window.addEventListener("hashchange", function () {
+
+      const hash = window.location.hash;
+
+      if (hash.startsWith("#ko-")) {
+        setLanguage("ko", false);
+      }
+
+      if (hash.startsWith("#en-")) {
+        setLanguage("en", false);
+      }
+
+      const target =
+        document.getElementById(hash.slice(1));
+
+      if (target) {
+
+        target.scrollIntoView({
+          block: "start"
+        });
+
+      }
+
     });
 
     setLanguage(
       detectInitialLanguage(),
       false
     );
+
+    const initialHash = window.location.hash;
+
+    if (initialHash) {
+
+      const target =
+        document.getElementById(initialHash.slice(1));
+
+      if (target) {
+
+        target.scrollIntoView({
+          block: "start"
+        });
+
+      }
+
+    }
+
   })();
 </script>
 
