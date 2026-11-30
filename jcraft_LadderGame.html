@@ -7,10 +7,8 @@
 
   <meta name="robots" content="index, follow">
 
-  <meta
-    name="description"
-    content="Privacy Policy for Ladder Game Random Picker by JCraft Studio."
-  >
+  <meta name="description"
+        content="Privacy Policy for Ladder Game Random Picker by JCraft Studio.">
 
   <title>
     Privacy Policy - Ladder Game Random Picker
@@ -18,6 +16,7 @@
 
   <style>
     :root {
+      color-scheme: light;
       --background: #f8fafc;
       --surface: #ffffff;
       --text: #1f2937;
@@ -33,10 +32,13 @@
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       padding: 0;
-
       font-family:
         -apple-system,
         BlinkMacSystemFont,
@@ -44,10 +46,10 @@
         Helvetica,
         "Noto Sans KR",
         sans-serif;
-
       line-height: 1.75;
       color: var(--text);
       background: var(--background);
+      overflow-wrap: break-word;
     }
 
     .container {
@@ -87,6 +89,14 @@
     h3 {
       font-size: 18px;
       margin-top: 24px;
+      margin-bottom: 10px;
+    }
+
+    h4 {
+      font-size: 16px;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
     }
 
     p,
@@ -109,6 +119,13 @@
     a {
       color: var(--primary);
       overflow-wrap: anywhere;
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 3px;
     }
 
     .muted {
@@ -124,6 +141,14 @@
       margin: 18px 0;
     }
 
+    .notice p:first-child {
+      margin-top: 0;
+    }
+
+    .notice p:last-child {
+      margin-bottom: 0;
+    }
+
     .lang-links {
       margin: 18px 0 28px;
       display: flex;
@@ -134,18 +159,17 @@
     .lang-button {
       appearance: none;
       display: inline-block;
-
       border: 1px solid #c7d2fe;
       border-radius: 999px;
-
       background: #eef2ff;
       color: var(--primary-dark);
-
       padding: 9px 16px;
-
       font-size: 14px;
       font-weight: 700;
       cursor: pointer;
+      transition:
+        background .2s ease,
+        border-color .2s ease;
     }
 
     .lang-button.active {
@@ -162,10 +186,16 @@
       display: none !important;
     }
 
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 16px 0;
+    }
+
     .data-table {
       width: 100%;
+      min-width: 440px;
       border-collapse: collapse;
-      margin: 16px 0;
       font-size: 14px;
     }
 
@@ -191,6 +221,11 @@
       font-size: 13px;
     }
 
+    .footer p {
+      margin: 5px 0;
+      font-size: 13px;
+    }
+
     @media (max-width: 640px) {
       .container {
         padding: 18px 12px 36px;
@@ -209,12 +244,43 @@
         font-size: 20px;
       }
 
-      .data-table {
-        display: block;
-        overflow-x: auto;
+      h3 {
+        font-size: 17px;
+      }
+
+      h4 {
+        font-size: 15px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .lang-button {
+        transition: none;
       }
     }
   </style>
+
+  <noscript>
+    <style>
+      .language-panel[hidden] {
+        display: block !important;
+      }
+
+      .lang-links {
+        display: none;
+      }
+
+      #ko {
+        margin-top: 40px;
+        padding-top: 24px;
+        border-top: 2px solid #e5e7eb;
+      }
+    </style>
+  </noscript>
 </head>
 
 <body>
@@ -223,32 +289,36 @@
 
   <div class="card">
 
+    <!-- HEADER -->
+
     <header>
+
       <h1 id="page-title">
         Privacy Policy
       </h1>
 
       <p class="muted">
-        App: Ladder Game Random Picker
+        App / 앱: Ladder Game Random Picker
       </p>
 
       <p class="muted">
-        Developer: JCraft Studio
+        Developer / 개발자: JCraft Studio
       </p>
 
-      <p class="muted">
-        Last updated: November 4, 2026
+      <p class="muted" id="last-updated">
+        Last updated: November 30, 2026
       </p>
 
-      <nav
-        class="lang-links"
-        aria-label="Language selection">
+      <nav class="lang-links"
+           aria-label="Language selection">
 
         <button
           type="button"
-          class="lang-button"
+          class="lang-button active"
           id="btn-en"
-          onclick="showLanguage('en')">
+          data-language="en"
+          aria-pressed="true"
+          aria-controls="en">
           English
         </button>
 
@@ -256,20 +326,30 @@
           type="button"
           class="lang-button"
           id="btn-ko"
-          onclick="showLanguage('ko')">
+          data-language="ko"
+          aria-pressed="false"
+          aria-controls="ko">
           한국어
         </button>
 
       </nav>
+
     </header>
 
     <!-- ===================================== -->
     <!-- ENGLISH PRIVACY POLICY                -->
     <!-- ===================================== -->
 
-    <div id="en" class="language-panel">
+    <div id="en"
+         class="language-panel"
+         lang="en">
 
       <div class="notice">
+
+        <p>
+          <strong>Important Privacy Notice</strong>
+        </p>
+
         <p>
           This Privacy Policy explains how
           <strong>Ladder Game Random Picker</strong>,
@@ -279,80 +359,180 @@
         </p>
 
         <p>
-          The App processes ladder game
-          information locally.
-          Third-party advertising services
-          may separately process certain
-          device and advertising information.
+          Participant names, result labels,
+          ladder game results, and local history
+          are generally processed on the user's device.
         </p>
+
+        <p>
+          Unity LevelPlay and Meta Audience Network
+          may separately process certain device
+          and advertising-related information.
+        </p>
+
+        <p>
+          The App may use the Google Play
+          Age Signals API to support compliance
+          with applicable laws and the provision
+          of age-appropriate App experiences.
+        </p>
+
+        <p>
+          If advertising SDKs, App functionality,
+          or data processing practices change,
+          this Privacy Policy and applicable
+          Google Play Data safety disclosures
+          will be reviewed and updated accordingly.
+        </p>
+
       </div>
+
+      <!-- 1. APP OVERVIEW -->
 
       <h3>1. App Overview</h3>
 
       <p>
         Ladder Game Random Picker is a
-        general-purpose utility for
-        generating random ladder game results.
+        general-purpose utility for generating
+        random ladder game results.
       </p>
 
       <p>
         Users may enter participant names
-        and result labels, generate a
-        random ladder, view the results,
-        and check recent result history.
+        and result labels, generate a random
+        ladder, view the results, and check
+        recent result history where available.
       </p>
 
       <p>
         The App is not a gambling,
-        betting, casino, lottery, or
-        real-money reward application.
+        betting, casino, lottery,
+        or real-money reward application.
       </p>
 
       <p>
-        It is intended for casual
-        random selection and general
-        entertainment or utility purposes.
-      </p>
-
-      <h3>2. Information Not Directly Collected</h3>
-
-      <p>
-        The App does not require
-        account registration or
-        user authentication.
+        It does not provide monetary betting,
+        gambling transactions, cash withdrawals,
+        or real-money prize distribution.
       </p>
 
       <p>
-        JCraft Studio does not require
-        users to provide their real name,
-        email address, phone number,
-        postal address, government ID,
-        password, or payment information
-        to use the core App features.
+        The App is intended for casual
+        random selection, everyday decision-making,
+        general entertainment, and utility purposes.
       </p>
 
       <p>
-        Participant names and result
-        labels entered for ladder games
-        are processed locally
-        on the user's device.
+        The Developer values user privacy
+        and seeks to provide the App's features
+        without requiring unnecessary
+        personal information.
+      </p>
+
+      <!-- 2. INFORMATION -->
+
+      <h3>2. Information Handled by the App</h3>
+
+      <h4>2.1 Information Not Directly Required</h4>
+
+      <p>
+        The App does not require account
+        registration or user authentication
+        to provide its core functionality.
       </p>
 
       <p>
-        The Developer does not
-        intentionally transmit
-        this information to a
-        developer-operated server.
+        JCraft Studio does not require users
+        to provide the following information
+        to use the App's basic features:
+      </p>
+
+      <ul>
+        <li>Real names.</li>
+        <li>Email addresses.</li>
+        <li>Telephone numbers.</li>
+        <li>Postal addresses.</li>
+        <li>Government identification numbers.</li>
+        <li>Exact dates of birth.</li>
+        <li>Identity documents or photographs of identity documents.</li>
+        <li>Account passwords.</li>
+        <li>Payment or financial information.</li>
+      </ul>
+
+      <h4>2.2 Participant Names and Result Labels</h4>
+
+      <p>
+        Participant names and result labels
+        entered for ladder games are processed
+        locally on the user's device.
       </p>
 
       <p>
-        Users should avoid entering
-        unnecessary personal or
-        sensitive information about
-        themselves or other individuals.
+        The Developer does not intentionally
+        transmit this information to a
+        separate developer-operated server.
       </p>
+
+      <p>
+        Participant names, result labels,
+        generated results, and ladder game
+        history are not used by the Developer
+        for advertising targeting, marketing,
+        user tracking, profiling, or advertising
+        revenue optimization.
+      </p>
+
+      <p>
+        Users should avoid entering unnecessary
+        personal or sensitive information about
+        themselves, children, or other individuals.
+      </p>
+
+      <p>
+        Where practical, users are encouraged
+        to use nicknames, initials, or other
+        non-identifying labels instead of real names.
+      </p>
+
+      <h4>2.3 Age-Related Information</h4>
+
+      <p>
+        To support compliance with applicable
+        laws and age-appropriate App experiences,
+        the App may process age ranges,
+        age-related status information,
+        and related signals provided through
+        the Google Play Age Signals API.
+      </p>
+
+      <p>
+        If age-related information cannot be
+        obtained through Google Play, users
+        may be asked to confirm whether they
+        are adults, where permitted by
+        applicable laws and platform requirements.
+      </p>
+
+      <p>
+        The Developer does not directly request
+        exact dates of birth, identity documents,
+        government identification numbers,
+        or photographs of identity documents
+        for this purpose.
+      </p>
+
+      <p>
+        Further details regarding the purposes,
+        limitations, and safeguards associated
+        with age-related information are provided
+        in Section 7 of this Privacy Policy.
+      </p>
+
+      <!-- 3. LOCAL DATA -->
 
       <h3>3. Local Data Stored on the Device</h3>
+
+      <h4>3.1 Locally Stored Information</h4>
 
       <p>
         The App may store the following
@@ -362,32 +542,35 @@
 
       <ul>
         <li>
-          Recent ladder game
-          results and history
+          Recent ladder game results and history.
         </li>
 
         <li>
-          Participant names and
-          result labels when saved
-          as part of App records
+          Participant names and result labels
+          when saved as part of App records.
         </li>
 
         <li>
-          Selected language settings
+          Selected language settings.
         </li>
 
         <li>
-          Display theme preferences
+          Display theme preferences.
         </li>
 
         <li>
-          Advertising display counters
-          and App usage-related settings
+          Advertising display counters and
+          locally stored advertising interval values.
         </li>
 
         <li>
-          Other local preferences
-          required for App functions
+          Local values related to
+          advertising restrictions.
+        </li>
+
+        <li>
+          Other local preferences required
+          for App functionality.
         </li>
       </ul>
 
@@ -397,521 +580,1502 @@
       </p>
 
       <p>
-        It may be removed by clearing
-        application storage through
-        Android settings or by
+        The information is used to provide
+        ladder game functionality, preserve
+        saved history, maintain preferences,
+        and manage App operation.
+      </p>
+
+      <p>
+        The Developer does not operate a
+        separate user account database
+        containing this locally stored
+        ladder game information.
+      </p>
+
+      <h4>3.2 Local Data Retention and Deletion</h4>
+
+      <p>
+        Locally stored results and preferences
+        may remain on the device for as long as
+        necessary to provide App functionality,
+        or until deleted by the user,
+        through App uninstallation,
+        or by operating system storage management.
+      </p>
+
+      <p>
+        Users may delete saved ladder game
+        history through available App functions.
+      </p>
+
+      <p>
+        Local App data may also be removed
+        by clearing application storage
+        through Android settings or by
         uninstalling the App.
       </p>
 
       <p>
-        Android backup and restoration
-        functions may affect whether
-        certain local data is restored.
+        Android backup and restoration functions
+        may affect whether certain local
+        information is restored.
       </p>
+
+      <p>
+        Information separately copied,
+        exported, or shared by the user
+        may remain outside the App's
+        private storage.
+      </p>
+
+      <h4>3.3 Retention of Age-Related Information</h4>
+
+      <p>
+        Age-related status information is
+        processed locally to the extent necessary
+        for compliance with applicable laws
+        and the provision of age-appropriate
+        App experiences.
+      </p>
+
+      <p>
+        Where necessary for age-related
+        safeguards, the App may maintain
+        relevant status information locally
+        for the period required to apply
+        those safeguards.
+      </p>
+
+      <p>
+        The Developer does not operate a
+        separate external server or user age
+        database for storing Google Play
+        Age Signals information.
+      </p>
+
+      <h4>3.4 Privacy Policy Website</h4>
+
+      <p>
+        This Privacy Policy webpage may use
+        browser Local Storage to remember
+        the user's preferred display language.
+      </p>
+
+      <p>
+        This language preference is not used
+        for advertising targeting,
+        user tracking, or profiling.
+      </p>
+
+      <p>
+        Users may remove the saved language
+        preference by clearing browser site data.
+      </p>
+
+      <p>
+        The website hosting provider may
+        process IP addresses and technical
+        access information for website
+        delivery, stability, and security.
+      </p>
+
+      <!-- 4. ADVERTISING -->
 
       <h3>4. Advertising</h3>
 
       <p>
-        The App uses
+        The App's updated advertising
+        configuration uses
         <strong>Unity LevelPlay</strong>
         for advertising mediation and
-        <strong>Unity Ads</strong>
+        <strong>Meta Audience Network</strong>
         for advertisement delivery.
       </p>
 
       <p>
-        Unity LevelPlay is an
-        advertising mediation
-        platform that manages
-        advertising requests and
-        mediation operations.
+        Unity LevelPlay is an advertising
+        mediation platform that manages
+        advertising requests, connected
+        advertising networks, advertising formats,
+        performance measurement,
+        and related operations.
       </p>
 
       <p>
-        Unity Ads is an advertising
-        service that provides
+        Meta Audience Network is a
+        third-party advertising service
+        that provides advertisements
+        within the App.
+      </p>
+
+      <p>
+        These services may process certain
+        information for advertisement delivery,
+        performance measurement, personalization,
+        fraud prevention, security,
+        and related advertising operations.
+      </p>
+
+      <h4>4.1 Advertising-Related Information</h4>
+
+      <p>
+        Depending on SDK versions,
+        advertising configuration,
+        device settings, region,
+        user privacy choices,
+        and applicable laws,
+        processed information may include:
+      </p>
+
+      <div class="table-wrap">
+
+        <table class="data-table">
+
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Examples</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Advertising identifiers</td>
+              <td>
+                Android Advertising ID
+                and other permitted identifiers
+              </td>
+              <td>
+                Ad delivery, measurement,
+                and frequency management
+              </td>
+            </tr>
+
+            <tr>
+              <td>Network information</td>
+              <td>
+                IP address and approximate
+                IP-based location
+              </td>
+              <td>
+                Ad delivery and service security
+              </td>
+            </tr>
+
+            <tr>
+              <td>Device information</td>
+              <td>
+                Device manufacturer, model,
+                operating system, and version
+              </td>
+              <td>
+                Ad compatibility and service operation
+              </td>
+            </tr>
+
+            <tr>
+              <td>Application information</td>
+              <td>
+                App identifiers, version,
+                and related technical information
+              </td>
+              <td>
+                Advertising service operation
+              </td>
+            </tr>
+
+            <tr>
+              <td>Advertisement interactions</td>
+              <td>
+                Ad requests, impressions,
+                clicks, and advertising events
+              </td>
+              <td>
+                Advertising performance measurement
+              </td>
+            </tr>
+
+            <tr>
+              <td>Diagnostic information</td>
+              <td>
+                Crashes, performance information,
+                errors, and SDK diagnostics
+              </td>
+              <td>
+                Stability and troubleshooting
+              </td>
+            </tr>
+
+            <tr>
+              <td>Security-related information</td>
+              <td>
+                Technical information used
+                for fraud prevention
+              </td>
+              <td>
+                Security and fraud prevention
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        Actual information processed may vary
+        depending on the advertising SDK
+        configuration, service provider,
+        device environment, privacy preferences,
+        and applicable legal requirements.
+      </p>
+
+      <p>
+        Advertising-related information
+        is distinct from participant names,
+        result labels, generated ladder results,
+        and locally stored game history.
+      </p>
+
+      <h4>4.2 Advertising Formats</h4>
+
+      <p>
+        The current advertising configuration
+        may provide the following advertisements:
+      </p>
+
+      <ul>
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
+      </ul>
+
+      <p>
+        Advertising availability and display
+        intervals may vary according to
+        App settings, advertising availability,
+        user protection measures,
+        applicable laws, and advertising
+        service policies.
+      </p>
+
+      <p>
+        If advertising functionality
+        is restricted or advertisements
+        cannot be loaded, users may continue
+        using the App's basic ladder
+        game features.
+      </p>
+
+      <h4>4.3 Unity LevelPlay</h4>
+
+      <p>
+        Unity LevelPlay supports advertising
+        mediation, advertising requests,
+        advertising format management,
+        performance reporting, and related
+        monetization operations.
+      </p>
+
+      <p>
+        Device identifiers, network information,
+        advertisement events, and technical
+        diagnostics may be processed as part
+        of these advertising services.
+      </p>
+
+      <h4>4.4 Meta Audience Network</h4>
+
+      <p>
+        Meta Audience Network provides
         advertisements within the App.
       </p>
 
       <p>
-        These services may process
-        certain information for
-        advertisement delivery,
-        performance measurement,
-        fraud prevention,
-        security, and related
-        advertising operations.
+        Meta and relevant advertising
+        technology partners may process
+        information for advertisement delivery,
+        advertising personalization,
+        performance measurement, security,
+        fraud prevention, and related
+        advertising service operations.
       </p>
 
-      <h3>4.1 Advertising-Related Information</h3>
-
       <p>
-        Depending on the SDK version,
-        device settings, region,
-        user privacy choices,
-        and applicable laws,
-        information processed may include:
+        Meta's processing practices are
+        governed by its official privacy
+        policy and applicable policies.
       </p>
 
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>Category</th>
-            <th>Examples</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Advertising identifiers</td>
-            <td>
-              Android Advertising ID
-              and other permitted identifiers
-            </td>
-          </tr>
-          <tr>
-            <td>Network information</td>
-            <td>
-              IP address and approximate
-              IP-based location
-            </td>
-          </tr>
-          <tr>
-            <td>Device information</td>
-            <td>
-              Device model,
-              operating system,
-              and technical information
-            </td>
-          </tr>
-          <tr>
-            <td>Advertisement interactions</td>
-            <td>
-              Impressions, clicks,
-              and advertising events
-            </td>
-          </tr>
-          <tr>
-            <td>Diagnostic information</td>
-            <td>
-              Crashes, performance,
-              and SDK diagnostics
-            </td>
-          </tr>
-          <tr>
-            <td>Security-related information</td>
-            <td>
-              Technical information
-              used for fraud prevention
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <h4>4.5 Advertising Personalization and Privacy Choices</h4>
 
       <p>
-        Actual information processed
-        may vary depending on the
-        advertising SDK configuration
-        and applicable privacy requirements.
+        Personalized or non-personalized
+        advertisements may be displayed
+        depending on device settings,
+        user region, privacy choices,
+        and applicable legal requirements.
       </p>
 
-      <h3>4.2 Unity Privacy Resources</h3>
+      <p>
+        Users may use supported Android
+        advertising privacy controls,
+        including available options to
+        delete or reset the Advertising ID.
+      </p>
 
       <p>
-        For more information about
-        Unity's privacy practices,
-        please review:
+        Certain jurisdictions may require
+        user consent or additional privacy
+        safeguards for advertising-related
+        data processing.
+      </p>
+
+      <p>
+        Restricting personalized advertising
+        does not necessarily disable all
+        advertisements. Non-personalized
+        advertisements may remain available.
+      </p>
+
+      <div class="notice">
+
+        <p>
+          <strong>
+            Restrictions on the Advertising Use
+            of Age Information and Ladder Game Data
+          </strong>
+        </p>
+
+        <p>
+          The Developer does not directly
+          provide age signals received through
+          the Google Play Age Signals API
+          or age-related status information
+          confirmed within the App to
+          Meta Audience Network,
+          Unity LevelPlay, or other
+          advertising networks.
+        </p>
+
+        <p>
+          Such age-related information
+          is not used for personalized
+          advertisement selection,
+          advertising targeting,
+          marketing, user tracking,
+          user profiling, general service analytics,
+          age-based advertising performance analysis,
+          or advertising revenue optimization.
+        </p>
+
+        <p>
+          Participant names, result labels,
+          generated ladder game results,
+          and locally stored game history
+          are not provided to advertising
+          services for advertising targeting
+          or personalized advertisement selection.
+        </p>
+
+        <p>
+          Age-related information processing
+          is subject to the protective purposes
+          and limitations described in Section 7.
+        </p>
+
+      </div>
+
+      <h4>4.6 Official Privacy Resources</h4>
+
+      <p>
+        For further information about
+        advertising and platform data
+        processing, please review the
+        following official resources:
       </p>
 
       <ul>
+
         <li>
-          <a
-            href="https://unity.com/legal/privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
+          <a href="https://unity.com/legal/privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
             Unity Privacy Policy
           </a>
         </li>
 
         <li>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
-            target="_blank"
-            rel="noopener noreferrer">
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity Game Player and App User Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+             target="_blank"
+             rel="noopener noreferrer">
             Unity Game Player and App User Privacy FAQ
           </a>
         </li>
+
+        <li>
+          <a href="https://www.facebook.com/privacy/policy/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.facebook.com/audiencenetwork/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Audience Network
+          </a>
+        </li>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
       </ul>
 
+      <h4>4.7 Previous App Versions</h4>
+
       <p>
-        If additional advertising
-        networks are integrated
-        in the future, this
-        Privacy Policy will be
-        reviewed and updated
-        as necessary.
+        Previously distributed App versions
+        may have used legacy advertising
+        networks, including Unity Ads.
       </p>
+
+      <p>
+        If users continue using an earlier
+        version, the privacy policies and
+        data processing practices of advertising
+        services included in that version
+        may apply.
+      </p>
+
+      <p>
+        If advertising networks or
+        data processing practices change,
+        this Privacy Policy will be reviewed
+        and updated as necessary.
+      </p>
+
+      <!-- 5. THIRD-PARTY SERVICES -->
 
       <h3>5. Third-Party Services</h3>
 
       <p>
-        The App may use the
-        following third-party
-        technologies and services
-        where applicable:
+        The App may use the following
+        third-party technologies and
+        services where applicable:
       </p>
 
-      <ul>
-        <li>
-          Unity LevelPlay
-          for advertising mediation
-        </li>
+      <div class="table-wrap">
 
-        <li>
-          Unity Ads for
-          advertisement delivery
-        </li>
+        <table class="data-table">
 
-        <li>
-          Android platform services
-          and Google Play-related
-          services required for
-          supported App functionality
-        </li>
-      </ul>
+          <thead>
+            <tr>
+              <th scope="col">Service</th>
+              <th scope="col">Purpose</th>
+              <th scope="col">Privacy Policy</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Unity LevelPlay</td>
+              <td>Advertising mediation</td>
+              <td>
+                <a href="https://unity.com/legal/privacy-policy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Meta Audience Network</td>
+              <td>
+                Banner and interstitial advertising
+              </td>
+              <td>
+                <a href="https://www.facebook.com/privacy/policy/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play Age Signals</td>
+              <td>
+                Legal compliance and
+                age-appropriate App experiences
+              </td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Android and Google Play</td>
+              <td>
+                App distribution and
+                supported platform functionality
+              </td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
 
       <p>
-        These third-party providers
-        may process relevant technical
-        or advertising-related
-        information according to
-        their respective privacy
-        policies and terms.
+        These third-party providers may
+        process relevant technical,
+        platform-related, or advertising
+        information according to their
+        respective privacy policies,
+        terms, and applicable laws.
       </p>
+
+      <p>
+        The purposes and limitations
+        associated with Google Play
+        Age Signals information are
+        described separately in Section 7.
+      </p>
+
+      <!-- 6. EXTERNAL LINKS -->
 
       <h3>6. External Links</h3>
 
       <p>
-        Advertisements displayed
-        within the App may contain
-        links to external websites,
-        Google Play application
-        listings, or other
-        third-party services.
+        Advertisements displayed within
+        the App may contain links to
+        external websites,
+        Google Play application listings,
+        or other third-party services.
       </p>
 
       <p>
         If users open an external link,
-        the privacy policies and
-        terms of that external
-        service will apply.
+        the privacy policies and terms
+        of that external service will apply.
       </p>
 
       <p>
-        The Developer does not
-        directly control the
-        privacy practices or
-        content of independent
-        third-party websites.
+        This Privacy Policy webpage may
+        also contain links to the official
+        privacy resources of Unity,
+        Meta, and Google.
+      </p>
+
+      <p>
+        The Developer does not directly
+        control all content or independent
+        privacy practices of third-party
+        websites and external services.
+      </p>
+
+      <p>
+        Users are encouraged to review
+        the reliability and applicable
+        policies of external services
+        before submitting personal information,
+        making payments, or conducting
+        other transactions.
       </p>
 
       <p>
         This does not exclude any
-        obligations imposed on
-        the Developer by
-        applicable law.
+        obligations imposed on the Developer
+        by applicable law.
       </p>
 
-      <h3>7. Children's Privacy</h3>
+      <!-- 7. AGE SIGNALS -->
+
+      <h3>7. Children's and Underage Users' Privacy</h3>
 
       <p>
-        The App is not
-        specifically designed
-        for children under
+        The App is a general-purpose
+        ladder game and random selection
+        utility and is not specifically
+        designed for children under
         the age of 13.
       </p>
 
       <p>
-        It does not intentionally
-        request children to submit
-        directly identifying
-        personal information.
+        It does not intentionally require
+        children to submit directly
+        identifying personal information
+        for its basic functionality.
       </p>
 
       <p>
-        Users are encouraged
-        not to enter unnecessary
-        personal or sensitive
-        information about children
+        Users are encouraged not to
+        enter unnecessary personal or
+        sensitive information about children
         or other individuals.
       </p>
 
       <p>
-        If a parent or guardian
-        has concerns regarding
-        information entered by
-        a child, they may contact
+        Advertising-related data processing
+        is subject to applicable privacy laws,
+        Google Play policies, and advertising
+        service configurations.
+      </p>
+
+      <h4>7.1 Google Play Age Signals API</h4>
+
+      <p>
+        The App may use the Google Play
+        Age Signals API to support
+        compliance with applicable laws
+        and the provision of age-appropriate
+        App experiences.
+      </p>
+
+      <p>
+        Age ranges, age-related status
+        information, and related signals
+        provided by Google Play are
+        processed locally to the extent
+        necessary for these purposes.
+      </p>
+
+      <p>
+        The availability and contents
+        of age signals may depend on
+        the user's region, Google Play settings,
+        account status, and applicable laws.
+      </p>
+
+      <h4>7.2 Age Checks and User Protection</h4>
+
+      <p>
+        The App may restrict advertising
+        functionality based on age-related
+        status to protect underage users.
+      </p>
+
+      <p>
+        When a user is identified as
+        underage, or when required age
+        confirmation cannot be completed,
+        the App is designed to prevent
+        application-initiated advertising SDK
+        initialization and advertising requests
+        while the restriction applies.
+      </p>
+
+      <p>
+        If age confirmation through
+        Google Play is unavailable,
+        the App may ask users to confirm
+        whether they are adults,
+        where permitted by applicable
+        laws and platform requirements.
+      </p>
+
+      <p>
+        Self-reported age confirmation
+        is based on the user's response
+        and does not replace separate
+        age verification procedures
+        required by applicable law.
+      </p>
+
+      <p>
+        Users who do not complete age
+        confirmation or whose advertising
+        functionality is restricted
+        may continue using the App's
+        basic functionality.
+      </p>
+
+      <p>
+        These basic features include:
+      </p>
+
+      <ul>
+        <li>Entering participant names.</li>
+        <li>Entering result labels.</li>
+        <li>Generating random ladder games.</li>
+        <li>Viewing generated ladder game results.</li>
+        <li>Managing available result history.</li>
+        <li>Changing language and display preferences.</li>
+      </ul>
+
+      <p>
+        Advertising restrictions are not
+        intended to alter the underlying
+        random ladder generation process
+        or the resulting participant assignments.
+      </p>
+
+      <h4>
+        7.3 Purpose and Limitations of Age-Related Information Use
+      </h4>
+
+      <div class="notice">
+
+        <p>
+          <strong>
+            Purpose Limitation of Age-Related Information
+          </strong>
+        </p>
+
+        <p>
+          The Developer processes age-related
+          information received through the
+          Google Play Age Signals API solely
+          for compliance with applicable laws
+          and the provision of age-appropriate
+          App experiences.
+        </p>
+
+        <p>
+          The Developer does not use
+          such information for unrelated
+          commercial, advertising targeting,
+          marketing, profiling, or analytics purposes.
+        </p>
+
+        <p>
+          The App's protective measures
+          include the restrictions on
+          advertising exposure for
+          underage users described in Section 7.2.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer applies the following
+        privacy principles when processing
+        age-related information:
+      </p>
+
+      <ul>
+
+        <li>
+          No direct collection of exact
+          dates of birth, government
+          identification numbers, identity documents,
+          or photographs of identity documents.
+        </li>
+
+        <li>
+          No transmission of age signals
+          to a separate developer-operated server.
+        </li>
+
+        <li>
+          No separate user age database
+          for storing age signals.
+        </li>
+
+        <li>
+          No direct provision of age signals
+          or age-related status information
+          to Meta Audience Network,
+          Unity LevelPlay, or other
+          advertising networks.
+        </li>
+
+        <li>
+          No use of age signals for
+          advertising targeting or
+          personalized advertisement selection.
+        </li>
+
+        <li>
+          No use of age signals for
+          marketing, user tracking,
+          or user profiling.
+        </li>
+
+        <li>
+          No use of age signals for
+          general service analytics
+          or commercial user statistics.
+        </li>
+
+        <li>
+          No use of age signals to analyze
+          advertising revenue, click-through
+          rates, or advertising performance
+          by age group.
+        </li>
+
+        <li>
+          No use of age signals for
+          advertising revenue optimization
+          or commercial user segmentation.
+        </li>
+
+        <li>
+          No sale of age signals or
+          provision of such signals as
+          a separate commercial data product.
+        </li>
+
+        <li>
+          No combination of age signals
+          with participant names,
+          result labels, ladder game results,
+          or local history to create
+          commercial user profiles.
+        </li>
+
+        <li>
+          No use of age signals to
+          alter, manipulate, or determine
+          the random ladder game results
+          or participant assignments.
+        </li>
+
+        <li>
+          Processing of age-related
+          information is limited to
+          what is necessary for legal
+          compliance and age-appropriate
+          user protection.
+        </li>
+
+      </ul>
+
+      <p>
+        The Developer may operate and
+        improve age-related safeguards
+        in accordance with applicable
+        laws and Google Play requirements,
+        including necessary adjustments
+        when laws or platform policies change.
+      </p>
+
+      <h4>7.4 Parents and Legal Guardians</h4>
+
+      <p>
+        If a parent or legal guardian
+        has concerns regarding children's
+        or underage users' personal
+        information, they may contact
         the Developer through the
         contact information displayed
         on Google Play.
       </p>
 
       <p>
-        Advertising data processing
-        is subject to applicable
-        privacy laws, Google Play
-        policies, and advertising
-        service configurations.
+        Relevant concerns will be
+        reviewed in accordance with
+        applicable legal requirements
+        and procedures.
       </p>
 
-      <h3>8. Data Sharing</h3>
+      <h4>7.5 Official Google Resources</h4>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- 8. DATA SHARING -->
+
+      <h3>8. Data Sharing and International Processing</h3>
+
+      <h4>8.1 Data Sharing and Sale by the Developer</h4>
 
       <p>
-        JCraft Studio does not
-        sell participant names,
-        result labels, or ladder
-        game records entered or
-        generated within the App.
+        JCraft Studio does not sell
+        participant names, result labels,
+        ladder game results, locally
+        stored history, or age confirmation
+        information entered or generated
+        within the App.
       </p>
 
       <p>
-        Such locally processed
-        data is not intentionally
+        Such locally processed ladder
+        game data is not intentionally
         transmitted to a separate
         developer-operated server.
       </p>
 
       <p>
-        However, Unity and its
-        relevant advertising
-        technology partners
-        may process or share
-        advertising-related
-        information.
+        Age signals received through
+        the Google Play Age Signals API
+        and age-related status information
+        confirmed within the App are
+        not transmitted to the Developer's
+        separate external server or directly
+        provided to advertising networks.
+      </p>
+
+      <h4>8.2 Third-Party Advertising Services</h4>
+
+      <p>
+        Unity LevelPlay, Meta Audience Network,
+        and relevant advertising technology
+        partners may process or share
+        advertising-related information.
       </p>
 
       <p>
-        Such information may
-        include advertising
-        identifiers, IP addresses,
-        device information,
-        advertising interactions,
-        and diagnostic information.
+        Such information may include:
+      </p>
+
+      <ul>
+        <li>Advertising and permitted device identifiers.</li>
+        <li>IP addresses and network information.</li>
+        <li>Device and App information.</li>
+        <li>Advertisement impressions and clicks.</li>
+        <li>Advertising measurement information.</li>
+        <li>Technical and diagnostic information.</li>
+        <li>Security and fraud-prevention information.</li>
+      </ul>
+
+      <p>
+        Such processing is subject to
+        the relevant providers' privacy
+        policies and applicable laws.
+      </p>
+
+      <h4>8.3 Information Shared by Users</h4>
+
+      <p>
+        If users intentionally copy,
+        capture screenshots, or share
+        ladder game information with
+        other individuals or external
+        services, that information may
+        be processed independently of
+        the App's local storage.
       </p>
 
       <p>
-        Data may also be disclosed
-        where required by
-        applicable legal obligations
-        or lawful requests.
+        Information shared with third-party
+        services may be subject to their
+        respective privacy policies.
       </p>
+
+      <h4>8.4 International Data Processing</h4>
+
+      <p>
+        Global service providers,
+        including Unity, Meta, and Google,
+        may process relevant information
+        outside the user's country
+        of residence in accordance with
+        their privacy policies and
+        applicable laws.
+      </p>
+
+      <p>
+        Details regarding data processing
+        locations, retention practices,
+        international transfers, and
+        safeguards are available through
+        the relevant providers'
+        official privacy resources.
+      </p>
+
+      <p>
+        The Developer does not transmit
+        participant names, result labels,
+        ladder game history, or age
+        signals internationally for
+        storage on a separate
+        developer-operated server.
+      </p>
+
+      <h4>8.5 Legal Obligations</h4>
+
+      <p>
+        Information may be processed
+        or disclosed where required
+        by applicable legal obligations
+        or lawful requests, subject to
+        applicable laws and relevant
+        platform requirements.
+      </p>
+
+      <!-- 9. SECURITY -->
 
       <h3>9. Data Security</h3>
 
       <p>
-        The App is designed
-        to minimize unnecessary
-        collection of directly
-        identifying information.
+        The App is designed to minimize
+        unnecessary collection of
+        directly identifying information.
       </p>
 
       <p>
-        User-entered ladder
-        game data is generally
-        processed locally.
+        User-entered ladder game data
+        is generally processed locally
+        on the user's device.
       </p>
 
       <p>
-        Advertising-related data
-        processed through
-        third-party services
-        is subject to their
-        technical security
-        practices and safeguards.
+        The Developer seeks to apply
+        reasonable technical and
+        organizational safeguards to
+        protect information and support
+        stable App operation.
       </p>
 
       <p>
-        No electronic device,
-        software, storage,
-        network, or transmission
-        method can guarantee
-        absolute security.
+        Advertising-related data processed
+        through third-party services
+        is subject to their technical
+        security practices and safeguards.
       </p>
 
-      <h3>10. User Control and Deletion</h3>
+      <p>
+        Communications with external
+        services may use secure
+        communication methods provided
+        by those services and
+        Android platform safeguards.
+      </p>
 
       <p>
-        Users may manage
-        certain information
-        and privacy preferences
+        No electronic device, software,
+        storage, network, or transmission
+        method can guarantee absolute security.
+      </p>
+
+      <h4>9.1 Protection of Participant Information</h4>
+
+      <p>
+        Users should avoid entering
+        unnecessary personal information,
+        government identification numbers,
+        contact details, passwords,
+        financial information, or
+        confidential information into
+        participant name or result fields.
+      </p>
+
+      <p>
+        The App is not intended to
+        serve as a secure storage system
+        for sensitive personal information.
+      </p>
+
+      <p>
+        Users should exercise care when
+        storing or displaying participant
+        information on shared or
+        untrusted devices.
+      </p>
+
+      <!-- 10. USER RIGHTS -->
+
+      <h3>10. User Control, Privacy Rights, and Deletion</h3>
+
+      <h4>10.1 Available Privacy Options</h4>
+
+      <p>
+        Users may manage certain
+        information and privacy preferences
         through the following methods:
       </p>
 
       <ul>
+
         <li>
-          Delete ladder game
-          result history using
-          available App functions.
+          Delete ladder game result history
+          using available App functions.
         </li>
 
         <li>
-          Clear App storage
-          through Android settings.
+          Clear App storage through
+          Android settings.
         </li>
 
         <li>
-          Uninstall the App
-          to remove local data.
+          Uninstall the App to remove
+          App-specific local data.
         </li>
 
         <li>
-          Use supported Android
-          settings to manage or
-          delete the Advertising ID.
+          Use supported Android settings
+          to manage or delete the Advertising ID.
         </li>
 
         <li>
-          Use Unity advertising
-          privacy controls
-          where available.
+          Use privacy controls offered
+          by Unity and Meta, where available.
         </li>
 
         <li>
-          Contact the Developer
-          through the Google Play
-          developer contact information.
+          Clear browser site data
+          to remove the Privacy Policy
+          display language preference.
         </li>
+
+        <li>
+          Contact the Developer through
+          the Google Play developer
+          contact information.
+        </li>
+
       </ul>
 
       <p>
         Where required by law,
-        consent or privacy choice
-        mechanisms may be provided
-        for advertising-related
+        consent or privacy choice mechanisms
+        may be required for advertising-related
         data processing.
       </p>
 
       <p>
-        Restricting personalized
-        advertising does not
-        necessarily prevent all
-        advertisements from
-        being displayed.
+        Restricting personalized advertising
+        does not necessarily prevent
+        all advertisements from being displayed.
+      </p>
+
+      <h4>10.2 User Privacy Rights</h4>
+
+      <p>
+        Depending on applicable
+        privacy laws, users may have
+        the following rights:
+      </p>
+
+      <ul>
+        <li>
+          Access information about
+          personal data processing.
+        </li>
+
+        <li>
+          Request correction or
+          deletion of personal data.
+        </li>
+
+        <li>
+          Request restriction of or
+          object to personal data processing.
+        </li>
+
+        <li>
+          Withdraw consent where
+          processing is based on consent.
+        </li>
+
+        <li>
+          Request data portability
+          where applicable.
+        </li>
+
+        <li>
+          Submit complaints to relevant
+          privacy authorities.
+        </li>
+      </ul>
+
+      <h4>10.3 Third-Party Data Retention and Deletion</h4>
+
+      <p>
+        Information independently processed
+        by Unity, Meta, Google, and
+        relevant service providers
+        is subject to their respective
+        privacy policies, retention
+        practices, and deletion procedures.
       </p>
 
       <p>
-        Data independently
-        processed by Unity
-        and advertising partners
-        is subject to their
-        respective retention
-        and deletion policies.
+        Privacy requests regarding
+        data independently processed
+        by these providers may be
+        submitted through their official
+        privacy procedures.
       </p>
 
-      <h3>11. Disclaimer</h3>
+      <p>
+        For information processed by
+        the Developer, users may exercise
+        their rights or submit inquiries
+        using the contact information
+        described in Section 13.
+      </p>
+
+      <!-- 11. DISCLAIMER -->
+
+      <h3>11. Disclaimer, Lawful Use, and Intellectual Property</h3>
+
+      <h4>11.1 Random Ladder Game Results</h4>
 
       <p>
-        Random ladder results
-        generated by the App
-        are intended for general
-        utility and entertainment
-        purposes.
+        Random ladder game results
+        generated by the App are
+        intended for general utility
+        and entertainment purposes.
       </p>
 
       <p>
         The App does not provide
         certified, regulated,
-        legally supervised,
-        or cryptographically
-        verifiable random selection.
+        legally supervised, or
+        cryptographically verifiable
+        random selection.
       </p>
 
       <p>
-        The Developer does not
-        guarantee that every
-        randomly generated result
-        is suitable for every
+        Generated results may depend
+        on user-entered participant
+        information, result labels,
+        and the App's random
+        generation methods.
+      </p>
+
+      <p>
+        The Developer does not guarantee
+        that every randomly generated
+        result is suitable for every
         particular activity.
       </p>
 
       <p>
-        Users are responsible
-        for independently verifying
-        results and applicable
-        requirements before
-        using them for important
-        decisions or activities.
+        Users are responsible for
+        independently verifying results
+        and applicable requirements
+        before using them for important
+        decisions, official selections,
+        or other significant activities.
+      </p>
+
+      <h4>11.2 No Gambling or Real-Money Rewards</h4>
+
+      <p>
+        The App is not intended
+        to provide or facilitate
+        gambling, betting, casino games,
+        lottery transactions, monetary
+        wagering, or real-money rewards.
       </p>
 
       <p>
-        To the extent permitted
-        by applicable law,
-        the Developer limits
-        liability for losses
-        arising from technical
-        errors or reliance on
-        randomly generated results.
+        The App does not guarantee
+        monetary benefits, financial gains,
+        prizes, or any particular
+        randomly generated outcome.
       </p>
 
       <p>
-        Nothing in this policy
-        excludes liability
-        that cannot lawfully
-        be excluded or limited.
+        Users must comply with
+        applicable laws when using
+        randomly generated ladder
+        game results.
       </p>
+
+      <h4>11.3 Lawful Use and Limitation of Liability</h4>
+
+      <p>
+        Users must not use the App
+        to infringe third-party rights,
+        unlawfully disclose personal
+        information, or conduct
+        illegal activities.
+      </p>
+
+      <p>
+        The Developer seeks to maintain
+        reliable App operation but
+        does not guarantee error-free
+        functionality on every device
+        or in every environment.
+      </p>
+
+      <p>
+        Responsibility for incorrect
+        user input, inappropriate
+        reliance on generated results,
+        App misuse, technical errors,
+        or service interruptions
+        is determined by applicable laws.
+      </p>
+
+      <p>
+        To the extent permitted by
+        applicable law, the Developer's
+        liability may be limited.
+      </p>
+
+      <p>
+        Nothing in this Privacy Policy
+        excludes or limits liability
+        that cannot lawfully be
+        excluded or limited.
+      </p>
+
+      <h4>11.4 Intellectual Property and Trademarks</h4>
+
+      <p>
+        Rights in original software code,
+        interface design, graphics,
+        text, and other original
+        materials created for the App
+        belong to JCraft Studio
+        or their respective lawful
+        rights holders.
+      </p>
+
+      <p>
+        The Developer does not claim
+        separate ownership of participant
+        names, result labels, or other
+        content entered by users.
+      </p>
+
+      <p>
+        Unity, Unity LevelPlay,
+        Unity Ads, Meta,
+        Meta Audience Network,
+        Google Play, Google Play Age Signals,
+        and other third-party trademarks
+        and service names remain the
+        property of their respective owners.
+      </p>
+
+      <p>
+        References to third-party services
+        describe technologies used
+        by the App and do not imply
+        official affiliation, approval,
+        or sponsorship unless
+        expressly stated.
+      </p>
+
+      <!-- 12. POLICY CHANGES -->
 
       <h3>12. Changes to This Privacy Policy</h3>
 
       <p>
-        This Privacy Policy
-        may be updated when
-        App functionality,
+        This Privacy Policy may be
+        updated when App functionality,
         advertising SDKs,
+        age-related safeguards,
         data processing practices,
         applicable laws,
         or Google Play policies change.
       </p>
 
       <p>
-        Updates will be
-        published on this
-        page with the
+        Updates will be published
+        on this page with the
         applicable revision date.
       </p>
 
       <p>
-        Where required by law,
-        material changes may
-        involve additional
-        notice or consent.
+        Where required by applicable law,
+        material changes may involve
+        additional notice or consent.
       </p>
+
+      <p>
+        This revision reflects the
+        Unity LevelPlay and
+        Meta Audience Network advertising
+        configuration, the Google Play
+        Age Signals API, limitations
+        on age-related information use,
+        and additional privacy safeguards.
+      </p>
+
+      <p>
+        <strong>Last updated:</strong>
+        November 30, 2026
+      </p>
+
+      <!-- 13. CONTACT -->
 
       <h3>13. Developer Information and Contact</h3>
 
-      <p>
-        <strong>Developer:</strong>
-        JCraft Studio
-      </p>
+      <div class="notice">
+
+        <p>
+          <strong>Developer:</strong>
+          JCraft Studio
+        </p>
+
+        <p>
+          For current developer information,
+          support contact details,
+          and privacy-related inquiries,
+          please refer to the developer
+          information displayed on
+          the App's official
+          Google Play Store listing.
+        </p>
+
+        <p>
+          Questions concerning personal
+          data processing, data deletion,
+          privacy rights, advertising-related
+          privacy, and age-related safeguards
+          may also be submitted through
+          the available developer
+          contact information.
+        </p>
+
+      </div>
 
       <p>
-        For the current
-        developer information,
-        support contact details,
-        and privacy-related
-        inquiries, please refer
-        to the developer
-        information displayed
-        on the App's official
-        Google Play Store listing.
-      </p>
-
-      <p>
-        Questions concerning
-        data deletion or
-        advertising-related
-        privacy may also be
-        submitted through
-        the available developer
-        contact information.
+        For information independently
+        processed by Unity, Meta,
+        or Google, users may consult
+        the privacy procedures described
+        in the relevant provider's
+        official privacy resources.
       </p>
 
     </div>
@@ -920,24 +2084,59 @@
     <!-- KOREAN PRIVACY POLICY                 -->
     <!-- ===================================== -->
 
-    <div id="ko" class="language-panel" hidden>
+    <div id="ko"
+         class="language-panel"
+         lang="ko"
+         hidden>
 
       <div class="notice">
+
+        <p>
+          <strong>중요 개인정보 보호 안내</strong>
+        </p>
+
         <p>
           본 개인정보처리방침은
+          JCraft Studio가 제공하는
           <strong>Ladder Game Random Picker</strong>
           (사다리타기) 앱의 개인정보
           처리 방식을 설명합니다.
         </p>
 
         <p>
-          사다리타기 관련 정보는
-          기본적으로 사용자 기기에서
-          처리되며, 광고 서비스는
-          별도의 광고 및 기기 정보를
-          처리할 수 있습니다.
+          참가자 이름, 결과 항목,
+          사다리타기 결과 및 저장된 기록은
+          기본적으로 이용자의 기기 내부에서
+          처리됩니다.
         </p>
+
+        <p>
+          Unity LevelPlay 및
+          Meta Audience Network는
+          이러한 사다리타기 관련 정보와
+          별도로 일부 기기 및 광고 관련
+          기술 정보를 처리할 수 있습니다.
+        </p>
+
+        <p>
+          본 앱은 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경
+          제공을 위해 Google Play
+          Age Signals API를
+          이용할 수 있습니다.
+        </p>
+
+        <p>
+          향후 광고 SDK, 앱 기능 또는
+          개인정보 처리 방식이 변경되는 경우
+          본 개인정보처리방침과
+          Google Play 데이터 보안 공개 내용을
+          실제 구성에 맞게 갱신합니다.
+        </p>
+
       </div>
+
+      <!-- 1. APP OVERVIEW -->
 
       <h3>1. 앱 개요</h3>
 
@@ -945,20 +2144,20 @@
         Ladder Game Random Picker는
         이름과 결과를 입력하여
         무작위 사다리타기 결과를
-        생성하는 유틸리티 앱입니다.
+        생성하는 일반적인 유틸리티 앱입니다.
       </p>
 
       <p>
-        사용자는 참가자 이름,
+        사용자는 참가자 이름과
         결과 항목을 입력하고
         사다리를 생성하여
-        결과를 확인할 수 있습니다.
+        무작위 결과를 확인할 수 있습니다.
       </p>
 
       <p>
         앱에서 제공되는 경우
         최근 사다리타기 결과
-        기록을 확인할 수 있습니다.
+        기록을 확인하고 관리할 수 있습니다.
       </p>
 
       <p>
@@ -969,68 +2168,152 @@
       </p>
 
       <p>
-        일상적인 랜덤 선택 및
-        편의 기능을 제공하는 앱입니다.
-      </p>
-
-      <h3>2. 개발자가 직접 수집하지 않는 정보</h3>
-
-      <p>
-        본 앱은 회원가입이나
-        사용자 계정 생성을
-        요구하지 않습니다.
+        금전적 베팅, 도박 거래,
+        현금 인출 또는 실제 금전적
+        보상의 지급 기능을
+        제공하지 않습니다.
       </p>
 
       <p>
-        앱의 기본 기능을
-        이용하기 위해
-        실제 이름, 이메일 주소,
-        전화번호, 주소,
-        신분증 정보, 비밀번호
-        또는 결제 정보를
-        제공할 필요가 없습니다.
+        본 앱은 일상적인 랜덤 선택,
+        생활 속 의사결정,
+        일반적인 오락 및 편의 기능을
+        제공하기 위한 도구입니다.
       </p>
 
       <p>
-        사다리타기 기능에
-        입력한 참가자 이름과
-        결과 문구는 사용자
-        기기 내에서 처리됩니다.
+        개발자는 이용자의 개인정보를
+        중요하게 생각하며 불필요한
+        개인정보 제공을 요구하지 않는
+        방식으로 앱 기능을 제공하고자 합니다.
+      </p>
+
+      <!-- 2. INFORMATION -->
+
+      <h3>2. 앱에서 처리하는 정보</h3>
+
+      <h4>2.1 개발자가 직접 요구하지 않는 정보</h4>
+
+      <p>
+        본 앱은 기본 기능 이용을 위해
+        회원가입이나 사용자 계정 생성,
+        사용자 인증을 요구하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 앱의 기본 기능을
+        제공하기 위해 다음 정보를
+        필수적으로 요구하지 않습니다.
+      </p>
+
+      <ul>
+        <li>이용자의 실제 이름</li>
+        <li>이메일 주소</li>
+        <li>전화번호</li>
+        <li>주소</li>
+        <li>주민등록번호</li>
+        <li>정확한 생년월일</li>
+        <li>신분증 또는 신분증 사진</li>
+        <li>사용자 계정 비밀번호</li>
+        <li>결제정보 및 금융정보</li>
+      </ul>
+
+      <h4>2.2 참가자 이름 및 결과 항목</h4>
+
+      <p>
+        사다리타기 기능에 입력한
+        참가자 이름과 결과 문구는
+        이용자의 기기 내부에서
+        처리됩니다.
       </p>
 
       <p>
         개발자는 해당 정보를
-        별도의 개발자 운영
-        서버로 의도적으로
-        전송하지 않습니다.
+        별도의 개발자 운영 서버로
+        의도적으로 전송하지 않습니다.
       </p>
 
       <p>
-        사용자 본인 또는
-        다른 사람의 불필요한
-        개인정보나 민감한
-        정보를 입력하지
-        않는 것이 좋습니다.
+        참가자 이름, 결과 항목,
+        생성된 사다리타기 결과 및
+        저장된 기록은 광고 타기팅,
+        마케팅, 사용자 추적,
+        사용자 프로파일링 또는
+        광고 수익 최적화를 위한
+        데이터로 사용하지 않습니다.
       </p>
+
+      <p>
+        이용자는 본인, 아동 또는
+        다른 사람의 불필요한
+        개인정보나 민감한 정보를
+        입력하지 않는 것이 좋습니다.
+      </p>
+
+      <p>
+        가능한 경우 실제 이름 대신
+        별칭, 이니셜 또는 개인을
+        직접 식별하지 않는 명칭의
+        사용을 권장합니다.
+      </p>
+
+      <h4>2.3 연령 관련 정보</h4>
+
+      <p>
+        본 앱은 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경
+        제공을 위해 Google Play
+        Age Signals API에서 제공하는
+        연령대, 연령 관련 상태 정보 및
+        관련 신호를 필요한 범위에서
+        처리할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통해 연령 관련
+        정보를 확인할 수 없는 경우,
+        관련 법령 및 플랫폼 요구사항이
+        허용하는 범위에서 이용자에게
+        성인 여부를 직접 확인하도록
+        요청할 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 이러한 확인을 위해
+        정확한 생년월일,
+        주민등록번호, 신분증 또는
+        신분증 사진을 직접
+        요구하지 않습니다.
+      </p>
+
+      <p>
+        연령 관련 정보의 처리 목적,
+        사용 제한 및 보호 조치에 관한
+        자세한 내용은 본 개인정보처리방침
+        제7조를 참고하시기 바랍니다.
+      </p>
+
+      <!-- 3. LOCAL DATA -->
 
       <h3>3. 기기에 저장되는 로컬 데이터</h3>
 
+      <h4>3.1 로컬 저장 정보</h4>
+
       <p>
-        앱 기능 제공을 위해
-        다음 데이터가 사용자
-        기기에 저장될 수 있습니다.
+        앱 기능 제공 및 이용자 편의를 위해
+        다음 데이터가 이용자의 기기에
+        저장될 수 있습니다.
       </p>
 
       <ul>
+
         <li>
-          최근 사다리타기
-          결과 및 기록
+          최근 사다리타기 결과 및 기록
         </li>
 
         <li>
           저장된 기록에 포함된
-          참가자 이름 및
-          결과 항목
+          참가자 이름 및 결과 항목
         </li>
 
         <li>
@@ -1043,198 +2326,629 @@
 
         <li>
           광고 표시 횟수 및
-          앱 사용 관련 설정값
+          광고 표시 간격 관련 설정값
         </li>
 
         <li>
-          기타 앱 기능에
-          필요한 로컬 설정값
+          광고 표시 제한 관련
+          로컬 상태값
         </li>
+
+        <li>
+          기타 앱 기능에 필요한
+          로컬 설정값
+        </li>
+
       </ul>
 
       <p>
-        이러한 데이터는
-        기본적으로 사용자의
-        기기에 저장됩니다.
+        이러한 데이터는 기본적으로
+        이용자의 기기 내부에 저장됩니다.
+      </p>
+
+      <p>
+        해당 정보는 사다리타기 기능 제공,
+        결과 기록 유지, 이용자 설정 유지 및
+        앱의 정상적인 운영을 위해 사용됩니다.
+      </p>
+
+      <p>
+        개발자는 해당 로컬 정보를
+        저장하기 위한 별도의 사용자
+        계정 데이터베이스를
+        운영하지 않습니다.
+      </p>
+
+      <h4>3.2 로컬 데이터 보관 및 삭제</h4>
+
+      <p>
+        저장된 결과와 설정은
+        앱 기능 제공에 필요한 기간 동안
+        또는 이용자가 삭제하거나,
+        앱을 제거하거나, 운영체제가
+        데이터를 삭제할 때까지
+        기기 내부에 남아 있을 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 앱에서 제공되는
+        기록 삭제 기능을 통해
+        저장된 사다리타기 기록을
+        삭제할 수 있습니다.
       </p>
 
       <p>
         Android 기기 설정에서
         앱 데이터를 삭제하거나
         앱을 제거하면 일반적으로
-        로컬 데이터가 삭제됩니다.
+        앱 내부의 로컬 데이터가
+        삭제됩니다.
       </p>
 
       <p>
-        다만 Android의
-        백업 및 복원 기능에
-        따라 일부 데이터가
+        다만 Android의 백업 및
+        복원 기능에 따라 일부 데이터가
         복원될 가능성이 있습니다.
       </p>
+
+      <p>
+        이용자가 별도로 복사하거나
+        외부 서비스에 공유한 정보는
+        앱 내부 저장소와 별도로
+        남아 있을 수 있습니다.
+      </p>
+
+      <h4>3.3 연령 관련 정보의 보관</h4>
+
+      <p>
+        연령 관련 상태 정보는
+        관련 법령 준수 및
+        연령에 적합한 앱 이용 환경을
+        제공하기 위해 필요한 범위에서
+        기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        연령 관련 보호 조치에 필요한 경우
+        해당 조치를 적용하기 위해
+        필요한 기간 동안 관련 상태 정보를
+        기기 내부에서 유지할 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 Google Play
+        Age Signals 정보를 보관하기 위한
+        별도의 외부 서버 또는
+        사용자 연령 데이터베이스를
+        운영하지 않습니다.
+      </p>
+
+      <h4>3.4 개인정보처리방침 웹페이지</h4>
+
+      <p>
+        본 개인정보처리방침 웹페이지는
+        이용자가 선택한 표시 언어를
+        기억하기 위해 브라우저의
+        Local Storage를 사용할 수 있습니다.
+      </p>
+
+      <p>
+        해당 언어 설정은 광고 타기팅,
+        이용자 추적 또는
+        사용자 프로파일링을 위해
+        사용되지 않습니다.
+      </p>
+
+      <p>
+        이용자는 브라우저의
+        사이트 데이터 삭제 기능을 통해
+        해당 언어 설정을 제거할 수 있습니다.
+      </p>
+
+      <p>
+        웹페이지를 제공하는 호스팅 서비스는
+        접속 처리, 서비스 안정성 및
+        보안을 위해 IP 주소와
+        접속 관련 기술 정보를
+        처리할 수 있습니다.
+      </p>
+
+      <!-- 4. ADVERTISING -->
 
       <h3>4. 광고</h3>
 
       <p>
-        본 앱은 광고 미디에이션을 위해
+        본 앱의 개선된 광고 구성은
+        광고 미디에이션을 위해
         <strong>Unity LevelPlay</strong>를
         사용하며 광고 제공을 위해
-        <strong>Unity Ads</strong>를 사용합니다.
+        <strong>Meta Audience Network</strong>를
+        사용하는 방식입니다.
       </p>
 
       <p>
-        Unity LevelPlay는
-        광고 요청과 광고 네트워크
-        연결을 관리하며,
-        Unity Ads는 앱 내부에
-        광고를 제공합니다.
+        Unity LevelPlay는 광고 요청,
+        광고 네트워크 연결,
+        광고 형식 관리,
+        광고 성과 측정 및
+        광고 서비스 운영을 지원하는
+        광고 미디에이션 플랫폼입니다.
       </p>
 
       <p>
-        이러한 서비스는
-        광고 제공, 성과 측정,
+        Meta Audience Network는
+        앱 내부에 광고를 제공하는
+        제3자 광고 서비스입니다.
+      </p>
+
+      <p>
+        이러한 서비스는 광고 제공,
+        광고 성과 측정, 광고 개인화,
         보안, 부정행위 방지 및
-        관련 서비스 운영을 위해
+        관련 광고 서비스 운영을 위해
         특정 정보를 처리할 수 있습니다.
       </p>
 
-      <h3>4.1 광고 관련 처리 정보</h3>
+      <h4>4.1 광고 관련 처리 정보</h4>
 
       <p>
-        SDK 버전, 기기 설정,
-        지역, 개인정보 보호 선택 및
+        SDK 버전, 광고 서비스 구성,
+        기기 설정, 지역,
+        개인정보 보호 선택 및
         관련 법령에 따라
         다음 정보가 처리될 수 있습니다.
       </p>
 
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>정보 유형</th>
-            <th>예시</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>광고 식별자</td>
-            <td>
-              Android 광고 ID 및
-              기타 허용된 식별자
-            </td>
-          </tr>
-          <tr>
-            <td>네트워크 정보</td>
-            <td>
-              IP 주소 및 IP 기반
-              대략적 위치 정보
-            </td>
-          </tr>
-          <tr>
-            <td>기기 정보</td>
-            <td>
-              기기 모델,
-              운영체제 및
-              기술적 정보
-            </td>
-          </tr>
-          <tr>
-            <td>광고 상호작용</td>
-            <td>
-              광고 노출, 클릭 및
-              광고 관련 이벤트
-            </td>
-          </tr>
-          <tr>
-            <td>진단 정보</td>
-            <td>
-              충돌, 성능 및
-              SDK 진단 정보
-            </td>
-          </tr>
-          <tr>
-            <td>보안 관련 정보</td>
-            <td>
-              부정행위 방지를 위한
-              기술적 정보
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrap">
+
+        <table class="data-table">
+
+          <thead>
+            <tr>
+              <th scope="col">정보 유형</th>
+              <th scope="col">처리될 수 있는 정보</th>
+              <th scope="col">처리 목적</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>광고 식별자</td>
+              <td>
+                Android 광고 ID 및
+                기타 허용된 식별자
+              </td>
+              <td>
+                광고 제공, 측정 및 빈도 관리
+              </td>
+            </tr>
+
+            <tr>
+              <td>네트워크 정보</td>
+              <td>
+                IP 주소 및 IP 기반
+                대략적 위치 정보
+              </td>
+              <td>
+                광고 제공 및 서비스 보안
+              </td>
+            </tr>
+
+            <tr>
+              <td>기기 정보</td>
+              <td>
+                기기 제조사, 모델,
+                운영체제 및 버전
+              </td>
+              <td>
+                광고 호환성 및 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>앱 정보</td>
+              <td>
+                앱 식별 정보,
+                버전 및 관련 기술 정보
+              </td>
+              <td>
+                광고 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>광고 상호작용</td>
+              <td>
+                광고 요청, 노출,
+                클릭 및 광고 관련 이벤트
+              </td>
+              <td>
+                광고 성과 측정
+              </td>
+            </tr>
+
+            <tr>
+              <td>진단 정보</td>
+              <td>
+                충돌, 성능, 오류 및
+                SDK 진단 정보
+              </td>
+              <td>
+                안정성 및 오류 확인
+              </td>
+            </tr>
+
+            <tr>
+              <td>보안 관련 정보</td>
+              <td>
+                부정행위 방지를 위한
+                기술적 정보
+              </td>
+              <td>
+                보안 및 부정행위 방지
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
 
       <p>
-        실제 처리되는 정보는
-        광고 SDK 설정 및
-        적용되는 개인정보 보호
-        요건에 따라 달라질 수 있습니다.
+        실제 처리되는 정보의 종류와 범위는
+        광고 SDK 구성, 서비스 제공업체,
+        기기 환경, 개인정보 보호 설정 및
+        적용되는 법적 요구사항에 따라
+        달라질 수 있습니다.
       </p>
 
-      <h3>4.2 Unity 개인정보처리방침</h3>
+      <p>
+        이러한 광고 관련 정보는
+        이용자가 입력한 참가자 이름,
+        결과 항목, 사다리타기 결과 및
+        로컬 기록과 구분됩니다.
+      </p>
+
+      <h4>4.2 광고 유형</h4>
 
       <p>
-        자세한 내용은
-        Unity 공식 개인정보 보호
-        문서를 참고하시기 바랍니다.
+        현재 광고 구성에서는
+        다음 광고 유형이 제공될 수 있습니다.
       </p>
 
       <ul>
+        <li>배너 광고</li>
+        <li>전면 광고</li>
+      </ul>
+
+      <p>
+        광고 표시 여부 및 표시 간격은
+        앱 설정, 광고 제공 가능 여부,
+        이용자 보호 조치,
+        관련 법령 및 광고 서비스 정책에
+        따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        광고 기능이 제한되거나
+        광고를 불러오지 못하는 경우에도
+        이용자는 앱의 기본적인
+        사다리타기 기능을 계속
+        이용할 수 있습니다.
+      </p>
+
+      <h4>4.3 Unity LevelPlay</h4>
+
+      <p>
+        Unity LevelPlay는
+        광고 미디에이션, 광고 요청,
+        광고 유형 관리,
+        광고 성과 보고 및
+        관련 광고 수익화 운영을
+        지원합니다.
+      </p>
+
+      <p>
+        이러한 광고 서비스 운영 과정에서
+        기기 식별자, 네트워크 정보,
+        광고 이벤트 및 기술적 진단 정보 등이
+        처리될 수 있습니다.
+      </p>
+
+      <h4>4.4 Meta Audience Network</h4>
+
+      <p>
+        Meta Audience Network는
+        앱 내부에 광고를 제공하는
+        제3자 광고 서비스입니다.
+      </p>
+
+      <p>
+        Meta 및 관련 광고 기술 협력사는
+        광고 제공, 광고 개인화,
+        광고 성과 측정, 서비스 보안,
+        부정행위 방지 및 관련 광고
+        서비스 운영을 위해
+        일부 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        Meta의 개인정보 처리 방식은
+        Meta의 공식 개인정보처리방침
+        및 관련 정책에 따릅니다.
+      </p>
+
+      <h4>4.5 광고 개인화 및 개인정보 보호 선택</h4>
+
+      <p>
+        광고는 이용자의 기기 설정,
+        지역, 개인정보 보호 선택 및
+        적용되는 법령에 따라
+        개인화 또는 비개인화 방식으로
+        제공될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 Android에서 지원하는
+        광고 ID 삭제 또는 재설정 기능과
+        광고 관련 개인정보 보호 설정을
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        일부 국가 또는 지역에서는
+        광고 관련 개인정보 처리에
+        이용자의 동의 또는 추가적인
+        개인정보 보호 조치가
+        요구될 수 있습니다.
+      </p>
+
+      <p>
+        광고 개인화 설정을 제한하더라도
+        모든 광고가 중단되는 것은 아니며,
+        비개인화 광고가 계속
+        제공될 수 있습니다.
+      </p>
+
+      <div class="notice">
+
+        <p>
+          <strong>
+            연령 정보 및 사다리타기 정보의
+            광고 목적 사용 제한
+          </strong>
+        </p>
+
+        <p>
+          개발자는 Google Play
+          Age Signals API에서 제공받은
+          연령 신호 또는 앱에서 확인한
+          연령 상태를 Meta Audience Network,
+          Unity LevelPlay 또는
+          기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          해당 연령 관련 정보를 이용하여
+          맞춤 광고를 선정하거나
+          광고 타기팅, 마케팅,
+          사용자 추적,
+          사용자 프로파일링,
+          일반적인 서비스 분석,
+          연령별 광고 성과 분석 또는
+          광고 수익 최적화를
+          수행하지 않습니다.
+        </p>
+
+        <p>
+          참가자 이름, 결과 항목,
+          생성된 사다리타기 결과 및
+          로컬 기록 역시 광고 타기팅이나
+          맞춤 광고 선정을 위해
+          광고 서비스에 전달하지 않습니다.
+        </p>
+
+        <p>
+          연령 관련 정보의 처리는
+          본 방침 제7조에 명시된
+          이용자 보호 목적 및
+          사용 제한을 따릅니다.
+        </p>
+
+      </div>
+
+      <h4>4.6 공식 개인정보처리방침</h4>
+
+      <p>
+        광고 및 플랫폼 서비스의
+        개인정보 처리 방식에 관한
+        자세한 내용은 다음 공식
+        개인정보 보호 문서를
+        참고하시기 바랍니다.
+      </p>
+
+      <ul>
+
         <li>
-          <a
-            href="https://unity.com/legal/privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
+          <a href="https://unity.com/legal/privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
             Unity 개인정보처리방침
           </a>
         </li>
 
         <li>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
-            target="_blank"
-            rel="noopener noreferrer">
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity 게임 및 앱 이용자 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+             target="_blank"
+             rel="noopener noreferrer">
             Unity 게임 및 앱 이용자 개인정보 FAQ
           </a>
         </li>
+
+        <li>
+          <a href="https://www.facebook.com/privacy/policy/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.facebook.com/audiencenetwork/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Audience Network
+          </a>
+        </li>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
       </ul>
 
+      <h4>4.7 이전 앱 버전</h4>
+
       <p>
-        향후 추가 광고 네트워크가
-        연결되는 경우 해당 서비스의
-        개인정보 처리 내용을
-        본 방침에 반영합니다.
+        이전에 배포된 앱 버전에서는
+        Unity Ads 등 기존 광고 네트워크가
+        사용되었을 수 있습니다.
       </p>
+
+      <p>
+        이용자가 이전 버전을
+        계속 사용하는 경우,
+        해당 버전에 포함된 광고 서비스의
+        개인정보처리방침 및
+        데이터 처리 방식이
+        적용될 수 있습니다.
+      </p>
+
+      <p>
+        향후 광고 네트워크 구성 또는
+        개인정보 처리 방식이 변경되는 경우
+        실제 구성에 맞게 본 방침을
+        검토하고 갱신합니다.
+      </p>
+
+      <!-- 5. THIRD-PARTY SERVICES -->
 
       <h3>5. 제3자 서비스</h3>
 
       <p>
         본 앱은 해당되는 경우
-        다음과 같은 제3자 기술
-        및 서비스를 사용할 수 있습니다.
+        다음과 같은 제3자 기술 및
+        서비스를 사용할 수 있습니다.
       </p>
 
-      <ul>
-        <li>
-          광고 미디에이션을 위한
-          Unity LevelPlay
-        </li>
+      <div class="table-wrap">
 
-        <li>
-          광고 제공을 위한
-          Unity Ads
-        </li>
+        <table class="data-table">
 
-        <li>
-          앱 기능 제공에 필요한
-          Android 플랫폼 서비스 및
-          Google Play 관련 서비스
-        </li>
-      </ul>
+          <thead>
+            <tr>
+              <th scope="col">서비스</th>
+              <th scope="col">이용 목적</th>
+              <th scope="col">공식 정책</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Unity LevelPlay</td>
+              <td>광고 미디에이션</td>
+              <td>
+                <a href="https://unity.com/legal/privacy-policy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Meta Audience Network</td>
+              <td>
+                배너 및 전면광고 제공
+              </td>
+              <td>
+                <a href="https://www.facebook.com/privacy/policy/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play Age Signals</td>
+              <td>
+                법령 준수 및
+                연령에 적합한 앱 환경 제공
+              </td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Android 및 Google Play</td>
+              <td>
+                앱 배포 및
+                지원되는 플랫폼 기능 제공
+              </td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
 
       <p>
         이러한 제3자 서비스 제공자는
-        자체 개인정보처리방침과
-        이용약관에 따라 필요한
-        기술적 정보 및 광고 관련
-        정보를 처리할 수 있습니다.
+        자체 개인정보처리방침,
+        이용약관 및 관련 법령에 따라
+        필요한 기술적 정보,
+        플랫폼 관련 정보 또는
+        광고 관련 정보를
+        처리할 수 있습니다.
       </p>
+
+      <p>
+        Google Play Age Signals 정보의
+        구체적인 이용 목적과 사용 제한은
+        본 방침 제7조에 별도로 설명합니다.
+      </p>
+
+      <!-- 6. EXTERNAL LINKS -->
 
       <h3>6. 외부 링크</h3>
 
@@ -1248,149 +2962,535 @@
       </p>
 
       <p>
-        사용자가 외부 링크를
-        선택하는 경우 해당 서비스의
-        개인정보처리방침과
+        이용자가 외부 링크를 선택하는 경우
+        해당 서비스의 개인정보처리방침과
         이용약관이 적용됩니다.
       </p>
 
       <p>
-        개발자는 독립적인
-        제3자 웹사이트의
-        개인정보 처리 방식이나
-        콘텐츠를 직접 통제하지 않습니다.
+        본 개인정보처리방침 웹페이지에도
+        Unity, Meta 및 Google의
+        공식 개인정보 보호 문서로
+        이동하는 링크가 포함될 수 있습니다.
       </p>
 
       <p>
-        단, 관련 법령에 따른
-        개발자의 책임은
+        개발자는 독립적인
+        제3자 웹사이트와 외부 서비스의
+        모든 콘텐츠 및 개인정보 처리 방식을
+        직접 통제하지 않습니다.
+      </p>
+
+      <p>
+        이용자는 외부 서비스에서
+        개인정보를 입력하거나
+        결제 또는 기타 거래를 진행하기 전에
+        해당 서비스의 신뢰성과
+        관련 정책을 확인하는 것이 좋습니다.
+      </p>
+
+      <p>
+        다만 관련 법령에 따라
+        개발자가 부담하는 의무 및 책임은
         제외되지 않습니다.
       </p>
 
-      <h3>7. 아동의 개인정보</h3>
+      <!-- 7. AGE SIGNALS -->
+
+      <h3>7. 아동 및 미성년자 개인정보 보호</h3>
 
       <p>
-        본 앱은 만 13세 미만
-        아동을 특별히 대상으로
-        설계된 서비스가 아닙니다.
+        본 앱은 일반적인 사다리타기 및
+        랜덤 선택을 위한 유틸리티 도구이며
+        만 13세 미만 아동을 특별히
+        대상으로 설계된 서비스가 아닙니다.
       </p>
 
       <p>
-        앱은 아동의 직접적인
-        개인정보를 의도적으로
-        요구하지 않습니다.
+        앱은 기본 기능을 제공하기 위해
+        아동의 직접적인 개인정보를
+        의도적으로 요구하지 않습니다.
       </p>
 
       <p>
-        사용자는 아동 또는
-        다른 사람의 불필요한
-        개인정보나 민감한
-        정보를 입력하지
-        않는 것이 좋습니다.
-      </p>
-
-      <p>
-        아동이 앱을 통해
-        개인정보를 제공했다고
-        판단되는 경우
-        Google Play 스토어에
-        표시된 개발자 연락처를
-        통해 문의할 수 있습니다.
+        이용자는 아동 또는 다른 사람의
+        불필요한 개인정보나 민감한 정보를
+        참가자 이름 또는 결과 항목에
+        입력하지 않는 것이 좋습니다.
       </p>
 
       <p>
         광고 관련 데이터 처리는
         관련 개인정보 보호 법령,
         Google Play 정책 및
-        광고 서비스 설정에
-        따라 적용됩니다.
+        광고 서비스 설정에 따라
+        적용됩니다.
       </p>
 
-      <h3>8. 데이터 공유</h3>
+      <h4>7.1 Google Play Age Signals API</h4>
 
       <p>
-        JCraft Studio는
-        사용자가 입력하거나
-        생성한 참가자 이름,
-        결과 항목 및
-        사다리타기 기록을
-        판매하지 않습니다.
-      </p>
-
-      <p>
-        해당 로컬 데이터는
-        별도의 개발자 운영
-        서버로 의도적으로
-        전송하지 않습니다.
+        본 앱은 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경을
+        제공하기 위해 Google Play
+        Age Signals API를 이용할 수 있습니다.
       </p>
 
       <p>
-        다만 Unity 및
-        관련 광고 기술 협력사는
-        광고 관련 정보를
-        처리하거나 공유할 수 있습니다.
-      </p>
-
-      <p>
-        이러한 정보에는
-        광고 식별자, IP 주소,
-        기기 정보, 광고 상호작용 및
-        진단 정보 등이
-        포함될 수 있습니다.
-      </p>
-
-      <p>
-        법적 의무 또는
-        적법한 요청에 따라
-        정보가 제공되어야 하는 경우
-        관련 법령에 따라
-        처리될 수 있습니다.
-      </p>
-
-      <h3>9. 데이터 보안</h3>
-
-      <p>
-        본 앱은 불필요한
-        개인정보 수집을
-        최소화하도록 설계됩니다.
-      </p>
-
-      <p>
-        사용자 입력 정보는
-        기본적으로 기기 내부에서
+        Google Play에서 제공하는 연령대,
+        연령 관련 상태 정보 및 관련 신호는
+        이러한 목적에 필요한 범위에서
+        이용자의 기기 내부에서
         처리됩니다.
       </p>
 
       <p>
-        제3자 광고 서비스에서
-        처리하는 정보에는
-        해당 업체의 보안 정책과
-        기술적 보호조치가
-        적용됩니다.
+        연령 신호의 제공 여부와 내용은
+        이용자의 지역, Google Play 설정,
+        계정 상태 및 관련 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <h4>7.2 연령 확인 및 이용자 보호 조치</h4>
+
+      <p>
+        앱은 미성년자 보호를 목적으로
+        연령 관련 상태에 따라 광고 기능의
+        이용을 제한할 수 있습니다.
       </p>
 
       <p>
-        어떠한 전자 기기,
-        저장소, 네트워크 및
-        전송 방식도 완전한
-        보안을 보장할 수는
-        없습니다.
+        미성년자로 확인되거나
+        연령 확인이 필요한 상황에서
+        확인을 완료하지 못한 경우,
+        제한이 적용되는 동안 앱에서 직접
+        수행하는 광고 SDK 초기화 호출 및
+        광고 요청을 차단하도록
+        설계되었습니다.
       </p>
 
-      <h3>10. 사용자 제어 및 데이터 삭제</h3>
+      <p>
+        Google Play를 통한 연령 확인이
+        불가능한 경우, 관련 법령 및
+        플랫폼 요구사항이 허용하는 범위에서
+        이용자에게 성인 여부를
+        직접 확인하도록 요청할 수 있습니다.
+      </p>
 
       <p>
-        사용자는 다음 방법으로
-        앱 관련 데이터와
-        개인정보 보호 설정을
-        관리할 수 있습니다.
+        자체 연령 확인은 이용자의 응답을
+        확인하는 방식이며 법령상 요구되는
+        별도의 연령 검증 절차를
+        대체하지 않습니다.
+      </p>
+
+      <p>
+        이용자가 연령 확인을 완료하지 않거나
+        광고 기능이 제한된 경우에도
+        앱의 기본 기능은 계속 이용할 수 있습니다.
+      </p>
+
+      <p>
+        계속 이용할 수 있는 기본 기능에는
+        다음과 같은 기능이 포함됩니다.
       </p>
 
       <ul>
+        <li>참가자 이름 입력</li>
+        <li>결과 항목 입력</li>
+        <li>무작위 사다리타기 생성</li>
+        <li>사다리타기 결과 확인</li>
+        <li>제공되는 결과 기록 관리</li>
+        <li>언어 및 화면 테마 설정</li>
+      </ul>
+
+      <p>
+        광고 제한은 사다리타기 자체의
+        무작위 생성 과정이나 참가자별
+        결과 배정에 영향을 주기 위한
+        기능이 아닙니다.
+      </p>
+
+      <h4>7.3 연령 관련 정보의 사용 목적 및 제한</h4>
+
+      <div class="notice">
+
+        <p>
+          <strong>
+            연령 정보의 목적 외 사용 금지
+          </strong>
+        </p>
+
+        <p>
+          개발자는 Google Play
+          Age Signals API를 통해 제공받은
+          연령 관련 정보를 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을
+          위한 목적으로만 처리합니다.
+        </p>
+
+        <p>
+          해당 정보를 이와 무관한
+          상업적 목적, 광고 타기팅,
+          마케팅, 사용자 프로파일링 또는
+          분석 목적으로 사용하지 않습니다.
+        </p>
+
+        <p>
+          앱에서 적용하는 연령 관련
+          보호 조치에는 제7.2조에서 설명하는
+          미성년자의 광고 노출 제한이
+          포함됩니다.
+        </p>
+
+      </div>
+
+      <p>
+        개발자는 연령 관련 정보의
+        처리 과정에서 다음과 같은
+        개인정보 보호 원칙을 적용합니다.
+      </p>
+
+      <ul>
+
         <li>
-          앱에서 제공되는
-          사다리타기 결과
-          기록 삭제 기능 사용
+          정확한 생년월일,
+          주민등록번호, 신분증 또는
+          신분증 사진을 직접
+          수집하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 별도의
+          개발자 운영 서버로
+          전송하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 저장하기 위한
+          별도의 사용자 연령 데이터베이스를
+          운영하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호 또는 연령 확인 상태를
+          Meta Audience Network,
+          Unity LevelPlay 또는
+          기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 타기팅이나
+          맞춤 광고 선정에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 마케팅,
+          사용자 추적 또는
+          사용자 프로파일링에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 일반적인 서비스 분석이나
+          상업적 사용자 통계 생성에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여
+          연령별 광고 수익,
+          광고 클릭률 또는 광고 성과를
+          분석하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 수익 최적화
+          또는 상업적 이용자 분류를 위한
+          데이터로 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 판매하거나
+          별도의 상업적 데이터 상품으로
+          제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 참가자 이름,
+          결과 항목, 사다리타기 결과
+          또는 로컬 기록과 결합하여
+          상업적 사용자 프로파일을
+          생성하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 무작위 사다리타기
+          결과 또는 참가자별 결과 배정을
+          변경하거나 조작하거나
+          결정하는 데 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 관련 정보의 처리를
+          법령 준수 및 연령에 적합한
+          이용자 보호에 필요한
+          범위로 제한합니다.
+        </li>
+
+      </ul>
+
+      <p>
+        개발자는 관련 법령 및
+        Google Play의 적용 가능한
+        요구사항에 따라 연령 관련
+        보호 조치를 운영하고,
+        법령 또는 플랫폼 정책이
+        변경되는 경우 필요한 범위에서
+        이를 개선할 수 있습니다.
+      </p>
+
+      <h4>7.4 보호자 및 법정대리인의 권리</h4>
+
+      <p>
+        보호자 또는 법정대리인이
+        아동이나 미성년자의
+        개인정보 처리에 관한 문제를
+        발견한 경우 Google Play
+        스토어에 표시된 개발자 연락처를
+        이용하여 문의할 수 있습니다.
+      </p>
+
+      <p>
+        관련 문제는 적용 가능한
+        법적 요구사항과 절차에 따라
+        검토합니다.
+      </p>
+
+      <h4>7.5 Google 공식 안내</h4>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- 8. DATA SHARING -->
+
+      <h3>8. 데이터 공유 및 국외 처리</h3>
+
+      <h4>8.1 개발자의 데이터 공유 및 판매</h4>
+
+      <p>
+        JCraft Studio는 이용자가
+        입력하거나 생성한 참가자 이름,
+        결과 항목, 사다리타기 결과,
+        로컬 기록 또는 연령 확인 정보를
+        제3자에게 판매하지 않습니다.
+      </p>
+
+      <p>
+        해당 사다리타기 관련 로컬 데이터는
+        별도의 개발자 운영 서버로
+        의도적으로 전송하지 않습니다.
+      </p>
+
+      <p>
+        Google Play Age Signals API에서
+        제공받은 연령 신호 및 앱에서
+        확인한 연령 상태는 개발자의
+        별도 외부 서버에 전송하거나
+        광고 네트워크에 직접
+        전달하지 않습니다.
+      </p>
+
+      <h4>8.2 제3자 광고 서비스</h4>
+
+      <p>
+        다만 Unity LevelPlay,
+        Meta Audience Network 및
+        관련 광고 기술 협력사는
+        광고 관련 정보를 처리하거나
+        공유할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 정보에는 다음과 같은
+        정보가 포함될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>광고 식별자 및 허용된 기기 식별자</li>
+        <li>IP 주소 및 네트워크 정보</li>
+        <li>기기 정보 및 앱 정보</li>
+        <li>광고 노출 및 클릭 정보</li>
+        <li>광고 성과 측정 정보</li>
+        <li>기술적 정보 및 진단 정보</li>
+        <li>보안 및 부정행위 방지 관련 정보</li>
+      </ul>
+
+      <p>
+        이러한 데이터 처리에는
+        해당 제공업체의 개인정보처리방침
+        및 관련 법령이 적용됩니다.
+      </p>
+
+      <h4>8.3 이용자가 직접 공유하는 정보</h4>
+
+      <p>
+        이용자가 직접 사다리타기 정보를
+        복사하거나 화면을 캡처하거나
+        다른 사람 또는 외부 서비스에
+        공유하는 경우 해당 정보는
+        앱 내부 저장소와 별도로
+        처리될 수 있습니다.
+      </p>
+
+      <p>
+        외부 서비스로 공유된 정보에는
+        해당 서비스의 개인정보처리방침이
+        별도로 적용될 수 있습니다.
+      </p>
+
+      <h4>8.4 데이터의 국외 처리</h4>
+
+      <p>
+        Unity, Meta 및 Google 등
+        글로벌 서비스 제공업체는
+        각자의 개인정보처리방침 및
+        적용 법령에 따라 이용자가
+        거주하는 국가 이외의 지역에서
+        관련 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        데이터 처리 지역, 보관 방식,
+        국외 이전 방식 및 보호 조치에 관한
+        자세한 내용은 각 제공업체의
+        공식 개인정보 보호 문서를
+        참고하시기 바랍니다.
+      </p>
+
+      <p>
+        개발자는 참가자 이름,
+        결과 항목, 사다리타기 기록 또는
+        연령 신호를 별도의 개발자 운영
+        서버에 저장하기 위해
+        국외로 전송하지 않습니다.
+      </p>
+
+      <h4>8.5 법률상 의무</h4>
+
+      <p>
+        법적 의무 또는 적법한 요청에
+        따라 정보가 처리되거나
+        제공되어야 하는 경우,
+        적용 가능한 법령 및 관련
+        플랫폼 요구사항에 따라
+        필요한 범위에서 처리될 수 있습니다.
+      </p>
+
+      <!-- 9. SECURITY -->
+
+      <h3>9. 데이터 보안</h3>
+
+      <p>
+        본 앱은 불필요한 개인정보
+        수집을 최소화하도록
+        설계되었습니다.
+      </p>
+
+      <p>
+        이용자가 입력한 사다리타기 정보는
+        기본적으로 이용자의 기기
+        내부에서 처리됩니다.
+      </p>
+
+      <p>
+        개발자는 개인정보 보호와
+        안정적인 앱 운영을 위해
+        합리적인 수준의 기술적 및
+        관리적 보호 조치를
+        적용하기 위해 노력합니다.
+      </p>
+
+      <p>
+        제3자 광고 서비스에서
+        처리하는 정보에는 해당 업체의
+        보안 정책과 기술적 보호조치가
+        적용될 수 있습니다.
+      </p>
+
+      <p>
+        외부 서비스와 통신하는 과정에서는
+        해당 서비스에서 제공하는
+        보안 통신 방식 및 Android 플랫폼의
+        보안 기능이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        어떠한 전자 기기, 소프트웨어,
+        저장소, 네트워크 및 전송 방식도
+        완전한 보안을 보장할 수는 없습니다.
+      </p>
+
+      <h4>9.1 참가자 개인정보 보호</h4>
+
+      <p>
+        이용자는 참가자 이름이나
+        결과 항목에 불필요한 개인정보,
+        주민등록번호, 연락처,
+        비밀번호, 금융정보 또는
+        기밀정보를 입력하지 않는
+        것이 좋습니다.
+      </p>
+
+      <p>
+        본 앱은 민감한 개인정보를
+        안전하게 보관하기 위한
+        전문 보안 저장소로 설계되지 않았습니다.
+      </p>
+
+      <p>
+        공유 기기 또는 신뢰할 수 없는
+        기기에서 참가자 정보를
+        저장하거나 표시하는 경우
+        주의하시기 바랍니다.
+      </p>
+
+      <!-- 10. USER RIGHTS -->
+
+      <h3>10. 사용자 제어, 개인정보 보호 권리 및 데이터 삭제</h3>
+
+      <h4>10.1 이용 가능한 개인정보 보호 방법</h4>
+
+      <p>
+        이용자는 다음 방법으로
+        앱 관련 데이터와 개인정보
+        보호 설정을 관리할 수 있습니다.
+      </p>
+
+      <ul>
+
+        <li>
+          앱에서 제공되는 사다리타기
+          결과 기록 삭제 기능 사용
         </li>
 
         <li>
@@ -1399,257 +3499,523 @@
         </li>
 
         <li>
-          앱 삭제를 통한
-          로컬 데이터 삭제
+          앱 제거를 통한
+          앱 전용 로컬 데이터 삭제
         </li>
 
         <li>
-          Android에서 지원되는
-          광고 ID 관리 또는
-          삭제 기능 이용
+          Android에서 지원되는 광고 ID
+          관리 또는 삭제 기능 이용
         </li>
 
         <li>
-          Unity 광고 서비스가
-          제공하는 개인정보
-          보호 선택 기능 이용
+          Unity 및 Meta에서 제공하는
+          개인정보 보호 선택 기능 이용
+          (지원되는 경우)
         </li>
 
         <li>
-          Google Play 스토어에
-          표시된 개발자 연락처를
-          통한 개인정보 문의
+          브라우저 사이트 데이터
+          삭제 기능을 통한 개인정보처리방침
+          표시 언어 설정 삭제
         </li>
+
+        <li>
+          Google Play 스토어에 표시된
+          개발자 연락처를 통한 개인정보 문의
+        </li>
+
       </ul>
 
       <p>
         지역별 법령에 따라
         광고 관련 데이터 처리에
-        이용자의 동의가 필요한 경우
+        이용자의 동의가 필요한 경우,
         적용 가능한 동의 또는
-        선택 절차가 제공될 수 있습니다.
+        개인정보 보호 선택 절차가
+        요구될 수 있습니다.
       </p>
 
       <p>
-        광고 개인화 설정을
-        제한하더라도 광고 표시가
-        완전히 중단되지는
-        않을 수 있습니다.
+        광고 개인화 설정을 제한하더라도
+        광고 표시가 완전히
+        중단되지는 않을 수 있습니다.
       </p>
 
+      <h4>10.2 이용자의 개인정보 보호 권리</h4>
+
       <p>
-        Unity 및 관련 광고
-        제공업체에서 독립적으로
-        처리하는 정보의
-        보관 및 삭제는
-        해당 업체의 정책에
+        이용자는 적용되는 개인정보
+        보호 법령에 따라 다음과 같은
+        권리를 행사할 수 있습니다.
+      </p>
+
+      <ul>
+
+        <li>
+          개인정보 처리에 관한
+          정보 및 열람 요청
+        </li>
+
+        <li>
+          개인정보 정정 및 삭제 요청
+        </li>
+
+        <li>
+          개인정보 처리 제한 또는
+          반대 요청
+        </li>
+
+        <li>
+          동의를 근거로 처리하는 정보에 대한
+          동의 철회
+        </li>
+
+        <li>
+          해당하는 경우 개인정보 이동 요청
+        </li>
+
+        <li>
+          관할 개인정보 보호기관에 대한
+          민원 제기
+        </li>
+
+      </ul>
+
+      <h4>10.3 제3자 서비스의 데이터 보관 및 삭제</h4>
+
+      <p>
+        Unity, Meta, Google 및 관련
+        서비스 제공업체에서 독립적으로
+        처리하는 정보의 보관 및 삭제는
+        해당 업체의 개인정보처리방침,
+        데이터 보관 방식 및 삭제 절차에
         따릅니다.
       </p>
 
-      <h3>11. 면책 조항</h3>
+      <p>
+        제3자 서비스에서 독립적으로
+        처리하는 개인정보에 관한 요청은
+        해당 제공업체의 공식 개인정보 보호
+        절차를 통해 제출할 수 있습니다.
+      </p>
 
       <p>
-        본 앱에서 생성되는
-        사다리타기 결과는
+        개발자가 처리하는 개인정보에 대한
+        권리 행사 및 문의는
+        본 방침 제13조에 안내된
+        개발자 연락처를 이용하시기 바랍니다.
+      </p>
+
+      <!-- 11. DISCLAIMER -->
+
+      <h3>11. 면책 조항, 적법한 이용 및 지식재산권</h3>
+
+      <h4>11.1 사다리타기 결과 안내</h4>
+
+      <p>
+        본 앱에서 생성되는 사다리타기 결과는
         일반적인 생활 편의 및
         오락 목적의 참고용 결과입니다.
       </p>
 
       <p>
-        본 앱은 법적 감독이
-        필요한 공인 추첨이나
+        본 앱은 법적 감독이 필요한
+        공인 추첨, 규제 대상 추첨 또는
         암호학적으로 검증되는
         무작위 선정 서비스를
         제공하지 않습니다.
       </p>
 
       <p>
+        생성되는 결과는 이용자가
+        입력한 참가자 정보,
+        결과 항목 및 앱의
+        무작위 생성 방식에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
         개발자는 무작위 결과가
-        모든 사용 목적에 적합하다고
+        모든 이용 목적에 적합하다고
         보장하지 않습니다.
       </p>
 
       <p>
-        사용자는 중요한 결정이나
-        활동에 결과를 적용하기 전에
+        이용자는 중요한 결정,
+        공식적인 선정 또는 기타
+        중요한 활동에 결과를 적용하기 전에
         관련 정보와 적용 요건을
         직접 확인해야 합니다.
       </p>
 
+      <h4>11.2 도박 및 현금성 보상 관련 안내</h4>
+
       <p>
-        개발자는 관련 법령에서
+        본 앱은 도박, 베팅,
+        카지노 게임, 복권 거래,
+        금전적 내기 또는 현금성 보상을
+        제공하거나 중개하기 위한
+        서비스가 아닙니다.
+      </p>
+
+      <p>
+        본 앱은 금전적 이익,
+        금융 수익, 상품 당첨 또는
+        특정한 무작위 결과를
+        보장하지 않습니다.
+      </p>
+
+      <p>
+        이용자는 사다리타기 결과를
+        활용하는 과정에서 관련 법령을
+        준수해야 합니다.
+      </p>
+
+      <h4>11.3 적법한 이용 및 개발자의 책임 범위</h4>
+
+      <p>
+        이용자는 제3자의 권리를 침해하거나
+        개인정보를 불법적으로 공개하거나
+        기타 위법한 활동을 수행하기 위한
+        목적으로 앱을 이용해서는 안 됩니다.
+      </p>
+
+      <p>
+        개발자는 안정적인 앱 기능 제공을 위해
+        노력하지만 모든 기기 및 환경에서
+        오류 없는 작동을 보장하지는 않습니다.
+      </p>
+
+      <p>
+        잘못된 사용자 입력,
+        부적절한 결과 활용,
+        앱 오용, 기술적 오류 또는
+        서비스 중단으로 발생하는 책임은
+        관련 법령에 따라 판단됩니다.
+      </p>
+
+      <p>
+        개발자의 책임은 관련 법령에서
         허용하는 범위 내에서
-        기술적 오류 또는
-        무작위 결과 활용으로
-        발생한 손해에 대한
-        책임을 제한합니다.
+        제한될 수 있습니다.
       </p>
 
       <p>
         다만 법령상 제한하거나
-        면제할 수 없는 책임은
-        제외됩니다.
+        면제할 수 없는 책임에는
+        해당 제한이 적용되지 않습니다.
       </p>
+
+      <h4>11.4 지식재산권 및 상표</h4>
+
+      <p>
+        앱의 독창적인 프로그램 코드,
+        인터페이스 디자인, 그래픽,
+        문구 및 기타 자체 제작 콘텐츠의
+        권리는 JCraft Studio 또는
+        정당한 권리자에게 귀속됩니다.
+      </p>
+
+      <p>
+        개발자는 이용자가 입력한
+        참가자 이름, 결과 항목 또는
+        기타 콘텐츠에 대한 별도의
+        소유권을 주장하지 않습니다.
+      </p>
+
+      <p>
+        Unity, Unity LevelPlay,
+        Unity Ads, Meta,
+        Meta Audience Network,
+        Google Play, Google Play Age Signals
+        및 기타 제3자의 상표와 서비스명은
+        각각의 권리자에게 귀속됩니다.
+      </p>
+
+      <p>
+        제3자 서비스명에 대한 언급은
+        앱에 적용된 기술을 설명하기 위한
+        것이며, 별도 명시가 없는 한
+        공식적인 제휴, 승인 또는
+        후원을 의미하지 않습니다.
+      </p>
+
+      <!-- 12. POLICY CHANGES -->
 
       <h3>12. 개인정보처리방침 변경</h3>
 
       <p>
         본 개인정보처리방침은
         앱 기능, 광고 SDK,
+        연령 관련 보호 조치,
         데이터 처리 방식,
         관련 법령 또는
-        Google Play 정책이
-        변경되는 경우
+        Google Play 정책이 변경되는 경우
         수정될 수 있습니다.
       </p>
 
       <p>
         변경 내용은 본 페이지에
-        최신 수정일과 함께
-        게시됩니다.
+        최신 수정일과 함께 게시됩니다.
       </p>
 
       <p>
         관련 법령에서 요구하는 경우
         중요한 변경 사항에 대해
-        추가 안내 또는
-        동의 절차를 진행할 수 있습니다.
+        추가 안내 또는 동의 절차를
+        진행할 수 있습니다.
       </p>
+
+      <p>
+        본 개정에서는 Unity LevelPlay 및
+        Meta Audience Network 광고 구성,
+        Google Play Age Signals API,
+        연령 정보의 사용 목적과 제한,
+        이용자 개인정보 보호 조치 및
+        관련 안내를 반영했습니다.
+      </p>
+
+      <p>
+        <strong>최종 수정일:</strong>
+        2026년 11월 30일
+      </p>
+
+      <!-- 13. CONTACT -->
 
       <h3>13. 개발자 정보 및 문의</h3>
 
-      <p>
-        <strong>개발자:</strong>
-        JCraft Studio
-      </p>
+      <div class="notice">
+
+        <p>
+          <strong>개발자:</strong>
+          JCraft Studio
+        </p>
+
+        <p>
+          개발자의 최신 정보,
+          지원 이메일, 연락처 및
+          지원 문의 방법은
+          Ladder Game Random Picker의
+          Google Play 스토어 등록정보를
+          참고하시기 바랍니다.
+        </p>
+
+        <p>
+          개인정보 처리,
+          데이터 삭제,
+          개인정보 보호 권리,
+          광고 관련 개인정보 보호 및
+          연령 관련 보호 조치에 관한
+          문의 역시 해당 개발자
+          연락처를 통해 제출할 수 있습니다.
+        </p>
+
+      </div>
 
       <p>
-        개발자의 최신 정보,
-        연락처 및 지원 문의 방법은
-        Ladder Game Random Picker의
-        Google Play 스토어 등록정보를
-        참고하시기 바랍니다.
-      </p>
-
-      <p>
-        개인정보 처리,
-        데이터 삭제 및
-        광고 관련 문의 역시
-        해당 개발자 연락처를
-        통해 제출할 수 있습니다.
+        Unity, Meta 및 Google에서
+        독립적으로 처리하는 개인정보에
+        관한 요청은 해당 서비스의
+        공식 개인정보 보호 문서에
+        안내된 절차를 이용할 수 있습니다.
       </p>
 
     </div>
 
+    <!-- FOOTER -->
+
     <footer class="footer">
-      © 2026 JCraft Studio.
-      All rights reserved.
+
+      <p>
+        <strong>JCraft Studio</strong>
+      </p>
+
       <p>
         Ladder Game Random Picker
       </p>
+
       <p>
         Last updated / 최종 수정일:
-        2026-11-04
+        2026-11-30
       </p>
+
+      <p>
+        &copy; 2026 JCraft Studio.
+        All rights reserved.
+      </p>
+
     </footer>
 
   </div>
+
 </main>
 
+<!-- LANGUAGE SWITCHING -->
+
 <script>
-  function showLanguage(language) {
-    const selected =
-      language === 'ko' ? 'ko' : 'en';
+  (function () {
+    "use strict";
+
+    const STORAGE_KEY =
+      "ladderPrivacyLanguage";
 
     const english =
-      document.getElementById('en');
+      document.getElementById("en");
 
     const korean =
-      document.getElementById('ko');
+      document.getElementById("ko");
 
     const englishButton =
-      document.getElementById('btn-en');
+      document.getElementById("btn-en");
 
     const koreanButton =
-      document.getElementById('btn-ko');
+      document.getElementById("btn-ko");
 
-    english.hidden = selected !== 'en';
-    korean.hidden = selected !== 'ko';
+    const pageTitle =
+      document.getElementById("page-title");
 
-    englishButton.classList.toggle(
-      'active',
-      selected === 'en'
-    );
+    const lastUpdated =
+      document.getElementById("last-updated");
 
-    koreanButton.classList.toggle(
-      'active',
-      selected === 'ko'
-    );
+    function showLanguage(language, savePreference) {
 
-    englishButton.setAttribute(
-      'aria-pressed',
-      String(selected === 'en')
-    );
+      const selected =
+        language === "ko" ? "ko" : "en";
 
-    koreanButton.setAttribute(
-      'aria-pressed',
-      String(selected === 'ko')
-    );
+      const isKorean =
+        selected === "ko";
 
-    document.documentElement.lang = selected;
+      english.hidden =
+        isKorean;
 
-    document.getElementById('page-title')
-      .textContent = selected === 'ko'
-        ? '개인정보처리방침'
-        : 'Privacy Policy';
+      korean.hidden =
+        !isKorean;
 
-    document.title = selected === 'ko'
-      ? '개인정보처리방침 - Ladder Game Random Picker'
-      : 'Privacy Policy - Ladder Game Random Picker';
-
-    try {
-      localStorage.setItem(
-        'ladderPrivacyLanguage',
-        selected
+      english.setAttribute(
+        "aria-hidden",
+        String(isKorean)
       );
-    } catch (error) {
-      // Language switching still works
-      // if browser storage is unavailable.
-    }
-  }
 
-  document.addEventListener(
-    'DOMContentLoaded',
-    function() {
-      let savedLanguage = null;
+      korean.setAttribute(
+        "aria-hidden",
+        String(!isKorean)
+      );
 
-      try {
-        savedLanguage = localStorage.getItem(
-          'ladderPrivacyLanguage'
-        );
-      } catch (error) {
-        savedLanguage = null;
+      englishButton.classList.toggle(
+        "active",
+        !isKorean
+      );
+
+      koreanButton.classList.toggle(
+        "active",
+        isKorean
+      );
+
+      englishButton.setAttribute(
+        "aria-pressed",
+        String(!isKorean)
+      );
+
+      koreanButton.setAttribute(
+        "aria-pressed",
+        String(isKorean)
+      );
+
+      document.documentElement.lang =
+        selected;
+
+      pageTitle.textContent =
+        isKorean
+          ? "개인정보처리방침"
+          : "Privacy Policy";
+
+      lastUpdated.textContent =
+        isKorean
+          ? "최종 수정일: 2026년 11월 30일"
+          : "Last updated: November 30, 2026";
+
+      document.title =
+        isKorean
+          ? "개인정보처리방침 - Ladder Game Random Picker"
+          : "Privacy Policy - Ladder Game Random Picker";
+
+      if (savePreference) {
+
+        try {
+
+          localStorage.setItem(
+            STORAGE_KEY,
+            selected
+          );
+
+        } catch (error) {
+
+          // Language switching still works
+          // if browser storage is unavailable.
+
+        }
+
       }
 
-      if (
-        savedLanguage === 'ko' ||
-        savedLanguage === 'en'
-      ) {
-        showLanguage(savedLanguage);
-        return;
+    }
+
+    function getInitialLanguage() {
+
+      try {
+
+        const savedLanguage =
+          localStorage.getItem(STORAGE_KEY);
+
+        if (
+          savedLanguage === "ko" ||
+          savedLanguage === "en"
+        ) {
+
+          return savedLanguage;
+
+        }
+
+      } catch (error) {
+
+        // Fall back to the browser language.
+
       }
 
       const browserLanguage =
-        (navigator.language || 'en')
+        (navigator.language || "en")
           .toLowerCase();
 
-      showLanguage(
-        browserLanguage.startsWith('ko')
-          ? 'ko'
-          : 'en'
-      );
+      return browserLanguage.startsWith("ko")
+        ? "ko"
+        : "en";
+
     }
-  );
+
+    englishButton.addEventListener(
+      "click",
+      function () {
+
+        showLanguage("en", true);
+
+      }
+    );
+
+    koreanButton.addEventListener(
+      "click",
+      function () {
+
+        showLanguage("ko", true);
+
+      }
+    );
+
+    showLanguage(
+      getInitialLanguage(),
+      false
+    );
+
+  })();
 </script>
 
 </body>
