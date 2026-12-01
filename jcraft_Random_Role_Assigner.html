@@ -2,25 +2,53 @@
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Privacy Policy | Random Role Assigner</title>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="robots"
+        content="index, follow"
+    >
 
     <meta
         name="description"
         content="Privacy Policy for Random Role Assigner by JCraft Studio."
     >
 
+    <title>Privacy Policy | Random Role Assigner</title>
+
     <style>
+        :root {
+            color-scheme: light;
+
+            --background: #f8fafc;
+            --surface: #ffffff;
+            --text: #1e293b;
+            --heading: #0f172a;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --accent: #2563eb;
+            --notice: #f1f5f9;
+        }
+
         * {
             box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
             margin: 0;
             padding: 0;
-            background: #f8fafc;
-            color: #1e293b;
+
+            background: var(--background);
+            color: var(--text);
+
             font-family:
                 -apple-system,
                 BlinkMacSystemFont,
@@ -30,7 +58,9 @@
                 "Noto Sans",
                 Arial,
                 sans-serif;
+
             line-height: 1.7;
+            overflow-wrap: break-word;
         }
 
         .container {
@@ -45,22 +75,28 @@
 
         .app-name {
             margin-bottom: 8px;
-            color: #2563eb;
+            color: var(--accent);
             font-size: 14px;
             font-weight: 700;
         }
 
         h1 {
             margin: 0;
-            color: #0f172a;
+            color: var(--heading);
             font-size: 34px;
             line-height: 1.3;
         }
 
         .developer {
             margin-top: 10px;
-            color: #64748b;
+            color: var(--muted);
             font-size: 15px;
+        }
+
+        .date {
+            margin-top: 12px;
+            color: var(--muted);
+            font-size: 13px;
         }
 
         .language-buttons {
@@ -70,27 +106,42 @@
         }
 
         .language-buttons button {
-            padding: 9px 16px;
+            padding: 10px 18px;
+
             border: 1px solid #cbd5e1;
             border-radius: 9px;
-            background: #ffffff;
+
+            background: var(--surface);
             color: #475569;
+
             font-size: 14px;
             font-weight: 600;
             cursor: pointer;
         }
 
         .language-buttons button.active {
-            border-color: #2563eb;
-            background: #2563eb;
+            border-color: var(--accent);
+            background: var(--accent);
             color: #ffffff;
+        }
+
+        .language-buttons button:hover {
+            border-color: var(--accent);
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 4px;
         }
 
         .content {
             padding: 32px;
-            border: 1px solid #e2e8f0;
+
+            border: 1px solid var(--border);
             border-radius: 16px;
-            background: #ffffff;
+
+            background: var(--surface);
         }
 
         section {
@@ -103,8 +154,17 @@
 
         h2 {
             margin: 0 0 12px;
-            color: #0f172a;
+
+            color: var(--heading);
             font-size: 20px;
+            line-height: 1.4;
+        }
+
+        h3 {
+            margin: 20px 0 10px;
+
+            color: var(--heading);
+            font-size: 17px;
         }
 
         p {
@@ -121,8 +181,9 @@
         }
 
         a {
-            color: #2563eb;
+            color: var(--accent);
             text-decoration: none;
+            overflow-wrap: anywhere;
         }
 
         a:hover {
@@ -132,21 +193,70 @@
         .notice {
             margin-top: 14px;
             padding: 15px 17px;
+
+            border: 1px solid var(--border);
             border-radius: 10px;
-            background: #f1f5f9;
+
+            background: var(--notice);
             color: #475569;
+
+            font-size: 14px;
+        }
+
+        .notice ul {
+            margin-bottom: 0;
+        }
+
+        .policy-links li {
+            margin-bottom: 10px;
+        }
+
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 18px 0;
+        }
+
+        .data-table {
+            width: 100%;
+            min-width: 460px;
+
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        .data-table th,
+        .data-table td {
+            padding: 12px;
+
+            border: 1px solid var(--border);
+
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .data-table th {
+            background: var(--notice);
+            color: var(--heading);
+            font-weight: 700;
+        }
+
+        .top-link {
+            display: inline-block;
+            margin-top: 16px;
             font-size: 14px;
         }
 
         .footer {
             margin-top: 26px;
-            color: #94a3b8;
+
+            color: var(--muted);
             text-align: center;
             font-size: 13px;
         }
 
-        .lang-en {
-            display: none;
+        [hidden] {
+            display: none !important;
         }
 
         @media (max-width: 600px) {
@@ -165,13 +275,29 @@
             h2 {
                 font-size: 18px;
             }
+
+            h3 {
+                font-size: 16px;
+            }
+
+            .language-buttons button {
+                flex: 1;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
         }
     </style>
 </head>
 
 <body>
 
-<div class="container">
+<div class="container" id="top">
+
+    <!-- HEADER -->
 
     <header class="header">
 
@@ -179,11 +305,11 @@
             Random Role Assigner
         </div>
 
-        <h1 class="lang-ko">
+        <h1 class="lang-ko" lang="ko">
             개인정보처리방침
         </h1>
 
-        <h1 class="lang-en">
+        <h1 class="lang-en" lang="en">
             Privacy Policy
         </h1>
 
@@ -191,12 +317,28 @@
             JCraft Studio
         </div>
 
-        <div class="language-buttons">
+        <div class="date lang-ko" lang="ko">
+            최초 시행일: 2026년 10월 6일<br>
+            최종 수정일: 2026년 12월 1일
+        </div>
+
+        <div class="date lang-en" lang="en">
+            Effective Date: October 6, 2026<br>
+            Last Updated: December 1, 2026
+        </div>
+
+        <nav
+            class="language-buttons"
+            aria-label="Language selection"
+        >
+
             <button
                 id="btn-ko"
                 class="active"
                 type="button"
-                onclick="setLanguage('ko')"
+                data-language="ko"
+                aria-controls="privacy-ko"
+                aria-pressed="true"
             >
                 한국어
             </button>
@@ -204,710 +346,3050 @@
             <button
                 id="btn-en"
                 type="button"
-                onclick="setLanguage('en')"
+                data-language="en"
+                aria-controls="privacy-en"
+                aria-pressed="false"
             >
                 English
             </button>
-        </div>
+
+        </nav>
 
     </header>
 
+    <main>
 
-    <!-- ===================================================== -->
-    <!-- KOREAN PRIVACY POLICY -->
-    <!-- ===================================================== -->
+        <!-- ===================================================== -->
+        <!-- KOREAN PRIVACY POLICY -->
+        <!-- ===================================================== -->
 
-    <main id="privacy-ko" class="content lang-ko">
+        <article
+            id="privacy-ko"
+            class="content lang-ko"
+            lang="ko"
+        >
 
-        <section>
-            <h2>1. 개인정보처리방침</h2>
+            <section>
 
-            <p>
-                JCraft Studio는 Random Role Assigner
-                (이하 "앱") 사용자의 개인정보를 중요하게 생각합니다.
-            </p>
+                <h2>1. 개인정보처리방침</h2>
 
-            <p>
-                본 개인정보처리방침은 앱 이용 과정에서 처리될 수 있는
-                정보의 종류와 이용 목적, 제3자 서비스 이용,
-                데이터 보관 및 삭제 등에 관한 내용을 설명합니다.
-            </p>
-        </section>
+                <p>
+                    본 개인정보처리방침은 JCraft Studio
+                    (이하 "개발자")가 제공하는
+                    Random Role Assigner
+                    (랜덤 역할 배정기, 이하 "앱")에
+                    적용됩니다.
+                </p>
 
+                <p>
+                    본 앱은 사용자가 입력한 참가자 이름,
+                    역할 이름 및 역할별 인원 수 등을 이용하여
+                    무작위 역할 배정 결과를 생성하고 관리하는
+                    유틸리티 애플리케이션입니다.
+                </p>
 
-        <section>
-            <h2>2. 앱에서 사용하는 데이터</h2>
+                <p>
+                    본 방침은 앱 이용 과정에서 처리되는 정보의 종류,
+                    이용 목적, 로컬 데이터 저장,
+                    제3자 광고 서비스, 연령 관련 정보 처리,
+                    데이터 보관 및 삭제,
+                    이용자의 개인정보 보호 권리를 설명합니다.
+                </p>
 
-            <p>
-                앱은 랜덤 역할 배정 기능을 제공하기 위해 사용자가
-                직접 입력한 참가자 이름, 역할 이름, 역할별 인원 수 및
-                역할 배정 결과를 사용할 수 있습니다.
-            </p>
+                <div class="notice">
 
-            <p>
-                이러한 정보는 앱의 역할 배정 기능을 제공하기 위한
-                목적으로 사용됩니다.
-            </p>
+                    <strong>개인정보 처리 핵심 안내</strong>
 
-            <p>
-                JCraft Studio는 사용자가 앱에 입력한 참가자 이름,
-                역할 이름 및 역할 배정 기록을 별도의 개발자 서버로
-                전송하거나 저장하지 않습니다.
-            </p>
+                    <ul>
+                        <li>
+                            본 앱은 별도의 회원가입이나
+                            로그인을 요구하지 않습니다.
+                        </li>
 
-            <p>
-                앱에서 저장되는 역할 배정 기록 및 관련 설정은
-                사용자의 기기 내에서 관리됩니다.
-            </p>
-        </section>
+                        <li>
+                            참가자 이름, 역할 이름,
+                            역할별 인원 수 및 배정 결과는
+                            사용자 기기 내부에서 처리되고
+                            저장될 수 있습니다.
+                        </li>
 
+                        <li>
+                            개발자는 이러한 역할 배정 데이터를
+                            자체 서버로 자동 전송하거나
+                            저장하지 않습니다.
+                        </li>
 
-        <section>
-            <h2>3. 계정 및 회원가입</h2>
+                        <li>
+                            본 앱은 Unity LevelPlay를
+                            광고 미디에이션 플랫폼으로 사용하며,
+                            Meta Audience Network를 통해
+                            광고를 제공할 수 있습니다.
+                        </li>
 
-            <p>
-                앱은 별도의 회원가입 또는 사용자 계정 생성을
-                요구하지 않습니다.
-            </p>
+                        <li>
+                            본 앱은 관련 법률 및 연령 보호 요건에
+                            대응하기 위해 Google Play
+                            Age Signals API를 이용할 수 있습니다.
+                        </li>
+                    </ul>
 
-            <p>
-                따라서 JCraft Studio는 앱 이용을 위해 이름,
-                이메일 주소, 전화번호, 비밀번호 등의 계정 정보를
-                직접 요구하거나 별도의 서버에 저장하지 않습니다.
-            </p>
-        </section>
+                </div>
 
+            </section>
 
-        <section>
-            <h2>4. 광고 서비스</h2>
+            <section>
 
-            <p>
-                앱은 서비스 운영을 위해 Google AdMob을 이용하여
-                배너 광고, 전면 광고 및 보상형 광고를 제공할 수 있습니다.
-            </p>
+                <h2>2. 앱에서 사용하는 데이터</h2>
 
-            <p>
-                광고 제공 과정에서 Google 및 Google의 광고 파트너가
-                광고 제공, 광고 성과 측정, 부정 사용 방지, 보안 및
-                서비스 개선을 위해 일부 정보를 자동으로 처리할 수
-                있습니다.
-            </p>
+                <p>
+                    본 앱은 랜덤 역할 배정 기능을 제공하기 위해
+                    다음과 같은 정보를 처리하거나
+                    기기 내부에 저장할 수 있습니다.
+                </p>
 
-            <p>
-                이러한 정보에는 사용 환경에 따라 다음과 같은 정보가
-                포함될 수 있습니다.
-            </p>
+                <ul>
 
-            <ul>
-                <li>IP 주소</li>
-                <li>광고 식별자 및 기타 기기 식별자</li>
-                <li>기기 유형 및 운영체제 등의 기기 정보</li>
-                <li>광고 조회 및 광고 상호작용 정보</li>
-                <li>앱 사용 및 진단 관련 정보</li>
-            </ul>
+                    <li>사용자가 직접 입력한 참가자 이름</li>
 
-            <p>
-                해당 정보는 JCraft Studio가 직접 수집하여 별도의
-                개발자 서버에 저장하는 정보가 아니라,
-                Google AdMob SDK 및 관련 광고 서비스를 통해
-                처리될 수 있는 정보입니다.
-            </p>
+                    <li>사용자가 직접 입력한 역할 이름</li>
 
-            <p>
-                Google의 개인정보 처리에 관한 자세한 내용은
-                아래 Google 개인정보처리방침을 확인할 수 있습니다.
-            </p>
+                    <li>역할별 배정 인원 수</li>
 
-            <p>
-                <a
-                    href="https://policies.google.com/privacy"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Google 개인정보처리방침
+                    <li>참가자 및 역할 설정 정보</li>
+
+                    <li>무작위 역할 배정 결과</li>
+
+                    <li>저장된 역할 배정 기록</li>
+
+                    <li>언어 설정 및 앱 환경설정</li>
+
+                    <li>
+                        광고 표시 빈도 관리를 위한
+                        로컬 설정 정보
+                    </li>
+
+                    <li>
+                        별도로 저장되는 연령 확인 상태 및
+                        개인정보 보호 선택 사항
+                        (해당되는 경우)
+                    </li>
+
+                </ul>
+
+                <p>
+                    이러한 정보는 역할 배정,
+                    결과 표시, 기록 저장 및 관리,
+                    앱 설정 유지와 관련 보호 조치를 위해
+                    필요한 범위에서 처리됩니다.
+                </p>
+
+                <p>
+                    사용자가 입력한 참가자 이름이나
+                    역할 이름은 개인을 식별할 수 있는
+                    정보에 해당할 수 있습니다.
+                </p>
+
+                <p>
+                    개발자는 사용자가 앱에 입력한 참가자 이름,
+                    역할 이름 및 역할 배정 기록을
+                    별도의 개발자 서버로 자동 전송하거나
+                    저장하지 않습니다.
+                </p>
+
+                <p>
+                    앱에 저장되는 역할 배정 기록과 관련 설정은
+                    사용자 기기 내부에서 관리됩니다.
+                </p>
+
+                <p>
+                    제3자 광고 SDK와 Google Play 서비스가
+                    처리하는 정보는 이러한 역할 배정 관련
+                    로컬 데이터와 구분됩니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>3. 계정 및 회원가입</h2>
+
+                <p>
+                    본 앱은 별도의 회원가입,
+                    사용자 계정 생성 또는
+                    로그인을 요구하지 않습니다.
+                </p>
+
+                <p>
+                    개발자는 앱 이용을 위한 계정 생성 목적으로
+                    이용자의 실명, 이메일 주소,
+                    전화번호, 비밀번호 및
+                    정확한 위치 정보를 별도로 요구하지 않습니다.
+                </p>
+
+                <p>
+                    이용자가 역할 배정 기능을 사용하기 위해
+                    직접 입력하는 참가자 이름과 역할 이름은
+                    계정 등록 정보와 구분됩니다.
+                </p>
+
+                <p>
+                    Google Play 서비스 및 제3자 광고 서비스는
+                    각 서비스의 제공을 위해 별도의 정보를
+                    처리할 수 있습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>4. 광고 및 제3자 서비스</h2>
+
+                <p>
+                    본 앱은 무료 서비스의 제공 및 운영을 위해
+                    <strong>Unity LevelPlay</strong>
+                    광고 미디에이션 플랫폼을 사용합니다.
+                </p>
+
+                <p>
+                    현재 활성화된 광고 네트워크는
+                    <strong>Meta Audience Network</strong>이며,
+                    해당 서비스를 통해 광고가 제공될 수 있습니다.
+                </p>
+
+                <p>
+                    본 앱에서 제공하는 광고 형식은
+                    배너 광고 및 전면 광고입니다.
+                </p>
+
+                <p>
+                    광고의 제공 여부는 이용자의 거주 지역,
+                    기기 환경, 광고 공급 상황,
+                    개인정보 보호 선택,
+                    관련 법률 및 광고 서비스 이용 조건에 따라
+                    달라질 수 있습니다.
+                </p>
+
+                <h3>4.1 Unity LevelPlay</h3>
+
+                <p>
+                    Unity LevelPlay는 광고 요청,
+                    광고 로딩, 광고 네트워크 연결,
+                    광고 표시 및 성과 측정 등을 관리하기 위한
+                    광고 미디에이션 플랫폼입니다.
+                </p>
+
+                <p>
+                    이러한 과정에서 기기 정보 및
+                    광고 관련 기술적 정보가
+                    처리될 수 있습니다.
+                </p>
+
+                <h3>4.2 Meta Audience Network</h3>
+
+                <p>
+                    Meta Audience Network는 앱 내부에
+                    광고를 제공하기 위한 제3자 광고 네트워크입니다.
+                </p>
+
+                <p>
+                    Meta 및 관련 광고 기술 협력사는
+                    광고 제공, 광고 성과 측정,
+                    부정행위 방지, 보안,
+                    서비스 운영 및 관련 법적 의무 준수를 위해
+                    일부 정보를 처리할 수 있습니다.
+                </p>
+
+                <h3>4.3 광고 서비스에서 처리할 수 있는 정보</h3>
+
+                <p>
+                    광고 SDK 및 관련 서비스 제공업체는
+                    다음과 같은 정보를 처리할 수 있습니다.
+                </p>
+
+                <div class="table-wrap">
+
+                    <table class="data-table">
+
+                        <thead>
+                            <tr>
+                                <th scope="col">정보 유형</th>
+                                <th scope="col">처리될 수 있는 정보</th>
+                                <th scope="col">주요 목적</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>광고 식별자</td>
+
+                                <td>
+                                    Android 광고 ID 및
+                                    기타 허용된 기기 식별자
+                                </td>
+
+                                <td>
+                                    광고 제공 및 성과 측정
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>네트워크 정보</td>
+
+                                <td>
+                                    IP 주소 및 IP 기반
+                                    대략적인 위치 정보
+                                </td>
+
+                                <td>
+                                    광고 제공, 보안,
+                                    지역 설정
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>기기 정보</td>
+
+                                <td>
+                                    기기 모델, 제조사,
+                                    운영체제, 앱 버전,
+                                    언어 및 기술적 설정
+                                </td>
+
+                                <td>
+                                    서비스 호환성 및 광고 제공
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>광고 상호작용</td>
+
+                                <td>
+                                    광고 요청, 노출,
+                                    클릭 및 관련 상호작용
+                                </td>
+
+                                <td>
+                                    광고 운영 및 성과 측정
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>진단 정보</td>
+
+                                <td>
+                                    오류, 충돌,
+                                    SDK 성능 및 기술적 이벤트
+                                </td>
+
+                                <td>
+                                    서비스 안정성 및 문제 진단
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>보안 정보</td>
+
+                                <td>
+                                    비정상적인 광고 활동 및
+                                    부정행위 탐지 관련 정보
+                                </td>
+
+                                <td>
+                                    서비스 보안 및 사기 방지
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p>
+                    실제 처리되는 정보의 범위는
+                    SDK 버전, 기기 환경,
+                    이용자의 국가 또는 지역,
+                    개인정보 보호 선택 및
+                    광고 서비스 구성에 따라
+                    달라질 수 있습니다.
+                </p>
+
+                <h3>4.4 광고 정보의 이용 목적</h3>
+
+                <ul>
+
+                    <li>광고 요청 및 표시</li>
+
+                    <li>광고 성과 및 노출 측정</li>
+
+                    <li>광고 표시 빈도 관리</li>
+
+                    <li>광고 부정행위 및 사기 방지</li>
+
+                    <li>서비스 안정성 및 보안 유지</li>
+
+                    <li>관련 법적 의무 준수</li>
+
+                </ul>
+
+                <p>
+                    관련 법률, 광고 제공업체의 정책 및
+                    이용자의 유효한 개인정보 보호 선택에 따라
+                    광고 관련 정보가 맞춤형 광고 제공 목적으로
+                    처리될 수 있습니다.
+                </p>
+
+                <p>
+                    Google Play Age Signals API를 통해 제공되는
+                    연령 관련 정보에는 제6조에서 설명하는
+                    별도의 이용 목적 제한이 적용됩니다.
+                </p>
+
+                <h3>4.5 광고 개인정보 보호 선택</h3>
+
+                <p>
+                    이용자는 Android 기기에서 제공하는
+                    개인정보 보호 설정을 통해
+                    광고 ID의 삭제 또는 재설정 등
+                    지원되는 개인정보 보호 선택을 관리할 수 있습니다.
+                </p>
+
+                <p>
+                    관련 법률에서 동의 또는
+                    개인정보 보호 선택 절차가 요구되는 경우,
+                    해당 요건을 충족하는 범위에서
+                    광고 관련 데이터 처리가 이루어져야 합니다.
+                </p>
+
+                <p>
+                    맞춤형 광고를 제한하더라도
+                    모든 광고가 중단되는 것은 아닙니다.
+                </p>
+
+                <h3>4.6 광고 제공업체 개인정보처리방침</h3>
+
+                <p>
+                    광고 서비스의 개인정보 처리에 관한
+                    자세한 내용은 다음의 공식 문서를
+                    참고하시기 바랍니다.
+                </p>
+
+                <ul class="policy-links">
+
+                    <li>
+                        <a
+                            href="https://unity.com/legal/privacy-policy"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Unity 개인정보처리방침
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Unity 게임 플레이어 및
+                            앱 이용자 개인정보처리방침
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Unity 앱 이용자 개인정보 보호 FAQ
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.facebook.com/privacy/policy/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Meta 개인정보처리방침
+                        </a>
+                    </li>
+
+                </ul>
+
+            </section>
+
+            <section>
+
+                <h2>5. 개인정보의 이용 목적</h2>
+
+                <p>
+                    앱 및 관련 서비스는 처리하는 정보의 종류에 따라
+                    다음과 같은 목적으로 정보를 이용할 수 있습니다.
+                </p>
+
+                <ul>
+
+                    <li>랜덤 역할 배정 기능 제공</li>
+
+                    <li>참가자 및 역할 설정 관리</li>
+
+                    <li>역할 배정 결과 생성 및 표시</li>
+
+                    <li>저장된 기록 관리 및 사용자 편의 제공</li>
+
+                    <li>앱 환경설정 유지</li>
+
+                    <li>서비스 안정성 유지 및 오류 진단</li>
+
+                    <li>광고 제공 및 광고 성과 측정</li>
+
+                    <li>서비스 보안 및 부정행위 방지</li>
+
+                    <li>관련 법률 및 법적 의무 준수</li>
+
+                    <li>
+                        연령에 적합한 앱 이용 환경 및
+                        개인정보 보호 조치 제공
+                    </li>
+
+                </ul>
+
+                <p>
+                    모든 정보가 위의 모든 목적으로
+                    사용되는 것은 아닙니다.
+                </p>
+
+                <p>
+                    Google Play Age Signals API에서 제공되는
+                    정보에는 다음 조항에서 설명하는
+                    별도의 이용 목적 제한이 적용됩니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>6. Google Play Age Signals API 및 연령 관련 정보</h2>
+
+                <p>
+                    본 앱은 관련 국가 및 지역의 법률,
+                    Google Play 정책 및 연령 보호 요구사항에
+                    대응하기 위해
+                    <strong>Google Play Age Signals API</strong>를
+                    이용할 수 있습니다.
+                </p>
+
+                <p>
+                    해당 API는 Google Play에서 제공하는
+                    연령 범위, 연령 확인 상태 및
+                    관련 신호를 앱에 전달할 수 있습니다.
+                </p>
+
+                <h3>6.1 처리할 수 있는 연령 관련 정보</h3>
+
+                <ul>
+
+                    <li>
+                        Google Play에서 제공되는
+                        연령 범위 또는 연령 확인 상태
+                    </li>
+
+                    <li>
+                        연령 관련 신호의 제공 가능 여부
+                    </li>
+
+                    <li>
+                        API 응답 상태 및 오류 여부
+                    </li>
+
+                    <li>
+                        필요한 경우 별도로 이루어지는
+                        앱 내 연령 확인 응답
+                    </li>
+
+                </ul>
+
+                <p>
+                    본 앱의 자체 연령 확인 절차는
+                    주민등록번호, 신분증, 여권,
+                    얼굴 사진 또는 생년월일 전체의
+                    별도 제출을 요구하지 않습니다.
+                </p>
+
+                <h3>6.2 연령 관련 정보의 이용 목적 및 제한</h3>
+
+                <p>
+                    Google Play Age Signals API를 통해 제공되는
+                    연령 관련 정보는 적용되는 법률의 준수 및
+                    연령에 적합한 앱 이용 환경을 제공하기 위해
+                    필요한 범위에서 처리되어야 합니다.
+                </p>
+
+                <p>
+                    해당 정보에는 Google Play에서 정한
+                    이용 목적 제한이 적용됩니다.
+                </p>
+
+                <p>
+                    해당 API를 통해 제공되는 정보는
+                    광고, 광고 타기팅, 광고 최적화,
+                    마케팅, 이용자 프로파일링 또는
+                    분석 목적으로 사용되어서는 안 됩니다.
+                </p>
+
+                <p>
+                    해당 연령 신호를 광고 제공업체에
+                    광고 관련 데이터로 전달하거나
+                    광고 이용자 프로필 구축에
+                    사용해서는 안 됩니다.
+                </p>
+
+                <h3>6.3 연령 확인 및 서비스 이용</h3>
+
+                <p>
+                    Google Play를 통한 연령 관련 정보는
+                    이용자의 국가 또는 지역,
+                    계정 상태, 기기 환경 및
+                    Google Play 서비스 상태에 따라
+                    제공되지 않을 수 있습니다.
+                </p>
+
+                <p>
+                    연령 관련 정보가 제공되지 않거나
+                    추가적인 확인이 필요한 경우,
+                    적용되는 요구사항에 따라
+                    별도의 앱 내 연령 확인 절차가
+                    제공될 수 있습니다.
+                </p>
+
+                <p>
+                    이용자가 별도의 연령 확인에 응답하지 않거나
+                    확인을 나중으로 미루는 경우에도
+                    적용되는 법률상 제한이 없는 범위에서
+                    랜덤 역할 배정 등 앱의 기본 기능을
+                    계속 이용할 수 있습니다.
+                </p>
+
+                <p>
+                    광고 서비스에는 별도의 연령 및
+                    개인정보 보호 요건이 적용되며,
+                    관련 법률과 서비스 제공업체의 요건에 따라
+                    광고 제공이 제한될 수 있습니다.
+                </p>
+
+                <h3>6.4 연령 관련 정보의 저장 및 보호</h3>
+
+                <p>
+                    Google Play를 통해 제공되는
+                    연령 관련 정보는 관련 법률 및
+                    API 이용 조건에 따라
+                    필요한 범위에서 처리되어야 합니다.
+                </p>
+
+                <p>
+                    앱에서 별도로 이루어진 연령 확인 결과 또는
+                    개인정보 보호 선택 사항은
+                    반복적인 확인을 줄이고
+                    보호 설정을 유지하기 위해
+                    기기 내부에 저장될 수 있습니다.
+                </p>
+
+                <p>
+                    별도로 저장되는 확인 상태는
+                    Android의 앱 데이터 관리 기능 등을 통해
+                    삭제할 수 있습니다.
+                </p>
+
+                <h3>6.5 Google 개인정보 보호 자료</h3>
+
+                <ul class="policy-links">
+
+                    <li>
+                        <a
+                            href="https://policies.google.com/privacy"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Google 개인정보처리방침
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://developer.android.com/google/play/age-signals"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Google Play Age Signals API 안내
+                        </a>
+                    </li>
+
+                </ul>
+
+            </section>
+
+            <section>
+
+                <h2>7. 개인정보의 제3자 제공 및 공유</h2>
+
+                <p>
+                    개발자는 이용자가 직접 입력한 참가자 이름,
+                    역할 이름, 역할별 인원 수 및
+                    역할 배정 결과를 판매하지 않습니다.
+                </p>
+
+                <p>
+                    개발자는 이러한 역할 배정 관련 로컬 데이터를
+                    광고 제공업체에 의도적으로 전달하지 않습니다.
+                </p>
+
+                <p>
+                    다만 Unity LevelPlay, Meta Audience Network
+                    및 관련 광고 기술 협력사는 광고 제공,
+                    성과 측정, 보안 및 부정행위 방지 등의
+                    목적으로 기기 정보, 광고 식별자,
+                    IP 주소 및 광고 상호작용 정보 등을
+                    처리하거나 공유할 수 있습니다.
+                </p>
+
+                <p>
+                    Google Play 서비스는 연령 관련 신호를
+                    제공하는 과정에서 자체 개인정보처리방침 및
+                    서비스 조건에 따라 정보를 처리할 수 있습니다.
+                </p>
+
+                <p>
+                    Google Play Age Signals API로부터 제공되는
+                    정보에는 제6조의 별도 이용 목적 제한이 적용됩니다.
+                </p>
+
+                <p>
+                    관련 법률에 따른 적법한 요청 또는
+                    법적 의무가 있는 경우,
+                    필요한 범위에서 정보가 처리되거나
+                    제공될 수 있습니다.
+                </p>
+
+                <p>
+                    제3자 서비스의 정보 처리에는
+                    해당 서비스 제공업체의 개인정보처리방침,
+                    서비스 조건 및 관련 법률이 적용됩니다.
+                </p>
+
+                <p>
+                    본 조항은 관련 법률에 따라 개발자가 부담하는
+                    개인정보 보호 의무를 배제하지 않습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>8. 데이터 보관 및 삭제</h2>
+
+                <h3>8.1 로컬 저장 데이터</h3>
+
+                <p>
+                    참가자 이름, 역할 이름, 배정 기록,
+                    사용자 설정 및 별도로 저장되는 확인 상태는
+                    사용자 기기 내부에 저장될 수 있습니다.
+                </p>
+
+                <p>
+                    이러한 정보는 앱 기능 제공 및
+                    사용자 설정 유지에 필요한 기간 동안
+                    또는 이용자가 직접 삭제할 때까지
+                    기기 내부에 보관될 수 있습니다.
+                </p>
+
+                <p>
+                    이용자는 앱에서 제공하는 삭제 기능을 통해
+                    관련 기록을 삭제할 수 있습니다.
+                </p>
+
+                <p>
+                    Android의 앱 데이터 삭제 기능을 이용하거나
+                    앱을 제거하면 일반적으로
+                    해당 앱의 로컬 저장 데이터가 삭제됩니다.
+                </p>
+
+                <p>
+                    단, Android 또는 기기 제조사가 제공하는
+                    백업 및 복원 기능의 설정에 따라
+                    일부 데이터가 복원될 수 있습니다.
+                </p>
+
+                <h3>8.2 광고 및 제3자 서비스 데이터</h3>
+
+                <p>
+                    Unity, Meta 및 관련 광고 서비스 제공업체가
+                    독립적으로 처리하는 데이터의 보관 기간 및
+                    삭제 방식은 해당 업체의 정책과
+                    적용되는 법률에 따릅니다.
+                </p>
+
+                <p>
+                    앱의 로컬 데이터를 삭제하거나
+                    앱을 제거하는 것만으로는
+                    제3자 서비스 제공업체가 처리한
+                    모든 정보가 삭제되는 것은 아닙니다.
+                </p>
+
+                <h3>8.3 연령 관련 데이터</h3>
+
+                <p>
+                    Google Play Age Signals API를 통해
+                    제공되는 정보에는 관련 법률 및
+                    API 이용 조건에 따른
+                    보관 및 삭제 요구사항이 적용됩니다.
+                </p>
+
+                <p>
+                    별도의 앱 내 연령 확인 결과가
+                    기기 내부에 저장되는 경우
+                    Android 앱 데이터 삭제 기능 또는
+                    앱 제거를 통해 해당 로컬 정보를
+                    삭제할 수 있습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>9. 데이터 보안</h2>
+
+                <p>
+                    개발자는 앱 기능 제공에 필요하지 않은
+                    개인정보의 처리를 최소화하는 것을
+                    원칙으로 합니다.
+                </p>
+
+                <p>
+                    이용자가 직접 입력한 역할 배정 관련 데이터는
+                    별도의 개발자 서버로 자동 전송하지 않고
+                    기기 내부에서 처리하는 것을 기본으로 합니다.
+                </p>
+
+                <p>
+                    로컬 데이터는 Android 운영체제의
+                    앱 저장공간 보호 및 접근 제어 등의
+                    보안 기능을 통해 보호될 수 있습니다.
+                </p>
+
+                <p>
+                    인터넷을 통해 데이터를 처리하는
+                    제3자 서비스의 경우 해당 서비스 제공업체의
+                    보안 정책, 데이터 처리 절차 및
+                    적용되는 네트워크 보안 설정이 사용될 수 있습니다.
+                </p>
+
+                <p>
+                    다만 어떠한 전자적 저장 방식,
+                    모바일 기기 또는 인터넷 통신 방식도
+                    완전한 보안을 보장할 수는 없습니다.
+                </p>
+
+                <p>
+                    이용자는 앱을 사용할 때 기기의 보안 설정을
+                    적절히 관리하고 중요한 개인정보 또는
+                    민감정보를 불필요하게 입력하지 않을 것을
+                    권장합니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>10. 아동 및 미성년자의 개인정보</h2>
+
+                <p>
+                    Random Role Assigner는 일반적인
+                    랜덤 역할 배정 유틸리티이며,
+                    아동의 개인정보를 수집하기 위한
+                    목적으로 제작된 앱이 아닙니다.
+                </p>
+
+                <p>
+                    이용자의 연령, 앱의 대상 연령 및
+                    실제 사용 환경에 따라 아동과 미성년자의
+                    개인정보 보호 관련 법률과
+                    Google Play 정책이 적용될 수 있습니다.
+                </p>
+
+                <p>
+                    개발자는 참가자 이름, 역할 이름 및
+                    기타 입력 항목에 아동의 불필요한 개인정보나
+                    민감정보를 입력하지 않을 것을 권장합니다.
+                </p>
+
+                <p>
+                    보호자, 교육 관계자 및 단체 운영자는
+                    아동 또는 미성년자의 개인정보를
+                    입력하거나 사용하는 경우
+                    관련 법률과 필요한 권한을 고려해야 합니다.
+                </p>
+
+                <p>
+                    가능한 경우 실명 대신 별명,
+                    번호 또는 익명 식별자를 사용하는 것을
+                    권장합니다.
+                </p>
+
+                <p>
+                    필요한 경우 관련 법률 및 플랫폼 요구사항에 따라
+                    연령에 적합한 개인정보 보호 조치와
+                    서비스 이용 제한이 적용될 수 있습니다.
+                </p>
+
+                <p>
+                    보호자 또는 법정대리인은 개인정보와 관련하여
+                    Google Play 스토어에 표시된
+                    개발자 연락처를 통해 문의할 수 있습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>11. 앱 권한</h2>
+
+                <p>
+                    본 앱의 핵심적인 랜덤 역할 배정 기능은
+                    연락처, 정확한 위치, 사진, 동영상,
+                    카메라 또는 마이크 등의 민감한 기기 권한을
+                    필요로 하지 않습니다.
+                </p>
+
+                <p>
+                    광고 제공, 광고 관련 기술적 처리 및
+                    Google Play 서비스 이용 과정에서
+                    다음과 같은 기능 또는 권한이
+                    사용될 수 있습니다.
+                </p>
+
+                <ul>
+
+                    <li>인터넷 연결</li>
+
+                    <li>네트워크 연결 상태 확인</li>
+
+                    <li>
+                        광고 식별자 접근
+                        (기기 환경 및 관련 설정에서 허용되는 경우)
+                    </li>
+
+                    <li>
+                        Google Play 연령 관련 서비스 이용
+                    </li>
+
+                </ul>
+
+                <p>
+                    실제 사용되는 권한은 앱에 포함된 SDK,
+                    Android 버전, 앱 기능 및
+                    기기 설정에 따라 달라질 수 있습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>12. 이용자의 개인정보 보호 권리</h2>
+
+                <p>
+                    이용자는 적용되는 개인정보 보호 법률에 따라
+                    다음과 같은 권리를 행사할 수 있습니다.
+                </p>
+
+                <ul>
+
+                    <li>개인정보의 열람 및 확인</li>
+
+                    <li>개인정보의 정정 및 삭제</li>
+
+                    <li>개인정보 처리 제한</li>
+
+                    <li>개인정보 처리에 대한 이의 제기</li>
+
+                    <li>
+                        동의를 근거로 하는 개인정보 처리에 대한
+                        동의 철회
+                    </li>
+
+                    <li>
+                        관련 법률에서 보장하는
+                        기타 개인정보 보호 권리
+                    </li>
+
+                </ul>
+
+                <p>
+                    이용자는 앱에서 제공하는 로컬 기록 삭제 기능,
+                    Android 앱 데이터 관리 기능 및
+                    광고 개인정보 보호 설정 등을 통해
+                    일부 개인정보 보호 선택을 관리할 수 있습니다.
+                </p>
+
+                <p>
+                    Unity, Meta 및 Google이 독립적으로
+                    처리하는 정보에 관한 권리 행사는
+                    해당 서비스 제공업체의 개인정보처리방침과
+                    개인정보 보호 요청 절차를 참고할 수 있습니다.
+                </p>
+
+                <p>
+                    본 앱의 개인정보 처리와 관련된 문의 또는
+                    권리 행사 요청은 Google Play 스토어에
+                    표시된 개발자 연락처를 통해 제출할 수 있습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>13. 민감정보 및 제3자 개인정보 입력</h2>
+
+                <p>
+                    본 앱은 참가자 및 역할 정보를 입력하여
+                    무작위 배정 결과를 생성하는 도구입니다.
+                </p>
+
+                <p>
+                    역할 배정 기능에 필요하지 않은
+                    다음과 같은 정보는 입력하지 않을 것을
+                    권장합니다.
+                </p>
+
+                <ul>
+
+                    <li>주민등록번호 및 신분증 정보</li>
+
+                    <li>전화번호 및 상세 주소</li>
+
+                    <li>금융 및 결제 관련 정보</li>
+
+                    <li>건강 및 의료 관련 정보</li>
+
+                    <li>계정 비밀번호 및 인증정보</li>
+
+                    <li>기타 민감하거나 중요한 개인정보</li>
+
+                </ul>
+
+                <p>
+                    이용자가 다른 사람의 개인정보를
+                    입력하거나 사용하는 경우
+                    관련 법률에서 요구하는 적절한 권한 또는
+                    동의 등 필요한 처리 근거를 갖추어야 할 수 있습니다.
+                </p>
+
+                <p>
+                    이용자는 본 앱을 타인의 개인정보 침해,
+                    불법적인 정보 처리 또는
+                    기타 위법한 목적으로 사용해서는 안 됩니다.
+                </p>
+
+                <p>
+                    이러한 안내는 관련 법률에 따라
+                    개발자가 부담하는 의무를
+                    배제하지 않습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>14. 국외 데이터 처리</h2>
+
+                <p>
+                    Unity, Meta 및 Google 등의
+                    제3자 서비스 제공업체는
+                    각 서비스와 관련된 정보를
+                    이용자의 거주 국가 외 지역에서
+                    처리하거나 보관할 수 있습니다.
+                </p>
+
+                <p>
+                    해당 정보의 처리 및 국외 이전은
+                    관련 법률, 각 서비스 제공업체의
+                    개인정보처리방침 및
+                    적용되는 개인정보 보호 조치에 따릅니다.
+                </p>
+
+                <p>
+                    서비스 제공업체의 데이터 처리 위치,
+                    이전 방식 및 관련 개인정보 보호 절차는
+                    본 방침에 연결된 공식 개인정보 보호 자료를
+                    참고하시기 바랍니다.
+                </p>
+
+                <p>
+                    Google Play Age Signals API를 통해
+                    제공되는 정보에는 제6조의
+                    별도 이용 목적 제한이 적용됩니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>15. 저작권 및 지식재산권</h2>
+
+                <p>
+                    본 앱의 자체 개발 소프트웨어 코드,
+                    사용자 인터페이스, 디자인,
+                    그래픽, 문구 및 기타 독창적인 콘텐츠는
+                    관련 저작권 및 지식재산권 법률의
+                    보호를 받을 수 있습니다.
+                </p>
+
+                <p>
+                    해당 콘텐츠에 대한 권리는
+                    JCraft Studio 또는
+                    정당한 권리자에게 귀속됩니다.
+                </p>
+
+                <p>
+                    이용자가 앱에 직접 입력한 참가자 이름,
+                    역할 이름 및 기타 콘텐츠에 대한 권리는
+                    해당 권리자에게 귀속됩니다.
+                </p>
+
+                <p>
+                    개발자는 이용자가 입력한 제3자 저작물,
+                    상표 또는 기타 지식재산에 대한
+                    소유권을 주장하지 않습니다.
+                </p>
+
+                <p>
+                    본 앱에 포함된 제3자 라이브러리,
+                    오픈소스 소프트웨어 및 기타 구성요소에는
+                    각 구성요소의 라이선스가 적용됩니다.
+                </p>
+
+                <p>
+                    관련 법률 또는 적용되는 라이선스에서
+                    허용하는 경우를 제외하고,
+                    개발자의 보호되는 소프트웨어 및 콘텐츠를
+                    무단으로 복제, 배포하거나
+                    권리 침해 목적으로 이용하는 행위는
+                    제한될 수 있습니다.
+                </p>
+
+                <p>
+                    Unity, Unity LevelPlay,
+                    Meta, Meta Audience Network,
+                    Android, Google Play 및 기타
+                    제3자 서비스명과 상표는
+                    해당 권리자에게 귀속됩니다.
+                </p>
+
+                <p>
+                    이러한 서비스명의 사용은
+                    앱에 적용된 기술을 설명하기 위한 것이며,
+                    별도로 명시하지 않는 한
+                    공식적인 보증, 후원 또는
+                    소속 관계를 의미하지 않습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>16. 역할 배정 결과 및 이용 관련 안내</h2>
+
+                <p>
+                    Random Role Assigner는 이용자가 입력한
+                    참가자 정보, 역할 정보 및 배정 조건을
+                    바탕으로 무작위 역할 배정 결과를
+                    생성하는 일반적인 유틸리티입니다.
+                </p>
+
+                <p>
+                    본 앱은 공적인 추첨,
+                    법적 효력을 가지는 의사결정,
+                    보안 목적의 난수 생성 또는
+                    전문적인 인사 평가 등을 위한
+                    인증된 시스템이 아닙니다.
+                </p>
+
+                <p>
+                    앱에서 생성되는 결과는 입력 데이터,
+                    선택된 배정 조건,
+                    앱의 무작위 처리 방식 및
+                    실행 환경에 따라 달라질 수 있습니다.
+                </p>
+
+                <p>
+                    개발자는 모든 배정 결과가 이용자의 기대,
+                    특정 단체의 내부 규칙,
+                    공정성 기준 또는 개별적인 사용 목적에
+                    항상 부합한다고 보장하지 않습니다.
+                </p>
+
+                <p>
+                    이용자는 배정 결과를 실제로 적용하기 전에
+                    입력 데이터와 배정 조건,
+                    생성된 결과의 적합성을 확인하는 것을
+                    권장합니다.
+                </p>
+
+                <p>
+                    특히 학교, 직장, 단체 활동,
+                    금전적 이해관계 또는
+                    개인의 권리와 의무에 영향을 미치는
+                    중요한 결정에 본 앱을 이용하는 경우,
+                    별도의 검토와 적절한 절차가 필요할 수 있습니다.
+                </p>
+
+                <p>
+                    이용자의 입력 오류, 부적절한 사용,
+                    결과에 대한 잘못된 해석 또는
+                    제3자와의 분쟁으로 발생하는 손해에 대해서는
+                    그 발생 원인과 관련 법률에 따라
+                    개발자의 책임이 제한될 수 있습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>17. 외부 서비스 및 광고 콘텐츠</h2>
+
+                <p>
+                    본 앱 또는 앱에 표시되는 광고는
+                    외부 웹사이트, 광고주의 서비스,
+                    Google Play 페이지 또는
+                    기타 제3자 서비스로 연결될 수 있습니다.
+                </p>
+
+                <p>
+                    해당 외부 서비스에는 각 운영자의
+                    개인정보처리방침 및 이용약관이
+                    별도로 적용됩니다.
+                </p>
+
+                <p>
+                    제3자 광고 콘텐츠의 표시가
+                    해당 광고주, 상품 또는 서비스에 대한
+                    개발자의 추천이나 보증을 의미하지는 않습니다.
+                </p>
+
+                <p>
+                    개발자는 외부 서비스의 모든 콘텐츠,
+                    상품, 거래 조건, 운영 방식 및
+                    독립적인 개인정보 처리 행위에 대해
+                    직접적인 통제권을 갖지 않습니다.
+                </p>
+
+                <p>
+                    이용자는 외부 서비스 이용 또는
+                    상품 구매 전에 해당 서비스의
+                    이용 조건과 개인정보 보호 정책을
+                    직접 확인하는 것을 권장합니다.
+                </p>
+
+                <p>
+                    본 조항은 광고 서비스 및 SDK의 사용과 관련하여
+                    개발자에게 적용되는 법률상 의무 또는
+                    플랫폼 정책상 책임을 배제하지 않습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>18. 서비스 제공 및 책임 제한</h2>
+
+                <p>
+                    본 앱은 일반적인 역할 배정 기능을
+                    제공하기 위한 유틸리티입니다.
+                </p>
+
+                <p>
+                    개발자는 앱의 안정적인 운영을 위해
+                    합리적인 노력을 기울이지만,
+                    모든 기기 및 운영체제 환경에서
+                    앱이 중단이나 오류 없이
+                    작동한다고 보장하지는 않습니다.
+                </p>
+
+                <p>
+                    앱 업데이트, 운영체제 변경,
+                    기기 오류, 저장공간 문제,
+                    네트워크 장애 또는
+                    제3자 서비스의 변경으로 인해
+                    일부 기능의 이용이 제한될 수 있습니다.
+                </p>
+
+                <p>
+                    이용자는 중요한 배정 결과 및 기록에 대해
+                    필요한 경우 별도의 복사본을
+                    보관하는 것을 권장합니다.
+                </p>
+
+                <p>
+                    기기 분실, 기기 변경,
+                    앱 데이터 삭제, 앱 제거,
+                    백업 실패 또는 외부 서비스 장애 등으로
+                    로컬 기록이나 앱 기능의 이용에
+                    문제가 발생할 수 있습니다.
+                </p>
+
+                <p>
+                    개발자의 책임은 손해의 발생 원인,
+                    개발자의 귀책 여부 및
+                    적용되는 법률에 따라 판단됩니다.
+                </p>
+
+                <p>
+                    관련 법률에서 허용하는 범위에서
+                    개발자의 책임이 제한될 수 있습니다.
+                </p>
+
+                <p>
+                    다만 본 방침의 어떠한 내용도
+                    개발자의 고의 또는 중대한 과실에 따른 책임이나,
+                    관련 법률에 따라 배제하거나 제한할 수 없는
+                    책임 및 이용자의 권리를
+                    제한하는 것으로 해석되지 않습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>19. 개인정보처리방침의 변경</h2>
+
+                <p>
+                    앱 기능, 광고 SDK,
+                    사용하는 제3자 서비스,
+                    연령 관련 보호 요구사항,
+                    관련 법률 또는 플랫폼 정책이 변경되는 경우
+                    본 개인정보처리방침이 수정될 수 있습니다.
+                </p>
+
+                <p>
+                    변경된 개인정보처리방침은
+                    본 페이지를 통해 확인할 수 있으며,
+                    최종 수정일이 갱신될 수 있습니다.
+                </p>
+
+                <p>
+                    관련 법률에서 요구하는 경우
+                    중요한 변경사항에 대한 추가 안내 또는
+                    필요한 동의 절차가 이루어질 수 있습니다.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>20. 개발자 및 문의</h2>
+
+                <p>
+                    <strong>개발자:</strong>
+                    JCraft Studio
+                </p>
+
+                <p>
+                    <strong>애플리케이션:</strong>
+                    Random Role Assigner
+                </p>
+
+                <p>
+                    개인정보처리방침, 개인정보 보호 권리 행사,
+                    데이터 삭제, 연령 관련 정보 처리 및
+                    앱 운영과 관련된 문의는
+                    Google Play 스토어의
+                    Random Role Assigner 앱 등록정보에 표시된
+                    개발자 연락처를 통해 제출할 수 있습니다.
+                </p>
+
+                <p>
+                    Unity, Meta 및 Google이 독립적으로
+                    처리하는 개인정보에 대한 문의는
+                    각 업체의 공식 개인정보 보호 자료 및
+                    관련 요청 절차를 참고하시기 바랍니다.
+                </p>
+
+                <div class="notice">
+
+                    최신 개발자 연락처는
+                    Google Play 스토어에 표시된
+                    JCraft Studio의 개발자 정보를
+                    참고해 주시기 바랍니다.
+
+                </div>
+
+            </section>
+
+            <section>
+
+                <h2>21. 시행일 및 최종 수정일</h2>
+
+                <p>
+                    <strong>
+                        최초 시행일: 2026년 10월 6일
+                    </strong>
+                </p>
+
+                <p>
+                    <strong>
+                        최종 수정일: 2026년 12월 1일
+                    </strong>
+                </p>
+
+                <p>
+                    본 방침은 앱 및 관련 서비스의
+                    개인정보 처리 방식과 이용 관련 사항을
+                    설명하기 위한 것입니다.
+                </p>
+
+                <p>
+                    본 방침은 관련 법률에 따라 이용자에게
+                    부여되는 권리를 제한하지 않습니다.
+                </p>
+
+                <a class="top-link" href="#top">
+                    페이지 상단으로 이동 ↑
                 </a>
-            </p>
-        </section>
 
+            </section>
 
-        <section>
-            <h2>5. 보상형 광고</h2>
+        </article>
 
-            <p>
-                앱은 사용자가 선택적으로 시청할 수 있는
-                보상형 광고 기능을 제공할 수 있습니다.
-            </p>
+        <!-- ===================================================== -->
+        <!-- ENGLISH PRIVACY POLICY -->
+        <!-- ===================================================== -->
 
-            <p>
-                사용자가 보상형 광고 시청을 완료하면 일정 시간 동안
-                전면 광고가 표시되지 않는 등의 앱 내 혜택이
-                제공될 수 있습니다.
-            </p>
+        <article
+            id="privacy-en"
+            class="content lang-en"
+            lang="en"
+        >
 
-            <p>
-                보상형 광고 시청은 선택 사항이며,
-                앱의 기본적인 역할 배정 기능을 사용하기 위한
-                필수 조건이 아닙니다.
-            </p>
-        </section>
+            <section>
 
+                <h2>1. Privacy Policy</h2>
 
-        <section>
-            <h2>6. 개인정보의 제3자 제공 및 공유</h2>
+                <p>
+                    This Privacy Policy applies to
+                    Random Role Assigner (the "App"),
+                    provided by JCraft Studio
+                    (the "Developer").
+                </p>
 
-            <p>
-                JCraft Studio는 사용자가 앱에 직접 입력한 참가자 이름,
-                역할 이름 또는 역할 배정 결과를 판매하지 않습니다.
-            </p>
+                <p>
+                    The App is a utility designed to generate
+                    and manage randomized role assignments
+                    using participant names, role names,
+                    and role allocation requirements
+                    entered by users.
+                </p>
 
-            <p>
-                다만 앱에 포함된 Google AdMob과 같은 제3자 서비스가
-                광고 제공, 광고 측정, 보안 및 부정 사용 방지 등의
-                목적으로 필요한 정보를 처리할 수 있습니다.
-            </p>
+                <p>
+                    This Policy explains the categories
+                    of information processed when using
+                    the App, processing purposes,
+                    local data storage,
+                    third-party advertising services,
+                    age-related information processing,
+                    data retention and deletion,
+                    and users' privacy rights.
+                </p>
 
-            <p>
-                제3자 서비스가 처리하는 정보에는 해당 서비스
-                제공업체의 개인정보처리방침이 적용됩니다.
-            </p>
-        </section>
+                <div class="notice">
 
+                    <strong>Privacy Summary</strong>
 
-        <section>
-            <h2>7. 데이터 보관 및 삭제</h2>
+                    <ul>
 
-            <p>
-                참가자, 역할 및 역할 배정 기록과 같이 앱 기능을 위해
-                사용자가 생성한 데이터는 개발자가 운영하는 별도의
-                서버가 아닌 사용자의 기기 내에서 관리됩니다.
-            </p>
+                        <li>
+                            The App does not require
+                            account registration or login.
+                        </li>
 
-            <p>
-                앱에서 제공하는 삭제 기능을 통해 해당 데이터를
-                삭제할 수 있으며, 앱을 삭제하거나 기기의 앱 데이터
-                삭제 기능을 사용하는 방법으로도 로컬 데이터를
-                제거할 수 있습니다.
-            </p>
+                        <li>
+                            Participant names, role names,
+                            allocation requirements,
+                            and assignment results may be
+                            processed and stored locally
+                            on the user's device.
+                        </li>
 
-            <p>
-                단, Android 또는 사용자의 기기에서 제공하는
-                백업 및 복원 기능의 설정에 따라 일부 데이터의
-                처리 방식이 달라질 수 있습니다.
-            </p>
+                        <li>
+                            The Developer does not automatically
+                            transmit or store these role
+                            assignment records on its own servers.
+                        </li>
 
-            <p>
-                Google AdMob 등 제3자 서비스에서 처리되는 데이터의
-                보관 및 삭제에는 각 서비스 제공업체의 정책이
-                적용됩니다.
-            </p>
-        </section>
+                        <li>
+                            The App uses Unity LevelPlay
+                            for advertising mediation,
+                            with advertisements delivered through
+                            Meta Audience Network.
+                        </li>
 
+                        <li>
+                            The App may use the Google Play
+                            Age Signals API to address applicable
+                            legal and age-related protection
+                            requirements.
+                        </li>
 
-        <section>
-            <h2>8. 데이터 보안</h2>
+                    </ul>
 
-            <p>
-                JCraft Studio는 앱 기능 제공에 필요하지 않은
-                개인정보의 수집을 최소화하는 것을 원칙으로 합니다.
-            </p>
+                </div>
 
-            <p>
-                사용자가 직접 입력한 역할 배정 관련 데이터는
-                별도의 개발자 서버에 전송하지 않고 기기 내에서
-                처리하는 것을 기본으로 합니다.
-            </p>
+            </section>
 
-            <p>
-                인터넷을 통해 데이터를 처리하는 제3자 서비스의 경우
-                해당 서비스 제공업체의 보안 정책과 데이터 처리
-                절차가 적용됩니다.
-            </p>
-        </section>
+            <section>
 
+                <h2>2. Data Used by the App</h2>
 
-        <section>
-            <h2>9. 아동의 개인정보</h2>
+                <p>
+                    To provide randomized role assignment
+                    functionality, the App may process
+                    or locally store the following information:
+                </p>
 
-            <p>
-                Random Role Assigner는 특정 연령의 아동으로부터
-                개인정보를 수집하기 위해 제작된 앱이 아닙니다.
-            </p>
+                <ul>
 
-            <p>
-                사용자는 참가자 이름이나 역할 이름 등에
-                불필요한 개인정보 또는 민감한 정보를 입력하지
-                않는 것을 권장합니다.
-            </p>
-        </section>
+                    <li>Participant names entered by users</li>
 
+                    <li>Custom role names entered by users</li>
 
-        <section>
-            <h2>10. 앱 권한</h2>
+                    <li>Required number of participants per role</li>
 
-            <p>
-                앱은 핵심적인 랜덤 역할 배정 기능을 제공하기 위해
-                연락처, 정확한 위치, 사진, 동영상, 마이크 등의
-                민감한 기기 권한을 요구하지 않습니다.
-            </p>
+                    <li>Participant and role configurations</li>
 
-            <p>
-                광고 제공을 위해 인터넷 연결이 사용될 수 있습니다.
-            </p>
-        </section>
+                    <li>Randomized role assignment results</li>
 
+                    <li>Saved role assignment history</li>
 
-        <section>
-            <h2>11. 개인정보처리방침의 변경</h2>
+                    <li>Language preferences and App settings</li>
 
-            <p>
-                앱 기능, 사용하는 제3자 서비스 또는 관련 정책이
-                변경되는 경우 본 개인정보처리방침이 수정될 수 있습니다.
-            </p>
+                    <li>
+                        Local settings used to manage
+                        advertising display frequency
+                    </li>
 
-            <p>
-                개인정보처리방침이 변경되는 경우 변경된 내용을
-                본 페이지를 통해 확인할 수 있도록 제공합니다.
-            </p>
-        </section>
+                    <li>
+                        Separately stored age confirmation status
+                        and privacy preferences, where applicable
+                    </li>
 
+                </ul>
 
-        <section>
-            <h2>12. 개발자 및 문의</h2>
+                <p>
+                    This information is processed as necessary
+                    to provide role assignment functionality,
+                    display results, manage saved records,
+                    preserve preferences, and apply
+                    applicable protective measures.
+                </p>
 
-            <p>
-                <strong>개발자: JCraft Studio</strong>
-            </p>
+                <p>
+                    Participant names or role names entered
+                    by users may themselves constitute
+                    personal information.
+                </p>
 
-            <p>
-                개인정보처리방침 및 앱과 관련된 문의는
-                Google Play 스토어의 Random Role Assigner
-                앱 등록정보에 표시된
-                <strong>개발자 연락처</strong>를 참고해 주시기 바랍니다.
-            </p>
+                <p>
+                    The Developer does not automatically transmit
+                    or store participant names, role names,
+                    or role assignment history on
+                    separate Developer-operated servers.
+                </p>
 
-            <div class="notice">
-                최신 개발자 연락처는 Google Play 스토어에 표시된
-                JCraft Studio의 개발자 정보를 기준으로 합니다.
-            </div>
-        </section>
+                <p>
+                    Role assignment history and related settings
+                    saved by the App are managed locally
+                    on the user's device.
+                </p>
 
+                <p>
+                    Information processed by third-party
+                    advertising SDKs and Google Play services
+                    is distinct from locally stored
+                    role assignment data.
+                </p>
 
-        <section>
-            <h2>13. 시행일</h2>
+            </section>
 
-            <p>
-                본 개인정보처리방침은
-                <strong>2026년 10월 6일</strong>부터 적용됩니다.
-            </p>
-        </section>
+            <section>
+
+                <h2>3. Accounts and Registration</h2>
+
+                <p>
+                    The App does not require users
+                    to create an account,
+                    register for membership,
+                    or log in.
+                </p>
+
+                <p>
+                    The Developer does not separately require
+                    users to provide legal names, email addresses,
+                    telephone numbers, passwords,
+                    or precise location information
+                    for account registration purposes.
+                </p>
+
+                <p>
+                    Participant names and role names entered
+                    by users for role assignment purposes
+                    are distinct from account registration data.
+                </p>
+
+                <p>
+                    Google Play and third-party advertising
+                    services may independently process
+                    information for their respective services.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>4. Advertising and Third-Party Services</h2>
+
+                <p>
+                    The App uses
+                    <strong>Unity LevelPlay</strong>
+                    as its advertising mediation platform
+                    to support the provision and operation
+                    of the free service.
+                </p>
+
+                <p>
+                    The currently enabled advertising network
+                    is <strong>Meta Audience Network</strong>,
+                    through which advertisements may be delivered.
+                </p>
+
+                <p>
+                    Advertising formats provided by the App
+                    include banner advertisements
+                    and interstitial advertisements.
+                </p>
+
+                <p>
+                    Advertisement availability may vary depending
+                    on the user's region, device environment,
+                    advertising inventory, privacy preferences,
+                    applicable laws, and service eligibility.
+                </p>
+
+                <h3>4.1 Unity LevelPlay</h3>
+
+                <p>
+                    Unity LevelPlay is an advertising mediation
+                    platform used to manage advertisement requests,
+                    loading, advertising network connections,
+                    presentation, and performance measurement.
+                </p>
+
+                <p>
+                    Device-related and advertising-related
+                    technical information may be processed
+                    during these operations.
+                </p>
+
+                <h3>4.2 Meta Audience Network</h3>
+
+                <p>
+                    Meta Audience Network is a third-party
+                    advertising network used to provide
+                    advertisements within the App.
+                </p>
+
+                <p>
+                    Meta and relevant advertising technology
+                    partners may process information for
+                    advertising delivery, measurement,
+                    fraud prevention, security,
+                    service operations, and legal compliance.
+                </p>
+
+                <h3>4.3 Information Processed by Advertising Services</h3>
+
+                <p>
+                    Advertising SDKs and relevant service
+                    providers may process information such as:
+                </p>
+
+                <div class="table-wrap">
+
+                    <table class="data-table">
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Category</th>
+                                <th scope="col">Examples</th>
+                                <th scope="col">Purpose</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Advertising identifiers</td>
+
+                                <td>
+                                    Android Advertising ID
+                                    and other permitted
+                                    device identifiers
+                                </td>
+
+                                <td>
+                                    Advertisement delivery
+                                    and measurement
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Network information</td>
+
+                                <td>
+                                    IP addresses and
+                                    approximate location
+                                    inferred from them
+                                </td>
+
+                                <td>
+                                    Advertising delivery,
+                                    security, and regional settings
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Device information</td>
+
+                                <td>
+                                    Device model, manufacturer,
+                                    operating system, App version,
+                                    language, and technical settings
+                                </td>
+
+                                <td>
+                                    Compatibility
+                                    and advertising delivery
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Advertising interactions</td>
+
+                                <td>
+                                    Advertisement requests,
+                                    impressions, clicks,
+                                    and related interactions
+                                </td>
+
+                                <td>
+                                    Advertising operations
+                                    and measurement
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Diagnostics</td>
+
+                                <td>
+                                    Errors, crashes,
+                                    SDK performance,
+                                    and technical events
+                                </td>
+
+                                <td>
+                                    Service stability
+                                    and technical diagnostics
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Security information</td>
+
+                                <td>
+                                    Information relating to
+                                    unusual advertising activities
+                                    and fraud detection
+                                </td>
+
+                                <td>
+                                    Security and fraud prevention
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p>
+                    The actual categories of information processed
+                    may vary depending on SDK versions,
+                    device environment, the user's country
+                    or region, privacy preferences,
+                    and advertising configurations.
+                </p>
+
+                <h3>4.4 Advertising Data Processing Purposes</h3>
+
+                <ul>
+
+                    <li>Advertisement requests and presentation</li>
+
+                    <li>Advertising performance measurement</li>
+
+                    <li>Advertising frequency management</li>
+
+                    <li>Advertising fraud prevention</li>
+
+                    <li>Service stability and security</li>
+
+                    <li>Compliance with applicable legal obligations</li>
+
+                </ul>
+
+                <p>
+                    Subject to applicable laws,
+                    advertising provider policies,
+                    and valid user privacy preferences,
+                    advertising-related information
+                    may also be processed for
+                    personalized advertising.
+                </p>
+
+                <p>
+                    Separate purpose limitations apply to
+                    information obtained through the Google Play
+                    Age Signals API, as described in Section 6.
+                </p>
+
+                <h3>4.5 Advertising Privacy Choices</h3>
+
+                <p>
+                    Users may manage supported privacy choices
+                    through Android device settings,
+                    including available options to delete
+                    or reset advertising identifiers.
+                </p>
+
+                <p>
+                    Where consent or privacy choice procedures
+                    are legally required, advertising-related
+                    data processing must comply with
+                    those requirements.
+                </p>
+
+                <p>
+                    Restricting personalized advertising
+                    does not necessarily disable
+                    all advertisements.
+                </p>
+
+                <h3>4.6 Advertising Provider Privacy Policies</h3>
+
+                <p>
+                    For more information about advertising
+                    data processing, please refer to
+                    the following official privacy resources:
+                </p>
+
+                <ul class="policy-links">
+
+                    <li>
+                        <a
+                            href="https://unity.com/legal/privacy-policy"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Unity Privacy Policy
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Unity Game Player and App User Privacy Policy
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Unity Game Player and App User Privacy FAQ
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.facebook.com/privacy/policy/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Meta Privacy Policy
+                        </a>
+                    </li>
+
+                </ul>
+
+            </section>
+
+            <section>
+
+                <h2>5. Purposes of Information Processing</h2>
+
+                <p>
+                    Depending on the category of information,
+                    the App and related services may process
+                    information for the following purposes:
+                </p>
+
+                <ul>
+
+                    <li>Providing random role assignment features</li>
+
+                    <li>Managing participants and role configurations</li>
+
+                    <li>Generating and displaying assignment results</li>
+
+                    <li>Managing saved records and convenience features</li>
+
+                    <li>Preserving App preferences</li>
+
+                    <li>Maintaining stability and diagnosing errors</li>
+
+                    <li>Providing and measuring advertisements</li>
+
+                    <li>Maintaining security and preventing fraud</li>
+
+                    <li>Complying with applicable legal obligations</li>
+
+                    <li>
+                        Providing age-appropriate App experiences
+                        and applicable privacy protections
+                    </li>
+
+                </ul>
+
+                <p>
+                    Not every category of information
+                    is used for every purpose listed above.
+                </p>
+
+                <p>
+                    Separate purpose limitations apply
+                    to information obtained through the
+                    Google Play Age Signals API,
+                    as described in the following section.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>6. Google Play Age Signals API and Age-Related Information</h2>
+
+                <p>
+                    The App may use the
+                    <strong>Google Play Age Signals API</strong>
+                    to address applicable regional laws,
+                    Google Play policies,
+                    and age-related protection requirements.
+                </p>
+
+                <p>
+                    This API may provide age ranges,
+                    age verification status,
+                    or related signals made available
+                    through Google Play.
+                </p>
+
+                <h3>6.1 Age-Related Information That May Be Processed</h3>
+
+                <ul>
+
+                    <li>
+                        Age ranges or age verification status,
+                        where provided by Google Play
+                    </li>
+
+                    <li>
+                        Availability of age-related signals
+                    </li>
+
+                    <li>
+                        API response status and error information
+                    </li>
+
+                    <li>
+                        Responses to separate in-app
+                        age confirmation, where necessary
+                    </li>
+
+                </ul>
+
+                <p>
+                    The App's separate age confirmation procedure
+                    does not require users to submit government
+                    identification numbers, identity documents,
+                    passports, facial photographs,
+                    or their full date of birth.
+                </p>
+
+                <h3>6.2 Purposes and Restrictions of Age-Related Processing</h3>
+
+                <p>
+                    Information obtained through the
+                    Google Play Age Signals API must be
+                    processed only as necessary to comply
+                    with applicable laws and provide
+                    age-appropriate App experiences.
+                </p>
+
+                <p>
+                    Such information is subject to
+                    the purpose limitations established
+                    by Google Play.
+                </p>
+
+                <p>
+                    Information obtained through this API
+                    must not be used for advertising,
+                    advertising targeting, advertising optimization,
+                    marketing, user profiling, or analytics.
+                </p>
+
+                <p>
+                    Such information must not be transmitted
+                    to advertising providers as advertising data
+                    or used to establish advertising user profiles.
+                </p>
+
+                <h3>6.3 Age Confirmation and Service Availability</h3>
+
+                <p>
+                    Age-related information may be unavailable
+                    depending on the user's country or region,
+                    account status, device environment,
+                    or Google Play service availability.
+                </p>
+
+                <p>
+                    Where age-related information is unavailable
+                    or additional confirmation is necessary,
+                    a separate in-app age confirmation procedure
+                    may be provided, subject to
+                    applicable requirements.
+                </p>
+
+                <p>
+                    If users decline or postpone separate
+                    age confirmation, they may continue
+                    to access the App's core functionality,
+                    including random role assignment,
+                    to the extent permitted by applicable laws.
+                </p>
+
+                <p>
+                    Advertising services are subject
+                    to separate age-related and privacy
+                    requirements, and advertisement availability
+                    may be restricted in accordance with
+                    applicable laws and service provider requirements.
+                </p>
+
+                <h3>6.4 Storage and Protection of Age-Related Information</h3>
+
+                <p>
+                    Age-related information provided through
+                    Google Play must be processed only
+                    as necessary and in accordance with
+                    applicable laws and API usage conditions.
+                </p>
+
+                <p>
+                    Separate in-app age confirmation results
+                    or privacy preferences may be stored
+                    locally on the user's device
+                    to reduce repeated prompts
+                    and preserve applicable protective settings.
+                </p>
+
+                <p>
+                    Separately stored confirmation status
+                    may be removed through Android
+                    application storage management settings.
+                </p>
+
+                <h3>6.5 Google Privacy Resources</h3>
+
+                <ul class="policy-links">
+
+                    <li>
+                        <a
+                            href="https://policies.google.com/privacy"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Google Privacy Policy
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://developer.android.com/google/play/age-signals"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Google Play Age Signals API Information
+                        </a>
+                    </li>
+
+                </ul>
+
+            </section>
+
+            <section>
+
+                <h2>7. Third-Party Processing and Sharing</h2>
+
+                <p>
+                    The Developer does not sell participant names,
+                    custom role names, role allocation requirements,
+                    or role assignment results entered
+                    or generated by users.
+                </p>
+
+                <p>
+                    The Developer does not intentionally
+                    provide locally stored role assignment
+                    records to advertising providers.
+                </p>
+
+                <p>
+                    However, Unity LevelPlay,
+                    Meta Audience Network,
+                    and relevant advertising technology partners
+                    may process or share device information,
+                    advertising identifiers, IP addresses,
+                    and advertising interactions
+                    for advertisement delivery, measurement,
+                    security, and fraud prevention.
+                </p>
+
+                <p>
+                    Google Play services may process information
+                    relating to the provision of age-related signals
+                    under their own privacy policies
+                    and service conditions.
+                </p>
+
+                <p>
+                    Information obtained through the
+                    Google Play Age Signals API is subject
+                    to the separate purpose limitations
+                    described in Section 6.
+                </p>
+
+                <p>
+                    Information may also be processed
+                    or disclosed where necessary to comply
+                    with applicable laws or lawful requests.
+                </p>
+
+                <p>
+                    Third-party information processing
+                    is subject to the respective providers'
+                    privacy policies, service conditions,
+                    and applicable laws.
+                </p>
+
+                <p>
+                    Nothing in this section excludes
+                    privacy obligations that apply
+                    to the Developer under applicable laws.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>8. Data Retention and Deletion</h2>
+
+                <h3>8.1 Locally Stored Data</h3>
+
+                <p>
+                    Participant names, role names,
+                    assignment history, user preferences,
+                    and separately stored confirmation status
+                    may be stored locally on the user's device.
+                </p>
+
+                <p>
+                    Such information may be retained
+                    as necessary to provide App functionality
+                    and preserve user preferences,
+                    or until deleted by the user.
+                </p>
+
+                <p>
+                    Users may delete applicable records
+                    through available in-app deletion features.
+                </p>
+
+                <p>
+                    Clearing application storage through
+                    Android settings or uninstalling the App
+                    generally removes locally stored App data.
+                </p>
+
+                <p>
+                    However, some information may be restored
+                    depending on Android or device manufacturer
+                    backup and restoration settings.
+                </p>
+
+                <h3>8.2 Advertising and Third-Party Service Data</h3>
+
+                <p>
+                    Information independently processed by
+                    Unity, Meta, and relevant advertising services
+                    is subject to their respective retention
+                    and deletion practices and applicable laws.
+                </p>
+
+                <p>
+                    Clearing local App data or uninstalling
+                    the App does not necessarily delete
+                    all information processed by
+                    third-party service providers.
+                </p>
+
+                <h3>8.3 Age-Related Data</h3>
+
+                <p>
+                    Information obtained through the
+                    Google Play Age Signals API is subject
+                    to applicable legal requirements
+                    and API conditions concerning
+                    retention and deletion.
+                </p>
+
+                <p>
+                    Where separate in-app age confirmation
+                    results are stored locally,
+                    such information may be removed
+                    by clearing application storage
+                    or uninstalling the App.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>9. Data Security</h2>
+
+                <p>
+                    The Developer follows the principle
+                    of minimizing personal information
+                    processing that is unnecessary
+                    for providing the App's functionality.
+                </p>
+
+                <p>
+                    Role assignment information entered by users
+                    is primarily processed locally
+                    and is not automatically transmitted
+                    to separate Developer-operated servers.
+                </p>
+
+                <p>
+                    Local data may benefit from Android
+                    application storage protections,
+                    access controls, and other
+                    operating system security mechanisms.
+                </p>
+
+                <p>
+                    Third-party services that process information
+                    over the internet may use their respective
+                    security policies, data handling procedures,
+                    and applicable network security configurations.
+                </p>
+
+                <p>
+                    However, no electronic storage method,
+                    mobile device, or internet communication
+                    mechanism can guarantee absolute security.
+                </p>
+
+                <p>
+                    Users are encouraged to manage their
+                    device security settings appropriately
+                    and avoid entering unnecessary sensitive
+                    or important personal information.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>10. Children's and Minors' Privacy</h2>
+
+                <p>
+                    Random Role Assigner is a general-purpose
+                    randomized role assignment utility.
+                </p>
+
+                <p>
+                    It is not designed for the purpose
+                    of collecting children's personal information.
+                </p>
+
+                <p>
+                    Depending on the user's age,
+                    the App's intended audience,
+                    and actual usage circumstances,
+                    applicable children's privacy laws
+                    and Google Play policies may apply.
+                </p>
+
+                <p>
+                    Users are encouraged not to enter
+                    unnecessary personal or sensitive
+                    information about children
+                    in participant names, role names,
+                    or other input fields.
+                </p>
+
+                <p>
+                    Parents, guardians, educators,
+                    and organization administrators should
+                    consider applicable legal requirements
+                    and necessary authorization when entering
+                    or using information about children or minors.
+                </p>
+
+                <p>
+                    Where possible, using nicknames, numbers,
+                    or anonymous identifiers instead
+                    of legal names is recommended.
+                </p>
+
+                <p>
+                    Age-appropriate privacy protections
+                    and service restrictions may apply
+                    in accordance with applicable laws
+                    and platform requirements.
+                </p>
+
+                <p>
+                    Parents and legal guardians may contact
+                    the Developer using the contact information
+                    provided on the Google Play Store listing.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>11. App Permissions</h2>
+
+                <p>
+                    The core random role assignment functionality
+                    does not require sensitive device permissions
+                    such as contacts, precise location,
+                    photos, videos, camera, or microphone access.
+                </p>
+
+                <p>
+                    The following capabilities or permissions
+                    may be used in connection with advertising,
+                    related technical operations,
+                    or Google Play services:
+                </p>
+
+                <ul>
+
+                    <li>Internet access</li>
+
+                    <li>Network connectivity information</li>
+
+                    <li>
+                        Advertising identifier access,
+                        where permitted by device settings
+                        and applicable requirements
+                    </li>
+
+                    <li>
+                        Google Play age-related services
+                    </li>
+
+                </ul>
+
+                <p>
+                    Actual permission usage may vary depending
+                    on integrated SDKs, Android versions,
+                    App functionality, and device settings.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>12. Users' Privacy Rights</h2>
+
+                <p>
+                    Depending on applicable privacy laws,
+                    users may have the following rights:
+                </p>
+
+                <ul>
+
+                    <li>Access to personal information</li>
+
+                    <li>Correction and deletion of personal information</li>
+
+                    <li>Restriction of personal information processing</li>
+
+                    <li>Objection to personal information processing</li>
+
+                    <li>
+                        Withdrawal of consent where processing
+                        is based on consent
+                    </li>
+
+                    <li>
+                        Other privacy rights provided
+                        under applicable laws
+                    </li>
+
+                </ul>
+
+                <p>
+                    Users may manage certain privacy choices
+                    through available in-app record deletion features,
+                    Android application storage management,
+                    and supported advertising privacy settings.
+                </p>
+
+                <p>
+                    For information independently processed by
+                    Unity, Meta, or Google, users may refer
+                    to the respective providers' privacy policies
+                    and privacy request procedures.
+                </p>
+
+                <p>
+                    Questions or requests concerning
+                    the App's personal information processing
+                    may be submitted through the Developer
+                    contact information provided on Google Play.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>13. Sensitive Information and Third-Party Personal Data</h2>
+
+                <p>
+                    The App is a utility that generates
+                    randomized role assignments using
+                    participant and role information.
+                </p>
+
+                <p>
+                    Users are encouraged not to enter
+                    unnecessary sensitive information,
+                    including:
+                </p>
+
+                <ul>
+
+                    <li>
+                        Government identification numbers
+                        and identity document information
+                    </li>
+
+                    <li>Telephone numbers and full addresses</li>
+
+                    <li>Financial and payment information</li>
+
+                    <li>Health and medical information</li>
+
+                    <li>Account passwords and authentication credentials</li>
+
+                    <li>Other sensitive or important personal information</li>
+
+                </ul>
+
+                <p>
+                    When entering or using another person's
+                    personal information, users may be required
+                    to have appropriate authorization,
+                    consent, or another valid legal basis
+                    under applicable laws.
+                </p>
+
+                <p>
+                    Users must not use the App to violate
+                    another person's privacy, process information
+                    unlawfully, or engage in other illegal activities.
+                </p>
+
+                <p>
+                    These provisions do not exclude obligations
+                    imposed on the Developer by applicable laws.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>14. International Data Processing</h2>
+
+                <p>
+                    Third-party service providers,
+                    including Unity, Meta, and Google,
+                    may process or store service-related information
+                    outside the user's country of residence.
+                </p>
+
+                <p>
+                    Such processing and international transfers
+                    are subject to applicable laws,
+                    the respective providers' privacy policies,
+                    and applicable data protection safeguards.
+                </p>
+
+                <p>
+                    For information concerning providers'
+                    data processing locations,
+                    transfer mechanisms, and privacy procedures,
+                    please refer to the official privacy resources
+                    linked in this Policy.
+                </p>
+
+                <p>
+                    Separate purpose limitations described
+                    in Section 6 apply to information obtained
+                    through the Google Play Age Signals API.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>15. Copyright and Intellectual Property</h2>
+
+                <p>
+                    Original software code, user interfaces,
+                    designs, graphics, text, and other
+                    original content developed for the App
+                    may be protected by applicable copyright
+                    and intellectual property laws.
+                </p>
+
+                <p>
+                    Rights to such materials belong to
+                    JCraft Studio or their respective lawful owners.
+                </p>
+
+                <p>
+                    Rights to participant names, role names,
+                    and other content entered by users
+                    remain with their respective rights holders.
+                </p>
+
+                <p>
+                    The Developer does not claim ownership
+                    of third-party copyrighted materials,
+                    trademarks, or other intellectual property
+                    entered by users.
+                </p>
+
+                <p>
+                    Third-party libraries, open-source software,
+                    and other components included in the App
+                    are subject to their respective licenses.
+                </p>
+
+                <p>
+                    Except where permitted by applicable law
+                    or an applicable license, unauthorized copying,
+                    distribution, or infringing use of
+                    the Developer's protected software
+                    and content may be restricted.
+                </p>
+
+                <p>
+                    Unity, Unity LevelPlay, Meta,
+                    Meta Audience Network, Android,
+                    Google Play, and other third-party
+                    trademarks and service names belong
+                    to their respective rights holders.
+                </p>
+
+                <p>
+                    References to these services are intended
+                    to identify technologies used by the App
+                    and do not imply official endorsement,
+                    sponsorship, or affiliation unless
+                    expressly stated.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>16. Role Assignment Results and Usage Notice</h2>
+
+                <p>
+                    Random Role Assigner is a general-purpose
+                    utility that generates randomized role
+                    assignments based on participant information,
+                    role information, and allocation conditions
+                    entered by users.
+                </p>
+
+                <p>
+                    The App is not a certified system for
+                    official lotteries, legally binding decisions,
+                    security-sensitive random number generation,
+                    or professional personnel assessment.
+                </p>
+
+                <p>
+                    Generated results may vary depending
+                    on input data, selected allocation conditions,
+                    the App's randomization method,
+                    and execution environment.
+                </p>
+
+                <p>
+                    The Developer does not guarantee that
+                    every assignment result will satisfy
+                    user expectations, organizational rules,
+                    fairness standards, or every individual
+                    intended purpose.
+                </p>
+
+                <p>
+                    Users are encouraged to verify input data,
+                    allocation conditions, and the suitability
+                    of generated results before applying them.
+                </p>
+
+                <p>
+                    Additional review and appropriate procedures
+                    may be necessary when using the App
+                    in schools, workplaces, group activities,
+                    matters involving financial interests,
+                    or decisions affecting individual
+                    rights and obligations.
+                </p>
+
+                <p>
+                    The Developer's liability for losses arising
+                    from incorrect user inputs, inappropriate use,
+                    misinterpretation of results, or disputes
+                    between third parties may be limited
+                    depending on the cause of the loss
+                    and applicable laws.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>17. External Services and Advertising Content</h2>
+
+                <p>
+                    The App or advertisements displayed
+                    within the App may link to external websites,
+                    advertiser services, Google Play pages,
+                    or other third-party services.
+                </p>
+
+                <p>
+                    Such external services operate under
+                    their respective privacy policies
+                    and terms of use.
+                </p>
+
+                <p>
+                    The presentation of third-party advertising
+                    does not constitute an endorsement
+                    or guarantee by the Developer
+                    of the advertiser, product, or service.
+                </p>
+
+                <p>
+                    The Developer does not directly control
+                    all external content, products,
+                    transaction conditions, operations,
+                    or independent data processing practices.
+                </p>
+
+                <p>
+                    Users are encouraged to review
+                    applicable terms and privacy policies
+                    before using external services
+                    or purchasing products.
+                </p>
+
+                <p>
+                    Nothing in this section excludes
+                    legal obligations or platform policy
+                    responsibilities applicable to the Developer
+                    in connection with advertising services
+                    or integrated SDKs.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>18. Service Availability and Limitation of Liability</h2>
+
+                <p>
+                    The App is a utility intended
+                    to provide general-purpose
+                    role assignment functionality.
+                </p>
+
+                <p>
+                    The Developer makes reasonable efforts
+                    to maintain stable App operation,
+                    but does not guarantee uninterrupted
+                    or error-free operation across all devices
+                    and operating system environments.
+                </p>
+
+                <p>
+                    Certain features may become unavailable
+                    due to App updates, operating system changes,
+                    device errors, storage issues, network outages,
+                    or changes to third-party services.
+                </p>
+
+                <p>
+                    Users are encouraged to maintain separate
+                    copies of important assignment results
+                    and records where necessary.
+                </p>
+
+                <p>
+                    Device loss, device replacement,
+                    application data deletion, uninstallation,
+                    backup failures, or external service outages
+                    may affect locally stored records
+                    or App functionality.
+                </p>
+
+                <p>
+                    The Developer's liability is determined
+                    according to the cause of the loss,
+                    the Developer's responsibility,
+                    and applicable laws.
+                </p>
+
+                <p>
+                    To the extent permitted by applicable laws,
+                    the Developer's liability may be limited.
+                </p>
+
+                <p>
+                    However, nothing in this Policy excludes
+                    or limits liability arising from
+                    the Developer's intentional misconduct
+                    or gross negligence, liability that cannot
+                    legally be excluded or limited,
+                    or users' mandatory statutory rights.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>19. Changes to This Privacy Policy</h2>
+
+                <p>
+                    This Privacy Policy may be updated
+                    due to changes in App functionality,
+                    advertising SDKs, third-party services,
+                    age-related protection requirements,
+                    applicable laws, or platform policies.
+                </p>
+
+                <p>
+                    Updated versions will be made available
+                    through this page, and the revision date
+                    may be updated accordingly.
+                </p>
+
+                <p>
+                    Where required by applicable laws,
+                    material changes may be accompanied
+                    by additional notices or necessary
+                    consent procedures.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>20. Developer and Contact Information</h2>
+
+                <p>
+                    <strong>Developer:</strong>
+                    JCraft Studio
+                </p>
+
+                <p>
+                    <strong>Application:</strong>
+                    Random Role Assigner
+                </p>
+
+                <p>
+                    Questions concerning this Privacy Policy,
+                    privacy rights, data deletion,
+                    age-related information processing,
+                    or App operations may be submitted
+                    through the Developer contact information
+                    displayed on the Random Role Assigner
+                    Google Play Store listing.
+                </p>
+
+                <p>
+                    For questions concerning information
+                    independently processed by Unity,
+                    Meta, or Google, please refer
+                    to the respective providers'
+                    official privacy resources
+                    and request procedures.
+                </p>
+
+                <div class="notice">
+
+                    For current Developer contact information,
+                    please refer to the JCraft Studio
+                    Developer information displayed
+                    on the Google Play Store.
+
+                </div>
+
+            </section>
+
+            <section>
+
+                <h2>21. Effective Date and Last Updated Date</h2>
+
+                <p>
+                    <strong>
+                        Effective Date: October 6, 2026
+                    </strong>
+                </p>
+
+                <p>
+                    <strong>
+                        Last Updated: December 1, 2026
+                    </strong>
+                </p>
+
+                <p>
+                    This Policy explains personal information
+                    processing and usage-related matters
+                    concerning the App and related services.
+                </p>
+
+                <p>
+                    Nothing in this Policy limits rights
+                    granted to users under applicable laws.
+                </p>
+
+                <a class="top-link" href="#top">
+                    Back to top ↑
+                </a>
+
+            </section>
+
+        </article>
 
     </main>
 
-
-    <!-- ===================================================== -->
-    <!-- ENGLISH PRIVACY POLICY -->
-    <!-- ===================================================== -->
-
-    <main id="privacy-en" class="content lang-en">
-
-        <section>
-            <h2>1. Privacy Policy</h2>
-
-            <p>
-                JCraft Studio respects the privacy of users of
-                Random Role Assigner (the "App").
-            </p>
-
-            <p>
-                This Privacy Policy explains the types of information
-                that may be processed when using the App, the purposes
-                of such processing, third-party services, data retention,
-                and deletion practices.
-            </p>
-        </section>
-
-
-        <section>
-            <h2>2. Data Used by the App</h2>
-
-            <p>
-                To provide random role assignment features, the App
-                allows users to enter participant names, role names,
-                the number of people assigned to each role, and
-                generate role assignment results.
-            </p>
-
-            <p>
-                This information is used only to provide the
-                functionality of the App.
-            </p>
-
-            <p>
-                JCraft Studio does not transmit or store participant
-                names, role names, or role assignment history on a
-                separate developer-operated server.
-            </p>
-
-            <p>
-                Role assignment history and related settings saved by
-                the App are managed locally on the user's device.
-            </p>
-        </section>
-
-
-        <section>
-            <h2>3. Accounts and Registration</h2>
-
-            <p>
-                The App does not require users to create an account
-                or register for a membership.
-            </p>
-
-            <p>
-                JCraft Studio therefore does not directly require or
-                store account information such as names, email
-                addresses, phone numbers, or passwords for the use
-                of the App.
-            </p>
-        </section>
-
-
-        <section>
-            <h2>4. Advertising Services</h2>
-
-            <p>
-                The App may use Google AdMob to provide banner,
-                interstitial, and rewarded advertisements.
-            </p>
-
-            <p>
-                In connection with advertising, Google and its
-                advertising partners may automatically process
-                certain information for purposes such as ad delivery,
-                measurement, fraud prevention, security, and service
-                improvement.
-            </p>
-
-            <p>
-                Depending on the device, region, user settings, and
-                advertising configuration, this information may include:
-            </p>
-
-            <ul>
-                <li>IP address</li>
-                <li>Advertising identifiers and other device identifiers</li>
-                <li>Device type and operating system information</li>
-                <li>Advertisement views and interactions</li>
-                <li>App usage and diagnostic information</li>
-            </ul>
-
-            <p>
-                This information is not directly collected and stored
-                by JCraft Studio on a separate developer-operated
-                server. It may be processed through the Google AdMob
-                SDK and related advertising services.
-            </p>
-
-            <p>
-                For more information about Google's data practices,
-                please review the Google Privacy Policy.
-            </p>
-
-            <p>
-                <a
-                    href="https://policies.google.com/privacy"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Google Privacy Policy
-                </a>
-            </p>
-        </section>
-
-
-        <section>
-            <h2>5. Rewarded Advertisements</h2>
-
-            <p>
-                The App may offer optional rewarded advertisements.
-            </p>
-
-            <p>
-                When a user completes a rewarded advertisement,
-                an in-app benefit may be provided, such as temporarily
-                preventing interstitial advertisements from being shown.
-            </p>
-
-            <p>
-                Watching rewarded advertisements is optional and is
-                not required to use the core random role assignment
-                features of the App.
-            </p>
-        </section>
-
-
-        <section>
-            <h2>6. Third-Party Sharing</h2>
-
-            <p>
-                JCraft Studio does not sell participant names,
-                custom role names, or role assignment results entered
-                by users.
-            </p>
-
-            <p>
-                Third-party services included in the App, such as
-                Google AdMob, may process information required for
-                advertising, measurement, security, and fraud
-                prevention.
-            </p>
-
-            <p>
-                Information processed by third-party services is
-                subject to the privacy policies of those service
-                providers.
-            </p>
-        </section>
-
-
-        <section>
-            <h2>7. Data Retention and Deletion</h2>
-
-            <p>
-                Data created by users for the role assignment features,
-                such as participants, roles, and assignment history,
-                is managed locally on the user's device rather than
-                on a separate server operated by JCraft Studio.
-            </p>
-
-            <p>
-                Users may delete applicable data through deletion
-                features provided within the App.
-            </p>
-
-            <p>
-                Local App data may also be removed by clearing the
-                App's storage through device settings or by
-                uninstalling the App.
-            </p>
-
-            <p>
-                The behavior of some locally stored data may depend
-                on Android or device backup and restore settings.
-            </p>
-
-            <p>
-                Data independently processed by third-party services
-                such as Google AdMob is subject to the retention and
-                deletion policies of those service providers.
-            </p>
-        </section>
-
-
-        <section>
-            <h2>8. Data Security</h2>
-
-            <p>
-                JCraft Studio follows the principle of minimizing the
-                collection of personal information that is not
-                necessary to provide the App's features.
-            </p>
-
-            <p>
-                Role assignment information entered by users is
-                primarily processed locally on the device and is not
-                transmitted to a separate developer-operated server.
-            </p>
-
-            <p>
-                When third-party services process information over
-                the internet, their own security policies and data
-                handling procedures apply.
-            </p>
-        </section>
-
-
-        <section>
-            <h2>9. Children's Privacy</h2>
-
-            <p>
-                Random Role Assigner is not designed specifically
-                for the purpose of collecting personal information
-                from children.
-            </p>
-
-            <p>
-                Users are encouraged not to enter unnecessary personal
-                or sensitive information in participant names, role
-                names, or other user-editable fields.
-            </p>
-        </section>
-
-
-        <section>
-            <h2>10. App Permissions</h2>
-
-            <p>
-                The App does not require sensitive device permissions
-                such as contacts, precise location, photos, videos,
-                or microphone access to provide its core random role
-                assignment functionality.
-            </p>
-
-            <p>
-                Internet access may be used to provide advertisements.
-            </p>
-        </section>
-
-
-        <section>
-            <h2>11. Changes to This Privacy Policy</h2>
-
-            <p>
-                This Privacy Policy may be updated if the App's
-                features, third-party services, or applicable policies
-                change.
-            </p>
-
-            <p>
-                Any updated Privacy Policy will be made available
-                through this page.
-            </p>
-        </section>
-
-
-        <section>
-            <h2>12. Developer and Contact Information</h2>
-
-            <p>
-                <strong>Developer: JCraft Studio</strong>
-            </p>
-
-            <p>
-                For questions regarding this Privacy Policy or the App,
-                please refer to the
-                <strong>Developer contact</strong> information displayed
-                on the Random Role Assigner listing on Google Play.
-            </p>
-
-            <div class="notice">
-                The current developer contact information is available
-                through the JCraft Studio developer information
-                displayed on Google Play.
-            </div>
-        </section>
-
-
-        <section>
-            <h2>13. Effective Date</h2>
-
-            <p>
-                This Privacy Policy is effective as of
-                <strong>October 6, 2026</strong>.
-            </p>
-        </section>
-
-    </main>
-
+    <!-- FOOTER -->
 
     <footer class="footer">
-        © 2026 JCraft Studio
+
+        <p>
+            &copy; 2026 JCraft Studio.
+            All rights reserved.
+        </p>
+
     </footer>
 
 </div>
 
+<!-- LANGUAGE SWITCHING -->
 
 <script>
-    function setLanguage(language) {
+    (function () {
+        "use strict";
+
+        const STORAGE_KEY =
+            "jcraft_random_role_privacy_language";
 
         const koreanElements =
-            document.querySelectorAll('.lang-ko');
+            document.querySelectorAll(".lang-ko");
 
         const englishElements =
-            document.querySelectorAll('.lang-en');
+            document.querySelectorAll(".lang-en");
 
         const koreanButton =
-            document.getElementById('btn-ko');
+            document.getElementById("btn-ko");
 
         const englishButton =
-            document.getElementById('btn-en');
+            document.getElementById("btn-en");
 
+        function setLanguage(language, savePreference) {
 
-        if (language === 'en') {
+            const selected =
+                language === "en" ? "en" : "ko";
 
-            koreanElements.forEach(function(element) {
-                element.style.display = 'none';
+            const isKorean =
+                selected === "ko";
+
+            koreanElements.forEach(function (element) {
+                element.hidden = !isKorean;
             });
 
-            englishElements.forEach(function(element) {
-                element.style.display = 'block';
+            englishElements.forEach(function (element) {
+                element.hidden = isKorean;
             });
 
-            koreanButton.classList.remove('active');
-            englishButton.classList.add('active');
-
-            document.documentElement.lang = 'en';
-
-            document.title =
-                'Privacy Policy | Random Role Assigner';
-
-            localStorage.setItem(
-                'privacyLanguage',
-                'en'
+            koreanButton.classList.toggle(
+                "active",
+                isKorean
             );
 
-        } else {
-
-            englishElements.forEach(function(element) {
-                element.style.display = 'none';
-            });
-
-            koreanElements.forEach(function(element) {
-                element.style.display = 'block';
-            });
-
-            englishButton.classList.remove('active');
-            koreanButton.classList.add('active');
-
-            document.documentElement.lang = 'ko';
-
-            document.title =
-                '개인정보처리방침 | Random Role Assigner';
-
-            localStorage.setItem(
-                'privacyLanguage',
-                'ko'
+            englishButton.classList.toggle(
+                "active",
+                !isKorean
             );
+
+            koreanButton.setAttribute(
+                "aria-pressed",
+                String(isKorean)
+            );
+
+            englishButton.setAttribute(
+                "aria-pressed",
+                String(!isKorean)
+            );
+
+            document.documentElement.lang =
+                selected;
+
+            document.title = isKorean
+                ? "개인정보처리방침 | Random Role Assigner"
+                : "Privacy Policy | Random Role Assigner";
+
+            if (savePreference) {
+
+                try {
+
+                    localStorage.setItem(
+                        STORAGE_KEY,
+                        selected
+                    );
+
+                } catch (error) {
+
+                    // Local storage may be unavailable.
+                    // Language switching remains functional.
+
+                }
+
+            }
+
         }
-    }
 
+        function getInitialLanguage() {
 
-    const savedLanguage =
-        localStorage.getItem('privacyLanguage');
+            try {
 
-    if (savedLanguage === 'en') {
+                const savedLanguage =
+                    localStorage.getItem(
+                        STORAGE_KEY
+                    );
 
-        setLanguage('en');
+                if (
+                    savedLanguage === "ko" ||
+                    savedLanguage === "en"
+                ) {
+                    return savedLanguage;
+                }
 
-    } else if (savedLanguage === 'ko') {
+            } catch (error) {
 
-        setLanguage('ko');
+                // Fall back to browser language.
 
-    } else {
+            }
 
-        const browserLanguage =
-            navigator.language || 'en';
+            const browserLanguage =
+                (
+                    navigator.language ||
+                    "en"
+                ).toLowerCase();
 
-        if (
-            browserLanguage
-                .toLowerCase()
-                .startsWith('ko')
-        ) {
-            setLanguage('ko');
-        } else {
-            setLanguage('en');
+            return browserLanguage.startsWith("ko")
+                ? "ko"
+                : "en";
+
         }
-    }
+
+        koreanButton.addEventListener(
+            "click",
+            function () {
+
+                setLanguage("ko", true);
+
+            }
+        );
+
+        englishButton.addEventListener(
+            "click",
+            function () {
+
+                setLanguage("en", true);
+
+            }
+        );
+
+        setLanguage(
+            getInitialLanguage(),
+            false
+        );
+
+    })();
 </script>
 
 </body>
