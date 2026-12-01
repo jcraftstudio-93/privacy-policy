@@ -68,6 +68,7 @@
       line-height: 1.7;
 
       min-height: 100vh;
+      overflow-wrap: break-word;
     }
 
     a {
@@ -188,6 +189,15 @@
       font-size: 14px;
     }
 
+    .notice ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+    .notice li {
+      margin: 6px 0;
+    }
+
     .section {
       margin-top: 18px;
       padding: 22px 20px;
@@ -199,11 +209,15 @@
     }
 
     .section h2 {
-      margin: 0 0 12px;
+      margin: 32px 0 12px;
 
       font-size: 22px;
       line-height: 1.3;
       letter-spacing: -0.02em;
+    }
+
+    .section h2:first-child {
+      margin-top: 0;
     }
 
     .section h3 {
@@ -227,14 +241,6 @@
 
     .muted {
       color: var(--muted);
-    }
-
-    .lang-block {
-      display: none;
-    }
-
-    .lang-block.active {
-      display: block;
     }
 
     .footer {
@@ -307,17 +313,6 @@
       color: var(--muted);
     }
 
-    code.inline {
-      padding: 2px 6px;
-      border-radius: 8px;
-
-      background:
-        rgba(255, 255, 255, 0.08);
-
-      color: #ffffff;
-      font-size: 0.95em;
-    }
-
     .policy-links li {
       margin-bottom: 12px;
       overflow-wrap: anywhere;
@@ -328,6 +323,16 @@
 
       font-size: 12px;
       color: #93a4bf;
+    }
+
+    .top-link {
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    [hidden] {
+      display: none !important;
     }
 
     @media (max-width: 640px) {
@@ -359,6 +364,10 @@
       .notice {
         padding: 12px 14px;
       }
+
+      .lang-btn {
+        flex: 1;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -369,13 +378,17 @@
       .lang-btn {
         transition: none;
       }
+
+      .lang-btn:hover {
+        transform: none;
+      }
     }
   </style>
 </head>
 
 <body>
 
-<div class="wrap">
+<div class="wrap" id="top">
 
   <!-- HEADER -->
 
@@ -391,7 +404,7 @@
     </p>
 
     <p class="date">
-      JCraft Studio · 2026-11-04
+      JCraft Studio · 2026-12-01
     </p>
 
     <nav
@@ -403,6 +416,7 @@
         class="lang-btn active"
         data-lang="ko"
         type="button"
+        aria-controls="privacyKo"
         aria-pressed="true">
         한국어
       </button>
@@ -411,6 +425,7 @@
         class="lang-btn"
         data-lang="en"
         type="button"
+        aria-controls="privacyEn"
         aria-pressed="false">
         English
       </button>
@@ -420,29 +435,85 @@
     <div class="notice">
 
       <div
-        class="lang-block active"
         data-lang-content="ko"
+        lang="ko"
       >
-        본 개인정보처리방침은
-        앱의 기능과 광고 서비스에서
-        처리될 수 있는 정보를 설명합니다.
 
-        개발자 정보와 연락처는
-        Google Play 스토어의
-        개발자 정보를 참고해 주시기 바랍니다.
+        <strong>개인정보 처리 핵심 안내</strong>
+
+        <ul>
+          <li>
+            본 앱은 일반적인 유틸리티 기능을
+            제공하기 위한 애플리케이션입니다.
+          </li>
+
+          <li>
+            앱 기능 관련 데이터와 사용자 설정은
+            기기 내부에서 처리되거나
+            저장될 수 있습니다.
+          </li>
+
+          <li>
+            본 앱은 Unity LevelPlay를
+            광고 미디에이션 플랫폼으로 사용하며,
+            Meta Audience Network를 통해
+            광고를 제공할 수 있습니다.
+          </li>
+
+          <li>
+            관련 법률 및 연령 보호 요구사항에
+            대응하기 위해 Google Play
+            Age Signals API를 이용할 수 있습니다.
+          </li>
+
+          <li>
+            개발자 정보와 연락처는
+            Google Play 스토어의
+            개발자 정보를 참고해 주시기 바랍니다.
+          </li>
+        </ul>
+
       </div>
 
       <div
-        class="lang-block"
         data-lang-content="en"
+        lang="en"
       >
-        This Privacy Policy explains
-        how information may be processed
-        by the App and its advertising services.
 
-        For developer details and contact
-        information, please refer to the
-        Google Play Store listing.
+        <strong>Privacy Summary</strong>
+
+        <ul>
+          <li>
+            The App provides general-purpose
+            utility functionality.
+          </li>
+
+          <li>
+            App-related information and user
+            preferences may be processed or
+            stored locally on the device.
+          </li>
+
+          <li>
+            The App uses Unity LevelPlay for
+            advertising mediation and may
+            display advertisements through
+            Meta Audience Network.
+          </li>
+
+          <li>
+            The App may use the Google Play
+            Age Signals API to address applicable
+            legal and age-related requirements.
+          </li>
+
+          <li>
+            For developer details and contact
+            information, please refer to the
+            Google Play Store listing.
+          </li>
+        </ul>
+
       </div>
 
     </div>
@@ -456,8 +527,10 @@
     <!-- ================================= -->
 
     <section
-      class="section lang-block active"
+      id="privacyKo"
+      class="section"
       data-lang-content="ko"
+      lang="ko"
       aria-label="한국어 개인정보처리방침"
     >
 
@@ -466,18 +539,23 @@
       <p>
         본 개인정보처리방침은
         JCraft Studio가 제공하는
-        본 애플리케이션
-        (이하 "앱") 및 관련 서비스에서
-        어떤 정보를 처리하는지,
-        어떤 목적으로 이용하는지,
-        이용자가 어떤 권리를
-        가질 수 있는지 설명합니다.
+        본 애플리케이션(이하 "앱") 및
+        관련 서비스에 적용됩니다.
       </p>
 
       <p>
-        앱은 이용자에게 유틸리티 기능을
-        제공하기 위한 목적으로
-        제작되었습니다.
+        본 방침은 앱 및 관련 서비스에서
+        처리하는 정보의 유형,
+        이용 목적, 보관 및 삭제 방식,
+        제3자 광고 서비스,
+        연령 관련 정보 처리 및
+        이용자의 개인정보 보호 권리를 설명합니다.
+      </p>
+
+      <p>
+        앱은 이용자에게 일반적인
+        유틸리티 기능을 제공하기 위한
+        목적으로 제작되었습니다.
       </p>
 
       <p>
@@ -490,8 +568,8 @@
       <p>
         개발자는 서비스 제공에 필요한
         범위에서 정보를 처리하고,
-        관련 법령 및 Google Play
-        정책을 준수하기 위해 노력합니다.
+        관련 법령 및 Google Play 정책을
+        준수하기 위해 노력합니다.
       </p>
 
       <div class="info-box">
@@ -501,19 +579,24 @@
         </p>
 
         <p>
-          앱 기능을 위해 저장하는
-          로컬 데이터와 광고 SDK가
-          처리하는 정보는
-          구분해서 이해해야 합니다.
+          앱 기능을 위해 저장하는 로컬 데이터,
+          광고 SDK에서 처리하는 정보 및
+          Google Play를 통해 제공되는
+          연령 관련 정보는 구분하여
+          이해해야 합니다.
         </p>
 
         <p>
-          일부 사용자 데이터는
-          기기 내부에서만 처리될 수 있지만,
           광고 제공업체는 광고 제공,
-          측정 및 보안을 위해
+          성과 측정 및 보안을 위해
           별도의 기술적 정보를
           처리할 수 있습니다.
+        </p>
+
+        <p>
+          Google Play Age Signals API를
+          통해 제공되는 정보에는
+          별도의 이용 목적 제한이 적용됩니다.
         </p>
 
       </div>
@@ -523,98 +606,98 @@
       <p>
         본 앱 및 관련 제3자 서비스는
         기능 제공, 앱 안정성 유지,
-        광고 제공과 성과 측정을 위해
-        다음과 같은 정보를
-        처리할 수 있습니다.
+        광고 제공 및 관련 법적 의무 준수 등을 위해
+        다음과 같은 정보를 처리할 수 있습니다.
       </p>
 
       <h3>2.1 앱 기능 관련 정보</h3>
 
       <ul>
+
         <li>
-          사용자가 앱에 직접
-          입력하거나 저장한 정보
+          사용자가 앱에 직접 입력하거나
+          저장한 정보
         </li>
 
         <li>
-          앱 기능을 위해
-          생성되는 결과 데이터
+          앱 기능을 위해 생성되는 결과 데이터
         </li>
 
         <li>
-          카운트 값 및
-          기능별 저장 기록
+          카운트 값 및 기능별 저장 기록
         </li>
 
         <li>
-          언어 설정 및
-          화면 표시 설정
+          언어 설정 및 화면 표시 설정
         </li>
 
         <li>
-          앱의 기본 동작을 위해
-          필요한 로컬 설정값
+          앱의 기본 동작을 위해 필요한
+          로컬 설정값
         </li>
 
         <li>
-          광고 표시 주기
-          관리에 필요한
+          광고 표시 주기 관리에 필요한
           로컬 카운터 등의 정보
         </li>
+
+        <li>
+          별도로 저장되는 연령 확인 상태 및
+          개인정보 보호 선택 사항
+          (해당 기능을 제공하는 경우)
+        </li>
+
       </ul>
 
       <p>
-        이러한 정보는
-        앱의 실제 구현 기능에
-        따라 기기 내부에서
+        이러한 정보는 앱의 기능에 따라
+        사용자 기기 내부에서
         처리되거나 저장될 수 있습니다.
       </p>
 
       <p>
-        해당 데이터가
-        별도의 서버로 전송되는지는
-        앱에 실제로 구현된
-        기능과 연결된 서비스에
-        따라 달라집니다.
+        앱 기능 관련 정보와
+        제3자 SDK가 독립적으로 처리하는
+        기술적 정보는 구분됩니다.
       </p>
 
       <h3>2.2 광고 관련 기술 정보</h3>
 
       <p>
-        광고 서비스는 다음과 같은
-        정보를 처리할 수 있습니다.
+        Unity LevelPlay 및
+        Meta Audience Network 등의
+        광고 서비스는 다음과 같은 정보를
+        처리할 수 있습니다.
       </p>
 
       <ul>
+
         <li>
           Android 광고 ID 등
-          관련 식별자
+          광고 및 기기 관련 식별자
         </li>
 
         <li>
-          IP 주소 및
+          IP 주소 및 IP 기반
           대략적인 위치 추정 정보
         </li>
 
         <li>
           기기 모델, 제조사,
-          운영체제 및 버전
+          운영체제 및 앱 버전
         </li>
 
         <li>
-          기기 언어 및
-          기술적 설정 정보
+          기기 언어 및 기술적 설정 정보
         </li>
 
         <li>
-          광고 노출, 클릭,
-          광고 시청 등
+          광고 요청, 노출, 클릭 및
           광고 상호작용 정보
         </li>
 
         <li>
-          앱 실행 또는
-          광고 SDK 관련
+          앱 실행 또는 광고 SDK 관련
           기술적 이벤트
         </li>
 
@@ -624,33 +707,47 @@
         </li>
 
         <li>
-          광고 품질 및
-          부정행위 방지에 필요한
-          기술적 정보
+          서비스 보안 및 부정행위 방지에
+          필요한 기술적 정보
         </li>
+
       </ul>
 
       <p>
-        실제 처리되는 정보의
-        범위는 기기 환경,
-        SDK 버전, 연결된 광고 네트워크,
-        관련 법령 및 개인정보
-        보호 선택에 따라
-        달라질 수 있습니다.
+        실제 처리되는 정보의 범위는
+        기기 환경, SDK 버전,
+        광고 서비스 구성,
+        이용자의 거주 지역,
+        관련 법령 및 개인정보 보호 선택에
+        따라 달라질 수 있습니다.
+      </p>
+
+      <h3>2.3 연령 관련 정보</h3>
+
+      <p>
+        본 앱은 관련 법률 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        Google Play Age Signals API를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        해당 API를 통해 제공되는 정보 및
+        앱에서 별도로 확인하는 연령 관련 정보에
+        관한 자세한 사항은
+        제6조를 참고하시기 바랍니다.
       </p>
 
       <h2>3. 정보 이용 목적</h2>
 
       <p>
         정보는 다음 목적을 위해
-        필요한 범위에서
-        처리될 수 있습니다.
+        필요한 범위에서 처리될 수 있습니다.
       </p>
 
       <ul>
-        <li>
-          앱의 주요 기능 제공
-        </li>
+
+        <li>앱의 주요 기능 제공</li>
 
         <li>
           사용자가 입력한 정보와
@@ -658,122 +755,150 @@
         </li>
 
         <li>
-          기록 확인 및
-          사용자 편의 기능 제공
+          기록 확인 및 사용자 편의 기능 제공
         </li>
 
         <li>
-          오류 수정과
-          앱 안정성 유지
+          오류 수정과 앱 안정성 유지
         </li>
 
         <li>
-          광고 표시 및
-          광고 성과 측정
+          광고 표시 및 광고 성과 측정
+        </li>
+
+        <li>광고 표시 빈도 관리</li>
+
+        <li>서비스 보안 및 부정행위 방지</li>
+
+        <li>
+          관련 법령과 법적 의무 준수
         </li>
 
         <li>
-          광고 표시 빈도 관리
+          연령에 적합한 앱 이용 환경 및
+          개인정보 보호 조치 제공
         </li>
 
-        <li>
-          서비스 보안 및
-          부정행위 방지
-        </li>
-
-        <li>
-          관련 법령과
-          법적 의무 준수
-        </li>
       </ul>
+
+      <p>
+        Google Play Age Signals API를 통해
+        제공되는 정보에는
+        제6조에서 설명하는 별도의
+        이용 목적 제한이 적용되며,
+        일반 광고 관련 정보와 동일한 목적으로
+        사용되어서는 안 됩니다.
+      </p>
 
       <h2>4. 로컬 저장 정보</h2>
 
       <p>
         본 앱은 사용자 편의를 위해
-        일부 데이터를 기기 내부
-        저장소에 저장할 수 있습니다.
+        일부 데이터를 기기 내부 저장소에
+        저장할 수 있습니다.
       </p>
 
       <p>
-        예를 들어 카운트 값,
-        사용자 설정, 언어 설정,
-        기능별 사용 기록 등이
-        저장될 수 있습니다.
+        예를 들어 카운트 값, 사용자 설정,
+        언어 설정, 기능별 사용 기록 및
+        별도로 저장되는 확인 상태 등이
+        포함될 수 있습니다.
       </p>
 
       <p>
-        이러한 데이터는
-        기기 내 저장소를 이용하며,
-        앱 내 삭제 기능이 제공되는
-        경우 이용자가 직접
+        이러한 데이터는 기기 내 저장소를
+        이용하며, 앱 내 삭제 기능이
+        제공되는 경우 이용자가 직접
         삭제할 수 있습니다.
       </p>
 
       <p>
-        Android 설정에서
-        앱 데이터를 삭제하거나
-        앱을 제거하면 일반적으로
-        앱이 저장한 로컬 데이터가
+        Android 설정에서 앱 데이터를
+        삭제하거나 앱을 제거하면
+        일반적으로 앱이 저장한 로컬 데이터가
         삭제됩니다.
       </p>
 
       <p>
         다만 기기 백업 및 복원 설정,
-        운영체제와 제조사의
-        데이터 관리 정책에 따라
-        일부 정보가 복원되거나
-        삭제 시점에 차이가
-        발생할 수 있습니다.
+        운영체제와 제조사의 데이터 관리 정책에
+        따라 일부 정보가 복원되거나
+        삭제 시점에 차이가 발생할 수 있습니다.
       </p>
 
       <p>
-        광고 SDK에서 처리하는
-        정보는 이러한 로컬 데이터와
-        별도로 관리될 수 있습니다.
+        광고 SDK 및 Google Play 서비스에서
+        독립적으로 처리하는 정보는
+        이러한 로컬 데이터와 별도로
+        관리될 수 있습니다.
       </p>
 
       <h2>5. 광고 및 제3자 서비스</h2>
 
       <p>
-        본 앱은 광고 제공을 위해
+        본 앱은 무료 서비스 제공 및
+        운영을 위해
         <strong>Unity LevelPlay</strong>
-        광고 미디에이션 플랫폼과
-        <strong>Unity Ads</strong>
-        광고 서비스를 사용합니다.
+        광고 미디에이션 플랫폼을 사용합니다.
+      </p>
+
+      <p>
+        현재 활성화된 광고 네트워크는
+        <strong>Meta Audience Network</strong>이며,
+        해당 서비스를 통해 광고가 제공될 수 있습니다.
+      </p>
+
+      <p>
+        본 앱에서 제공하는 광고 형식은
+        배너 광고 및 전면 광고입니다.
+      </p>
+
+      <p>
+        광고의 제공 가능 여부 및
+        표시 방식은 이용자의 거주 지역,
+        기기 환경, 개인정보 보호 선택,
+        관련 법령 및 광고 서비스 이용 조건에
+        따라 달라질 수 있습니다.
       </p>
 
       <h3>5.1 Unity LevelPlay</h3>
 
       <p>
-        Unity LevelPlay는
-        광고 요청, 연결된 광고 네트워크,
+        Unity LevelPlay는 광고 요청,
+        연결된 광고 네트워크,
         광고 형식, 광고 성과 및
-        미디에이션 운영을
-        관리하기 위한 서비스입니다.
+        미디에이션 운영을 관리하기 위한
+        광고 미디에이션 플랫폼입니다.
       </p>
 
       <p>
-        광고 요청 처리와
+        광고 요청 처리, 로딩 및
         성과 보고 등의 과정에서
-        기기 및 광고 관련
-        기술적 정보가 처리될 수 있습니다.
+        기기 및 광고 관련 기술적 정보가
+        처리될 수 있습니다.
       </p>
 
-      <h3>5.2 Unity Ads</h3>
+      <h3>5.2 Meta Audience Network</h3>
 
       <p>
-        Unity Ads는 앱 내부에
-        광고를 표시하기 위한
-        광고 네트워크입니다.
+        Meta Audience Network는
+        앱 내부에 광고를 제공하기 위한
+        제3자 광고 네트워크입니다.
       </p>
 
       <p>
-        Unity Ads 및 관련 광고
-        기술 협력사는 광고 제공,
-        성과 측정, 보안 및
-        부정행위 방지를 위해
-        일부 정보를 처리할 수 있습니다.
+        Meta 및 관련 광고 기술 협력사는
+        광고 제공, 광고 성과 측정,
+        광고 서비스 보안,
+        부정행위 방지 및 관련 법적 의무 준수 등을
+        위해 일부 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        Meta가 처리하는 정보의 범위와
+        처리 방식은 해당 서비스의
+        개인정보처리방침 및
+        적용되는 서비스 조건에 따릅니다.
       </p>
 
       <h3>5.3 광고 관련 데이터 유형</h3>
@@ -784,9 +909,9 @@
 
           <thead>
             <tr>
-              <th>유형</th>
-              <th>처리될 수 있는 정보</th>
-              <th>주요 목적</th>
+              <th scope="col">유형</th>
+              <th scope="col">처리될 수 있는 정보</th>
+              <th scope="col">주요 목적</th>
             </tr>
           </thead>
 
@@ -801,8 +926,7 @@
               </td>
 
               <td>
-                광고 제공,
-                성과 측정,
+                광고 제공, 성과 측정,
                 빈도 관리
               </td>
             </tr>
@@ -812,12 +936,11 @@
 
               <td>
                 IP 주소 및
-                대략적인 위치 추정
+                대략적인 위치 추정 정보
               </td>
 
               <td>
-                광고 제공,
-                보안 및 지역 설정
+                광고 제공, 보안 및 지역 설정
               </td>
             </tr>
 
@@ -825,14 +948,13 @@
               <td>기기 정보</td>
 
               <td>
-                기기 모델,
-                운영체제,
+                기기 모델, 제조사,
+                운영체제, 앱 버전,
                 언어 및 기술적 설정
               </td>
 
               <td>
-                호환성 및
-                광고 제공
+                호환성 확인 및 광고 제공
               </td>
             </tr>
 
@@ -840,14 +962,12 @@
               <td>광고 이벤트</td>
 
               <td>
-                노출, 클릭,
-                광고 시청 및
-                관련 상호작용
+                광고 요청, 노출, 클릭 및
+                관련 상호작용 정보
               </td>
 
               <td>
-                광고 성과
-                측정 및 운영
+                광고 성과 측정 및 운영
               </td>
             </tr>
 
@@ -855,14 +975,12 @@
               <td>진단 정보</td>
 
               <td>
-                SDK 오류,
-                충돌 및
+                SDK 오류, 충돌 및
                 성능 관련 정보
               </td>
 
               <td>
-                기술적 문제
-                확인과 안정성 유지
+                기술적 문제 확인과 안정성 유지
               </td>
             </tr>
 
@@ -870,13 +988,12 @@
               <td>보안 정보</td>
 
               <td>
-                비정상 광고 활동
-                탐지에 필요한
-                기술적 정보
+                비정상 광고 활동 탐지에
+                필요한 기술적 정보
               </td>
 
               <td>
-                부정행위 방지
+                부정행위 방지 및 서비스 보안
               </td>
             </tr>
 
@@ -886,191 +1003,413 @@
 
       </div>
 
-      <h3>5.4 광고 개인화</h3>
+      <h3>5.4 광고 개인화 및 개인정보 선택</h3>
 
       <p>
-        광고는 이용자의 지역,
-        기기 설정, 관련 법령 및
-        개인정보 보호 선택에 따라
-        개인화 또는 비개인화된
-        형태로 제공될 수 있습니다.
+        광고는 이용자의 지역, 기기 설정,
+        관련 법령, 광고 서비스 제공업체의 정책 및
+        유효한 개인정보 보호 선택에 따라
+        개인화 또는 비개인화된 형태로
+        제공될 수 있습니다.
       </p>
 
       <p>
         일부 국가 또는 지역에서는
-        광고 개인화와 관련한
-        개인정보 처리에 대해
+        광고 개인화와 관련한 개인정보 처리에
         동의가 필요할 수 있습니다.
       </p>
 
       <p>
-        관련 법령에서 요구하는 경우
-        앱 운영자는 적절한 동의
-        또는 개인정보 보호
-        선택 절차를 제공해야 합니다.
+        관련 법령에서 요구되는 동의 및
+        개인정보 보호 요건이 충족된 범위에서
+        광고 관련 정보가 처리되어야 합니다.
+      </p>
+
+      <p>
+        이용자는 Android 기기의
+        개인정보 보호 설정에서
+        광고 ID의 삭제 또는 재설정 등
+        기기가 지원하는 개인정보 보호 선택을
+        관리할 수 있습니다.
       </p>
 
       <p>
         개인화 광고를 제한하더라도
-        모든 광고가
-        중단되는 것은 아닙니다.
+        모든 광고가 중단되는 것은 아닙니다.
       </p>
 
-      <h3>5.5 Unity 공식 정책</h3>
+      <p>
+        Google Play Age Signals API를 통해
+        제공되는 정보는 일반 광고 관련
+        정보와 구분되며,
+        광고 타기팅, 마케팅,
+        프로파일링 또는 분석 목적으로
+        사용되어서는 안 됩니다.
+      </p>
+
+      <h3>5.5 광고 서비스 공식 개인정보처리방침</h3>
 
       <p>
-        광고 서비스의
-        개인정보 처리에 관한
-        자세한 사항은
-        Unity 공식 문서를
+        광고 서비스의 개인정보 처리에 관한
+        자세한 사항은 다음 공식 문서를
         참고하시기 바랍니다.
       </p>
 
       <ul class="policy-links">
 
         <li>
-          <strong>
-            Unity Privacy Policy
-          </strong>
-
           <a
             href="https://unity.com/legal/privacy-policy"
             target="_blank"
             rel="noopener noreferrer">
-            https://unity.com/legal/privacy-policy
+            Unity 개인정보처리방침
           </a>
         </li>
 
         <li>
-          <strong>
-            Unity Game Player and
-            App User Privacy FAQ
-          </strong>
+          <a
+            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+            target="_blank"
+            rel="noopener noreferrer">
+            Unity 게임 플레이어 및
+            앱 이용자 개인정보처리방침
+          </a>
+        </li>
 
+        <li>
           <a
             href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
             target="_blank"
             rel="noopener noreferrer">
-            https://unity.com/legal/game-player-and-app-user-privacy-faq
+            Unity 앱 이용자 개인정보 보호 FAQ
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://www.facebook.com/privacy/policy/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Meta 개인정보처리방침
           </a>
         </li>
 
       </ul>
 
       <p>
-        향후 추가 광고 네트워크 또는
-        외부 서비스가 연결되는 경우
-        해당 서비스의 데이터 처리
-        방식에 따라 본 방침을
-        검토하고 필요한 내용을
+        향후 광고 서비스 구성이 변경되거나
+        외부 서비스가 추가되는 경우
+        해당 서비스의 데이터 처리 방식에 따라
+        본 방침을 검토하고 필요한 내용을
         갱신할 수 있습니다.
       </p>
 
-      <h2>6. 개인정보의 제3자 처리 및 공유</h2>
+      <h2>6. Google Play Age Signals API 및 연령 관련 정보</h2>
 
       <p>
-        개발자는 이용자가 앱에
-        직접 입력한 정보를
-        판매하는 것을 목적으로
+        본 앱은 관련 국가 및 지역의
+        법률, Google Play 정책 및
+        연령 관련 보호 요구사항에 대응하기 위해
+        <strong>Google Play Age Signals API</strong>를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        해당 API는 Google Play에서 제공하는
+        연령 범위, 연령 확인 상태 및
+        관련 신호를 앱에 전달할 수 있습니다.
+      </p>
+
+      <h3>6.1 처리할 수 있는 연령 관련 정보</h3>
+
+      <ul>
+
+        <li>
+          Google Play에서 제공되는
+          연령 범위 또는 연령 확인 상태
+        </li>
+
+        <li>
+          연령 관련 신호의 제공 가능 여부
+        </li>
+
+        <li>
+          API 응답 상태 및 오류 여부
+        </li>
+
+        <li>
+          필요한 경우 앱에서 별도로 확인하는
+          연령 관련 응답
+        </li>
+
+      </ul>
+
+      <p>
+        본 앱은 자체 연령 확인 절차를 위해
+        신분증, 주민등록번호, 여권,
+        얼굴 사진 또는 생년월일 전체를
+        별도로 제출하도록 요구하지 않습니다.
+      </p>
+
+      <h3>6.2 연령 관련 정보의 이용 목적</h3>
+
+      <p>
+        Google Play Age Signals API를 통해
+        제공되는 연령 관련 정보는
+        적용되는 법률의 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        필요한 범위에서 처리되어야 합니다.
+      </p>
+
+      <p>
+        해당 API를 통해 제공되는 정보에는
+        Google Play에서 정한 이용 목적 제한이
+        적용됩니다.
+      </p>
+
+      <p>
+        해당 연령 신호는 광고 타기팅,
+        광고 최적화, 마케팅,
+        이용자 프로파일링 또는 분석 목적으로
+        사용되어서는 안 됩니다.
+      </p>
+
+      <p>
+        해당 정보를 광고 제공업체에
+        광고 관련 데이터로 전달하거나
+        광고 이용자 프로필 구축에
+        사용해서는 안 됩니다.
+      </p>
+
+      <h3>6.3 연령 확인 및 서비스 이용</h3>
+
+      <p>
+        Google Play를 통한 연령 관련 정보는
+        이용자의 국가 또는 지역,
+        계정 상태, 기기 환경 및
+        Google Play 서비스 상태 등에 따라
+        제공되지 않을 수 있습니다.
+      </p>
+
+      <p>
+        연령 관련 정보가 제공되지 않거나
+        추가적인 확인이 필요한 경우,
+        적용되는 요구사항에 따라
+        별도의 앱 내 연령 확인 절차가
+        제공될 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 자체 연령 확인에 응답하지 않거나
+        확인을 나중으로 미루는 경우에도
+        적용되는 법률상 제한이 없는 범위에서
+        앱의 기본 기능을 계속 이용할 수 있습니다.
+      </p>
+
+      <p>
+        광고 서비스에는 별도의
+        연령 및 개인정보 보호 요건이 적용됩니다.
+        이러한 요건이 충족되지 않는 경우
+        광고 서비스의 제공이 제한될 수 있습니다.
+      </p>
+
+      <h3>6.4 연령 관련 정보의 저장 및 보호</h3>
+
+      <p>
+        Google Play를 통해 제공되는
+        연령 관련 정보는 관련 법률 및
+        API 이용 조건에 따라
+        필요한 범위에서 처리되어야 합니다.
+      </p>
+
+      <p>
+        앱에서 별도로 이루어진 연령 확인의
+        결과 또는 개인정보 보호 선택 사항은
+        반복적인 확인을 줄이고
+        보호 설정을 유지하기 위해
+        사용자 기기 내부에 저장될 수 있습니다.
+      </p>
+
+      <p>
+        별도로 저장된 확인 상태는
+        Android의 앱 데이터 관리 기능 등을
+        통해 삭제할 수 있습니다.
+      </p>
+
+      <h3>6.5 Google 공식 개인정보 보호 자료</h3>
+
+      <ul class="policy-links">
+
+        <li>
+          <a
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://developer.android.com/google/play/age-signals"
+            target="_blank"
+            rel="noopener noreferrer">
+            Google Play Age Signals API 안내
+          </a>
+        </li>
+
+      </ul>
+
+      <h2>7. 개인정보의 제3자 처리 및 공유</h2>
+
+      <p>
+        개발자는 이용자가 앱에 직접 입력한
+        정보를 판매하는 것을 목적으로
         서비스를 운영하지 않습니다.
       </p>
 
       <p>
         다만 광고 SDK를 통해
-        Unity 및 관련 광고
-        기술 협력사가
+        Unity, Meta 및 관련 광고 기술 협력사가
         기기 정보, 광고 식별자,
-        광고 상호작용 정보 등
-        일부 데이터를 처리하거나
-        공유할 수 있습니다.
+        IP 주소 및 광고 상호작용 정보 등을
+        처리하거나 공유할 수 있습니다.
       </p>
 
       <p>
         이러한 처리는 광고 제공,
         성과 측정, 보안,
-        부정행위 방지 및
-        서비스 운영을 목적으로
-        이루어질 수 있습니다.
+        부정행위 방지 및 서비스 운영을
+        목적으로 이루어질 수 있습니다.
+      </p>
+
+      <p>
+        Google Play 서비스는 연령 관련 신호를
+        제공하는 과정에서 자체 서비스 조건 및
+        개인정보처리방침에 따라
+        관련 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play Age Signals API에서
+        제공되는 연령 관련 정보에는
+        제6조에서 설명하는 별도의
+        목적 제한 및 보호 요건이 적용됩니다.
       </p>
 
       <p>
         처리되는 정보의 범위와
-        제3자 간 공유 방식은
-        실제 연결된 SDK,
-        광고 서비스 구성 및
-        해당 업체의 정책에
+        제3자 간 공유 방식은 실제 SDK 구성,
+        광고 서비스 설정 및 해당 업체의 정책에
         따라 달라질 수 있습니다.
       </p>
 
       <p>
         법률에 따른 적법한 요청 또는
-        법적 의무가 있는 경우
-        관련 정보가 필요한
-        범위에서 처리될 수 있습니다.
+        법적 의무가 있는 경우 관련 정보가
+        필요한 범위에서 처리될 수 있습니다.
       </p>
 
-      <h2>7. 개인정보의 보관 및 삭제</h2>
+      <h2>8. 개인정보의 보관 및 삭제</h2>
 
-      <h3>7.1 로컬 정보</h3>
+      <h3>8.1 로컬 정보</h3>
 
       <p>
         앱의 로컬 저장 데이터는
-        앱 기능을 제공하고
-        사용자 설정을 유지하는
-        데 필요한 기간 동안
+        앱 기능을 제공하고 사용자 설정을
+        유지하는 데 필요한 기간 동안
         기기 내부에 저장될 수 있습니다.
       </p>
 
       <p>
-        이용자는 앱에서 제공하는
-        삭제 기능이나 Android
-        설정의 앱 데이터 삭제
-        기능을 이용할 수 있습니다.
+        이용자는 앱에서 제공하는 삭제 기능이나
+        Android 설정의 앱 데이터 삭제 기능을
+        이용할 수 있습니다.
       </p>
 
       <p>
-        앱을 제거하면
-        일반적으로 해당 앱의
-        로컬 데이터가 삭제됩니다.
+        앱을 제거하면 일반적으로
+        해당 앱의 로컬 데이터가 삭제됩니다.
       </p>
 
-      <h3>7.2 광고 관련 정보</h3>
+      <p>
+        다만 Android의 백업 및 복원 설정에 따라
+        일부 데이터가 복원될 수 있습니다.
+      </p>
+
+      <h3>8.2 광고 관련 정보</h3>
 
       <p>
-        Unity 및 관련 광고
-        서비스가 처리하는
-        정보의 보관 기간과
-        삭제 방식은 각 서비스
-        제공업체의 정책 및
+        Unity, Meta 및 관련 광고 서비스가
+        독립적으로 처리하는 정보의
+        보관 기간과 삭제 방식은
+        각 서비스 제공업체의 정책 및
         관련 법령에 따릅니다.
       </p>
 
       <p>
-        광고 관련 정보의
-        열람 및 삭제를 원하는
-        경우 Unity의 공식
-        개인정보 보호 자료를
+        광고 관련 정보의 열람 및 삭제를
+        원하는 경우 해당 업체의
+        공식 개인정보 보호 자료를
         참고할 수 있습니다.
       </p>
 
-      <h2>8. 이용자의 권리</h2>
+      <h3>8.3 연령 관련 정보</h3>
 
       <p>
-        이용자는 관련 법령이
-        허용하는 범위에서
-        개인정보 열람,
-        정정, 삭제,
-        처리 제한 또는
-        기타 개인정보 보호
-        권리를 행사할 수 있습니다.
+        Google Play Age Signals API를 통해
+        제공되는 정보에는 관련 법률 및
+        API 이용 조건에 따른
+        보관 및 삭제 요건이 적용됩니다.
       </p>
 
       <p>
-        적용 가능한 권리의
-        종류와 행사 방법은
-        이용자의 거주 지역과
-        관련 법령에 따라
-        달라질 수 있습니다.
+        별도의 앱 내 연령 확인 결과가
+        기기 내부에 저장되는 경우
+        앱 데이터 삭제 또는 앱 제거를 통해
+        해당 로컬 정보를 삭제할 수 있습니다.
+      </p>
+
+      <p>
+        Google이 독립적으로 처리하는 정보에는
+        Google의 개인정보처리방침 및
+        데이터 관리 절차가 적용됩니다.
+      </p>
+
+      <h2>9. 이용자의 권리</h2>
+
+      <p>
+        이용자는 관련 법령이 허용하는 범위에서
+        다음과 같은 개인정보 보호 권리를
+        행사할 수 있습니다.
+      </p>
+
+      <ul>
+
+        <li>개인정보 열람 및 확인</li>
+
+        <li>개인정보 정정 및 삭제</li>
+
+        <li>개인정보 처리 제한</li>
+
+        <li>개인정보 처리에 대한 이의 제기</li>
+
+        <li>
+          동의를 근거로 하는 개인정보 처리에
+          대한 동의 철회
+        </li>
+
+        <li>
+          관련 법령에서 보장하는
+          기타 개인정보 보호 권리
+        </li>
+
+      </ul>
+
+      <p>
+        적용 가능한 권리의 종류와 행사 방법은
+        이용자의 거주 지역 및
+        관련 법령에 따라 달라질 수 있습니다.
       </p>
 
       <p>
@@ -1082,245 +1421,254 @@
       <ul>
 
         <li>
-          앱에 제공된
-          로컬 데이터 삭제 기능 이용
+          앱에 제공된 로컬 데이터 삭제 기능 이용
         </li>
 
         <li>
-          Android 설정에서
-          앱 데이터 삭제
+          Android 설정에서 앱 데이터 삭제
         </li>
 
         <li>
-          앱 제거를 통한
-          로컬 저장 데이터 삭제
+          앱 제거를 통한 로컬 데이터 삭제
         </li>
 
         <li>
           Android에서 지원하는
-          광고 ID 관리 또는
-          삭제 기능 이용
+          광고 ID 관리 또는 삭제 기능 이용
         </li>
 
         <li>
-          Unity가 제공하는
-          개인정보 보호 및
-          광고 관련 선택 기능 이용
+          Unity 및 Meta가 제공하는
+          개인정보 보호 선택 기능 이용
         </li>
 
         <li>
-          Google Play 개발자
-          연락처를 통한 문의
+          Google 계정의 개인정보 보호 및
+          데이터 관리 기능 이용
+        </li>
+
+        <li>
+          Google Play 개발자 연락처를 통한 문의
         </li>
 
       </ul>
 
       <p>
-        제3자 광고 서비스가
-        독립적으로 처리하는 정보는
-        해당 서비스 제공업체의
+        제3자 서비스가 독립적으로 처리하는
+        정보는 해당 서비스 제공업체의
         개인정보 보호 절차에 따라
         요청해야 할 수 있습니다.
       </p>
 
-      <h2>9. 아동의 개인정보</h2>
+      <h2>10. 아동 및 미성년자의 개인정보</h2>
 
       <p>
-        본 앱은 일반적인
-        유틸리티 기능을 제공하며,
-        이용자의 연령과
-        실제 사용 환경에 따라
-        관련 아동 개인정보
+        본 앱은 일반적인 유틸리티 기능을 제공하며,
+        이용자의 연령과 실제 사용 환경에 따라
+        관련 아동 및 미성년자 개인정보
         보호 규정이 적용될 수 있습니다.
       </p>
 
       <p>
-        개발자는 아동의
-        민감한 개인정보를
-        불필요하게 입력하거나
-        공개하지 않도록
+        개발자는 아동의 민감한 개인정보를
+        불필요하게 입력하거나 공개하지 않도록
         권장합니다.
       </p>
 
       <p>
-        아동에게 서비스를
-        제공하는 경우에는
-        관련 법령, Google Play의
-        아동 및 가족 관련 정책,
-        광고 SDK의 연령별
-        처리 요건을 준수해야 합니다.
+        아동 및 미성년자에게 서비스를
+        제공하는 경우 관련 법령,
+        Google Play의 아동 및 가족 관련 정책,
+        광고 서비스의 연령별 처리 요건 등
+        적용되는 요구사항을 준수해야 합니다.
+      </p>
+
+      <p>
+        필요한 경우 연령에 적합한
+        개인정보 보호 조치 및
+        서비스 이용 제한이 적용될 수 있습니다.
       </p>
 
       <p>
         보호자 또는 법정대리인이
-        개인정보와 관련한
-        문의를 원하는 경우
-        Google Play 스토어의
-        개발자 연락처를 통해
-        문의할 수 있습니다.
+        개인정보와 관련한 문의를 원하는 경우
+        Google Play 스토어의 개발자 연락처를
+        통해 문의할 수 있습니다.
       </p>
 
-      <h2>10. 정보 보안</h2>
+      <h2>11. 정보 보안</h2>
 
       <p>
-        개발자는 앱 기능 제공에
-        필요한 범위에서
-        정보 처리를 제한하고
-        앱의 안정성을 유지하기 위해
-        합리적인 노력을 기울입니다.
+        개발자는 앱 기능 제공에 필요한 범위에서
+        정보 처리를 제한하고 앱의 안정성을
+        유지하기 위해 합리적인 노력을 기울입니다.
       </p>
 
       <p>
         앱에 저장되는 로컬 정보는
-        기기 및 운영체제의
-        보안 환경에 따라
+        기기 및 운영체제의 저장공간 보호,
+        접근 제어 등의 보안 환경에 따라
         보호될 수 있습니다.
       </p>
 
       <p>
-        광고 관련 정보를
-        처리하는 제3자 서비스는
-        각 업체의 보안 정책에
-        따라 데이터를 관리합니다.
+        제3자 서비스와의 네트워크 통신에는
+        해당 서비스의 보안 통신 방식 및
+        Android의 네트워크 보안 설정이
+        적용될 수 있습니다.
       </p>
 
       <p>
-        다만 인터넷 통신,
-        모바일 기기,
-        전자적 저장 및
-        데이터 전송 방식의
-        특성상 절대적인
-        보안을 보장할 수는 없습니다.
-      </p>
-
-      <h2>11. 저작권 및 지식재산권</h2>
-
-      <p>
-        본 앱의 독창적인
-        소프트웨어 코드,
-        디자인, 그래픽,
-        문구 및 기타 자체
-        제작 콘텐츠는
-        관련 법령의 보호를
-        받을 수 있습니다.
+        광고 및 기타 서비스 관련 정보를
+        처리하는 제3자 업체는
+        각 업체의 보안 정책에 따라
+        데이터를 관리합니다.
       </p>
 
       <p>
-        해당 콘텐츠에 대한
-        권리는 JCraft Studio 또는
+        다만 인터넷 통신, 모바일 기기,
+        전자적 저장 및 데이터 전송 방식의
+        특성상 절대적인 보안을
+        보장할 수는 없습니다.
+      </p>
+
+      <p>
+        이용자는 주민등록번호, 금융정보,
+        계정 비밀번호, 건강 관련 정보 등의
+        불필요한 민감정보를
+        앱에 입력하지 않을 것을 권장합니다.
+      </p>
+
+      <h2>12. 국외 데이터 처리</h2>
+
+      <p>
+        Unity, Meta 및 Google 등의
+        제3자 서비스 제공업체는
+        각 서비스와 관련된 정보를
+        이용자의 거주 국가 외 지역에서
+        처리하거나 보관할 수 있습니다.
+      </p>
+
+      <p>
+        해당 정보의 처리 및 이전은
+        각 서비스 제공업체의 개인정보처리방침,
+        적용되는 법률 및 관련 데이터 보호 조치에
+        따라 이루어질 수 있습니다.
+      </p>
+
+      <p>
+        Google Play Age Signals API를 통해
+        제공되는 정보에는 제6조에서 설명하는
+        별도의 이용 목적 제한이 적용됩니다.
+      </p>
+
+      <h2>13. 저작권 및 지식재산권</h2>
+
+      <p>
+        본 앱의 독창적인 소프트웨어 코드,
+        디자인, 그래픽, 문구 및 기타
+        자체 제작 콘텐츠는 관련 법령의
+        보호를 받을 수 있습니다.
+      </p>
+
+      <p>
+        해당 콘텐츠에 대한 권리는
+        JCraft Studio 또는
         정당한 권리자에게 귀속됩니다.
       </p>
 
       <p>
-        이용자가 앱에 입력한
-        정보와 콘텐츠에 대한
-        권리는 해당 권리자에게
-        귀속됩니다.
-      </p>
-
-      <p>
-        개발자는 이용자가
-        입력한 제3자 저작물이나
-        상표에 대한 소유권을
-        주장하지 않습니다.
-      </p>
-
-      <p>
-        Unity, Unity LevelPlay,
-        Unity Ads, Google Play 등의
-        상표 및 서비스명은
+        이용자가 앱에 입력한 정보와
+        콘텐츠에 대한 권리는
         해당 권리자에게 귀속됩니다.
       </p>
 
       <p>
-        이러한 서비스명을
-        언급하는 것은 앱에
-        적용된 기술을 설명하기
-        위한 것이며,
+        개발자는 이용자가 입력한
+        제3자 저작물이나 상표에 대한
+        소유권을 주장하지 않습니다.
+      </p>
+
+      <p>
+        Unity, Unity LevelPlay,
+        Meta, Meta Audience Network,
+        Google Play 및 기타 제3자 서비스의
+        상표와 서비스명은 해당 권리자에게
+        귀속됩니다.
+      </p>
+
+      <p>
+        이러한 서비스명을 언급하는 것은
+        앱에 적용된 기술을 설명하기 위한 것이며,
         별도로 명시하지 않는 한
-        공식적인 제휴 또는
+        공식적인 제휴, 보증 또는
         후원을 의미하지 않습니다.
       </p>
 
-      <h2>12. 외부 서비스 및 면책 안내</h2>
+      <h2>14. 외부 서비스 및 면책 안내</h2>
 
       <p>
-        앱에 표시되는 광고를
-        선택하는 경우
-        외부 웹사이트나
-        앱 스토어 페이지로
+        앱에 표시되는 광고를 선택하는 경우
+        외부 웹사이트나 앱 스토어 페이지로
         이동할 수 있습니다.
       </p>
 
       <p>
         해당 외부 서비스에는
-        각 서비스 제공업체의
-        개인정보처리방침 및
+        각 서비스 제공업체의 개인정보처리방침 및
         이용약관이 적용됩니다.
       </p>
 
       <p>
-        개발자는 외부 서비스의
-        모든 콘텐츠,
-        운영 방식 및 데이터 처리에
-        대해 직접적인 통제권을
-        갖지 않습니다.
+        개발자는 외부 서비스의 모든 콘텐츠,
+        운영 방식 및 독립적인 데이터 처리에 대해
+        직접적인 통제권을 갖지 않습니다.
       </p>
 
       <p>
-        본 앱은 일반적인
-        유틸리티 기능을
+        본 앱은 일반적인 유틸리티 기능을
         제공하기 위한 서비스입니다.
       </p>
 
       <p>
-        앱의 기능이나 결과가
-        모든 사용 목적에
-        적합하거나 오류 없이
-        작동한다고 보장하지는
-        않습니다.
+        앱의 기능이나 결과가 모든 사용 목적에
+        적합하거나 오류 없이 작동한다고
+        보장하지는 않습니다.
       </p>
 
       <p>
-        관련 법령에서 허용하는
-        범위 내에서 개발자의
-        책임이 제한될 수 있습니다.
+        관련 법령에서 허용하는 범위 내에서
+        개발자의 책임이 제한될 수 있습니다.
       </p>
 
       <p>
         다만 관련 법령에 따라
-        면제하거나 제한할 수 없는
-        책임은 제외됩니다.
+        면제하거나 제한할 수 없는 책임은
+        제외됩니다.
       </p>
 
-      <h2>13. 개인정보처리방침 변경</h2>
+      <h2>15. 개인정보처리방침 변경</h2>
 
       <p>
         본 개인정보처리방침은
         앱 기능, 광고 SDK,
-        외부 서비스,
-        관련 법령 또는
-        Google Play 정책의
-        변경에 따라
-        수정될 수 있습니다.
+        외부 서비스, 연령 관련 보호 요구사항,
+        관련 법령 또는 Google Play 정책의
+        변경에 따라 수정될 수 있습니다.
       </p>
 
       <p>
-        변경된 내용은
-        본 페이지에 게시되며
-        최종 수정일을
-        갱신할 수 있습니다.
+        변경된 내용은 본 페이지에 게시되며
+        최종 수정일을 갱신할 수 있습니다.
       </p>
 
       <p>
-        관련 법령에서 요구하는
-        경우 중요한 변경사항에 대해
-        추가 안내 또는
-        동의 절차가
-        이루어질 수 있습니다.
+        관련 법령에서 요구하는 경우
+        중요한 변경사항에 대한 추가 안내 또는
+        동의 절차가 이루어질 수 있습니다.
       </p>
 
-      <h2>14. 개발자 정보 및 문의</h2>
+      <h2>16. 개발자 정보 및 문의</h2>
 
       <p>
         <strong>개발자:</strong>
@@ -1328,29 +1676,22 @@
       </p>
 
       <p>
-        앱의 개발자 정보,
-        이메일 주소 및
-        연락처는 Google Play
-        스토어 등록정보의
-        개발자 연락처에서
-        확인할 수 있습니다.
+        앱의 개발자 정보, 이메일 주소 및
+        연락처는 Google Play 스토어 등록정보의
+        개발자 연락처에서 확인할 수 있습니다.
       </p>
 
       <p>
-        개인정보 처리,
-        데이터 삭제 및
-        앱 운영 관련 문의는
-        해당 연락처를 통해
-        제출할 수 있습니다.
+        개인정보 처리, 데이터 삭제,
+        연령 관련 정보 처리 및 앱 운영 관련 문의는
+        해당 연락처를 통해 제출할 수 있습니다.
       </p>
 
       <p>
-        Unity 광고 관련
-        개인정보 요청은
-        Unity 공식 개인정보
-        보호 문서를 통해
-        관련 절차를
-        확인할 수 있습니다.
+        Unity, Meta 및 Google이 독립적으로
+        처리하는 개인정보에 관한 요청은
+        각 서비스 제공업체의 공식 개인정보 보호
+        문서를 통해 관련 절차를 확인할 수 있습니다.
       </p>
 
       <div class="info-box">
@@ -1360,17 +1701,21 @@
         </p>
 
         <p>
-          2026년 11월 4일
+          2026년 12월 1일
         </p>
 
         <p class="muted">
-          본 방침은 개인정보 처리
-          방식에 대한 안내이며,
-          개별적인 법률 자문을
-          대신하지 않습니다.
+          본 방침은 앱 및 관련 서비스의
+          개인정보 처리 방식에 대한 안내입니다.
+          관련 법률에 따라 이용자에게 부여되는
+          권리를 제한하지 않습니다.
         </p>
 
       </div>
+
+      <a class="top-link" href="#top">
+        페이지 상단으로 이동 ↑
+      </a>
 
     </section>
 
@@ -1379,44 +1724,49 @@
     <!-- ================================= -->
 
     <section
-      class="section lang-block"
+      id="privacyEn"
+      class="section"
       data-lang-content="en"
+      lang="en"
       aria-label="English Privacy Policy"
     >
 
       <h2>1. Overview</h2>
 
       <p>
-        This Privacy Policy explains
-        how information may be processed
-        when users access this
-        application (the "App")
-        and related services
-        provided by JCraft Studio.
+        This Privacy Policy applies to this
+        application (the "App") and related
+        services provided by JCraft Studio
+        (the "Developer").
       </p>
 
       <p>
-        The App is designed to
-        provide general utility
-        functions for users.
+        This Policy explains the types of
+        information processed by the App
+        and related services, processing purposes,
+        retention and deletion practices,
+        third-party advertising services,
+        age-related information processing,
+        and users' privacy rights.
       </p>
 
       <p>
-        For developer details,
-        contact information,
+        The App is designed to provide
+        general-purpose utility functionality.
+      </p>
+
+      <p>
+        For developer details, contact information,
         and published applications,
-        please refer to the
-        developer information
-        on Google Play.
+        please refer to the developer
+        information on Google Play.
       </p>
 
       <p>
-        The Developer seeks to
-        process information only
-        as reasonably necessary
-        and comply with
-        applicable laws and
-        Google Play policies.
+        The Developer seeks to process
+        information only as reasonably necessary
+        and comply with applicable laws
+        and Google Play policies.
       </p>
 
       <div class="info-box">
@@ -1426,26 +1776,24 @@
         </p>
 
         <p>
-          Information stored
-          locally by the App
-          and information processed
-          by advertising SDKs
-          should be distinguished.
+          Information stored locally by the App,
+          information processed by advertising SDKs,
+          and age-related information provided
+          through Google Play should be distinguished.
         </p>
 
         <p>
-          Certain App data
-          may remain only
-          on the user's device.
+          Advertising service providers may
+          independently process device-related
+          and advertising-related technical
+          information for advertisement delivery,
+          measurement, and security.
         </p>
 
         <p>
-          However, advertising
-          service providers may
-          independently process
-          device-related and
-          advertising-related
-          technical information.
+          Separate purpose limitations apply to
+          information obtained through the
+          Google Play Age Signals API.
         </p>
 
       </div>
@@ -1453,13 +1801,11 @@
       <h2>2. Information That May Be Collected or Processed</h2>
 
       <p>
-        The App and related
-        third-party services
-        may process information
-        to provide App functions,
-        maintain stability,
-        display advertisements,
-        and measure performance.
+        The App and related third-party services
+        may process information to provide
+        App functionality, maintain stability,
+        display advertisements, and comply with
+        applicable legal obligations.
       </p>
 
       <h3>2.1 App Functionality Information</h3>
@@ -1467,223 +1813,221 @@
       <ul>
 
         <li>
-          Information entered
-          or saved by users
-          within the App
+          Information entered or saved
+          by users within the App
         </li>
 
         <li>
-          Results generated
-          by App features
+          Results generated by App features
         </li>
 
         <li>
-          Counter values and
-          feature-specific records
+          Counter values and feature-specific records
         </li>
 
         <li>
-          Language preferences
-          and display settings
+          Language preferences and display settings
         </li>
 
         <li>
-          Local configuration
-          required for App operation
+          Local configuration required
+          for App operation
         </li>
 
         <li>
-          Local counters used
-          to manage advertising
-          display intervals
+          Local counters used to manage
+          advertising display intervals
+        </li>
+
+        <li>
+          Separately stored age confirmation
+          status and privacy preferences,
+          where applicable
         </li>
 
       </ul>
 
       <p>
-        Such information may
-        be processed or stored
-        locally depending on
-        the features actually
-        implemented in the App.
+        Such information may be processed
+        or stored locally on the user's device
+        depending on the App's functionality.
       </p>
 
       <p>
-        Whether particular
-        information is transmitted
-        to an external server
-        depends on the App's
-        implementation and
-        connected services.
+        App functionality information is distinct
+        from technical information independently
+        processed by third-party SDKs.
       </p>
 
       <h3>2.2 Advertising-Related Technical Information</h3>
 
       <p>
-        Advertising services
-        may process information
-        such as:
+        Advertising services, including
+        Unity LevelPlay and Meta Audience Network,
+        may process information such as:
       </p>
 
       <ul>
 
         <li>
-          Android Advertising ID
-          and other relevant identifiers
+          Advertising and device identifiers,
+          including Android Advertising ID
         </li>
 
         <li>
           IP address and approximate
-          inferred location
+          location inferred from it
         </li>
 
         <li>
-          Device model,
-          manufacturer,
-          operating system,
-          and version
+          Device model, manufacturer,
+          operating system, and App version
         </li>
 
         <li>
-          Device language and
-          technical configuration
+          Device language and technical configuration
         </li>
 
         <li>
-          Ad impressions,
-          clicks, views,
-          and other interactions
+          Ad requests, impressions, clicks,
+          and advertising interactions
         </li>
 
         <li>
-          App or advertising
-          SDK technical events
+          App or advertising SDK technical events
         </li>
 
         <li>
-          Error logs,
-          crash information,
+          Error logs, crash information,
           and diagnostic data
         </li>
 
         <li>
-          Technical information
-          relevant to advertising
-          security and fraud prevention
+          Technical information relevant to
+          service security and fraud prevention
         </li>
 
       </ul>
 
       <p>
-        Actual processing depends
-        on SDK versions,
-        connected advertising
-        networks, device settings,
-        region, applicable laws,
-        and user privacy choices.
+        Actual processing may vary depending on
+        SDK versions, advertising configuration,
+        device settings, region,
+        applicable laws, and user privacy choices.
+      </p>
+
+      <h3>2.3 Age-Related Information</h3>
+
+      <p>
+        The App may use the Google Play
+        Age Signals API to comply with
+        applicable legal requirements and
+        provide an age-appropriate App experience.
+      </p>
+
+      <p>
+        Please refer to Section 6 for
+        further information about age-related
+        signals and separate in-app age confirmation.
       </p>
 
       <h2>3. Purpose of Use</h2>
 
       <p>
         Information may be processed
-        as reasonably necessary
-        for the following purposes:
+        as reasonably necessary for
+        the following purposes:
       </p>
 
       <ul>
 
+        <li>Providing the App's core functions</li>
+
         <li>
-          Providing the App's
-          core functions
+          Saving and restoring user information
+          and preferences
         </li>
 
         <li>
-          Saving and restoring
-          user information
-          and settings
+          Providing history and convenience features
         </li>
 
         <li>
-          Providing history
-          and convenience features
+          Fixing errors and maintaining stability
         </li>
 
         <li>
-          Fixing errors and
-          maintaining stability
+          Displaying advertisements and
+          measuring advertising performance
         </li>
 
         <li>
-          Displaying advertisements
-          and measuring ad performance
+          Managing advertising display frequency
         </li>
 
         <li>
-          Managing advertising
-          display frequency
+          Maintaining security and preventing fraud
         </li>
 
         <li>
-          Maintaining security
-          and preventing fraud
+          Complying with applicable legal obligations
         </li>
 
         <li>
-          Complying with
-          applicable legal obligations
+          Providing age-appropriate App experiences
+          and applicable privacy protections
         </li>
 
       </ul>
 
+      <p>
+        Separate purpose limitations apply to
+        information obtained through the
+        Google Play Age Signals API,
+        as described in Section 6.
+      </p>
+
+      <p>
+        Such information must not be treated
+        as general advertising-related data.
+      </p>
+
       <h2>4. Local Storage</h2>
 
       <p>
-        The App may store
-        certain information
-        locally on the user's
-        device for convenience.
+        The App may store certain information
+        locally on the user's device for convenience.
       </p>
 
       <p>
-        Examples include
-        counter values,
-        application settings,
-        language preferences,
-        and feature-specific
-        history records.
+        Examples include counter values,
+        application settings, language preferences,
+        feature-specific history records,
+        and separately stored confirmation status.
       </p>
 
       <p>
-        Users may remove
-        locally stored information
-        through available
-        in-app deletion functions.
+        Users may remove locally stored information
+        through available in-app deletion functions.
       </p>
 
       <p>
-        Clearing application
-        storage through Android
-        settings or uninstalling
-        the App generally removes
-        locally stored data.
+        Clearing application storage through
+        Android settings or uninstalling the App
+        generally removes locally stored data.
       </p>
 
       <p>
-        However, certain
-        information may be
-        restored through Android
-        backup and restoration,
-        depending on device
-        settings and
-        operating system behavior.
+        However, certain information may
+        be restored through Android backup
+        and restoration, depending on device
+        settings and operating system behavior.
       </p>
 
       <p>
-        Information independently
-        processed by advertising
-        SDKs may be managed
-        separately from
+        Information independently processed by
+        advertising SDKs and Google Play services
+        may be managed separately from
         locally stored App data.
       </p>
 
@@ -1692,49 +2036,67 @@
       <p>
         The App uses
         <strong>Unity LevelPlay</strong>
-        for advertising mediation
-        and <strong>Unity Ads</strong>
-        for advertisement delivery.
+        as its advertising mediation platform
+        to support the operation of the free service.
+      </p>
+
+      <p>
+        The currently enabled advertising network
+        is <strong>Meta Audience Network</strong>,
+        through which advertisements may be delivered.
+      </p>
+
+      <p>
+        Advertising formats provided by the App
+        include banner advertisements
+        and interstitial advertisements.
+      </p>
+
+      <p>
+        Advertising availability and presentation
+        may vary depending on the user's region,
+        device environment, privacy choices,
+        applicable laws, and service requirements.
       </p>
 
       <h3>5.1 Unity LevelPlay</h3>
 
       <p>
-        Unity LevelPlay is
-        an advertising mediation
-        platform used to manage
-        advertising requests,
-        connected networks,
-        advertisement formats,
-        performance reporting,
+        Unity LevelPlay is an advertising
+        mediation platform used to manage
+        advertising requests, connected networks,
+        advertisement formats, performance reporting,
         and monetization operations.
       </p>
 
       <p>
-        Device-related and
-        advertising-related
-        technical information
-        may be processed
-        during these operations.
+        Device-related and advertising-related
+        technical information may be processed
+        during advertisement requests,
+        loading, and reporting operations.
       </p>
 
-      <h3>5.2 Unity Ads</h3>
+      <h3>5.2 Meta Audience Network</h3>
 
       <p>
-        Unity Ads provides
-        advertisements within
-        the App.
+        Meta Audience Network is a third-party
+        advertising network used to deliver
+        advertisements within the App.
       </p>
 
       <p>
-        Unity Ads and related
-        advertising technology
-        partners may process
-        information for
-        ad delivery,
-        performance measurement,
-        security, and
-        fraud prevention.
+        Meta and relevant advertising technology
+        partners may process information for
+        advertisement delivery, performance
+        measurement, security, fraud prevention,
+        and compliance with legal obligations.
+      </p>
+
+      <p>
+        The scope and methods of information
+        processing by Meta are subject to
+        its privacy policies and applicable
+        service terms.
       </p>
 
       <h3>5.3 Advertising Data Categories</h3>
@@ -1745,94 +2107,75 @@
 
           <thead>
             <tr>
-              <th>Category</th>
-              <th>Examples</th>
-              <th>Purpose</th>
+              <th scope="col">Category</th>
+              <th scope="col">Examples</th>
+              <th scope="col">Purpose</th>
             </tr>
           </thead>
 
           <tbody>
 
             <tr>
+              <td>Advertising identifiers</td>
+
               <td>
-                Advertising identifiers
+                Android Advertising ID and
+                other permitted identifiers
               </td>
 
               <td>
-                Android Advertising ID
-                and other permitted
-                identifiers
-              </td>
-
-              <td>
-                Ad delivery,
-                measurement,
+                Ad delivery, measurement,
                 and frequency management
               </td>
             </tr>
 
             <tr>
+              <td>Network information</td>
+
               <td>
-                Network information
+                IP address and approximate
+                inferred location
               </td>
 
               <td>
-                IP address and
-                approximate inferred
-                location
-              </td>
-
-              <td>
-                Ad delivery,
-                security,
+                Ad delivery, security,
                 and regional settings
               </td>
             </tr>
 
             <tr>
+              <td>Device information</td>
+
               <td>
-                Device information
+                Device model, manufacturer,
+                operating system, App version,
+                language, and technical settings
               </td>
 
               <td>
-                Device model,
-                OS version,
-                language,
-                and technical settings
-              </td>
-
-              <td>
-                Compatibility
-                and ad delivery
+                Compatibility and ad delivery
               </td>
             </tr>
 
             <tr>
+              <td>Advertising events</td>
+
               <td>
-                Advertising events
+                Requests, impressions, clicks,
+                and related interactions
               </td>
 
               <td>
-                Impressions,
-                clicks, views,
-                and interactions
-              </td>
-
-              <td>
-                Advertising
-                measurement
+                Advertising measurement
                 and operations
               </td>
             </tr>
 
             <tr>
-              <td>
-                Diagnostics
-              </td>
+              <td>Diagnostics</td>
 
               <td>
-                SDK errors,
-                crashes,
+                SDK errors, crashes,
                 and performance data
               </td>
 
@@ -1843,18 +2186,16 @@
             </tr>
 
             <tr>
-              <td>
-                Security information
-              </td>
+              <td>Security information</td>
 
               <td>
-                Technical information
-                relevant to detecting
-                fraudulent activity
+                Technical information relevant
+                to detecting fraudulent activity
               </td>
 
               <td>
                 Fraud prevention
+                and service security
               </td>
             </tr>
 
@@ -1864,485 +2205,683 @@
 
       </div>
 
-      <h3>5.4 Advertising Personalization</h3>
+      <h3>5.4 Advertising Personalization and Privacy Choices</h3>
 
       <p>
-        Advertisements may be
-        personalized or
-        non-personalized depending
-        on the user's region,
-        device settings,
-        applicable laws,
-        and privacy choices.
+        Advertisements may be personalized
+        or non-personalized depending on
+        the user's region, device settings,
+        applicable laws, advertising provider policies,
+        and valid privacy choices.
       </p>
 
       <p>
         In certain jurisdictions,
-        consent may be required
-        for personalized advertising
-        and related data processing.
+        consent may be required for personalized
+        advertising and related data processing.
       </p>
 
       <p>
-        Where legally required,
-        the App operator must
-        implement appropriate
-        consent or privacy
-        choice procedures.
+        Advertising-related information must be
+        processed in accordance with applicable
+        consent and privacy requirements.
       </p>
 
       <p>
-        Restricting personalized
-        advertising does not
-        necessarily disable
+        Users may manage supported privacy choices
+        through Android device settings,
+        including available options to delete
+        or reset advertising identifiers.
+      </p>
+
+      <p>
+        Restricting personalized advertising
+        does not necessarily disable
         all advertisements.
       </p>
 
-      <h3>5.5 Unity Privacy Resources</h3>
+      <p>
+        Information obtained through the
+        Google Play Age Signals API is distinct
+        from general advertising-related data
+        and must not be used for advertising
+        targeting, marketing, profiling,
+        or analytics.
+      </p>
+
+      <h3>5.5 Advertising Provider Privacy Resources</h3>
 
       <p>
-        For more information
-        about advertising
-        data processing,
-        please refer to
-        Unity's official
-        privacy resources.
+        For further information about
+        advertising-related data processing,
+        please refer to the following
+        official privacy resources.
       </p>
 
       <ul class="policy-links">
 
         <li>
-          <strong>
-            Unity Privacy Policy
-          </strong>
-
           <a
             href="https://unity.com/legal/privacy-policy"
             target="_blank"
             rel="noopener noreferrer">
-            https://unity.com/legal/privacy-policy
+            Unity Privacy Policy
           </a>
         </li>
 
         <li>
-          <strong>
+          <a
+            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+            target="_blank"
+            rel="noopener noreferrer">
             Unity Game Player and
-            App User Privacy FAQ
-          </strong>
+            App User Privacy Policy
+          </a>
+        </li>
 
+        <li>
           <a
             href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
             target="_blank"
             rel="noopener noreferrer">
-            https://unity.com/legal/game-player-and-app-user-privacy-faq
+            Unity Game Player and
+            App User Privacy FAQ
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://www.facebook.com/privacy/policy/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Meta Privacy Policy
           </a>
         </li>
 
       </ul>
 
       <p>
-        If additional advertising
-        networks or external
-        services are integrated,
-        this policy may be
-        reviewed and updated
-        as necessary.
+        If advertising configurations change
+        or additional external services are
+        integrated, this Policy may be reviewed
+        and updated as necessary.
       </p>
 
-      <h2>6. Third-Party Processing and Sharing</h2>
+      <h2>6. Google Play Age Signals API and Age-Related Information</h2>
 
       <p>
-        The Developer does
-        not operate the App
-        for the purpose of
-        selling information
+        The App may use the
+        <strong>Google Play Age Signals API</strong>
+        to address applicable regional laws,
+        Google Play policies, and
+        age-related protection requirements.
+      </p>
+
+      <p>
+        This API may provide age ranges,
+        age verification status, and related
+        signals made available through Google Play.
+      </p>
+
+      <h3>6.1 Age-Related Information That May Be Processed</h3>
+
+      <ul>
+
+        <li>
+          Age range or age verification status,
+          where provided by Google Play
+        </li>
+
+        <li>
+          Availability of age-related signals
+        </li>
+
+        <li>
+          API response status and error information
+        </li>
+
+        <li>
+          Responses to separate in-app
+          age confirmation, where necessary
+        </li>
+
+      </ul>
+
+      <p>
+        The App does not require users to submit
+        identity documents, government identification
+        numbers, passports, facial photographs,
+        or their full date of birth for its
+        separate in-app age confirmation process.
+      </p>
+
+      <h3>6.2 Purposes of Age-Related Information Processing</h3>
+
+      <p>
+        Information obtained through the
+        Google Play Age Signals API must be
+        processed only as necessary to comply
+        with applicable laws and provide
+        an age-appropriate App experience.
+      </p>
+
+      <p>
+        Information obtained through the API
+        is subject to the purpose limitations
+        established by Google Play.
+      </p>
+
+      <p>
+        Such information must not be used
+        for advertising targeting,
+        advertising optimization, marketing,
+        user profiling, or analytics.
+      </p>
+
+      <p>
+        Such information must not be transmitted
+        to advertising providers as advertising data
+        or used to establish advertising user profiles.
+      </p>
+
+      <h3>6.3 Age Confirmation and Service Availability</h3>
+
+      <p>
+        Age-related information may be unavailable
+        depending on the user's country or region,
+        account status, device environment,
+        or Google Play service availability.
+      </p>
+
+      <p>
+        Where age-related information is unavailable
+        or additional confirmation is necessary,
+        a separate in-app age confirmation process
+        may be provided, subject to
+        applicable requirements.
+      </p>
+
+      <p>
+        If users decline or postpone separate
+        age confirmation, they may continue
+        to access the App's core functionality
+        to the extent permitted by applicable laws.
+      </p>
+
+      <p>
+        Advertising services are subject to
+        separate age-related and privacy requirements.
+        Advertising availability may be restricted
+        where those requirements are not satisfied.
+      </p>
+
+      <h3>6.4 Storage and Protection of Age-Related Information</h3>
+
+      <p>
+        Age-related information provided through
+        Google Play must be processed only as
+        necessary and in accordance with applicable
+        laws and API usage requirements.
+      </p>
+
+      <p>
+        Separate in-app age confirmation results
+        or privacy preferences may be stored locally
+        to reduce repeated prompts and
+        maintain applicable protective settings.
+      </p>
+
+      <p>
+        Separately stored confirmation status
+        may be removed through Android application
+        storage management settings.
+      </p>
+
+      <h3>6.5 Google Privacy Resources</h3>
+
+      <ul class="policy-links">
+
+        <li>
+          <a
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://developer.android.com/google/play/age-signals"
+            target="_blank"
+            rel="noopener noreferrer">
+            Google Play Age Signals API Information
+          </a>
+        </li>
+
+      </ul>
+
+      <h2>7. Third-Party Processing and Sharing</h2>
+
+      <p>
+        The Developer does not operate the App
+        for the purpose of selling information
         directly entered by users.
       </p>
 
       <p>
-        However, Unity and
-        related advertising
-        technology partners
-        may process or share
-        advertising identifiers,
-        device information,
-        IP addresses,
-        and advertising
-        interaction information.
+        However, Unity, Meta, and relevant
+        advertising technology partners may
+        process or share advertising identifiers,
+        device information, IP addresses,
+        and advertising interaction information.
       </p>
 
       <p>
-        Such processing may
-        support advertisement
-        delivery, performance
-        measurement, security,
-        fraud prevention,
-        and related operations.
+        Such processing may support
+        advertisement delivery, performance
+        measurement, security, fraud prevention,
+        and related service operations.
       </p>
 
       <p>
-        The scope of processing
-        and sharing depends
-        on the SDKs and
-        advertising services
-        actually integrated.
+        Google Play services may process
+        information relating to the provision
+        of age-related signals under
+        their own privacy policies and service terms.
       </p>
 
       <p>
-        Information may also
-        be processed where
-        required by applicable
-        laws or lawful requests.
-      </p>
-
-      <h2>7. Data Retention and Deletion</h2>
-
-      <h3>7.1 Local Data</h3>
-
-      <p>
-        Local information
-        may remain on the
-        user's device as
-        necessary to provide
-        App functions and
-        preserve preferences.
+        Information obtained through the
+        Google Play Age Signals API is subject
+        to the separate purpose limitations
+        and protective requirements described
+        in Section 6.
       </p>
 
       <p>
-        Users may remove
-        local information
-        through available
-        deletion features
-        or Android application
-        storage settings.
+        The scope of processing and sharing
+        depends on the SDKs, advertising configuration,
+        and service provider policies.
       </p>
 
       <p>
-        Uninstalling the App
-        generally removes
-        locally stored data.
+        Information may also be processed
+        where required by applicable laws
+        or lawful requests.
       </p>
 
-      <h3>7.2 Advertising Data</h3>
+      <h2>8. Data Retention and Deletion</h2>
+
+      <h3>8.1 Local Data</h3>
 
       <p>
-        Data independently
-        processed by Unity
-        and relevant advertising
-        partners is subject
-        to their respective
-        data retention and
-        deletion practices.
-      </p>
-
-      <p>
-        Users may consult
-        Unity's official
-        privacy resources
-        for applicable
-        access and deletion
-        procedures.
-      </p>
-
-      <h2>8. User Rights</h2>
-
-      <p>
-        Depending on applicable
-        privacy laws,
-        users may have
-        rights relating to
-        access, correction,
-        deletion, restriction
-        of processing,
-        or other privacy choices.
+        Local information may remain on the
+        user's device as necessary to provide
+        App functionality and preserve preferences.
       </p>
 
       <p>
-        The availability
-        and scope of such
-        rights may depend
-        on the user's region.
+        Users may remove local information
+        through available deletion features
+        or Android application storage settings.
       </p>
 
       <p>
-        Users may exercise
-        certain privacy choices
-        through the following:
+        Uninstalling the App generally
+        removes locally stored application data.
+      </p>
+
+      <p>
+        However, certain information may be
+        restored depending on Android backup
+        and restoration settings.
+      </p>
+
+      <h3>8.2 Advertising Data</h3>
+
+      <p>
+        Information independently processed
+        by Unity, Meta, and relevant
+        advertising services is subject
+        to their respective retention
+        and deletion practices,
+        as well as applicable laws.
+      </p>
+
+      <p>
+        Users may consult the relevant providers'
+        official privacy resources for applicable
+        access and deletion procedures.
+      </p>
+
+      <h3>8.3 Age-Related Information</h3>
+
+      <p>
+        Information obtained through the
+        Google Play Age Signals API is subject
+        to applicable legal requirements
+        and API conditions concerning
+        retention and deletion.
+      </p>
+
+      <p>
+        Where separate in-app age confirmation
+        results are stored locally,
+        such information may be removed by
+        clearing application storage
+        or uninstalling the App.
+      </p>
+
+      <p>
+        Information independently processed
+        by Google is subject to Google's
+        Privacy Policy and data management procedures.
+      </p>
+
+      <h2>9. User Rights</h2>
+
+      <p>
+        Depending on applicable privacy laws,
+        users may have the following rights:
+      </p>
+
+      <ul>
+
+        <li>Access to personal information</li>
+
+        <li>
+          Correction and deletion of personal information
+        </li>
+
+        <li>
+          Restriction of personal information processing
+        </li>
+
+        <li>
+          Objection to personal information processing
+        </li>
+
+        <li>
+          Withdrawal of consent where processing
+          is based on consent
+        </li>
+
+        <li>
+          Other privacy rights granted
+          under applicable laws
+        </li>
+
+      </ul>
+
+      <p>
+        The availability and scope of such rights
+        may depend on the user's region
+        and applicable laws.
+      </p>
+
+      <p>
+        Users may exercise certain privacy choices
+        through the following methods:
       </p>
 
       <ul>
 
         <li>
-          Available in-app
-          local data deletion features
+          Available in-app local data deletion features
         </li>
 
         <li>
-          Android application
-          storage settings
+          Android application storage settings
         </li>
 
         <li>
-          Uninstalling the App
-          to remove local data
+          Uninstalling the App to remove local data
         </li>
 
         <li>
-          Supported Android
-          Advertising ID
-          management or
-          deletion settings
+          Supported Android Advertising ID
+          management or deletion settings
         </li>
 
         <li>
-          Privacy controls
-          made available
-          by Unity
+          Privacy controls made available
+          by Unity and Meta
         </li>
 
         <li>
-          Contacting the Developer
-          through Google Play
+          Google Account privacy and
+          data management settings
+        </li>
+
+        <li>
+          Contacting the Developer through Google Play
         </li>
 
       </ul>
 
       <p>
-        Privacy requests
-        concerning data
-        independently processed
-        by third-party advertising
-        services may need
-        to be directed to
-        the relevant providers.
+        Privacy requests concerning information
+        independently processed by third-party
+        services may need to be directed to
+        the relevant service providers.
       </p>
 
-      <h2>9. Children's Privacy</h2>
+      <h2>10. Children's and Minors' Privacy</h2>
 
       <p>
-        The App provides
-        general utility
-        functionality.
+        The App provides general-purpose
+        utility functionality.
       </p>
 
       <p>
-        Depending on the
-        intended audience
-        and actual usage,
-        additional requirements
-        relating to children's
+        Depending on the intended audience
+        and actual usage, additional requirements
+        relating to children's and minors'
         privacy may apply.
       </p>
 
       <p>
-        Users are encouraged
-        to avoid entering
-        unnecessary personal
-        or sensitive information
-        about children.
+        Users are encouraged to avoid entering
+        or disclosing unnecessary personal
+        or sensitive information about children.
       </p>
 
       <p>
-        Where applicable,
-        the Developer must
-        comply with relevant
-        laws, Google Play
-        policies, and
-        advertising SDK
-        requirements concerning
-        children and
-        age-restricted users.
+        Where applicable, services provided
+        to children and minors must comply with
+        relevant laws, Google Play policies
+        concerning children and families,
+        and age-related advertising requirements.
       </p>
 
       <p>
-        Parents and legal
-        guardians may contact
-        the Developer using
-        the contact information
-        provided on Google Play.
+        Age-appropriate privacy protections
+        and service restrictions may apply
+        where necessary.
       </p>
 
-      <h2>10. Information Security</h2>
+      <p>
+        Parents and legal guardians may
+        contact the Developer using the
+        contact information provided on Google Play.
+      </p>
+
+      <h2>11. Information Security</h2>
 
       <p>
-        The Developer seeks
-        to limit information
-        processing to what
-        is reasonably necessary
-        and maintain
+        The Developer seeks to limit
+        information processing to what
+        is reasonably necessary and maintain
         stable App operation.
       </p>
 
       <p>
-        Local information
-        may be protected
-        through device
-        and operating system
-        security mechanisms.
+        Local information may be protected
+        through device storage protections,
+        operating system security mechanisms,
+        and access controls.
       </p>
 
       <p>
-        Third-party advertising
-        providers manage
-        information under
-        their respective
+        Network communication with third-party
+        services may be subject to the providers'
+        secure communication mechanisms and
+        Android network security configurations.
+      </p>
+
+      <p>
+        Third-party service providers manage
+        information under their respective
         security practices.
       </p>
 
       <p>
-        However, no electronic
-        storage, mobile device,
-        network, or transmission
-        method can guarantee
-        absolute security.
+        However, no electronic storage,
+        mobile device, network, or transmission
+        method can guarantee absolute security.
       </p>
 
-      <h2>11. Copyright and Intellectual Property</h2>
+      <p>
+        Users are advised not to enter unnecessary
+        sensitive information such as government
+        identification numbers, financial details,
+        account passwords, or health information.
+      </p>
+
+      <h2>12. International Data Processing</h2>
 
       <p>
-        Original software code,
-        interface design,
-        graphics, text,
-        and other original
-        materials may be
-        protected by applicable
+        Third-party service providers,
+        including Unity, Meta, and Google,
+        may process or store service-related
+        information outside the user's
+        country of residence.
+      </p>
+
+      <p>
+        Such processing and transfers may
+        be subject to the relevant providers'
+        privacy policies, applicable laws,
+        and applicable data protection safeguards.
+      </p>
+
+      <p>
+        Separate purpose limitations described
+        in Section 6 apply to information
+        obtained through the Google Play
+        Age Signals API.
+      </p>
+
+      <h2>13. Copyright and Intellectual Property</h2>
+
+      <p>
+        Original software code, interface design,
+        graphics, text, and other original materials
+        may be protected by applicable
         intellectual property laws.
       </p>
 
       <p>
-        Rights to such materials
-        belong to JCraft Studio
-        or their respective
+        Rights to such materials belong to
+        JCraft Studio or their respective
         lawful owners.
       </p>
 
       <p>
-        Rights to information
-        and content entered
-        by users remain
-        with their respective
-        owners.
+        Rights to information and content
+        entered by users remain with
+        their respective owners.
       </p>
 
       <p>
-        The Developer does
-        not claim ownership
-        of third-party
-        copyrighted materials
-        or trademarks
-        entered by users.
+        The Developer does not claim ownership
+        of third-party copyrighted materials
+        or trademarks entered by users.
       </p>
 
       <p>
-        Unity, Unity LevelPlay,
-        Unity Ads, Google Play,
-        and other third-party
-        service names and
-        trademarks are owned
-        by their respective
-        rights holders.
+        Unity, Unity LevelPlay, Meta,
+        Meta Audience Network, Google Play,
+        and other third-party service names
+        and trademarks are owned by their
+        respective rights holders.
       </p>
 
       <p>
-        References to such
-        services are for
-        technical identification
-        and do not imply
-        official affiliation,
-        endorsement, or
-        sponsorship unless
-        expressly stated.
+        References to such services are
+        for technical identification and do not
+        imply official affiliation, endorsement,
+        or sponsorship unless expressly stated.
       </p>
 
-      <h2>12. External Services and Disclaimer</h2>
+      <h2>14. External Services and Disclaimer</h2>
 
       <p>
-        Advertisements displayed
-        within the App may
-        link to external
-        websites or
-        application store pages.
+        Advertisements displayed within the App
+        may link to external websites
+        or application store pages.
       </p>
 
       <p>
-        Such external services
-        operate under their
-        own privacy policies
+        Such external services operate
+        under their own privacy policies
         and terms of use.
       </p>
 
       <p>
-        The Developer does
-        not directly control
-        all external content,
-        operations, or
-        independent data
-        processing practices.
+        The Developer does not directly control
+        all external content, operations,
+        or independent data processing practices.
       </p>
 
       <p>
-        The App is provided
-        as a general-purpose
-        utility service.
+        The App is provided as a
+        general-purpose utility service.
       </p>
 
       <p>
-        The Developer does
-        not guarantee that
-        every feature or
-        result will be
-        suitable for all
-        purposes or that
-        the App will operate
-        without errors.
+        The Developer does not guarantee
+        that every feature or result will
+        be suitable for all purposes or that
+        the App will operate without errors.
       </p>
 
       <p>
-        To the extent
-        permitted by law,
-        liability may be
-        limited for losses
-        related to the
-        use of the App.
+        To the extent permitted by law,
+        liability may be limited for losses
+        related to the use of the App.
       </p>
 
       <p>
-        Nothing in this
-        policy excludes or
-        limits liability
-        that cannot legally
+        Nothing in this Policy excludes or
+        limits liability that cannot legally
         be excluded or limited.
       </p>
 
-      <h2>13. Changes to This Privacy Policy</h2>
+      <h2>15. Changes to This Privacy Policy</h2>
 
       <p>
-        This Privacy Policy
-        may be updated
-        due to changes
-        in App features,
-        advertising SDKs,
-        external services,
-        applicable laws,
-        or Google Play policies.
+        This Privacy Policy may be updated
+        due to changes in App features,
+        advertising SDKs, external services,
+        age-related protection requirements,
+        applicable laws, or Google Play policies.
       </p>
 
       <p>
-        Updated information
-        will be published
-        on this page,
-        and the revision
-        date may be changed.
+        Updated information will be
+        published on this page,
+        and the revision date may be changed.
       </p>
 
       <p>
         Where legally required,
-        material changes may
-        involve additional
-        notice or consent.
+        material changes may involve
+        additional notice or consent.
       </p>
 
-      <h2>14. Developer Information and Contact</h2>
+      <h2>16. Developer Information and Contact</h2>
 
       <p>
         <strong>Developer:</strong>
@@ -2350,31 +2889,25 @@
       </p>
 
       <p>
-        For current developer
-        information, email
-        address, and contact
-        details, please refer
-        to the developer
-        contact information
-        on the Google Play
-        Store listing.
+        For current developer information,
+        email address, and contact details,
+        please refer to the developer contact
+        information on the Google Play Store listing.
       </p>
 
       <p>
-        Questions about
-        privacy, data deletion,
-        and App operations
-        may be submitted
-        through those
-        contact details.
+        Questions about privacy, data deletion,
+        age-related information processing,
+        and App operations may be submitted
+        through those contact details.
       </p>
 
       <p>
-        For Unity advertising
-        privacy inquiries,
-        please also review
-        Unity's official
-        privacy resources.
+        For privacy requests concerning information
+        independently processed by Unity,
+        Meta, or Google, please refer to the
+        relevant providers' official privacy
+        resources and request procedures.
       </p>
 
       <div class="info-box">
@@ -2384,18 +2917,22 @@
         </p>
 
         <p>
-          November 4, 2026
+          December 1, 2026
         </p>
 
         <p class="muted">
-          This policy provides
-          general information
-          about data processing
-          and does not
-          constitute legal advice.
+          This Policy provides information
+          about data processing by the App
+          and related services.
+          It does not limit any rights granted
+          to users under applicable laws.
         </p>
 
       </div>
+
+      <a class="top-link" href="#top">
+        Back to top ↑
+      </a>
 
     </section>
 
@@ -2406,58 +2943,51 @@
   <footer class="footer">
 
     <div
-      class="lang-block active"
       data-lang-content="ko"
+      lang="ko"
     >
 
       <p>
-        <strong>
-          JCraft Studio
-        </strong>
+        <strong>JCraft Studio</strong>
       </p>
 
       <p>
         개인정보 관련 문의는
-        Google Play 스토어에
-        표시된 개발자 연락처를
-        참고해 주시기 바랍니다.
+        Google Play 스토어에 표시된
+        개발자 연락처를 참고해 주시기 바랍니다.
       </p>
 
       <p>
         최종 수정일:
-        2026년 11월 4일
+        2026년 12월 1일
       </p>
 
     </div>
 
     <div
-      class="lang-block"
       data-lang-content="en"
+      lang="en"
     >
 
       <p>
-        <strong>
-          JCraft Studio
-        </strong>
+        <strong>JCraft Studio</strong>
       </p>
 
       <p>
         For privacy inquiries,
-        please refer to the
-        Developer contact
-        information provided
-        on Google Play.
+        please refer to the Developer
+        contact information provided on Google Play.
       </p>
 
       <p>
         Last updated:
-        November 4, 2026
+        December 1, 2026
       </p>
 
     </div>
 
     <div class="copyright">
-      © 2026 JCraft Studio.
+      &copy; 2026 JCraft Studio.
       All rights reserved.
     </div>
 
@@ -2510,10 +3040,7 @@
             "data-lang-content"
           ) === selected;
 
-        block.classList.toggle(
-          "active",
-          isActive
-        );
+        block.hidden = !isActive;
       });
 
       document.documentElement.lang =
@@ -2521,8 +3048,8 @@
 
       document.title =
         selected === "ko"
-          ? "개인정보처리방침 | Privacy Policy"
-          : "Privacy Policy | 개인정보처리방침";
+          ? "개인정보처리방침 | JCraft Studio"
+          : "Privacy Policy | JCraft Studio";
 
       if (savePreference) {
         try {
