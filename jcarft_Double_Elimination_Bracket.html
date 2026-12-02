@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+
   <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
 
-  <meta name="robots" content="index, follow">
+  <meta name="robots"
+        content="index, follow">
 
   <meta name="description"
         content="Privacy Policy for Double Elimination Bracket by JCraft Studio.">
@@ -15,6 +17,7 @@
   <style>
     :root {
       color-scheme: light;
+
       --primary: #6557ff;
       --primary-dark: #29245c;
       --background: #f5f6fa;
@@ -22,10 +25,19 @@
       --text: #202124;
       --muted: #70757a;
       --border: #d9dce5;
+      --notice-bg: #f3f1ff;
+      --service-bg: #f8fafc;
+      --warning-bg: #fffbeb;
+      --warning-border: #e8b94b;
+      --warning-text: #785500;
     }
 
     * {
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -39,9 +51,11 @@
         "Noto Sans KR",
         Arial,
         sans-serif;
+
       background: var(--background);
       color: var(--text);
       line-height: 1.75;
+      overflow-wrap: break-word;
     }
 
     .container {
@@ -56,6 +70,7 @@
         #151936,
         #5b4bff
       );
+
       color: white;
       border-radius: 24px;
       padding: 32px;
@@ -65,10 +80,11 @@
     .header h1 {
       margin: 0 0 8px;
       font-size: 32px;
+      line-height: 1.4;
     }
 
     .header p {
-      margin: 0;
+      margin: 5px 0;
       opacity: 0.9;
     }
 
@@ -85,6 +101,7 @@
       color: var(--text);
       padding: 10px 18px;
       border-radius: 999px;
+      font-family: inherit;
       font-size: 15px;
       font-weight: 700;
       cursor: pointer;
@@ -102,6 +119,12 @@
       color: white;
     }
 
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--primary);
+      outline-offset: 3px;
+    }
+
     .card {
       background: var(--surface);
       border-radius: 20px;
@@ -114,11 +137,15 @@
       margin-top: 0;
       color: var(--primary-dark);
       font-size: 22px;
+      line-height: 1.45;
     }
 
     h3 {
-      margin-top: 24px;
+      margin-top: 26px;
+      margin-bottom: 10px;
       font-size: 18px;
+      color: var(--primary-dark);
+      line-height: 1.5;
     }
 
     p {
@@ -127,6 +154,7 @@
 
     ul {
       padding-left: 22px;
+      margin: 12px 0 18px;
     }
 
     li {
@@ -136,13 +164,80 @@
     a {
       color: #5547e8;
       overflow-wrap: anywhere;
+      text-underline-offset: 3px;
     }
 
     .notice {
       padding: 16px 18px;
-      background: #f3f1ff;
+      background: var(--notice-bg);
       border-left: 4px solid var(--primary);
       border-radius: 10px;
+      margin: 18px 0;
+    }
+
+    .warning {
+      padding: 16px 18px;
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      color: var(--warning-text);
+      border-radius: 10px;
+      margin: 18px 0;
+    }
+
+    .service-box {
+      padding: 16px 18px;
+      background: var(--service-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin: 16px 0;
+    }
+
+    .notice p:first-child,
+    .warning p:first-child,
+    .service-box p:first-child {
+      margin-top: 0;
+    }
+
+    .notice p:last-child,
+    .warning p:last-child,
+    .service-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 18px 0;
+    }
+
+    table {
+      width: 100%;
+      min-width: 460px;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--border);
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+      line-height: 1.6;
+    }
+
+    th {
+      background: var(--notice-bg);
+      color: var(--primary-dark);
+    }
+
+    code {
+      background: #f1f3f7;
+      border-radius: 5px;
+      padding: 3px 6px;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 13px;
+      overflow-wrap: anywhere;
     }
 
     .muted {
@@ -155,6 +250,10 @@
       color: var(--muted);
       font-size: 14px;
       padding-top: 20px;
+    }
+
+    .footer p {
+      margin: 5px 0;
     }
 
     [hidden] {
@@ -183,8 +282,78 @@
       h2 {
         font-size: 20px;
       }
+
+      h3 {
+        font-size: 17px;
+      }
+
+      .language-buttons button {
+        flex: 1;
+      }
+
+      .notice,
+      .warning,
+      .service-box {
+        padding: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .language-buttons button {
+        transition: none;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .container {
+        max-width: none;
+        padding: 0;
+      }
+
+      .header {
+        background: white;
+        color: #111111;
+      }
+
+      .language-buttons {
+        display: none;
+      }
+
+      .card {
+        box-shadow: none;
+        padding: 12px 0;
+      }
+
+      h2,
+      h3 {
+        break-after: avoid;
+      }
+
+      a {
+        color: inherit;
+      }
     }
   </style>
+
+  <noscript>
+    <style>
+      main[data-lang][hidden] {
+        display: block !important;
+      }
+
+      .language-buttons {
+        display: none;
+      }
+    </style>
+  </noscript>
 </head>
 
 <body>
@@ -192,26 +361,34 @@
 <div class="container">
 
   <header class="header">
-    <h1>Privacy Policy</h1>
-    <p>Double Elimination Bracket · JCraft Studio</p>
-    <p>Last updated: November 4, 2026</p>
+
+    <h1 id="page-title">Privacy Policy</h1>
+
+    <p>
+      Double Elimination Bracket · JCraft Studio
+    </p>
+
+    <p id="page-updated">
+      Last updated: December 2, 2026
+    </p>
+
   </header>
 
   <nav class="language-buttons"
-       aria-label="Language selection">
+       aria-label="Language selection / 언어 선택">
 
-    <button
-      type="button"
-      id="btn-en"
-      class="active"
-      onclick="setLanguage('en')">
+    <button type="button"
+            id="btn-en"
+            class="active"
+            aria-pressed="true"
+            aria-controls="policy-en">
       English
     </button>
 
-    <button
-      type="button"
-      id="btn-ko"
-      onclick="setLanguage('ko')">
+    <button type="button"
+            id="btn-ko"
+            aria-pressed="false"
+            aria-controls="policy-ko">
       한국어
     </button>
 
@@ -221,7 +398,11 @@
   <!-- ENGLISH PRIVACY POLICY                 -->
   <!-- ====================================== -->
 
-  <main data-lang="en">
+  <main id="policy-en"
+        data-lang="en"
+        lang="en">
+
+    <!-- INTRODUCTION -->
 
     <section class="card">
 
@@ -237,22 +418,91 @@
       </p>
 
       <p>
-        JCraft Studio respects user privacy
-        and aims to handle information
-        transparently, responsibly, and
-        in accordance with applicable laws.
+        The Developer respects user privacy
+        and endeavors to handle information
+        transparently, responsibly,
+        and in accordance with applicable laws
+        and relevant Google Play policies.
       </p>
 
       <p>
-        <strong>Last updated:</strong>
-        November 4, 2026
+        This Privacy Policy describes
+        user-entered information,
+        processing purposes, local storage,
+        third-party advertising services,
+        age-related safeguards,
+        data retention and deletion,
+        user privacy rights,
+        and limitations of liability.
       </p>
 
+      <p class="muted">
+        <strong>Last updated:</strong>
+        December 2, 2026
+      </p>
+
+      <div class="notice">
+
+        <p>
+          <strong>Important Privacy Notice</strong>
+        </p>
+
+        <p>
+          Tournament titles, participant names,
+          team names, match results,
+          scores, tournament progress,
+          standings, and saved tournament records
+          are designed to be processed locally
+          on the user's device.
+        </p>
+
+        <p>
+          The Developer does not use
+          user-entered tournament information
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user profiling,
+          or advertising revenue optimization.
+        </p>
+
+        <p>
+          Releases with advertising enabled
+          may use Unity LevelPlay and
+          Meta Audience Network,
+          which may process certain device
+          and advertising-related technical information
+          separately from tournament records.
+        </p>
+
+        <p>
+          The App may use the Google Play
+          Age Signals API to support
+          compliance with applicable laws
+          and the provision of age-appropriate
+          App experiences.
+        </p>
+
+        <p>
+          Age-related information received
+          through this API is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user profiling,
+          analytics, or age-based
+          advertising revenue analysis.
+        </p>
+
+      </div>
+
     </section>
+
+    <!-- 1. USER INFORMATION -->
 
     <section class="card">
 
       <h2>1. Information Entered by Users</h2>
+
+      <h3>1.1 Tournament Information</h3>
 
       <p>
         The App provides functionality
@@ -266,112 +516,325 @@
       </p>
 
       <ul>
-        <li>Tournament titles and names</li>
-        <li>Participant or team names</li>
-        <li>Match results and scores</li>
-        <li>Tournament progress and standings</li>
-        <li>Saved tournament records</li>
-        <li>App preferences and settings</li>
+        <li>Tournament titles and names.</li>
+        <li>Participant names or nicknames.</li>
+        <li>Team names.</li>
+        <li>Tournament configuration information.</li>
+        <li>Match assignments and bracket structures.</li>
+        <li>Winners' bracket and losers' bracket information.</li>
+        <li>Match results and scores.</li>
+        <li>Tournament progress and standings.</li>
+        <li>Final tournament results.</li>
+        <li>Saved tournament records.</li>
+        <li>App preferences and settings.</li>
       </ul>
 
       <p>
-        This information is used to provide
-        the tournament management features
-        requested by the user.
+        Such information is processed
+        to provide tournament creation,
+        bracket management, score recording,
+        progress tracking, and other
+        user-requested functionality.
       </p>
 
       <p>
-        The App does not require account
-        registration, and users are not required
-        to provide their real names, email
-        addresses, phone numbers, or other
-        direct personal identifiers to use
-        its core features.
+        Tournament information is designed
+        to be processed and stored locally
+        on the user's device.
       </p>
 
       <p>
-        Users are encouraged not to enter
+        The Developer does not operate
+        a separate server for collecting
+        or reviewing user-entered
+        tournament records.
+      </p>
+
+      <h3>1.2 App Preferences and Local State</h3>
+
+      <p>
+        The App may maintain information
+        locally to provide functionality
+        and retain user preferences, including:
+      </p>
+
+      <ul>
+        <li>Selected application language.</li>
+        <li>Supported display preferences.</li>
+        <li>Tournament configuration settings.</li>
+        <li>Saved tournament history.</li>
+        <li>Local advertising interval and frequency values.</li>
+        <li>Local values relating to advertising restrictions.</li>
+        <li>Other settings necessary for App functionality.</li>
+      </ul>
+
+      <h3>1.3 Personal Information Not Directly Required</h3>
+
+      <p>
+        The App does not require
+        account registration or creation
+        of a separate developer-operated
+        user account to use its core features.
+      </p>
+
+      <p>
+        Users are not required to provide
+        the following information
+        to use basic tournament functionality:
+      </p>
+
+      <ul>
+        <li>Real names or legal identity information.</li>
+        <li>Email addresses or telephone numbers.</li>
+        <li>Residential addresses.</li>
+        <li>Government identification numbers.</li>
+        <li>Exact dates of birth.</li>
+        <li>Identity documents or photographs of identity documents.</li>
+        <li>Account passwords.</li>
+        <li>Financial account or payment information.</li>
+      </ul>
+
+      <p>
+        Participant names and team names
+        may be entered using nicknames,
+        abbreviations, or other suitable labels.
+      </p>
+
+      <p>
+        However, personal information
+        may be included in text
+        voluntarily entered by users.
+      </p>
+
+      <p>
+        Users should avoid entering
         unnecessary personal or sensitive
         information about themselves
         or other individuals.
       </p>
 
+      <h3>1.4 Third-Party Participant Information</h3>
+
+      <p>
+        Tournament organizers may enter
+        information relating to other participants,
+        team members, students,
+        coworkers, or other individuals.
+      </p>
+
+      <p>
+        Users who process personal information
+        relating to others must have
+        an applicable lawful basis
+        and necessary authorization
+        for such processing.
+      </p>
+
+      <p>
+        Provision of the App does not
+        itself authorize users to collect
+        or disclose third-party personal information
+        without lawful authorization.
+      </p>
+
+      <p>
+        The Developer remains responsible
+        for legal obligations applicable
+        to its role as the App provider.
+      </p>
+
+      <h3>1.5 Age-Related Information</h3>
+
+      <p>
+        To support compliance with applicable laws
+        and the provision of age-appropriate
+        App experiences, the App may process
+        age ranges, age-related status information,
+        and related signals provided through
+        the Google Play Age Signals API.
+      </p>
+
+      <p>
+        If age-related information cannot
+        be obtained through Google Play,
+        users may be asked to confirm
+        whether they are adults,
+        where permitted by applicable laws
+        and platform requirements.
+      </p>
+
+      <p>
+        The Developer does not directly request
+        exact dates of birth,
+        government identification numbers,
+        identity documents,
+        or photographs of identity documents
+        for this purpose.
+      </p>
+
+      <p>
+        Further details regarding
+        age-related information processing,
+        limitations, and safeguards
+        are provided in Section 8.
+      </p>
+
     </section>
+
+    <!-- 2. ADVERTISING -->
 
     <section class="card">
 
       <h2>2. Advertising and Third-Party Services</h2>
 
       <p>
-        The App uses
+        The advertising configuration covered
+        by this revision uses
         <strong>Unity LevelPlay</strong>
         as its advertising mediation platform
-        and <strong>Unity Ads</strong>
-        for advertising delivery.
-      </p>
-
-      <p>
-        These services are provided by Unity
-        and may process certain information
-        to deliver advertisements, measure
-        advertising performance, prevent
-        fraudulent activity, and maintain
-        advertising services.
+        and <strong>Meta Audience Network</strong>
+        as its advertising delivery network
+        to support free operation
+        and ongoing maintenance.
       </p>
 
       <h3>2.1 Advertising-Related Data</h3>
 
       <p>
-        Depending on the SDK configuration,
+        Depending on advertising SDK versions,
+        network configuration,
         Android version, device settings,
-        geographical region, and applicable
-        privacy choices, the information
-        processed may include:
+        geographical region,
+        privacy choices, and applicable laws,
+        advertising-related information
+        may include the following:
       </p>
 
-      <ul>
-        <li>
-          IP addresses and approximate
-          geographical location inferred
-          from IP addresses
-        </li>
+      <div class="table-wrap">
 
-        <li>
-          Android Advertising ID
-          and other permitted device identifiers
-        </li>
+        <table>
 
-        <li>
-          Device manufacturer, model,
-          and operating system information
-        </li>
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Examples</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
 
-        <li>
-          Application identification
-          and technical application information
-        </li>
+          <tbody>
 
-        <li>
-          Advertisement impressions,
-          clicks, and interaction events
-        </li>
+            <tr>
+              <td>Advertising identifiers</td>
+              <td>
+                Android Advertising ID
+                and other permitted identifiers
+              </td>
+              <td>
+                Advertisement delivery,
+                measurement, and frequency management
+              </td>
+            </tr>
 
-        <li>
-          Advertising performance,
-          diagnostic, and error information
-        </li>
+            <tr>
+              <td>Device information</td>
+              <td>
+                Device manufacturer, model,
+                operating system, and version
+              </td>
+              <td>
+                Compatibility and service operations
+              </td>
+            </tr>
 
-        <li>
-          Technical information relevant
-          to security and fraud prevention
-        </li>
-      </ul>
+            <tr>
+              <td>Network information</td>
+              <td>
+                IP addresses and network
+                connection information
+              </td>
+              <td>
+                Advertisement delivery
+                and service security
+              </td>
+            </tr>
+
+            <tr>
+              <td>Approximate location</td>
+              <td>
+                Approximate geographical region
+                inferred from IP addresses
+              </td>
+              <td>
+                Advertisement delivery
+                and related operations
+              </td>
+            </tr>
+
+            <tr>
+              <td>Application information</td>
+              <td>
+                App identifiers, version,
+                and technical information
+              </td>
+              <td>
+                Advertising service operations
+              </td>
+            </tr>
+
+            <tr>
+              <td>Advertising events</td>
+              <td>
+                Ad requests, impressions,
+                clicks, and interactions
+              </td>
+              <td>
+                Advertising performance measurement
+              </td>
+            </tr>
+
+            <tr>
+              <td>Diagnostics</td>
+              <td>
+                SDK errors, crashes,
+                and technical diagnostics
+              </td>
+              <td>
+                Stability and troubleshooting
+              </td>
+            </tr>
+
+            <tr>
+              <td>Security information</td>
+              <td>
+                Information relating to suspicious
+                advertising activity and fraud detection
+              </td>
+              <td>
+                Security and fraud prevention
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
 
       <p>
-        Actual data collection and processing
+        Actual collection and processing
         may vary depending on the configuration
-        of the advertising SDKs and applicable
-        privacy requirements.
+        of advertising SDKs,
+        user privacy choices,
+        and applicable privacy requirements.
+      </p>
+
+      <p>
+        Advertising-related technical information
+        is distinct from tournament titles,
+        participant names, team names,
+        scores, match results,
+        and saved tournament records.
       </p>
 
       <h3>2.2 Unity LevelPlay</h3>
@@ -379,179 +842,571 @@
       <p>
         Unity LevelPlay is an advertising
         mediation service used to manage
-        advertising requests, delivery,
-        and monetization performance.
+        advertising requests,
+        advertising network connections,
+        advertising delivery,
+        and performance reporting.
       </p>
 
       <p>
         It may process technical information
         necessary for advertising mediation,
         performance measurement,
-        and service reliability.
+        fraud prevention,
+        security, and service reliability.
       </p>
 
-      <h3>2.3 Unity Ads</h3>
+      <h3>2.3 Meta Audience Network</h3>
 
       <p>
-        Unity Ads provides advertisements
-        within the App.
+        Meta Audience Network is a third-party
+        advertising network used to deliver
+        advertisements within the App.
       </p>
 
       <p>
-        Unity Ads may process device
-        identifiers, IP addresses,
+        Meta and related advertising
+        technology partners may process
+        device identifiers, IP addresses,
+        device information,
         advertisement interaction data,
         and related technical information.
       </p>
 
       <p>
-        These activities may include
-        advertising measurement,
-        fraud prevention, and
-        personalized advertising
-        where permitted.
-      </p>
-
-      <h3>2.4 Third-Party Privacy Policies</h3>
-
-      <p>
-        Advertising-related information
-        may be processed or shared by Unity
-        and its advertising technology
-        partners under their applicable policies.
+        Such information may be processed
+        for advertisement delivery,
+        personalization where permitted,
+        performance measurement,
+        service operation, security,
+        and fraud prevention.
       </p>
 
       <p>
-        For more information,
-        please review the following
-        official Unity privacy resources:
+        Such processing is subject to
+        Meta's applicable privacy policies,
+        service requirements, and relevant laws.
+      </p>
+
+      <h3>2.4 Advertising Formats and Display</h3>
+
+      <p>
+        The advertising configuration
+        covered by this revision may provide
+        the following formats:
       </p>
 
       <ul>
-
-        <li>
-          <a
-            href="https://unity.com/legal/privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity Privacy Policy
-          </a>
-        </li>
-
-        <li>
-          <a
-            href="https://activation.unity3d.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity Game Player and App User Privacy Policy
-          </a>
-        </li>
-
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
       </ul>
 
       <p>
-        If additional advertising networks
-        are integrated in the future,
-        the applicable privacy disclosures
-        will be updated accordingly.
+        Advertisement availability
+        and display intervals may depend on
+        App settings, advertising availability,
+        user protection measures,
+        applicable laws,
+        and advertising service requirements.
+      </p>
+
+      <p>
+        The App is designed to allow users
+        to continue using core tournament features
+        even when advertisements are unavailable,
+        advertisement requests fail,
+        or advertising functionality is restricted.
+      </p>
+
+      <p>
+        Viewing advertisements is not intended
+        to be a condition for accessing
+        basic tournament management functionality.
+      </p>
+
+      <h3>2.5 Restrictions on Use of Tournament and Age Information</h3>
+
+      <div class="notice">
+
+        <p>
+          <strong>
+            Protection of Tournament Records
+            and Age-Related Information
+          </strong>
+        </p>
+
+        <p>
+          The Developer does not directly provide
+          tournament titles, participant names,
+          team names, match results, scores,
+          standings, or saved tournament records
+          to advertising service providers.
+        </p>
+
+        <p>
+          Such information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user tracking,
+          user profiling,
+          or commercial data analytics.
+        </p>
+
+        <p>
+          The Developer does not directly provide
+          age signals received through
+          the Google Play Age Signals API
+          or age-related status information
+          confirmed within the App
+          to Unity LevelPlay,
+          Meta Audience Network,
+          or other advertising networks.
+        </p>
+
+        <p>
+          Age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user tracking,
+          user profiling, analytics,
+          age-based advertising performance analysis,
+          or advertising revenue optimization.
+        </p>
+
+        <p>
+          Age-related processing is limited
+          to the legal compliance and
+          age-appropriate protection purposes
+          described in Section 8.
+        </p>
+
+      </div>
+
+      <h3>2.6 Third-Party Privacy Policies</h3>
+
+      <div class="service-box">
+
+        <p>
+          <strong>Unity LevelPlay</strong>
+        </p>
+
+        <p>
+          Purpose: Advertising mediation,
+          advertising management,
+          performance measurement,
+          and related service operations.
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Game Player and App User Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Game Player and App User Privacy FAQ
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <p>
+          <strong>Meta Audience Network</strong>
+        </p>
+
+        <p>
+          Purpose: Banner and interstitial
+          advertisement delivery,
+          advertising performance measurement,
+          and related advertising services.
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <p>
+          <strong>Google Play and Android</strong>
+        </p>
+
+        <p>
+          Purpose: Application distribution
+          and related platform functionality.
+        </p>
+
+        <p>
+          <strong>Google Play Age Signals API</strong>
+        </p>
+
+        <p>
+          Purpose: Compliance with applicable laws
+          and the provision of age-appropriate
+          App experiences.
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <p>
+        Information independently processed
+        by third-party services is subject
+        to their respective privacy policies,
+        applicable service requirements,
+        and relevant laws.
+      </p>
+
+      <h3>2.7 Previous App Versions</h3>
+
+      <p>
+        Previously distributed App versions
+        may have used legacy advertising networks,
+        including Unity Ads,
+        or different advertising configurations.
+      </p>
+
+      <p>
+        The advertising configuration covered
+        by this revision concerns
+        banner and interstitial advertisements
+        delivered through Meta Audience Network.
+      </p>
+
+      <p>
+        Rewarded advertisements and related
+        advertising exemption benefits
+        are not part of the advertising
+        configuration covered by this revision.
+      </p>
+
+      <p>
+        If users continue using an earlier
+        App version, the privacy policies
+        and processing practices of the services
+        included in that version may apply.
+      </p>
+
+      <h3>2.8 Disabled Advertising</h3>
+
+      <p>
+        Releases with advertising disabled
+        may be designed not to perform
+        application-initiated advertising
+        SDK initialization calls,
+        advertisement requests,
+        or advertisement displays.
+      </p>
+
+      <p>
+        SDK inclusion, independent initialization,
+        Android permissions,
+        and actual network communications
+        may depend on the technical configuration
+        of the relevant distributed App version.
       </p>
 
     </section>
+
+    <!-- 3. PROCESSING PURPOSES -->
 
     <section class="card">
 
       <h2>3. Purposes of Data Processing</h2>
 
+      <h3>3.1 Core App Functionality</h3>
+
+      <ul>
+        <li>Creating double-elimination tournament brackets.</li>
+        <li>Managing winners' and losers' brackets.</li>
+        <li>Managing participants and teams.</li>
+        <li>Recording match results and scores.</li>
+        <li>Managing tournament progress and standings.</li>
+        <li>Saving and viewing tournament records.</li>
+        <li>Editing or deleting supported tournament records.</li>
+        <li>Maintaining App preferences and settings.</li>
+        <li>Maintaining App functionality and reliability.</li>
+      </ul>
+
+      <h3>3.2 Advertising-Related Processing</h3>
+
+      <ul>
+        <li>Requesting and delivering advertisements.</li>
+        <li>Measuring advertising performance.</li>
+        <li>Managing advertising intervals and frequency.</li>
+        <li>Diagnosing advertising service errors.</li>
+        <li>Preventing fraudulent advertising activity.</li>
+        <li>Maintaining service security and reliability.</li>
+        <li>Compliance with applicable legal obligations.</li>
+      </ul>
+
+      <h3>3.3 Age-Related Information Processing</h3>
+
+      <div class="notice">
+
+        <p>
+          <strong>
+            Purpose Limitation of Age-Related Information
+          </strong>
+        </p>
+
+        <p>
+          The Developer processes age-related
+          information received through
+          the Google Play Age Signals API
+          solely for compliance with applicable laws
+          and the provision of age-appropriate
+          App experiences, and does not use
+          such information for any other purpose.
+        </p>
+
+        <p>
+          Such information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user profiling,
+          analytics, age-based advertising
+          performance analysis,
+          or advertising revenue optimization.
+        </p>
+
+        <p>
+          The Developer does not combine
+          age signals with participant names,
+          team names, match scores,
+          standings, or tournament history
+          to create commercial user profiles.
+        </p>
+
+      </div>
+
+      <h3>3.4 Legal Bases for Processing</h3>
+
       <p>
-        Information processed through
-        the App and related services
-        may be used for the following purposes:
+        Depending on applicable laws
+        and processing purposes,
+        relevant legal bases may include:
       </p>
 
       <ul>
-        <li>
-          Providing and maintaining
-          App functionality
-        </li>
-
-        <li>
-          Creating and managing
-          double-elimination tournament brackets
-        </li>
-
-        <li>
-          Saving tournament records
-          and progress
-        </li>
-
-        <li>
-          Maintaining user preferences
-          and application settings
-        </li>
-
-        <li>
-          Displaying and measuring advertisements
-        </li>
-
-        <li>
-          Maintaining advertising service
-          reliability and performance
-        </li>
-
-        <li>
-          Detecting fraudulent activities,
-          abuse, and security issues
-        </li>
-
-        <li>
-          Complying with applicable
-          legal obligations
-        </li>
+        <li>Providing functionality requested by users.</li>
+        <li>Compliance with applicable legal obligations.</li>
+        <li>Legitimate interests where permitted by law.</li>
+        <li>User consent where legally required.</li>
       </ul>
 
+      <p>
+        The legal basis applicable to a specific
+        processing activity may depend on
+        the information processed,
+        processing purpose, user region,
+        and applicable laws.
+      </p>
+
+      <p>
+        Where prior consent is required by law,
+        appropriate consent procedures
+        must be provided before
+        the relevant processing begins.
+      </p>
+
     </section>
+
+    <!-- 4. SHARING -->
 
     <section class="card">
 
       <h2>4. Data Sharing</h2>
 
+      <h3>4.1 Tournament Information</h3>
+
       <p>
-        JCraft Studio does not sell
-        tournament information or
-        directly submitted personal information
-        for its own commercial purposes.
+        JCraft Studio does not sell or rent
+        user-entered tournament information,
+        participant names, team names,
+        match results, scores,
+        or age-related information
+        to third parties.
       </p>
 
       <p>
-        Tournament information and
-        application preferences are
-        primarily processed and stored
+        Tournament information and App preferences
+        are designed to be processed and stored
         locally on the user's device.
       </p>
 
       <p>
-        Advertising-related information
-        may be collected, processed,
-        or shared by Unity and its
-        relevant advertising partners.
+        The Developer does not collect
+        tournament records on a separate
+        developer-operated server.
+      </p>
+
+      <h3>4.2 Advertising and Platform Services</h3>
+
+      <p>
+        Unity LevelPlay,
+        Meta Audience Network,
+        and related advertising technology partners
+        may process or share certain
+        advertising-related technical information
+        for advertisement delivery,
+        performance measurement,
+        service operation, security,
+        and fraud prevention.
       </p>
 
       <p>
         Such processing may include
         advertising identifiers,
         IP addresses, device information,
-        and advertising interaction data.
+        and advertisement interaction data.
+      </p>
+
+      <h3>4.3 Restrictions on Age Information Disclosure</h3>
+
+      <p>
+        The Developer does not transmit
+        Google Play age signals
+        or age-related status information
+        confirmed within the App
+        to a separate developer-operated server.
       </p>
 
       <p>
-        Data may also be disclosed
-        when legally required,
-        including in response to
-        valid legal obligations
-        or lawful requests.
+        Such information is not directly
+        provided to Unity LevelPlay,
+        Meta Audience Network,
+        or other advertising networks.
+      </p>
+
+      <p>
+        Age signals are not disclosed
+        to other third parties except
+        where disclosure is required
+        by applicable law.
+      </p>
+
+      <h3>4.4 User-Initiated External Sharing</h3>
+
+      <p>
+        If users capture screenshots,
+        copy tournament information,
+        or share records through
+        supported external methods,
+        such information may be processed
+        separately from the App's local storage.
+      </p>
+
+      <p>
+        External services may process
+        such information under their respective
+        privacy policies and terms of service.
+      </p>
+
+      <p>
+        Users should verify whether
+        participant information and tournament results
+        may lawfully be disclosed before
+        sharing them with other individuals
+        or external services.
+      </p>
+
+      <h3>4.5 International Data Processing</h3>
+
+      <p>
+        Global service providers,
+        including Unity, Meta, and Google,
+        may process relevant information
+        outside the user's country of residence
+        in accordance with their privacy policies
+        and applicable laws.
+      </p>
+
+      <p>
+        Such providers may use servers,
+        affiliates, or service providers
+        located in other countries
+        to operate their services.
+      </p>
+
+      <p>
+        Details regarding processing countries,
+        international transfer arrangements,
+        retention periods, and safeguards
+        may be available through
+        the providers' official privacy resources.
+      </p>
+
+      <p>
+        The Developer does not internationally
+        transmit user-entered tournament records
+        or age signals for storage on
+        a separate developer-operated server.
+      </p>
+
+      <h3>4.6 Legal Obligations</h3>
+
+      <p>
+        Information may be processed or disclosed
+        where required by applicable legal obligations
+        or lawful requests,
+        subject to applicable laws
+        and relevant platform requirements.
       </p>
 
     </section>
+
+    <!-- 5. RETENTION -->
 
     <section class="card">
 
@@ -561,87 +1416,220 @@
 
       <p>
         Tournament titles, participant names,
-        match results, tournament progress,
+        team names, match results, scores,
+        bracket structures,
+        tournament progress, standings,
         and App settings may be stored
         locally on the user's device.
       </p>
 
       <p>
         This information is retained
-        to support the App's features
+        to support App functionality
         and allow users to access
         previously saved tournament records.
       </p>
 
       <p>
-        Users may delete locally stored
-        information using available
-        in-app deletion or reset features,
-        or by clearing the App's storage
-        through Android settings.
+        Saved records may remain
+        until deleted by users,
+        removed through supported
+        record management functionality,
+        App storage is cleared,
+        or the App is uninstalled.
+      </p>
+
+      <h3>5.2 Local Data Deletion</h3>
+
+      <p>
+        Users may manage or delete
+        locally stored App data through
+        available methods including:
+      </p>
+
+      <ul>
+        <li>Using supported in-App tournament record deletion features.</li>
+        <li>Using supported tournament reset or record management features.</li>
+        <li>Clearing App storage through Android settings.</li>
+        <li>Clearing App cache through Android settings.</li>
+        <li>Uninstalling the App.</li>
+      </ul>
+
+      <p>
+        Clearing App storage or uninstalling the App
+        generally removes data stored
+        in the App's private storage.
       </p>
 
       <p>
-        Uninstalling the App generally removes
-        its locally stored information.
-        However, operating system backup
-        and restoration features may affect
-        data removal or restoration.
+        Clearing App cache alone
+        may not remove saved tournament records
+        or all App preferences.
       </p>
 
-      <h3>5.2 Advertising Data</h3>
+      <p>
+        Operating system backup and restoration
+        features may affect data removal
+        or restoration.
+      </p>
 
       <p>
-        Information collected or processed
-        independently by Unity and
-        advertising technology partners
+        Certain data may be restored
+        on the same device or another device
+        depending on Android backup settings.
+      </p>
+
+      <p>
+        Because the Developer does not operate
+        a separate tournament data server,
+        locally deleted tournament records
+        cannot be directly recovered
+        from a developer-operated server.
+      </p>
+
+      <p>
+        The App does not provide
+        a separate developer-operated
+        user account system,
+        so there is no separate
+        account deletion procedure.
+      </p>
+
+      <h3>5.3 Externally Shared Information</h3>
+
+      <p>
+        Tournament screenshots,
+        copied information, and records
+        separately stored or shared
+        through external services
+        may remain independently
+        from the App's local data.
+      </p>
+
+      <p>
+        Deleting tournament records
+        or uninstalling the App
+        does not necessarily delete
+        information retained elsewhere.
+      </p>
+
+      <h3>5.4 Retention of Age-Related Information</h3>
+
+      <p>
+        Age-related status information
+        is processed locally to the extent
+        necessary for compliance with
+        applicable laws and the provision
+        of age-appropriate App experiences.
+      </p>
+
+      <p>
+        Where necessary to apply
+        age-related safeguards,
+        relevant status information
+        may be maintained locally
+        for the period necessary
+        to apply those safeguards.
+      </p>
+
+      <p>
+        The Developer does not operate
+        a separate external server
+        or user age database
+        for storing Google Play Age Signals information.
+      </p>
+
+      <h3>5.5 Advertising and Third-Party Data</h3>
+
+      <p>
+        Information independently processed
+        by Unity, Meta, Google,
+        or related service providers
         is subject to their respective
-        privacy policies and retention
-        practices.
+        privacy policies,
+        retention practices,
+        deletion procedures,
+        and applicable laws.
       </p>
 
       <p>
-        Users may refer to Unity's official
-        privacy resources for information
-        about applicable access,
-        deletion, and privacy rights.
+        Users may refer to the providers'
+        official privacy resources
+        for information about
+        applicable access, deletion,
+        and other privacy rights.
+      </p>
+
+      <h3>5.6 Privacy Policy Website</h3>
+
+      <p>
+        This Privacy Policy webpage
+        may use browser Local Storage
+        to remember the user's preferred
+        display language.
+      </p>
+
+      <p>
+        This language preference is not used
+        for advertising targeting,
+        user tracking, or user profiling.
+      </p>
+
+      <p>
+        Users may remove the saved preference
+        by clearing browser site data.
+      </p>
+
+      <p>
+        The website hosting provider
+        may process IP addresses
+        and technical access information
+        for website delivery,
+        service stability, and security.
       </p>
 
     </section>
+
+    <!-- 6. PRIVACY RIGHTS -->
 
     <section class="card">
 
       <h2>6. User Privacy Choices and Rights</h2>
 
+      <h3>6.1 Available Privacy Choices</h3>
+
       <p>
-        Users may manage certain privacy
-        preferences through supported
-        device settings and
-        advertising privacy controls.
+        Users may manage certain privacy preferences
+        through supported device settings,
+        App functions,
+        and advertising privacy controls.
       </p>
 
       <ul>
         <li>
           Use Android privacy settings
-          to manage or delete the
-          Advertising ID where supported.
+          to manage, reset, or delete
+          the Advertising ID where supported.
         </li>
 
         <li>
-          Use privacy controls provided
-          within Unity advertisements
-          to manage personalized advertising
-          choices where available.
+          Use available Unity and Meta
+          privacy controls.
         </li>
 
         <li>
           Delete local tournament records
-          using available App functions.
+          using available App functionality.
         </li>
 
         <li>
-          Clear App storage or
-          uninstall the App.
+          Clear App storage
+          or uninstall the App.
+        </li>
+
+        <li>
+          Separately manage tournament information
+          shared with external services.
         </li>
 
         <li>
@@ -654,43 +1642,83 @@
       <p>
         Restricting personalized advertising
         does not necessarily prevent
-        advertisements from appearing.
+        all advertisements from appearing.
       </p>
 
       <p>
         Non-personalized advertisements
-        may still be displayed.
+        may continue to be displayed.
       </p>
 
+      <h3>6.2 Privacy Rights</h3>
+
       <p>
-        Certain privacy rights may differ
-        according to applicable laws
+        Depending on applicable privacy laws,
+        users may have the following rights:
+      </p>
+
+      <ul>
+        <li>Access information about personal data processing.</li>
+        <li>Request correction or deletion of personal data.</li>
+        <li>Request restriction of or object to processing.</li>
+        <li>Withdraw consent where processing is based on consent.</li>
+        <li>Request data portability where applicable.</li>
+        <li>Submit complaints to relevant privacy authorities.</li>
+      </ul>
+
+      <p>
+        Available privacy rights may depend
+        on applicable laws
         and geographical location.
       </p>
 
+      <h3>6.3 Requests Concerning Third-Party Services</h3>
+
+      <p>
+        Requests regarding information
+        independently processed by Unity,
+        Meta, Google, or other third-party providers
+        may be submitted through
+        their official privacy procedures.
+      </p>
+
+      <p>
+        For information processed by the Developer,
+        users may exercise their rights
+        using the Developer contact information
+        described in Section 14.
+      </p>
+
     </section>
+
+    <!-- 7. SECURITY -->
 
     <section class="card">
 
       <h2>7. Data Security</h2>
 
+      <h3>7.1 Information Protection Measures</h3>
+
       <p>
-        JCraft Studio takes reasonable
-        measures to protect information
+        JCraft Studio makes reasonable efforts
+        to maintain technical and organizational
+        safeguards for information
         handled through the App.
       </p>
 
       <p>
         The App is designed to minimize
         unnecessary collection of
-        directly identifying information.
+        directly identifying information
+        and unnecessary permission requests.
       </p>
 
       <p>
-        Data processed by third-party
-        advertising services is subject
-        to the security practices
-        of those service providers.
+        Communications with advertising
+        and platform services may use
+        security mechanisms provided
+        by those services
+        and the Android operating system.
       </p>
 
       <p>
@@ -701,11 +1729,82 @@
         every possible security risk.
       </p>
 
+      <h3>7.2 Protection of Participant Information</h3>
+
+      <p>
+        Tournament records may contain
+        information relating to
+        individual participants or teams.
+      </p>
+
+      <p>
+        Users should avoid unnecessarily entering
+        sensitive information, including:
+      </p>
+
+      <ul>
+        <li>Government identification numbers.</li>
+        <li>Account passwords and authentication information.</li>
+        <li>Personal contact details.</li>
+        <li>Financial information.</li>
+        <li>Health information.</li>
+        <li>Unnecessary information about children.</li>
+        <li>Confidential or non-public information about others.</li>
+      </ul>
+
+      <p>
+        The App is not intended to serve
+        as a professional identity database,
+        secure personal information vault,
+        or enterprise access control system.
+      </p>
+
+      <h3>7.3 Device and Screen Privacy</h3>
+
+      <p>
+        Tournament information may be visible
+        to individuals who have access
+        to the user's device or App screen.
+      </p>
+
+      <p>
+        Personal information may also be exposed
+        through shared devices,
+        screenshots, screen sharing,
+        device loss, or external applications.
+      </p>
+
+      <p>
+        Users are encouraged to manage
+        device access, screen locks,
+        and external sharing appropriately.
+      </p>
+
+      <h3>7.4 Data Loss</h3>
+
+      <p>
+        Tournament records may be lost
+        due to device changes,
+        App removal, clearing App storage,
+        storage failures,
+        operating system changes,
+        or unexpected App termination.
+      </p>
+
+      <p>
+        Users should maintain separate records
+        of important tournament results
+        and relevant match information
+        where necessary.
+      </p>
+
     </section>
+
+    <!-- 8. AGE SIGNALS -->
 
     <section class="card">
 
-      <h2>8. Children's Privacy</h2>
+      <h2>8. Children's and Underage Users' Privacy</h2>
 
       <p>
         The App is a general-purpose
@@ -716,28 +1815,349 @@
 
       <p>
         The Developer does not intentionally
-        request children to provide
-        directly identifying personal
-        information.
+        require children to provide
+        directly identifying personal information
+        to use basic App functionality.
       </p>
 
       <p>
         Users should avoid entering
         unnecessary personal or sensitive
         information about children
-        or other individuals into
-        tournament fields.
+        or other individuals
+        into tournament fields.
       </p>
 
       <p>
-        Advertising and related data
-        processing are subject to
-        applicable laws, Google Play policies,
-        and the Developer's advertising
-        configuration.
+        Depending on the actual target audience
+        and distribution regions,
+        applicable laws, Google Play Families policies,
+        and advertising service requirements
+        may impose additional safeguards.
       </p>
 
+      <h3>8.1 Google Play Age Signals API</h3>
+
+      <p>
+        The App may use the Google Play
+        Age Signals API to support
+        compliance with applicable laws
+        and the provision of age-appropriate
+        App experiences.
+      </p>
+
+      <p>
+        Age ranges, age-related status information,
+        and related signals provided by Google Play
+        are processed locally to the extent
+        necessary for these purposes.
+      </p>
+
+      <p>
+        The availability and contents
+        of age signals may depend on
+        the user's region,
+        Google Play settings,
+        account status, and applicable laws.
+      </p>
+
+      <h3>8.2 Age Checks and User Protection</h3>
+
+      <p>
+        The App may restrict advertising functionality
+        based on age-related status
+        to protect underage users.
+      </p>
+
+      <p>
+        When a user is identified
+        as under 18 years of age,
+        or when required age confirmation
+        cannot be completed,
+        the App is designed to restrict
+        application-initiated advertising
+        SDK initialization calls,
+        advertisement requests,
+        and advertising displays
+        while the restriction applies.
+      </p>
+
+      <p>
+        Appropriate safeguards may apply
+        while age confirmation is pending,
+        when age signals are unavailable,
+        or when an error occurs
+        during the age confirmation process.
+      </p>
+
+      <p>
+        If age confirmation through Google Play
+        is unavailable,
+        the App may ask users to confirm
+        whether they are adults,
+        where permitted by applicable laws
+        and platform requirements.
+      </p>
+
+      <p>
+        Self-reported age confirmation
+        is based on the user's response
+        and does not replace
+        separate age verification procedures
+        required by applicable law.
+      </p>
+
+      <p>
+        Advertising availability in environments
+        where age confirmation is not required
+        may depend on applicable laws,
+        platform requirements,
+        and the App's protection settings.
+      </p>
+
+      <p>
+        These protective measures are intended
+        to support legal compliance
+        and age-appropriate App experiences,
+        rather than selecting personalized
+        advertisements or optimizing
+        advertising revenue according
+        to users' ages.
+      </p>
+
+      <div class="notice">
+
+        <p>
+          <strong>
+            Advertising Restrictions and Core Functionality
+          </strong>
+        </p>
+
+        <p>
+          Users who do not complete
+          age confirmation or whose
+          advertising functionality is restricted
+          may continue using the App's
+          core tournament features, including:
+        </p>
+
+        <ul>
+          <li>Creating double-elimination tournaments.</li>
+          <li>Entering participant and team names.</li>
+          <li>Generating and viewing tournament brackets.</li>
+          <li>Managing winners' and losers' brackets.</li>
+          <li>Recording match results and scores.</li>
+          <li>Managing tournament progress.</li>
+          <li>Viewing tournament standings and final results.</li>
+          <li>Saving and viewing supported tournament records.</li>
+          <li>Deleting supported tournament records.</li>
+          <li>Changing language and App preferences.</li>
+        </ul>
+
+        <p>
+          Availability of individual features
+          may depend on App versions,
+          device environments,
+          and other technical conditions.
+        </p>
+
+      </div>
+
+      <h3>8.3 Purpose and Limitations of Age-Related Information Use</h3>
+
+      <div class="notice">
+
+        <p>
+          <strong>
+            Purpose Limitation of Age-Related Information
+          </strong>
+        </p>
+
+        <p>
+          The Developer processes age-related
+          information received through
+          the Google Play Age Signals API
+          solely for compliance with applicable laws
+          and the provision of age-appropriate
+          App experiences, and does not use
+          such information for any other purpose.
+        </p>
+
+        <p>
+          The App's age-related protective measures
+          include restrictions on advertising exposure
+          for underage users as described
+          in Section 8.2.
+        </p>
+
+        <p>
+          Such age signals are not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user profiling,
+          analytics, or other unrelated
+          commercial purposes.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer applies the following
+        privacy principles when processing
+        age-related information:
+      </p>
+
+      <ul>
+
+        <li>
+          No direct collection of exact dates
+          of birth, government identification numbers,
+          identity documents, or photographs
+          of identity documents for age confirmation.
+        </li>
+
+        <li>
+          No transmission of age signals
+          to a separate developer-operated server.
+        </li>
+
+        <li>
+          No separate user age database
+          for storing age signals.
+        </li>
+
+        <li>
+          No direct provision of age signals
+          or age-related status information to
+          Unity LevelPlay, Meta Audience Network,
+          or other advertising networks.
+        </li>
+
+        <li>
+          No disclosure of age signals
+          to other third parties except
+          where required by applicable law.
+        </li>
+
+        <li>
+          No use of age signals
+          for advertising targeting
+          or personalized advertisement selection.
+        </li>
+
+        <li>
+          No use of age signals for marketing,
+          user tracking, or user profiling.
+        </li>
+
+        <li>
+          No use of age signals for general
+          service analytics, user behavior analytics,
+          or commercial user statistics.
+        </li>
+
+        <li>
+          No use of age signals to analyze
+          advertising revenue,
+          click-through rates,
+          or advertising performance by age group.
+        </li>
+
+        <li>
+          No use of age signals
+          for advertising revenue optimization
+          or commercial user segmentation.
+        </li>
+
+        <li>
+          No sale of age signals
+          or provision of such signals
+          as a separate commercial data product.
+        </li>
+
+        <li>
+          No combination of age signals
+          with tournament titles, participant names,
+          team names, scores, match results,
+          standings, or tournament history
+          to create commercial user profiles.
+        </li>
+
+        <li>
+          No use of age signals to alter
+          or manipulate participant assignments,
+          tournament brackets, match outcomes,
+          scores, standings, or tournament results.
+        </li>
+
+        <li>
+          No use of Google Play Age Signals
+          as proof of the age, identity,
+          competition eligibility,
+          or official registration status
+          of individual tournament participants.
+        </li>
+
+        <li>
+          Processing of age-related information
+          is limited to what is necessary
+          for legal compliance and
+          age-appropriate user protection.
+        </li>
+
+      </ul>
+
+      <p>
+        The Developer may operate and improve
+        age-related safeguards in accordance
+        with applicable laws and
+        Google Play requirements,
+        including necessary adjustments
+        when laws or platform policies change.
+      </p>
+
+      <h3>8.4 Parents and Legal Guardians</h3>
+
+      <p>
+        Parents or legal guardians
+        who have concerns regarding
+        the processing of children's
+        or underage users' personal information
+        may contact the Developer
+        using the contact information
+        displayed on the App's Google Play listing.
+      </p>
+
+      <p>
+        Where relevant concerns are identified,
+        the Developer will review
+        appropriate measures in accordance
+        with applicable laws and procedures.
+      </p>
+
+      <h3>8.5 Official Google Privacy Resources</h3>
+
+      <ul>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API
+          </a>
+        </li>
+      </ul>
+
     </section>
+
+    <!-- 9. PERMISSIONS -->
 
     <section class="card">
 
@@ -745,34 +2165,69 @@
 
       <p>
         The App intends to use only
-        the permissions reasonably
-        necessary for its implemented
-        functionality and advertising services.
+        permissions reasonably necessary
+        for implemented functionality,
+        advertising services,
+        and required platform operations.
       </p>
 
       <p>
-        Internet access may be used
-        for advertising requests,
-        advertising delivery,
-        and related service operations.
+        Depending on the distributed version,
+        SDK configuration, and Android environment,
+        the App may use permissions
+        or platform functionality including:
+      </p>
+
+      <ul>
+        <li>
+          <code>android.permission.INTERNET</code>:
+          Advertisement requests,
+          advertisement delivery,
+          and necessary network communications.
+        </li>
+
+        <li>
+          <code>android.permission.ACCESS_NETWORK_STATE</code>:
+          Network connectivity checks,
+          where supported.
+        </li>
+
+        <li>
+          <code>com.google.android.gms.permission.AD_ID</code>:
+          Access relating to the Android Advertising ID,
+          where permitted by the operating system
+          and applicable policies.
+        </li>
+      </ul>
+
+      <p>
+        Internet access does not mean
+        that participant names,
+        match results, scores,
+        or tournament records are
+        automatically transmitted
+        to a developer-operated server.
       </p>
 
       <p>
-        Advertising SDKs may use
-        permitted device identifiers
-        and related technical information.
+        Actual permission usage and scope
+        may depend on App versions,
+        Android versions,
+        SDK configuration, and device settings.
       </p>
 
       <p>
         If App functionality, permissions,
         or data processing practices
         materially change, this Privacy Policy
-        and applicable Google Play Data safety
-        disclosures will be reviewed
-        and updated as necessary.
+        and applicable Google Play
+        Data safety disclosures will be
+        reviewed and updated as necessary.
       </p>
 
     </section>
+
+    <!-- 10. EXTERNAL LINKS -->
 
     <section class="card">
 
@@ -786,67 +2241,317 @@
 
       <p>
         Interacting with advertisements
-        may open external websites
-        or application store pages.
+        may open external websites,
+        Google Play listings,
+        or other services.
       </p>
 
       <p>
-        Such external services operate
-        under their own terms of service
+        External services operate
+        under their respective terms of service
         and privacy policies.
       </p>
 
       <p>
-        JCraft Studio does not control
-        the independent privacy practices
-        of third-party websites
-        or advertising destinations.
+        Users should independently verify
+        the reliability of external services
+        before submitting personal information,
+        making purchases,
+        or providing other sensitive information.
       </p>
 
       <p>
-        This does not limit any responsibility
-        imposed on the Developer
-        by applicable law.
+        JCraft Studio does not directly control
+        all content or independent privacy practices
+        of third-party websites
+        and advertising destinations.
+      </p>
+
+      <p>
+        This does not exclude or limit
+        any responsibility imposed
+        on the Developer by applicable law.
       </p>
 
     </section>
+
+    <!-- 11. INTELLECTUAL PROPERTY -->
 
     <section class="card">
 
       <h2>11. Intellectual Property</h2>
 
+      <h3>11.1 App Intellectual Property</h3>
+
       <p>
-        The App's original design,
-        source code, text, graphics,
-        and other original materials
-        may be protected by applicable
-        intellectual property laws.
+        Rights in original software code,
+        interface design, text,
+        graphics, and other original materials
+        created by the Developer for
+        the App and this webpage
+        belong to JCraft Studio
+        or their lawful rights holders.
       </p>
 
       <p>
-        Third-party trademarks,
-        product names, service names,
-        and logos remain the property
+        The Developer does not claim
+        exclusive ownership of the general
+        double-elimination tournament format,
+        ordinary bracket structures,
+        competition management concepts,
+        or general scoring methods.
+      </p>
+
+      <h3>11.2 Rights in User Content</h3>
+
+      <p>
+        Copyrights, privacy rights,
+        and other legal rights
+        in user-entered tournament information,
+        participant names, team names,
+        and other user content
+        remain with their respective
+        lawful rights holders.
+      </p>
+
+      <p>
+        The Developer does not claim
+        separate ownership of tournament records,
+        scores, match results,
+        or other user-generated content.
+      </p>
+
+      <p>
+        Users should enter or manage
+        only information they are lawfully
+        authorized to use.
+      </p>
+
+      <h3>11.3 Third-Party Trademarks</h3>
+
+      <p>
+        Flutter, Unity, Unity LevelPlay,
+        Unity Ads, Meta, Meta Audience Network,
+        Android, Google Play,
+        Google Play Age Signals,
+        and other third-party software,
+        trademarks, product names,
+        service names, and logos
+        remain the property
         of their respective owners.
+      </p>
+
+      <p>
+        Third-party libraries and materials
+        remain subject to their applicable
+        licenses and legal requirements.
       </p>
 
       <p>
         References to third-party services
         do not imply endorsement,
-        sponsorship, or affiliation
-        unless expressly stated.
+        sponsorship, approval,
+        or affiliation unless expressly stated.
       </p>
 
+      <h3>11.4 Restrictions on Improper Use</h3>
+
+      <p>
+        Users must not use the App
+        for unlawful purposes, including:
+      </p>
+
+      <ul>
+        <li>Unauthorized collection or disclosure of personal information.</li>
+        <li>Infringement of third-party copyrights or trademarks.</li>
+        <li>Fraudulent manipulation of tournament records.</li>
+        <li>Misrepresentation of official competition results.</li>
+        <li>Impersonation of tournament organizers or official institutions.</li>
+        <li>Unlawful gambling or unauthorized financial activities.</li>
+        <li>Other activities that violate applicable laws or third-party rights.</li>
+      </ul>
+
     </section>
+
+    <!-- 12. LIABILITY -->
 
     <section class="card">
 
       <h2>12. Limitation of Liability</h2>
 
+      <h3>12.1 Intended Purpose</h3>
+
       <p>
-        The App is provided as
-        a tournament management utility.
+        The App is provided as a general-purpose
+        double-elimination tournament
+        bracket management utility.
       </p>
+
+      <p>
+        It is intended to assist users
+        with tournament organization,
+        bracket generation,
+        match result recording,
+        and tournament progress management.
+      </p>
+
+      <p>
+        The App is not intended to provide
+        official competition certification,
+        professional sports administration,
+        gambling services,
+        financial advice,
+        or legally binding tournament adjudication.
+      </p>
+
+      <h3>12.2 Tournament Rules and Bracket Structures</h3>
+
+      <p>
+        Double-elimination tournament rules
+        and bracket structures may vary
+        depending on the competition organizer,
+        applicable competition rules,
+        number of participants,
+        and selected tournament configuration.
+      </p>
+
+      <p>
+        Differences may include:
+      </p>
+
+      <ul>
+        <li>Participant placement and seeding rules.</li>
+        <li>Bye allocation.</li>
+        <li>Winners' bracket progression.</li>
+        <li>Losers' bracket progression.</li>
+        <li>Match ordering and scheduling.</li>
+        <li>Grand final arrangements.</li>
+        <li>Grand final reset requirements.</li>
+        <li>Tie-breaking and standings rules.</li>
+        <li>Withdrawal and disqualification procedures.</li>
+      </ul>
+
+      <p>
+        The availability and behavior
+        of individual tournament options
+        depend on the App's implemented functionality.
+      </p>
+
+      <p>
+        The Developer does not guarantee
+        that every generated bracket
+        complies with every official
+        competition rule or tournament format.
+      </p>
+
+      <h3>12.3 Accuracy of Match Results and Standings</h3>
+
+      <p>
+        Tournament results may depend on
+        the information entered by users,
+        participant configuration,
+        selected settings,
+        match scores,
+        and the App's calculation
+        and bracket progression implementation.
+      </p>
+
+      <p>
+        Errors or unexpected results
+        may arise from circumstances including:
+      </p>
+
+      <ul>
+        <li>Incorrect participant or team information.</li>
+        <li>Incorrect score or match result entry.</li>
+        <li>Unsupported participant counts or configurations.</li>
+        <li>Differences in competition rules.</li>
+        <li>Incorrect winner or loser selection.</li>
+        <li>Unexpected bracket progression.</li>
+        <li>Application or operating system errors.</li>
+        <li>Loss or restoration of locally stored records.</li>
+      </ul>
+
+      <p>
+        Users should independently verify
+        generated brackets, match assignments,
+        scores, progression, and final standings
+        before relying on them
+        for important tournament decisions.
+      </p>
+
+      <div class="warning">
+
+        <p>
+          <strong>Important Tournament Verification Notice</strong>
+        </p>
+
+        <p>
+          Before using the App for
+          an official competition,
+          prize distribution,
+          qualification decisions,
+          or other important tournament arrangements,
+          organizers should independently verify
+          the generated bracket and results
+          against the applicable competition rules.
+        </p>
+
+        <p>
+          App-generated results do not themselves
+          constitute official certification
+          of participant eligibility,
+          match outcomes, or final rankings.
+        </p>
+
+      </div>
+
+      <h3>12.4 Official Competitions and Prize Distribution</h3>
+
+      <p>
+        Tournament organizers remain responsible
+        for establishing applicable competition rules,
+        verifying participant eligibility,
+        confirming match results,
+        and managing disputes
+        in accordance with applicable laws.
+      </p>
+
+      <p>
+        The App does not guarantee
+        particular competition outcomes,
+        prize entitlements,
+        financial benefits,
+        or the legal validity
+        of organizer decisions.
+      </p>
+
+      <p>
+        The App does not itself provide
+        gambling, betting, wager settlement,
+        or prize payment services.
+      </p>
+
+      <h3>12.5 No Official Affiliation</h3>
+
+      <p>
+        Double Elimination Bracket is
+        an independent utility provided
+        by JCraft Studio.
+      </p>
+
+      <p>
+        Unless expressly stated otherwise,
+        the App does not represent
+        an official service of any
+        sports federation,
+        esports organization,
+        tournament organizer,
+        government agency,
+        or competition certification authority.
+      </p>
+
+      <h3>12.6 Availability and Data Loss</h3>
 
       <p>
         The Developer seeks to maintain
@@ -857,27 +2562,54 @@
       <p>
         However, uninterrupted operation,
         compatibility with every device,
-        and freedom from all technical
-        errors cannot be guaranteed.
+        complete accuracy of results,
+        and freedom from all technical errors
+        cannot be guaranteed.
       </p>
 
       <p>
-        To the extent permitted
-        by applicable law,
-        the Developer limits liability
-        for losses arising from
+        Users should maintain separate records
+        of important match results
+        and tournament information
+        where necessary.
+      </p>
+
+      <h3>12.7 Developer Liability</h3>
+
+      <p>
+        Responsibility for incorrect tournament data,
+        score entry errors,
+        bracket generation errors,
+        unexpected tournament progression,
+        incorrect interpretation of results,
+        loss of locally stored records,
         service interruptions,
-        technical errors,
-        or loss of locally stored data.
+        App misuse, or technical errors
+        is determined under applicable law.
       </p>
 
       <p>
-        Nothing in this section excludes
-        or limits liability that cannot
-        lawfully be excluded or limited.
+        The Developer's liability may be limited
+        only to the extent permitted
+        by applicable law.
+      </p>
+
+      <p>
+        Limitations relating to indirect
+        or incidental losses apply only
+        where permitted by applicable law.
+      </p>
+
+      <p>
+        Nothing in this Privacy Policy
+        excludes or limits liability
+        or user rights that cannot lawfully
+        be excluded or restricted.
       </p>
 
     </section>
+
+    <!-- 13. POLICY CHANGES -->
 
     <section class="card">
 
@@ -885,11 +2617,18 @@
 
       <p>
         This Privacy Policy may be updated
-        to reflect changes in App functionality,
-        advertising technologies,
-        applicable laws, Google Play policies,
-        or data processing practices.
+        to reflect changes in:
       </p>
+
+      <ul>
+        <li>App functionality and data storage practices.</li>
+        <li>Advertising SDKs and advertising networks.</li>
+        <li>Age-related information processing.</li>
+        <li>Age-related user protection measures.</li>
+        <li>Applicable privacy and data protection laws.</li>
+        <li>Google Play policies and platform requirements.</li>
+        <li>Other data processing practices.</li>
+      </ul>
 
       <p>
         Updated versions will be published
@@ -899,16 +2638,46 @@
 
       <p>
         Where required by applicable law,
-        material changes may require
-        additional notice or consent.
+        material changes may involve
+        additional notice or consent procedures.
       </p>
 
       <p>
+        If advertising SDKs,
+        age-related information processing,
+        App functionality,
+        or permissions change,
+        this Privacy Policy and applicable
+        Google Play Data safety disclosures
+        will be reviewed and updated
+        to reflect the actual App configuration.
+      </p>
+
+      <p>
+        This revision reflects the
+        Unity LevelPlay and Meta Audience Network
+        advertising configuration,
+        Google Play Age Signals API,
+        limitations on age-related information use,
+        protection of tournament records,
+        international data processing,
+        user privacy rights,
+        and limitations of tournament
+        management functionality.
+      </p>
+
+      <p class="muted">
+        Previous policy revision: November 4, 2026
+      </p>
+
+      <p class="muted">
         <strong>Last updated:</strong>
-        November 4, 2026
+        December 2, 2026
       </p>
 
     </section>
+
+    <!-- 14. CONTACT -->
 
     <section class="card">
 
@@ -922,24 +2691,78 @@
         </p>
 
         <p>
+          <strong>App:</strong>
+          Double Elimination Bracket
+        </p>
+
+        <p>
           For inquiries concerning
           this Privacy Policy,
           personal information,
-          or data deletion,
-          please refer to the official
-          developer contact information
-          displayed on this App's
+          data deletion, App functionality,
+          or privacy rights,
+          please use the official
+          Developer contact information
+          displayed on the App's
           Google Play Store listing.
         </p>
 
         <p>
-          For advertising-related
-          privacy questions,
-          please also refer to Unity's
-          official privacy resources.
+          The Google Play listing provides
+          current Developer information
+          and contact details.
         </p>
 
+        <p>
+          The available Developer contact information
+          may also be used for inquiries regarding:
+        </p>
+
+        <ul>
+          <li>This Privacy Policy.</li>
+          <li>Participant and tournament data processing.</li>
+          <li>Tournament record deletion.</li>
+          <li>Privacy rights requests.</li>
+          <li>Advertising-related privacy concerns.</li>
+          <li>Age-related information and protective measures.</li>
+          <li>Children's and underage users' privacy.</li>
+          <li>Tournament bracket and calculation errors.</li>
+        </ul>
+
       </div>
+
+      <p>
+        For information independently processed
+        by Unity, Meta, or Google,
+        users may also consult
+        the relevant providers'
+        official privacy resources.
+      </p>
+
+      <p>
+        Contact information and inquiry contents
+        voluntarily provided by users
+        may be processed to the extent
+        necessary to respond to inquiries
+        and comply with applicable legal obligations.
+      </p>
+
+      <p>
+        Such information may be retained
+        for the period necessary
+        to respond to inquiries
+        and fulfill applicable legal obligations.
+      </p>
+
+      <p>
+        Users should avoid sending
+        unnecessary participant information,
+        personal contact details,
+        government identification numbers,
+        account passwords,
+        or sensitive personal information
+        when submitting inquiries.
+      </p>
 
     </section>
 
@@ -949,7 +2772,12 @@
   <!-- KOREAN PRIVACY POLICY                  -->
   <!-- ====================================== -->
 
-  <main data-lang="ko" hidden>
+  <main id="policy-ko"
+        data-lang="ko"
+        lang="ko"
+        hidden>
+
+    <!-- INTRODUCTION -->
 
     <section class="card">
 
@@ -967,21 +2795,87 @@
       <p>
         JCraft Studio(이하 "개발자")는
         이용자의 개인정보를 존중하며,
-        관련 법령과 Google Play 정책에 따라
+        관련 법령과 적용되는 Google Play 정책에 따라
         개인정보를 투명하고 적절하게
         처리하기 위해 노력합니다.
       </p>
 
       <p>
-        <strong>최종 수정일:</strong>
-        2026년 11월 4일
+        본 개인정보처리방침은
+        이용자가 입력하는 정보,
+        정보 처리 목적, 로컬 저장 방식,
+        제3자 광고 서비스,
+        연령 관련 보호 조치,
+        데이터 보관 및 삭제,
+        개인정보 보호 권리 및
+        개발자의 책임 범위를 설명합니다.
       </p>
 
+      <p class="muted">
+        <strong>최종 수정일:</strong>
+        2026년 12월 2일
+      </p>
+
+      <div class="notice">
+
+        <p>
+          <strong>중요 개인정보 보호 안내</strong>
+        </p>
+
+        <p>
+          토너먼트 제목, 참가자 이름,
+          팀 이름, 경기 결과,
+          점수, 대회 진행 현황,
+          순위 및 저장된 토너먼트 기록은
+          기본적으로 이용자의 기기 내부에서
+          처리되도록 설계되었습니다.
+        </p>
+
+        <p>
+          개발자는 이용자가 입력한
+          토너먼트 정보를 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 프로파일링 또는
+          광고 수익 최적화 목적으로
+          사용하지 않습니다.
+        </p>
+
+        <p>
+          광고 기능이 활성화된 배포본에서는
+          Unity LevelPlay 및
+          Meta Audience Network가
+          토너먼트 기록과 별도로
+          일부 기기 및 광고 관련 기술 정보를
+          처리할 수 있습니다.
+        </p>
+
+        <p>
+          본 앱은 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위해
+          Google Play Age Signals API를
+          이용할 수 있습니다.
+        </p>
+
+        <p>
+          해당 API에서 제공받은
+          연령 관련 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 프로파일링, 분석 또는
+          연령별 광고 수익 분석에
+          사용하지 않습니다.
+        </p>
+
+      </div>
+
     </section>
+
+    <!-- 1. USER INFORMATION -->
 
     <section class="card">
 
       <h2>1. 사용자가 앱에 입력하는 정보</h2>
+
+      <h3>1.1 토너먼트 관련 정보</h3>
 
       <p>
         본 앱은 더블 엘리미네이션 방식의
@@ -990,275 +2884,763 @@
       </p>
 
       <p>
-        이용자는 다음 정보를
+        이용자는 다음과 같은 정보를
         입력하거나 생성할 수 있습니다.
       </p>
 
       <ul>
         <li>토너먼트 제목 및 명칭</li>
-        <li>참가자 또는 팀 이름</li>
+        <li>참가자 이름 또는 닉네임</li>
+        <li>팀 이름</li>
+        <li>토너먼트 구성 정보</li>
+        <li>경기 배정 및 대진표 구조</li>
+        <li>승자조 및 패자조 관련 정보</li>
         <li>경기 결과 및 점수</li>
         <li>토너먼트 진행 현황 및 순위</li>
+        <li>최종 토너먼트 결과</li>
         <li>저장된 토너먼트 기록</li>
         <li>앱 설정 및 사용자 환경설정</li>
       </ul>
 
       <p>
-        해당 정보는 이용자가 요청한
-        대진표 생성 및 관리 기능을
-        제공하기 위해 사용됩니다.
+        해당 정보는 토너먼트 생성,
+        대진표 관리, 점수 기록,
+        진행 현황 확인 및 기타 이용자가
+        요청한 앱 기능을 제공하기 위해
+        필요한 범위에서 처리됩니다.
       </p>
 
       <p>
-        앱의 기본 기능을 이용하기 위해
-        별도의 회원가입은 필요하지 않습니다.
+        토너먼트 정보는 기본적으로
+        이용자의 기기 내부에서
+        처리되고 저장되도록 설계되었습니다.
       </p>
 
       <p>
-        개발자는 이용자의 실제 이름,
-        이메일 주소, 전화번호 등
-        직접적인 개인 식별 정보를
-        필수적으로 요구하지 않습니다.
+        개발자는 이용자가 입력한
+        토너먼트 기록을 별도로 수집하거나
+        열람하기 위한 개발자 운영 서버를
+        운영하지 않습니다.
+      </p>
+
+      <h3>1.2 앱 설정 및 로컬 상태 정보</h3>
+
+      <p>
+        앱은 기능 제공 및 이용자의
+        환경설정 유지를 위해
+        다음 정보를 기기 내부에
+        저장할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>선택한 앱 언어</li>
+        <li>지원되는 화면 표시 설정</li>
+        <li>토너먼트 구성 관련 설정</li>
+        <li>저장된 토너먼트 기록</li>
+        <li>광고 표시 간격 및 빈도 관련 상태값</li>
+        <li>광고 제한 관련 로컬 상태값</li>
+        <li>기타 앱 기능에 필요한 환경설정</li>
+      </ul>
+
+      <h3>1.3 직접 요구하지 않는 개인정보</h3>
+
+      <p>
+        본 앱은 기본 기능을 이용하기 위해
+        별도의 회원가입 또는 개발자가
+        운영하는 사용자 계정 생성을
+        요구하지 않습니다.
       </p>
 
       <p>
-        이용자는 참가자 이름 또는
-        토너먼트 정보에 본인이나
-        타인의 불필요한 개인정보,
-        민감한 정보를 입력하지 않는
-        것이 좋습니다.
+        기본적인 토너먼트 기능을 제공하기 위해
+        다음 정보를 필수적으로
+        요구하지 않습니다.
+      </p>
+
+      <ul>
+        <li>실제 이름 및 법적 신원 정보</li>
+        <li>이메일 주소 및 전화번호</li>
+        <li>거주지 주소</li>
+        <li>주민등록번호 및 기타 개인식별번호</li>
+        <li>정확한 생년월일</li>
+        <li>신분증 또는 신분증 사진</li>
+        <li>사용자 계정 비밀번호</li>
+        <li>금융 계좌 및 결제정보</li>
+      </ul>
+
+      <p>
+        참가자 이름 및 팀 이름은
+        닉네임, 약칭 또는 기타 적절한
+        식별 명칭으로 입력할 수 있습니다.
+      </p>
+
+      <p>
+        다만 이용자가 자발적으로 입력한
+        문자열에 개인정보가 포함될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 본인 또는 타인의
+        불필요한 개인정보 및 민감한 정보를
+        입력하지 않도록 주의하는 것을
+        권장합니다.
+      </p>
+
+      <h3>1.4 참가자 및 제3자의 개인정보</h3>
+
+      <p>
+        토너먼트 운영자는 다른 참가자,
+        팀 구성원, 학생, 직장 동료 또는
+        기타 제3자에 관한 정보를
+        입력할 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 다른 사람의 개인정보를
+        처리하는 경우 해당 정보에 관한
+        적법한 처리 근거 및 필요한 권한을
+        확보해야 합니다.
+      </p>
+
+      <p>
+        본 앱의 제공 자체가 이용자에게
+        제3자의 개인정보를 적법한 권한 없이
+        수집하거나 공개할 수 있는
+        권리를 부여하는 것은 아닙니다.
+      </p>
+
+      <p>
+        개발자는 앱 제공자로서
+        자신에게 적용되는 법적 의무를
+        부담합니다.
+      </p>
+
+      <h3>1.5 연령 관련 정보</h3>
+
+      <p>
+        본 앱은 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        Google Play Age Signals API에서
+        제공하는 연령대, 연령 관련 상태 및
+        관련 신호를 필요한 범위에서
+        처리할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통해 연령 관련 정보를
+        확인할 수 없는 경우,
+        관련 법령 및 플랫폼 요구사항이
+        허용하는 범위에서 이용자에게
+        성인 여부를 직접 확인하도록
+        요청할 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 이러한 연령 확인을 위해
+        정확한 생년월일,
+        주민등록번호, 신분증 또는
+        신분증 사진을 직접 요구하지 않습니다.
+      </p>
+
+      <p>
+        연령 관련 정보의 구체적인 처리 목적,
+        이용 제한 및 보호 조치는
+        본 개인정보처리방침 제8조에
+        설명되어 있습니다.
       </p>
 
     </section>
+
+    <!-- 2. ADVERTISING -->
 
     <section class="card">
 
       <h2>2. 광고 및 제3자 서비스</h2>
 
       <p>
-        본 앱은 광고 미디에이션 플랫폼으로
-        <strong>Unity LevelPlay</strong>를 사용하며,
-        광고 제공을 위해
-        <strong>Unity Ads</strong>를 사용합니다.
-      </p>
-
-      <p>
-        해당 서비스는 Unity에서 제공하며,
-        광고 송출, 성과 측정,
-        부정행위 방지 및
-        광고 서비스 운영을 위해
-        특정 정보를 처리할 수 있습니다.
+        본 개정 방침이 적용되는 광고 구성은
+        무료 서비스 운영 및 유지 관리를 위해
+        <strong>Unity LevelPlay</strong>를
+        광고 미디에이션 플랫폼으로 사용하고,
+        <strong>Meta Audience Network</strong>를
+        광고 제공 네트워크로 사용하는 방식입니다.
       </p>
 
       <h3>2.1 광고 관련 처리 정보</h3>
 
       <p>
-        SDK 구성, Android 버전,
-        기기 설정, 지역,
-        개인정보 보호 선택 및
-        관련 법령에 따라 다음 정보가
+        광고 SDK 버전,
+        광고 네트워크 구성,
+        Android 버전, 기기 설정,
+        이용 지역, 개인정보 보호 선택 및
+        관련 법령에 따라 다음과 같은 정보가
         처리될 수 있습니다.
       </p>
 
-      <ul>
-        <li>
-          IP 주소 및 이를 통해 추정되는
-          대략적인 위치 정보
-        </li>
+      <div class="table-wrap">
 
-        <li>
-          Android 광고 식별자
-          (Advertising ID) 및
-          허용된 기기 식별자
-        </li>
+        <table>
 
-        <li>
-          기기 제조사, 모델명,
-          운영체제 및 버전 정보
-        </li>
+          <thead>
+            <tr>
+              <th scope="col">정보 유형</th>
+              <th scope="col">처리될 수 있는 정보</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
 
-        <li>
-          앱 식별 정보 및
-          기술적인 애플리케이션 정보
-        </li>
+          <tbody>
 
-        <li>
-          광고 노출, 클릭 및
-          광고 상호작용 정보
-        </li>
+            <tr>
+              <td>광고 식별자</td>
+              <td>
+                Android 광고 ID 및
+                기타 허용된 식별자
+              </td>
+              <td>
+                광고 제공, 측정 및 빈도 관리
+              </td>
+            </tr>
 
-        <li>
-          광고 성과, 진단 및
-          오류 관련 정보
-        </li>
+            <tr>
+              <td>기기 정보</td>
+              <td>
+                기기 제조사, 모델,
+                운영체제 및 버전
+              </td>
+              <td>
+                광고 호환성 및 서비스 운영
+              </td>
+            </tr>
 
-        <li>
-          보안 및 부정행위 방지를 위한
-          기술적 정보
-        </li>
-      </ul>
+            <tr>
+              <td>네트워크 정보</td>
+              <td>
+                IP 주소 및 네트워크 연결 정보
+              </td>
+              <td>
+                광고 제공 및 서비스 보안
+              </td>
+            </tr>
+
+            <tr>
+              <td>대략적인 위치 정보</td>
+              <td>
+                IP 주소를 통해 추정되는
+                대략적인 지역 정보
+              </td>
+              <td>
+                광고 제공 및 관련 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>앱 정보</td>
+              <td>
+                앱 식별 정보, 버전 및 기술 정보
+              </td>
+              <td>
+                광고 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>광고 이벤트</td>
+              <td>
+                광고 요청, 노출, 클릭 및 상호작용
+              </td>
+              <td>
+                광고 성과 측정
+              </td>
+            </tr>
+
+            <tr>
+              <td>진단 정보</td>
+              <td>
+                SDK 오류, 충돌 및 기술적 진단 정보
+              </td>
+              <td>
+                안정성 및 문제 해결
+              </td>
+            </tr>
+
+            <tr>
+              <td>보안 정보</td>
+              <td>
+                비정상 광고 활동 및
+                부정행위 탐지 관련 정보
+              </td>
+              <td>
+                서비스 보안 및 부정행위 방지
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
 
       <p>
         실제 수집 및 처리 항목은
-        광고 SDK 설정과 적용되는
-        개인정보 보호 규정에 따라
+        광고 SDK 설정,
+        이용자의 개인정보 보호 선택 및
+        적용되는 개인정보 보호 규정에 따라
         달라질 수 있습니다.
+      </p>
+
+      <p>
+        이러한 광고 관련 기술 정보는
+        토너먼트 제목, 참가자 이름,
+        팀 이름, 점수, 경기 결과 및
+        저장된 토너먼트 기록과 구분됩니다.
       </p>
 
       <h3>2.2 Unity LevelPlay</h3>
 
       <p>
         Unity LevelPlay는 광고 요청,
-        광고 제공 및 수익화 관리를 위한
-        광고 미디에이션 서비스입니다.
+        광고 네트워크 연결,
+        광고 제공 및 광고 성과 보고 등을
+        지원하는 광고 미디에이션 서비스입니다.
       </p>
 
       <p>
-        광고 제공과 관리,
-        성과 측정 및 서비스 안정성
-        유지를 위해 필요한
-        기술적 정보를 처리할 수 있습니다.
-      </p>
-
-      <h3>2.3 Unity Ads</h3>
-
-      <p>
-        Unity Ads는 앱 내부에
-        광고를 제공하는 서비스입니다.
-      </p>
-
-      <p>
-        Unity Ads는 기기 식별자,
-        IP 주소, 광고 상호작용 정보
-        및 관련 기술적 정보를
+        광고 관리 및 제공,
+        성과 측정, 부정행위 방지,
+        서비스 보안 및 안정성 유지를 위해
+        필요한 기술적 정보를
         처리할 수 있습니다.
       </p>
 
-      <p>
-        이러한 정보는 광고 성과 측정,
-        부정행위 방지 및
-        관련 법령에서 허용하는
-        개인화 광고 제공 등에
-        사용될 수 있습니다.
-      </p>
-
-      <h3>2.4 제3자 개인정보처리방침</h3>
+      <h3>2.3 Meta Audience Network</h3>
 
       <p>
-        광고 관련 정보는 Unity 및
-        관련 광고 기술 협력사를 통해
-        처리되거나 공유될 수 있습니다.
+        Meta Audience Network는
+        앱 내부에 광고를 제공하는
+        제3자 광고 네트워크입니다.
       </p>
 
       <p>
-        자세한 내용은 아래 Unity의
-        공식 개인정보 보호 문서를
-        참고하시기 바랍니다.
+        Meta 및 관련 광고 기술 협력사는
+        기기 식별자, IP 주소,
+        기기 정보, 광고 상호작용 정보 및
+        관련 기술적 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 정보는 광고 제공,
+        법령에서 허용하는 광고 개인화,
+        광고 성과 측정,
+        서비스 운영, 보안 및
+        부정행위 방지 등에 사용될 수 있습니다.
+      </p>
+
+      <p>
+        해당 정보의 처리에는
+        Meta의 적용 가능한 개인정보처리방침,
+        서비스 정책 및 관련 법령이
+        적용됩니다.
+      </p>
+
+      <h3>2.4 광고 유형 및 표시 방식</h3>
+
+      <p>
+        본 개정 방침이 적용되는
+        광고 구성에서는 다음 광고 유형이
+        제공될 수 있습니다.
       </p>
 
       <ul>
-
-        <li>
-          <a
-            href="https://unity.com/legal/privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity 개인정보처리방침
-          </a>
-        </li>
-
-        <li>
-          <a
-            href="https://activation.unity3d.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity 게임 및 앱 이용자 개인정보처리방침
-          </a>
-        </li>
-
+        <li>배너 광고</li>
+        <li>전면 광고</li>
       </ul>
 
       <p>
-        향후 추가 광고 네트워크가
-        연동되는 경우 관련 개인정보
-        처리 내용을 본 방침에
-        반영할 수 있습니다.
+        광고 표시 여부 및 표시 간격은
+        앱 설정, 광고 제공 가능 여부,
+        이용자 보호 조치,
+        관련 법령 및 광고 서비스 요구사항에
+        따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        광고를 제공할 수 없거나
+        광고 요청에 실패하거나
+        광고 기능이 제한되는 경우에도
+        앱의 기본 토너먼트 기능은
+        계속 이용할 수 있도록 설계되었습니다.
+      </p>
+
+      <p>
+        광고 시청을 기본적인 토너먼트
+        관리 기능 이용의 필수 조건으로
+        설정하는 것을 목적으로 하지 않습니다.
+      </p>
+
+      <h3>2.5 토너먼트 및 연령 정보의 광고 목적 사용 제한</h3>
+
+      <div class="notice">
+
+        <p>
+          <strong>
+            토너먼트 기록 및 연령 관련 정보 보호
+          </strong>
+        </p>
+
+        <p>
+          개발자는 토너먼트 제목,
+          참가자 이름, 팀 이름,
+          경기 결과, 점수, 순위 및
+          저장된 토너먼트 기록을
+          광고 서비스 제공업체에
+          직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          해당 정보를 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 추적, 사용자 프로파일링
+          또는 상업적인 데이터 분석을 위해
+          사용하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 Google Play Age Signals API에서
+          제공받은 연령 신호 및 앱에서 확인한
+          연령 상태를 Unity LevelPlay,
+          Meta Audience Network 또는
+          기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          연령 관련 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 추적, 사용자 프로파일링,
+          분석, 연령별 광고 성과 분석 또는
+          광고 수익 최적화에 사용하지 않습니다.
+        </p>
+
+        <p>
+          연령 관련 정보 처리는
+          본 개인정보처리방침 제8조에
+          설명된 법령 준수 및
+          연령에 적합한 이용자 보호 목적으로
+          제한됩니다.
+        </p>
+
+      </div>
+
+      <h3>2.6 제3자 개인정보처리방침</h3>
+
+      <div class="service-box">
+
+        <p>
+          <strong>Unity LevelPlay</strong>
+        </p>
+
+        <p>
+          이용 목적:
+          광고 미디에이션, 광고 관리,
+          광고 성과 측정 및
+          관련 서비스 운영
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 게임 및 앱 이용자 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 게임 및 앱 이용자 개인정보 보호 FAQ
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <p>
+          <strong>Meta Audience Network</strong>
+        </p>
+
+        <p>
+          이용 목적:
+          배너 및 전면광고 제공,
+          광고 성과 측정 및
+          관련 광고 서비스 운영
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <p>
+          <strong>Google Play 및 Android</strong>
+        </p>
+
+        <p>
+          이용 목적:
+          앱 배포 및 관련 플랫폼 기능 제공
+        </p>
+
+        <p>
+          <strong>Google Play Age Signals API</strong>
+        </p>
+
+        <p>
+          이용 목적:
+          관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <p>
+        제3자 서비스에서 독립적으로
+        처리하는 정보에는 해당 제공업체의
+        개인정보처리방침,
+        적용 가능한 서비스 요구사항 및
+        관련 법령이 적용됩니다.
+      </p>
+
+      <h3>2.7 이전 앱 버전</h3>
+
+      <p>
+        이전에 배포된 앱 버전에서는
+        Unity Ads 등 기존 광고 네트워크 또는
+        다른 광고 구성이 사용되었을 수 있습니다.
+      </p>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성은
+        Meta Audience Network를 통한
+        배너 및 전면광고를 대상으로 합니다.
+      </p>
+
+      <p>
+        보상형 광고 및 관련 광고 면제 혜택은
+        본 개정 방침이 적용되는
+        광고 구성에 포함되지 않습니다.
+      </p>
+
+      <p>
+        이용자가 이전 앱 버전을
+        계속 사용하는 경우,
+        해당 버전에 포함된 광고 서비스의
+        개인정보처리방침 및 데이터 처리 방식이
+        적용될 수 있습니다.
+      </p>
+
+      <h3>2.8 광고 비활성화</h3>
+
+      <p>
+        광고 기능을 비활성화한 배포본에서는
+        앱 코드에서 직접 수행하는
+        광고 SDK 초기화 호출,
+        광고 요청 및 광고 표시를
+        수행하지 않도록 설계될 수 있습니다.
+      </p>
+
+      <p>
+        SDK 포함 여부, 자체 초기화 동작,
+        Android 권한 및 실제 네트워크
+        통신 범위는 해당 배포 버전의
+        기술적 구성에 따라 달라질 수 있습니다.
       </p>
 
     </section>
+
+    <!-- 3. PROCESSING PURPOSES -->
 
     <section class="card">
 
       <h2>3. 정보 처리 목적</h2>
 
+      <h3>3.1 앱의 기본 기능 제공</h3>
+
+      <ul>
+        <li>더블 엘리미네이션 토너먼트 대진표 생성</li>
+        <li>승자조 및 패자조 관리</li>
+        <li>참가자 및 팀 관리</li>
+        <li>경기 결과 및 점수 기록</li>
+        <li>토너먼트 진행 현황 및 순위 관리</li>
+        <li>토너먼트 기록 저장 및 조회</li>
+        <li>지원되는 토너먼트 기록 수정 및 삭제</li>
+        <li>앱 설정 및 이용자 환경설정 유지</li>
+        <li>앱 기능 및 운영 안정성 유지</li>
+      </ul>
+
+      <h3>3.2 광고 관련 정보 처리 목적</h3>
+
+      <ul>
+        <li>광고 요청 및 광고 제공</li>
+        <li>광고 성과 측정</li>
+        <li>광고 표시 간격 및 노출 빈도 관리</li>
+        <li>광고 서비스 오류 확인 및 진단</li>
+        <li>광고 관련 부정행위 방지</li>
+        <li>서비스 보안 및 안정성 유지</li>
+        <li>관련 법적 의무 준수</li>
+      </ul>
+
+      <h3>3.3 연령 관련 정보의 처리 목적</h3>
+
+      <div class="notice">
+
+        <p>
+          <strong>연령 정보 이용 목적 제한</strong>
+        </p>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를
+          관련 법령 준수 및 연령에 적합한
+          앱 이용 환경 제공을 위한 목적으로만
+          처리하며, 그 밖의 목적으로 사용하지 않습니다.
+        </p>
+
+        <p>
+          해당 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 프로파일링, 분석,
+          연령별 광고 성과 분석 또는
+          광고 수익 최적화에 사용하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 연령 신호를
+          참가자 이름, 팀 이름,
+          경기 점수, 순위 또는
+          토너먼트 기록과 결합하여
+          상업적인 사용자 프로파일을
+          생성하지 않습니다.
+        </p>
+
+      </div>
+
+      <h3>3.4 개인정보 처리의 법적 근거</h3>
+
       <p>
-        앱 또는 관련 서비스를 통해
-        처리되는 정보는 다음 목적에
-        사용될 수 있습니다.
+        적용되는 지역의 법령과 처리 목적에 따라
+        개인정보 처리에는 다음과 같은
+        법적 근거가 적용될 수 있습니다.
       </p>
 
       <ul>
-        <li>앱 기능 제공 및 유지</li>
-
-        <li>
-          더블 엘리미네이션
-          대진표 생성 및 관리
-        </li>
-
-        <li>
-          토너먼트 기록 및
-          진행 상태 저장
-        </li>
-
-        <li>
-          앱 설정 및
-          사용자 환경설정 유지
-        </li>
-
-        <li>
-          광고 제공 및
-          광고 성과 측정
-        </li>
-
-        <li>
-          광고 서비스의
-          안정성 및 성능 유지
-        </li>
-
-        <li>
-          비정상적인 활동,
-          악용 및 보안 문제 방지
-        </li>
-
-        <li>
-          관련 법적 의무 준수
-        </li>
+        <li>이용자가 요청한 앱 기능의 제공</li>
+        <li>관련 법적 의무의 이행</li>
+        <li>관련 법령에서 허용하는 정당한 이익</li>
+        <li>관련 법령에서 요구하는 이용자의 동의</li>
       </ul>
 
+      <p>
+        구체적인 처리에 적용되는 법적 근거는
+        처리되는 정보, 처리 목적,
+        이용자의 지역 및 적용되는 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의를
+        요구하는 경우 해당 개인정보 처리를
+        시작하기 전에 적절한 동의 절차가
+        제공되어야 합니다.
+      </p>
+
     </section>
+
+    <!-- 4. SHARING -->
 
     <section class="card">
 
       <h2>4. 정보 공유</h2>
 
+      <h3>4.1 토너먼트 정보</h3>
+
       <p>
-        JCraft Studio는 토너먼트 정보나
-        이용자가 직접 입력한 개인정보를
-        자체적인 상업적 판매 목적으로
-        판매하지 않습니다.
+        JCraft Studio는 이용자가 입력한
+        토너먼트 정보, 참가자 이름,
+        팀 이름, 경기 결과, 점수 또는
+        연령 관련 정보를 제3자에게
+        판매하거나 임대하지 않습니다.
       </p>
 
       <p>
         토너먼트 기록 및 앱 설정은
-        기본적으로 이용자의 기기
-        내부에서 처리되고 저장됩니다.
+        기본적으로 이용자의 기기 내부에서
+        처리되고 저장되도록 설계되었습니다.
       </p>
 
       <p>
-        다만 광고 제공과 관련하여
-        Unity 및 관련 광고 협력사가
-        정보를 수집, 처리하거나
-        공유할 수 있습니다.
+        개발자는 토너먼트 기록을
+        별도의 개발자 운영 서버에서
+        수집하지 않습니다.
+      </p>
+
+      <h3>4.2 광고 및 플랫폼 서비스</h3>
+
+      <p>
+        Unity LevelPlay,
+        Meta Audience Network 및
+        관련 광고 기술 협력사는
+        광고 제공, 광고 성과 측정,
+        서비스 운영, 보안 및
+        부정행위 방지를 위해 일부
+        광고 관련 기술 정보를
+        처리하거나 공유할 수 있습니다.
       </p>
 
       <p>
@@ -1268,14 +3650,102 @@
         포함될 수 있습니다.
       </p>
 
+      <h3>4.3 연령 관련 정보의 제공 제한</h3>
+
+      <p>
+        개발자는 Google Play Age Signals API에서
+        제공받은 연령 신호 및 앱에서 확인한
+        연령 상태를 별도의 개발자 운영 서버로
+        전송하지 않습니다.
+      </p>
+
+      <p>
+        해당 정보를 Unity LevelPlay,
+        Meta Audience Network 또는
+        기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        관련 법령에서 제공을 요구하는 경우를
+        제외하고 연령 신호를
+        다른 제3자에게 제공하지 않습니다.
+      </p>
+
+      <h3>4.4 이용자의 선택에 따른 외부 공유</h3>
+
+      <p>
+        이용자가 화면을 캡처하거나
+        토너먼트 정보를 복사하거나
+        지원되는 외부 공유 방법을
+        직접 이용하는 경우,
+        관련 정보는 앱 내부 저장소와
+        별도로 처리될 수 있습니다.
+      </p>
+
+      <p>
+        외부 서비스에는 해당 서비스의
+        개인정보처리방침 및 이용약관이
+        별도로 적용될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 참가자 정보 및
+        토너먼트 결과를 다른 사람 또는
+        외부 서비스에 공유하기 전에
+        해당 정보의 적법한 공개 가능 여부를
+        확인하시기 바랍니다.
+      </p>
+
+      <h3>4.5 개인정보의 국외 처리</h3>
+
+      <p>
+        Unity, Meta 및 Google 등
+        글로벌 서비스 제공업체는
+        각자의 개인정보처리방침 및
+        적용되는 법령에 따라
+        이용자가 거주하는 국가 이외의
+        지역에서 관련 정보를
+        처리할 수 있습니다.
+      </p>
+
+      <p>
+        해당 서비스 제공업체는
+        서비스 운영을 위해 다른 국가에 소재한
+        서버, 계열사 또는 관련 서비스
+        제공업체를 이용할 수 있습니다.
+      </p>
+
+      <p>
+        구체적인 데이터 처리 국가,
+        국제적 이전 방식,
+        보관 기간 및 보호 조치는
+        해당 서비스 제공업체의
+        공식 개인정보 보호 문서를
+        참고하시기 바랍니다.
+      </p>
+
+      <p>
+        개발자는 이용자가 입력한
+        토너먼트 기록 및 연령 신호를
+        별도의 개발자 운영 서버에
+        저장하기 위해 국외로
+        전송하지 않습니다.
+      </p>
+
+      <h3>4.6 법적 의무 및 적법한 요청</h3>
+
       <p>
         적법한 법적 의무 이행이나
-        유효한 법적 요청에 대응해야
-        하는 경우 관련 법령에 따라
-        정보가 제공될 수 있습니다.
+        유효한 법적 요청에 대응해야 하는 경우,
+        적용 가능한 법령 및 플랫폼 요구사항에 따라
+        필요한 범위에서 정보가 처리되거나
+        제공될 수 있습니다.
       </p>
 
     </section>
+
+    <!-- 5. RETENTION -->
 
     <section class="card">
 
@@ -1285,97 +3755,218 @@
 
       <p>
         토너먼트 제목, 참가자 이름,
-        경기 결과, 진행 상태 및
-        앱 설정은 이용자의
-        기기에 저장될 수 있습니다.
+        팀 이름, 경기 결과, 점수,
+        대진표 구조, 진행 상태,
+        순위 및 앱 설정은
+        이용자의 기기에 저장될 수 있습니다.
       </p>
 
       <p>
-        해당 정보는 이전 대진표 기록을
-        확인하거나 앱 기능을
-        지속적으로 이용할 수 있도록
-        보관됩니다.
+        해당 정보는 이전 토너먼트 기록을
+        확인하거나 앱 기능을 지속적으로
+        이용할 수 있도록 보관됩니다.
       </p>
 
       <p>
-        이용자는 앱에서 제공하는
-        기록 삭제 또는 초기화 기능을
-        사용하거나 Android 설정에서
-        앱 데이터를 삭제할 수 있습니다.
+        저장된 기록은 이용자가 삭제하거나
+        앱의 기록 관리 기능에 의해 제거되거나
+        앱 저장공간이 초기화되거나
+        앱이 제거될 때까지
+        기기에 남아 있을 수 있습니다.
+      </p>
+
+      <h3>5.2 로컬 데이터 삭제</h3>
+
+      <p>
+        이용자는 다음과 같은 방법으로
+        앱에서 저장한 데이터를
+        관리하거나 삭제할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>앱에서 지원하는 토너먼트 기록 삭제 기능</li>
+        <li>지원되는 토너먼트 초기화 또는 기록 관리 기능</li>
+        <li>Android 설정에서 앱 저장공간 삭제</li>
+        <li>Android 설정에서 앱 캐시 삭제</li>
+        <li>앱 제거</li>
+      </ul>
+
+      <p>
+        앱 저장공간을 삭제하거나
+        앱을 제거하면 일반적으로
+        앱 전용 저장소의 데이터가
+        삭제됩니다.
       </p>
 
       <p>
-        앱을 삭제하면 일반적으로
-        기기에 저장된 앱 데이터도
-        함께 삭제됩니다.
+        앱 캐시 삭제만으로
+        저장된 토너먼트 기록 또는
+        모든 환경설정이 삭제되는 것은
+        아닐 수 있습니다.
       </p>
 
       <p>
-        다만 운영체제의 데이터 백업 및
-        복원 기능에 따라 일부 정보가
-        복원될 가능성이 있습니다.
+        운영체제의 데이터 백업 및
+        복원 기능은 데이터 삭제 또는
+        복원에 영향을 줄 수 있습니다.
       </p>
 
-      <h3>5.2 광고 관련 데이터</h3>
+      <p>
+        Android 백업 설정에 따라
+        일부 데이터가 동일한 기기 또는
+        다른 기기에서 다시 복원될 수 있습니다.
+      </p>
 
       <p>
-        Unity 및 광고 기술 협력사가
+        개발자는 별도의 토너먼트
+        데이터 서버를 운영하지 않으므로,
+        이용자가 로컬에서 삭제한 기록을
+        개발자의 서버에서 직접
+        복구할 수 없습니다.
+      </p>
+
+      <p>
+        본 앱은 별도의 개발자 운영
+        사용자 계정 시스템을
+        제공하지 않으므로
+        별도의 계정 삭제 절차는 없습니다.
+      </p>
+
+      <h3>5.3 외부에 공유한 정보</h3>
+
+      <p>
+        이용자가 별도로 캡처한 대진표,
+        복사한 정보 또는 외부 서비스에
+        저장하거나 공유한 기록은
+        앱 내부 데이터와 별도로
+        남아 있을 수 있습니다.
+      </p>
+
+      <p>
+        앱 내 토너먼트 기록을 삭제하거나
+        앱을 제거하더라도 외부에 저장한
+        정보가 자동으로 삭제되는 것은
+        아닙니다.
+      </p>
+
+      <h3>5.4 연령 관련 정보의 보관</h3>
+
+      <p>
+        연령 관련 상태 정보는
+        관련 법령 준수 및 연령에 적합한
+        앱 이용 환경 제공을 위해
+        필요한 범위에서 기기 내부에서
+        처리됩니다.
+      </p>
+
+      <p>
+        연령 관련 보호 조치를 적용하기 위해
+        필요한 경우 해당 상태 정보가
+        기기 내부에서 필요한 기간 동안
+        유지될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 Google Play Age Signals 정보를
+        저장하기 위한 별도의 외부 서버 또는
+        사용자 연령 데이터베이스를
+        운영하지 않습니다.
+      </p>
+
+      <h3>5.5 광고 및 제3자 서비스 데이터</h3>
+
+      <p>
+        Unity, Meta, Google 및
+        관련 서비스 제공업체가
         독립적으로 처리하는 정보는
         해당 업체의 개인정보처리방침,
-        보관 정책 및 관련 법령에 따라
+        데이터 보관 정책,
+        삭제 절차 및 관련 법령에 따라
         관리됩니다.
       </p>
 
       <p>
         관련 정보의 열람, 삭제 및
-        개인정보 보호 요청은
-        Unity 공식 개인정보 보호
-        문서를 통해 확인할 수 있습니다.
+        기타 개인정보 보호 권리에 대한
+        자세한 내용은 해당 서비스 제공업체의
+        공식 개인정보 보호 문서를
+        참고하시기 바랍니다.
+      </p>
+
+      <h3>5.6 개인정보처리방침 웹페이지</h3>
+
+      <p>
+        본 개인정보처리방침 웹페이지는
+        이용자가 선택한 표시 언어를
+        기억하기 위해 브라우저의
+        Local Storage를 사용할 수 있습니다.
+      </p>
+
+      <p>
+        해당 언어 설정은 광고 타기팅,
+        사용자 추적 또는
+        사용자 프로파일링 목적으로
+        사용되지 않습니다.
+      </p>
+
+      <p>
+        이용자는 브라우저의 사이트 데이터
+        삭제 기능을 이용하여
+        저장된 언어 설정을 제거할 수 있습니다.
+      </p>
+
+      <p>
+        웹페이지를 제공하는 호스팅 서비스는
+        웹페이지 제공, 서비스 안정성 및
+        보안을 위해 IP 주소와
+        접속 관련 기술 정보를
+        처리할 수 있습니다.
       </p>
 
     </section>
+
+    <!-- 6. PRIVACY RIGHTS -->
 
     <section class="card">
 
       <h2>6. 이용자 권리 및 선택권</h2>
 
+      <h3>6.1 이용 가능한 개인정보 보호 선택</h3>
+
       <p>
-        이용자는 기기의 개인정보
-        보호 설정 및 광고 관련
-        선택 기능을 통해 일부
-        개인정보 처리 방식을
-        관리할 수 있습니다.
+        이용자는 지원되는 기기 설정,
+        앱 기능 및 광고 관련 개인정보 보호
+        선택 기능을 통해 일부 개인정보
+        처리 방식을 관리할 수 있습니다.
       </p>
 
       <ul>
         <li>
           Android 개인정보 보호 설정에서
-          지원되는 광고 ID 관리 또는
-          삭제 기능을 사용할 수 있습니다.
+          지원되는 광고 ID 관리,
+          재설정 또는 삭제 기능 이용
         </li>
 
         <li>
-          Unity 광고에 개인정보
-          보호 선택 기능이 제공되는 경우
-          해당 기능을 이용할 수 있습니다.
+          지원되는 Unity 및 Meta
+          개인정보 보호 선택 기능 이용
         </li>
 
         <li>
-          앱에서 제공하는 기록 삭제 기능을
-          통해 로컬 토너먼트 기록을
-          삭제할 수 있습니다.
+          앱에서 제공하는 기록 삭제 기능을 통한
+          로컬 토너먼트 기록 삭제
         </li>
 
         <li>
-          Android 앱 저장공간 삭제 또는
-          앱 제거 기능을 사용할 수 있습니다.
+          Android 앱 저장공간 삭제 또는 앱 제거
         </li>
 
         <li>
-          Google Play 스토어에 표시된
-          개발자 연락처를 통해
-          개인정보 관련 문의를
-          제출할 수 있습니다.
+          외부 서비스에 공유한 토너먼트 정보 관리
+        </li>
+
+        <li>
+          Google Play에 표시된 개발자 연락처를 통한 문의
         </li>
       </ul>
 
@@ -1390,35 +3981,74 @@
         계속 표시될 수 있습니다.
       </p>
 
+      <h3>6.2 이용자의 개인정보 보호 권리</h3>
+
       <p>
-        이용자의 구체적인 개인정보
-        보호 권리는 거주 지역과
-        관련 법령에 따라 달라질 수 있습니다.
+        이용자는 적용되는 개인정보 보호 법령에 따라
+        다음과 같은 권리를 행사할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+        <li>개인정보 정정 및 삭제 요청</li>
+        <li>개인정보 처리 제한 또는 반대 요청</li>
+        <li>동의를 근거로 처리하는 정보에 대한 동의 철회</li>
+        <li>해당하는 경우 개인정보 이동 요청</li>
+        <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+      </ul>
+
+      <p>
+        이용자의 구체적인 개인정보 보호 권리는
+        거주 지역과 적용되는 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <h3>6.3 제3자 서비스 관련 권리 행사</h3>
+
+      <p>
+        Unity, Meta, Google 및
+        기타 제3자 서비스에서 독립적으로
+        처리하는 정보에 대한 요청은
+        해당 서비스 제공업체의
+        공식 개인정보 보호 절차를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        개발자가 처리하는 개인정보에 관한
+        권리 행사 및 문의는 본 개인정보처리방침
+        제14조에 안내된 개발자 연락처를
+        이용하시기 바랍니다.
       </p>
 
     </section>
+
+    <!-- 7. SECURITY -->
 
     <section class="card">
 
       <h2>7. 정보 보안</h2>
 
+      <h3>7.1 개인정보 보호 조치</h3>
+
       <p>
         JCraft Studio는 앱에서 처리하는
-        정보를 보호하기 위해
-        합리적인 수준의 보호 조치를
-        적용하도록 노력합니다.
+        정보를 보호하기 위해 합리적인 수준의
+        기술적 및 관리적 보호 조치를
+        유지하도록 노력합니다.
       </p>
 
       <p>
         앱은 직접적인 개인 식별 정보의
-        불필요한 수집을 최소화하는
-        방향으로 설계되었습니다.
+        불필요한 수집 및 불필요한 권한 요청을
+        최소화하는 방향으로 설계되었습니다.
       </p>
 
       <p>
-        제3자 광고 서비스에서 처리되는
-        데이터에는 해당 서비스
-        제공업체의 보안 정책이 적용됩니다.
+        광고 및 플랫폼 서비스와의 통신에는
+        해당 서비스가 제공하는 보안 기능과
+        Android 운영체제의 보안 기능이
+        적용될 수 있습니다.
       </p>
 
       <p>
@@ -1428,11 +4058,82 @@
         완전한 보호를 보장할 수는 없습니다.
       </p>
 
+      <h3>7.2 참가자 개인정보 보호</h3>
+
+      <p>
+        토너먼트 기록에는 개별 참가자 또는
+        팀에 관한 정보가 포함될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 다음과 같은 민감한 정보를
+        불필요하게 입력하지 않는 것을
+        권장합니다.
+      </p>
+
+      <ul>
+        <li>주민등록번호 및 신분증 정보</li>
+        <li>계정 비밀번호 및 인증정보</li>
+        <li>개인 연락처</li>
+        <li>금융정보</li>
+        <li>건강정보</li>
+        <li>아동에 관한 불필요한 개인정보</li>
+        <li>타인의 기밀정보 또는 비공개 정보</li>
+      </ul>
+
+      <p>
+        본 앱은 전문적인 신원정보 데이터베이스,
+        개인정보 보안 저장소 또는
+        기업용 접근 권한 통제 시스템을
+        제공하는 것을 목적으로 하지 않습니다.
+      </p>
+
+      <h3>7.3 기기 및 화면 정보 보호</h3>
+
+      <p>
+        토너먼트 정보는 이용자의 기기 또는
+        앱 화면에 접근할 수 있는
+        다른 사람에게 노출될 수 있습니다.
+      </p>
+
+      <p>
+        공유 기기, 화면 캡처,
+        화면 공유, 기기 분실 또는
+        외부 앱의 동작으로 인해
+        개인정보가 노출될 가능성이 있습니다.
+      </p>
+
+      <p>
+        이용자는 기기 접근 권한,
+        화면 잠금 및 외부 공유 범위를
+        적절히 관리하는 것을 권장합니다.
+      </p>
+
+      <h3>7.4 데이터 손실</h3>
+
+      <p>
+        기기 변경, 앱 제거,
+        앱 저장공간 초기화,
+        저장소 오류, 운영체제 변경 또는
+        앱의 비정상 종료로 인해
+        저장된 토너먼트 기록이
+        손실될 수 있습니다.
+      </p>
+
+      <p>
+        중요한 토너먼트 결과 및 경기 기록은
+        필요한 경우 이용자가 별도의
+        기록 수단을 이용하여
+        보관하는 것을 권장합니다.
+      </p>
+
     </section>
+
+    <!-- 8. AGE SIGNALS -->
 
     <section class="card">
 
-      <h2>8. 아동의 개인정보</h2>
+      <h2>8. 아동 및 미성년자 개인정보 보호</h2>
 
       <p>
         본 앱은 일반적인 토너먼트
@@ -1443,7 +4144,8 @@
       </p>
 
       <p>
-        개발자는 아동의 직접적인
+        개발자는 아동에게 앱의 기본 기능을
+        제공하기 위해 직접 식별 가능한
         개인정보를 의도적으로
         요구하지 않습니다.
       </p>
@@ -1451,41 +4153,371 @@
       <p>
         이용자는 참가자 입력란에
         아동 또는 다른 사람의
-        불필요한 개인정보나 민감한
-        정보를 입력하지 않는 것이 좋습니다.
+        불필요한 개인정보나 민감한 정보를
+        입력하지 않는 것을 권장합니다.
       </p>
 
       <p>
-        광고 및 관련 데이터 처리는
-        Google Play 정책,
-        관련 법령 및 개발자의
-        광고 SDK 설정에 따라
-        적용됩니다.
+        실제 앱 대상 이용자층 및 배포 지역에 따라
+        관련 법령, Google Play 가족 정책 및
+        광고 서비스의 추가 보호 요건이
+        적용될 수 있습니다.
       </p>
 
+      <h3>8.1 Google Play Age Signals API</h3>
+
+      <p>
+        본 앱은 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        Google Play Age Signals API를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play에서 제공하는 연령대,
+        연령 관련 상태 및 관련 신호는
+        이러한 목적에 필요한 범위에서
+        이용자의 기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        연령 신호의 제공 여부 및 내용은
+        이용자의 지역, Google Play 설정,
+        계정 상태 및 관련 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <h3>8.2 연령 확인 및 이용자 보호 조치</h3>
+
+      <p>
+        앱은 미성년자 보호를 목적으로
+        연령 관련 상태에 따라
+        광고 기능의 이용을 제한할 수 있습니다.
+      </p>
+
+      <p>
+        만 18세 미만으로 확인되거나
+        연령 확인이 필요한 상황에서
+        확인을 완료하지 못한 경우,
+        제한이 적용되는 동안 앱에서 직접 수행하는
+        광고 SDK 초기화 호출,
+        광고 요청 및 광고 표시를
+        제한하도록 설계되었습니다.
+      </p>
+
+      <p>
+        연령 확인이 진행 중이거나
+        연령 신호가 제공되지 않거나
+        연령 확인 과정에서 오류가 발생하는 경우
+        필요한 보호 조치가 적용될 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통한 연령 확인이
+        불가능한 경우 관련 법령 및
+        플랫폼 요구사항이 허용하는 범위에서
+        이용자에게 성인 여부를 직접
+        확인하도록 요청할 수 있습니다.
+      </p>
+
+      <p>
+        자체 연령 확인은 이용자가 직접
+        제공한 응답을 확인하는 방식이며,
+        관련 법령에서 요구하는 별도의
+        연령 검증 절차를 대체하지 않습니다.
+      </p>
+
+      <p>
+        연령 확인이 요구되지 않는
+        이용 환경에서의 광고 제공 여부는
+        적용되는 법령, 플랫폼 요구사항 및
+        앱의 보호 설정에 따라
+        결정될 수 있습니다.
+      </p>
+
+      <p>
+        이러한 보호 조치는 이용자의 연령에 따라
+        맞춤 광고를 선정하거나
+        광고 수익을 최적화하기 위한 것이 아니라,
+        관련 법령 준수 및 연령에 적합한
+        앱 이용 환경 제공을 위한 것입니다.
+      </p>
+
+      <div class="notice">
+
+        <p>
+          <strong>광고 제한과 기본 기능 이용</strong>
+        </p>
+
+        <p>
+          이용자가 연령 확인을 완료하지 않거나
+          광고 기능이 제한되는 경우에도
+          다음과 같은 앱의 기본 기능은
+          계속 이용할 수 있도록 설계되었습니다.
+        </p>
+
+        <ul>
+          <li>더블 엘리미네이션 토너먼트 생성</li>
+          <li>참가자 및 팀 이름 입력</li>
+          <li>토너먼트 대진표 생성 및 조회</li>
+          <li>승자조 및 패자조 관리</li>
+          <li>경기 결과 및 점수 기록</li>
+          <li>토너먼트 진행 현황 관리</li>
+          <li>토너먼트 순위 및 최종 결과 확인</li>
+          <li>지원되는 토너먼트 기록 저장 및 조회</li>
+          <li>지원되는 토너먼트 기록 삭제</li>
+          <li>언어 및 앱 환경설정</li>
+        </ul>
+
+        <p>
+          개별 기능의 이용 가능 여부는
+          앱 버전, 기기 환경 및 기타
+          기술적 조건에 따라 달라질 수 있습니다.
+        </p>
+
+      </div>
+
+      <h3>8.3 연령 관련 정보의 사용 목적 및 제한</h3>
+
+      <div class="notice">
+
+        <p>
+          <strong>연령 정보의 목적 외 사용 금지</strong>
+        </p>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를
+          관련 법령 준수 및 연령에 적합한
+          앱 이용 환경 제공을 위한 목적으로만
+          처리하며, 그 밖의 목적으로 사용하지 않습니다.
+        </p>
+
+        <p>
+          앱에서 적용하는 연령 관련 보호 조치에는
+          제8.2조에서 설명하는 미성년자의
+          광고 노출 제한이 포함됩니다.
+        </p>
+
+        <p>
+          해당 연령 신호를 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 프로파일링, 분석 또는
+          그 밖의 무관한 상업적 목적으로
+          사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <p>
+        개발자는 연령 관련 정보의
+        처리 과정에서 다음과 같은
+        개인정보 보호 원칙을 적용합니다.
+      </p>
+
+      <ul>
+
+        <li>
+          연령 확인을 위해 정확한 생년월일,
+          주민등록번호, 신분증 또는
+          신분증 사진을 직접 수집하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 별도의 개발자 운영 서버로
+          전송하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 저장하기 위한
+          별도의 사용자 연령 데이터베이스를
+          운영하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호 또는 연령 확인 상태를
+          Unity LevelPlay,
+          Meta Audience Network 또는
+          기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </li>
+
+        <li>
+          관련 법령에서 제공을 요구하는 경우를
+          제외하고 연령 신호를
+          다른 제3자에게 제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 타기팅이나
+          맞춤 광고 선정에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 마케팅,
+          사용자 추적 또는
+          사용자 프로파일링에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 일반적인 서비스 분석,
+          이용자 행동 분석 또는
+          상업적인 사용자 통계 생성에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여
+          연령별 광고 수익,
+          광고 클릭률 또는 광고 성과를
+          분석하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 수익 최적화 또는
+          상업적인 이용자 분류를 위한
+          데이터로 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 판매하거나
+          별도의 상업적 데이터 상품으로
+          제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 토너먼트 제목,
+          참가자 이름, 팀 이름,
+          점수, 경기 결과, 순위 또는
+          토너먼트 기록과 결합하여
+          상업적인 사용자 프로파일을
+          생성하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여
+          참가자 배정, 토너먼트 대진표,
+          경기 결과, 점수, 순위 또는
+          토너먼트 결과를
+          변경하거나 조작하지 않습니다.
+        </li>
+
+        <li>
+          Google Play Age Signals를
+          개별 토너먼트 참가자의
+          실제 연령, 신원,
+          대회 참가 자격 또는
+          공식 등록 여부를 증명하는
+          수단으로 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 관련 정보의 처리를
+          관련 법령 준수 및
+          연령에 적합한 이용자 보호에
+          필요한 범위로 제한합니다.
+        </li>
+
+      </ul>
+
+      <p>
+        개발자는 관련 법령 및
+        Google Play의 적용 가능한 요구사항에 따라
+        연령 관련 보호 조치를 운영하고,
+        법령 또는 플랫폼 정책이 변경되는 경우
+        필요한 범위에서 이를 개선할 수 있습니다.
+      </p>
+
+      <h3>8.4 보호자 및 법정대리인의 권리</h3>
+
+      <p>
+        보호자 또는 법정대리인이
+        아동이나 미성년자의 개인정보 처리와
+        관련된 문제를 발견한 경우,
+        본 앱의 Google Play 스토어 등록정보에
+        표시된 개발자 연락처를 이용하여
+        문의할 수 있습니다.
+      </p>
+
+      <p>
+        관련 문제가 확인되는 경우
+        개발자는 적용 가능한 법령 및 절차에 따라
+        필요한 조치를 검토합니다.
+      </p>
+
+      <h3>8.5 Google 공식 개인정보 보호 안내</h3>
+
+      <ul>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API
+          </a>
+        </li>
+      </ul>
+
     </section>
+
+    <!-- 9. PERMISSIONS -->
 
     <section class="card">
 
       <h2>9. 앱 권한</h2>
 
       <p>
-        본 앱은 구현된 기능과
-        광고 서비스 운영에
-        합리적으로 필요한 권한만
+        본 앱은 구현된 기능,
+        광고 서비스 운영 및 필요한 플랫폼
+        기능에 합리적으로 필요한 권한만
         사용하도록 설계됩니다.
       </p>
 
       <p>
-        광고 요청 및 송출 등
-        광고 서비스 운영을 위해
-        인터넷 연결이 사용될 수 있습니다.
+        실제 배포 버전, SDK 구성 및
+        Android 환경에 따라 다음과 같은
+        권한 또는 관련 플랫폼 기능을
+        사용할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>
+          <code>android.permission.INTERNET</code>:
+          광고 요청, 광고 콘텐츠 제공 및
+          필요한 네트워크 통신
+        </li>
+
+        <li>
+          <code>android.permission.ACCESS_NETWORK_STATE</code>:
+          지원되는 경우 네트워크 연결 상태 확인
+        </li>
+
+        <li>
+          <code>com.google.android.gms.permission.AD_ID</code>:
+          운영체제 및 관련 정책에서 허용하는
+          Android 광고 ID 관련 접근
+        </li>
+      </ul>
+
+      <p>
+        인터넷 접근 권한을 사용한다고 해서
+        참가자 이름, 경기 결과, 점수 또는
+        토너먼트 기록이 개발자 운영 서버로
+        자동 전송된다는 의미는 아닙니다.
       </p>
 
       <p>
-        광고 SDK는 허용된
-        기기 식별자 및 관련
-        기술적 정보를 이용할 수 있습니다.
+        실제 권한 사용 여부 및 범위는
+        앱 버전, Android 버전,
+        SDK 구성 및 기기 설정에 따라
+        달라질 수 있습니다.
       </p>
 
       <p>
@@ -1493,27 +4525,28 @@
         개인정보 처리 방식에 중요한
         변경이 발생하는 경우,
         본 개인정보처리방침과
-        Google Play 데이터 보안
-        공개 내용을 검토하고
-        필요한 사항을 수정합니다.
+        Google Play 데이터 보안 공개 내용을
+        검토하고 필요한 사항을 수정합니다.
       </p>
 
     </section>
+
+    <!-- 10. EXTERNAL LINKS -->
 
     <section class="card">
 
       <h2>10. 외부 링크</h2>
 
       <p>
-        앱에서는 제3자 광고 서비스를
-        통해 제공되는 링크 또는
-        콘텐츠가 표시될 수 있습니다.
+        앱에서는 제3자 광고 서비스를 통해
+        제공되는 링크 또는 콘텐츠가
+        표시될 수 있습니다.
       </p>
 
       <p>
-        광고를 선택하면 외부 웹사이트
-        또는 앱 스토어 페이지가
-        열릴 수 있습니다.
+        광고를 선택하면 외부 웹사이트,
+        Google Play 스토어 또는
+        기타 외부 서비스가 열릴 수 있습니다.
       </p>
 
       <p>
@@ -1523,35 +4556,92 @@
       </p>
 
       <p>
+        이용자는 외부 서비스에 개인정보를
+        입력하거나 상품을 구매하거나
+        기타 민감한 정보를 제공하기 전에
+        해당 서비스의 신뢰성을
+        별도로 확인하는 것이 좋습니다.
+      </p>
+
+      <p>
         JCraft Studio는 제3자 웹사이트
-        또는 광고 연결 대상의
+        또는 광고 연결 대상의 모든 콘텐츠와
         독립적인 개인정보 처리 방식을
         직접 통제하지 않습니다.
       </p>
 
       <p>
-        단, 관련 법령에 따라
-        개발자가 부담해야 하는
-        책임은 제외되지 않습니다.
+        단, 관련 법령에 따라 개발자가
+        부담해야 하는 책임은 제외되지 않습니다.
       </p>
 
     </section>
+
+    <!-- 11. INTELLECTUAL PROPERTY -->
 
     <section class="card">
 
       <h2>11. 지식재산권</h2>
 
+      <h3>11.1 앱의 지식재산권</h3>
+
       <p>
-        본 앱의 독창적인 디자인,
-        소스코드, 텍스트, 그래픽 및
-        기타 창작물은 관련 지식재산권
-        법률의 보호를 받을 수 있습니다.
+        앱 및 본 웹페이지에서 개발자가
+        독자적으로 제작한 프로그램 코드,
+        인터페이스 디자인, 텍스트,
+        그래픽 및 기타 자체 제작 콘텐츠에 관한
+        권리는 JCraft Studio 또는
+        정당한 권리자에게 귀속됩니다.
       </p>
 
       <p>
-        제3자의 상표, 제품명,
-        서비스명 및 로고에 대한
-        권리는 각각의 권리자에게 있습니다.
+        일반적인 더블 엘리미네이션
+        토너먼트 방식, 일반 대진표 구조,
+        대회 운영 개념 또는
+        일반적인 점수 계산 방식 자체에 대해
+        개발자가 독점적인 소유권을
+        주장하는 것은 아닙니다.
+      </p>
+
+      <h3>11.2 이용자 콘텐츠의 권리</h3>
+
+      <p>
+        이용자가 입력한 토너먼트 정보,
+        참가자 이름, 팀 이름 및
+        기타 이용자 콘텐츠의 저작권,
+        개인정보 관련 권리 및 기타 법적 권리는
+        각각의 정당한 권리자에게 귀속됩니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 토너먼트 기록,
+        점수, 경기 결과 또는
+        기타 이용자가 생성한 콘텐츠에 관한
+        별도의 소유권을 주장하지 않습니다.
+      </p>
+
+      <p>
+        이용자는 본인에게 적법한
+        이용 권한이 있는 정보만
+        입력하거나 관리해야 합니다.
+      </p>
+
+      <h3>11.3 제3자 상표 및 라이선스</h3>
+
+      <p>
+        Flutter, Unity, Unity LevelPlay,
+        Unity Ads, Meta, Meta Audience Network,
+        Android, Google Play,
+        Google Play Age Signals 및
+        기타 제3자 소프트웨어,
+        상표, 제품명, 서비스명 및
+        로고에 대한 권리는
+        각각의 권리자에게 귀속됩니다.
+      </p>
+
+      <p>
+        제3자 라이브러리 및 외부 콘텐츠에는
+        해당 라이선스 및 관련 법령이 적용됩니다.
       </p>
 
       <p>
@@ -1561,78 +4651,318 @@
         제휴 관계를 의미하지 않습니다.
       </p>
 
+      <h3>11.4 부적절한 이용의 제한</h3>
+
+      <p>
+        이용자는 다음과 같은 불법적인
+        목적으로 본 앱을 이용해서는 안 됩니다.
+      </p>
+
+      <ul>
+        <li>타인의 개인정보를 무단으로 수집하거나 공개하는 행위</li>
+        <li>타인의 저작권 및 상표권을 침해하는 행위</li>
+        <li>부정한 목적으로 토너먼트 기록을 조작하는 행위</li>
+        <li>공식 대회 결과를 허위로 표시하는 행위</li>
+        <li>대회 운영자 또는 공식기관을 사칭하는 행위</li>
+        <li>불법 도박 또는 무허가 금융 활동에 이용하는 행위</li>
+        <li>기타 관련 법령 및 제3자의 권리를 침해하는 행위</li>
+      </ul>
+
     </section>
+
+    <!-- 12. LIABILITY -->
 
     <section class="card">
 
       <h2>12. 책임 제한</h2>
 
+      <h3>12.1 앱의 제공 목적</h3>
+
       <p>
-        본 앱은 토너먼트 대진표
-        생성 및 관리를 위한
-        유틸리티 서비스입니다.
+        본 앱은 더블 엘리미네이션 방식의
+        토너먼트 대진표 생성 및 관리를 위한
+        일반적인 유틸리티 서비스입니다.
       </p>
 
       <p>
-        개발자는 앱 기능의
-        안정성과 이용 가능성을
-        유지하기 위해 노력합니다.
+        토너먼트 운영, 대진표 생성,
+        경기 결과 기록 및
+        토너먼트 진행 관리를 지원하기 위한
+        목적으로 제공됩니다.
+      </p>
+
+      <p>
+        본 앱은 공식 대회 인증,
+        전문적인 스포츠 대회 관리,
+        도박 서비스, 금융 자문 또는
+        법적 구속력을 갖는 대회 판정 서비스를
+        제공하는 것을 목적으로 하지 않습니다.
+      </p>
+
+      <h3>12.2 토너먼트 규칙 및 대진표 구조</h3>
+
+      <p>
+        더블 엘리미네이션 방식의
+        토너먼트 규칙 및 대진표 구조는
+        대회 운영자, 적용되는 경기 규칙,
+        참가자 수 및 선택한 토너먼트 구성에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        다음과 같은 항목에서
+        차이가 발생할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>참가자 배치 및 시드 배정 방식</li>
+        <li>부전승 배정 방식</li>
+        <li>승자조 경기 진행 방식</li>
+        <li>패자조 경기 진행 방식</li>
+        <li>경기 순서 및 일정 구성</li>
+        <li>최종 결승전 구성</li>
+        <li>최종 결승전 리셋 적용 여부</li>
+        <li>동점 처리 및 순위 결정 방식</li>
+        <li>기권 및 실격 처리 기준</li>
+      </ul>
+
+      <p>
+        개별 토너먼트 옵션의 지원 여부 및
+        동작 방식은 앱에 구현된 기능에
+        따라 달라집니다.
+      </p>
+
+      <p>
+        개발자는 생성된 모든 대진표가
+        모든 공식 대회 규칙이나
+        토너먼트 운영 방식에
+        일치한다는 것을 보장하지 않습니다.
+      </p>
+
+      <h3>12.3 경기 결과 및 순위의 정확성</h3>
+
+      <p>
+        토너먼트 결과는 이용자가 입력한 정보,
+        참가자 구성, 선택한 설정,
+        경기 점수 및 앱의 계산·대진표
+        진행 구현 방식에 따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        다음과 같은 상황에서는 오류 또는
+        예상과 다른 결과가 발생할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>잘못된 참가자 또는 팀 정보 입력</li>
+        <li>잘못된 경기 점수 또는 결과 입력</li>
+        <li>지원되지 않는 참가자 수 또는 대회 구성</li>
+        <li>대회별 경기 규칙 차이</li>
+        <li>잘못된 승자 또는 패자 선택</li>
+        <li>예상과 다른 대진표 진행</li>
+        <li>앱 또는 운영체제 오류</li>
+        <li>로컬 저장 기록의 손실 또는 복원</li>
+      </ul>
+
+      <p>
+        이용자는 중요한 토너먼트 운영에
+        앱의 결과를 사용하기 전에
+        생성된 대진표, 경기 배정,
+        점수, 진행 현황 및 최종 순위를
+        별도로 확인하시기 바랍니다.
+      </p>
+
+      <div class="warning">
+
+        <p>
+          <strong>중요 토너먼트 검증 안내</strong>
+        </p>
+
+        <p>
+          본 앱을 공식 대회,
+          상금 지급, 참가 자격 결정 또는
+          기타 중요한 대회 운영에 사용하는 경우,
+          대회 운영자는 생성된 대진표와
+          경기 결과가 실제 적용되는 대회 규칙에
+          일치하는지 별도로 검증해야 합니다.
+        </p>
+
+        <p>
+          앱에서 결과가 생성되었다는 사실만으로
+          참가자의 대회 참가 자격,
+          경기 결과 또는 최종 순위가
+          공식적으로 인증되는 것은 아닙니다.
+        </p>
+
+      </div>
+
+      <h3>12.4 공식 대회 및 상금 지급</h3>
+
+      <p>
+        대회 운영자는 적용되는 관련 법령에 따라
+        대회 규칙 설정, 참가 자격 확인,
+        경기 결과 검증 및 대회 관련 분쟁을
+        적절히 관리해야 합니다.
+      </p>
+
+      <p>
+        본 앱은 특정 경기 결과,
+        상금 수령 자격,
+        금전적 이익 또는
+        대회 운영자의 결정에 대한
+        법적 효력을 보장하지 않습니다.
+      </p>
+
+      <p>
+        본 앱은 자체적으로 도박,
+        베팅, 내기 금액 정산 또는
+        상금 지급 서비스를
+        제공하지 않습니다.
+      </p>
+
+      <h3>12.5 공식기관 및 단체와의 관계</h3>
+
+      <p>
+        더블 엘리미네이션 대진표 앱은
+        JCraft Studio가 제공하는
+        독립적인 유틸리티입니다.
+      </p>
+
+      <p>
+        별도의 명시가 없는 한
+        특정 스포츠 연맹,
+        e스포츠 단체,
+        대회 운영기관,
+        정부기관 또는
+        공식 대회 인증기관의
+        서비스를 의미하지 않습니다.
+      </p>
+
+      <h3>12.6 서비스 안정성 및 데이터 손실</h3>
+
+      <p>
+        개발자는 앱 기능의 안정성과
+        이용 가능성을 유지하기 위해
+        합리적으로 노력합니다.
       </p>
 
       <p>
         다만 모든 기기와의 호환성,
-        중단 없는 서비스 운영 및
+        중단 없는 서비스 운영,
+        결과의 완전한 정확성 및
         모든 기술적 오류의 부재를
         보장하지는 않습니다.
       </p>
 
       <p>
-        개발자는 관련 법령에서
-        허용하는 범위 내에서
-        서비스 중단, 기술적 오류 또는
-        로컬 저장 데이터 손실로
-        발생하는 손해에 대한
-        책임을 제한합니다.
+        이용자는 중요한 경기 결과 및
+        토너먼트 정보를 필요한 경우
+        별도의 기록 수단을 이용하여
+        관리하는 것을 권장합니다.
+      </p>
+
+      <h3>12.7 개발자의 책임 범위</h3>
+
+      <p>
+        잘못된 토너먼트 정보 입력,
+        점수 입력 오류,
+        대진표 생성 오류,
+        예상과 다른 토너먼트 진행,
+        결과에 대한 잘못된 해석,
+        로컬 저장 기록의 손실,
+        서비스 중단, 앱 오용 또는
+        기술적 오류로 발생하는 책임은
+        관련 법령에 따라 판단됩니다.
       </p>
 
       <p>
-        이 조항은 관련 법령에 따라
-        제한하거나 면제할 수 없는
-        책임에는 적용되지 않습니다.
+        개발자의 책임은 관련 법령에서
+        허용하는 범위 내에서만
+        제한될 수 있습니다.
+      </p>
+
+      <p>
+        간접적 또는 부수적 손해에 관한
+        책임 제한 역시 관련 법령에서
+        허용하는 범위에서만 적용될 수 있습니다.
+      </p>
+
+      <p>
+        본 개인정보처리방침의 어떠한 내용도
+        관련 법령에 따라 배제하거나
+        제한할 수 없는 개발자의 책임 또는
+        이용자의 권리를 면제하거나
+        제한하지 않습니다.
       </p>
 
     </section>
+
+    <!-- 13. POLICY CHANGES -->
 
     <section class="card">
 
       <h2>13. 개인정보처리방침 변경</h2>
 
       <p>
-        앱 기능, 광고 기술,
-        관련 법령, Google Play 정책 또는
-        데이터 처리 방식이 변경되면
-        본 개인정보처리방침이
+        본 개인정보처리방침은 다음과 같은
+        변경사항이 발생하는 경우
         수정될 수 있습니다.
       </p>
 
+      <ul>
+        <li>앱 기능 및 데이터 저장 방식 변경</li>
+        <li>광고 SDK 및 광고 네트워크 변경</li>
+        <li>연령 관련 정보 처리 방식 변경</li>
+        <li>연령 관련 이용자 보호 조치 변경</li>
+        <li>개인정보 보호 관련 법령 변경</li>
+        <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+        <li>기타 개인정보 처리 방식 변경</li>
+      </ul>
+
       <p>
-        변경된 내용은 해당 수정일과
-        함께 본 페이지에 게시됩니다.
+        변경된 내용은 해당 수정일과 함께
+        본 페이지에 게시됩니다.
       </p>
 
       <p>
         관련 법령에서 요구하는 경우
-        중요한 변경 사항에 대해
-        추가 안내 또는 동의 절차를
-        진행할 수 있습니다.
+        중요한 변경사항에 대해 추가 안내 또는
+        동의 절차가 제공되어야 합니다.
       </p>
 
       <p>
+        향후 광고 SDK, 연령 관련 정보 처리,
+        앱 기능 또는 권한이 변경되는 경우
+        본 개인정보처리방침 및
+        Google Play 데이터 보안 공개 내용을
+        실제 앱 구성에 맞게 검토하고
+        갱신합니다.
+      </p>
+
+      <p>
+        본 개정에서는 Unity LevelPlay 및
+        Meta Audience Network 광고 구성,
+        Google Play Age Signals API,
+        연령 관련 정보의 사용 목적 및 제한,
+        토너먼트 기록의 개인정보 보호,
+        개인정보 국외 처리,
+        이용자의 개인정보 보호 권리 및
+        토너먼트 관리 기능의 한계에 관한
+        내용을 반영했습니다.
+      </p>
+
+      <p class="muted">
+        이전 방침 수정일: 2026년 11월 4일
+      </p>
+
+      <p class="muted">
         <strong>최종 수정일:</strong>
-        2026년 11월 4일
+        2026년 12월 2일
       </p>
 
     </section>
+
+    <!-- 14. CONTACT -->
 
     <section class="card">
 
@@ -1646,117 +4976,274 @@
         </p>
 
         <p>
-          본 개인정보처리방침,
-          개인정보 처리 또는
-          데이터 삭제와 관련된
-          문의 사항은 본 앱의
-          Google Play 스토어 등록정보에
-          표시된 개발자 연락처를
-          통해 제출할 수 있습니다.
+          <strong>앱 이름:</strong>
+          더블 엘리미네이션 대진표
         </p>
 
         <p>
-          광고 관련 개인정보 처리에 대한
-          문의는 Unity 공식 개인정보
-          보호 안내도 참고하시기 바랍니다.
+          본 개인정보처리방침,
+          개인정보 처리, 데이터 삭제,
+          앱 기능 또는 개인정보 보호 권리에 관한
+          문의 사항은 본 앱의 Google Play
+          스토어 등록정보에 표시된
+          개발자 연락처를 통해 제출할 수 있습니다.
         </p>
 
+        <p>
+          최신 개발자 정보 및 연락처는
+          본 앱의 Google Play 등록정보를
+          참고하시기 바랍니다.
+        </p>
+
+        <p>
+          다음 사항에 관한 문의도
+          해당 개발자 연락처를 통해
+          제출할 수 있습니다.
+        </p>
+
+        <ul>
+          <li>개인정보처리방침 관련 문의</li>
+          <li>참가자 및 토너먼트 데이터 처리</li>
+          <li>토너먼트 기록 삭제</li>
+          <li>개인정보 보호 권리 행사</li>
+          <li>광고 관련 개인정보 보호</li>
+          <li>연령 관련 정보 및 이용자 보호 조치</li>
+          <li>아동 및 미성년자 개인정보 보호</li>
+          <li>토너먼트 대진표 및 계산 오류 관련 문의</li>
+        </ul>
+
       </div>
+
+      <p>
+        Unity, Meta 또는 Google 등
+        제3자 서비스가 독립적으로 처리하는
+        개인정보에 대한 문의는
+        해당 서비스 제공업체의
+        공식 개인정보 보호 자료도
+        참고하시기 바랍니다.
+      </p>
+
+      <p>
+        이용자가 문의 과정에서 자발적으로
+        제공하는 연락처 및 문의 내용은
+        해당 문의에 대응하고 관련 법적 의무를
+        이행하기 위해 필요한 범위에서
+        처리될 수 있습니다.
+      </p>
+
+      <p>
+        해당 정보는 문의 대응 및
+        관련 법적 의무 이행에 필요한 기간 동안
+        보관될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 문의 과정에서 불필요한
+        참가자 개인정보, 개인 연락처,
+        주민등록번호, 계정 비밀번호 또는
+        기타 민감한 개인정보를
+        전송하지 않도록 주의하시기 바랍니다.
+      </p>
 
     </section>
 
   </main>
 
+  <!-- ====================================== -->
+  <!-- FOOTER                                 -->
+  <!-- ====================================== -->
+
   <footer class="footer">
-    © 2026 JCraft Studio. All rights reserved.
-    <p>Double Elimination Bracket</p>
+
+    <p>
+      <strong>JCraft Studio</strong>
+    </p>
+
+    <p>
+      Double Elimination Bracket
+    </p>
+
+    <p>
+      개인정보처리방침 · Privacy Policy
+    </p>
+
+    <p>
+      Last Updated / 최종 수정일:
+      2026-12-02
+    </p>
+
+    <p>
+      &copy; 2026 JCraft Studio.
+      All rights reserved.
+    </p>
+
   </footer>
 
 </div>
 
+<!-- ======================================== -->
+<!-- LANGUAGE SWITCHING                       -->
+<!-- ======================================== -->
+
 <script>
-  function setLanguage(language) {
-    const selected =
-      language === 'ko' ? 'ko' : 'en';
+  (function () {
+    "use strict";
+
+    const STORAGE_KEY = "privacy-language";
 
     const english =
-      document.querySelector('[data-lang="en"]');
+      document.getElementById("policy-en");
 
     const korean =
-      document.querySelector('[data-lang="ko"]');
+      document.getElementById("policy-ko");
 
     const englishButton =
-      document.getElementById('btn-en');
+      document.getElementById("btn-en");
 
     const koreanButton =
-      document.getElementById('btn-ko');
+      document.getElementById("btn-ko");
 
-    english.hidden = selected !== 'en';
-    korean.hidden = selected !== 'ko';
+    const pageTitle =
+      document.getElementById("page-title");
 
-    englishButton.classList.toggle(
-      'active',
-      selected === 'en'
-    );
+    const pageUpdated =
+      document.getElementById("page-updated");
 
-    koreanButton.classList.toggle(
-      'active',
-      selected === 'ko'
-    );
+    function setLanguage(language, savePreference) {
 
-    englishButton.setAttribute(
-      'aria-pressed',
-      String(selected === 'en')
-    );
+      const selected =
+        language === "ko" ? "ko" : "en";
 
-    koreanButton.setAttribute(
-      'aria-pressed',
-      String(selected === 'ko')
-    );
+      const isKorean =
+        selected === "ko";
 
-    document.documentElement.lang = selected;
+      english.hidden = isKorean;
+      korean.hidden = !isKorean;
 
-    try {
-      localStorage.setItem(
-        'privacy-language',
-        selected
+      englishButton.classList.toggle(
+        "active",
+        !isKorean
       );
-    } catch (error) {
-      // Continue without persistent language storage.
-    }
-  }
 
-  document.addEventListener(
-    'DOMContentLoaded',
-    function() {
+      koreanButton.classList.toggle(
+        "active",
+        isKorean
+      );
+
+      englishButton.setAttribute(
+        "aria-pressed",
+        String(!isKorean)
+      );
+
+      koreanButton.setAttribute(
+        "aria-pressed",
+        String(isKorean)
+      );
+
+      english.setAttribute(
+        "aria-hidden",
+        String(isKorean)
+      );
+
+      korean.setAttribute(
+        "aria-hidden",
+        String(!isKorean)
+      );
+
+      document.documentElement.lang =
+        selected;
+
+      document.title = isKorean
+        ? "개인정보처리방침 | 더블 엘리미네이션 대진표"
+        : "Privacy Policy | Double Elimination Bracket";
+
+      pageTitle.textContent = isKorean
+        ? "개인정보처리방침"
+        : "Privacy Policy";
+
+      pageUpdated.textContent = isKorean
+        ? "최종 수정일: 2026년 12월 2일"
+        : "Last updated: December 2, 2026";
+
+      if (savePreference) {
+
+        try {
+
+          localStorage.setItem(
+            STORAGE_KEY,
+            selected
+          );
+
+        } catch (error) {
+
+          // Continue without persistent
+          // language storage.
+
+        }
+
+      }
+
+    }
+
+    englishButton.addEventListener(
+      "click",
+      function () {
+        setLanguage("en", true);
+      }
+    );
+
+    koreanButton.addEventListener(
+      "click",
+      function () {
+        setLanguage("ko", true);
+      }
+    );
+
+    function initializeLanguage() {
+
       let savedLanguage = null;
 
       try {
+
         savedLanguage =
-          localStorage.getItem('privacy-language');
+          localStorage.getItem(STORAGE_KEY);
+
       } catch (error) {
+
         savedLanguage = null;
+
       }
 
       if (
-        savedLanguage === 'ko' ||
-        savedLanguage === 'en'
+        savedLanguage === "ko" ||
+        savedLanguage === "en"
       ) {
-        setLanguage(savedLanguage);
+
+        setLanguage(
+          savedLanguage,
+          false
+        );
+
         return;
+
       }
 
       const browserLanguage =
-        (navigator.language || '')
+        (navigator.language || "")
           .toLowerCase();
 
       setLanguage(
-        browserLanguage.startsWith('ko')
-          ? 'ko'
-          : 'en'
+        browserLanguage.startsWith("ko")
+          ? "ko"
+          : "en",
+        false
       );
+
     }
-  );
+
+    initializeLanguage();
+
+  })();
 </script>
 
 </body>
