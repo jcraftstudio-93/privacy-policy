@@ -1,17 +1,54 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy / 개인정보처리방침</title>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+  <meta name="description"
+        content="Privacy Policy for My Vocabulary Flashcards by JCraft Studio.">
+
+  <title>Privacy Policy | My Vocabulary Flashcards</title>
+
   <style>
+    :root {
+      color-scheme: light;
+      --background: #f7f8fa;
+      --surface: #ffffff;
+      --text: #202124;
+      --muted: #5f6368;
+      --primary: #1967d2;
+      --primary-dark: #174ea6;
+      --primary-soft: #e8f0fe;
+      --border: #e5e8eb;
+      --notice: #f1f3f4;
+      --warning-bg: #fff8e6;
+      --warning-border: #e6ce91;
+      --warning-text: #795b20;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       padding: 0;
-      font-family: Arial, "Noto Sans KR", sans-serif;
-      background: #f7f8fa;
-      color: #202124;
-      line-height: 1.7;
+      font-family:
+        Arial,
+        "Noto Sans KR",
+        "Malgun Gothic",
+        sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.75;
+      overflow-wrap: break-word;
+      word-break: keep-all;
     }
 
     .container {
@@ -21,38 +58,83 @@
     }
 
     .card {
-      background: #ffffff;
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 18px;
       padding: 28px;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+      box-shadow: 0 8px 24px rgba(0,0,0,.06);
       margin-bottom: 24px;
     }
 
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .brand-icon {
+      display: grid;
+      place-items: center;
+      width: 50px;
+      height: 50px;
+      flex-shrink: 0;
+      border-radius: 15px;
+      color: #ffffff;
+      background: linear-gradient(
+        135deg,
+        #4285f4,
+        #1967d2
+      );
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .brand-name {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
     h1 {
-      font-size: 28px;
+      font-size: clamp(24px, 4vw, 28px);
       margin: 0 0 12px;
+      line-height: 1.4;
     }
 
     h2 {
       font-size: 21px;
-      margin-top: 32px;
-      margin-bottom: 10px;
-      border-bottom: 1px solid #e5e8eb;
-      padding-bottom: 8px;
+      margin-top: 34px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      line-height: 1.5;
     }
 
     h3 {
       font-size: 17px;
-      margin-top: 22px;
-      margin-bottom: 8px;
+      margin-top: 24px;
+      margin-bottom: 10px;
+      color: var(--primary-dark);
+      line-height: 1.5;
     }
 
-    p, li {
+    p,
+    li {
       font-size: 15px;
+    }
+
+    p {
+      margin: 10px 0 14px;
     }
 
     ul {
       padding-left: 22px;
+      margin: 12px 0 16px;
+    }
+
+    li {
+      margin-bottom: 8px;
     }
 
     .lang-buttons {
@@ -63,362 +145,5701 @@
     }
 
     button {
-      border: none;
+      border: 1px solid transparent;
       border-radius: 999px;
-      padding: 10px 16px;
+      padding: 10px 18px;
       cursor: pointer;
+      font-family: inherit;
+      font-size: 14px;
       font-weight: 700;
-      background: #e8f0fe;
-      color: #1967d2;
+      background: var(--primary-soft);
+      color: var(--primary);
+      transition:
+        background .2s ease,
+        color .2s ease,
+        border-color .2s ease;
+    }
+
+    button:hover {
+      border-color: var(--primary);
     }
 
     button.active {
-      background: #1967d2;
+      background: var(--primary);
+      border-color: var(--primary);
       color: #ffffff;
     }
 
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid #8ab4f8;
+      outline-offset: 3px;
+    }
+
     .notice {
-      background: #f1f3f4;
-      border-left: 4px solid #1967d2;
-      padding: 14px 16px;
+      background: var(--notice);
+      border-left: 4px solid var(--primary);
+      padding: 16px 18px;
       border-radius: 10px;
-      margin-top: 16px;
+      margin: 18px 0;
+    }
+
+    .highlight {
+      background: var(--primary-soft);
+      border-left: 4px solid var(--primary);
+      padding: 16px 18px;
+      border-radius: 10px;
+      margin: 18px 0;
+    }
+
+    .warning {
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      color: var(--warning-text);
+      padding: 16px 18px;
+      border-radius: 10px;
+      margin: 18px 0;
+    }
+
+    .service-box {
+      background: #f8f9fa;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+
+    .notice p:last-child,
+    .highlight p:last-child,
+    .warning p:last-child,
+    .service-box p:last-child {
+      margin-bottom: 0;
     }
 
     .muted {
-      color: #5f6368;
+      color: var(--muted);
       font-size: 14px;
     }
 
-    .hidden {
-      display: none;
+    .hidden,
+    [hidden] {
+      display: none !important;
     }
 
     a {
-      color: #1967d2;
-      word-break: break-all;
+      color: var(--primary);
+      overflow-wrap: anywhere;
+      text-underline-offset: 3px;
     }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <div class="card">
-      <h1>Privacy Policy / 개인정보처리방침</h1>
-      <p class="muted">Last updated: July 1, 2026 / 최종 업데이트: 2026년 7월 1일</p>
 
-      <div class="lang-buttons">
-        <button id="btn-ko" class="active" onclick="showLang('ko')">한국어</button>
-        <button id="btn-en" onclick="showLang('en')">English</button>
-      </div>
+    code {
+      background: #f1f3f4;
+      padding: 3px 6px;
+      border-radius: 5px;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
 
-      <div class="notice">
-        <p>
-          This Privacy Policy applies to the mobile application provided by JCraft Studio.
-          This app is designed as a vocabulary book, flashcard, and mistake note study tool.
-        </p>
-      </div>
-    </div>
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 18px 0;
+    }
 
-    <div id="ko" class="card">
-      <h1>개인정보처리방침</h1>
+    table {
+      width: 100%;
+      min-width: 470px;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
 
-      <p>
-        JCraft Studio는 사용자의 개인정보를 중요하게 생각합니다.
-        본 개인정보처리방침은 “나만의 단어장 플래시카드 오답노트” 앱에서 어떤 정보가 처리될 수 있는지,
-        해당 정보가 어떻게 사용되는지 설명합니다.
-      </p>
+    th,
+    td {
+      border: 1px solid var(--border);
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+      line-height: 1.65;
+    }
 
-      <h2>1. 앱의 주요 기능</h2>
-      <p>
-        본 앱은 사용자가 직접 단어장, 플래시카드, 오답노트를 만들고 반복 학습할 수 있도록 돕는 학습 도구입니다.
-        사용자는 단어, 뜻, 메모, 오답 내용 등을 직접 입력할 수 있습니다.
-      </p>
+    th {
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-weight: 750;
+    }
 
-      <h2>2. 개발자가 직접 수집하는 개인정보</h2>
-      <p>
-        본 앱은 회원가입, 로그인, 이름, 이메일 주소, 전화번호, 주소, 위치정보와 같은 개인정보를 개발자 서버로 직접 수집하지 않습니다.
-      </p>
-      <p>
-        사용자가 앱에 입력한 단어, 뜻, 메모, 오답노트, 플래시카드 내용은 기본적으로 사용자의 기기 내에 저장됩니다.
-        개발자는 해당 학습 내용을 별도의 서버로 전송하거나 열람하지 않습니다.
-      </p>
+    footer {
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+    }
 
-      <h2>3. 기기 내 저장 데이터</h2>
-      <p>
-        앱의 정상적인 기능 제공을 위해 다음과 같은 정보가 사용자의 기기 내에 저장될 수 있습니다.
-      </p>
-      <ul>
-        <li>사용자가 입력한 단어 및 뜻</li>
-        <li>플래시카드 및 단어장 데이터</li>
-        <li>오답노트 및 메모 데이터</li>
-        <li>언어 설정</li>
-        <li>다크모드 설정</li>
-        <li>학습 옵션 및 앱 설정</li>
-      </ul>
-      <p>
-        이러한 데이터는 앱 기능 제공을 위한 목적으로만 사용되며, 사용자가 앱 데이터를 삭제하거나 앱을 제거하면 함께 삭제될 수 있습니다.
-      </p>
+    footer p {
+      font-size: 13px;
+      margin: 6px 0;
+    }
 
-      <h2>4. 광고 및 제3자 서비스</h2>
-      <p>
-        본 앱은 무료 서비스 제공을 위해 Google AdMob 광고를 사용할 수 있습니다.
-        광고 제공 과정에서 Google 및 광고 파트너는 광고 식별자, 기기 정보, 광고 상호작용 정보, 대략적인 위치 정보 등 광고 제공 및 부정 사용 방지에 필요한 정보를 처리할 수 있습니다.
-      </p>
-      <p>
-        이러한 정보는 개발자가 직접 수집하는 정보가 아니며, Google AdMob 및 관련 제3자 서비스의 정책에 따라 처리됩니다.
-      </p>
+    @media (max-width: 600px) {
+      .container {
+        padding: 18px 12px 40px;
+      }
 
-      <h3>사용되는 제3자 서비스</h3>
-      <ul>
-        <li>Google AdMob</li>
-        <li>Google Play Services</li>
-      </ul>
+      .card {
+        padding: 20px 16px;
+        border-radius: 14px;
+        margin-bottom: 16px;
+      }
 
-      <p>Google의 개인정보 처리 방식은 아래 링크에서 확인할 수 있습니다.</p>
-      <ul>
-        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Policy</a></li>
-      </ul>
+      h1 {
+        font-size: 24px;
+      }
 
-      <h2>5. 음성 지원 기능</h2>
-      <p>
-        본 앱은 사용자가 입력한 단어와 문장을 음성으로 들을 수 있도록 기기의 텍스트 음성 변환 기능을 사용할 수 있습니다.
-        음성 재생은 사용자의 기기 또는 기기에 설치된 음성 엔진을 통해 처리될 수 있습니다.
-      </p>
-      <p>
-        앱은 음성 기능 제공을 위해 사용자가 입력한 텍스트를 기기의 음성 엔진에 전달할 수 있습니다.
-        사용 중인 기기, 운영체제, 음성 엔진 제공자에 따라 음성 처리 방식이 달라질 수 있습니다.
-      </p>
+      h2 {
+        font-size: 19px;
+      }
 
-      <h2>6. 데이터 공유</h2>
-      <p>
-        개발자는 사용자가 입력한 단어장, 플래시카드, 오답노트 내용을 제3자에게 판매하거나 공유하지 않습니다.
-      </p>
-      <p>
-        다만 광고 제공, 보안, 오류 방지, 법적 의무 준수를 위해 Google AdMob 등 제3자 서비스가 필요한 데이터를 처리할 수 있습니다.
-      </p>
+      h3 {
+        font-size: 16px;
+      }
 
-      <h2>7. 데이터 보관 및 삭제</h2>
-      <p>
-        사용자가 앱에 입력한 학습 데이터는 사용자의 기기 내에 저장됩니다.
-        사용자는 앱 내 기능, 기기 설정, 앱 데이터 삭제 또는 앱 제거를 통해 해당 데이터를 삭제할 수 있습니다.
-      </p>
-      <p>
-        개발자는 별도의 서버에 사용자의 학습 데이터를 저장하지 않으므로, 서버 기반 데이터 삭제 요청을 처리하지 않습니다.
-      </p>
+      .lang-buttons button {
+        flex: 1;
+      }
 
-      <h2>8. 어린이 개인정보</h2>
-      <p>
-        본 앱은 일반 사용자를 대상으로 제공되며, 만 13세 미만 아동을 주요 대상으로 하지 않습니다.
-        개발자는 고의로 아동의 개인정보를 수집하지 않습니다.
-      </p>
+      .notice,
+      .highlight,
+      .warning,
+      .service-box {
+        padding: 14px;
+      }
 
-      <h2>9. 저작권 및 사용자 입력 콘텐츠</h2>
-      <p>
-        사용자는 본인이 입력하는 단어, 문장, 메모, 오답노트 등의 콘텐츠에 대해 적절한 권리를 가지고 있어야 합니다.
-        타인의 저작권, 상표권, 개인정보, 기타 권리를 침해하는 내용을 입력하거나 사용하는 것은 사용자의 책임입니다.
-      </p>
-      <p>
-        개발자는 사용자가 직접 입력한 콘텐츠에 대해 책임을 지지 않으며, 해당 콘텐츠를 별도로 검토하거나 서버에 저장하지 않습니다.
-      </p>
-
-      <h2>10. 보안</h2>
-      <p>
-        본 앱은 사용자의 학습 데이터를 기기 내에 저장하며, 불필요한 개인정보 수집을 최소화하기 위해 노력합니다.
-        다만 어떠한 전자적 저장 방식도 100% 안전하다고 보장할 수는 없습니다.
-      </p>
-
-      <h2>11. 외부 링크</h2>
-      <p>
-        앱 내 광고 또는 추천 링크를 통해 외부 웹사이트나 다른 앱으로 이동할 수 있습니다.
-        외부 서비스의 개인정보 처리방침 및 콘텐츠에 대해서는 개발자가 책임지지 않습니다.
-        사용자는 외부 서비스를 이용하기 전에 해당 서비스의 정책을 확인해야 합니다.
-      </p>
-
-      <h2>12. 개인정보처리방침 변경</h2>
-      <p>
-        본 개인정보처리방침은 법령, Google Play 정책, 앱 기능 변경에 따라 수정될 수 있습니다.
-        변경 사항은 본 페이지에 게시되며, 상단의 최종 업데이트 날짜가 변경됩니다.
-      </p>
-
-      <h2>13. 문의 및 개발자 정보</h2>
-      <p>
-        본 앱의 개발자 정보, 문의 방법 및 지원 정보는 Google Play 스토어의 앱 등록정보에 표시된 개발자 정보를 참고해 주시기 바랍니다.
-      </p>
-      <p>
-        Developer: JCraft Studio<br />
-        Contact: Please refer to the developer contact information provided on the Google Play Store listing.
-      </p>
-
-      <p class="muted">
-        본 문서는 일반적인 개인정보처리방침 예시이며, 특정 국가 또는 지역의 법률 자문을 대체하지 않습니다.
-        필요한 경우 법률 전문가의 검토를 받으시기 바랍니다.
-      </p>
-    </div>
-
-    <div id="en" class="card hidden">
-      <h1>Privacy Policy</h1>
-
-      <p>
-        JCraft Studio values your privacy.
-        This Privacy Policy explains what information may be processed when you use the “My Vocabulary Flashcards” app
-        and how such information may be used.
-      </p>
-
-      <h2>1. App Features</h2>
-      <p>
-        This app is a study tool that allows users to create their own vocabulary books, flashcards, and mistake notes.
-        Users may enter words, meanings, notes, and study content directly into the app.
-      </p>
-
-      <h2>2. Personal Information Collected Directly by the Developer</h2>
-      <p>
-        This app does not require account registration or login.
-        The developer does not directly collect personal information such as name, email address, phone number, address, or precise location on its own server.
-      </p>
-      <p>
-        Words, meanings, notes, mistake notes, and flashcards entered by the user are generally stored locally on the user’s device.
-        The developer does not transmit or view this study content on a separate server.
-      </p>
-
-      <h2>3. Data Stored on the Device</h2>
-      <p>
-        To provide app functionality, the following data may be stored locally on the user’s device:
-      </p>
-      <ul>
-        <li>Words and meanings entered by the user</li>
-        <li>Flashcard and vocabulary deck data</li>
-        <li>Mistake notes and memo data</li>
-        <li>Language settings</li>
-        <li>Dark mode settings</li>
-        <li>Study options and app settings</li>
-      </ul>
-      <p>
-        This data is used only to provide app features.
-        It may be deleted when the user deletes app data or uninstalls the app.
-      </p>
-
-      <h2>4. Advertising and Third-Party Services</h2>
-      <p>
-        This app may use Google AdMob to provide free app services.
-        During ad delivery, Google and its advertising partners may process data such as advertising ID, device information,
-        ad interaction information, approximate location, and other data necessary for ad delivery, reporting, fraud prevention, and security.
-      </p>
-      <p>
-        This information is not directly collected by the developer and is processed according to the policies of Google AdMob and related third-party services.
-      </p>
-
-      <h3>Third-party services used</h3>
-      <ul>
-        <li>Google AdMob</li>
-        <li>Google Play Services</li>
-      </ul>
-
-      <p>You can review Google’s privacy practices through the links below:</p>
-      <ul>
-        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Policy</a></li>
-      </ul>
-
-      <h2>5. Voice Support Feature</h2>
-      <p>
-        This app may use the device’s text-to-speech feature to read aloud words and sentences entered by the user.
-        Voice output may be processed through the user’s device or the text-to-speech engine installed on the device.
-      </p>
-      <p>
-        To provide this feature, the app may send the entered text to the device’s speech engine.
-        The way speech is processed may vary depending on the device, operating system, and speech engine provider.
-      </p>
-
-      <h2>6. Data Sharing</h2>
-      <p>
-        The developer does not sell or share the vocabulary, flashcard, or mistake note content entered by users.
-      </p>
-      <p>
-        However, third-party services such as Google AdMob may process certain data for advertising, security, fraud prevention,
-        analytics, and legal compliance purposes.
-      </p>
-
-      <h2>7. Data Retention and Deletion</h2>
-      <p>
-        Study data entered by users is stored locally on the user’s device.
-        Users may delete this data through in-app features, device settings, app data deletion, or app uninstallation.
-      </p>
-      <p>
-        Since the developer does not store users’ study data on a separate server, server-based deletion requests for such data are not applicable.
-      </p>
-
-      <h2>8. Children’s Privacy</h2>
-      <p>
-        This app is intended for general audiences and is not primarily directed to children under the age of 13.
-        The developer does not knowingly collect personal information from children.
-      </p>
-
-      <h2>9. Copyright and User-Entered Content</h2>
-      <p>
-        Users are responsible for ensuring that they have the necessary rights to any words, sentences, notes, or study content they enter into the app.
-        Users must not enter or use content that infringes copyrights, trademarks, privacy rights, or other rights of third parties.
-      </p>
-      <p>
-        The developer is not responsible for user-entered content and does not separately review or store such content on its own server.
-      </p>
-
-      <h2>10. Security</h2>
-      <p>
-        This app stores study data locally on the device and seeks to minimize unnecessary collection of personal information.
-        However, no method of electronic storage or transmission can be guaranteed to be 100% secure.
-      </p>
-
-      <h2>11. External Links</h2>
-      <p>
-        The app may contain ads or recommendation links that lead to external websites or other apps.
-        The developer is not responsible for the privacy practices or content of external services.
-        Users should review the privacy policies of external services before using them.
-      </p>
-
-      <h2>12. Changes to This Privacy Policy</h2>
-      <p>
-        This Privacy Policy may be updated from time to time due to changes in laws, Google Play policies, third-party services, or app features.
-        Any changes will be posted on this page, and the “Last updated” date will be revised.
-      </p>
-
-      <h2>13. Contact and Developer Information</h2>
-      <p>
-        For developer information, contact methods, and support details for this app, please refer to the developer information shown on the app’s Google Play Store listing.
-      </p>
-      <p>
-        Developer: JCraft Studio<br />
-        Contact: Please refer to the developer contact information provided on the Google Play Store listing.
-      </p>
-
-      <p class="muted">
-        This document is provided as a general privacy policy template and does not constitute legal advice.
-        Please consult a qualified legal professional if necessary.
-      </p>
-    </div>
-  </div>
-
-  <script>
-    function showLang(lang) {
-      var ko = document.getElementById("ko");
-      var en = document.getElementById("en");
-      var btnKo = document.getElementById("btn-ko");
-      var btnEn = document.getElementById("btn-en");
-
-      if (lang === "ko") {
-        ko.classList.remove("hidden");
-        en.classList.add("hidden");
-        btnKo.classList.add("active");
-        btnEn.classList.remove("active");
-        document.documentElement.lang = "ko";
-      } else {
-        en.classList.remove("hidden");
-        ko.classList.add("hidden");
-        btnEn.classList.add("active");
-        btnKo.classList.remove("active");
-        document.documentElement.lang = "en";
+      body {
+        word-break: normal;
       }
     }
-  </script>
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      button {
+        transition: none;
+      }
+    }
+
+    @media print {
+      :root {
+        --background: #ffffff;
+        --surface: #ffffff;
+        --text: #111111;
+        --muted: #555555;
+        --border: #dddddd;
+        --primary-soft: #f5f5f5;
+      }
+
+      .container {
+        max-width: none;
+        padding: 0;
+      }
+
+      .card {
+        border: none;
+        box-shadow: none;
+        padding: 12px 0;
+      }
+
+      .lang-buttons,
+      .brand-icon {
+        display: none;
+      }
+
+      h1,
+      h2,
+      h3 {
+        break-after: avoid;
+      }
+
+      a {
+        color: inherit;
+      }
+    }
+  </style>
+
+  <noscript>
+    <style>
+      .lang-buttons {
+        display: none;
+      }
+    </style>
+  </noscript>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+
+  <header class="card">
+
+    <div class="brand">
+
+      <div class="brand-icon" aria-hidden="true">
+        Aa
+      </div>
+
+      <div>
+
+        <div class="brand-name">
+          My Vocabulary Flashcards
+        </div>
+
+        <div class="muted">
+          JCraft Studio
+        </div>
+
+      </div>
+
+    </div>
+
+    <h1 id="page-title">
+      Privacy Policy / 개인정보처리방침
+    </h1>
+
+    <p class="muted" id="updated-date">
+      Last updated: December 3, 2026 /
+      최종 수정일: 2026년 12월 3일
+    </p>
+
+    <nav class="lang-buttons"
+         aria-label="Language selection / 언어 선택">
+
+      <button
+        id="btn-ko"
+        class="active"
+        type="button"
+        aria-controls="ko"
+        aria-pressed="true">
+        한국어
+      </button>
+
+      <button
+        id="btn-en"
+        type="button"
+        aria-controls="en"
+        aria-pressed="false">
+        English
+      </button>
+
+    </nav>
+
+    <div class="notice">
+
+      <p lang="ko">
+        본 개인정보처리방침은 JCraft Studio가 제공하는
+        나만의 단어장 플래시카드 오답노트 앱에 적용됩니다.
+      </p>
+
+      <p lang="en">
+        This Privacy Policy applies to My Vocabulary
+        Flashcards, a vocabulary book, flashcard,
+        and mistake note study application
+        provided by JCraft Studio.
+      </p>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- ======================================= -->
+    <!-- KOREAN PRIVACY POLICY                   -->
+    <!-- ======================================= -->
+
+    <section
+      id="ko"
+      class="card"
+      lang="ko"
+      aria-labelledby="ko-title">
+
+      <h1 id="ko-title">
+        개인정보처리방침
+      </h1>
+
+      <p>
+        JCraft Studio(이하 "개발자")는
+        이용자의 개인정보를 중요하게 생각합니다.
+      </p>
+
+      <p>
+        본 개인정보처리방침은
+        나만의 단어장 플래시카드 오답노트
+        (My Vocabulary Flashcards, 이하 "앱")에서
+        처리될 수 있는 정보의 종류,
+        정보 이용 목적, 로컬 저장 방식,
+        제3자 광고 서비스, 음성 지원 기능,
+        연령 관련 보호 조치 및
+        이용자의 개인정보 보호 권리를 설명합니다.
+      </p>
+
+      <div class="highlight">
+
+        <strong>핵심 개인정보 보호 안내</strong>
+
+        <p>
+          이용자가 입력한 단어, 뜻, 문장,
+          메모, 플래시카드, 단어장 및 오답노트는
+          기본적으로 이용자의 기기 내부에
+          저장되도록 설계되었습니다.
+        </p>
+
+        <p>
+          개발자는 이용자의 학습 데이터를
+          수집하거나 동기화하기 위한
+          별도의 사용자 데이터 서버를
+          운영하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 이용자의 학습 내용을
+          광고 타기팅, 맞춤 광고 선정,
+          마케팅, 학습 능력 분석 또는
+          상업적인 이용자 프로파일링에
+          사용하지 않습니다.
+        </p>
+
+        <p>
+          광고 기능이 활성화된 배포본에서는
+          Unity LevelPlay를 광고 미디에이션 플랫폼으로,
+          Meta Audience Network를 광고 제공
+          네트워크로 사용합니다.
+        </p>
+
+        <p>
+          본 앱은 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위해
+          Google Play Age Signals API를
+          이용할 수 있습니다.
+        </p>
+
+        <p>
+          해당 연령 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 프로파일링, 분석 또는
+          연령별 광고 수익 분석에
+          사용하지 않습니다.
+        </p>
+
+        <p>
+          음성 읽기 기능을 이용하는 경우
+          이용자가 선택한 학습 텍스트가
+          기기에 설치된 음성 엔진으로
+          전달될 수 있습니다.
+        </p>
+
+      </div>
+
+      <p class="muted">
+        최종 수정일: 2026년 12월 3일
+      </p>
+
+      <!-- 1. APP FEATURES -->
+
+      <h2>1. 앱의 주요 기능</h2>
+
+      <p>
+        본 앱은 이용자가 직접 단어장,
+        플래시카드 및 오답노트를 만들고
+        반복 학습할 수 있도록 지원하는
+        일반적인 학습 도구입니다.
+      </p>
+
+      <p>
+        이용자는 자신의 학습 목적에 따라
+        단어, 뜻, 문장, 메모 및
+        오답 관련 내용을 직접 입력하고
+        관리할 수 있습니다.
+      </p>
+
+      <p>
+        앱에서 지원하는 주요 기능에는
+        다음과 같은 기능이 포함될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>나만의 단어장 생성 및 관리</li>
+        <li>단어 및 뜻 입력과 수정</li>
+        <li>플래시카드 생성 및 반복 학습</li>
+        <li>오답노트 및 학습 메모 관리</li>
+        <li>지원되는 학습 옵션 설정</li>
+        <li>텍스트 음성 변환을 통한 음성 읽기</li>
+        <li>언어 및 다크모드 설정</li>
+        <li>기타 지원되는 학습 편의 기능</li>
+      </ul>
+
+      <p>
+        본 앱은 별도의 개발자 운영 사용자 계정이나
+        회원가입 없이 기본 학습 기능을
+        이용할 수 있도록 설계되었습니다.
+      </p>
+
+      <p>
+        개발자는 앱의 학습 기능 제공을 위해
+        필요한 정보 처리를 최소화하고
+        이용자의 개인정보를 보호하기 위해
+        합리적으로 노력합니다.
+      </p>
+
+      <!-- 2. INFORMATION -->
+
+      <h2>2. 개발자가 직접 수집하는 개인정보</h2>
+
+      <h3>2.1 이용자가 입력하는 학습 정보</h3>
+
+      <p>
+        앱은 학습 기능을 제공하기 위해
+        이용자가 직접 입력한 다음 정보를
+        기기 내부에서 처리할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>단어 및 뜻</li>
+        <li>예문 및 학습 문장</li>
+        <li>단어장 및 플래시카드 내용</li>
+        <li>오답노트 내용</li>
+        <li>이용자가 작성한 메모</li>
+        <li>지원되는 학습 관련 기록 및 상태 정보</li>
+      </ul>
+
+      <p>
+        이러한 정보는 기본적으로 이용자의
+        기기 내부에서 처리하거나 저장됩니다.
+      </p>
+
+      <p>
+        개발자는 해당 학습 데이터를 수집하거나
+        동기화하기 위한 별도의 서버를 운영하지 않으며,
+        서버를 통해 이용자의 학습 내용을
+        직접 열람하거나 관리하지 않습니다.
+      </p>
+
+      <p>
+        다만 이용자가 음성 읽기 기능을
+        사용하는 경우에는 제5조에서 설명하는
+        음성 엔진의 데이터 처리가 발생할 수 있습니다.
+      </p>
+
+      <h3>2.2 직접 요구하지 않는 개인정보</h3>
+
+      <p>
+        본 앱은 기본 학습 기능을 제공하기 위해
+        다음 정보를 필수적으로 요구하지 않습니다.
+      </p>
+
+      <ul>
+        <li>이용자의 실제 이름</li>
+        <li>이메일 주소 및 전화번호</li>
+        <li>거주지 주소</li>
+        <li>주민등록번호 및 기타 개인식별번호</li>
+        <li>정확한 생년월일</li>
+        <li>신분증 또는 신분증 사진</li>
+        <li>정확한 GPS 위치 정보</li>
+        <li>학교명 및 학생 식별번호</li>
+        <li>직장명 및 사원번호</li>
+        <li>은행 계좌 및 결제정보</li>
+        <li>계정 비밀번호 및 인증정보</li>
+        <li>공식 시험 성적 및 교육기관 기록</li>
+      </ul>
+
+      <p>
+        이용자가 직접 작성하는 단어, 문장,
+        학습 메모 및 오답노트에
+        개인정보가 포함될 수 있으므로
+        불필요한 개인정보나 민감한 정보를
+        입력하지 않도록 주의하시기 바랍니다.
+      </p>
+
+      <h3>2.3 학습 데이터의 상업적 활용 제한</h3>
+
+      <div class="highlight">
+
+        <strong>이용자 학습 콘텐츠 보호</strong>
+
+        <p>
+          개발자는 이용자가 입력한 단어,
+          뜻, 문장, 단어장, 플래시카드,
+          오답노트, 메모 및 학습 기록을
+          광고 타기팅, 맞춤 광고 선정,
+          마케팅, 사용자 추적 또는
+          상업적인 사용자 프로파일링을 위해
+          광고 SDK에 직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 이러한 정보를 이용하여
+          이용자의 학습 능력, 언어 수준,
+          학업 성취도, 교육 수준,
+          관심 분야, 지적 능력 또는
+          개인적 특성을 상업적으로
+          분석하거나 추론하지 않습니다.
+        </p>
+
+        <p>
+          이용자의 학습 기록을 이용한
+          기기 내부의 학습 기능 제공과
+          상업적인 이용자 분석은 구분됩니다.
+        </p>
+
+      </div>
+
+      <h3>2.4 광고 관련 기술 정보</h3>
+
+      <p>
+        광고 기능이 활성화된 배포본에서는
+        Unity LevelPlay 및 Meta Audience Network가
+        광고 제공, 광고 성과 측정,
+        서비스 보안 및 부정행위 방지를 위해
+        일부 기기 정보와 광고 관련 기술 정보를
+        처리할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 정보의 처리 범위와 이용 목적은
+        제4조에서 자세히 설명합니다.
+      </p>
+
+      <h3>2.5 연령 관련 정보</h3>
+
+      <p>
+        본 앱은 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        Google Play Age Signals API에서 제공하는
+        연령대, 연령 관련 상태 및 관련 신호를
+        필요한 범위에서 처리할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통한 연령 확인이
+        불가능한 경우에는 관련 법령 및
+        플랫폼 요구사항이 허용하는 범위에서
+        이용자에게 성인 여부를 직접
+        확인하도록 요청할 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 이러한 연령 확인을 위해
+        정확한 생년월일, 주민등록번호,
+        신분증 또는 신분증 사진을
+        직접 요구하지 않습니다.
+      </p>
+
+      <p>
+        연령 관련 정보의 이용 목적,
+        보호 조치 및 처리 제한은
+        제8조에서 자세히 설명합니다.
+      </p>
+
+      <!-- 3. LOCAL DATA -->
+
+      <h2>3. 기기 내 저장 데이터</h2>
+
+      <h3>3.1 로컬 저장 정보</h3>
+
+      <p>
+        앱의 정상적인 기능 제공을 위해
+        다음과 같은 정보가 이용자의
+        기기 내부에 저장될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>이용자가 입력한 단어 및 뜻</li>
+        <li>예문 및 학습 문장</li>
+        <li>플래시카드 및 단어장 데이터</li>
+        <li>오답노트 및 메모 데이터</li>
+        <li>지원되는 학습 기록 및 학습 상태</li>
+        <li>선택한 언어 설정</li>
+        <li>다크모드 설정</li>
+        <li>학습 옵션 및 앱 환경설정</li>
+        <li>지원되는 음성 읽기 관련 설정</li>
+        <li>광고 표시 간격 및 빈도 관리 관련 상태값</li>
+        <li>연령 관련 보호 조치 적용에 필요한 상태값</li>
+      </ul>
+
+      <p>
+        학습 데이터는 이용자가 요청한
+        단어장 관리, 반복 학습,
+        플래시카드 및 오답노트 기능을
+        제공하기 위해 사용됩니다.
+      </p>
+
+      <p>
+        광고 관련 로컬 상태 정보는
+        일반적인 광고 표시 간격 및
+        빈도 관리에 사용될 수 있으며,
+        이용자의 학습 내용 자체와 구분됩니다.
+      </p>
+
+      <h3>3.2 정보 이용 목적</h3>
+
+      <ul>
+        <li>단어장 및 플래시카드 생성과 관리</li>
+        <li>이용자가 입력한 학습 내용 표시</li>
+        <li>오답노트 및 메모 관리</li>
+        <li>반복 학습 및 지원되는 학습 기능 제공</li>
+        <li>학습 환경설정 유지</li>
+        <li>음성 읽기 기능 제공</li>
+        <li>앱 기능 유지 및 오류 대응</li>
+        <li>관련 법령 준수 및 이용자 보호</li>
+      </ul>
+
+      <h3>3.3 데이터 관리 및 백업</h3>
+
+      <p>
+        이용자가 앱 데이터를 삭제하거나
+        앱을 제거하면 일반적으로
+        앱 전용 저장소의 데이터가 삭제됩니다.
+      </p>
+
+      <p>
+        다만 Android 운영체제의 백업 및
+        복원 설정에 따라 일부 데이터가
+        복원될 수 있습니다.
+      </p>
+
+      <p>
+        앱에서 직접 관리하는 로컬 데이터와
+        운영체제 또는 외부 서비스에서 관리하는
+        백업 데이터는 구분됩니다.
+      </p>
+
+      <div class="warning">
+
+        <strong>학습 데이터 손실 안내</strong>
+
+        <p>
+          앱 제거, 앱 데이터 초기화,
+          기기 변경, 운영체제 변경,
+          기기 분실 또는 저장소 오류로 인해
+          저장된 단어장, 플래시카드,
+          오답노트 및 학습 기록이
+          손실될 수 있습니다.
+        </p>
+
+        <p>
+          개발자는 이용자의 학습 데이터를
+          별도의 서버에 저장하지 않으므로,
+          로컬에서 삭제되거나 손실된 정보를
+          개발자 서버에서 직접 복구할 수 없습니다.
+        </p>
+
+        <p>
+          개발자는 모든 학습 데이터의
+          영구 보관 또는 자동 복원을
+          보장하지 않습니다.
+        </p>
+
+      </div>
+
+      <!-- 4. ADVERTISING -->
+
+      <h2>4. 광고 및 제3자 서비스</h2>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성은
+        무료 서비스 운영 및 지속적인 유지 관리를 위해
+        <strong>Unity LevelPlay</strong>를
+        광고 미디에이션 플랫폼으로 사용하고,
+        <strong>Meta Audience Network</strong>를
+        광고 제공 네트워크로 사용하는 방식입니다.
+      </p>
+
+      <h3>4.1 Unity LevelPlay</h3>
+
+      <p>
+        Unity LevelPlay는 앱 내 광고 요청,
+        광고 네트워크 연결, 광고 표시,
+        광고 관리 및 광고 성과 보고 등을
+        지원하는 광고 미디에이션 플랫폼입니다.
+      </p>
+
+      <p>
+        광고 제공 과정에서 일부 기기 정보,
+        광고 관련 기술 정보,
+        오류 진단 정보 및 서비스 보안 관련 정보가
+        처리될 수 있습니다.
+      </p>
+
+      <h3>4.2 Meta Audience Network</h3>
+
+      <p>
+        Meta Audience Network는
+        앱 내부에 광고를 제공하는
+        제3자 광고 네트워크입니다.
+      </p>
+
+      <p>
+        Meta 및 관련 광고 기술 협력사는
+        광고 제공, 광고 성과 측정,
+        법령에서 허용하는 광고 개인화,
+        서비스 운영, 보안 및
+        부정행위 방지 등을 위해
+        관련 기술 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 정보의 처리에는
+        Meta의 개인정보처리방침,
+        관련 서비스 요구사항 및
+        적용되는 법령이 적용됩니다.
+      </p>
+
+      <h3>4.3 광고 유형 및 표시 방식</h3>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성에서는
+        다음과 같은 광고 유형이 제공될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>배너 광고</li>
+        <li>전면 광고</li>
+      </ul>
+
+      <p>
+        배너 광고는 앱에서 지원하는
+        광고 표시 영역에 제공될 수 있습니다.
+      </p>
+
+      <p>
+        전면광고는 학습 기능 이용이 완료되거나
+        화면이 전환되는 등 자연스러운
+        기능 전환 시점에 표시될 수 있습니다.
+      </p>
+
+      <p>
+        과도한 전면광고 노출을 줄이기 위해
+        이전 전면광고 표시 이후
+        <strong>5분의 최소 표시 간격
+        (쿨다운)</strong>을 적용하도록
+        설계되었습니다.
+      </p>
+
+      <p>
+        광고 표시 가능 시점이 되더라도
+        광고가 반드시 표시되는 것은 아닙니다.
+      </p>
+
+      <p>
+        실제 광고 표시 여부는 광고 준비 상태,
+        네트워크 연결, 광고 표시 간격,
+        이용자 보호 조치 및
+        관련 광고 서비스 정책에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <div class="highlight">
+
+        <strong>광고와 기본 학습 기능의 분리</strong>
+
+        <p>
+          광고 요청이 실패하거나,
+          광고가 준비되지 않았거나,
+          광고 기능이 제한되는 경우에도
+          적용되는 법령 및 플랫폼 이용 요건의
+          범위에서 다음과 같은 기본 기능은
+          계속 이용할 수 있도록 설계되었습니다.
+        </p>
+
+        <ul>
+          <li>단어장 생성 및 관리</li>
+          <li>단어 및 뜻 입력과 수정</li>
+          <li>플래시카드 학습</li>
+          <li>오답노트 작성 및 관리</li>
+          <li>학습 메모 작성 및 관리</li>
+          <li>지원되는 음성 읽기 기능</li>
+          <li>학습 옵션 및 환경설정</li>
+        </ul>
+
+        <p>
+          광고 시청은 기본적인 학습 기능을
+          이용하기 위한 필수 조건이 아닙니다.
+        </p>
+
+        <p>
+          음성 읽기 기능의 실제 이용 가능 여부는
+          기기에 설치된 음성 엔진,
+          음성 데이터 및 네트워크 환경에 따라
+          달라질 수 있습니다.
+        </p>
+
+      </div>
+
+      <h3>4.4 광고 서비스에서 처리할 수 있는 정보</h3>
+
+      <p>
+        Unity LevelPlay, Meta Audience Network 및
+        관련 광고 기술 협력사는
+        SDK 구성, 이용 환경, 기기 설정,
+        개인정보 보호 선택 및 적용 법령에 따라
+        다음 정보를 처리할 수 있습니다.
+      </p>
+
+      <div class="table-wrap">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">정보 유형</th>
+              <th scope="col">처리될 수 있는 정보</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>광고 식별자</td>
+              <td>
+                Android 광고 ID 및
+                기타 허용된 식별자
+              </td>
+              <td>
+                광고 제공, 성과 측정 및 빈도 관리
+              </td>
+            </tr>
+
+            <tr>
+              <td>기기 정보</td>
+              <td>
+                기기 모델, 제조사,
+                운영체제 및 버전, 언어
+              </td>
+              <td>
+                광고 호환성 및 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>네트워크 정보</td>
+              <td>
+                IP 주소 및 네트워크 연결 정보
+              </td>
+              <td>
+                광고 제공 및 서비스 보안
+              </td>
+            </tr>
+
+            <tr>
+              <td>대략적인 지역 정보</td>
+              <td>
+                IP 주소 등을 통해 추정되는 지역
+              </td>
+              <td>
+                광고 제공 및 관련 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>앱 관련 정보</td>
+              <td>
+                앱 식별자, 앱 버전 및 SDK 정보
+              </td>
+              <td>
+                서비스 운영 및 호환성 유지
+              </td>
+            </tr>
+
+            <tr>
+              <td>광고 이벤트</td>
+              <td>
+                광고 요청, 노출, 클릭 및 상호작용
+              </td>
+              <td>
+                광고 제공 및 광고 성과 측정
+              </td>
+            </tr>
+
+            <tr>
+              <td>진단 정보</td>
+              <td>
+                SDK 오류, 충돌 및 성능 진단 정보
+              </td>
+              <td>
+                서비스 안정성 및 오류 대응
+              </td>
+            </tr>
+
+            <tr>
+              <td>보안 정보</td>
+              <td>
+                광고 사기, 비정상 활동 및
+                무효 트래픽 관련 정보
+              </td>
+              <td>
+                부정행위 방지 및 서비스 보안
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        위 항목은 처리될 수 있는 정보의 예시이며,
+        모든 이용 환경에서 모든 정보가
+        반드시 처리되는 것은 아닙니다.
+      </p>
+
+      <p>
+        실제 처리되는 정보는 SDK 버전 및 설정,
+        운영체제, 기기 환경,
+        개인정보 보호 선택,
+        이용자의 지역 및 관련 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        IP 주소 등을 통해 추정되는
+        대략적인 지역 정보는
+        기기의 정확한 GPS 위치 정보에
+        직접 접근하는 것과 구분됩니다.
+      </p>
+
+      <h3>4.5 광고 관련 정보의 이용 목적</h3>
+
+      <ul>
+        <li>광고 요청 및 광고 콘텐츠 제공</li>
+        <li>광고 표시 시점 및 빈도 관리</li>
+        <li>광고 성과 측정 및 보고</li>
+        <li>법령에서 허용하는 광고 개인화</li>
+        <li>광고 사기 및 무효 트래픽 방지</li>
+        <li>기술적 오류 진단 및 서비스 개선</li>
+        <li>서비스 보안 및 안정성 유지</li>
+        <li>관련 법적 의무 이행</li>
+      </ul>
+
+      <p>
+        개발자는 광고 플랫폼에서 제공하는
+        일반적인 광고 성과 보고서 및
+        집계된 광고 수익 통계를
+        확인할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 일반적인 광고 보고서의 이용은
+        Google Play Age Signals API에서 제공받는
+        연령 관련 정보의 처리와 구분됩니다.
+      </p>
+
+      <h3>4.6 학습 데이터 및 연령 정보의 광고 목적 사용 제한</h3>
+
+      <div class="highlight">
+
+        <strong>학습 콘텐츠 및 연령 정보 보호</strong>
+
+        <p>
+          개발자는 단어장, 플래시카드,
+          단어 및 뜻, 예문, 학습 문장,
+          메모, 오답노트 및 학습 기록을
+          광고 타기팅, 맞춤 광고 선정,
+          마케팅 또는 상업적인 사용자 분류를 위해
+          광고 SDK에 직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 Google Play Age Signals API에서
+          제공받은 연령 신호 및 앱에서 확인한
+          연령 상태를 Unity LevelPlay,
+          Meta Audience Network 또는
+          기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          해당 연령 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 추적, 사용자 프로파일링,
+          분석, 연령별 광고 수익 분석 또는
+          광고 수익 최적화에 사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <h3>4.7 제3자 서비스 및 공식 개인정보처리방침</h3>
+
+      <div class="service-box">
+
+        <strong>Unity LevelPlay</strong>
+
+        <p>
+          이용 목적: 광고 미디에이션,
+          광고 관리, 광고 성과 측정 및
+          관련 서비스 운영
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 게임 플레이어 및 앱 사용자 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 개인정보 보호 FAQ
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Meta Audience Network</strong>
+
+        <p>
+          이용 목적: 배너 및 전면광고 제공,
+          광고 성과 측정, 서비스 운영 및
+          부정행위 방지
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Google Play 및 Android</strong>
+
+        <p>
+          이용 목적: 앱 배포,
+          Google Play Services 및
+          관련 플랫폼 기능 제공
+        </p>
+
+        <strong>Google Play Age Signals API</strong>
+
+        <p>
+          이용 목적: 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API 공식 문서
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>기기 내 텍스트 음성 변환 엔진</strong>
+
+        <p>
+          이용 목적: 이용자가 선택한 단어 및
+          학습 문장의 음성 읽기 기능 제공
+        </p>
+
+        <p>
+          실제 이용되는 음성 엔진은
+          이용자의 기기, 운영체제,
+          설치된 음성 서비스 및
+          음성 엔진 설정에 따라 달라질 수 있습니다.
+        </p>
+
+        <p>
+          해당 음성 엔진에서 독립적으로 처리하는
+          정보에는 해당 제공업체의
+          개인정보처리방침 및
+          관련 이용조건이 적용될 수 있습니다.
+        </p>
+
+      </div>
+
+      <h3>4.8 광고 개인정보 보호 선택</h3>
+
+      <p>
+        이용자는 Android 및 광고 서비스에서
+        제공하는 개인정보 보호 기능을 통해
+        지원되는 광고 관련 선택 사항을
+        관리할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>Android 광고 ID 재설정 또는 삭제</li>
+        <li>지원되는 광고 개인화 설정 관리</li>
+        <li>광고 제공업체의 개인정보 보호 선택 기능 이용</li>
+        <li>관련 법령에 따른 개인정보 처리 동의 철회</li>
+        <li>관련 법령에 따른 처리 거부 및 제한</li>
+      </ul>
+
+      <p>
+        광고 개인화 설정을 변경하더라도
+        모든 광고가 중단되는 것은 아니며,
+        비개인화 광고가 표시될 수 있습니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의 또는
+        처리 거부 절차를 요구하는 경우에는
+        해당 법적 요구사항 및
+        이용자의 선택이 존중되어야 합니다.
+      </p>
+
+      <p>
+        연령 확인과 광고 관련 개인정보 처리 동의는
+        서로 구분되는 절차입니다.
+      </p>
+
+      <p>
+        성인 여부가 확인되었다는 사실만으로
+        관련 법령에서 별도로 요구하는
+        광고 개인정보 처리 동의가
+        충족되는 것은 아닙니다.
+      </p>
+
+      <h3>4.9 이전 앱 버전 및 무광고 구성</h3>
+
+      <p>
+        이전에 배포된 앱 버전에서는
+        Google AdMob 또는 기타 기존 광고 서비스와
+        다른 광고 표시 방식이
+        사용되었을 수 있습니다.
+      </p>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성에서는
+        Unity LevelPlay를 통한
+        Meta Audience Network의 배너 및
+        전면광고를 사용하며,
+        Google AdMob, Unity Ads 및
+        보상형 광고는 현재 광고 구성에
+        포함하지 않는 방식입니다.
+      </p>
+
+      <p>
+        이전 버전을 계속 사용하는 경우에는
+        해당 버전에 포함된 광고 서비스의
+        개인정보처리방침 및 정보 처리 방식이
+        적용될 수 있습니다.
+      </p>
+
+      <p>
+        이전 Google 광고 서비스와 관련된
+        개인정보 보호 자료는 다음 링크에서
+        확인할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://policies.google.com/technologies/ads"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 광고 관련 개인정보 보호 안내
+          </a>
+        </li>
+      </ul>
+
+      <p>
+        광고 기능이 비활성화된 배포본에서는
+        앱 코드에서 직접 수행하는
+        광고 SDK 초기화 호출,
+        광고 요청 및 광고 표시가
+        제한되도록 설계될 수 있습니다.
+      </p>
+
+      <p>
+        실제 광고 SDK 포함 여부,
+        SDK 자체 초기화 동작,
+        Android 권한 및 네트워크 통신 범위는
+        해당 배포 버전의 기술적 구성에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <!-- 5. TEXT TO SPEECH -->
+
+      <h2>5. 음성 지원 기능</h2>
+
+      <h3>5.1 텍스트 음성 변환 기능</h3>
+
+      <p>
+        본 앱은 이용자가 입력한 단어,
+        뜻 또는 학습 문장을 음성으로
+        들을 수 있도록 기기의 텍스트 음성 변환
+        (Text-to-Speech, 이하 "TTS") 기능을
+        사용할 수 있습니다.
+      </p>
+
+      <p>
+        음성 읽기 기능은 이용자의 기기 또는
+        기기에 설치된 음성 엔진을 통해
+        제공될 수 있습니다.
+      </p>
+
+      <p>
+        앱은 음성 기능 제공에 필요한 범위에서
+        이용자가 읽기를 요청한 텍스트를
+        운영체제 또는 기기에 설치된
+        음성 엔진으로 전달할 수 있습니다.
+      </p>
+
+      <h3>5.2 음성 엔진에서 처리할 수 있는 정보</h3>
+
+      <p>
+        실제 구현 방식과 음성 엔진 설정에 따라
+        다음 정보가 음성 읽기 기능을
+        제공하기 위해 처리될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>음성으로 읽을 단어 및 문장</li>
+        <li>선택한 언어 및 음성 언어 설정</li>
+        <li>지원되는 음성 재생 옵션</li>
+        <li>음성 출력에 필요한 기술적 설정값</li>
+        <li>음성 엔진의 동작 및 오류 관련 정보</li>
+      </ul>
+
+      <p>
+        실제 처리되는 정보는 운영체제,
+        이용자가 선택한 음성 엔진,
+        설치된 음성 데이터 및
+        해당 엔진의 기술적 구성에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <h3>5.3 오프라인 및 네트워크 기반 음성 처리</h3>
+
+      <div class="notice">
+
+        <strong>음성 엔진에 의한 외부 처리 안내</strong>
+
+        <p>
+          음성 엔진의 종류와 설정에 따라
+          텍스트 음성 변환 처리가
+          기기 내부에서 수행되거나
+          음성 엔진 제공업체가 운영하는
+          외부 서버를 통해 수행될 수 있습니다.
+        </p>
+
+        <p>
+          네트워크 기반 음성 엔진이나
+          온라인 음성 데이터를 사용하는 경우,
+          음성으로 읽을 텍스트 및
+          서비스 제공에 필요한 기술 정보가
+          해당 제공업체의 서버로
+          전송될 수 있습니다.
+        </p>
+
+        <p>
+          이러한 데이터 처리는
+          음성 읽기 기능을 제공하기 위한 것이며,
+          개발자가 이용자의 학습 데이터를
+          별도로 수집하거나 저장하는 것과
+          구분됩니다.
+        </p>
+
+        <p>
+          외부 음성 엔진이 처리하는 정보에는
+          해당 음성 엔진 제공업체의
+          개인정보처리방침, 데이터 처리 방식 및
+          관련 법령이 적용될 수 있습니다.
+        </p>
+
+      </div>
+
+      <h3>5.4 마이크 및 음성 녹음</h3>
+
+      <p>
+        텍스트 음성 변환 기능은
+        입력된 텍스트를 음성으로 출력하는 기능이며,
+        이용자의 실제 음성을 녹음하거나
+        음성을 텍스트로 변환하는 기능과 구분됩니다.
+      </p>
+
+      <p>
+        본 앱의 기본 TTS 음성 읽기 기능은
+        이용자의 마이크 접근 또는
+        실제 음성 녹음을 필수적으로
+        요구하지 않습니다.
+      </p>
+
+      <h3>5.5 음성 데이터의 광고 목적 사용 제한</h3>
+
+      <p>
+        개발자는 음성 읽기를 위해 처리되는
+        단어, 뜻, 예문, 학습 문장 및 메모를
+        광고 타기팅, 맞춤 광고 선정,
+        마케팅 또는 사용자 프로파일링을 위해
+        광고 SDK에 직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 음성 읽기 내용을 이용하여
+        이용자의 언어 능력, 교육 수준,
+        학습 성취도 또는 개인적 특성을
+        상업적으로 분석하지 않습니다.
+      </p>
+
+      <p>
+        Google Play Age Signals API에서 제공받은
+        연령 정보를 TTS 음성 엔진에
+        직접 전달하지 않으며,
+        연령 정보를 이용하여 상업적인 목적으로
+        음성 읽기 내용을 변경하거나
+        이용자를 분류하지 않습니다.
+      </p>
+
+      <h3>5.6 음성 엔진 관련 개인정보 보호 선택</h3>
+
+      <p>
+        이용자는 기기의 설정에서
+        사용 가능한 음성 엔진 및
+        텍스트 음성 변환 관련 옵션을
+        관리할 수 있습니다.
+      </p>
+
+      <p>
+        이용 가능한 경우 기기 내부에서
+        처리되는 오프라인 음성 엔진 또는
+        다운로드된 음성 데이터를
+        선택할 수 있습니다.
+      </p>
+
+      <p>
+        실제 음성 엔진 선택 기능은
+        기기, 운영체제 및 설치된
+        음성 서비스에 따라 달라질 수 있습니다.
+      </p>
+
+      <div class="warning">
+
+        <strong>민감한 학습 텍스트에 대한 주의사항</strong>
+
+        <p>
+          온라인 음성 엔진을 사용하는 경우
+          음성으로 변환할 텍스트가
+          외부 서버에서 처리될 수 있으므로
+          개인정보, 계정 비밀번호,
+          금융정보, 의료정보 또는
+          기타 민감한 내용이 포함된 텍스트의
+          음성 읽기 기능 사용에
+          주의하시기 바랍니다.
+        </p>
+
+        <p>
+          기기에서 음성이 재생되는 경우
+          주변에 있는 다른 사람이
+          해당 내용을 들을 수 있습니다.
+        </p>
+
+      </div>
+
+      <h3>5.7 음성 읽기 기능의 기술적 한계</h3>
+
+      <p>
+        음성 읽기 기능의 발음,
+        억양, 속도, 음질 및
+        지원 언어는 이용자의 기기와
+        음성 엔진에 따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 모든 단어 및 문장의
+        발음과 음성 출력이
+        항상 정확하다고 보장하지 않습니다.
+      </p>
+
+      <p>
+        음성 엔진이 설치되어 있지 않거나,
+        필요한 음성 데이터가 없거나,
+        외부 음성 서비스에 장애가 발생하면
+        음성 읽기 기능이 제한될 수 있습니다.
+      </p>
+
+      <p>
+        음성 읽기 기능을 이용하지 않더라도
+        지원되는 기본 단어장,
+        플래시카드 및 오답노트 기능은
+        계속 이용할 수 있도록 설계되었습니다.
+      </p>
+
+      <!-- 6. DATA SHARING -->
+
+      <h2>6. 데이터 공유 및 국외 처리</h2>
+
+      <h3>6.1 이용자 학습 콘텐츠</h3>
+
+      <p>
+        개발자는 이용자가 입력한 단어장,
+        플래시카드, 오답노트 및 학습 메모를
+        판매하거나 임대하지 않습니다.
+      </p>
+
+      <p>
+        해당 학습 데이터를 수집하거나
+        동기화하기 위한 별도의
+        개발자 운영 서버를 이용하지 않습니다.
+      </p>
+
+      <p>
+        다만 이용자가 요청한 음성 읽기 기능을
+        제공하기 위해 제5조에서 설명하는 방식으로
+        해당 텍스트가 음성 엔진에
+        전달될 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 학습 내용을 직접 복사하거나
+        화면 캡처 등의 방법으로 외부에 공유하는 경우,
+        해당 정보는 외부 서비스에서
+        별도로 처리될 수 있습니다.
+      </p>
+
+      <h3>6.2 광고 서비스 및 관련 제3자</h3>
+
+      <p>
+        Unity, Meta 및 관련 광고 기술 협력사는
+        광고 제공, 광고 성과 측정,
+        서비스 운영, 보안 및 부정행위 방지를 위해
+        일부 기기 정보와 광고 관련 기술 정보를
+        처리하거나 공유할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 정보는 적용되는 법령과
+        각 서비스 제공업체의 정책에 따라
+        광고주, 광고 기술 협력사,
+        계열사 및 서비스 제공업체와
+        공유될 수 있습니다.
+      </p>
+
+      <h3>6.3 연령 관련 정보의 제공 제한</h3>
+
+      <p>
+        개발자는 Google Play Age Signals API에서
+        제공받은 연령 신호 및 앱에서 확인한
+        연령 상태를 별도의 개발자 운영 서버로
+        전송하지 않습니다.
+      </p>
+
+      <p>
+        해당 정보를 Unity LevelPlay,
+        Meta Audience Network,
+        음성 엔진 또는 기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        관련 법령에서 제공을 요구하는 경우를
+        제외하고 Google Play Age Signals 정보를
+        다른 제3자에게 제공하지 않습니다.
+      </p>
+
+      <p>
+        연령 정보를 판매하거나 임대하거나
+        별도의 상업적 데이터 상품으로
+        제공하지 않습니다.
+      </p>
+
+      <h3>6.4 개인정보 국외 처리</h3>
+
+      <p>
+        Unity, Meta, Google 및
+        음성 엔진 제공업체 등
+        글로벌 서비스 제공업체는
+        자체 개인정보처리방침 및
+        관련 법령에 따라 이용자가 거주하는
+        국가 이외의 지역에서
+        관련 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        해당 서비스 제공업체는
+        서비스를 제공하기 위해 다른 국가에
+        위치한 서버, 계열사 또는
+        관련 서비스 제공업체를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        특히 네트워크 기반 음성 엔진을
+        이용하는 경우 이용자가 읽기를 요청한
+        텍스트가 해당 음성 서비스의
+        서버 위치 및 기술적 구성에 따라
+        국외에서 처리될 수 있습니다.
+      </p>
+
+      <p>
+        구체적인 개인정보 처리 국가,
+        국제 이전 방식, 보관 기간 및
+        보호 조치는 해당 서비스 제공업체의
+        공식 개인정보 보호 자료를
+        참고하시기 바랍니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 학습 데이터 또는
+        Google Play Age Signals 정보를
+        별도의 개발자 운영 서버에
+        저장하기 위해 국외로 전송하지 않습니다.
+      </p>
+
+      <h3>6.5 개인정보 처리의 법적 근거</h3>
+
+      <p>
+        개인정보 처리 목적 및 적용되는
+        개인정보 보호 법령에 따라
+        다음과 같은 법적 근거가
+        적용될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>이용자가 요청한 앱 기능의 제공</li>
+        <li>관련 법적 의무의 이행</li>
+        <li>법령에서 허용하는 정당한 이익</li>
+        <li>관련 법령에서 요구하는 이용자의 동의</li>
+      </ul>
+
+      <p>
+        구체적인 처리의 법적 근거는
+        처리되는 정보, 이용 목적,
+        이용자의 지역 및 적용 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의를 요구하는 경우
+        해당 처리를 시작하기 전에
+        적절한 동의 절차가 제공되어야 합니다.
+      </p>
+
+      <h3>6.6 법적 의무 및 적법한 요청</h3>
+
+      <p>
+        관련 법적 의무를 이행해야 하거나
+        적법한 요청에 대응해야 하는 경우에는
+        적용되는 법령 및 플랫폼 요구사항에 따라
+        필요한 범위에서 정보가 처리되거나
+        제공될 수 있습니다.
+      </p>
+
+      <!-- 7. RETENTION AND DELETION -->
+
+      <h2>7. 데이터 보관 및 삭제</h2>
+
+      <h3>7.1 로컬 학습 데이터</h3>
+
+      <p>
+        이용자가 앱에 입력한 단어장,
+        플래시카드, 오답노트, 메모 및
+        환경설정 정보는 이용자가 삭제하거나
+        앱 데이터가 제거될 때까지
+        기기 내부에 저장될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 다음 방법으로 로컬 데이터를
+        관리하거나 삭제할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>지원되는 단어 및 단어장 삭제 기능</li>
+        <li>지원되는 플래시카드 삭제 기능</li>
+        <li>지원되는 오답노트 및 메모 삭제 기능</li>
+        <li>지원되는 학습 기록 관리 기능</li>
+        <li>Android 설정에서 앱 데이터 삭제</li>
+        <li>앱 제거</li>
+      </ul>
+
+      <p>
+        앱 캐시만 삭제하는 경우에는
+        저장된 학습 데이터 및 환경설정이
+        모두 삭제되는 것은 아닐 수 있습니다.
+      </p>
+
+      <p>
+        Android 백업 및 복원 설정에 따라
+        일부 정보가 복원될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 별도의 학습 데이터 서버를
+        운영하지 않으므로
+        로컬에서 삭제한 학습 데이터를
+        서버에서 직접 복구할 수 없습니다.
+      </p>
+
+      <p>
+        본 앱은 별도의 개발자 운영
+        사용자 계정을 생성하지 않으므로
+        독립적인 계정 삭제 절차를
+        제공하지 않습니다.
+      </p>
+
+      <h3>7.2 음성 엔진 관련 정보</h3>
+
+      <p>
+        음성 엔진 제공업체가 독립적으로 처리하거나
+        보관하는 정보는 해당 제공업체의
+        개인정보처리방침, 데이터 보관 정책 및
+        관련 법령에 따라 관리됩니다.
+      </p>
+
+      <p>
+        앱의 학습 데이터를 삭제하거나
+        앱을 제거하더라도 음성 엔진에서
+        독립적으로 보관하는 정보가
+        자동으로 삭제되는 것은 아닙니다.
+      </p>
+
+      <h3>7.3 연령 관련 정보의 보관</h3>
+
+      <p>
+        연령 관련 정보는 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공에
+        필요한 범위에서 기기 내부에서
+        처리됩니다.
+      </p>
+
+      <p>
+        연령 관련 보호 조치를 적용하기 위해
+        필요한 경우 해당 상태 정보가
+        필요한 기간 동안 기기 내부에서
+        유지될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 Google Play Age Signals 정보를
+        저장하기 위한 별도의 외부 서버 또는
+        사용자 연령 데이터베이스를
+        운영하지 않습니다.
+      </p>
+
+      <h3>7.4 제3자 광고 및 플랫폼 정보</h3>
+
+      <p>
+        Unity, Meta, Google 및
+        관련 서비스 제공업체가
+        독립적으로 처리하는 정보는
+        해당 제공업체의 개인정보처리방침,
+        보관 정책 및 관련 법령에 따라
+        관리됩니다.
+      </p>
+
+      <p>
+        앱 데이터를 삭제하거나 앱을 제거하더라도
+        제3자 서비스에서 보유한 정보가
+        자동으로 삭제되는 것은 아닙니다.
+      </p>
+
+      <p>
+        제3자 서비스 관련 정보의 열람,
+        정정, 삭제 및 기타 개인정보 보호 요청은
+        해당 제공업체의 공식 개인정보 보호
+        절차를 참고할 수 있습니다.
+      </p>
+
+      <h3>7.5 이용자의 개인정보 보호 권리</h3>
+
+      <p>
+        이용자는 관련 개인정보 보호 법령에 따라
+        다음과 같은 권리를 행사할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보 처리 정보 및 열람 요청</li>
+        <li>개인정보 정정 및 삭제 요청</li>
+        <li>개인정보 처리 제한 또는 반대</li>
+        <li>동의를 근거로 하는 처리에 대한 동의 철회</li>
+        <li>해당하는 경우 개인정보 이동 요청</li>
+        <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+      </ul>
+
+      <p>
+        이용자의 구체적인 권리 및
+        행사 방법은 이용자의 거주 지역과
+        적용되는 법령에 따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        개발자가 처리하는 개인정보에 관한
+        권리 행사 및 문의는
+        제13조에서 안내하는 개발자 연락처를
+        이용하시기 바랍니다.
+      </p>
+
+      <h3>7.6 개인정보처리방침 웹페이지</h3>
+
+      <p>
+        본 개인정보처리방침 웹페이지는
+        이용자가 선택한 한국어 또는 영어
+        표시 언어를 기억하기 위해
+        브라우저의 Local Storage를
+        사용할 수 있습니다.
+      </p>
+
+      <p>
+        저장되는 언어 설정은 개인정보처리방침의
+        표시 언어를 유지하기 위한 것이며,
+        광고 타기팅, 이용자 추적,
+        사용자 프로파일링 또는
+        상업적 분석에 사용하지 않습니다.
+      </p>
+
+      <p>
+        본 HTML 자체에는 이용자를 추적하기 위한
+        별도의 광고 또는 분석 스크립트가
+        포함되어 있지 않습니다.
+      </p>
+
+      <p>
+        이용자는 브라우저의 사이트 데이터
+        삭제 기능을 이용하여
+        저장된 언어 설정을 제거할 수 있습니다.
+      </p>
+
+      <p>
+        다만 웹페이지를 제공하는 호스팅 서비스는
+        웹페이지 제공 및 보안을 위해
+        IP 주소와 접속 관련 기술 정보를
+        처리할 수 있습니다.
+      </p>
+
+      <!-- 8. CHILDREN AND AGE SIGNALS -->
+
+      <h2>8. 아동 및 미성년자 개인정보 보호</h2>
+
+      <p>
+        본 앱은 일반 이용자를 대상으로 하는
+        단어장 및 학습 유틸리티이며,
+        만 13세 미만의 아동을 주요 대상으로
+        설계된 서비스가 아닙니다.
+      </p>
+
+      <p>
+        개발자는 아동의 이름, 연락처, 주소,
+        학교 정보 또는 기타 직접 식별 가능한
+        개인정보를 고의적으로 수집하도록
+        앱을 설계하지 않았습니다.
+      </p>
+
+      <p>
+        다만 학습 도구의 특성상
+        다양한 연령대의 이용자가
+        앱을 이용할 수 있습니다.
+      </p>
+
+      <p>
+        실제 대상 이용자층, 콘텐츠 등급,
+        배포 지역 및 서비스 구성에 따라
+        관련 법령, Google Play 가족 정책 및
+        광고 서비스의 추가적인 보호 요건이
+        적용될 수 있습니다.
+      </p>
+
+      <h3>8.1 Google Play Age Signals API</h3>
+
+      <p>
+        본 앱은 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        Google Play Age Signals API를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play에서 제공하는 연령대,
+        연령 관련 상태 및 관련 신호는
+        해당 목적에 필요한 범위에서
+        이용자의 기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        연령 신호의 제공 여부와 내용은
+        이용자의 지역, Google Play 계정 상태,
+        플랫폼 설정 및 관련 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <h3>8.2 연령 확인 및 이용자 보호 조치</h3>
+
+      <p>
+        앱은 미성년자 보호를 목적으로
+        연령 관련 상태에 따라
+        광고 기능을 제한할 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 만 18세 미만으로 확인되거나
+        연령 확인이 필요한 상황에서
+        확인을 완료하지 못한 경우에는
+        제한이 적용되는 동안 앱에서 직접 수행하는
+        광고 SDK 초기화 호출,
+        광고 요청 및 광고 표시를
+        제한하도록 설계되었습니다.
+      </p>
+
+      <p>
+        연령 확인이 진행 중이거나,
+        연령 신호가 제공되지 않거나,
+        확인 과정에서 오류가 발생하는 경우에도
+        필요한 보호 조치가 적용될 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통한 연령 확인이
+        불가능한 경우에는 관련 법령 및
+        플랫폼 요구사항이 허용하는 범위에서
+        이용자에게 성인 여부를 직접
+        확인하도록 요청할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 자체 확인은 이용자가 직접
+        제공한 응답을 확인하는 방식이며,
+        관련 법령에서 요구하는 별도의
+        연령 검증 절차를 대체하지 않습니다.
+      </p>
+
+      <p>
+        연령 확인이 요구되지 않는 이용 환경에서의
+        광고 제공 여부는 적용되는 법령,
+        플랫폼 요구사항 및
+        앱의 보호 설정에 따라 결정될 수 있습니다.
+      </p>
+
+      <div class="highlight">
+
+        <strong>광고 제한과 기본 학습 기능 이용</strong>
+
+        <p>
+          연령 확인이 완료되지 않았거나
+          광고 기능이 제한되는 경우에도
+          관련 법령 및 플랫폼 이용 요건의
+          범위에서 다음과 같은 기본 기능은
+          계속 이용할 수 있도록 설계되었습니다.
+        </p>
+
+        <ul>
+          <li>단어장 생성 및 관리</li>
+          <li>단어 및 뜻 입력과 수정</li>
+          <li>플래시카드 반복 학습</li>
+          <li>오답노트 및 학습 메모 관리</li>
+          <li>지원되는 음성 읽기 기능</li>
+          <li>언어 및 다크모드 설정</li>
+          <li>기타 지원되는 학습 기능</li>
+        </ul>
+
+        <p>
+          이러한 보호 조치는 미성년자의
+          광고 노출을 제한하고
+          연령에 적합한 이용 환경을
+          제공하기 위한 것입니다.
+        </p>
+
+        <p>
+          광고 제한은 앱의 콘텐츠 등급,
+          법적 이용 가능 연령 또는
+          플랫폼에서 정한 이용 자격을
+          변경하는 것이 아닙니다.
+        </p>
+
+      </div>
+
+      <h3>8.3 연령 관련 정보의 사용 목적 및 제한</h3>
+
+      <div class="highlight">
+
+        <strong>연령 정보의 목적 외 사용 금지</strong>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를
+          관련 법령 준수 및 연령에 적합한
+          앱 이용 환경 제공을 위한 목적으로만
+          처리하며, 그 밖의 목적으로
+          사용하지 않습니다.
+        </p>
+
+        <p>
+          앱에서 적용하는 연령 관련 보호 조치에는
+          제8.2조에서 설명하는 미성년자의
+          광고 노출 제한이 포함됩니다.
+        </p>
+
+        <p>
+          해당 연령 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 추적, 사용자 프로파일링,
+          분석 또는 기타 무관한 상업적 목적으로
+          사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <p>
+        개발자는 연령 관련 정보의 처리 과정에서
+        다음과 같은 개인정보 보호 원칙을
+        적용합니다.
+      </p>
+
+      <ul>
+
+        <li>
+          연령 확인을 위해 정확한 생년월일,
+          주민등록번호, 신분증 또는 신분증 사진을
+          직접 수집하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 별도의 개발자 운영 서버로
+          전송하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 저장하기 위한
+          별도의 사용자 연령 데이터베이스를
+          운영하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호 또는 연령 확인 상태를
+          Unity LevelPlay, Meta Audience Network
+          또는 기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 TTS 음성 엔진에
+          직접 전달하지 않습니다.
+        </li>
+
+        <li>
+          관련 법령에서 제공을 요구하는 경우를
+          제외하고 연령 신호를
+          다른 제3자에게 제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 타기팅 또는
+          맞춤 광고 선정에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 마케팅,
+          사용자 추적 또는
+          사용자 프로파일링에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 일반적인 서비스 분석,
+          사용자 행동 분석 또는 이용 통계에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 연령별 광고 수익,
+          광고 클릭률 또는 광고 성과를
+          분석하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 수익 최적화 또는
+          상업적인 이용자 분류에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 광고 표시 빈도,
+          광고 배치 또는 광고 수익성을
+          상업적으로 최적화하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 판매하거나 임대하거나
+          별도의 상업적 데이터 상품으로
+          제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 단어장,
+          플래시카드, 학습 문장,
+          오답노트, 메모 또는
+          학습 기록과 결합하여
+          상업적인 이용자 프로파일을
+          생성하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 이용자의
+          지적 능력, 학습 능력, 언어 수준,
+          학업 성취도 또는 교육 수준을
+          분석하거나 추론하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 상업적인 목적으로
+          이용자의 학습 결과, 오답 기록,
+          단어장 또는 플래시카드 내용을
+          변경하거나 조작하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여
+          이용자의 구매 가능성,
+          유료 서비스 이용 가능성 또는
+          광고 반응 가능성을 분석하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용자의 법적 신원,
+          공식 학력, 교육기관 재학 여부 또는
+          학습 능력을 증명하는 수단으로
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 관련 정보의 처리를
+          관련 법령 준수 및 연령에 적합한
+          이용자 보호에 필요한 범위로
+          제한합니다.
+        </li>
+
+      </ul>
+
+      <h3>8.4 연령 확인과 광고 개인정보 동의의 구분</h3>
+
+      <p>
+        연령 확인 및 연령 관련 보호 조치와
+        광고 관련 개인정보 처리에 대한
+        동의 절차는 서로 구분됩니다.
+      </p>
+
+      <p>
+        성인 여부가 확인되었다는 사실만으로
+        관련 법령에서 요구하는
+        별도의 광고 개인정보 처리 동의가
+        충족되는 것은 아닙니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의,
+        처리 거부 또는 기타 개인정보 보호
+        선택 절차를 요구하는 경우
+        해당 요구사항 및 이용자의 선택이
+        존중되어야 합니다.
+      </p>
+
+      <h3>8.5 보호자 및 법정대리인</h3>
+
+      <p>
+        부모 또는 법정대리인은 Android 및
+        Google Play에서 제공하는
+        보호자 설정과 이용 제한 기능을
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        아동이 작성한 학습 자료에
+        개인정보 또는 민감한 정보가
+        포함되지 않도록 지도하고,
+        온라인 음성 엔진 사용 여부 및
+        외부 서비스 이용 환경을
+        확인할 수 있습니다.
+      </p>
+
+      <p>
+        아동 또는 미성년자의 개인정보 처리와
+        관련된 문제가 발견되는 경우
+        제13조에 안내된 개발자 연락처를 통해
+        문의할 수 있습니다.
+      </p>
+
+      <p>
+        관련 문제가 확인되는 경우
+        개발자는 적용되는 법령 및 절차에 따라
+        필요한 조치를 검토합니다.
+      </p>
+
+      <h3>8.6 Google 공식 개인정보 보호 안내</h3>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API 공식 문서
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- 9. COPYRIGHT AND USER CONTENT -->
+
+      <h2>9. 저작권 및 사용자 입력 콘텐츠</h2>
+
+      <h3>9.1 이용자가 입력한 콘텐츠</h3>
+
+      <p>
+        이용자는 자신이 입력하는 단어,
+        뜻, 문장, 예문, 메모, 플래시카드,
+        오답노트 및 기타 학습 콘텐츠에 대해
+        필요한 권리를 보유하거나
+        적법한 이용 권한을 가지고 있어야 합니다.
+      </p>
+
+      <p>
+        개발자는 이용자가 직접 생성하거나
+        입력한 학습 콘텐츠에 대해
+        별도의 소유권을 주장하지 않습니다.
+      </p>
+
+      <p>
+        학습 기능 및 음성 읽기 기능을 제공하기 위해
+        해당 콘텐츠를 필요한 범위에서
+        처리하는 것은 콘텐츠의 소유권이
+        개발자에게 이전되는 것을 의미하지 않습니다.
+      </p>
+
+      <h3>9.2 제3자 저작권 및 권리 보호</h3>
+
+      <p>
+        이용자는 학습 자료를 입력하거나
+        이용하는 과정에서 다음과 같은
+        제3자의 권리를 존중해야 합니다.
+      </p>
+
+      <ul>
+        <li>저작권 및 저작인접권</li>
+        <li>상표권 및 기타 지식재산권</li>
+        <li>개인정보 보호 권리</li>
+        <li>영업비밀 및 비밀유지 의무</li>
+        <li>교육 자료에 적용되는 이용조건</li>
+        <li>기타 관련 법령에서 보호하는 권리</li>
+      </ul>
+
+      <p>
+        타인의 저작물, 유료 교재,
+        시험 문제, 사전의 설명문,
+        비공개 학습 자료 또는
+        개인정보가 포함된 콘텐츠를
+        이용하는 경우 관련 법령 및
+        적용되는 이용조건을 준수해야 합니다.
+      </p>
+
+      <p>
+        앱에서 콘텐츠를 입력하거나
+        저장할 수 있다는 사실만으로
+        해당 콘텐츠를 복제, 배포 또는
+        외부에 공개할 법적 권한이
+        부여되는 것은 아닙니다.
+      </p>
+
+      <h3>9.3 학습 콘텐츠의 관리 및 검토</h3>
+
+      <p>
+        개발자는 이용자가 기기 내부에
+        입력하거나 저장한 학습 콘텐츠를
+        별도의 서버에서 수집하거나
+        지속적으로 검토하지 않습니다.
+      </p>
+
+      <p>
+        이용자가 입력한 콘텐츠의 적법성,
+        정확성 및 이용 권한에 관한 책임은
+        관련 법령에 따라 판단됩니다.
+      </p>
+
+      <p>
+        이용자는 타인의 권리를 침해하거나
+        관련 법령을 위반하는 목적으로
+        본 앱을 이용해서는 안 됩니다.
+      </p>
+
+      <h3>9.4 개발자의 지식재산권</h3>
+
+      <p>
+        앱 및 본 웹페이지를 위해
+        개발자가 독자적으로 제작한
+        프로그램 코드, 사용자 인터페이스,
+        디자인, 그래픽, 문구 및
+        자체 제작 콘텐츠에 관한 권리는
+        JCraft Studio 또는
+        정당한 권리자에게 귀속됩니다.
+      </p>
+
+      <p>
+        개발자는 일반적인 단어,
+        언어 표현, 문법 원리,
+        반복 학습 방식,
+        플래시카드의 일반적인 개념 및
+        교육 방법 자체에 대해
+        독점적인 소유권을 주장하지 않습니다.
+      </p>
+
+      <p>
+        Flutter, Unity, Unity LevelPlay,
+        Unity Ads, Meta, Meta Audience Network,
+        Google AdMob, Android,
+        Google Play 및 기타 제3자 기술과 상표는
+        각각의 정당한 권리자에게 귀속되며
+        적용되는 라이선스를 따릅니다.
+      </p>
+
+      <p>
+        제3자 기술 및 서비스 명칭의 사용은
+        관련 기술 또는 서비스를 설명하기 위한 것이며,
+        별도의 명시가 없는 한
+        공식적인 제휴, 승인, 보증 또는
+        후원을 의미하지 않습니다.
+      </p>
+
+      <h3>9.5 교육기관 및 공식 학습 서비스와의 관계</h3>
+
+      <p>
+        본 앱은 독립적으로 개발된
+        일반적인 학습 보조 도구입니다.
+      </p>
+
+      <p>
+        별도로 명시된 경우를 제외하고
+        특정 학교, 대학, 교육기관,
+        시험 시행기관, 출판사 또는
+        사전 제작업체의 공식 서비스가 아니며,
+        해당 기관의 공식적인 제휴,
+        승인 또는 후원을 의미하지 않습니다.
+      </p>
+
+      <h3>9.6 학습 결과 및 개발자의 책임 범위</h3>
+
+      <p>
+        본 앱은 이용자가 직접 입력한
+        학습 콘텐츠를 관리하고
+        반복 학습할 수 있도록 지원하는
+        일반적인 학습 보조 도구입니다.
+      </p>
+
+      <p>
+        개발자는 이용자가 입력한 단어의 뜻,
+        예문, 번역, 학습 문장,
+        오답노트 및 기타 학습 내용의
+        정확성과 완전성을 보장하지 않습니다.
+      </p>
+
+      <p>
+        본 앱의 사용이 특정 시험의 합격,
+        성적 향상, 자격증 취득,
+        언어 능력 향상 또는
+        특정 교육 성과를 보장하지 않습니다.
+      </p>
+
+      <p>
+        앱에서 제공하거나 이용자가 생성한
+        학습 기록은 공식 성적표,
+        학력 인증 또는 전문적인
+        교육 평가를 대체하지 않습니다.
+      </p>
+
+      <p>
+        학습 결과의 정확성, 발음 오류,
+        이용자가 입력한 콘텐츠,
+        데이터 손실, 외부 서비스 장애 또는
+        기술적 오류와 관련된 책임은
+        적용되는 법령에 따라 판단됩니다.
+      </p>
+
+      <p>
+        개발자의 책임은 관련 법령에서
+        허용하는 범위 내에서만
+        제한될 수 있습니다.
+      </p>
+
+      <p>
+        본 개인정보처리방침의 어떠한 내용도
+        관련 법령상 배제하거나 제한할 수 없는
+        이용자의 권리, 개인정보 보호 의무 또는
+        개발자의 책임을 면제하거나
+        제한하지 않습니다.
+      </p>
+
+      <!-- 10. SECURITY -->
+
+      <h2>10. 보안</h2>
+
+      <h3>10.1 개인정보 보호 조치</h3>
+
+      <p>
+        개발자는 이용자의 학습 데이터를
+        기기 내부에서 관리하도록 설계하고,
+        불필요한 개인정보 처리와
+        권한 요청을 최소화하기 위해
+        노력합니다.
+      </p>
+
+      <p>
+        로컬 학습 기록 및 환경설정은
+        Android에서 제공하는
+        앱 전용 저장 영역을 이용하여
+        관리되도록 설계되었습니다.
+      </p>
+
+      <p>
+        광고 및 관련 플랫폼 서비스와의
+        통신에는 해당 서비스에서 제공하는
+        보안 통신 방식과 Android 운영체제의
+        보안 기능이 적용될 수 있습니다.
+      </p>
+
+      <h3>10.2 앱 권한 및 이용 목적</h3>
+
+      <p>
+        앱은 구현된 기능, 음성 지원,
+        광고 제공 및 관련 플랫폼 기능에
+        필요한 권한을 사용할 수 있습니다.
+      </p>
+
+      <div class="table-wrap">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">권한</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>
+                <code>android.permission.INTERNET</code>
+              </td>
+              <td>
+                광고 요청, 관련 플랫폼 서비스 및
+                필요한 네트워크 통신
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>android.permission.ACCESS_NETWORK_STATE</code>
+              </td>
+              <td>
+                지원되는 경우
+                네트워크 연결 상태 확인
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>com.google.android.gms.permission.AD_ID</code>
+              </td>
+              <td>
+                운영체제 및 관련 정책에서 허용하는
+                광고 식별자 관련 접근
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        실제 권한 포함 여부 및 사용 범위는
+        앱 버전, Android 버전,
+        광고 SDK 구성, 음성 엔진 및
+        기기 설정에 따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        기본적인 단어장 및 플래시카드 기능은
+        인터넷 연결 없이 이용할 수 있도록
+        설계되었습니다.
+      </p>
+
+      <p>
+        다만 광고 제공, 일부 플랫폼 기능 및
+        네트워크 기반 음성 엔진을 이용하는 경우
+        인터넷 연결이 필요할 수 있습니다.
+      </p>
+
+      <p>
+        기본 학습 기능을 제공하기 위해
+        연락처, 카메라, 마이크 또는
+        정확한 GPS 위치 정보에 대한 접근을
+        필수적으로 요구하지 않습니다.
+      </p>
+
+      <h3>10.3 학습 데이터의 안전한 관리</h3>
+
+      <div class="warning">
+
+        <strong>개인정보 및 학습 자료 관리 안내</strong>
+
+        <p>
+          이용자는 단어장, 플래시카드,
+          메모 및 오답노트에 불필요한
+          개인정보, 계정 비밀번호,
+          금융정보, 의료정보,
+          타인의 개인정보 또는
+          비밀유지 의무가 있는 정보를
+          입력하지 않도록 주의하시기 바랍니다.
+        </p>
+
+        <p>
+          저장된 학습 자료는 이용자의 기기 또는
+          앱 화면에 접근할 수 있는
+          다른 사람에게 노출될 수 있습니다.
+        </p>
+
+        <p>
+          공유 기기 사용, 화면 캡처,
+          외부 공유 및 음성 읽기 기능을
+          이용할 때에는 정보의 공개 범위와
+          기기 접근 권한을 적절하게
+          관리하시기 바랍니다.
+        </p>
+
+      </div>
+
+      <h3>10.4 보안의 기술적 한계</h3>
+
+      <p>
+        어떠한 전자적 저장 방식이나
+        인터넷 통신 방식도 모든 보안 위험으로부터
+        완전한 보호를 보장할 수는 없습니다.
+      </p>
+
+      <p>
+        기기 분실, 악성 앱,
+        운영체제 취약점, 저장소 오류,
+        외부 서비스 장애 또는 이용자의 실수로 인해
+        정보 노출이나 데이터 손실이
+        발생할 수 있습니다.
+      </p>
+
+      <p>
+        제3자 SDK 및 음성 엔진이 처리하는
+        정보에는 해당 서비스 제공업체의
+        보안 정책 및 기술적 보호 조치가
+        적용될 수 있습니다.
+      </p>
+
+      <p>
+        이는 관련 법령에 따라 개발자가 부담하는
+        개인정보 보호 의무를
+        배제하는 것을 의미하지 않습니다.
+      </p>
+
+      <!-- 11. EXTERNAL LINKS -->
+
+      <h2>11. 외부 링크 및 제3자 정책</h2>
+
+      <p>
+        앱 내 광고, 추천 링크 또는
+        지원되는 외부 연결 기능을 통해
+        외부 웹사이트나 다른 앱으로
+        이동할 수 있습니다.
+      </p>
+
+      <p>
+        외부 서비스로 이동한 이후에는
+        해당 서비스 제공업체의
+        개인정보처리방침, 이용약관 및
+        관련 법령이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        외부 광고 콘텐츠 또는 링크가
+        개발자의 추천, 승인 또는
+        해당 서비스에 대한 보증을
+        의미하는 것은 아닙니다.
+      </p>
+
+      <p>
+        이용자는 외부 서비스에 개인정보,
+        결제정보 또는 학습 콘텐츠를 제공하기 전에
+        해당 서비스의 신뢰성 및
+        개인정보 처리 방식을
+        별도로 확인하시기 바랍니다.
+      </p>
+
+      <div class="table-wrap">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">서비스</th>
+              <th scope="col">이용 목적</th>
+              <th scope="col">공식 안내</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Unity LevelPlay</td>
+              <td>광고 미디에이션 및 관리</td>
+              <td>
+                <a href="https://unity.com/legal/privacy-policy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Meta Audience Network</td>
+              <td>배너 및 전면광고 제공</td>
+              <td>
+                <a href="https://www.facebook.com/privacy/policy/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play 및 Android</td>
+              <td>앱 배포 및 플랫폼 서비스</td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play Age Signals API</td>
+              <td>법령 준수 및 연령에 적합한 이용 환경 제공</td>
+              <td>
+                <a href="https://developer.android.com/google/play/age-signals/overview"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  공식 개발자 문서
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>텍스트 음성 변환 엔진</td>
+              <td>단어 및 학습 문장의 음성 읽기</td>
+              <td>
+                이용 중인 음성 엔진 제공업체의
+                개인정보처리방침 참고
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        개발자는 외부 광고주,
+        외부 웹사이트 및 제3자 서비스의
+        모든 콘텐츠와 독립적인
+        개인정보 처리 방식을
+        직접 통제하지 않습니다.
+      </p>
+
+      <p>
+        다만 이러한 안내가 관련 법령 및
+        플랫폼 요구사항에 따라 개발자가 부담하는
+        의무와 책임을 배제하는 것은 아닙니다.
+      </p>
+
+      <!-- 12. CHANGES -->
+
+      <h2>12. 개인정보처리방침 변경</h2>
+
+      <p>
+        본 개인정보처리방침은 다음과 같은
+        변경사항이 발생하는 경우
+        수정될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>관련 개인정보 보호 법령 변경</li>
+        <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+        <li>단어장 및 학습 기능 변경</li>
+        <li>로컬 데이터 저장 방식 변경</li>
+        <li>텍스트 음성 변환 및 음성 엔진 이용 방식 변경</li>
+        <li>광고 SDK 및 광고 네트워크 변경</li>
+        <li>광고 유형 및 광고 표시 방식 변경</li>
+        <li>연령 관련 정보 처리 방식 변경</li>
+        <li>연령 관련 보호 조치 변경</li>
+        <li>앱 권한 및 개인정보 처리 방식 변경</li>
+      </ul>
+
+      <p>
+        변경된 개인정보처리방침은
+        본 페이지에 게시하며
+        최종 수정일을 갱신합니다.
+      </p>
+
+      <p>
+        관련 법령에서 요구하는 경우
+        중요한 변경사항에 대한 추가 안내 또는
+        동의 절차가 제공되어야 합니다.
+      </p>
+
+      <p>
+        향후 앱 기능, 광고 SDK,
+        음성 엔진 이용 방식,
+        연령 관련 정보 처리 방식 또는
+        앱 권한이 변경되는 경우
+        본 개인정보처리방침 및
+        Google Play 데이터 보안 공개 내용을
+        실제 앱 구성에 맞게
+        검토하고 갱신합니다.
+      </p>
+
+      <p>
+        본 개정에서는 Unity LevelPlay 및
+        Meta Audience Network 광고 구성,
+        Google Play Age Signals API,
+        연령 정보의 목적 외 사용 금지,
+        광고 표시 간격, 학습 데이터 보호,
+        TTS 음성 엔진의 개인정보 처리,
+        개인정보 국외 처리,
+        이용자의 개인정보 보호 권리 및
+        개발자의 책임 범위에 관한 내용을
+        반영했습니다.
+      </p>
+
+      <p class="muted">
+        이전 수정일: 2026년 7월 1일
+      </p>
+
+      <p>
+        <strong>
+          최종 수정일: 2026년 12월 3일
+        </strong>
+      </p>
+
+      <!-- 13. CONTACT -->
+
+      <h2>13. 문의 및 개발자 정보</h2>
+
+      <div class="service-box">
+
+        <p>
+          <strong>개발자:</strong>
+          JCraft Studio
+        </p>
+
+        <p>
+          <strong>앱:</strong>
+          나만의 단어장 플래시카드 오답노트
+          (My Vocabulary Flashcards)
+        </p>
+
+        <p>
+          개인정보처리방침, 개인정보 처리,
+          데이터 삭제, 광고 관련 개인정보 보호,
+          연령 관련 보호 조치 및
+          음성 지원 기능과 관련된 문의는
+          Google Play 스토어에 게시된
+          개발자 연락처를 통해
+          제출할 수 있습니다.
+        </p>
+
+        <p>
+          <strong>
+            Google Play 스토어 →
+            해당 앱 상세 페이지 →
+            앱 지원 또는 개발자 연락처
+          </strong>
+        </p>
+
+        <p>
+          최신 개발자 연락처 및
+          개인정보 문의 이메일 주소는
+          해당 앱의 Google Play 등록정보를
+          참고하시기 바랍니다.
+        </p>
+
+      </div>
+
+      <p>
+        다음 사항에 관한 문의도
+        해당 개발자 연락처를 통해
+        제출할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보처리방침 관련 문의</li>
+        <li>단어장 및 학습 데이터 처리</li>
+        <li>플래시카드 및 오답노트 데이터 관리</li>
+        <li>로컬 데이터 삭제 관련 문의</li>
+        <li>음성 엔진 및 TTS 관련 개인정보 보호</li>
+        <li>개인정보 보호 권리 행사</li>
+        <li>광고 관련 개인정보 보호</li>
+        <li>연령 관련 정보 및 보호 조치</li>
+        <li>아동 및 미성년자 개인정보 보호</li>
+        <li>앱 기능 및 기술적 오류 관련 문의</li>
+        <li>저작권 및 기타 권리 관련 문의</li>
+      </ul>
+
+      <p>
+        이용자가 문의 과정에서 자발적으로
+        제공한 연락처 및 문의 내용은
+        해당 문의에 대응하고 관련 법적 의무를
+        이행하기 위해 필요한 범위에서
+        처리될 수 있습니다.
+      </p>
+
+      <p>
+        문의 내용 및 관련 개인정보는
+        문의 대응과 법적 의무 이행에
+        필요한 기간 동안 보관될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 문의 과정에서 불필요한
+        개인정보, 계정 비밀번호,
+        주민등록번호, 금융정보,
+        비공개 학습 자료 또는
+        타인의 개인정보가 포함된 콘텐츠를
+        전송하지 않도록 주의하시기 바랍니다.
+      </p>
+
+      <p>
+        Unity, Meta, Google 또는
+        음성 엔진 제공업체가 독립적으로 처리하는
+        개인정보에 관한 요청은
+        해당 제공업체의 공식 개인정보 보호
+        절차를 참고할 수 있습니다.
+      </p>
+
+      <p class="muted">
+        본 개인정보처리방침은 앱의 개인정보 처리
+        방식을 설명하기 위한 문서이며,
+        관련 법령에서 보장하는 이용자의
+        개인정보 보호 권리를 제한하지 않습니다.
+      </p>
+
+    </section>
+
+    <!-- ======================================= -->
+    <!-- ENGLISH PRIVACY POLICY                  -->
+    <!-- ======================================= -->
+
+    <section
+      id="en"
+      class="card"
+      lang="en"
+      aria-labelledby="en-title">
+
+      <h1 id="en-title">
+        Privacy Policy
+      </h1>
+
+      <p>
+        JCraft Studio (the "Developer",
+        "we", "us", or "our")
+        values user privacy.
+      </p>
+
+      <p>
+        This Privacy Policy explains how information
+        may be processed in My Vocabulary Flashcards
+        (the "App"), including information categories,
+        processing purposes, local storage,
+        third-party advertising services,
+        text-to-speech functionality,
+        age-related safeguards,
+        and users' privacy rights.
+      </p>
+
+      <div class="highlight">
+
+        <strong>Important Privacy Information</strong>
+
+        <p>
+          Words, meanings, sentences, notes,
+          vocabulary books, flashcards,
+          and mistake notes entered by users
+          are generally designed to be stored locally
+          on the user's device.
+        </p>
+
+        <p>
+          The Developer does not operate
+          a separate user data server to collect
+          or synchronize users' study content.
+        </p>
+
+        <p>
+          The Developer does not use study content
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, learning ability analysis,
+          or commercial user profiling.
+        </p>
+
+        <p>
+          Advertising-enabled releases use
+          Unity LevelPlay as the advertising
+          mediation platform and
+          Meta Audience Network as
+          the advertising delivery network.
+        </p>
+
+        <p>
+          The App may use the Google Play Age Signals API
+          to support compliance with applicable laws
+          and the provision of
+          age-appropriate App experiences.
+        </p>
+
+        <p>
+          Such age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user profiling, analytics,
+          or age-based advertising revenue analysis.
+        </p>
+
+        <p>
+          When text-to-speech functionality is used,
+          selected study text may be provided
+          to a speech engine installed on the device.
+        </p>
+
+      </div>
+
+      <p class="muted">
+        Last updated: December 3, 2026
+      </p>
+
+      <!-- 1. APP FEATURES -->
+
+      <h2>1. App Features</h2>
+
+      <p>
+        The App is a general-purpose study tool
+        that allows users to create and manage
+        vocabulary books, flashcards,
+        and mistake notes for repeated learning.
+      </p>
+
+      <p>
+        Users may enter and manage words,
+        meanings, sentences, notes,
+        and mistake-related study content
+        according to their own learning purposes.
+      </p>
+
+      <p>
+        Supported App features may include:
+      </p>
+
+      <ul>
+        <li>Creating and managing personal vocabulary books.</li>
+        <li>Entering and editing words and meanings.</li>
+        <li>Creating flashcards and practicing repeated learning.</li>
+        <li>Managing mistake notes and study memos.</li>
+        <li>Managing supported learning options.</li>
+        <li>Reading text aloud through text-to-speech.</li>
+        <li>Managing language and dark mode preferences.</li>
+        <li>Other supported learning-related features.</li>
+      </ul>
+
+      <p>
+        The App is designed to provide
+        core study functionality without requiring
+        separate developer-operated accounts
+        or user registration.
+      </p>
+
+      <p>
+        The Developer makes reasonable efforts
+        to minimize information processing necessary
+        to provide App functionality
+        and protect user privacy.
+      </p>
+
+      <!-- 2. INFORMATION -->
+
+      <h2>2. Personal Information Processed by the Developer</h2>
+
+      <h3>2.1 User-Entered Study Information</h3>
+
+      <p>
+        The App may process the following
+        user-entered information locally
+        to provide study functionality:
+      </p>
+
+      <ul>
+        <li>Words and meanings.</li>
+        <li>Example sentences and study text.</li>
+        <li>Vocabulary books and flashcard content.</li>
+        <li>Mistake note content.</li>
+        <li>User-created memos.</li>
+        <li>Supported study records and status information.</li>
+      </ul>
+
+      <p>
+        Such information is generally processed
+        or stored locally on the user's device.
+      </p>
+
+      <p>
+        The Developer does not operate
+        a separate server to collect or synchronize
+        such study information
+        and does not directly access or manage
+        users' study content through such a server.
+      </p>
+
+      <p>
+        However, using text-to-speech functionality
+        may involve speech engine processing
+        as described in Section 5.
+      </p>
+
+      <h3>2.2 Personal Information Not Directly Required</h3>
+
+      <p>
+        The App does not require the following
+        information to provide its core study features:
+      </p>
+
+      <ul>
+        <li>Users' real names.</li>
+        <li>Email addresses and telephone numbers.</li>
+        <li>Residential addresses.</li>
+        <li>Government identification numbers.</li>
+        <li>Exact dates of birth.</li>
+        <li>Identity documents or photographs of identity documents.</li>
+        <li>Precise GPS location information.</li>
+        <li>School names and student identification numbers.</li>
+        <li>Employer names and employee identification numbers.</li>
+        <li>Bank account and payment information.</li>
+        <li>Account passwords and authentication credentials.</li>
+        <li>Official examination results or educational institution records.</li>
+      </ul>
+
+      <p>
+        Because user-entered words, sentences,
+        study memos, and mistake notes
+        may contain personal information,
+        users should avoid entering unnecessary
+        personal or sensitive information.
+      </p>
+
+      <h3>2.3 Restrictions on Commercial Use of Study Information</h3>
+
+      <div class="highlight">
+
+        <strong>Protection of User Study Content</strong>
+
+        <p>
+          The Developer does not directly provide
+          words, meanings, sentences,
+          vocabulary books, flashcards,
+          mistake notes, memos, or study records
+          to advertising SDKs
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, tracking,
+          or commercial user profiling.
+        </p>
+
+        <p>
+          The Developer does not use such information
+          to commercially analyze or infer
+          users' learning abilities,
+          language proficiency,
+          academic achievement,
+          educational levels, interests,
+          intellectual abilities,
+          or personal characteristics.
+        </p>
+
+        <p>
+          Local processing of study records
+          to provide requested learning functionality
+          is distinct from commercial user profiling.
+        </p>
+
+      </div>
+
+      <h3>2.4 Advertising-Related Technical Information</h3>
+
+      <p>
+        Advertising-enabled releases may use
+        Unity LevelPlay and Meta Audience Network,
+        which may process certain device
+        and advertising-related technical information
+        for advertisement delivery,
+        performance measurement,
+        security, and fraud prevention.
+      </p>
+
+      <p>
+        Additional information regarding
+        advertising data and processing purposes
+        is provided in Section 4.
+      </p>
+
+      <h3>2.5 Age-Related Information</h3>
+
+      <p>
+        The App may process age ranges,
+        age-related status information,
+        and related signals provided through
+        the Google Play Age Signals API
+        to support legal compliance
+        and age-appropriate App experiences.
+      </p>
+
+      <p>
+        If age confirmation through Google Play
+        is unavailable, users may be asked
+        to confirm whether they are adults,
+        where permitted by applicable laws
+        and platform requirements.
+      </p>
+
+      <p>
+        The Developer does not directly request
+        exact dates of birth,
+        government identification numbers,
+        identity documents,
+        or photographs of identity documents
+        for this purpose.
+      </p>
+
+      <p>
+        Processing purposes, protective measures,
+        and restrictions are described in Section 8.
+      </p>
+
+      <!-- 3. LOCAL DATA -->
+
+      <h2>3. Data Stored on the Device</h2>
+
+      <h3>3.1 Locally Stored Information</h3>
+
+      <p>
+        The following information may be stored
+        locally on the user's device
+        to provide App functionality:
+      </p>
+
+      <ul>
+        <li>Words and meanings entered by the user.</li>
+        <li>Example sentences and study text.</li>
+        <li>Vocabulary deck and flashcard data.</li>
+        <li>Mistake notes and memo data.</li>
+        <li>Supported study records and learning status.</li>
+        <li>Language preferences.</li>
+        <li>Dark mode settings.</li>
+        <li>Study options and App preferences.</li>
+        <li>Supported text-to-speech settings.</li>
+        <li>Local advertising interval and frequency values.</li>
+        <li>Local status values necessary for age-related safeguards.</li>
+      </ul>
+
+      <p>
+        Study information is used to provide
+        requested vocabulary management,
+        repeated learning, flashcard,
+        and mistake note functionality.
+      </p>
+
+      <p>
+        Ordinary local advertising state information
+        may be used to manage advertising intervals
+        and frequency and is distinct
+        from the user's study content itself.
+      </p>
+
+      <h3>3.2 Processing Purposes</h3>
+
+      <ul>
+        <li>Creating and managing vocabulary books and flashcards.</li>
+        <li>Displaying user-entered study content.</li>
+        <li>Managing mistake notes and study memos.</li>
+        <li>Providing repeated learning and supported study features.</li>
+        <li>Maintaining study preferences.</li>
+        <li>Providing text-to-speech functionality.</li>
+        <li>App maintenance and technical troubleshooting.</li>
+        <li>Compliance with applicable laws and user protection.</li>
+      </ul>
+
+      <h3>3.3 Data Management and Backups</h3>
+
+      <p>
+        Clearing App data or uninstalling the App
+        generally removes information
+        stored in private application storage.
+      </p>
+
+      <p>
+        However, certain information may be restored
+        depending on Android operating system
+        backup and restoration settings.
+      </p>
+
+      <p>
+        Locally managed App data is distinct
+        from backup information managed by
+        the operating system or external services.
+      </p>
+
+      <div class="warning">
+
+        <strong>Study Data Loss Notice</strong>
+
+        <p>
+          App removal, clearing App data,
+          device replacement, operating system changes,
+          device loss, or storage failures
+          may result in the loss of vocabulary books,
+          flashcards, mistake notes,
+          and study records.
+        </p>
+
+        <p>
+          Because the Developer does not store
+          users' study content on a separate server,
+          locally deleted or lost information
+          cannot be directly recovered
+          from such a developer-operated server.
+        </p>
+
+        <p>
+          The Developer does not guarantee
+          permanent retention or automatic restoration
+          of all study information.
+        </p>
+
+      </div>
+
+      <!-- 4. ADVERTISING -->
+
+      <h2>4. Advertising and Third-Party Services</h2>
+
+      <p>
+        The advertising configuration covered
+        by this revision uses
+        <strong>Unity LevelPlay</strong>
+        as its advertising mediation platform
+        and <strong>Meta Audience Network</strong>
+        as its advertising delivery network
+        to support free operation
+        and ongoing App maintenance.
+      </p>
+
+      <h3>4.1 Unity LevelPlay</h3>
+
+      <p>
+        Unity LevelPlay supports advertisement requests,
+        advertising network integration,
+        advertisement displays,
+        advertising management,
+        and performance reporting.
+      </p>
+
+      <p>
+        Certain device information,
+        advertising-related technical information,
+        diagnostics, and service security information
+        may be processed during advertising delivery.
+      </p>
+
+      <h3>4.2 Meta Audience Network</h3>
+
+      <p>
+        Meta Audience Network is a third-party
+        advertising network used to deliver
+        advertisements within the App.
+      </p>
+
+      <p>
+        Meta and related advertising technology partners
+        may process relevant technical information
+        for advertising delivery,
+        performance measurement,
+        personalization where legally permitted,
+        service operations,
+        security, and fraud prevention.
+      </p>
+
+      <p>
+        Such information processing is subject
+        to Meta's privacy policy,
+        applicable service requirements,
+        and relevant laws.
+      </p>
+
+      <h3>4.3 Advertising Formats and Display</h3>
+
+      <p>
+        The advertising configuration covered
+        by this revision may provide:
+      </p>
+
+      <ul>
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
+      </ul>
+
+      <p>
+        Banner advertisements may appear
+        in supported advertising areas
+        within the App.
+      </p>
+
+      <p>
+        Interstitial advertisements may appear
+        at natural functional transitions,
+        such as after completing supported study actions
+        or changing screens.
+      </p>
+
+      <p>
+        To reduce excessive interstitial advertising,
+        this configuration is designed to apply
+        a <strong>minimum five-minute interval
+        (cooldown)</strong> after the previous
+        interstitial advertisement display.
+      </p>
+
+      <p>
+        Reaching an eligible advertisement display
+        opportunity does not guarantee
+        that an advertisement will appear.
+      </p>
+
+      <p>
+        Actual advertisement availability may depend
+        on advertisement readiness,
+        network connectivity, advertising intervals,
+        user protection measures,
+        and applicable advertising service requirements.
+      </p>
+
+      <div class="highlight">
+
+        <strong>Separation of Advertising and Core Study Features</strong>
+
+        <p>
+          When advertisements are unavailable,
+          advertisement requests fail,
+          or advertising functionality is restricted,
+          the following supported core features
+          are designed to remain available,
+          subject to applicable laws
+          and platform eligibility requirements:
+        </p>
+
+        <ul>
+          <li>Creating and managing vocabulary books.</li>
+          <li>Entering and editing words and meanings.</li>
+          <li>Practicing flashcard learning.</li>
+          <li>Creating and managing mistake notes.</li>
+          <li>Creating and managing study memos.</li>
+          <li>Supported text-to-speech functionality.</li>
+          <li>Managing study options and App preferences.</li>
+        </ul>
+
+        <p>
+          Viewing advertisements is not a prerequisite
+          for using basic learning functionality.
+        </p>
+
+        <p>
+          Actual text-to-speech availability may depend
+          on installed speech engines,
+          voice data, and network environments.
+        </p>
+
+      </div>
+
+      <h3>4.4 Advertising Data Processing</h3>
+
+      <p>
+        Depending on SDK configurations,
+        device environments, settings,
+        privacy choices, and applicable laws,
+        Unity LevelPlay, Meta Audience Network,
+        and related advertising technology partners
+        may process the following information:
+      </p>
+
+      <div class="table-wrap">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Examples</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Advertising identifiers</td>
+              <td>
+                Android Advertising ID
+                and other permitted identifiers
+              </td>
+              <td>
+                Ad delivery, measurement,
+                and frequency management
+              </td>
+            </tr>
+
+            <tr>
+              <td>Device information</td>
+              <td>
+                Device model, manufacturer,
+                operating system, version, and language
+              </td>
+              <td>
+                Compatibility and service operations
+              </td>
+            </tr>
+
+            <tr>
+              <td>Network information</td>
+              <td>
+                IP addresses and network connection information
+              </td>
+              <td>
+                Advertising delivery and security
+              </td>
+            </tr>
+
+            <tr>
+              <td>Approximate location</td>
+              <td>
+                Approximate region inferred
+                from IP information
+              </td>
+              <td>
+                Advertising and related service operations
+              </td>
+            </tr>
+
+            <tr>
+              <td>Application information</td>
+              <td>
+                App identifiers, versions,
+                and SDK information
+              </td>
+              <td>
+                Service operations and compatibility
+              </td>
+            </tr>
+
+            <tr>
+              <td>Advertising events</td>
+              <td>
+                Ad requests, impressions,
+                clicks, and interactions
+              </td>
+              <td>
+                Advertising delivery and measurement
+              </td>
+            </tr>
+
+            <tr>
+              <td>Diagnostics</td>
+              <td>
+                SDK errors, crashes,
+                and performance information
+              </td>
+              <td>
+                Service stability and troubleshooting
+              </td>
+            </tr>
+
+            <tr>
+              <td>Security information</td>
+              <td>
+                Fraud, suspicious activity,
+                and invalid traffic information
+              </td>
+              <td>
+                Fraud prevention and service security
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        These categories are examples
+        of information that may be processed.
+        Not every category is necessarily processed
+        in every user environment.
+      </p>
+
+      <p>
+        Actual processing may vary according to
+        SDK versions and settings,
+        operating system versions,
+        device environments, privacy choices,
+        geographic regions, and applicable laws.
+      </p>
+
+      <p>
+        Approximate geographical information
+        inferred from IP addresses is distinct
+        from directly accessing precise GPS location.
+      </p>
+
+      <h3>4.5 Advertising Processing Purposes</h3>
+
+      <ul>
+        <li>Requesting and delivering advertisements.</li>
+        <li>Managing advertising timing and frequency.</li>
+        <li>Measuring and reporting advertising performance.</li>
+        <li>Advertising personalization where legally permitted.</li>
+        <li>Preventing advertising fraud and invalid traffic.</li>
+        <li>Diagnosing technical errors and improving services.</li>
+        <li>Maintaining service security and stability.</li>
+        <li>Complying with applicable legal obligations.</li>
+      </ul>
+
+      <p>
+        The Developer may access ordinary
+        advertising performance reports
+        and aggregated advertising revenue statistics
+        provided by advertising platforms.
+      </p>
+
+      <p>
+        Such reporting is separate from processing
+        age-related information received through
+        the Google Play Age Signals API.
+      </p>
+
+      <h3>4.6 Restrictions on Advertising Use of Study and Age Information</h3>
+
+      <div class="highlight">
+
+        <strong>Protection of Study Content and Age Information</strong>
+
+        <p>
+          The Developer does not directly provide
+          vocabulary books, flashcards,
+          words and meanings, example sentences,
+          study text, memos, mistake notes,
+          or study records to advertising SDKs
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, or commercial user segmentation.
+        </p>
+
+        <p>
+          The Developer does not directly provide
+          age signals received through
+          the Google Play Age Signals API
+          or age-related status confirmed
+          within the App to Unity LevelPlay,
+          Meta Audience Network,
+          or other advertising networks.
+        </p>
+
+        <p>
+          Such age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, tracking, user profiling,
+          analytics, age-based advertising revenue analysis,
+          or advertising revenue optimization.
+        </p>
+
+      </div>
+
+      <h3>4.7 Third-Party Services and Official Privacy Policies</h3>
+
+      <div class="service-box">
+
+        <strong>Unity LevelPlay</strong>
+
+        <p>
+          Purpose: Advertising mediation,
+          advertising management,
+          performance measurement,
+          and related service operations.
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Game Player and App User Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Game Player and App User Privacy FAQ
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Meta Audience Network</strong>
+
+        <p>
+          Purpose: Banner and interstitial
+          advertisement delivery,
+          performance measurement,
+          service operations, and fraud prevention.
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Google Play and Android</strong>
+
+        <p>
+          Purpose: App distribution,
+          Google Play Services,
+          and related platform functionality.
+        </p>
+
+        <strong>Google Play Age Signals API</strong>
+
+        <p>
+          Purpose: Compliance with applicable laws
+          and the provision of
+          age-appropriate App experiences.
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API Documentation
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Device Text-to-Speech Engine</strong>
+
+        <p>
+          Purpose: Reading selected words
+          and study sentences aloud.
+        </p>
+
+        <p>
+          The speech engine used may depend on
+          the user's device, operating system,
+          installed speech services,
+          and speech engine settings.
+        </p>
+
+        <p>
+          Information independently processed
+          by a speech engine may be subject
+          to its provider's privacy policy
+          and applicable terms of use.
+        </p>
+
+      </div>
+
+      <h3>4.8 Advertising Privacy Choices</h3>
+
+      <p>
+        Users may manage supported advertising
+        privacy choices through Android settings
+        and available advertising provider controls.
+      </p>
+
+      <ul>
+        <li>Resetting or deleting the Android Advertising ID.</li>
+        <li>Managing supported advertising personalization settings.</li>
+        <li>Using available advertising provider privacy controls.</li>
+        <li>Withdrawing consent where applicable.</li>
+        <li>Exercising applicable opt-out or processing restriction rights.</li>
+      </ul>
+
+      <p>
+        Restricting personalized advertising
+        does not necessarily stop all advertisements.
+        Non-personalized advertisements
+        may continue to appear.
+      </p>
+
+      <p>
+        Where applicable laws require prior consent
+        or opt-out mechanisms,
+        those legal requirements
+        and users' choices must be respected.
+      </p>
+
+      <p>
+        Age confirmation and advertising-related
+        privacy consent are separate procedures.
+      </p>
+
+      <p>
+        Confirmation of adult status
+        does not satisfy separate advertising consent
+        requirements imposed by applicable law.
+      </p>
+
+      <h3>4.9 Previous Versions and Advertising-Disabled Releases</h3>
+
+      <p>
+        Previously distributed App versions
+        may have used Google AdMob
+        or other legacy advertising services
+        and different advertising display methods.
+      </p>
+
+      <p>
+        The advertising configuration covered
+        by this revision uses banner
+        and interstitial advertisements
+        through Meta Audience Network
+        using Unity LevelPlay.
+      </p>
+
+      <p>
+        Google AdMob, Unity Ads,
+        and rewarded advertisements
+        are not part of the current advertising
+        configuration described in this revision.
+      </p>
+
+      <p>
+        Users who continue using earlier App versions
+        may remain subject to the privacy policies
+        and information processing practices
+        of advertising services included in those versions.
+      </p>
+
+      <p>
+        Privacy resources for previous
+        Google advertising services include:
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://policies.google.com/technologies/ads"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Advertising Privacy Information
+          </a>
+        </li>
+
+      </ul>
+
+      <p>
+        Advertising-disabled releases may be designed
+        to restrict application-initiated
+        advertising SDK initialization calls,
+        advertisement requests,
+        and advertisement displays.
+      </p>
+
+      <p>
+        Actual advertising SDK inclusion,
+        independent SDK initialization behavior,
+        Android permissions,
+        and network communications depend on
+        the technical configuration
+        of the relevant distributed App version.
+      </p>
+
+      <!-- 5. TEXT TO SPEECH -->
+
+      <h2>5. Voice Support and Text-to-Speech</h2>
+
+      <h3>5.1 Text-to-Speech Functionality</h3>
+
+      <p>
+        The App may use the device's
+        text-to-speech functionality ("TTS")
+        to read aloud words, meanings,
+        or study sentences entered by users.
+      </p>
+
+      <p>
+        Voice output may be provided
+        through the user's device
+        or a speech engine installed on the device.
+      </p>
+
+      <p>
+        To provide requested speech functionality,
+        the App may pass selected text
+        to the operating system
+        or an installed speech engine
+        to the extent necessary to generate audio output.
+      </p>
+
+      <h3>5.2 Information Processed by Speech Engines</h3>
+
+      <p>
+        Depending on the implementation
+        and speech engine settings,
+        the following information may be processed
+        to provide speech functionality:
+      </p>
+
+      <ul>
+        <li>Words and sentences selected for reading aloud.</li>
+        <li>Selected languages and speech language preferences.</li>
+        <li>Supported speech playback options.</li>
+        <li>Technical settings necessary for speech output.</li>
+        <li>Speech engine operation and error information.</li>
+      </ul>
+
+      <p>
+        Actual processing may depend on
+        the operating system,
+        selected speech engine,
+        installed voice data,
+        and technical configuration
+        of the relevant speech service.
+      </p>
+
+      <h3>5.3 Offline and Network-Based Speech Processing</h3>
+
+      <div class="notice">
+
+        <strong>External Speech Engine Processing Notice</strong>
+
+        <p>
+          Depending on the speech engine
+          and its configuration,
+          text-to-speech processing may occur
+          locally on the device
+          or through external servers
+          operated by the speech engine provider.
+        </p>
+
+        <p>
+          When network-based speech engines
+          or online voice data are used,
+          selected text and relevant technical information
+          necessary to provide the speech service
+          may be transmitted to the provider's servers.
+        </p>
+
+        <p>
+          Such processing supports requested
+          text-to-speech functionality
+          and is distinct from the Developer
+          independently collecting or storing
+          users' study content.
+        </p>
+
+        <p>
+          Information processed by external speech engines
+          may be subject to the relevant providers'
+          privacy policies, data processing practices,
+          and applicable laws.
+        </p>
+
+      </div>
+
+      <h3>5.4 Microphone Access and Voice Recording</h3>
+
+      <p>
+        Text-to-speech functionality converts
+        entered text into audible speech.
+      </p>
+
+      <p>
+        It is distinct from recording
+        the user's actual voice
+        or converting spoken audio into text.
+      </p>
+
+      <p>
+        Core text-to-speech functionality
+        does not require microphone access
+        or recording the user's actual voice.
+      </p>
+
+      <h3>5.5 Restrictions on Advertising Use of Speech Information</h3>
+
+      <p>
+        The Developer does not directly provide
+        words, meanings, example sentences,
+        study text, or memos processed
+        for speech functionality to advertising SDKs
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, or user profiling.
+      </p>
+
+      <p>
+        The Developer does not use speech content
+        to commercially analyze users'
+        language abilities, educational levels,
+        learning achievement,
+        or personal characteristics.
+      </p>
+
+      <p>
+        Age-related information received through
+        the Google Play Age Signals API
+        is not directly provided to
+        text-to-speech engines
+        or used to commercially modify
+        speech content or classify users.
+      </p>
+
+      <h3>5.6 Speech Engine Privacy Choices</h3>
+
+      <p>
+        Users may manage available speech engines
+        and text-to-speech preferences
+        through their device settings.
+      </p>
+
+      <p>
+        Where supported, users may select
+        offline speech engines
+        or downloaded voice data
+        that can be processed locally.
+      </p>
+
+      <p>
+        Available speech engine choices may depend on
+        the device, operating system,
+        and installed speech services.
+      </p>
+
+      <div class="warning">
+
+        <strong>Sensitive Study Text Notice</strong>
+
+        <p>
+          When online speech engines are used,
+          text selected for speech conversion
+          may be processed through external servers.
+        </p>
+
+        <p>
+          Users should exercise caution
+          when using speech functionality
+          with text containing personal information,
+          passwords, financial information,
+          medical information,
+          or other sensitive content.
+        </p>
+
+        <p>
+          When speech is played aloud,
+          individuals nearby may hear
+          the spoken content.
+        </p>
+
+      </div>
+
+      <h3>5.7 Technical Limitations of Speech Functionality</h3>
+
+      <p>
+        Pronunciation, intonation,
+        speech speed, audio quality,
+        and supported languages may vary
+        depending on the user's device
+        and speech engine.
+      </p>
+
+      <p>
+        The Developer does not guarantee
+        that every word or sentence
+        will always be pronounced correctly.
+      </p>
+
+      <p>
+        Speech functionality may be unavailable
+        if a speech engine is not installed,
+        required voice data is missing,
+        or external speech services are disrupted.
+      </p>
+
+      <p>
+        Supported vocabulary book,
+        flashcard, and mistake note functionality
+        is designed to remain available
+        without requiring speech functionality.
+      </p>
+
+      <!-- 6. SHARING -->
+
+      <h2>6. Data Sharing and International Processing</h2>
+
+      <h3>6.1 User Study Content</h3>
+
+      <p>
+        The Developer does not sell or rent
+        vocabulary books, flashcards,
+        mistake notes, or study memos
+        entered by users.
+      </p>
+
+      <p>
+        The Developer does not use
+        a separate developer-operated server
+        to collect or synchronize such study information.
+      </p>
+
+      <p>
+        However, text may be provided
+        to speech engines to support requested
+        text-to-speech functionality
+        as described in Section 5.
+      </p>
+
+      <p>
+        If users intentionally copy,
+        capture, or share study content externally,
+        such information may be independently
+        processed by external services.
+      </p>
+
+      <h3>6.2 Advertising Services and Related Third Parties</h3>
+
+      <p>
+        Unity, Meta, and related advertising
+        technology partners may process or share
+        certain device and advertising-related
+        technical information for advertisement delivery,
+        performance measurement,
+        service operations, security,
+        and fraud prevention.
+      </p>
+
+      <p>
+        Such information may be shared with
+        advertisers, advertising technology partners,
+        affiliates, and service providers
+        subject to applicable laws
+        and their respective policies.
+      </p>
+
+      <h3>6.3 Restrictions on Disclosure of Age Information</h3>
+
+      <p>
+        The Developer does not transmit
+        age signals received through
+        the Google Play Age Signals API
+        or age status confirmed within the App
+        to a separate developer-operated server.
+      </p>
+
+      <p>
+        Such information is not directly provided
+        to Unity LevelPlay,
+        Meta Audience Network,
+        speech engines, or other advertising networks.
+      </p>
+
+      <p>
+        Google Play Age Signals information
+        is not disclosed to other third parties
+        except where required by applicable law.
+      </p>
+
+      <p>
+        Age-related information is not sold,
+        rented, or provided as
+        separate commercial data products.
+      </p>
+
+      <h3>6.4 International Data Processing</h3>
+
+      <p>
+        Global service providers,
+        including Unity, Meta, Google,
+        and speech engine providers,
+        may process relevant information
+        outside the user's country of residence
+        in accordance with their respective
+        privacy policies and applicable laws.
+      </p>
+
+      <p>
+        Such providers may use servers,
+        affiliates, and related service providers
+        located in other countries.
+      </p>
+
+      <p>
+        In particular, when network-based
+        speech engines are used,
+        selected text may be processed internationally,
+        depending on the speech service's
+        server locations and technical configuration.
+      </p>
+
+      <p>
+        Information regarding processing locations,
+        international transfer arrangements,
+        retention periods, and safeguards
+        may be available through the providers'
+        official privacy resources.
+      </p>
+
+      <p>
+        The Developer does not internationally transmit
+        users' study information
+        or Google Play Age Signals information
+        for storage on a separate
+        developer-operated server.
+      </p>
+
+      <h3>6.5 Legal Bases for Processing</h3>
+
+      <p>
+        Depending on processing purposes
+        and applicable privacy laws,
+        personal information processing
+        may rely on legal bases including:
+      </p>
+
+      <ul>
+        <li>Providing functionality requested by users.</li>
+        <li>Compliance with applicable legal obligations.</li>
+        <li>Legitimate interests where permitted by law.</li>
+        <li>User consent where required by law.</li>
+      </ul>
+
+      <p>
+        The applicable legal basis may depend on
+        the information processed,
+        processing purposes,
+        the user's region, and applicable laws.
+      </p>
+
+      <p>
+        Where prior consent is legally required,
+        appropriate consent procedures
+        must precede the relevant processing.
+      </p>
+
+      <h3>6.6 Legal Obligations and Lawful Requests</h3>
+
+      <p>
+        Information may be processed or disclosed
+        where required to comply with
+        applicable legal obligations or lawful requests,
+        subject to applicable laws
+        and relevant platform requirements.
+      </p>
+
+      <!-- 7. RETENTION AND DELETION -->
+
+      <h2>7. Data Retention and Deletion</h2>
+
+      <h3>7.1 Local Study Information</h3>
+
+      <p>
+        Vocabulary books, flashcards,
+        mistake notes, study memos,
+        and preferences entered by users
+        may remain stored locally
+        until deleted by users
+        or removed with the App's data.
+      </p>
+
+      <p>
+        Users may manage or delete
+        locally stored information through:
+      </p>
+
+      <ul>
+        <li>Supported word and vocabulary book deletion features.</li>
+        <li>Supported flashcard deletion features.</li>
+        <li>Supported mistake note and memo deletion features.</li>
+        <li>Supported study record management features.</li>
+        <li>Clearing App data through Android settings.</li>
+        <li>Uninstalling the App.</li>
+      </ul>
+
+      <p>
+        Clearing cache alone may not remove
+        all study data or App preferences.
+      </p>
+
+      <p>
+        Certain information may be restored
+        depending on Android backup
+        and restoration settings.
+      </p>
+
+      <p>
+        The Developer does not operate
+        a separate study information server
+        and cannot directly recover locally deleted
+        study content from such a server.
+      </p>
+
+      <p>
+        The App does not create separate
+        developer-operated user accounts.
+        Accordingly, no independent
+        account deletion procedure is provided.
+      </p>
+
+      <h3>7.2 Speech Engine Information</h3>
+
+      <p>
+        Information independently processed
+        or retained by speech engine providers
+        is managed in accordance with
+        their respective privacy policies,
+        retention practices, and applicable laws.
+      </p>
+
+      <p>
+        Deleting study data or uninstalling the App
+        does not necessarily delete information
+        independently retained by speech engines.
+      </p>
+
+      <h3>7.3 Retention of Age-Related Information</h3>
+
+      <p>
+        Age-related information is processed locally
+        to the extent necessary for compliance
+        with applicable laws and the provision
+        of age-appropriate App experiences.
+      </p>
+
+      <p>
+        Relevant age-related status information
+        may be maintained locally
+        for the period necessary
+        to apply protective measures.
+      </p>
+
+      <p>
+        The Developer does not operate
+        a separate external server
+        or user age database
+        for storing Google Play Age Signals information.
+      </p>
+
+      <h3>7.4 Third-Party Advertising and Platform Information</h3>
+
+      <p>
+        Information independently processed by
+        Unity, Meta, Google, and related providers
+        is managed under their respective
+        privacy policies, retention practices,
+        and applicable laws.
+      </p>
+
+      <p>
+        Clearing App data or uninstalling the App
+        does not necessarily delete information
+        retained by third-party services.
+      </p>
+
+      <p>
+        Users may consult providers'
+        official privacy procedures
+        for access, correction, deletion,
+        and other privacy-related requests.
+      </p>
+
+      <h3>7.5 User Privacy Rights</h3>
+
+      <p>
+        Depending on applicable privacy laws,
+        users may have rights to:
+      </p>
+
+      <ul>
+        <li>Access information about personal data processing.</li>
+        <li>Request correction or deletion of personal information.</li>
+        <li>Restrict or object to processing.</li>
+        <li>Withdraw consent where processing is based on consent.</li>
+        <li>Request data portability where applicable.</li>
+        <li>Submit complaints to competent privacy authorities.</li>
+      </ul>
+
+      <p>
+        Specific privacy rights and procedures
+        may depend on the user's country or region
+        and applicable laws.
+      </p>
+
+      <p>
+        For information processed by the Developer,
+        users may exercise their rights
+        or submit inquiries using the Developer
+        contact information described in Section 13.
+      </p>
+
+      <h3>7.6 Privacy Policy Website</h3>
+
+      <p>
+        This Privacy Policy webpage may use
+        browser Local Storage to remember
+        the user's preferred Korean
+        or English display language.
+      </p>
+
+      <p>
+        This language preference is used solely
+        to maintain the display language
+        of this Privacy Policy and is not used
+        for advertising targeting, user tracking,
+        user profiling, or commercial analytics.
+      </p>
+
+      <p>
+        This HTML document itself does not include
+        separate advertising or analytics scripts
+        for tracking users.
+      </p>
+
+      <p>
+        Users may remove the saved language preference
+        by clearing browser site data.
+      </p>
+
+      <p>
+        However, the website hosting provider
+        may process IP addresses and technical
+        access information for website delivery
+        and security.
+      </p>
+
+      <!-- 8. CHILDREN AND AGE SIGNALS -->
+
+      <h2>8. Children's and Underage Users' Privacy</h2>
+
+      <p>
+        The App is a general-purpose vocabulary
+        and study utility and is not primarily directed
+        to children under the age of 13.
+      </p>
+
+      <p>
+        The Developer does not design the App
+        to knowingly collect children's names,
+        contact information, addresses,
+        school information,
+        or other directly identifying personal information.
+      </p>
+
+      <p>
+        However, because the App is a learning tool,
+        it may be used by individuals
+        from different age groups.
+      </p>
+
+      <p>
+        Additional requirements may apply
+        depending on the actual target audience,
+        content rating, distribution regions,
+        service configuration, applicable laws,
+        Google Play Families policies,
+        and advertising service requirements.
+      </p>
+
+      <h3>8.1 Google Play Age Signals API</h3>
+
+      <p>
+        The App may use the Google Play
+        Age Signals API to support compliance
+        with applicable laws and the provision
+        of age-appropriate App experiences.
+      </p>
+
+      <p>
+        Age ranges, age-related status information,
+        and related signals provided by Google Play
+        are processed locally on the user's device
+        to the extent necessary for these purposes.
+      </p>
+
+      <p>
+        Availability and contents of age signals
+        may depend on the user's region,
+        Google Play account status,
+        platform settings, and applicable laws.
+      </p>
+
+      <h3>8.2 Age Checks and User Protection Measures</h3>
+
+      <p>
+        The App may restrict advertising functionality
+        based on age-related status
+        to protect underage users.
+      </p>
+
+      <p>
+        When a user is identified
+        as under 18 years of age,
+        or when required age confirmation
+        cannot be completed,
+        the App is designed to restrict
+        application-initiated advertising SDK
+        initialization calls,
+        advertisement requests,
+        and advertisement displays
+        while the restriction applies.
+      </p>
+
+      <p>
+        Appropriate safeguards may also apply
+        while age confirmation is pending,
+        when age signals are unavailable,
+        or when an error occurs
+        during the age confirmation process.
+      </p>
+
+      <p>
+        If age confirmation through Google Play
+        is unavailable, users may be asked
+        to confirm whether they are adults,
+        where permitted by applicable laws
+        and platform requirements.
+      </p>
+
+      <p>
+        Self-reported age confirmation
+        is based on information provided by users
+        and does not replace separate
+        age verification procedures
+        required by applicable law.
+      </p>
+
+      <p>
+        Advertising availability in environments
+        where age confirmation is not required
+        may depend on applicable laws,
+        platform requirements,
+        and the App's protection settings.
+      </p>
+
+      <div class="highlight">
+
+        <strong>Advertising Restrictions and Core Study Functionality</strong>
+
+        <p>
+          When age confirmation is incomplete
+          or advertising functionality is restricted,
+          the following supported core features
+          are designed to remain available,
+          subject to applicable laws
+          and platform eligibility requirements:
+        </p>
+
+        <ul>
+          <li>Creating and managing vocabulary books.</li>
+          <li>Entering and editing words and meanings.</li>
+          <li>Repeated flashcard learning.</li>
+          <li>Managing mistake notes and study memos.</li>
+          <li>Supported text-to-speech functionality.</li>
+          <li>Managing language and dark mode settings.</li>
+          <li>Other supported study features.</li>
+        </ul>
+
+        <p>
+          These protective measures are intended
+          to restrict advertising exposure
+          for underage users
+          and provide age-appropriate App experiences.
+        </p>
+
+        <p>
+          Advertising restrictions do not modify
+          the App's content rating,
+          legal minimum age requirements,
+          or applicable platform eligibility requirements.
+        </p>
+
+      </div>
+
+      <h3>8.3 Purpose and Limitations of Age-Related Information Use</h3>
+
+      <div class="highlight">
+
+        <strong>Purpose Limitation of Age-Related Information</strong>
+
+        <p>
+          The Developer processes age-related information
+          received through the Google Play Age Signals API
+          solely for compliance with applicable laws
+          and the provision of age-appropriate App experiences,
+          and does not use such information
+          for any other purpose.
+        </p>
+
+        <p>
+          The App's age-related protective measures
+          include restrictions on advertising exposure
+          for underage users
+          as described in Section 8.2.
+        </p>
+
+        <p>
+          Such information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user tracking,
+          user profiling, analytics,
+          or other unrelated commercial purposes.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer applies the following
+        privacy principles when processing
+        age-related information:
+      </p>
+
+      <ul>
+
+        <li>
+          No direct collection of exact dates of birth,
+          government identification numbers,
+          identity documents, or photographs
+          of identity documents for age confirmation.
+        </li>
+
+        <li>
+          No transmission of age signals
+          to a separate developer-operated server.
+        </li>
+
+        <li>
+          No separate user age database
+          for storing age signals.
+        </li>
+
+        <li>
+          No direct provision of age signals
+          or age-related status information
+          to Unity LevelPlay,
+          Meta Audience Network,
+          or other advertising networks.
+        </li>
+
+        <li>
+          No direct provision of age signals
+          to text-to-speech engines.
+        </li>
+
+        <li>
+          No disclosure of age signals
+          to other third parties except
+          where required by applicable law.
+        </li>
+
+        <li>
+          No use of age signals
+          for advertising targeting
+          or personalized advertisement selection.
+        </li>
+
+        <li>
+          No use of age signals for marketing,
+          user tracking, or user profiling.
+        </li>
+
+        <li>
+          No use of age signals
+          for general service analytics,
+          user behavior analytics,
+          or usage statistics.
+        </li>
+
+        <li>
+          No use of age signals to analyze
+          advertising revenue, click-through rates,
+          or advertising performance by age group.
+        </li>
+
+        <li>
+          No use of age signals for
+          advertising revenue optimization
+          or commercial user segmentation.
+        </li>
+
+        <li>
+          No use of age signals to commercially
+          optimize advertising frequency,
+          advertisement placement,
+          or advertising profitability.
+        </li>
+
+        <li>
+          No sale, rental, or provision of
+          age signals as separate
+          commercial data products.
+        </li>
+
+        <li>
+          No combination of age signals
+          with vocabulary books, flashcards,
+          study sentences, mistake notes,
+          memos, or study records
+          to create commercial user profiles.
+        </li>
+
+        <li>
+          No use of age signals to analyze
+          or infer intellectual abilities,
+          learning abilities, language proficiency,
+          academic achievement,
+          or educational levels.
+        </li>
+
+        <li>
+          No use of age signals to commercially
+          alter or manipulate learning results,
+          mistake records, vocabulary books,
+          or flashcard content.
+        </li>
+
+        <li>
+          No use of age signals to analyze
+          purchasing likelihood,
+          likelihood of using paid services,
+          or advertising response likelihood.
+        </li>
+
+        <li>
+          No use of age signals as proof
+          of legal identity,
+          official educational qualifications,
+          enrollment in educational institutions,
+          or learning abilities.
+        </li>
+
+        <li>
+          Processing of age-related information
+          is limited to what is necessary
+          for legal compliance
+          and age-appropriate user protection.
+        </li>
+
+      </ul>
+
+      <h3>8.4 Separation of Age Confirmation and Advertising Consent</h3>
+
+      <p>
+        Age confirmation and age-related
+        protective measures are distinct from
+        consent procedures relating to
+        advertising data processing.
+      </p>
+
+      <p>
+        Confirmation of adult status
+        does not satisfy separate advertising-related
+        consent requirements imposed
+        by applicable law.
+      </p>
+
+      <p>
+        Where applicable law requires
+        prior consent, opt-out mechanisms,
+        or other privacy choices,
+        those requirements
+        and users' choices must be respected.
+      </p>
+
+      <h3>8.5 Parents and Legal Guardians</h3>
+
+      <p>
+        Parents and legal guardians may use
+        available Android and Google Play
+        parental controls and access restrictions.
+      </p>
+
+      <p>
+        Parents and guardians may guide children
+        to avoid including personal or sensitive
+        information in study materials
+        and review their use of online speech engines
+        and external services.
+      </p>
+
+      <p>
+        Concerns regarding children's or
+        underage users' personal information
+        may be submitted through
+        the Developer contact information
+        described in Section 13.
+      </p>
+
+      <p>
+        Where relevant concerns are identified,
+        the Developer will review appropriate measures
+        in accordance with applicable laws
+        and available procedures.
+      </p>
+
+      <h3>8.6 Official Google Privacy Resources</h3>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API Documentation
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- 9. COPYRIGHT AND USER CONTENT -->
+
+      <h2>9. Copyright and User-Entered Content</h2>
+
+      <h3>9.1 User-Entered Content</h3>
+
+      <p>
+        Users should possess the necessary rights
+        or lawful authorization to use
+        words, meanings, sentences, examples,
+        memos, flashcards, mistake notes,
+        and other study content
+        entered into the App.
+      </p>
+
+      <p>
+        The Developer does not claim
+        separate ownership of study content
+        created or entered by users.
+      </p>
+
+      <p>
+        Processing such content to the extent
+        necessary to provide requested learning
+        and text-to-speech functionality
+        does not transfer ownership
+        of that content to the Developer.
+      </p>
+
+      <h3>9.2 Third-Party Copyright and Rights</h3>
+
+      <p>
+        Users must respect third-party rights
+        when entering or using study content,
+        including:
+      </p>
+
+      <ul>
+        <li>Copyright and related rights.</li>
+        <li>Trademark and other intellectual property rights.</li>
+        <li>Personal information and privacy rights.</li>
+        <li>Trade secrets and confidentiality obligations.</li>
+        <li>Terms applicable to educational materials.</li>
+        <li>Other rights protected under applicable laws.</li>
+      </ul>
+
+      <p>
+        When using third-party works,
+        paid educational materials,
+        examination questions,
+        dictionary descriptions,
+        non-public study resources,
+        or content containing personal information,
+        users must comply with applicable laws
+        and relevant terms of use.
+      </p>
+
+      <p>
+        The ability to enter or store content
+        in the App does not grant legal authorization
+        to reproduce, distribute,
+        or publicly disclose that content.
+      </p>
+
+      <h3>9.3 Management and Review of Study Content</h3>
+
+      <p>
+        The Developer does not collect
+        or continuously review study content
+        entered or stored locally by users
+        through a separate developer-operated server.
+      </p>
+
+      <p>
+        Responsibility for the legality,
+        accuracy, and authorization of user-entered content
+        is determined under applicable law.
+      </p>
+
+      <p>
+        Users must not use the App
+        to infringe third-party rights
+        or engage in activities prohibited
+        by applicable laws.
+      </p>
+
+      <h3>9.4 Developer Intellectual Property</h3>
+
+      <p>
+        Rights in original software code,
+        user interfaces, designs, graphics,
+        wording, and original materials
+        independently created for the App
+        and this webpage belong to JCraft Studio
+        or their lawful rights holders.
+      </p>
+
+      <p>
+        The Developer does not claim
+        exclusive ownership of ordinary words,
+        language expressions,
+        grammatical principles,
+        general repeated learning methods,
+        general flashcard concepts,
+        or educational methods themselves.
+      </p>
+
+      <p>
+        Flutter, Unity, Unity LevelPlay,
+        Unity Ads, Meta, Meta Audience Network,
+        Google AdMob, Android,
+        Google Play, and other third-party
+        technologies and trademarks
+        remain the property of their respective
+        lawful rights holders
+        and are subject to applicable licenses.
+      </p>
+
+      <p>
+        References to third-party technologies
+        and services are intended to identify
+        relevant technologies or services
+        and do not imply official affiliation,
+        approval, endorsement, or sponsorship
+        unless expressly stated.
+      </p>
+
+      <h3>9.5 Relationship with Educational Institutions</h3>
+
+      <p>
+        The App is an independently developed,
+        general-purpose learning assistance tool.
+      </p>
+
+      <p>
+        Unless expressly stated,
+        it is not an official service
+        of any school, university,
+        educational institution,
+        examination authority, publisher,
+        or dictionary provider.
+      </p>
+
+      <p>
+        References to such organizations
+        do not imply official affiliation,
+        approval, endorsement, or sponsorship.
+      </p>
+
+      <h3>9.6 Learning Outcomes and Developer Liability</h3>
+
+      <p>
+        The App is a general-purpose
+        learning assistance tool that supports
+        management and repeated study
+        of user-entered content.
+      </p>
+
+      <p>
+        The Developer does not guarantee
+        the accuracy or completeness
+        of user-entered word meanings,
+        example sentences, translations,
+        study text, mistake notes,
+        or other study materials.
+      </p>
+
+      <p>
+        Use of the App does not guarantee
+        examination success, improved grades,
+        professional qualifications,
+        improved language proficiency,
+        or any particular educational outcome.
+      </p>
+
+      <p>
+        Study records provided or generated
+        through the App do not replace
+        official academic transcripts,
+        educational certifications,
+        or professional educational assessments.
+      </p>
+
+      <p>
+        Responsibility relating to study accuracy,
+        pronunciation errors, user-entered content,
+        data loss, external service disruptions,
+        or technical failures is determined
+        under applicable law.
+      </p>
+
+      <p>
+        Developer liability may be limited
+        only to the extent permitted
+        by applicable law.
+      </p>
+
+      <p>
+        Nothing in this Privacy Policy
+        excludes or limits user rights,
+        mandatory privacy obligations,
+        or Developer liability
+        that cannot lawfully be excluded
+        or restricted.
+      </p>
+
+      <!-- 10. SECURITY -->
+
+      <h2>10. Security</h2>
+
+      <h3>10.1 Information Protection Measures</h3>
+
+      <p>
+        The App is designed to manage
+        users' study content locally,
+        and the Developer seeks to minimize
+        unnecessary information processing
+        and permission requests.
+      </p>
+
+      <p>
+        Local study records and preferences
+        are designed to be managed through
+        Android's app-specific storage functionality.
+      </p>
+
+      <p>
+        Communications with advertising
+        and related platform services
+        may use supported secure communication methods
+        and Android operating system safeguards.
+      </p>
+
+      <h3>10.2 App Permissions and Purposes</h3>
+
+      <p>
+        The App may use permissions necessary
+        for implemented functionality,
+        speech support, advertising services,
+        and related platform features.
+      </p>
+
+      <div class="table-wrap">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">Permission</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>
+                <code>android.permission.INTERNET</code>
+              </td>
+              <td>
+                Advertisement requests,
+                related platform services,
+                and necessary network communications
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>android.permission.ACCESS_NETWORK_STATE</code>
+              </td>
+              <td>
+                Network connectivity checks,
+                where supported
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>com.google.android.gms.permission.AD_ID</code>
+              </td>
+              <td>
+                Advertising identifier access,
+                where permitted by the operating system
+                and applicable policies
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        Actual permission inclusion and usage
+        may depend on App versions,
+        Android versions,
+        advertising SDK configurations,
+        speech engines, and device settings.
+      </p>
+
+      <p>
+        Core vocabulary book and flashcard functionality
+        is designed to work without
+        an internet connection.
+      </p>
+
+      <p>
+        However, advertisement delivery,
+        certain platform features,
+        and network-based speech engines
+        may require internet connectivity.
+      </p>
+
+      <p>
+        Core study functionality does not require
+        access to contacts, cameras,
+        microphones, or precise GPS location.
+      </p>
+
+      <h3>10.3 Safe Management of Study Information</h3>
+
+      <div class="warning">
+
+        <strong>Personal Information and Study Material Notice</strong>
+
+        <p>
+          Users should avoid entering unnecessary
+          personal information, account passwords,
+          financial information, medical information,
+          other individuals' personal information,
+          or confidential materials
+          into vocabulary books, flashcards,
+          memos, or mistake notes.
+        </p>
+
+        <p>
+          Saved study materials may be visible
+          to other individuals who have access
+          to the user's device or App screen.
+        </p>
+
+        <p>
+          Users are encouraged to manage
+          device access and information disclosure
+          appropriately when using shared devices,
+          screenshots, external sharing,
+          or text-to-speech functionality.
+        </p>
+
+      </div>
+
+      <h3>10.4 Technical Security Limitations</h3>
+
+      <p>
+        No method of electronic storage
+        or internet communication can guarantee
+        complete protection against every
+        possible security risk.
+      </p>
+
+      <p>
+        Data exposure or loss may result from
+        device loss, malicious applications,
+        operating system vulnerabilities,
+        storage failures, external service disruptions,
+        or user errors.
+      </p>
+
+      <p>
+        Information processed by third-party SDKs
+        and speech engines may be subject
+        to the relevant providers'
+        security policies and technical safeguards.
+      </p>
+
+      <p>
+        This does not exclude privacy obligations
+        imposed on the Developer
+        by applicable law.
+      </p>
+
+      <!-- 11. EXTERNAL LINKS -->
+
+      <h2>11. External Links and Third-Party Policies</h2>
+
+      <p>
+        Advertisements, recommendation links,
+        or supported external navigation features
+        may open external websites
+        or other applications.
+      </p>
+
+      <p>
+        External services may operate
+        under their respective privacy policies,
+        terms of service, and applicable laws.
+      </p>
+
+      <p>
+        External advertising content or links
+        do not necessarily constitute
+        a recommendation, approval,
+        or guarantee by the Developer.
+      </p>
+
+      <p>
+        Users are encouraged to verify
+        the reliability and privacy practices
+        of external services before providing
+        personal information, payment information,
+        or study content.
+      </p>
+
+      <div class="table-wrap">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">Service</th>
+              <th scope="col">Purpose</th>
+              <th scope="col">Official Resource</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Unity LevelPlay</td>
+              <td>Advertising mediation and management</td>
+              <td>
+                <a href="https://unity.com/legal/privacy-policy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Meta Audience Network</td>
+              <td>Banner and interstitial advertisement delivery</td>
+              <td>
+                <a href="https://www.facebook.com/privacy/policy/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play and Android</td>
+              <td>App distribution and platform services</td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play Age Signals API</td>
+              <td>Legal compliance and age-appropriate experiences</td>
+              <td>
+                <a href="https://developer.android.com/google/play/age-signals/overview"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Official Documentation
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Text-to-Speech Engine</td>
+              <td>Reading words and study sentences aloud</td>
+              <td>
+                Refer to the selected speech engine
+                provider's privacy policy
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        The Developer does not directly control
+        all content or independent privacy practices
+        of external advertisers,
+        external websites, or third-party services.
+      </p>
+
+      <p>
+        This does not exclude obligations
+        or responsibilities imposed on the Developer
+        by applicable laws or platform requirements.
+      </p>
+
+      <!-- 12. CHANGES -->
+
+      <h2>12. Changes to This Privacy Policy</h2>
+
+      <p>
+        This Privacy Policy may be updated
+        to reflect changes including:
+      </p>
+
+      <ul>
+        <li>Applicable privacy and data protection laws.</li>
+        <li>Google Play policies and platform requirements.</li>
+        <li>Vocabulary book and learning functionality.</li>
+        <li>Local data storage practices.</li>
+        <li>Text-to-speech and speech engine usage.</li>
+        <li>Advertising SDKs and advertising networks.</li>
+        <li>Advertising formats and display methods.</li>
+        <li>Age-related information processing practices.</li>
+        <li>Age-related protective measures.</li>
+        <li>App permissions and personal information processing.</li>
+      </ul>
+
+      <p>
+        Updated versions of this Privacy Policy
+        will be published on this page
+        with a revised update date.
+      </p>
+
+      <p>
+        Where required by applicable law,
+        material changes must involve
+        appropriate additional notice
+        or consent procedures.
+      </p>
+
+      <p>
+        If App functionality, advertising SDKs,
+        speech engine usage,
+        age-related information processing,
+        or App permissions change,
+        this Privacy Policy and applicable
+        Google Play Data safety disclosures
+        will be reviewed and updated
+        to reflect the actual App configuration.
+      </p>
+
+      <p>
+        This revision reflects the Unity LevelPlay
+        and Meta Audience Network
+        advertising configuration,
+        Google Play Age Signals API,
+        purpose limitation of age-related information,
+        advertising intervals,
+        protection of study information,
+        text-to-speech privacy considerations,
+        international data processing,
+        user privacy rights,
+        and the scope of Developer liability.
+      </p>
+
+      <p class="muted">
+        Previous update: July 1, 2026
+      </p>
+
+      <p>
+        <strong>
+          Last updated: December 3, 2026
+        </strong>
+      </p>
+
+      <!-- 13. CONTACT -->
+
+      <h2>13. Contact and Developer Information</h2>
+
+      <div class="service-box">
+
+        <p>
+          <strong>Developer:</strong>
+          JCraft Studio
+        </p>
+
+        <p>
+          <strong>App:</strong>
+          My Vocabulary Flashcards
+        </p>
+
+        <p>
+          For questions regarding this Privacy Policy,
+          personal information processing,
+          data deletion, advertising privacy,
+          age-related safeguards,
+          or text-to-speech functionality,
+          please use the Developer contact information
+          displayed on the App's Google Play Store listing.
+        </p>
+
+        <p>
+          <strong>
+            Google Play Store →
+            App listing →
+            App support or Developer contact
+          </strong>
+        </p>
+
+        <p>
+          Current Developer contact information
+          and the email address for privacy inquiries
+          are available on the relevant App listing.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer contact information
+        may also be used for inquiries concerning:
+      </p>
+
+      <ul>
+        <li>This Privacy Policy.</li>
+        <li>Vocabulary books and study information processing.</li>
+        <li>Flashcard and mistake note data management.</li>
+        <li>Local data deletion requests.</li>
+        <li>Speech engine and text-to-speech privacy.</li>
+        <li>Exercise of applicable privacy rights.</li>
+        <li>Advertising-related privacy concerns.</li>
+        <li>Age-related information and safeguards.</li>
+        <li>Children's and underage users' privacy.</li>
+        <li>App functionality and technical errors.</li>
+        <li>Copyright and other rights-related concerns.</li>
+      </ul>
+
+      <p>
+        Contact information and inquiry contents
+        voluntarily provided by users
+        may be processed to the extent necessary
+        to respond to inquiries
+        and fulfill applicable legal obligations.
+      </p>
+
+      <p>
+        Inquiry contents and related personal information
+        may be retained for the period necessary
+        to respond to inquiries
+        and comply with applicable legal obligations.
+      </p>
+
+      <p>
+        Users should avoid sending unnecessary
+        personal information, account passwords,
+        government identification numbers,
+        financial information,
+        non-public educational materials,
+        or content containing another person's
+        personal information
+        when submitting inquiries.
+      </p>
+
+      <p>
+        For information independently processed
+        by Unity, Meta, Google,
+        or speech engine providers,
+        users may consult the relevant providers'
+        official privacy request procedures.
+      </p>
+
+      <p class="muted">
+        This Privacy Policy describes
+        the App's information processing practices
+        and does not restrict user privacy rights
+        guaranteed by applicable laws.
+      </p>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      <strong>JCraft Studio</strong>
+    </p>
+
+    <p>
+      My Vocabulary Flashcards
+    </p>
+
+    <p>
+      나만의 단어장 플래시카드 오답노트
+    </p>
+
+    <p>
+      Privacy Policy · 개인정보처리방침
+    </p>
+
+    <p>
+      Last updated / 최종 수정일: 2026-12-03
+    </p>
+
+    <p>
+      &copy; 2026 JCraft Studio.
+      All rights reserved.
+    </p>
+
+  </footer>
+
+</div>
+
+<!-- ======================================= -->
+<!-- LANGUAGE SWITCHING                      -->
+<!-- ======================================= -->
+
+<script>
+  (function () {
+
+    "use strict";
+
+    const STORAGE_KEY =
+      "my-vocabulary-flashcards-privacy-language";
+
+    const koreanPolicy =
+      document.getElementById("ko");
+
+    const englishPolicy =
+      document.getElementById("en");
+
+    const koreanButton =
+      document.getElementById("btn-ko");
+
+    const englishButton =
+      document.getElementById("btn-en");
+
+    const pageTitle =
+      document.getElementById("page-title");
+
+    const updatedDate =
+      document.getElementById("updated-date");
+
+    function showLang(language, savePreference) {
+
+      const selected =
+        language === "en" ? "en" : "ko";
+
+      const showKorean =
+        selected === "ko";
+
+      koreanPolicy.hidden =
+        !showKorean;
+
+      englishPolicy.hidden =
+        showKorean;
+
+      koreanPolicy.setAttribute(
+        "aria-hidden",
+        String(!showKorean)
+      );
+
+      englishPolicy.setAttribute(
+        "aria-hidden",
+        String(showKorean)
+      );
+
+      koreanButton.classList.toggle(
+        "active",
+        showKorean
+      );
+
+      englishButton.classList.toggle(
+        "active",
+        !showKorean
+      );
+
+      koreanButton.setAttribute(
+        "aria-pressed",
+        String(showKorean)
+      );
+
+      englishButton.setAttribute(
+        "aria-pressed",
+        String(!showKorean)
+      );
+
+      document.documentElement.lang =
+        selected;
+
+      document.title = showKorean
+        ? "개인정보처리방침 | 나만의 단어장 플래시카드 오답노트"
+        : "Privacy Policy | My Vocabulary Flashcards";
+
+      pageTitle.textContent = showKorean
+        ? "개인정보처리방침"
+        : "Privacy Policy";
+
+      updatedDate.textContent = showKorean
+        ? "최종 수정일: 2026년 12월 3일"
+        : "Last updated: December 3, 2026";
+
+      if (savePreference) {
+
+        try {
+
+          localStorage.setItem(
+            STORAGE_KEY,
+            selected
+          );
+
+        } catch (error) {
+
+          // Language switching remains available
+          // when browser storage is unavailable.
+
+        }
+
+      }
+
+    }
+
+    koreanButton.addEventListener(
+      "click",
+      function () {
+
+        showLang("ko", true);
+
+      }
+    );
+
+    englishButton.addEventListener(
+      "click",
+      function () {
+
+        showLang("en", true);
+
+      }
+    );
+
+    function initializeLanguage() {
+
+      let savedLanguage = null;
+
+      try {
+
+        savedLanguage =
+          localStorage.getItem(STORAGE_KEY);
+
+      } catch (error) {
+
+        savedLanguage = null;
+
+      }
+
+      if (
+        savedLanguage === "ko" ||
+        savedLanguage === "en"
+      ) {
+
+        showLang(
+          savedLanguage,
+          false
+        );
+
+        return;
+
+      }
+
+      const browserLanguage =
+        (navigator.language || "ko")
+          .toLowerCase();
+
+      showLang(
+        browserLanguage.startsWith("ko")
+          ? "ko"
+          : "en",
+        false
+      );
+
+    }
+
+    initializeLanguage();
+
+  })();
+</script>
+
 </body>
 </html>
