@@ -2,14 +2,17 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Poker Odds Calculator Privacy Policy by JCraft Studio">
 
   <title>Privacy Policy | Poker Odds Calculator</title>
 
   <style>
     :root {
+      color-scheme: dark;
+
       --bg: #12271b;
       --card: #193528;
       --card-2: #102419;
@@ -34,8 +37,8 @@
         "Apple SD Gothic Neo", sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.7;
-      overflow-wrap: break-word;
+      line-height: 1.75;
+      overflow-wrap: anywhere;
     }
 
     .wrap {
@@ -54,8 +57,8 @@
 
     h1 {
       margin: 0 0 10px;
-      font-size: 30px;
-      line-height: 1.25;
+      font-size: clamp(24px, 4vw, 32px);
+      line-height: 1.3;
     }
 
     .sub {
@@ -80,6 +83,7 @@
       border-radius: 999px;
       padding: 10px 14px;
       font-size: 14px;
+      transition: border-color .2s, color .2s;
     }
 
     .lang-nav a:hover {
@@ -91,23 +95,31 @@
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: 20px;
-      padding: 22px 18px;
+      padding: 24px 20px;
       margin-bottom: 18px;
       scroll-margin-top: 20px;
     }
 
     h2 {
-      margin: 0 0 14px;
-      font-size: 24px;
+      margin: 0 0 18px;
+      font-size: 26px;
       line-height: 1.3;
       color: var(--accent);
     }
 
     h3 {
-      margin: 24px 0 10px;
-      font-size: 18px;
+      margin: 30px 0 10px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 19px;
       line-height: 1.4;
       color: var(--text);
+    }
+
+    h4 {
+      margin: 22px 0 10px;
+      font-size: 16px;
+      color: var(--accent);
     }
 
     p {
@@ -115,7 +127,7 @@
     }
 
     ul {
-      margin: 0 0 12px 20px;
+      margin: 0 0 14px 20px;
       padding: 0;
     }
 
@@ -126,9 +138,9 @@
     .note {
       background: var(--card-2);
       border-left: 4px solid var(--accent-2);
-      padding: 14px 14px 14px 16px;
+      padding: 16px;
       border-radius: 12px;
-      margin: 14px 0;
+      margin: 16px 0;
     }
 
     .info {
@@ -136,7 +148,21 @@
       border: 1px solid var(--line);
       padding: 16px;
       border-radius: 12px;
-      margin: 14px 0;
+      margin: 16px 0;
+    }
+
+    .highlight {
+      background: var(--card-2);
+      border-left: 4px solid var(--accent);
+      padding: 16px;
+      border-radius: 12px;
+      margin: 16px 0;
+    }
+
+    .info p:last-child,
+    .note p:last-child,
+    .highlight p:last-child {
+      margin-bottom: 0;
     }
 
     .muted {
@@ -156,9 +182,12 @@
       margin: 20px 0;
     }
 
-    a.inline-link {
+    a.inline-link,
+    .card a,
+    .footer a {
       color: var(--accent);
-      word-break: break-word;
+      overflow-wrap: anywhere;
+      text-underline-offset: 3px;
     }
 
     a:focus-visible {
@@ -166,13 +195,23 @@
       outline-offset: 3px;
     }
 
+    .back-top {
+      display: inline-block;
+      margin-top: 18px;
+      font-size: 13px;
+    }
+
     @media (max-width: 640px) {
-      h1 {
-        font-size: 24px;
+      .wrap {
+        padding: 16px 12px 40px;
       }
 
       h2 {
-        font-size: 20px;
+        font-size: 22px;
+      }
+
+      h3 {
+        font-size: 17px;
       }
 
       .hero,
@@ -180,12 +219,72 @@
         border-radius: 16px;
         padding: 18px 14px;
       }
+
+      .lang-nav {
+        gap: 8px;
+      }
+
+      .lang-nav a {
+        padding: 8px 12px;
+        font-size: 13px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .lang-nav a {
+        transition: none;
+      }
+    }
+
+    @media print {
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --card: #ffffff;
+        --card-2: #f5f5f5;
+        --text: #111111;
+        --muted: #555555;
+        --line: #dddddd;
+        --accent: #315d43;
+        --accent-2: #a52d2d;
+      }
+
+      .wrap {
+        max-width: none;
+        padding: 0;
+      }
+
+      .hero,
+      .card {
+        border: none;
+        padding: 12px 0;
+      }
+
+      .lang-nav,
+      .back-top {
+        display: none;
+      }
+
+      h2,
+      h3,
+      h4 {
+        break-after: avoid;
+      }
+
+      a {
+        color: inherit;
+      }
     }
   </style>
 </head>
 
 <body>
-<div class="wrap">
+
+<div class="wrap" id="top">
 
   <header class="hero">
     <h1>Privacy Policy / 개인정보처리방침</h1>
@@ -195,1554 +294,5171 @@
       <br>
       Developer: JCraft Studio
       <br>
-      Last updated: November 5, 2026
+      Last updated: December 3, 2026
     </p>
   </header>
 
   <nav class="lang-nav"
        aria-label="Language Navigation">
-    <a href="#ko">한국어</a>
-    <a href="#en">English</a>
-    <a href="#es">Español</a>
-    <a href="#pt">Português</a>
-    <a href="#id">Indonesia</a>
+
+    <a href="#ko" hreflang="ko">한국어</a>
+    <a href="#en" hreflang="en">English</a>
+    <a href="#es" hreflang="es">Español</a>
+    <a href="#pt" hreflang="pt-BR">Português</a>
+    <a href="#id" hreflang="id">Indonesia</a>
+
   </nav>
 
+  <main>
 
-  <!-- ================= KOREAN ================= -->
+    <!-- ======================================= -->
+    <!-- KOREAN                                  -->
+    <!-- ======================================= -->
 
-  <section id="ko" class="card" lang="ko">
-    <h2>한국어</h2>
+    <section id="ko" class="card" lang="ko">
 
-    <h3>1. 개요</h3>
-    <p>
-      본 개인정보처리방침은 JCraft Studio가
-      제공하는 Poker Odds Calculator
-      (이하 "앱")의 개인정보 및 관련 정보
-      처리 방식을 설명합니다.
-    </p>
-    <p>
-      앱은 포커 확률 계산과 참고용 분석 기능을
-      제공하며, 회원가입 없이 이용할 수 있도록
-      설계되었습니다.
-    </p>
-    <p>
-      개발자는 앱의 기본 기능을 위해 필요한
-      정보 처리를 최소화하고자 합니다.
-      다만 제3자 광고 SDK는 광고 제공 과정에서
-      일부 기기 및 이용 정보를 처리할 수 있습니다.
-    </p>
+      <h2>한국어</h2>
 
-    <h3>2. 수집하는 정보</h3>
-    <p>
-      본 앱은 이름, 이메일 주소, 전화번호,
-      주소, 결제 정보 또는 정확한 위치정보를
-      직접 입력받아 개발자 서버에 저장하도록
-      설계되지 않았습니다.
-    </p>
-    <p>
-      앱 기능을 위해 다음 정보가
-      기기 내부에 저장될 수 있습니다.
-    </p>
-    <ul>
-      <li>선택한 앱 언어 설정</li>
-      <li>즐겨찾기한 카드 조합</li>
-      <li>확률 계산 설정</li>
-      <li>최근 계산 기록</li>
-      <li>광고 노출 빈도 및 보상 상태 관련 설정값</li>
-    </ul>
-    <p>
-      이러한 기능 데이터는 개발자가 운영하는
-      별도의 서버로 자동 업로드되지 않습니다.
-    </p>
+      <p class="muted">
+        최종 수정일: 2026년 12월 3일
+      </p>
 
-    <h3>3. 로컬 저장 정보</h3>
-    <p>
-      저장된 카드 조합, 계산 기록 및 앱 설정은
-      사용자의 편의와 기능 제공을 위해
-      기기 내부에서 처리됩니다.
-    </p>
-    <p>
-      이용자는 앱에서 제공하는 삭제 기능,
-      Android 기기의 앱 데이터 삭제 기능 또는
-      앱 제거를 통해 해당 정보를 관리할 수 있습니다.
-    </p>
-    <div class="note">
-      앱 삭제, 기기 초기화, 앱 데이터 삭제,
-      운영체제 변경 등의 상황에서 로컬 데이터가
-      삭제되거나 복원되지 않을 수 있습니다.
-      기기 백업 설정에 따라 일부 데이터가
-      복원될 수도 있습니다.
-    </div>
+      <div class="highlight">
 
-    <h3>4. 광고 및 제3자 서비스</h3>
-    <p>
-      본 앱은 무료 서비스의 운영과
-      지속적인 개발 지원을 위해
-      <strong>Unity LevelPlay</strong>를
-      광고 미디에이션 플랫폼으로 이용합니다.
-    </p>
-    <p>
-      앱에 연결된 광고 서비스에는
-      Unity Ads와 ironSource Ads가
-      포함될 수 있습니다.
-    </p>
+        <strong>핵심 개인정보 보호 안내</strong>
 
-    <div class="info">
+        <p>
+          Poker Odds Calculator는 포커 확률 계산 및
+          통계적 참고 정보를 제공하는 유틸리티입니다.
+        </p>
+
+        <p>
+          이용자가 선택한 카드 조합, 계산 조건,
+          계산 결과, 즐겨찾기 및 계산 기록은
+          기본적으로 이용자의 기기 내부에서 처리됩니다.
+        </p>
+
+        <p>
+          광고 기능이 활성화된 배포본에서는
+          Unity LevelPlay를 광고 미디에이션 플랫폼으로,
+          Meta Audience Network를 광고 제공
+          네트워크로 사용합니다.
+        </p>
+
+        <p>
+          본 앱은 관련 법령 준수 및 연령에 적합한
+          앱 이용 환경 제공을 위해 Google Play
+          Age Signals API를 이용할 수 있습니다.
+        </p>
+
+        <p>
+          해당 연령 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅, 사용자 프로파일링,
+          분석 또는 연령별 광고 수익 분석에
+          사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <div class="note">
+
+        <strong>비도박 및 확률 계산 안내</strong>
+
+        <p>
+          본 앱은 실제 금전 베팅, 도박 거래,
+          카지노 운영, 입출금 또는 현금 보상을
+          제공하지 않습니다.
+        </p>
+
+        <p>
+          계산 결과는 통계적 참고 정보이며,
+          실제 게임의 승리, 금전적 이익 또는
+          특정 결과를 보장하지 않습니다.
+        </p>
+
+      </div>
+
+      <h3>1. 개요</h3>
+
+      <p>
+        본 개인정보처리방침은 JCraft Studio
+        (이하 "개발자")가 제공하는
+        Poker Odds Calculator(이하 "앱")의
+        개인정보 및 관련 정보 처리 방식을 설명합니다.
+      </p>
+
+      <p>
+        본 앱은 포커 확률 계산,
+        카드 조합 분석 및 통계적 참고 정보를
+        제공하는 일반적인 계산 유틸리티이며,
+        회원가입 없이 이용할 수 있도록 설계되었습니다.
+      </p>
+
+      <p>
+        개발자는 앱의 기본 기능에 필요한
+        정보 처리를 최소화하고 이용자의
+        개인정보를 보호하기 위해 노력합니다.
+      </p>
+
+      <p>
+        다만 제3자 광고 SDK와 관련 플랫폼은
+        서비스 제공 과정에서 일부 기기 및
+        광고 관련 기술 정보를 처리할 수 있습니다.
+      </p>
+
+      <h3>2. 수집 및 처리하는 정보</h3>
+
+      <h4>2.1 기본 기능 관련 정보</h4>
+
+      <p>
+        본 앱은 다음 정보를 이용자의 기기 내부에서
+        처리하거나 저장할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>이용자가 선택한 카드 조합</li>
+        <li>확률 계산에 사용되는 입력값</li>
+        <li>계산 조건 및 시뮬레이션 설정</li>
+        <li>확률 계산 결과</li>
+        <li>최근 계산 기록</li>
+        <li>즐겨찾기한 카드 조합</li>
+        <li>선택한 앱 언어 및 환경설정</li>
+        <li>광고 표시 간격 및 빈도 관련 로컬 상태값</li>
+        <li>광고 제한 및 이용자 보호 관련 상태값</li>
+      </ul>
+
+      <p>
+        이러한 정보는 확률 계산, 기록 조회,
+        즐겨찾기 관리, 환경설정 유지 및
+        지원되는 앱 기능을 제공하기 위해 처리됩니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 카드 조합,
+        계산 결과 및 계산 기록을 수집하기 위한
+        별도의 사용자 데이터 서버를 운영하지 않습니다.
+      </p>
+
+      <h4>2.2 직접 요구하지 않는 개인정보</h4>
+
+      <p>
+        본 앱은 기본 기능을 제공하기 위해
+        다음 정보를 필수적으로 요구하지 않습니다.
+      </p>
+
+      <ul>
+        <li>실제 이름, 이메일 주소 및 전화번호</li>
+        <li>거주지 주소 및 정확한 위치정보</li>
+        <li>주민등록번호 및 기타 개인식별번호</li>
+        <li>정확한 생년월일 및 신분증</li>
+        <li>계정 비밀번호 및 인증정보</li>
+        <li>은행 계좌, 신용카드 및 결제정보</li>
+        <li>실제 포커 사이트 또는 카지노 계정 정보</li>
+        <li>실제 도박 거래 및 베팅 내역</li>
+      </ul>
+
+      <p>
+        기본 계산 기능의 이용을 위해
+        별도의 개발자 운영 사용자 계정을
+        생성할 필요가 없습니다.
+      </p>
+
+      <h4>2.3 계산 데이터의 상업적 활용 제한</h4>
+
+      <div class="highlight">
+
+        <p>
+          개발자는 이용자의 카드 조합,
+          확률 계산 결과, 즐겨찾기 및 계산 기록을
+          광고 타기팅, 맞춤 광고 선정, 마케팅,
+          사용자 추적 또는 사용자 프로파일링을
+          위해 광고 서비스에 직접 제공하지 않습니다.
+        </p>
+
+        <p>
+          이러한 데이터를 이용하여 이용자의
+          실제 도박 습관, 재정 상태, 위험 감수 성향
+          또는 개인적 특성을 상업적으로
+          분석하거나 추론하지 않습니다.
+        </p>
+
+      </div>
+
+      <h4>2.4 연령 관련 정보</h4>
+
+      <p>
+        본 앱은 관련 법령 준수 및 연령에 적합한
+        앱 이용 환경 제공을 위해 Google Play
+        Age Signals API에서 제공하는 연령대,
+        연령 관련 상태 및 관련 신호를
+        필요한 범위에서 처리할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통한 연령 확인이 불가능한 경우,
+        관련 법령 및 플랫폼 요구사항이 허용하는
+        범위에서 성인 여부에 대한 직접 확인을
+        요청할 수 있습니다.
+      </p>
+
+      <p>
+        연령 관련 정보의 처리 목적 및 보호 조치는
+        제8조에서 자세히 설명합니다.
+      </p>
+
+      <h3>3. 로컬 저장 정보</h3>
+
+      <p>
+        카드 조합, 계산 기록, 즐겨찾기 및 앱 설정은
+        이용자의 편의와 기능 제공을 위해
+        기기 내부에서 처리되도록 설계되었습니다.
+      </p>
+
+      <p>
+        기본적인 확률 계산 및 시뮬레이션은
+        개발자가 운영하는 외부 서버로
+        계산 데이터를 업로드하지 않고
+        수행되도록 설계되었습니다.
+      </p>
+
+      <p>
+        이용자는 다음 방법을 이용하여
+        로컬 데이터를 관리할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>앱에서 지원하는 계산 기록 삭제 기능</li>
+        <li>즐겨찾기 등록 해제 및 관리</li>
+        <li>Android 설정에서 앱 데이터 삭제</li>
+        <li>앱 제거를 통한 앱 전용 데이터 삭제</li>
+      </ul>
+
+      <div class="note">
+
+        <p>
+          앱 삭제, 기기 초기화, 앱 데이터 삭제,
+          운영체제 변경 또는 저장소 오류가 발생하면
+          저장된 데이터가 손실될 수 있습니다.
+        </p>
+
+        <p>
+          Android의 백업 및 복원 설정에 따라
+          일부 데이터가 다시 복원될 수 있습니다.
+          캐시 삭제만으로 모든 저장 정보가
+          삭제되는 것은 아닙니다.
+        </p>
+
+        <p>
+          이용자가 별도로 저장한 화면 캡처 또는
+          외부에 공유한 정보는 앱 데이터 삭제와
+          관계없이 남아 있을 수 있습니다.
+        </p>
+
+      </div>
+
+      <h3>4. 광고 및 제3자 서비스</h3>
+
+      <h4>4.1 광고 서비스 구성</h4>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성은
+        무료 서비스 운영 및 지속적인 유지 관리를 위해
+        Unity LevelPlay를 광고 미디에이션 플랫폼으로,
+        Meta Audience Network를 광고 제공
+        네트워크로 사용하는 방식입니다.
+      </p>
+
+      <div class="info">
+
+        <p>
+          <strong>Unity LevelPlay</strong>
+        </p>
+
+        <p>
+          광고 미디에이션, 광고 요청 관리,
+          광고 네트워크 연결, 광고 성과 측정 및
+          관련 서비스 운영을 지원합니다.
+        </p>
+
+        <div class="divider"></div>
+
+        <p>
+          <strong>Meta Audience Network</strong>
+        </p>
+
+        <p>
+          배너 및 전면광고 제공,
+          광고 성과 측정, 법령에서 허용하는
+          광고 개인화, 서비스 운영 및
+          부정행위 방지 등을 지원합니다.
+        </p>
+
+      </div>
+
+      <h4>4.2 광고 유형 및 표시 방식</h4>
+
+      <ul>
+        <li>배너 광고</li>
+        <li>전면 광고</li>
+      </ul>
+
+      <p>
+        전면광고는 계산 결과가 확정되는 시점 등
+        자연스러운 기능 전환 시점에
+        표시될 수 있습니다.
+      </p>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성은
+        과도한 전면광고 노출을 줄이기 위해
+        이전 전면광고 표시 이후 5분의
+        최소 표시 간격을 적용하도록 설계되었습니다.
+      </p>
+
+      <p>
+        실제 광고 표시 여부는 광고 준비 상태,
+        네트워크 연결 상태, 광고 표시 간격,
+        이용자 보호 조치 및 관련 정책에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        광고가 제공되지 않거나 제한되는 경우에도
+        확률 계산, 결과 확인, 계산 기록 조회 및
+        즐겨찾기 등 지원되는 기본 기능은
+        계속 이용할 수 있도록 설계되었습니다.
+      </p>
+
+      <h4>4.3 광고 SDK가 처리할 수 있는 정보</h4>
+
+      <p>
+        광고 SDK 및 광고 서비스 제공업체는
+        이용 환경, SDK 구성, 기기 설정,
+        개인정보 보호 선택 및 적용 법령에 따라
+        다음 정보를 처리할 수 있습니다.
+      </p>
+
       <ul>
         <li>
-          <strong>Unity LevelPlay:</strong>
-          광고 미디에이션 및 수익화 관리
+          Android 광고 ID 및 기타 허용된 식별자
         </li>
         <li>
-          <strong>Unity Ads:</strong>
-          광고 제공 및 성과 측정
+          IP 주소 및 네트워크 연결 정보
         </li>
         <li>
-          <strong>ironSource Ads:</strong>
-          광고 제공 및 성과 측정
+          IP 주소 등을 통해 추정한 대략적인 지역 정보
+        </li>
+        <li>
+          기기 모델, 제조사, 운영체제 버전 및 언어
+        </li>
+        <li>
+          앱 식별자, 앱 버전 및 광고 SDK 관련 식별자
+        </li>
+        <li>
+          광고 요청, 노출, 클릭 및 광고 상호작용 정보
+        </li>
+        <li>
+          광고 관련 앱 활동, 오류, 충돌 및 성능 진단 정보
+        </li>
+        <li>
+          부정행위, 무효 트래픽 및 서비스 보안 관련 정보
         </li>
       </ul>
-    </div>
-
-    <p>
-      광고 SDK 및 광고 서비스 제공자는
-      설정, 이용 환경, 적용 법령에 따라
-      다음 정보를 수집하거나 처리할 수 있습니다.
-    </p>
-    <ul>
-      <li>
-        Android 광고 식별자
-        (Advertising ID, 이용 가능한 경우)
-      </li>
-      <li>
-        IP 주소 및 이를 기반으로 추정한
-        대략적인 지역 정보
-      </li>
-      <li>
-        기기 모델, 제조사, 운영체제 버전,
-        언어 등 기술적 정보
-      </li>
-      <li>
-        앱 식별자 및 광고 SDK 관련 식별자
-      </li>
-      <li>
-        광고 요청, 노출, 클릭 및
-        보상형 광고 이용 정보
-      </li>
-      <li>
-        광고와 관련된 앱 활동,
-        오류 및 성능 진단 정보
-      </li>
-    </ul>
-    <p>
-      위 항목은 처리될 수 있는 정보의 예시이며,
-      모든 기기에서 모든 정보가
-      반드시 수집되는 것은 아닙니다.
-    </p>
-    <p>
-      처리 목적에는 광고 제공, 광고 성과 측정,
-      광고 빈도 관리, 부정 광고 방지,
-      서비스 보안 및 광고 서비스 개선 등이
-      포함될 수 있습니다.
-    </p>
-    <p>
-      광고 서비스 제공자는 자체 정책에 따라
-      관련 정보를 광고 파트너나 서비스 제공자와
-      공유하거나 국외에서 처리할 수 있습니다.
-    </p>
-    <p>
-      개발자는 광고 플랫폼에서 제공하는
-      광고 성과 통계 및 보고서를
-      확인할 수 있습니다.
-    </p>
-    <p>
-      자세한 사항은 Unity의 공식
-      개인정보처리방침을 참고하시기 바랍니다.
-    </p>
-    <ul>
-      <li>
-        <a class="inline-link"
-           href="https://unity.com/legal/privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Unity Privacy Policy
-        </a>
-      </li>
-      <li>
-        <a class="inline-link"
-           href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Unity Game Player and App User Privacy Policy
-        </a>
-      </li>
-    </ul>
-
-    <h3>5. 광고 개인정보 선택권</h3>
-    <p>
-      이용자는 Android 기기에서 제공하는
-      개인정보 보호 설정을 통해 광고 식별자
-      삭제 등 지원되는 기능을 사용할 수 있습니다.
-    </p>
-    <p>
-      관련 법령에 따라 광고 개인정보 처리에
-      동의 또는 거부 절차가 필요한 경우
-      해당 절차가 적용되어야 합니다.
-    </p>
-    <p>
-      맞춤형 광고를 제한하더라도
-      일반 광고는 계속 표시될 수 있습니다.
-    </p>
-
-    <h3>6. 데이터 보관, 삭제 및 이용자 권리</h3>
-    <p>
-      앱의 기능 관련 로컬 데이터는
-      이용자가 삭제하거나 앱 데이터가
-      제거될 때까지 보관될 수 있습니다.
-    </p>
-    <p>
-      광고 제공자가 처리하는 정보의
-      보관 기간 및 삭제 절차는
-      해당 제공자의 정책에 따릅니다.
-    </p>
-    <p>
-      이용자는 관련 법령에 따라
-      개인정보 열람, 정정, 삭제,
-      처리 제한 등의 권리를 가질 수 있습니다.
-      제3자 광고 서비스가 처리하는 정보는
-      해당 제공자의 개인정보 관련
-      요청 절차를 이용할 수 있습니다.
-    </p>
-
-    <h3>7. 앱 기능의 성격 및 비도박 안내</h3>
-    <p>
-      본 앱은 포커 확률 계산과
-      통계적 참고 정보를 제공하는
-      교육 및 참고용 도구입니다.
-    </p>
-    <p>
-      계산 결과는 내부 알고리즘과
-      시뮬레이션을 기반으로 하며,
-      계산 조건과 모델의 가정에 따라
-      실제 상황과 차이가 발생할 수 있습니다.
-    </p>
-    <p>
-      본 앱은 실제 금전 베팅, 도박 거래,
-      카지노 운영, 현금 보상, 입출금,
-      또는 금전이나 경제적 가치가 있는
-      물품을 걸 수 있는 기능을 제공하지 않습니다.
-    </p>
-    <div class="note">
-      앱의 계산 결과는 특정 게임의 승리,
-      실제 수익 또는 금전적 결과를
-      보장하지 않습니다.
-      실제 베팅이나 고위험 의사결정의
-      확정적 근거로 사용해서는 안 됩니다.
-    </div>
-
-    <h3>8. 미성년자 관련 안내</h3>
-    <p>
-      본 앱은 아동을 특별히 대상으로
-      설계된 서비스가 아닙니다.
-      개발자는 만 13세 미만 아동의
-      개인정보를 고의로 직접 수집하도록
-      앱을 설계하지 않았습니다.
-    </p>
-    <p>
-      부모 또는 보호자는 필요에 따라
-      기기 내 보호자 설정이나
-      사용 제한 기능을 이용할 수 있습니다.
-    </p>
-
-    <h3>9. 저작권 및 지식재산권</h3>
-    <p>
-      앱을 위해 독자적으로 제작한
-      인터페이스, 문구, 구성 및
-      알고리즘 구현의 권리는
-      개발자 또는 정당한 권리자에게 귀속됩니다.
-    </p>
-    <p>
-      본 앱은 특정 포커 사이트,
-      포커 브랜드, 게임 사업자 또는
-      제3자 플랫폼과 공식적인 제휴,
-      승인, 보증 또는 후원 관계에 있지 않습니다.
-    </p>
-    <p>
-      제3자의 상표, 로고 및 저작물에 대한
-      권리는 각 권리자에게 귀속됩니다.
-    </p>
-
-    <h3>10. 데이터 보안 및 한계</h3>
-    <p>
-      개발자는 앱의 안정성과 보안을 위해
-      합리적인 노력을 기울입니다.
-    </p>
-    <p>
-      다만 모든 전자적 저장 및
-      통신 방식이 완전한 보안을
-      보장하는 것은 아닙니다.
-    </p>
-    <p>
-      기기 오류, 운영체제 변경,
-      앱 충돌, 저장소 문제 또는
-      제3자 광고 서비스 장애 등으로
-      기능 제한이나 데이터 손실이
-      발생할 수 있습니다.
-    </p>
-
-    <h3>11. 책임의 제한</h3>
-    <p>
-      개발자는 정확하고 유용한 참고 정보를
-      제공하기 위해 노력하지만,
-      모든 계산 결과의 정확성,
-      특정 목적에 대한 적합성 또는
-      무중단 동작을 보장하지 않습니다.
-    </p>
-    <p>
-      이용자는 앱의 분석 결과를
-      독립적으로 검토해야 하며,
-      중요한 판단을 내릴 때에는
-      필요한 추가 정보를 확인해야 합니다.
-    </p>
-    <p>
-      개발자의 책임은 관련 법령이
-      허용하는 범위 내에서 제한됩니다.
-      본 조항은 법령상 제한할 수 없는
-      책임이나 이용자의 법적 권리를
-      배제하지 않습니다.
-    </p>
-
-    <h3>12. 외부 링크 및 제3자 정책</h3>
-    <p>
-      앱 또는 본 문서에 포함된
-      외부 사이트, 광고, 서비스 및
-      정책 링크는 각 제공자가 운영합니다.
-    </p>
-    <p>
-      해당 서비스의 내용과
-      개인정보 처리 방식은
-      각 제공자의 정책에 따릅니다.
-    </p>
-
-    <h3>13. 개인정보처리방침 변경</h3>
-    <p>
-      본 방침은 앱 기능, 광고 서비스,
-      법령 및 플랫폼 정책의 변경에 따라
-      수정될 수 있습니다.
-      변경 시 최종 수정일을 갱신하여
-      본 페이지에 게시합니다.
-    </p>
-
-    <h3>14. 개발자 정보 및 문의</h3>
-    <p>
-      개발자: JCraft Studio
-    </p>
-    <p>
-      개인정보 관련 문의 및 개발자 연락처는
-      Google Play 스토어에 게시된
-      개발자 정보를 참고하시기 바랍니다.
-    </p>
-  </section>
-
-
-  <!-- ================= ENGLISH ================= -->
-
-  <section id="en" class="card" lang="en">
-    <h2>English</h2>
-
-    <h3>1. Overview</h3>
-    <p>
-      This Privacy Policy explains how
-      Poker Odds Calculator (the "App"),
-      provided by JCraft Studio,
-      handles information.
-    </p>
-    <p>
-      The App provides poker odds calculations
-      and reference-style analysis without
-      requiring account registration.
-      We aim to minimize data processing
-      necessary for its core features.
-    </p>
-
-    <h3>2. Information We Collect</h3>
-    <p>
-      The App is not designed to directly
-      collect names, email addresses,
-      phone numbers, payment information,
-      physical addresses, or precise locations
-      for storage on a developer-operated server.
-    </p>
-    <p>
-      The following information may be
-      stored locally on your device:
-    </p>
-    <ul>
-      <li>Selected language preferences</li>
-      <li>Favorite poker card combinations</li>
-      <li>Calculation settings</li>
-      <li>Recent calculation history</li>
-      <li>Local ad-frequency and reward settings</li>
-    </ul>
-    <p>
-      This functional data is not automatically
-      uploaded to a server operated by
-      JCraft Studio.
-    </p>
-
-    <h3>3. Local Storage</h3>
-    <p>
-      Locally stored information supports
-      the App's functionality and preferences.
-      You may manage this data through
-      available in-app deletion features,
-      Android app-data settings, or uninstalling
-      the App.
-    </p>
-    <div class="note">
-      Local information may be lost after
-      uninstalling the App, resetting the device,
-      clearing app data, or changing the
-      operating environment.
-      Device backups may restore some data.
-    </div>
-
-    <h3>4. Advertising and Third-Party Services</h3>
-    <p>
-      The App uses
-      <strong>Unity LevelPlay</strong>
-      for advertising mediation.
-      Connected advertising services
-      may include
-      <strong>Unity Ads</strong> and
-      <strong>ironSource Ads</strong>.
-    </p>
-    <p>
-      Depending on SDK configuration,
-      applicable law, device settings,
-      and user choices, these providers
-      may collect or process:
-    </p>
-    <ul>
-      <li>
-        Android Advertising ID,
-        where available and permitted
-      </li>
-      <li>
-        IP address and approximate
-        location inferred from IP data
-      </li>
-      <li>
-        Device model, manufacturer,
-        OS version, and language
-      </li>
-      <li>
-        App and advertising SDK identifiers
-      </li>
-      <li>
-        Ad requests, impressions, clicks,
-        and rewarded-ad events
-      </li>
-      <li>
-        Advertising-related app activity,
-        diagnostics, and crash information
-      </li>
-    </ul>
-    <p>
-      Not every category is necessarily
-      collected on every device.
-    </p>
-    <p>
-      This data may be used for ad delivery,
-      performance measurement, frequency
-      management, fraud prevention,
-      security, and service improvement.
-    </p>
-    <p>
-      Providers may share or process data
-      through advertising partners and
-      service providers, including
-      internationally, as described
-      in their privacy policies.
-    </p>
-    <p>
-      JCraft Studio may access aggregated
-      advertising performance statistics.
-    </p>
-    <p>
-      Please review the official policies:
-    </p>
-    <ul>
-      <li>
-        <a class="inline-link"
-           href="https://unity.com/legal/privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Unity Privacy Policy
-        </a>
-      </li>
-      <li>
-        <a class="inline-link"
-           href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Unity Game Player and App User
-          Privacy Policy
-        </a>
-      </li>
-    </ul>
-
-    <h3>5. Advertising Choices</h3>
-    <p>
-      Users may manage supported advertising
-      privacy controls in Android settings,
-      including deleting their Advertising ID.
-    </p>
-    <p>
-      Where applicable law requires consent
-      or opt-out mechanisms, the relevant
-      requirements and user choices must
-      be respected.
-    </p>
-    <p>
-      Limiting personalized advertising
-      does not necessarily prevent
-      all advertisements.
-    </p>
-
-    <h3>6. Data Retention and User Rights</h3>
-    <p>
-      Locally stored data may remain
-      until deleted by the user or removed
-      with the App's data.
-    </p>
-    <p>
-      Advertising providers retain
-      and delete information according
-      to their applicable policies.
-    </p>
-    <p>
-      Users may have rights to access,
-      correct, delete, or restrict
-      the processing of personal data,
-      subject to applicable laws.
-      Requests concerning provider-held
-      advertising data may be made
-      through those providers'
-      privacy procedures.
-    </p>
-
-    <h3>7. Nature of the App and No Gambling</h3>
-    <p>
-      The App provides poker odds calculations
-      and educational reference information.
-      Results are based on internal algorithms,
-      simulations, and their assumptions.
-    </p>
-    <p>
-      The App does not provide real-money
-      betting, wagering transactions,
-      casino operations, deposits,
-      withdrawals, or cash prizes.
-    </p>
-    <div class="note">
-      Calculated results do not guarantee
-      winning outcomes, real-world results,
-      profits, or financial performance.
-      They should not be treated as
-      a definitive basis for betting
-      or high-risk decisions.
-    </div>
-
-    <h3>8. Children</h3>
-    <p>
-      The App is not specifically directed
-      to children under 13 and is not
-      designed to knowingly collect
-      their personal information directly.
-    </p>
-    <p>
-      Parents and guardians may use
-      available device controls
-      and parental settings.
-    </p>
-
-    <h3>9. Copyright and Intellectual Property</h3>
-    <p>
-      Original interface designs,
-      wording, structure, and algorithm
-      implementations belong to
-      JCraft Studio or the relevant
-      lawful rights holders.
-    </p>
-    <p>
-      The App is not officially affiliated
-      with, sponsored by, or endorsed by
-      any poker website, poker brand,
-      gaming operator, or third-party platform.
-    </p>
-    <p>
-      Third-party trademarks and copyrighted
-      materials remain the property of
-      their respective owners.
-    </p>
-
-    <h3>10. Security and Limitations</h3>
-    <p>
-      The Developer makes reasonable
-      efforts to maintain app stability
-      and security.
-      No electronic storage or transmission
-      method can guarantee absolute security.
-    </p>
-    <p>
-      Technical issues, device failures,
-      operating system changes, storage
-      problems, or advertising service
-      disruptions may affect functionality
-      or stored information.
-    </p>
-
-    <h3>11. Limitation of Liability</h3>
-    <p>
-      The Developer aims to provide
-      accurate reference information
-      but does not guarantee that
-      every calculation is error-free
-      or suitable for every purpose.
-    </p>
-    <p>
-      Users should independently verify
-      information before making
-      important decisions.
-    </p>
-    <p>
-      Liability is limited only to the
-      extent permitted by applicable law.
-      Nothing in this Policy excludes
-      non-excludable liability or
-      mandatory consumer rights.
-    </p>
-
-    <h3>12. External Links</h3>
-    <p>
-      Third-party websites, advertisements,
-      services, and linked privacy policies
-      are operated by their respective
-      providers and governed by their terms.
-    </p>
-
-    <h3>13. Changes to This Policy</h3>
-    <p>
-      This Policy may be updated
-      to reflect changes to app features,
-      advertising services, laws,
-      or platform requirements.
-      The updated version will be
-      published on this page.
-    </p>
-
-    <h3>14. Contact</h3>
-    <p>
-      Developer: JCraft Studio.
-      Please refer to the developer
-      contact information on the
-      Google Play Store listing
-      for privacy inquiries.
-    </p>
-  </section>
-
-
-  <!-- ================= SPANISH ================= -->
-
-  <section id="es" class="card" lang="es">
-    <h2>Español</h2>
-
-    <h3>1. Información general</h3>
-    <p>
-      Esta Política de Privacidad explica
-      cómo Poker Odds Calculator, desarrollado
-      por JCraft Studio, trata la información.
-      La aplicación permite calcular
-      probabilidades de póker y consultar
-      análisis de referencia sin registrar
-      una cuenta.
-    </p>
-
-    <h3>2. Información recopilada</h3>
-    <p>
-      La aplicación no está diseñada para
-      recopilar directamente nombres,
-      correos electrónicos, teléfonos,
-      direcciones, datos de pago o
-      ubicaciones precisas para almacenarlos
-      en servidores del desarrollador.
-    </p>
-    <p>
-      Los siguientes datos pueden
-      guardarse localmente:
-    </p>
-    <ul>
-      <li>Idioma seleccionado</li>
-      <li>Combinaciones de cartas favoritas</li>
-      <li>Preferencias de cálculo</li>
-      <li>Historial reciente de cálculos</li>
-      <li>
-        Ajustes locales de frecuencia
-        de anuncios y recompensas
-      </li>
-    </ul>
-    <p>
-      Estos datos funcionales no se
-      envían automáticamente a
-      servidores de JCraft Studio.
-    </p>
-
-    <h3>3. Almacenamiento local</h3>
-    <p>
-      Los datos locales se utilizan
-      para ofrecer las funciones
-      de la aplicación y mantener
-      las preferencias del usuario.
-    </p>
-    <p>
-      Pueden eliminarse mediante
-      las funciones disponibles,
-      la configuración de Android
-      o la desinstalación.
-      Las copias de seguridad del
-      dispositivo pueden restaurar datos.
-    </p>
-
-    <h3>4. Publicidad y terceros</h3>
-    <p>
-      La aplicación utiliza
-      <strong>Unity LevelPlay</strong>
-      como plataforma de mediación
-      publicitaria.
-      Las redes conectadas pueden incluir
-      <strong>Unity Ads</strong> e
-      <strong>ironSource Ads</strong>.
-    </p>
-    <p>
-      Según la configuración,
-      las leyes aplicables y
-      las preferencias del usuario,
-      los proveedores pueden tratar:
-    </p>
-    <ul>
-      <li>
-        Identificador publicitario
-        de Android, cuando esté disponible
-      </li>
-      <li>
-        Dirección IP y ubicación
-        aproximada derivada de ella
-      </li>
-      <li>
-        Modelo del dispositivo,
-        fabricante, sistema operativo
-        e idioma
-      </li>
-      <li>
-        Identificadores de la aplicación
-        y del SDK publicitario
-      </li>
-      <li>
-        Solicitudes, impresiones,
-        clics e interacciones
-        con anuncios recompensados
-      </li>
-      <li>
-        Actividad publicitaria,
-        diagnósticos e informes de errores
-      </li>
-    </ul>
-    <p>
-      No todas las categorías se recopilan
-      necesariamente en todos los dispositivos.
-    </p>
-    <p>
-      Los datos pueden utilizarse
-      para mostrar anuncios,
-      medir su rendimiento,
-      controlar la frecuencia,
-      prevenir fraudes y
-      mantener la seguridad.
-    </p>
-    <p>
-      Los proveedores pueden compartir
-      o tratar estos datos con socios
-      y proveedores de servicios,
-      incluso fuera del país del usuario,
-      de acuerdo con sus políticas.
-    </p>
-    <p>
-      JCraft Studio puede consultar
-      estadísticas publicitarias agregadas.
-    </p>
-    <ul>
-      <li>
-        <a class="inline-link"
-           href="https://unity.com/legal/privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Política de privacidad de Unity
-        </a>
-      </li>
-      <li>
-        <a class="inline-link"
-           href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Privacidad de usuarios de Unity
-        </a>
-      </li>
-    </ul>
-
-    <h3>5. Opciones de privacidad publicitaria</h3>
-    <p>
-      Los usuarios pueden utilizar
-      los controles disponibles
-      en Android, incluida la
-      eliminación del identificador
-      publicitario.
-    </p>
-    <p>
-      Cuando la ley exija consentimiento
-      o mecanismos de oposición,
-      deberán respetarse dichos
-      requisitos y las decisiones
-      del usuario.
-    </p>
-    <p>
-      Limitar los anuncios personalizados
-      no implica eliminar todos los anuncios.
-    </p>
-
-    <h3>6. Conservación y derechos</h3>
-    <p>
-      Los datos locales pueden conservarse
-      hasta que el usuario los elimine.
-      Los proveedores publicitarios
-      aplican sus propios períodos
-      de conservación y procedimientos.
-    </p>
-    <p>
-      Según la legislación aplicable,
-      el usuario puede solicitar acceso,
-      rectificación, eliminación
-      o limitación del tratamiento.
-      Para datos publicitarios,
-      pueden utilizarse los procedimientos
-      de privacidad de cada proveedor.
-    </p>
-
-    <h3>7. Naturaleza de la aplicación</h3>
-    <p>
-      La aplicación proporciona cálculos
-      de probabilidades y análisis
-      educativos basados en algoritmos
-      y simulaciones.
-    </p>
-    <p>
-      No permite apuestas con dinero real,
-      operaciones de juego,
-      depósitos, retiradas,
-      servicios de casino ni
-      premios en efectivo.
-    </p>
-    <div class="note">
-      Los resultados no garantizan
-      victorias, beneficios ni
-      resultados reales.
-      No deben utilizarse como
-      fundamento definitivo para
-      apuestas o decisiones de alto riesgo.
-    </div>
-
-    <h3>8. Menores</h3>
-    <p>
-      La aplicación no está dirigida
-      específicamente a menores de 13 años
-      ni está diseñada para recopilar
-      directamente sus datos personales.
-      Los tutores pueden utilizar
-      controles parentales disponibles.
-    </p>
-
-    <h3>9. Derechos de autor</h3>
-    <p>
-      Los diseños, textos y algoritmos
-      originales pertenecen a
-      JCraft Studio o a sus titulares legítimos.
-    </p>
-    <p>
-      La aplicación no está afiliada,
-      aprobada ni patrocinada oficialmente
-      por sitios, marcas u operadores de póker.
-      Las marcas de terceros pertenecen
-      a sus respectivos titulares.
-    </p>
-
-    <h3>10. Seguridad y limitaciones</h3>
-    <p>
-      El desarrollador realiza esfuerzos
-      razonables para mantener
-      la seguridad y estabilidad.
-      Ningún almacenamiento o
-      transmisión electrónica
-      ofrece seguridad absoluta.
-    </p>
-    <p>
-      Los errores del dispositivo,
-      fallos del sistema o
-      problemas de terceros
-      pueden afectar al servicio
-      y a los datos almacenados.
-    </p>
-
-    <h3>11. Limitación de responsabilidad</h3>
-    <p>
-      Los cálculos se ofrecen
-      únicamente como referencia.
-      El usuario debe verificar
-      la información antes de
-      tomar decisiones importantes.
-    </p>
-    <p>
-      La responsabilidad del desarrollador
-      se limita únicamente en la medida
-      permitida por la ley.
-      No se excluyen derechos obligatorios
-      de los consumidores ni
-      responsabilidades irrenunciables.
-    </p>
-
-    <h3>12. Enlaces externos</h3>
-    <p>
-      Los sitios web, anuncios
-      y servicios de terceros
-      están sujetos a las políticas
-      de sus respectivos proveedores.
-    </p>
-
-    <h3>13. Cambios</h3>
-    <p>
-      Esta Política puede actualizarse
-      por cambios en la aplicación,
-      la publicidad o la legislación.
-      Las actualizaciones se publicarán
-      en esta página.
-    </p>
-
-    <h3>14. Contacto</h3>
-    <p>
-      Desarrollador: JCraft Studio.
-      Para consultas, consulte
-      los datos de contacto
-      en Google Play Store.
-    </p>
-  </section>
-
-
-  <!-- ================= PORTUGUESE ================= -->
-
-  <section id="pt" class="card" lang="pt-BR">
-    <h2>Português</h2>
-
-    <h3>1. Visão geral</h3>
-    <p>
-      Esta Política de Privacidade explica
-      como o Poker Odds Calculator,
-      desenvolvido pela JCraft Studio,
-      trata informações.
-      O aplicativo fornece cálculos
-      de probabilidades de poker
-      sem exigir cadastro de conta.
-    </p>
-
-    <h3>2. Informações coletadas</h3>
-    <p>
-      O aplicativo não foi projetado
-      para coletar diretamente nomes,
-      e-mails, telefones, endereços,
-      dados de pagamento ou localização
-      precisa para armazenamento
-      em servidores do desenvolvedor.
-    </p>
-    <p>
-      As seguintes informações podem
-      ser armazenadas localmente:
-    </p>
-    <ul>
-      <li>Idioma selecionado</li>
-      <li>Combinações favoritas de cartas</li>
-      <li>Preferências de cálculo</li>
-      <li>Histórico recente de cálculos</li>
-      <li>
-        Configurações locais de
-        frequência de anúncios e recompensas
-      </li>
-    </ul>
-    <p>
-      Esses dados não são enviados
-      automaticamente aos servidores
-      da JCraft Studio.
-    </p>
-
-    <h3>3. Armazenamento local</h3>
-    <p>
-      Os dados locais são usados
-      para as funções do aplicativo
-      e para manter preferências.
-    </p>
-    <p>
-      Podem ser removidos pelas
-      funções disponíveis,
-      pelas configurações do Android
-      ou pela desinstalação.
-      Backups do dispositivo
-      podem restaurar alguns dados.
-    </p>
-
-    <h3>4. Publicidade e terceiros</h3>
-    <p>
-      O aplicativo utiliza
-      <strong>Unity LevelPlay</strong>
-      como plataforma de mediação
-      de anúncios.
-      As redes conectadas podem incluir
-      <strong>Unity Ads</strong> e
-      <strong>ironSource Ads</strong>.
-    </p>
-    <p>
-      Dependendo das configurações,
-      da legislação aplicável
-      e das escolhas do usuário,
-      os provedores podem tratar:
-    </p>
-    <ul>
-      <li>
-        Identificador de publicidade
-        do Android, quando disponível
-      </li>
-      <li>
-        Endereço IP e localização
-        aproximada derivada dele
-      </li>
-      <li>
-        Modelo do dispositivo,
-        fabricante, sistema operacional
-        e idioma
-      </li>
-      <li>
-        Identificadores do aplicativo
-        e do SDK de publicidade
-      </li>
-      <li>
-        Solicitações, impressões,
-        cliques e interações
-        com anúncios recompensados
-      </li>
-      <li>
-        Atividade publicitária,
-        diagnósticos e relatórios de falhas
-      </li>
-    </ul>
-    <p>
-      Nem todas essas categorias
-      são necessariamente coletadas
-      em todos os dispositivos.
-    </p>
-    <p>
-      Esses dados podem ser usados
-      para exibir e medir anúncios,
-      gerenciar frequência,
-      prevenir fraudes e
-      manter a segurança.
-    </p>
-    <p>
-      Os provedores podem compartilhar
-      ou tratar dados com parceiros
-      e prestadores de serviços,
-      inclusive internacionalmente,
-      conforme suas políticas.
-    </p>
-    <p>
-      A JCraft Studio pode consultar
-      estatísticas agregadas
-      de desempenho publicitário.
-    </p>
-    <ul>
-      <li>
-        <a class="inline-link"
-           href="https://unity.com/legal/privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Política de Privacidade da Unity
-        </a>
-      </li>
-      <li>
-        <a class="inline-link"
-           href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Privacidade dos usuários da Unity
-        </a>
-      </li>
-    </ul>
-
-    <h3>5. Opções de privacidade</h3>
-    <p>
-      Os usuários podem utilizar
-      os controles disponíveis no Android,
-      incluindo a exclusão do
-      identificador de publicidade.
-    </p>
-    <p>
-      Quando a legislação exigir
-      consentimento ou opção de recusa,
-      esses requisitos e as escolhas
-      dos usuários devem ser respeitados.
-    </p>
-    <p>
-      Limitar anúncios personalizados
-      não impede necessariamente
-      a exibição de todos os anúncios.
-    </p>
-
-    <h3>6. Retenção e direitos</h3>
-    <p>
-      Os dados locais podem permanecer
-      até serem excluídos pelo usuário.
-      Os provedores de publicidade
-      seguem suas próprias políticas
-      de retenção e exclusão.
-    </p>
-    <p>
-      Conforme a legislação aplicável,
-      os usuários podem solicitar
-      acesso, correção, exclusão
-      ou restrição do tratamento.
-      Para dados publicitários,
-      devem ser utilizados os
-      procedimentos dos respectivos
-      provedores.
-    </p>
-
-    <h3>7. Natureza do aplicativo</h3>
-    <p>
-      O aplicativo fornece cálculos
-      de probabilidades e informações
-      educativas baseadas em algoritmos
-      e simulações.
-    </p>
-    <p>
-      Não oferece apostas com dinheiro real,
-      transações de jogos de azar,
-      depósitos, saques,
-      serviços de cassino ou
-      prêmios em dinheiro.
-    </p>
-    <div class="note">
-      Os resultados não garantem
-      vitórias, lucros ou
-      resultados reais.
-      Eles não devem ser usados
-      como base definitiva para
-      apostas ou decisões de alto risco.
-    </div>
-
-    <h3>8. Crianças</h3>
-    <p>
-      O aplicativo não é direcionado
-      especificamente a crianças
-      menores de 13 anos
-      nem foi projetado para coletar
-      diretamente seus dados pessoais.
-      Responsáveis podem utilizar
-      controles parentais disponíveis.
-    </p>
-
-    <h3>9. Direitos autorais</h3>
-    <p>
-      Os designs, textos e algoritmos
-      originais pertencem à JCraft Studio
-      ou aos respectivos titulares legítimos.
-    </p>
-    <p>
-      O aplicativo não possui afiliação,
-      aprovação ou patrocínio oficial
-      de sites, marcas ou
-      operadores de poker.
-      Marcas de terceiros pertencem
-      a seus respectivos titulares.
-    </p>
-
-    <h3>10. Segurança e limitações</h3>
-    <p>
-      O desenvolvedor realiza
-      esforços razoáveis para
-      manter a segurança e estabilidade.
-      Nenhum método eletrônico
-      garante segurança absoluta.
-    </p>
-    <p>
-      Problemas no dispositivo,
-      sistema operacional ou
-      serviços de terceiros
-      podem afetar as funções
-      e os dados armazenados.
-    </p>
-
-    <h3>11. Limitação de responsabilidade</h3>
-    <p>
-      Os cálculos são fornecidos
-      apenas para referência.
-      Os usuários devem verificar
-      informações antes de
-      decisões importantes.
-    </p>
-    <p>
-      A responsabilidade do desenvolvedor
-      é limitada somente na medida
-      permitida pela lei aplicável.
-      Direitos obrigatórios do consumidor
-      e responsabilidades que não podem
-      ser excluídas permanecem preservados.
-    </p>
-
-    <h3>12. Links externos</h3>
-    <p>
-      Sites, anúncios e serviços
-      de terceiros são regidos
-      pelas políticas de seus
-      respectivos fornecedores.
-    </p>
-
-    <h3>13. Alterações</h3>
-    <p>
-      Esta Política pode ser atualizada
-      devido a alterações no aplicativo,
-      na publicidade ou na legislação.
-      As atualizações serão publicadas
-      nesta página.
-    </p>
-
-    <h3>14. Contato</h3>
-    <p>
-      Desenvolvedor: JCraft Studio.
-      Para contato, consulte
-      as informações do desenvolvedor
-      na Google Play Store.
-    </p>
-  </section>
-
-
-  <!-- ================= INDONESIAN ================= -->
-
-  <section id="id" class="card" lang="id">
-    <h2>Indonesia</h2>
-
-    <h3>1. Gambaran Umum</h3>
-    <p>
-      Kebijakan Privasi ini menjelaskan
-      bagaimana Poker Odds Calculator
-      yang dikembangkan oleh JCraft Studio
-      menangani informasi.
-      Aplikasi menyediakan perhitungan
-      peluang poker tanpa pendaftaran akun.
-    </p>
-
-    <h3>2. Informasi yang Dikumpulkan</h3>
-    <p>
-      Aplikasi ini tidak dirancang untuk
-      mengumpulkan nama, email,
-      nomor telepon, alamat,
-      informasi pembayaran,
-      atau lokasi akurat secara langsung
-      untuk disimpan di server pengembang.
-    </p>
-    <p>
-      Informasi berikut dapat disimpan
-      secara lokal di perangkat:
-    </p>
-    <ul>
-      <li>Pengaturan bahasa</li>
-      <li>Kombinasi kartu favorit</li>
-      <li>Pengaturan perhitungan</li>
-      <li>Riwayat perhitungan terbaru</li>
-      <li>
-        Pengaturan lokal frekuensi iklan
-        dan status hadiah
-      </li>
-    </ul>
-    <p>
-      Data fungsi tersebut tidak
-      otomatis dikirim ke server
-      yang dioperasikan JCraft Studio.
-    </p>
-
-    <h3>3. Penyimpanan Lokal</h3>
-    <p>
-      Data lokal digunakan untuk
-      mendukung fungsi aplikasi
-      dan menyimpan preferensi pengguna.
-    </p>
-    <p>
-      Data dapat dihapus melalui
-      fitur yang tersedia,
-      pengaturan data aplikasi Android,
-      atau penghapusan aplikasi.
-      Cadangan perangkat dapat
-      memulihkan sebagian data.
-    </p>
-
-    <h3>4. Iklan dan Layanan Pihak Ketiga</h3>
-    <p>
-      Aplikasi menggunakan
-      <strong>Unity LevelPlay</strong>
-      sebagai platform mediasi iklan.
-      Jaringan iklan yang terhubung
-      dapat mencakup
-      <strong>Unity Ads</strong> dan
-      <strong>ironSource Ads</strong>.
-    </p>
-    <p>
-      Berdasarkan konfigurasi,
-      hukum yang berlaku,
-      dan pilihan pengguna,
-      penyedia dapat memproses:
-    </p>
-    <ul>
-      <li>
-        Advertising ID Android,
-        jika tersedia dan diizinkan
-      </li>
-      <li>
-        Alamat IP dan perkiraan lokasi
-        berdasarkan alamat IP
-      </li>
-      <li>
-        Model perangkat, produsen,
-        versi sistem operasi,
-        dan bahasa
-      </li>
-      <li>
-        Pengenal aplikasi dan SDK iklan
-      </li>
-      <li>
-        Permintaan iklan, tayangan,
-        klik, dan interaksi
-        iklan berhadiah
-      </li>
-      <li>
-        Aktivitas terkait iklan,
-        informasi diagnostik,
-        dan laporan kerusakan
-      </li>
-    </ul>
-    <p>
-      Tidak semua kategori data
-      selalu dikumpulkan
-      pada setiap perangkat.
-    </p>
-    <p>
-      Data dapat digunakan untuk
-      menayangkan dan mengukur iklan,
-      mengatur frekuensi,
-      mencegah penipuan,
-      dan menjaga keamanan.
-    </p>
-    <p>
-      Penyedia dapat membagikan
-      atau memproses data melalui
-      mitra iklan dan penyedia layanan,
-      termasuk di luar negara pengguna,
-      sesuai kebijakan mereka.
-    </p>
-    <p>
-      JCraft Studio dapat melihat
-      statistik kinerja iklan
-      dalam bentuk agregat.
-    </p>
-    <ul>
-      <li>
-        <a class="inline-link"
-           href="https://unity.com/legal/privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Kebijakan Privasi Unity
-        </a>
-      </li>
-      <li>
-        <a class="inline-link"
-           href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Kebijakan Privasi Pengguna Unity
-        </a>
-      </li>
-    </ul>
-
-    <h3>5. Pilihan Privasi Iklan</h3>
-    <p>
-      Pengguna dapat menggunakan
-      kontrol privasi yang tersedia
-      di Android, termasuk menghapus
-      Advertising ID.
-    </p>
-    <p>
-      Jika hukum mewajibkan persetujuan
-      atau pilihan penolakan,
-      persyaratan dan pilihan pengguna
-      harus dihormati.
-    </p>
-    <p>
-      Membatasi iklan yang dipersonalisasi
-      tidak selalu menghentikan
-      seluruh iklan.
-    </p>
-
-    <h3>6. Penyimpanan dan Hak Pengguna</h3>
-    <p>
-      Data lokal dapat disimpan
-      sampai dihapus oleh pengguna.
-      Penyedia iklan mengikuti
-      kebijakan penyimpanan dan
-      penghapusan masing-masing.
-    </p>
-    <p>
-      Sesuai hukum yang berlaku,
-      pengguna mungkin memiliki
-      hak untuk mengakses,
-      memperbaiki, menghapus,
-      atau membatasi pemrosesan data.
-      Permintaan mengenai data iklan
-      dapat diajukan melalui prosedur
-      privasi penyedia terkait.
-    </p>
-
-    <h3>7. Sifat Aplikasi</h3>
-    <p>
-      Aplikasi menyediakan perhitungan
-      peluang poker untuk referensi
-      dan pendidikan berdasarkan
-      algoritma serta simulasi.
-    </p>
-    <p>
-      Aplikasi tidak menyediakan
-      taruhan uang nyata,
-      transaksi perjudian,
-      setoran, penarikan,
-      layanan kasino,
-      atau hadiah uang tunai.
-    </p>
-    <div class="note">
-      Hasil perhitungan tidak menjamin
-      kemenangan, keuntungan,
-      atau hasil nyata.
-      Informasi ini tidak boleh
-      dijadikan dasar pasti untuk
-      taruhan atau keputusan berisiko tinggi.
-    </div>
-
-    <h3>8. Anak-Anak</h3>
-    <p>
-      Aplikasi ini tidak secara khusus
-      ditujukan kepada anak di bawah
-      usia 13 tahun dan tidak dirancang
-      untuk mengumpulkan data pribadi
-      mereka secara langsung.
-      Orang tua dapat menggunakan
-      kontrol perangkat yang tersedia.
-    </p>
-
-    <h3>9. Hak Cipta</h3>
-    <p>
-      Desain, teks, dan implementasi
-      algoritma asli merupakan milik
-      JCraft Studio atau pemegang
-      hak yang sah.
-    </p>
-    <p>
-      Aplikasi ini tidak berafiliasi,
-      disetujui, atau disponsori
-      secara resmi oleh situs,
-      merek, atau operator poker.
-      Merek pihak ketiga tetap
-      menjadi milik pemiliknya.
-    </p>
-
-    <h3>10. Keamanan dan Batasan</h3>
-    <p>
-      Pengembang melakukan upaya
-      yang wajar untuk menjaga
-      keamanan dan stabilitas aplikasi.
-      Tidak ada metode elektronik
-      yang menjamin keamanan mutlak.
-    </p>
-    <p>
-      Masalah perangkat, sistem operasi,
-      atau layanan pihak ketiga
-      dapat memengaruhi fungsi
-      dan data yang disimpan.
-    </p>
-
-    <h3>11. Batasan Tanggung Jawab</h3>
-    <p>
-      Hasil perhitungan disediakan
-      hanya sebagai referensi.
-      Pengguna harus memverifikasi
-      informasi sebelum mengambil
-      keputusan penting.
-    </p>
-    <p>
-      Tanggung jawab pengembang
-      dibatasi hanya sejauh
-      diizinkan oleh hukum.
-      Hak konsumen yang wajib
-      dilindungi dan tanggung jawab
-      yang tidak dapat dikecualikan
-      tetap berlaku.
-    </p>
-
-    <h3>12. Tautan Eksternal</h3>
-    <p>
-      Situs, iklan, dan layanan
-      pihak ketiga diatur oleh
-      kebijakan penyedia masing-masing.
-    </p>
-
-    <h3>13. Perubahan Kebijakan</h3>
-    <p>
-      Kebijakan ini dapat diperbarui
-      karena perubahan aplikasi,
-      layanan iklan, atau hukum.
-      Pembaruan akan diterbitkan
-      pada halaman ini.
-    </p>
-
-    <h3>14. Kontak</h3>
-    <p>
-      Pengembang: JCraft Studio.
-      Untuk menghubungi pengembang,
-      lihat informasi kontak
-      di Google Play Store.
-    </p>
-  </section>
-
-
-  <!-- ================= FOOTER ================= -->
+
+      <p>
+        위 항목은 처리될 수 있는 정보의 예시이며,
+        모든 기기에서 모든 정보가 반드시
+        처리되는 것은 아닙니다.
+      </p>
+
+      <p>
+        IP 주소 등을 통해 추정하는 지역 정보는
+        정밀 GPS 위치에 직접 접근하는 것과 구분됩니다.
+      </p>
+
+      <h4>4.4 광고 관련 정보의 이용 목적</h4>
+
+      <ul>
+        <li>광고 요청 및 광고 콘텐츠 제공</li>
+        <li>광고 표시 간격 및 빈도 관리</li>
+        <li>광고 성과 측정 및 보고</li>
+        <li>법령에서 허용하는 광고 개인화</li>
+        <li>광고 사기 및 무효 트래픽 방지</li>
+        <li>기술적 오류 진단 및 서비스 개선</li>
+        <li>서비스 보안 및 안정성 유지</li>
+        <li>관련 법적 의무 이행</li>
+      </ul>
+
+      <p>
+        개발자는 광고 플랫폼에서 제공하는
+        일반적인 광고 성과 및 집계된 수익 보고서를
+        확인할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 일반적인 광고 보고서의 이용은
+        Google Play Age Signals 정보의 처리와
+        구분됩니다.
+      </p>
+
+      <div class="highlight">
+
+        <strong>연령 정보의 광고 목적 사용 제한</strong>
+
+        <p>
+          개발자는 Google Play Age Signals API에서
+          제공받은 연령 신호 및 앱에서 확인한
+          연령 상태를 Unity LevelPlay,
+          Meta Audience Network 또는
+          기타 광고 네트워크에 직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          해당 연령 정보를 광고 타기팅,
+          맞춤 광고 선정, 마케팅, 사용자 추적,
+          사용자 프로파일링, 분석, 연령별 광고 수익,
+          클릭률 또는 광고 성과 분석에 사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <h4>4.5 정보 공유 및 국외 처리</h4>
+
+      <p>
+        광고 서비스 제공업체는 자체 개인정보처리방침
+        및 적용 법령에 따라 관련 기술 정보를
+        광고 파트너, 계열사 또는 서비스 제공업체와
+        공유하거나 이용자의 거주 국가 외부에서
+        처리할 수 있습니다.
+      </p>
+
+      <p>
+        구체적인 처리 국가, 국제 이전 방식,
+        보관 기간 및 보호 조치는 해당 업체의
+        공식 개인정보 보호 문서를 참고하시기 바랍니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 카드 조합,
+        계산 기록, 즐겨찾기 및 연령 신호를
+        별도의 개발자 운영 서버에 저장하기 위해
+        외부 또는 국외로 전송하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 해당 로컬 기능 데이터 및
+        연령 신호를 판매하거나 임대하지 않습니다.
+      </p>
+
+      <h4>4.6 공식 개인정보처리방침</h4>
+
+      <div class="info">
+
+        <ul>
+          <li>
+            <a class="inline-link"
+               href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a class="inline-link"
+               href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 게임 플레이어 및 앱 사용자 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a class="inline-link"
+               href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a class="inline-link"
+               href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+
+          <li>
+            <a class="inline-link"
+               href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a class="inline-link"
+               href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <h4>4.7 이전 앱 버전 및 무광고 구성</h4>
+
+      <p>
+        이전에 배포된 앱 버전에서는
+        Unity Ads, ironSource Ads 및
+        보상형 광고가 사용되었을 수 있습니다.
+      </p>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성에서는
+        Meta Audience Network를 통한 배너 및
+        전면광고를 사용하며, 보상형 광고 및
+        보상형 광고 시청에 따른 광고 면제 기능은
+        포함하지 않습니다.
+      </p>
+
+      <p>
+        이전 앱 버전을 계속 사용하는 경우에는
+        해당 버전에 포함된 광고 서비스의
+        데이터 처리 방식이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        광고 기능이 비활성화된 배포본에서는
+        앱 코드에서 직접 수행하는 광고 SDK 초기화,
+        광고 요청 및 광고 표시가 제한될 수 있습니다.
+      </p>
+
+      <p>
+        실제 SDK 포함 여부, SDK 자체 초기화 동작,
+        권한 및 네트워크 통신 범위는
+        배포된 앱 버전의 기술적 구성에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <h3>5. 광고 개인정보 선택권</h3>
+
+      <p>
+        이용자는 Android에서 제공하는 개인정보 보호
+        및 광고 설정을 통해 지원되는 광고 관련
+        개인정보 보호 선택 사항을 관리할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>지원되는 Android 광고 ID 재설정 또는 삭제</li>
+        <li>광고 개인화 관련 설정 관리</li>
+        <li>광고 제공업체에서 지원하는 개인정보 보호 선택</li>
+        <li>관련 법령에 따른 동의 철회 및 처리 거부</li>
+      </ul>
+
+      <p>
+        관련 법령에서 사전 동의 또는
+        거부 절차를 요구하는 경우에는
+        해당 법적 요구사항 및 이용자의 선택이
+        존중되어야 합니다.
+      </p>
+
+      <p>
+        연령 확인과 광고 관련 개인정보 처리 동의는
+        서로 구분되며, 성인 확인만으로 법령에서
+        요구하는 별도의 광고 동의가 충족되는 것은
+        아닙니다.
+      </p>
+
+      <p>
+        맞춤형 광고를 제한하더라도 비개인화 광고가
+        계속 표시될 수 있습니다.
+      </p>
+
+      <h3>6. 데이터 보관, 삭제 및 이용자 권리</h3>
+
+      <h4>6.1 로컬 데이터 보관</h4>
+
+      <p>
+        카드 조합, 계산 기록, 즐겨찾기 및 앱 설정은
+        이용자가 해당 정보를 삭제하거나
+        앱 데이터가 제거될 때까지
+        기기에 보관될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 별도의 계산 기록 서버를
+        운영하지 않으므로 이용자가 로컬에서 삭제한
+        정보를 개발자 서버에서 직접 복구할 수 없습니다.
+      </p>
+
+      <h4>6.2 연령 관련 정보 보관</h4>
+
+      <p>
+        연령 관련 정보는 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공에
+        필요한 범위에서 기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        보호 조치 적용에 필요한 경우 해당 상태 정보가
+        필요한 기간 동안 기기 내부에 유지될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 연령 신호 저장을 위한 별도의
+        외부 서버 또는 사용자 연령 데이터베이스를
+        운영하지 않습니다.
+      </p>
+
+      <h4>6.3 제3자 정보 보관 및 삭제</h4>
+
+      <p>
+        Unity, Meta 및 Google 등이 독립적으로 처리하는
+        정보의 보관 및 삭제 방식은 해당 업체의 정책과
+        적용되는 법령에 따릅니다.
+      </p>
+
+      <p>
+        앱 데이터 삭제 또는 앱 제거만으로
+        제3자 서비스에서 보유한 정보가
+        자동으로 삭제되는 것은 아닙니다.
+      </p>
+
+      <h4>6.4 이용자의 개인정보 보호 권리</h4>
+
+      <p>
+        이용자는 관련 법령에 따라 다음과 같은
+        개인정보 보호 권리를 행사할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보 처리 정보 및 열람 요청</li>
+        <li>개인정보 정정 및 삭제 요청</li>
+        <li>개인정보 처리 제한 또는 반대</li>
+        <li>동의를 근거로 하는 처리에 대한 동의 철회</li>
+        <li>해당하는 경우 개인정보 이동 요청</li>
+        <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+      </ul>
+
+      <p>
+        구체적인 권리 및 행사 방법은 이용자의 지역과
+        적용되는 법령에 따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        개발자가 처리하는 정보에 대한 요청은
+        제14조의 연락처를 이용할 수 있습니다.
+        제3자가 독립적으로 처리하는 정보에 대해서는
+        해당 업체의 개인정보 보호 절차를
+        참고할 수 있습니다.
+      </p>
+
+      <h4>6.5 개인정보 처리의 법적 근거</h4>
+
+      <p>
+        개인정보 처리에는 처리 목적 및 적용 법령에 따라
+        이용자가 요청한 기능의 제공, 법적 의무 이행,
+        법령에서 허용하는 정당한 이익 또는
+        이용자의 동의 등의 근거가 적용될 수 있습니다.
+      </p>
+
+      <p>
+        사전 동의가 법적으로 요구되는 경우에는
+        관련 처리를 시작하기 전에 적절한 동의 절차가
+        제공되어야 합니다.
+      </p>
+
+      <h4>6.6 개인정보처리방침 웹페이지</h4>
+
+      <p>
+        본 HTML 문서는 언어별 문서로 이동하기 위해
+        페이지 내부 링크를 사용합니다.
+      </p>
+
+      <p>
+        본 HTML 자체에는 이용자 추적을 위한 광고,
+        분석 스크립트, 쿠키 또는 Local Storage
+        사용 기능이 포함되어 있지 않습니다.
+      </p>
+
+      <p>
+        다만 웹페이지를 제공하는 호스팅 서비스는
+        웹페이지 제공 및 보안을 위해 IP 주소와
+        접속 관련 기술 정보를 처리할 수 있습니다.
+      </p>
+
+      <h3>7. 앱 기능의 성격 및 비도박 안내</h3>
+
+      <h4>7.1 교육 및 통계적 참고 목적</h4>
+
+      <p>
+        본 앱은 포커 카드 조합의 확률,
+        통계적 결과 및 시뮬레이션 정보를 제공하는
+        교육 및 참고용 계산 도구입니다.
+      </p>
+
+      <p>
+        본 앱은 실제 도박 서비스를 운영하거나
+        금전적 수익을 보장하는 서비스를
+        제공하기 위한 것이 아닙니다.
+      </p>
+
+      <h4>7.2 제공하지 않는 기능</h4>
+
+      <ul>
+        <li>실제 금전 베팅 및 도박 거래</li>
+        <li>카지노 또는 온라인 포커 게임 운영</li>
+        <li>베팅 금액의 입금, 출금 또는 정산</li>
+        <li>현금 보상 또는 상금 지급</li>
+        <li>경제적 가치가 있는 자산을 거는 기능</li>
+        <li>포커 사이트 계정 및 도박 계좌 관리</li>
+        <li>실제 베팅의 실행 또는 거래 중개</li>
+      </ul>
+
+      <h4>7.3 확률 계산 및 기술적 한계</h4>
+
+      <p>
+        계산 결과는 내부 알고리즘,
+        입력된 카드 조합, 계산 조건,
+        시뮬레이션 방식 및 모델의 가정을 기반으로 합니다.
+      </p>
+
+      <p>
+        입력 오류, 계산 조건의 차이, 표본 수,
+        시뮬레이션 오차, 반올림 또는
+        프로그램의 기술적 오류 등으로 인해
+        계산 결과에 차이가 발생할 수 있습니다.
+      </p>
+
+      <div class="note">
+
+        <strong>금전적 결과에 대한 주의사항</strong>
+
+        <p>
+          확률 계산 결과는 실제 게임의 승리,
+          특정 카드의 출현, 실제 수익 또는
+          금전적 결과를 보장하지 않습니다.
+        </p>
+
+        <p>
+          본 앱의 계산 결과를 실제 베팅,
+          도박 거래, 금융 거래 또는 기타
+          고위험 의사결정의 확정적인 근거로
+          사용해서는 안 됩니다.
+        </p>
+
+        <p>
+          이용자는 적용되는 지역의 법령을 준수해야 하며,
+          본 앱을 불법 도박, 사기 또는 기타
+          법령을 위반하는 목적으로 이용해서는 안 됩니다.
+        </p>
+
+      </div>
+
+      <h3>8. 아동 및 미성년자 개인정보 보호</h3>
+
+      <p>
+        본 앱은 아동을 특별히 대상으로 설계된
+        서비스가 아닙니다.
+      </p>
+
+      <p>
+        개발자는 만 13세 미만 아동의 이름,
+        연락처 또는 기타 직접 식별 가능한 개인정보를
+        고의로 직접 수집하도록 앱을 설계하지 않았습니다.
+      </p>
+
+      <p>
+        실제 대상 이용자층 및 배포 지역에 따라
+        관련 법령, Google Play 가족 정책,
+        콘텐츠 등급 및 추가 보호 요건이
+        적용될 수 있습니다.
+      </p>
+
+      <h4>8.1 Google Play Age Signals API</h4>
+
+      <p>
+        본 앱은 관련 법령 준수 및 연령에 적합한
+        앱 이용 환경 제공을 위해
+        Google Play Age Signals API를 이용할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play에서 제공하는 연령대,
+        연령 관련 상태 및 관련 신호는
+        해당 목적에 필요한 범위에서
+        이용자의 기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        연령 신호의 제공 여부와 내용은
+        이용자의 지역, Google Play 계정 상태,
+        플랫폼 설정 및 적용 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <h4>8.2 연령 확인 및 이용자 보호 조치</h4>
+
+      <p>
+        앱은 미성년자 보호를 위한 조치로서
+        연령 관련 상태에 따라 광고 기능을
+        제한할 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 만 18세 미만으로 확인되거나
+        연령 확인이 필요한 상황에서 확인을
+        완료하지 못한 경우에는 제한이 적용되는 동안
+        앱에서 직접 수행하는 광고 SDK 초기화 호출,
+        광고 요청 및 광고 표시를 제한하도록
+        설계되었습니다.
+      </p>
+
+      <p>
+        연령 확인이 진행 중이거나 연령 신호를
+        확인할 수 없거나 확인 과정에서 오류가 발생하는
+        경우에도 필요한 보호 조치가 적용될 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통한 연령 확인이 불가능한 경우,
+        관련 법령 및 플랫폼 요구사항이 허용하는
+        범위에서 성인 여부에 대한 직접 확인을
+        요청할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 자체 확인은 이용자의 응답을 확인하는
+        방식이며, 법령에서 별도로 요구하는
+        연령 검증 절차를 대체하지 않습니다.
+      </p>
+
+      <div class="highlight">
+
+        <strong>광고 제한과 기본 기능 이용</strong>
+
+        <p>
+          연령 확인이 완료되지 않았거나
+          광고 기능이 제한되는 경우에도
+          적용되는 법령 및 이용 자격의 범위에서
+          지원되는 기본 계산 기능은 계속 이용할 수
+          있도록 설계되었습니다.
+        </p>
+
+        <ul>
+          <li>카드 조합 선택</li>
+          <li>확률 계산 및 지원되는 시뮬레이션</li>
+          <li>계산 결과 확인</li>
+          <li>계산 기록 조회 및 관리</li>
+          <li>즐겨찾기 관리</li>
+          <li>언어 및 환경설정</li>
+        </ul>
+
+        <p>
+          이러한 보호 조치는 미성년자의 광고 노출을
+          제한하고 연령에 적합한 이용 환경을
+          제공하기 위한 것입니다.
+        </p>
+
+        <p>
+          광고 제한이 앱의 콘텐츠 등급,
+          법적 이용 가능 연령 또는 플랫폼에서 정한
+          이용 자격을 변경하는 것은 아닙니다.
+        </p>
+
+      </div>
+
+      <h4>8.3 연령 관련 정보의 사용 목적 및 제한</h4>
+
+      <div class="highlight">
+
+        <strong>연령 정보의 목적 외 사용 금지</strong>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위한
+          목적으로만 처리하며, 그 밖의 목적으로
+          사용하지 않습니다.
+        </p>
+
+        <p>
+          이러한 보호 조치에는 제8.2조에서 설명하는
+          미성년자의 광고 노출 제한이 포함됩니다.
+        </p>
+
+        <p>
+          해당 연령 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅, 사용자 추적,
+          사용자 프로파일링, 분석 또는 기타
+          무관한 상업적 목적으로 사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <p>
+        개발자는 연령 관련 정보 처리에 다음과 같은
+        개인정보 보호 원칙을 적용합니다.
+      </p>
+
+      <ul>
+        <li>
+          정확한 생년월일, 주민등록번호,
+          신분증 또는 신분증 사진을 직접 수집하지 않습니다.
+        </li>
+        <li>
+          연령 신호를 별도의 개발자 운영 서버로
+          전송하지 않습니다.
+        </li>
+        <li>
+          별도의 사용자 연령 데이터베이스를
+          운영하지 않습니다.
+        </li>
+        <li>
+          연령 신호 또는 연령 확인 상태를
+          Unity LevelPlay, Meta Audience Network 또는
+          기타 광고 네트워크에 직접 전달하지 않습니다.
+        </li>
+        <li>
+          관련 법령에서 제공을 요구하는 경우를 제외하고
+          연령 신호를 다른 제3자에게 제공하지 않습니다.
+        </li>
+        <li>
+          연령 신호를 광고 타기팅 및 맞춤 광고 선정에
+          사용하지 않습니다.
+        </li>
+        <li>
+          연령 신호를 마케팅, 사용자 추적 또는
+          사용자 프로파일링에 사용하지 않습니다.
+        </li>
+        <li>
+          연령 신호를 일반적인 서비스 분석,
+          사용자 행동 분석 또는 이용 통계에
+          사용하지 않습니다.
+        </li>
+        <li>
+          연령별 광고 수익, 광고 클릭률 또는
+          광고 성과 분석에 사용하지 않습니다.
+        </li>
+        <li>
+          연령 신호를 광고 수익 최적화 또는
+          상업적인 이용자 분류에 사용하지 않습니다.
+        </li>
+        <li>
+          연령 신호를 판매하거나 별도의
+          상업적 데이터 상품으로 제공하지 않습니다.
+        </li>
+        <li>
+          연령 신호를 카드 조합, 계산 기록,
+          계산 결과 또는 즐겨찾기와 결합하여
+          상업적인 이용자 프로파일을 생성하지 않습니다.
+        </li>
+        <li>
+          연령 신호를 이용하여 실제 도박 성향,
+          베팅 습관, 재정 상태 또는 위험 감수 성향을
+          분석하거나 추론하지 않습니다.
+        </li>
+        <li>
+          연령 신호를 이용하여 확률 계산 알고리즘,
+          시뮬레이션 결과 또는 계산 기록을
+          변경하거나 조작하지 않습니다.
+        </li>
+        <li>
+          연령 신호를 실제 도박 또는
+          베팅 서비스의 이용 자격을 증명하는
+          수단으로 사용하지 않습니다.
+        </li>
+      </ul>
+
+      <h4>8.4 보호자 및 지역별 개인정보 보호</h4>
+
+      <p>
+        부모 또는 법정대리인은 Android 및
+        Google Play에서 제공하는 보호자 설정과
+        이용 제한 기능을 이용할 수 있습니다.
+      </p>
+
+      <p>
+        미성년자의 개인정보 처리에 관한 문제가
+        발견되는 경우 제14조의 개발자 연락처를
+        이용하여 문의할 수 있습니다.
+      </p>
+
+      <p>
+        관련 문제가 확인되는 경우 개발자는
+        적용 법령에 따라 필요한 조치를 검토합니다.
+      </p>
+
+      <p>
+        Google Play Age Signals 및 관련 개인정보
+        처리에 관한 자세한 사항은 다음 문서를
+        참고하시기 바랍니다.
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API 공식 문서
+          </a>
+        </li>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+      </ul>
+
+      <h3>9. 저작권 및 지식재산권</h3>
+
+      <p>
+        앱 및 본 웹페이지를 위해 독자적으로 제작한
+        프로그램 코드, 인터페이스, 그래픽,
+        문구, 구성 및 알고리즘 구현에 관한 권리는
+        JCraft Studio 또는 정당한 권리자에게 귀속됩니다.
+      </p>
+
+      <p>
+        개발자는 일반적인 포커 게임 규칙,
+        카드 조합의 개념, 일반적인 확률 공식,
+        수학적 원리 및 통계적 계산 방법 자체에 대해
+        독점적인 소유권을 주장하지 않습니다.
+      </p>
+
+      <p>
+        이용자가 생성한 카드 조합,
+        계산 기록 및 즐겨찾기에 대해
+        개발자는 별도의 소유권을 주장하지 않습니다.
+      </p>
+
+      <p>
+        본 앱은 특정 포커 사이트, 카지노,
+        포커 브랜드 또는 게임 사업자와
+        공식적인 제휴, 승인, 보증 또는 후원 관계에
+        있지 않습니다.
+      </p>
+
+      <p>
+        Flutter, Unity, Unity LevelPlay, Unity Ads,
+        ironSource, Meta, Android, Google Play 및
+        기타 제3자 상표와 소프트웨어는
+        각각의 정당한 권리자에게 귀속되며
+        적용되는 라이선스를 따릅니다.
+      </p>
+
+      <h3>10. 데이터 보안 및 한계</h3>
+
+      <p>
+        개발자는 불필요한 개인정보 처리 및
+        권한 요청을 최소화하고 앱의 안정성과 보안을
+        유지하기 위해 합리적인 노력을 기울입니다.
+      </p>
+
+      <p>
+        로컬 계산 기록 및 환경설정은
+        Android에서 제공하는 앱 전용 저장 영역을
+        이용하여 관리되도록 설계되었습니다.
+      </p>
+
+      <p>
+        광고 및 관련 플랫폼 서비스와의 통신에는
+        해당 서비스에서 제공하는 보안 통신 방식과
+        운영체제의 보안 기능이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        앱은 광고 요청 및 관련 플랫폼 기능을 위해
+        인터넷 접근 권한, 네트워크 상태 확인 권한 및
+        허용되는 광고 ID 관련 권한을 사용할 수 있습니다.
+      </p>
+
+      <p>
+        기본 계산 기능을 위해 연락처, 카메라,
+        마이크 또는 정밀 GPS 위치에 대한 접근을
+        필수적으로 요구하지 않습니다.
+      </p>
+
+      <p>
+        어떠한 전자적 저장 또는 네트워크 통신 방식도
+        완전한 보안을 보장할 수는 없습니다.
+      </p>
+
+      <p>
+        기기 오류, 운영체제 변경, 앱 충돌,
+        저장소 문제, 악성 소프트웨어 또는
+        제3자 광고 서비스 장애로 인해
+        기능 제한이나 데이터 손실이 발생할 수 있습니다.
+      </p>
+
+      <h3>11. 책임의 제한</h3>
+
+      <p>
+        개발자는 정확하고 유용한 참고 정보를
+        제공하기 위해 합리적으로 노력합니다.
+      </p>
+
+      <p>
+        다만 모든 계산 결과의 정확성,
+        특정 목적에 대한 적합성,
+        모든 기기와의 호환성 또는
+        중단 없는 서비스를 보장하지 않습니다.
+      </p>
+
+      <p>
+        이용자는 앱의 계산 결과와 시뮬레이션 결과를
+        독립적으로 검토해야 하며, 중요한 판단을
+        내리기 전에 필요한 추가 정보를 확인해야 합니다.
+      </p>
+
+      <p>
+        앱은 금융 자문, 투자 자문, 베팅 자문 또는
+        실제 수익을 보장하는 전문 서비스를
+        제공하지 않습니다.
+      </p>
+
+      <p>
+        계산 오류, 잘못된 입력, 데이터 손실,
+        기술적 장애, 외부 서비스 이용 또는
+        앱의 부적절한 사용과 관련된 책임은
+        적용되는 법령에 따라 판단됩니다.
+      </p>
+
+      <p>
+        개발자의 책임은 관련 법령에서 허용하는
+        범위 내에서만 제한될 수 있습니다.
+      </p>
+
+      <p>
+        본 개인정보처리방침의 어떠한 내용도
+        법령상 배제하거나 제한할 수 없는 책임,
+        개인정보 보호 의무 또는 이용자의
+        법적 권리를 배제하지 않습니다.
+      </p>
+
+      <h3>12. 외부 링크 및 제3자 정책</h3>
+
+      <p>
+        앱 또는 본 문서에 포함된 외부 웹사이트,
+        광고 콘텐츠 및 서비스는 각 제공업체가
+        독립적으로 운영할 수 있습니다.
+      </p>
+
+      <p>
+        외부 서비스로 이동한 이후에는
+        해당 업체의 개인정보처리방침 및 이용약관이
+        적용될 수 있습니다.
+      </p>
+
+      <p>
+        외부 광고 콘텐츠가 개발자의 추천,
+        승인 또는 해당 서비스에 대한 보증을
+        의미하는 것은 아닙니다.
+      </p>
+
+      <p>
+        이용자는 외부 사이트에 개인정보를 제공하거나
+        거래를 진행하기 전에 해당 서비스의 신뢰성 및
+        적법성을 확인하시기 바랍니다.
+      </p>
+
+      <p>
+        개발자는 외부 광고주와 제3자 서비스의
+        모든 콘텐츠 및 개인정보 처리 방식을
+        직접 통제하지 않습니다.
+      </p>
+
+      <p>
+        다만 관련 법령 및 플랫폼 요구사항에 따라
+        개발자가 부담하는 의무와 책임은
+        제외되지 않습니다.
+      </p>
+
+      <h3>13. 개인정보처리방침 변경</h3>
+
+      <p>
+        본 개인정보처리방침은 다음과 같은
+        변경사항을 반영하기 위해 수정될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>앱 기능 및 계산 방식 변경</li>
+        <li>로컬 데이터 저장 방식 변경</li>
+        <li>광고 SDK 및 광고 네트워크 변경</li>
+        <li>연령 관련 정보 처리 방식 변경</li>
+        <li>Google Play 정책 변경</li>
+        <li>관련 개인정보 보호 법령 변경</li>
+      </ul>
+
+      <p>
+        변경된 방침은 최종 수정일을 갱신하여
+        본 페이지에 게시합니다.
+      </p>
+
+      <p>
+        관련 법령에서 요구하는 경우 중요한 변경사항에
+        대한 추가 안내 또는 동의 절차가 제공되어야 합니다.
+      </p>
+
+      <p>
+        향후 앱 구성 또는 개인정보 처리 방식이 변경되면
+        본 개인정보처리방침과 Google Play 데이터 보안
+        공개 내용을 실제 구현에 맞게 검토하고 갱신합니다.
+      </p>
+
+      <p class="muted">
+        최종 수정일: 2026년 12월 3일
+      </p>
+
+      <h3>14. 개발자 정보 및 문의</h3>
+
+      <div class="info">
+
+        <p>
+          <strong>개발자:</strong> JCraft Studio
+        </p>
+
+        <p>
+          <strong>앱:</strong> Poker Odds Calculator
+        </p>
+
+        <p>
+          개인정보처리방침, 데이터 삭제,
+          광고 관련 개인정보 보호,
+          연령 정보 처리 및 이용자 권리에 관한 문의는
+          Google Play 스토어에 등록된
+          개발자 연락처를 이용하시기 바랍니다.
+        </p>
+
+        <p>
+          Google Play 스토어 →
+          Poker Odds Calculator →
+          앱 지원 또는 개발자 연락처
+        </p>
+
+      </div>
+
+      <p>
+        이용자가 문의 과정에서 자발적으로 제공한
+        연락처 및 문의 내용은 문의 대응과
+        관련 법적 의무 이행에 필요한 범위에서
+        처리하고 필요한 기간 동안 보관할 수 있습니다.
+      </p>
+
+      <p>
+        문의 과정에서 불필요한 개인정보,
+        계정 비밀번호, 금융정보,
+        실제 베팅 계좌 정보 및 인증정보를
+        전송하지 않도록 주의하시기 바랍니다.
+      </p>
+
+      <a class="back-top" href="#top">맨 위로 이동 ↑</a>
+
+    </section>
+
+    <!-- ======================================= -->
+    <!-- ENGLISH                                 -->
+    <!-- ======================================= -->
+
+    <section id="en" class="card" lang="en">
+
+      <h2>English</h2>
+
+      <p class="muted">
+        Last updated: December 3, 2026
+      </p>
+
+      <div class="highlight">
+
+        <strong>Important Privacy Information</strong>
+
+        <p>
+          Poker Odds Calculator is a utility that provides
+          poker probability calculations and statistical
+          reference information.
+        </p>
+
+        <p>
+          Selected card combinations, calculation settings,
+          results, favorites, and calculation history
+          are generally processed locally on the user's device.
+        </p>
+
+        <p>
+          Advertising-enabled releases use Unity LevelPlay
+          as the advertising mediation platform and
+          Meta Audience Network as the advertising network.
+        </p>
+
+        <p>
+          The App may use the Google Play Age Signals API
+          solely for legal compliance and age-appropriate
+          App experiences. Age-related information is not used
+          for advertising targeting, personalization,
+          marketing, profiling, analytics, or age-based
+          advertising revenue analysis.
+        </p>
+
+      </div>
+
+      <div class="note">
+
+        <strong>No Gambling and Probability Notice</strong>
+
+        <p>
+          The App does not provide real-money betting,
+          gambling transactions, casino operations,
+          deposits, withdrawals, or cash prizes.
+        </p>
+
+        <p>
+          Calculation results are statistical references
+          and do not guarantee winnings, profits,
+          or any particular real-world outcome.
+        </p>
+
+      </div>
+
+      <h3>1. Overview</h3>
+
+      <p>
+        This Privacy Policy explains how Poker Odds Calculator
+        (the "App"), provided by JCraft Studio
+        (the "Developer"), handles personal information
+        and related data.
+      </p>
+
+      <p>
+        The App provides poker odds calculations,
+        card combination analysis, and statistical reference
+        information without requiring account registration.
+      </p>
+
+      <p>
+        The Developer seeks to minimize information processing
+        necessary for core functionality and protect user privacy.
+        Third-party advertising SDKs and platform services
+        may independently process certain technical information.
+      </p>
+
+      <h3>2. Information Processed</h3>
+
+      <h4>2.1 Functional Information</h4>
+
+      <p>
+        The following information may be processed
+        or stored locally on the user's device:
+      </p>
+
+      <ul>
+        <li>Selected card combinations.</li>
+        <li>Probability calculation inputs.</li>
+        <li>Calculation conditions and simulation preferences.</li>
+        <li>Probability calculation results.</li>
+        <li>Recent calculation history.</li>
+        <li>Favorite card combinations.</li>
+        <li>Selected language and App preferences.</li>
+        <li>Local advertising interval and frequency values.</li>
+        <li>Local advertising restriction and protection values.</li>
+      </ul>
+
+      <p>
+        Such information is used to provide calculations,
+        history management, favorites, preferences,
+        and other supported App functionality.
+      </p>
+
+      <p>
+        The Developer does not operate a separate user
+        data server to collect card combinations,
+        calculation results, or calculation history.
+      </p>
+
+      <h4>2.2 Information Not Directly Required</h4>
+
+      <p>
+        Core App functionality does not require users
+        to provide their real names, email addresses,
+        telephone numbers, residential addresses,
+        precise locations, government identification numbers,
+        exact dates of birth, identity documents,
+        passwords, banking information, payment information,
+        real gambling account details, or actual betting records.
+      </p>
+
+      <p>
+        A separate developer-operated user account
+        is not required.
+      </p>
+
+      <h4>2.3 Restrictions on Commercial Use</h4>
+
+      <div class="highlight">
+
+        <p>
+          The Developer does not directly provide
+          card combinations, calculation results,
+          calculation history, or favorites to advertising
+          services for advertising targeting, personalized
+          advertisement selection, marketing, tracking,
+          or user profiling.
+        </p>
+
+        <p>
+          Such information is not used to commercially
+          analyze or infer users' actual gambling habits,
+          financial circumstances, risk-taking behavior,
+          or personal characteristics.
+        </p>
+
+      </div>
+
+      <h4>2.4 Age-Related Information</h4>
+
+      <p>
+        The App may process age ranges, age-related status,
+        and related signals provided through the Google Play
+        Age Signals API for legal compliance and
+        age-appropriate App experiences.
+      </p>
+
+      <p>
+        If age information is unavailable through Google Play,
+        users may be asked to confirm whether they are adults,
+        where permitted by applicable laws and platform requirements.
+      </p>
+
+      <p>
+        Processing purposes and limitations are described
+        in Section 8.
+      </p>
+
+      <h3>3. Local Storage</h3>
+
+      <p>
+        Card combinations, calculation records, favorites,
+        and preferences are designed to be processed locally
+        to support App functionality and user convenience.
+      </p>
+
+      <p>
+        Core calculations and simulations are designed
+        not to require uploading calculation data
+        to a developer-operated server.
+      </p>
+
+      <p>
+        Users may manage local information through:
+      </p>
+
+      <ul>
+        <li>Supported in-app calculation history deletion.</li>
+        <li>Favorites management.</li>
+        <li>Clearing App data through Android settings.</li>
+        <li>Uninstalling the App.</li>
+      </ul>
+
+      <div class="note">
+
+        <p>
+          Local information may be lost after App removal,
+          device resets, clearing App data, operating system
+          changes, or storage failures.
+        </p>
+
+        <p>
+          Android backup and restoration settings may restore
+          some information. Clearing cache alone may not
+          remove all stored information.
+        </p>
+
+        <p>
+          Screenshots and information shared externally
+          may remain independently from the App's local data.
+        </p>
+
+      </div>
+
+      <h3>4. Advertising and Third-Party Services</h3>
+
+      <h4>4.1 Advertising Configuration</h4>
+
+      <p>
+        The advertising configuration covered by this
+        revision uses Unity LevelPlay for mediation and
+        Meta Audience Network for advertising delivery
+        to support free operation and maintenance.
+      </p>
+
+      <div class="info">
+
+        <p><strong>Unity LevelPlay</strong></p>
+
+        <p>
+          Advertising mediation, request management,
+          network integration, performance measurement,
+          and related service operations.
+        </p>
+
+        <div class="divider"></div>
+
+        <p><strong>Meta Audience Network</strong></p>
+
+        <p>
+          Banner and interstitial advertisement delivery,
+          performance measurement, personalization where
+          legally permitted, security, and fraud prevention.
+        </p>
+
+      </div>
+
+      <h4>4.2 Advertising Formats</h4>
+
+      <ul>
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
+      </ul>
+
+      <p>
+        Interstitial advertisements may appear at natural
+        transitions, such as after calculation results
+        have been determined.
+      </p>
+
+      <p>
+        This advertising configuration is designed to apply
+        a minimum five-minute interval after the previous
+        interstitial advertisement display.
+      </p>
+
+      <p>
+        Actual advertisement availability depends on
+        advertisement readiness, network connectivity,
+        display intervals, protection measures,
+        and applicable policies.
+      </p>
+
+      <p>
+        Supported core calculation features are designed
+        to remain available when advertisements
+        are unavailable or restricted.
+      </p>
+
+      <h4>4.3 Advertising Data Categories</h4>
+
+      <p>
+        Depending on SDK configuration, device environments,
+        privacy choices, and applicable laws,
+        advertising providers may process:
+      </p>
+
+      <ul>
+        <li>Android Advertising ID and other permitted identifiers.</li>
+        <li>IP addresses and network connection information.</li>
+        <li>Approximate location inferred from IP addresses.</li>
+        <li>Device model, manufacturer, operating system, and language.</li>
+        <li>App identifiers, versions, and advertising SDK identifiers.</li>
+        <li>Ad requests, impressions, clicks, and interactions.</li>
+        <li>Advertising-related activity, errors, crashes, and diagnostics.</li>
+        <li>Information relating to security, fraud, and invalid traffic.</li>
+      </ul>
+
+      <p>
+        Not every category is necessarily processed on every device.
+        Approximate location inferred from IP information
+        is distinct from direct access to precise GPS location.
+      </p>
+
+      <h4>4.4 Advertising Processing Purposes</h4>
+
+      <ul>
+        <li>Advertisement delivery and request management.</li>
+        <li>Advertising frequency and timing management.</li>
+        <li>Advertising performance measurement and reporting.</li>
+        <li>Personalization where permitted by applicable law.</li>
+        <li>Fraud and invalid traffic prevention.</li>
+        <li>Diagnostics and service improvement.</li>
+        <li>Security, stability, and legal compliance.</li>
+      </ul>
+
+      <p>
+        The Developer may access ordinary advertising
+        performance reports and aggregated revenue statistics.
+        Such reporting is separate from Google Play
+        Age Signals processing.
+      </p>
+
+      <div class="highlight">
+
+        <strong>Restrictions on Advertising Use of Age Information</strong>
+
+        <p>
+          The Developer does not directly provide age signals
+          received through the Google Play Age Signals API,
+          or age status confirmed within the App,
+          to Unity LevelPlay, Meta Audience Network,
+          or other advertising networks.
+        </p>
+
+        <p>
+          Such information is not used for advertising targeting,
+          personalized advertisement selection, marketing,
+          tracking, profiling, analytics, age-based revenue analysis,
+          click-through-rate analysis, or advertising optimization.
+        </p>
+
+      </div>
+
+      <h4>4.5 Sharing and International Processing</h4>
+
+      <p>
+        Advertising providers may share relevant technical
+        information with advertising partners, affiliates,
+        and service providers or process it outside
+        the user's country of residence, subject to
+        their policies and applicable laws.
+      </p>
+
+      <p>
+        Their official privacy resources describe applicable
+        processing locations, international transfer arrangements,
+        retention practices, and safeguards.
+      </p>
+
+      <p>
+        The Developer does not transmit card combinations,
+        calculation history, favorites, or age signals
+        to a separate developer-operated server for storage,
+        including international storage.
+      </p>
+
+      <p>
+        The Developer does not sell or rent such local
+        functional data or age signals.
+      </p>
+
+      <h4>4.6 Official Privacy Resources</h4>
+
+      <div class="info">
+
+        <ul>
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank" rel="noopener noreferrer">
+              Unity Privacy Policy
+            </a>
+          </li>
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank" rel="noopener noreferrer">
+              Unity Game Player and App User Privacy Policy
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank" rel="noopener noreferrer">
+              Meta Privacy Policy
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank" rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+              Google Privacy Policy
+            </a>
+          </li>
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank" rel="noopener noreferrer">
+              Google Play Age Signals API
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <h4>4.7 Previous Versions and Advertising-Disabled Releases</h4>
+
+      <p>
+        Previously distributed App versions may have used
+        Unity Ads, ironSource Ads, and rewarded advertisements.
+      </p>
+
+      <p>
+        The advertising configuration covered by this revision
+        uses banner and interstitial advertisements through
+        Meta Audience Network and does not include rewarded
+        advertisements or advertising exemptions earned
+        through rewarded advertisement viewing.
+      </p>
+
+      <p>
+        Earlier versions may remain subject to the processing
+        practices of advertising services included in those versions.
+      </p>
+
+      <p>
+        Advertising-disabled releases may restrict
+        application-initiated advertising SDK initialization,
+        advertisement requests, and advertising displays.
+      </p>
+
+      <p>
+        Actual SDK inclusion, independent initialization,
+        permissions, and network communications depend
+        on the technical configuration of the distributed version.
+      </p>
+
+      <h3>5. Advertising Privacy Choices</h3>
+
+      <p>
+        Users may manage supported advertising privacy choices
+        through Android and available provider controls,
+        including resetting or deleting their Advertising ID,
+        managing personalization, and exercising applicable
+        consent or opt-out rights.
+      </p>
+
+      <p>
+        Where prior consent or opt-out mechanisms are required
+        by law, those requirements and user choices
+        must be respected.
+      </p>
+
+      <p>
+        Age confirmation and advertising privacy consent
+        are separate procedures. Confirming adult status
+        does not satisfy separate consent requirements
+        imposed by applicable law.
+      </p>
+
+      <p>
+        Restricting personalized advertisements does not
+        necessarily prevent non-personalized advertisements.
+      </p>
+
+      <h3>6. Data Retention, Deletion, and User Rights</h3>
+
+      <h4>6.1 Local Information</h4>
+
+      <p>
+        Calculation history, favorites, card combinations,
+        and preferences may remain stored until deleted
+        by users or removed with the App's data.
+      </p>
+
+      <p>
+        The Developer does not operate a separate calculation
+        history server and cannot directly recover locally
+        deleted records from such a server.
+      </p>
+
+      <h4>6.2 Age-Related Information</h4>
+
+      <p>
+        Age-related information is processed locally
+        to the extent necessary for legal compliance
+        and age-appropriate App experiences.
+      </p>
+
+      <p>
+        Relevant status information may be maintained locally
+        for the period necessary to apply protective measures.
+        No separate developer-operated server or user age
+        database is used to store age signals.
+      </p>
+
+      <h4>6.3 Third-Party Information</h4>
+
+      <p>
+        Information independently processed by Unity,
+        Meta, Google, and other providers is retained
+        and deleted according to their policies and
+        applicable laws.
+      </p>
+
+      <p>
+        Clearing App data or uninstalling the App does
+        not necessarily delete information retained
+        by those providers.
+      </p>
+
+      <h4>6.4 User Rights</h4>
+
+      <p>
+        Subject to applicable laws, users may have rights to:
+      </p>
+
+      <ul>
+        <li>Access information concerning personal data processing.</li>
+        <li>Request correction or deletion.</li>
+        <li>Restrict or object to processing.</li>
+        <li>Withdraw consent where processing relies on consent.</li>
+        <li>Request data portability where applicable.</li>
+        <li>Complain to a competent privacy authority.</li>
+      </ul>
+
+      <p>
+        Users may contact the Developer as described in
+        Section 14 and consult provider-specific privacy
+        procedures for independently processed third-party data.
+      </p>
+
+      <h4>6.5 Legal Bases</h4>
+
+      <p>
+        Depending on applicable law and processing purposes,
+        processing may rely on requested functionality,
+        legal obligations, legally permitted legitimate interests,
+        or user consent.
+      </p>
+
+      <p>
+        Where prior consent is legally required,
+        appropriate consent procedures must precede processing.
+      </p>
+
+      <h4>6.6 Privacy Policy Website</h4>
+
+      <p>
+        This HTML document uses internal page links
+        for language navigation and does not itself include
+        tracking advertisements, analytics scripts, cookies,
+        or Local Storage functionality.
+      </p>
+
+      <p>
+        The hosting provider may process IP addresses
+        and technical access information for website
+        delivery and security.
+      </p>
+
+      <h3>7. Nature of the App and No Gambling</h3>
+
+      <h4>7.1 Educational and Statistical Reference</h4>
+
+      <p>
+        The App provides poker probability calculations
+        and educational statistical information.
+        It is not intended to operate gambling services
+        or guarantee financial returns.
+      </p>
+
+      <h4>7.2 Functionality Not Provided</h4>
+
+      <ul>
+        <li>Real-money betting or gambling transactions.</li>
+        <li>Casino or online poker game operations.</li>
+        <li>Deposits, withdrawals, or wager settlement.</li>
+        <li>Cash prizes or monetary rewards.</li>
+        <li>Wagering assets with economic value.</li>
+        <li>Management of actual gambling accounts.</li>
+        <li>Execution or brokerage of real betting transactions.</li>
+      </ul>
+
+      <h4>7.3 Calculation Limitations</h4>
+
+      <p>
+        Results depend on internal algorithms, selected
+        card combinations, calculation conditions,
+        simulation methods, and model assumptions.
+      </p>
+
+      <p>
+        Input errors, sample sizes, rounding,
+        simulation uncertainty, differing calculation
+        conditions, and software errors may affect results.
+      </p>
+
+      <div class="note">
+
+        <strong>Financial Outcome Disclaimer</strong>
+
+        <p>
+          Calculated probabilities do not guarantee
+          winning outcomes, particular cards, profits,
+          or financial performance.
+        </p>
+
+        <p>
+          Results must not be treated as a definitive
+          basis for betting, gambling transactions,
+          financial transactions, or high-risk decisions.
+        </p>
+
+        <p>
+          Users must comply with applicable local laws
+          and must not use the App for unlawful gambling,
+          fraud, or other illegal activities.
+        </p>
+
+      </div>
+
+      <h3>8. Children's and Underage Users' Privacy</h3>
+
+      <p>
+        The App is not specifically directed to children
+        under 13 and is not designed to knowingly collect
+        their directly identifying personal information.
+      </p>
+
+      <p>
+        Additional requirements may apply depending on
+        the actual target audience, distribution regions,
+        content ratings, applicable laws,
+        and Google Play Families policies.
+      </p>
+
+      <h4>8.1 Google Play Age Signals API</h4>
+
+      <p>
+        The App may use the Google Play Age Signals API
+        for compliance with applicable laws and
+        age-appropriate App experiences.
+      </p>
+
+      <p>
+        Age ranges, age-related status information,
+        and related signals may be processed locally
+        to the extent necessary for those purposes.
+      </p>
+
+      <p>
+        Availability and contents of age signals may depend
+        on the user's region, Google Play account status,
+        platform settings, and applicable laws.
+      </p>
+
+      <h4>8.2 Age Checks and Protective Measures</h4>
+
+      <p>
+        The App may restrict advertising functionality
+        based on age-related status to protect underage users.
+      </p>
+
+      <p>
+        When users are identified as under 18 or cannot
+        complete required age confirmation, the App is
+        designed to restrict application-initiated advertising
+        SDK initialization calls, advertisement requests,
+        and advertising displays while the restriction applies.
+      </p>
+
+      <p>
+        Appropriate safeguards may apply while age confirmation
+        is pending, when signals are unavailable,
+        or when an error occurs.
+      </p>
+
+      <p>
+        Where permitted by applicable law and platform
+        requirements, users may be asked to confirm
+        whether they are adults if Google Play
+        age information is unavailable.
+      </p>
+
+      <p>
+        Self-reported age confirmation does not replace
+        separate age verification required by law.
+      </p>
+
+      <div class="highlight">
+
+        <strong>Advertising Restrictions and Core Features</strong>
+
+        <p>
+          Supported core features, including calculations,
+          result viewing, calculation history, favorites,
+          and preferences, are designed to remain available
+          when advertising is restricted, subject to
+          applicable laws and eligibility requirements.
+        </p>
+
+        <p>
+          Advertising restrictions do not change the App's
+          content rating, legal minimum age requirements,
+          or applicable platform eligibility requirements.
+        </p>
+
+      </div>
+
+      <h4>8.3 Purpose Limitation of Age-Related Information</h4>
+
+      <div class="highlight">
+
+        <p>
+          <strong>
+            The Developer processes age-related information
+            received through the Google Play Age Signals API
+            solely for compliance with applicable laws
+            and the provision of age-appropriate App experiences,
+            and does not use such information for any other purpose.
+          </strong>
+        </p>
+
+        <p>
+          Protective measures include the restrictions
+          on advertising exposure for underage users
+          described in Section 8.2.
+        </p>
+
+        <p>
+          Age signals are not used for advertising targeting,
+          personalized advertisement selection, marketing,
+          tracking, profiling, analytics,
+          or unrelated commercial purposes.
+        </p>
+
+      </div>
+
+      <ul>
+        <li>
+          No direct collection of exact birth dates,
+          government identification numbers, identity documents,
+          or photographs of identity documents for age confirmation.
+        </li>
+        <li>
+          No transmission of age signals to a separate
+          developer-operated server.
+        </li>
+        <li>
+          No separate user age database.
+        </li>
+        <li>
+          No direct provision of age signals or confirmed
+          age status to Unity LevelPlay, Meta Audience Network,
+          or other advertising networks.
+        </li>
+        <li>
+          No disclosure of age signals to other third parties
+          except where required by applicable law.
+        </li>
+        <li>
+          No use of age signals for advertising targeting,
+          personalization, marketing, tracking, or profiling.
+        </li>
+        <li>
+          No use of age signals for general analytics,
+          user behavior analytics, or usage statistics.
+        </li>
+        <li>
+          No age-based advertising revenue, click-through-rate,
+          or advertising performance analysis.
+        </li>
+        <li>
+          No use of age signals for revenue optimization
+          or commercial audience segmentation.
+        </li>
+        <li>
+          No sale of age signals or provision as
+          separate commercial data products.
+        </li>
+        <li>
+          No combination of age signals with card combinations,
+          calculation history, results, or favorites
+          to create commercial profiles.
+        </li>
+        <li>
+          No use of age signals to infer gambling habits,
+          financial circumstances, or risk-taking behavior.
+        </li>
+        <li>
+          No alteration or manipulation of probability
+          algorithms, simulations, results, or calculation
+          records using age signals.
+        </li>
+        <li>
+          No use of age signals as proof of eligibility
+          for actual betting or gambling services.
+        </li>
+      </ul>
+
+      <h4>8.4 Parents and Regional Requirements</h4>
+
+      <p>
+        Parents and legal guardians may use available
+        Android and Google Play parental controls.
+      </p>
+
+      <p>
+        Concerns regarding underage users' personal
+        information may be submitted through the
+        Developer contact information in Section 14.
+      </p>
+
+      <p>
+        The Developer will review appropriate measures
+        in accordance with applicable laws.
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank" rel="noopener noreferrer">
+            Google Play Age Signals API Documentation
+          </a>
+        </li>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank" rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+      </ul>
+
+      <h3>9. Copyright and Intellectual Property</h3>
+
+      <p>
+        Original software code, interface designs,
+        graphics, wording, structure, and algorithm
+        implementations created for the App and this website
+        belong to JCraft Studio or their lawful rights holders.
+      </p>
+
+      <p>
+        The Developer does not claim exclusive ownership
+        of general poker rules, card combination concepts,
+        mathematical formulas, probability principles,
+        or statistical calculation methods themselves.
+      </p>
+
+      <p>
+        The Developer does not claim separate ownership of
+        user-generated calculation records or favorites.
+      </p>
+
+      <p>
+        The App is not officially affiliated with,
+        sponsored by, endorsed by, or approved by
+        any poker website, casino, poker brand,
+        or gaming operator.
+      </p>
+
+      <p>
+        Flutter, Unity, Unity LevelPlay, Unity Ads,
+        ironSource, Meta, Android, Google Play,
+        and other third-party trademarks and software
+        remain subject to their respective owners' rights
+        and applicable licenses.
+      </p>
+
+      <h3>10. Security and Limitations</h3>
+
+      <p>
+        The Developer makes reasonable efforts to minimize
+        unnecessary information processing and permissions
+        and maintain App security and stability.
+      </p>
+
+      <p>
+        Local calculation information and preferences are
+        designed to be managed using Android app-specific storage.
+      </p>
+
+      <p>
+        Communications with advertising and platform services
+        may use their supported security mechanisms
+        and operating system safeguards.
+      </p>
+
+      <p>
+        Internet access, network state, and permitted advertising
+        identifier permissions may be used for advertisements
+        and related platform functionality.
+      </p>
+
+      <p>
+        Core calculations do not require access to contacts,
+        cameras, microphones, or precise GPS location.
+      </p>
+
+      <p>
+        No electronic storage or communication method
+        guarantees absolute security.
+      </p>
+
+      <p>
+        Device failures, operating system changes, crashes,
+        storage problems, malicious software, or third-party
+        service disruptions may affect functionality
+        or stored information.
+      </p>
+
+      <h3>11. Limitation of Liability</h3>
+
+      <p>
+        The Developer makes reasonable efforts to provide
+        accurate and useful reference information but does not
+        guarantee error-free calculations, suitability for
+        every purpose, universal device compatibility,
+        or uninterrupted operation.
+      </p>
+
+      <p>
+        Users should independently verify calculation
+        and simulation results before important decisions.
+      </p>
+
+      <p>
+        The App does not provide professional financial,
+        investment, or betting advice or guaranteed returns.
+      </p>
+
+      <p>
+        Responsibility for incorrect inputs, calculation errors,
+        data loss, technical failures, external services,
+        and misuse is determined under applicable law.
+      </p>
+
+      <p>
+        Developer liability may be limited only to the extent
+        permitted by applicable law.
+      </p>
+
+      <p>
+        Nothing in this Policy excludes mandatory privacy
+        obligations, non-excludable liability,
+        or mandatory user and consumer rights.
+      </p>
+
+      <h3>12. External Links and Third-Party Policies</h3>
+
+      <p>
+        External websites, advertisements, and services
+        may be independently operated by their providers
+        under their own privacy policies and terms.
+      </p>
+
+      <p>
+        Advertising content does not necessarily constitute
+        a recommendation, approval, or guarantee
+        by the Developer.
+      </p>
+
+      <p>
+        Users should verify the reliability and legality
+        of external services before submitting personal
+        information or conducting transactions.
+      </p>
+
+      <p>
+        The Developer does not directly control all
+        third-party content or independent privacy practices.
+        This does not exclude obligations imposed on
+        the Developer by applicable laws or platform requirements.
+      </p>
+
+      <h3>13. Changes to This Policy</h3>
+
+      <p>
+        This Policy may be updated to reflect changes
+        in App functionality, local storage, advertising SDKs,
+        advertising networks, age-related processing,
+        platform policies, or applicable laws.
+      </p>
+
+      <p>
+        Updates will be published on this page with
+        a revised update date. Additional notices or consent
+        procedures must be provided where legally required.
+      </p>
+
+      <p>
+        This Privacy Policy and Google Play Data safety
+        disclosures will be reviewed to reflect
+        actual App configurations and processing practices.
+      </p>
+
+      <p class="muted">
+        Last updated: December 3, 2026
+      </p>
+
+      <h3>14. Developer and Contact Information</h3>
+
+      <div class="info">
+
+        <p><strong>Developer:</strong> JCraft Studio</p>
+
+        <p><strong>App:</strong> Poker Odds Calculator</p>
+
+        <p>
+          For privacy inquiries, data deletion requests,
+          advertising privacy concerns, age-related safeguards,
+          and privacy rights requests, please use the
+          Developer contact information displayed on
+          the App's Google Play Store listing.
+        </p>
+
+        <p>
+          Google Play Store →
+          Poker Odds Calculator →
+          App support or Developer contact.
+        </p>
+
+      </div>
+
+      <p>
+        Contact details and inquiry contents voluntarily
+        supplied by users may be processed and retained
+        as necessary to respond to inquiries
+        and fulfill applicable legal obligations.
+      </p>
+
+      <p>
+        Please avoid sending unnecessary personal information,
+        passwords, financial information, actual gambling
+        account information, or authentication credentials.
+      </p>
+
+      <a class="back-top" href="#top">Back to top ↑</a>
+
+    </section>
+
+    <!-- ======================================= -->
+    <!-- SPANISH                                 -->
+    <!-- ======================================= -->
+
+    <section id="es" class="card" lang="es">
+
+      <h2>Español</h2>
+
+      <p class="muted">
+        Última actualización: 3 de diciembre de 2026
+      </p>
+
+      <div class="highlight">
+
+        <strong>Información importante sobre privacidad</strong>
+
+        <p>
+          Poker Odds Calculator proporciona cálculos de
+          probabilidades de póker e información estadística
+          de referencia.
+        </p>
+
+        <p>
+          Las combinaciones de cartas, los resultados,
+          el historial de cálculos y los favoritos
+          se procesan generalmente en el dispositivo.
+        </p>
+
+        <p>
+          Las versiones con publicidad utilizan Unity LevelPlay
+          como plataforma de mediación y Meta Audience Network
+          como red publicitaria.
+        </p>
+
+        <p>
+          La información de edad obtenida mediante Google Play
+          Age Signals API se utiliza exclusivamente para
+          el cumplimiento legal y las experiencias adecuadas
+          a la edad, no para segmentación publicitaria,
+          marketing, elaboración de perfiles ni análisis.
+        </p>
+
+      </div>
+
+      <div class="note">
+
+        <strong>Aviso sobre apuestas</strong>
+
+        <p>
+          La aplicación no ofrece apuestas con dinero real,
+          operaciones de casino, depósitos, retiradas
+          ni premios en efectivo.
+          Los resultados no garantizan ganancias ni victorias.
+        </p>
+
+      </div>
+
+      <h3>1. Información general</h3>
+
+      <p>
+        Esta Política de Privacidad explica cómo
+        Poker Odds Calculator (la "Aplicación"),
+        desarrollada por JCraft Studio (el "Desarrollador"),
+        trata la información personal y otros datos.
+      </p>
+
+      <p>
+        La Aplicación proporciona cálculos de probabilidades
+        y análisis estadísticos sin exigir el registro
+        de una cuenta.
+      </p>
+
+      <p>
+        El Desarrollador procura minimizar el tratamiento
+        de información necesario para las funciones básicas.
+        Los SDK publicitarios pueden tratar determinados
+        datos técnicos de forma independiente.
+      </p>
+
+      <h3>2. Información tratada</h3>
+
+      <h4>2.1 Datos funcionales</h4>
+
+      <p>
+        Los siguientes datos pueden procesarse
+        o almacenarse localmente:
+      </p>
+
+      <ul>
+        <li>Combinaciones de cartas seleccionadas.</li>
+        <li>Datos y condiciones de cálculo.</li>
+        <li>Configuración de simulaciones.</li>
+        <li>Resultados de probabilidades.</li>
+        <li>Historial reciente de cálculos.</li>
+        <li>Combinaciones favoritas.</li>
+        <li>Idioma y preferencias de la Aplicación.</li>
+        <li>Valores locales de frecuencia publicitaria.</li>
+        <li>Estados locales de restricciones y protección.</li>
+      </ul>
+
+      <p>
+        Estos datos se utilizan para realizar cálculos,
+        gestionar el historial y los favoritos,
+        y mantener las preferencias del usuario.
+      </p>
+
+      <p>
+        El Desarrollador no utiliza un servidor separado
+        para recopilar las combinaciones de cartas,
+        los resultados ni el historial de cálculos.
+      </p>
+
+      <h4>2.2 Datos no requeridos directamente</h4>
+
+      <p>
+        Las funciones básicas no requieren nombres reales,
+        correos electrónicos, teléfonos, domicilios,
+        ubicación precisa, documentos de identidad,
+        fechas exactas de nacimiento, contraseñas,
+        información bancaria, datos de pago,
+        cuentas de apuestas ni historiales de apuestas reales.
+      </p>
+
+      <h4>2.3 Restricciones comerciales</h4>
+
+      <p>
+        El Desarrollador no proporciona directamente
+        combinaciones de cartas, resultados, favoritos
+        ni historial a servicios publicitarios para
+        segmentación, personalización, marketing,
+        seguimiento o elaboración de perfiles.
+      </p>
+
+      <p>
+        Estos datos no se utilizan para inferir comercialmente
+        hábitos de apuestas, situación financiera
+        o comportamientos de riesgo.
+      </p>
+
+      <h4>2.4 Información relacionada con la edad</h4>
+
+      <p>
+        La Aplicación puede tratar rangos de edad,
+        estados relacionados con la edad y señales
+        proporcionadas por Google Play Age Signals API
+        para el cumplimiento legal y la protección
+        adecuada a la edad.
+      </p>
+
+      <p>
+        Cuando esté permitido y la información no esté
+        disponible mediante Google Play, puede solicitarse
+        al usuario que confirme si es mayor de edad.
+        Véase la sección 8.
+      </p>
+
+      <h3>3. Almacenamiento local</h3>
+
+      <p>
+        Los datos de cálculo, favoritos y preferencias
+        se procesan localmente para proporcionar
+        las funciones de la Aplicación.
+      </p>
+
+      <p>
+        Los cálculos básicos están diseñados para funcionar
+        sin cargar los datos en un servidor del Desarrollador.
+      </p>
+
+      <p>
+        Los usuarios pueden eliminar datos mediante
+        las funciones disponibles, la configuración
+        de datos de Android o la desinstalación.
+      </p>
+
+      <div class="note">
+
+        <p>
+          Los datos pueden perderse al desinstalar,
+          restablecer el dispositivo, eliminar los datos
+          de la Aplicación o producirse fallos de almacenamiento.
+        </p>
+
+        <p>
+          Las copias de seguridad de Android pueden restaurar
+          algunos datos. Borrar únicamente la caché no garantiza
+          la eliminación de todos los datos.
+        </p>
+
+        <p>
+          Las capturas de pantalla y la información compartida
+          externamente pueden conservarse por separado.
+        </p>
+
+      </div>
+
+      <h3>4. Publicidad y servicios de terceros</h3>
+
+      <h4>4.1 Configuración publicitaria</h4>
+
+      <p>
+        La configuración cubierta por esta revisión utiliza
+        Unity LevelPlay para la mediación publicitaria
+        y Meta Audience Network para proporcionar anuncios.
+      </p>
+
+      <div class="info">
+
+        <p>
+          <strong>Unity LevelPlay:</strong>
+          mediación, gestión de solicitudes,
+          medición del rendimiento y operaciones relacionadas.
+        </p>
+
+        <p>
+          <strong>Meta Audience Network:</strong>
+          anuncios de banner e intersticiales,
+          medición, personalización cuando esté permitida,
+          seguridad y prevención de fraudes.
+        </p>
+
+      </div>
+
+      <h4>4.2 Formatos y frecuencia</h4>
+
+      <p>
+        La Aplicación puede mostrar anuncios de banner
+        e intersticiales.
+      </p>
+
+      <p>
+        Los anuncios intersticiales pueden aparecer durante
+        transiciones naturales, como después de obtener
+        un resultado de cálculo.
+      </p>
+
+      <p>
+        La configuración está diseñada para aplicar
+        un intervalo mínimo de cinco minutos después
+        del anuncio intersticial anterior.
+      </p>
+
+      <p>
+        La disponibilidad depende de la preparación del anuncio,
+        la conexión, los intervalos, las medidas de protección
+        y las políticas aplicables.
+      </p>
+
+      <p>
+        Las funciones básicas compatibles están diseñadas
+        para seguir disponibles cuando la publicidad
+        no esté disponible o esté restringida.
+      </p>
+
+      <h4>4.3 Datos publicitarios</h4>
+
+      <p>
+        Según la configuración del SDK, la legislación,
+        el dispositivo y las preferencias del usuario,
+        los proveedores pueden tratar:
+      </p>
+
+      <ul>
+        <li>Identificador publicitario de Android y otros permitidos.</li>
+        <li>Dirección IP e información de conexión.</li>
+        <li>Ubicación aproximada derivada de la IP.</li>
+        <li>Modelo, fabricante, sistema operativo e idioma.</li>
+        <li>Identificadores y versiones de la Aplicación y SDK.</li>
+        <li>Solicitudes, impresiones, clics e interacciones.</li>
+        <li>Actividad publicitaria, errores y diagnósticos.</li>
+        <li>Información de seguridad, fraude y tráfico no válido.</li>
+      </ul>
+
+      <p>
+        No todas las categorías se procesan necesariamente
+        en todos los dispositivos. La ubicación aproximada
+        obtenida de la IP es distinta de la ubicación GPS precisa.
+      </p>
+
+      <h4>4.4 Finalidades publicitarias</h4>
+
+      <p>
+        Los datos pueden utilizarse para proporcionar anuncios,
+        medir el rendimiento, gestionar la frecuencia,
+        personalizar anuncios cuando la ley lo permita,
+        prevenir fraudes y mantener la seguridad y estabilidad.
+      </p>
+
+      <p>
+        El Desarrollador puede consultar informes publicitarios
+        generales y estadísticas agregadas de ingresos,
+        independientemente de Google Play Age Signals.
+      </p>
+
+      <div class="highlight">
+
+        <p>
+          Las señales de edad y los estados de edad confirmados
+          no se proporcionan directamente a Unity LevelPlay,
+          Meta Audience Network ni otras redes publicitarias.
+        </p>
+
+        <p>
+          No se utilizan para segmentación publicitaria,
+          selección de anuncios personalizados, marketing,
+          seguimiento, elaboración de perfiles, análisis,
+          medición de ingresos por edad ni optimización publicitaria.
+        </p>
+
+      </div>
+
+      <h4>4.5 Comunicación y tratamiento internacional</h4>
+
+      <p>
+        Los proveedores publicitarios pueden compartir
+        información técnica con socios, afiliados
+        y prestadores de servicios, incluso fuera
+        del país del usuario, conforme a sus políticas
+        y a la legislación aplicable.
+      </p>
+
+      <p>
+        Consulte sus documentos oficiales para conocer
+        los países de tratamiento, los mecanismos de
+        transferencia, la conservación y las garantías.
+      </p>
+
+      <p>
+        El Desarrollador no transmite las combinaciones,
+        el historial, los favoritos ni las señales de edad
+        a un servidor propio separado para su almacenamiento,
+        ni vende o alquila dichos datos.
+      </p>
+
+      <h4>4.6 Políticas oficiales</h4>
+
+      <div class="info">
+
+        <ul>
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank" rel="noopener noreferrer">
+              Política de Privacidad de Unity
+            </a>
+          </li>
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank" rel="noopener noreferrer">
+              Privacidad de usuarios de Unity
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank" rel="noopener noreferrer">
+              Política de Privacidad de Meta
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank" rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+              Política de Privacidad de Google
+            </a>
+          </li>
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank" rel="noopener noreferrer">
+              Google Play Age Signals API
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <h4>4.7 Versiones anteriores</h4>
+
+      <p>
+        Las versiones anteriores pueden haber utilizado
+        Unity Ads, ironSource Ads y anuncios recompensados.
+      </p>
+
+      <p>
+        La configuración cubierta por esta revisión utiliza
+        anuncios de banner e intersticiales mediante
+        Meta Audience Network y no incluye anuncios
+        recompensados ni beneficios de exención publicitaria
+        obtenidos mediante su visualización.
+      </p>
+
+      <p>
+        Las versiones anteriores pueden estar sujetas
+        a las prácticas de sus proveedores respectivos.
+      </p>
+
+      <p>
+        Las versiones con publicidad desactivada pueden
+        restringir las llamadas de inicialización realizadas
+        por la Aplicación, las solicitudes y las impresiones.
+        La inclusión del SDK, su inicialización independiente,
+        los permisos y las comunicaciones dependen
+        de la configuración técnica de cada versión.
+      </p>
+
+      <h3>5. Opciones de privacidad publicitaria</h3>
+
+      <p>
+        Los usuarios pueden gestionar los controles
+        disponibles de Android y de los proveedores,
+        incluida la eliminación o el restablecimiento
+        del identificador publicitario y las preferencias
+        de personalización.
+      </p>
+
+      <p>
+        Cuando la legislación exija consentimiento previo
+        o mecanismos de oposición, deberán respetarse
+        los requisitos y las decisiones del usuario.
+      </p>
+
+      <p>
+        La confirmación de edad y el consentimiento
+        publicitario son procedimientos diferentes.
+        Confirmar la mayoría de edad no sustituye
+        el consentimiento exigido por la ley.
+      </p>
+
+      <p>
+        Limitar la publicidad personalizada no implica
+        necesariamente eliminar los anuncios no personalizados.
+      </p>
+
+      <h3>6. Conservación, eliminación y derechos</h3>
+
+      <h4>6.1 Datos locales y edad</h4>
+
+      <p>
+        Los datos de cálculo y las preferencias pueden
+        conservarse hasta su eliminación por el usuario
+        o la eliminación de los datos de la Aplicación.
+      </p>
+
+      <p>
+        El Desarrollador no dispone de un servidor separado
+        para recuperar registros locales eliminados.
+      </p>
+
+      <p>
+        La información relacionada con la edad se trata
+        localmente y puede conservarse durante el período
+        necesario para aplicar las medidas de protección.
+        No existe una base de datos de edad separada
+        operada por el Desarrollador.
+      </p>
+
+      <h4>6.2 Datos de terceros</h4>
+
+      <p>
+        Unity, Meta, Google y otros proveedores conservan
+        y eliminan la información que tratan independientemente
+        conforme a sus políticas y las leyes aplicables.
+        Desinstalar la Aplicación no elimina necesariamente
+        dichos datos.
+      </p>
+
+      <h4>6.3 Derechos del usuario</h4>
+
+      <p>
+        Según la legislación aplicable, los usuarios pueden
+        solicitar acceso, rectificación, eliminación,
+        limitación del tratamiento, oposición, portabilidad
+        cuando corresponda y retirada del consentimiento.
+        También pueden presentar reclamaciones ante
+        las autoridades competentes.
+      </p>
+
+      <p>
+        Para ejercer derechos respecto al Desarrollador,
+        consulte la sección 14. Para datos tratados de forma
+        independiente por terceros, consulte los procedimientos
+        de cada proveedor.
+      </p>
+
+      <h4>6.4 Bases jurídicas</h4>
+
+      <p>
+        Según la finalidad y la legislación aplicable,
+        el tratamiento puede basarse en la prestación
+        de funciones solicitadas, obligaciones legales,
+        intereses legítimos permitidos o consentimiento.
+      </p>
+
+      <p>
+        Cuando se exija consentimiento previo,
+        deberá obtenerse antes del tratamiento.
+      </p>
+
+      <h4>6.5 Página web de privacidad</h4>
+
+      <p>
+        Este documento HTML utiliza enlaces internos
+        para navegar entre idiomas y no contiene por sí mismo
+        anuncios de seguimiento, scripts de análisis,
+        cookies ni funciones de Local Storage.
+      </p>
+
+      <p>
+        El proveedor de alojamiento puede tratar direcciones IP
+        y datos técnicos de acceso para prestar y proteger
+        el servicio web.
+      </p>
+
+      <h3>7. Naturaleza de la Aplicación y ausencia de apuestas</h3>
+
+      <p>
+        La Aplicación proporciona cálculos de probabilidades
+        e información estadística educativa basada en
+        algoritmos, simulaciones y sus supuestos.
+      </p>
+
+      <p>
+        No ofrece apuestas con dinero real,
+        operaciones de juegos de azar, servicios de casino,
+        depósitos, retiradas, premios en efectivo,
+        gestión de cuentas de apuestas ni intermediación
+        de transacciones de apuestas reales.
+      </p>
+
+      <p>
+        Los resultados pueden variar debido a errores
+        de entrada, condiciones de cálculo, tamaño
+        de las muestras, incertidumbre de simulación,
+        redondeo o errores de software.
+      </p>
+
+      <div class="note">
+
+        <p>
+          Los resultados no garantizan victorias,
+          beneficios ni resultados financieros.
+        </p>
+
+        <p>
+          No deben utilizarse como fundamento definitivo
+          para apuestas, transacciones financieras
+          o decisiones de alto riesgo.
+        </p>
+
+        <p>
+          Los usuarios deben respetar las leyes aplicables
+          y no utilizar la Aplicación para apuestas ilegales,
+          fraude u otras actividades ilícitas.
+        </p>
+
+      </div>
+
+      <h3>8. Privacidad de menores</h3>
+
+      <p>
+        La Aplicación no está dirigida específicamente
+        a menores de 13 años ni está diseñada para recopilar
+        deliberadamente sus datos personales directamente
+        identificables.
+      </p>
+
+      <p>
+        Pueden aplicarse requisitos adicionales según
+        el público objetivo, la clasificación de contenido,
+        la región, las leyes y las políticas de familias
+        de Google Play.
+      </p>
+
+      <h4>8.1 Google Play Age Signals API</h4>
+
+      <p>
+        La Aplicación puede utilizar Google Play Age Signals API
+        para cumplir las leyes aplicables y ofrecer
+        experiencias adecuadas a la edad.
+      </p>
+
+      <p>
+        Los rangos de edad, estados y señales relacionados
+        se procesan localmente en la medida necesaria.
+        Su disponibilidad depende de la región,
+        la cuenta de Google Play, la configuración
+        y las leyes aplicables.
+      </p>
+
+      <h4>8.2 Confirmación de edad y protección</h4>
+
+      <p>
+        Cuando se identifica a un usuario como menor de 18 años,
+        o cuando no puede completarse una confirmación de edad
+        requerida, la Aplicación está diseñada para restringir
+        las llamadas de inicialización de SDK publicitarios
+        realizadas por la Aplicación, las solicitudes de anuncios
+        y su visualización mientras se aplique la restricción.
+      </p>
+
+      <p>
+        También pueden aplicarse medidas cuando la confirmación
+        esté pendiente, las señales no estén disponibles
+        o se produzcan errores.
+      </p>
+
+      <p>
+        Cuando la ley y las políticas de la plataforma
+        lo permitan, puede solicitarse una confirmación
+        de mayoría de edad al usuario.
+        Esta declaración no sustituye la verificación
+        independiente exigida por la legislación.
+      </p>
+
+      <div class="highlight">
+
+        <p>
+          Las funciones básicas compatibles, como los cálculos,
+          los resultados, los favoritos y el historial,
+          están diseñadas para seguir disponibles cuando
+          la publicidad esté restringida, con sujeción
+          a las leyes y requisitos de elegibilidad aplicables.
+        </p>
+
+        <p>
+          La restricción publicitaria no modifica
+          la clasificación de contenido ni la edad legal
+          o los requisitos de acceso aplicables.
+        </p>
+
+      </div>
+
+      <h4>8.3 Limitación de la finalidad</h4>
+
+      <div class="highlight">
+
+        <p>
+          <strong>
+            El Desarrollador trata la información relacionada
+            con la edad recibida mediante Google Play Age Signals API
+            exclusivamente para cumplir las leyes aplicables
+            y ofrecer experiencias adecuadas a la edad,
+            y no utiliza dicha información para ningún otro fin.
+          </strong>
+        </p>
+
+        <p>
+          Las medidas de protección incluyen la restricción
+          de la exposición publicitaria de menores descrita
+          en la sección 8.2.
+        </p>
+
+      </div>
+
+      <ul>
+        <li>
+          No se recopilan directamente fechas exactas de nacimiento,
+          números de identificación ni documentos de identidad
+          para confirmar la edad.
+        </li>
+        <li>
+          No se transmiten señales de edad a servidores
+          separados del Desarrollador.
+        </li>
+        <li>
+          No se mantiene una base de datos de edad separada.
+        </li>
+        <li>
+          No se proporcionan señales ni estados de edad
+          directamente a Unity LevelPlay, Meta Audience Network
+          ni otras redes publicitarias.
+        </li>
+        <li>
+          No se divulgan señales a otros terceros,
+          salvo cuando lo exija la ley aplicable.
+        </li>
+        <li>
+          No se utilizan para publicidad segmentada,
+          personalización, marketing, seguimiento ni perfiles.
+        </li>
+        <li>
+          No se utilizan para análisis generales,
+          análisis de comportamiento ni estadísticas de uso.
+        </li>
+        <li>
+          No se utilizan para analizar ingresos,
+          clics o rendimiento publicitario por edad.
+        </li>
+        <li>
+          No se utilizan para optimizar ingresos
+          ni clasificar comercialmente a los usuarios.
+        </li>
+        <li>
+          No se venden ni ofrecen como productos comerciales.
+        </li>
+        <li>
+          No se combinan con cartas, resultados, favoritos
+          o historiales para crear perfiles comerciales.
+        </li>
+        <li>
+          No se utilizan para inferir hábitos de apuestas,
+          situación financiera o conductas de riesgo.
+        </li>
+        <li>
+          No se utilizan para manipular algoritmos,
+          simulaciones, resultados ni registros de cálculo.
+        </li>
+        <li>
+          No se utilizan como prueba de elegibilidad
+          para servicios de apuestas reales.
+        </li>
+      </ul>
+
+      <h4>8.4 Padres y tutores</h4>
+
+      <p>
+        Los padres y tutores pueden utilizar los controles
+        disponibles de Android y Google Play y contactar
+        con el Desarrollador conforme a la sección 14.
+      </p>
+
+      <p>
+        El Desarrollador examinará las medidas apropiadas
+        conforme a las leyes aplicables.
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank" rel="noopener noreferrer">
+            Documentación de Google Play Age Signals API
+          </a>
+        </li>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank" rel="noopener noreferrer">
+            Política de Privacidad de Google
+          </a>
+        </li>
+      </ul>
+
+      <h3>9. Derechos de autor y propiedad intelectual</h3>
+
+      <p>
+        El código, los diseños, gráficos, textos
+        e implementaciones originales de algoritmos pertenecen
+        a JCraft Studio o a sus titulares legítimos.
+      </p>
+
+      <p>
+        El Desarrollador no reclama derechos exclusivos
+        sobre las reglas generales del póker, las combinaciones
+        de cartas, las fórmulas matemáticas ni los principios
+        de probabilidad y estadística.
+      </p>
+
+      <p>
+        No reclama una propiedad separada sobre los
+        registros de cálculo y favoritos de los usuarios.
+      </p>
+
+      <p>
+        La Aplicación no está afiliada, aprobada,
+        respaldada ni patrocinada oficialmente por
+        sitios de póker, casinos, marcas u operadores.
+      </p>
+
+      <p>
+        Flutter, Unity, Meta, Android, Google Play
+        y las demás marcas y tecnologías de terceros
+        pertenecen a sus titulares y están sujetas
+        a sus licencias aplicables.
+      </p>
+
+      <h3>10. Seguridad y limitaciones</h3>
+
+      <p>
+        El Desarrollador realiza esfuerzos razonables
+        para minimizar el tratamiento de datos y permisos
+        innecesarios y mantener la seguridad.
+      </p>
+
+      <p>
+        Los datos locales están diseñados para utilizar
+        el almacenamiento específico de la Aplicación en Android.
+      </p>
+
+      <p>
+        Pueden utilizarse permisos de Internet,
+        estado de red e identificadores publicitarios permitidos
+        para la publicidad y las funciones relacionadas.
+      </p>
+
+      <p>
+        Los cálculos básicos no requieren acceso a contactos,
+        cámara, micrófono ni ubicación GPS precisa.
+      </p>
+
+      <p>
+        Ningún método de almacenamiento o comunicación
+        garantiza seguridad absoluta. Los fallos del dispositivo,
+        del sistema, del almacenamiento o de terceros
+        pueden ocasionar interrupciones o pérdida de datos.
+      </p>
+
+      <h3>11. Limitación de responsabilidad</h3>
+
+      <p>
+        El Desarrollador procura ofrecer información
+        de referencia precisa, pero no garantiza cálculos
+        sin errores, compatibilidad universal,
+        adecuación a todos los fines ni funcionamiento continuo.
+      </p>
+
+      <p>
+        Los usuarios deben verificar independientemente
+        la información antes de tomar decisiones importantes.
+      </p>
+
+      <p>
+        La Aplicación no proporciona asesoramiento financiero,
+        de inversión ni de apuestas, ni garantiza rentabilidad.
+      </p>
+
+      <p>
+        La responsabilidad del Desarrollador se limita
+        únicamente en la medida permitida por la ley.
+        No se excluyen las obligaciones de privacidad,
+        los derechos obligatorios del consumidor
+        ni las responsabilidades irrenunciables.
+      </p>
+
+      <h3>12. Enlaces externos</h3>
+
+      <p>
+        Los sitios web, anuncios y servicios de terceros
+        se rigen por las políticas y condiciones
+        de sus respectivos proveedores.
+      </p>
+
+      <p>
+        Los anuncios no constituyen necesariamente
+        una recomendación o garantía del Desarrollador.
+      </p>
+
+      <p>
+        Los usuarios deben comprobar la fiabilidad y legalidad
+        de los servicios externos antes de proporcionar
+        datos personales o realizar transacciones.
+      </p>
+
+      <p>
+        El Desarrollador no controla directamente todas
+        las prácticas de terceros. Esto no excluye
+        sus obligaciones legales o de plataforma.
+      </p>
+
+      <h3>13. Cambios en esta Política</h3>
+
+      <p>
+        Esta Política puede actualizarse debido a cambios
+        en las funciones, el almacenamiento, los SDK,
+        la publicidad, el tratamiento de edad,
+        las políticas de plataforma o la legislación.
+      </p>
+
+      <p>
+        Las actualizaciones se publicarán en esta página
+        con una fecha revisada y se proporcionarán
+        avisos adicionales o consentimiento cuando proceda.
+      </p>
+
+      <p>
+        La Política y las declaraciones de seguridad de datos
+        de Google Play se revisarán para reflejar
+        la configuración real de la Aplicación.
+      </p>
+
+      <h3>14. Contacto</h3>
+
+      <div class="info">
+
+        <p><strong>Desarrollador:</strong> JCraft Studio</p>
+
+        <p><strong>Aplicación:</strong> Poker Odds Calculator</p>
+
+        <p>
+          Para consultas de privacidad, eliminación de datos,
+          publicidad, protección de menores o ejercicio de derechos,
+          consulte los datos de contacto del Desarrollador
+          en la ficha de Google Play Store.
+        </p>
+
+      </div>
+
+      <p>
+        Los datos de contacto y el contenido de las consultas
+        facilitados voluntariamente pueden tratarse
+        y conservarse durante el período necesario
+        para responder y cumplir las obligaciones legales.
+      </p>
+
+      <p>
+        Evite enviar información personal innecesaria,
+        contraseñas, datos financieros, cuentas de apuestas
+        o credenciales de autenticación.
+      </p>
+
+      <a class="back-top" href="#top">Volver arriba ↑</a>
+
+    </section>
+
+    <!-- ======================================= -->
+    <!-- BRAZILIAN PORTUGUESE                     -->
+    <!-- ======================================= -->
+
+    <section id="pt" class="card" lang="pt-BR">
+
+      <h2>Português</h2>
+
+      <p class="muted">
+        Última atualização: 3 de dezembro de 2026
+      </p>
+
+      <div class="highlight">
+
+        <strong>Informações importantes sobre privacidade</strong>
+
+        <p>
+          Poker Odds Calculator fornece cálculos
+          de probabilidades de poker e informações
+          estatísticas de referência.
+        </p>
+
+        <p>
+          As combinações de cartas, resultados,
+          históricos e favoritos são normalmente
+          processados no dispositivo do usuário.
+        </p>
+
+        <p>
+          As versões com publicidade utilizam Unity LevelPlay
+          como plataforma de mediação e Meta Audience Network
+          como rede de anúncios.
+        </p>
+
+        <p>
+          As informações de idade recebidas por meio
+          da Google Play Age Signals API são utilizadas
+          exclusivamente para o cumprimento legal
+          e experiências adequadas à idade,
+          não para segmentação publicitária, marketing,
+          criação de perfis ou análises.
+        </p>
+
+      </div>
+
+      <div class="note">
+
+        <strong>Aviso sobre apostas</strong>
+
+        <p>
+          O aplicativo não oferece apostas com dinheiro real,
+          operações de cassino, depósitos, saques
+          ou prêmios em dinheiro.
+          Os resultados não garantem vitórias ou lucros.
+        </p>
+
+      </div>
+
+      <h3>1. Visão geral</h3>
+
+      <p>
+        Esta Política de Privacidade explica como
+        Poker Odds Calculator (o "Aplicativo"),
+        desenvolvido pela JCraft Studio (o "Desenvolvedor"),
+        trata dados pessoais e outras informações.
+      </p>
+
+      <p>
+        O Aplicativo fornece cálculos de probabilidades
+        e análises estatísticas sem exigir cadastro de conta.
+      </p>
+
+      <p>
+        O Desenvolvedor procura minimizar o tratamento
+        necessário para as funções básicas.
+        SDKs de publicidade e serviços de plataforma
+        podem tratar determinadas informações técnicas
+        de maneira independente.
+      </p>
+
+      <h3>2. Informações tratadas</h3>
+
+      <h4>2.1 Dados funcionais</h4>
+
+      <p>
+        As seguintes informações podem ser processadas
+        ou armazenadas localmente:
+      </p>
+
+      <ul>
+        <li>Combinações de cartas selecionadas.</li>
+        <li>Dados e condições de cálculo.</li>
+        <li>Configurações de simulação.</li>
+        <li>Resultados de probabilidades.</li>
+        <li>Histórico recente de cálculos.</li>
+        <li>Combinações favoritas.</li>
+        <li>Idioma e preferências do Aplicativo.</li>
+        <li>Valores locais de frequência de anúncios.</li>
+        <li>Estados locais de restrição e proteção.</li>
+      </ul>
+
+      <p>
+        Esses dados são utilizados para cálculos,
+        gerenciamento de histórico, favoritos,
+        preferências e outras funções disponíveis.
+      </p>
+
+      <p>
+        O Desenvolvedor não opera um servidor separado
+        para coletar combinações de cartas,
+        resultados ou históricos de cálculos.
+      </p>
+
+      <h4>2.2 Dados não exigidos diretamente</h4>
+
+      <p>
+        As funções básicas não exigem nomes reais,
+        e-mails, telefones, endereços,
+        localização precisa, documentos de identidade,
+        CPF, datas exatas de nascimento, senhas,
+        informações bancárias, dados de pagamento,
+        contas de apostas ou históricos de apostas reais.
+      </p>
+
+      <h4>2.3 Restrições comerciais</h4>
+
+      <p>
+        O Desenvolvedor não fornece diretamente
+        combinações de cartas, resultados, favoritos
+        ou históricos a serviços de publicidade
+        para segmentação, personalização, marketing,
+        rastreamento ou criação de perfis.
+      </p>
+
+      <p>
+        Esses dados não são utilizados para inferir
+        comercialmente hábitos de apostas,
+        situação financeira ou comportamentos de risco.
+      </p>
+
+      <h4>2.4 Informações relacionadas à idade</h4>
+
+      <p>
+        O Aplicativo pode tratar faixas etárias,
+        estados relacionados à idade e sinais fornecidos
+        pela Google Play Age Signals API para cumprimento
+        legal e proteção adequada à idade.
+      </p>
+
+      <p>
+        Quando permitido e quando a informação não estiver
+        disponível pelo Google Play, poderá ser solicitada
+        uma confirmação de maioridade.
+        Consulte a seção 8.
+      </p>
+
+      <h3>3. Armazenamento local</h3>
+
+      <p>
+        Os dados de cálculo, históricos, favoritos
+        e preferências são processados localmente
+        para disponibilizar as funções do Aplicativo.
+      </p>
+
+      <p>
+        Os cálculos básicos são projetados para funcionar
+        sem enviar os dados a servidores do Desenvolvedor.
+      </p>
+
+      <p>
+        Os usuários podem remover os dados por meio
+        das funções disponíveis, das configurações
+        de dados do Android ou da desinstalação.
+      </p>
+
+      <div class="note">
+
+        <p>
+          Os dados podem ser perdidos após desinstalação,
+          redefinição do dispositivo, exclusão dos dados,
+          mudanças no sistema ou falhas de armazenamento.
+        </p>
+
+        <p>
+          Os backups do Android podem restaurar alguns dados.
+          Limpar apenas o cache não garante
+          a exclusão de todas as informações.
+        </p>
+
+        <p>
+          Capturas de tela e informações compartilhadas
+          externamente podem permanecer armazenadas
+          separadamente.
+        </p>
+
+      </div>
+
+      <h3>4. Publicidade e serviços de terceiros</h3>
+
+      <h4>4.1 Configuração de publicidade</h4>
+
+      <p>
+        A configuração abrangida por esta revisão utiliza
+        Unity LevelPlay para mediação e Meta Audience Network
+        para fornecimento de anúncios.
+      </p>
+
+      <div class="info">
+
+        <p>
+          <strong>Unity LevelPlay:</strong>
+          mediação, gerenciamento de solicitações,
+          medição de desempenho e operações relacionadas.
+        </p>
+
+        <p>
+          <strong>Meta Audience Network:</strong>
+          anúncios de banner e intersticiais,
+          medição, personalização quando permitida,
+          segurança e prevenção de fraudes.
+        </p>
+
+      </div>
+
+      <h4>4.2 Formatos e frequência</h4>
+
+      <p>
+        O Aplicativo pode exibir anúncios de banner
+        e anúncios intersticiais.
+      </p>
+
+      <p>
+        Anúncios intersticiais podem aparecer em
+        transições naturais, como após a apresentação
+        de um resultado de cálculo.
+      </p>
+
+      <p>
+        A configuração é projetada para aplicar
+        um intervalo mínimo de cinco minutos após
+        a exibição do anúncio intersticial anterior.
+      </p>
+
+      <p>
+        A disponibilidade depende da preparação do anúncio,
+        da conexão, dos intervalos, das medidas de proteção
+        e das políticas aplicáveis.
+      </p>
+
+      <p>
+        As funções básicas compatíveis são projetadas
+        para permanecer disponíveis quando a publicidade
+        estiver indisponível ou restrita.
+      </p>
+
+      <h4>4.3 Dados publicitários</h4>
+
+      <p>
+        Dependendo da configuração do SDK,
+        da legislação, do dispositivo e das escolhas
+        do usuário, os provedores podem tratar:
+      </p>
+
+      <ul>
+        <li>Identificador de publicidade do Android e outros permitidos.</li>
+        <li>Endereço IP e informações de conexão.</li>
+        <li>Localização aproximada derivada do IP.</li>
+        <li>Modelo, fabricante, sistema operacional e idioma.</li>
+        <li>Identificadores e versões do Aplicativo e SDK.</li>
+        <li>Solicitações, impressões, cliques e interações.</li>
+        <li>Atividades publicitárias, erros e diagnósticos.</li>
+        <li>Informações de segurança, fraudes e tráfego inválido.</li>
+      </ul>
+
+      <p>
+        Nem todas as categorias são necessariamente
+        tratadas em todos os dispositivos.
+        Localização aproximada derivada do IP é diferente
+        do acesso direto à localização GPS precisa.
+      </p>
+
+      <h4>4.4 Finalidades publicitárias</h4>
+
+      <p>
+        Os dados podem ser utilizados para fornecer anúncios,
+        medir desempenho, gerenciar frequência,
+        personalizar anúncios quando permitido,
+        prevenir fraudes e manter a segurança e estabilidade.
+      </p>
+
+      <p>
+        O Desenvolvedor pode consultar relatórios
+        publicitários gerais e estatísticas agregadas
+        de receita, separadamente do tratamento
+        de Google Play Age Signals.
+      </p>
+
+      <div class="highlight">
+
+        <p>
+          Os sinais de idade e estados de idade confirmados
+          não são fornecidos diretamente à Unity LevelPlay,
+          Meta Audience Network ou outras redes publicitárias.
+        </p>
+
+        <p>
+          Essas informações não são utilizadas para
+          segmentação de anúncios, seleção de anúncios
+          personalizados, marketing, rastreamento,
+          criação de perfis, análises,
+          medição de receita por idade ou otimização publicitária.
+        </p>
+
+      </div>
+
+      <h4>4.5 Compartilhamento e transferência internacional</h4>
+
+      <p>
+        Os provedores podem compartilhar dados técnicos
+        com parceiros, afiliadas e prestadores de serviços
+        ou processá-los fora do país do usuário,
+        conforme suas políticas e a legislação aplicável.
+      </p>
+
+      <p>
+        Os documentos oficiais dos provedores podem
+        fornecer informações sobre países de tratamento,
+        mecanismos de transferência internacional,
+        períodos de retenção e medidas de proteção.
+      </p>
+
+      <p>
+        O Desenvolvedor não transmite combinações de cartas,
+        históricos, favoritos ou sinais de idade para
+        armazenamento em um servidor próprio separado.
+        Esses dados não são vendidos nem alugados.
+      </p>
+
+      <h4>4.6 Políticas oficiais</h4>
+
+      <div class="info">
+
+        <ul>
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank" rel="noopener noreferrer">
+              Política de Privacidade da Unity
+            </a>
+          </li>
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank" rel="noopener noreferrer">
+              Privacidade dos usuários da Unity
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank" rel="noopener noreferrer">
+              Política de Privacidade da Meta
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank" rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+              Política de Privacidade do Google
+            </a>
+          </li>
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank" rel="noopener noreferrer">
+              Google Play Age Signals API
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <h4>4.7 Versões anteriores</h4>
+
+      <p>
+        Versões anteriores podem ter utilizado Unity Ads,
+        ironSource Ads e anúncios recompensados.
+      </p>
+
+      <p>
+        A configuração abrangida por esta revisão utiliza
+        anúncios de banner e intersticiais por meio
+        da Meta Audience Network e não inclui
+        anúncios recompensados nem benefícios de isenção
+        de publicidade obtidos por sua visualização.
+      </p>
+
+      <p>
+        As práticas dos respectivos provedores podem continuar
+        aplicáveis às versões anteriores.
+      </p>
+
+      <p>
+        Versões com publicidade desativada podem restringir
+        chamadas de inicialização realizadas pelo Aplicativo,
+        solicitações e exibições de anúncios.
+      </p>
+
+      <p>
+        A inclusão do SDK, sua inicialização independente,
+        permissões e comunicações dependem da configuração
+        técnica de cada versão distribuída.
+      </p>
+
+      <h3>5. Opções de privacidade publicitária</h3>
+
+      <p>
+        Os usuários podem gerenciar os controles disponíveis
+        no Android e nos serviços de publicidade,
+        incluindo redefinição ou exclusão do identificador
+        publicitário e preferências de personalização.
+      </p>
+
+      <p>
+        Quando a legislação exigir consentimento prévio
+        ou mecanismos de oposição, os requisitos legais
+        e as escolhas dos usuários devem ser respeitados.
+      </p>
+
+      <p>
+        A confirmação de idade e o consentimento publicitário
+        são procedimentos distintos.
+        Confirmar a maioridade não substitui o consentimento
+        exigido pela legislação.
+      </p>
+
+      <p>
+        Limitar anúncios personalizados não impede
+        necessariamente anúncios não personalizados.
+      </p>
+
+      <h3>6. Retenção, exclusão e direitos</h3>
+
+      <h4>6.1 Dados locais e idade</h4>
+
+      <p>
+        Os dados de cálculo e preferências podem permanecer
+        armazenados até sua exclusão pelo usuário ou remoção
+        dos dados do Aplicativo.
+      </p>
+
+      <p>
+        O Desenvolvedor não opera um servidor separado
+        para recuperar registros locais excluídos.
+      </p>
+
+      <p>
+        As informações relacionadas à idade são tratadas
+        localmente e podem ser mantidas pelo período
+        necessário à aplicação das medidas de proteção.
+        Não existe um banco de dados de idade separado
+        operado pelo Desenvolvedor.
+      </p>
+
+      <h4>6.2 Dados de terceiros</h4>
+
+      <p>
+        Unity, Meta, Google e outros provedores seguem
+        suas próprias políticas de retenção e exclusão,
+        bem como a legislação aplicável, para informações
+        tratadas independentemente.
+      </p>
+
+      <p>
+        A exclusão dos dados do Aplicativo ou sua desinstalação
+        não elimina necessariamente os dados desses provedores.
+      </p>
+
+      <h4>6.3 Direitos dos titulares</h4>
+
+      <p>
+        Conforme a legislação aplicável, incluindo a
+        Lei Geral de Proteção de Dados Pessoais (LGPD),
+        quando aplicável, os usuários podem exercer direitos como:
+      </p>
+
+      <ul>
+        <li>Confirmação da existência de tratamento e acesso.</li>
+        <li>Correção de dados pessoais.</li>
+        <li>Eliminação, bloqueio ou limitação, quando aplicável.</li>
+        <li>Oposição ao tratamento nas hipóteses previstas em lei.</li>
+        <li>Revogação do consentimento.</li>
+        <li>Portabilidade, quando aplicável.</li>
+        <li>Reclamação perante a autoridade competente.</li>
+      </ul>
+
+      <p>
+        Os direitos e procedimentos dependem da legislação
+        aplicável. As solicitações ao Desenvolvedor podem
+        ser realizadas conforme a seção 14.
+      </p>
+
+      <p>
+        Para informações tratadas independentemente
+        por terceiros, consulte os procedimentos
+        de privacidade de cada provedor.
+      </p>
+
+      <h4>6.4 Bases legais</h4>
+
+      <p>
+        Conforme a finalidade e a legislação aplicável,
+        o tratamento pode basear-se no fornecimento
+        de funcionalidades solicitadas,
+        cumprimento de obrigações legais,
+        legítimo interesse quando permitido
+        ou consentimento do usuário.
+      </p>
+
+      <p>
+        Quando exigido por lei, o consentimento prévio
+        deve ser obtido antes do tratamento.
+      </p>
+
+      <h4>6.5 Página da Política de Privacidade</h4>
+
+      <p>
+        Este documento HTML utiliza links internos
+        para navegação entre idiomas e não contém,
+        por si só, anúncios de rastreamento,
+        scripts de análise, cookies ou funções de Local Storage.
+      </p>
+
+      <p>
+        O provedor de hospedagem pode tratar endereços IP
+        e informações técnicas de acesso para disponibilização
+        e segurança do serviço web.
+      </p>
+
+      <h3>7. Natureza do Aplicativo e ausência de apostas</h3>
+
+      <p>
+        O Aplicativo fornece cálculos de probabilidades
+        e informações estatísticas educativas
+        baseadas em algoritmos, simulações e suas premissas.
+      </p>
+
+      <p>
+        Não oferece apostas com dinheiro real,
+        transações de jogos de azar, operações de cassino,
+        depósitos, saques, prêmios em dinheiro,
+        gerenciamento de contas de apostas ou intermediação
+        de transações reais de apostas.
+      </p>
+
+      <p>
+        Erros de entrada, condições de cálculo,
+        tamanho das amostras, incerteza de simulação,
+        arredondamento ou erros de software
+        podem afetar os resultados.
+      </p>
+
+      <div class="note">
+
+        <p>
+          Os resultados não garantem vitórias,
+          lucros ou resultados financeiros.
+        </p>
+
+        <p>
+          Eles não devem ser utilizados como base definitiva
+          para apostas, transações financeiras
+          ou decisões de alto risco.
+        </p>
+
+        <p>
+          Os usuários devem cumprir a legislação aplicável
+          e não utilizar o Aplicativo para apostas ilegais,
+          fraudes ou outras atividades ilícitas.
+        </p>
+
+      </div>
+
+      <h3>8. Privacidade de crianças e adolescentes</h3>
+
+      <p>
+        O Aplicativo não é direcionado especificamente
+        a crianças menores de 13 anos e não foi projetado
+        para coletar intencionalmente seus dados pessoais
+        diretamente identificáveis.
+      </p>
+
+      <p>
+        Requisitos adicionais podem ser aplicáveis
+        conforme o público-alvo, a classificação indicativa,
+        a região, a legislação e as políticas para
+        famílias do Google Play.
+      </p>
+
+      <h4>8.1 Google Play Age Signals API</h4>
+
+      <p>
+        O Aplicativo pode utilizar a Google Play Age Signals API
+        para cumprir a legislação aplicável e proporcionar
+        experiências adequadas à idade.
+      </p>
+
+      <p>
+        Faixas etárias, estados e sinais relacionados
+        são processados localmente na medida necessária.
+        A disponibilidade pode depender da região,
+        da conta do Google Play, das configurações
+        e das leis aplicáveis.
+      </p>
+
+      <h4>8.2 Confirmação de idade e medidas de proteção</h4>
+
+      <p>
+        Quando um usuário é identificado como menor de 18 anos,
+        ou quando uma confirmação de idade necessária
+        não pode ser concluída, o Aplicativo é projetado
+        para restringir chamadas de inicialização de SDKs
+        publicitários realizadas pelo próprio Aplicativo,
+        solicitações de anúncios e exibição de publicidade
+        durante a aplicação da restrição.
+      </p>
+
+      <p>
+        As medidas também podem ser aplicadas
+        quando a confirmação estiver pendente,
+        os sinais estiverem indisponíveis
+        ou ocorrerem erros.
+      </p>
+
+      <p>
+        Quando permitido pela legislação e pelas
+        exigências da plataforma, o usuário poderá
+        ser solicitado a confirmar sua maioridade.
+      </p>
+
+      <p>
+        A autodeclaração não substitui procedimentos
+        de verificação de idade exigidos por lei.
+      </p>
+
+      <div class="highlight">
+
+        <p>
+          As funções básicas compatíveis, incluindo cálculos,
+          resultados, favoritos e históricos, são projetadas
+          para permanecer disponíveis quando a publicidade
+          estiver restrita, observadas as leis e os
+          requisitos de elegibilidade aplicáveis.
+        </p>
+
+        <p>
+          A restrição publicitária não altera a classificação
+          indicativa, os limites legais de idade
+          ou os requisitos de acesso aplicáveis.
+        </p>
+
+      </div>
+
+      <h4>8.3 Limitação da finalidade</h4>
+
+      <div class="highlight">
+
+        <p>
+          <strong>
+            O Desenvolvedor trata as informações relacionadas
+            à idade recebidas por meio da Google Play
+            Age Signals API exclusivamente para o cumprimento
+            das leis aplicáveis e o fornecimento de experiências
+            adequadas à idade, não utilizando essas informações
+            para qualquer outra finalidade.
+          </strong>
+        </p>
+
+        <p>
+          As medidas de proteção incluem a restrição
+          da exposição publicitária de menores
+          descrita na seção 8.2.
+        </p>
+
+      </div>
+
+      <ul>
+        <li>
+          Não são coletadas diretamente datas exatas
+          de nascimento, CPF, documentos de identidade
+          ou fotografias desses documentos para confirmar a idade.
+        </li>
+        <li>
+          Os sinais de idade não são enviados a um servidor
+          separado operado pelo Desenvolvedor.
+        </li>
+        <li>
+          Não é mantido um banco de dados de idade separado.
+        </li>
+        <li>
+          Os sinais ou estados de idade não são fornecidos
+          diretamente à Unity LevelPlay, Meta Audience Network
+          ou outras redes publicitárias.
+        </li>
+        <li>
+          Os sinais não são divulgados a outros terceiros,
+          exceto quando exigido pela legislação.
+        </li>
+        <li>
+          Não são utilizados para segmentação publicitária,
+          personalização, marketing, rastreamento ou perfis.
+        </li>
+        <li>
+          Não são utilizados para análises gerais,
+          análises comportamentais ou estatísticas de uso.
+        </li>
+        <li>
+          Não são utilizados para analisar receitas,
+          cliques ou desempenho publicitário por idade.
+        </li>
+        <li>
+          Não são utilizados para otimização de receita
+          ou segmentação comercial de usuários.
+        </li>
+        <li>
+          Não são vendidos nem oferecidos
+          como produtos comerciais de dados.
+        </li>
+        <li>
+          Não são combinados com cartas, resultados,
+          históricos ou favoritos para criar perfis comerciais.
+        </li>
+        <li>
+          Não são utilizados para inferir hábitos de apostas,
+          situação financeira ou comportamentos de risco.
+        </li>
+        <li>
+          Não são utilizados para manipular algoritmos,
+          simulações, resultados ou registros.
+        </li>
+        <li>
+          Não são utilizados como prova de elegibilidade
+          para serviços reais de apostas.
+        </li>
+      </ul>
+
+      <h4>8.4 Responsáveis legais</h4>
+
+      <p>
+        Pais e responsáveis podem utilizar os controles
+        disponíveis no Android e no Google Play
+        e entrar em contato com o Desenvolvedor
+        conforme a seção 14.
+      </p>
+
+      <p>
+        O Desenvolvedor analisará as medidas apropriadas
+        de acordo com a legislação aplicável.
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank" rel="noopener noreferrer">
+            Documentação da Google Play Age Signals API
+          </a>
+        </li>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank" rel="noopener noreferrer">
+            Política de Privacidade do Google
+          </a>
+        </li>
+      </ul>
+
+      <h3>9. Direitos autorais e propriedade intelectual</h3>
+
+      <p>
+        Os códigos, interfaces, gráficos, textos
+        e implementações originais de algoritmos
+        pertencem à JCraft Studio ou aos seus titulares legítimos.
+      </p>
+
+      <p>
+        O Desenvolvedor não reivindica exclusividade
+        sobre regras gerais do poker, combinações de cartas,
+        fórmulas matemáticas ou princípios de probabilidade
+        e estatística.
+      </p>
+
+      <p>
+        O Desenvolvedor não reivindica propriedade separada
+        sobre registros de cálculo e favoritos dos usuários.
+      </p>
+
+      <p>
+        O Aplicativo não possui afiliação, aprovação,
+        endosso ou patrocínio oficial de sites de poker,
+        cassinos, marcas ou operadores de jogos.
+      </p>
+
+      <p>
+        Flutter, Unity, Meta, Android, Google Play
+        e outras marcas e tecnologias de terceiros
+        permanecem sujeitas aos direitos de seus titulares
+        e às respectivas licenças.
+      </p>
+
+      <h3>10. Segurança e limitações</h3>
+
+      <p>
+        O Desenvolvedor realiza esforços razoáveis
+        para minimizar tratamentos e permissões desnecessários
+        e manter a segurança e estabilidade.
+      </p>
+
+      <p>
+        Os dados locais são projetados para utilizar
+        o armazenamento específico do Aplicativo no Android.
+      </p>
+
+      <p>
+        Permissões de Internet, estado da rede
+        e identificadores publicitários permitidos
+        podem ser utilizados para anúncios e funções relacionadas.
+      </p>
+
+      <p>
+        Os cálculos básicos não exigem acesso a contatos,
+        câmera, microfone ou localização GPS precisa.
+      </p>
+
+      <p>
+        Nenhum método de armazenamento ou comunicação
+        eletrônica garante segurança absoluta.
+      </p>
+
+      <p>
+        Falhas de dispositivos, sistemas, armazenamento,
+        software malicioso ou serviços de terceiros
+        podem provocar interrupções ou perda de dados.
+      </p>
+
+      <h3>11. Limitação de responsabilidade</h3>
+
+      <p>
+        O Desenvolvedor procura fornecer informações úteis
+        e precisas, mas não garante cálculos sem erros,
+        compatibilidade universal, adequação a todos
+        os propósitos ou funcionamento ininterrupto.
+      </p>
+
+      <p>
+        Os usuários devem verificar independentemente
+        as informações antes de tomar decisões importantes.
+      </p>
+
+      <p>
+        O Aplicativo não fornece aconselhamento financeiro,
+        de investimentos ou apostas,
+        nem garante retornos financeiros.
+      </p>
+
+      <p>
+        A responsabilidade do Desenvolvedor é limitada
+        somente na medida permitida pela legislação.
+      </p>
+
+      <p>
+        Obrigações legais de privacidade, direitos
+        obrigatórios dos consumidores e responsabilidades
+        que não podem ser excluídas permanecem preservados.
+      </p>
+
+      <h3>12. Links externos</h3>
+
+      <p>
+        Sites, anúncios e serviços de terceiros
+        são regidos pelas políticas e condições
+        de seus respectivos fornecedores.
+      </p>
+
+      <p>
+        Os anúncios não constituem necessariamente
+        recomendação ou garantia do Desenvolvedor.
+      </p>
+
+      <p>
+        Os usuários devem verificar a confiabilidade
+        e a legalidade dos serviços externos antes
+        de fornecer informações pessoais ou realizar transações.
+      </p>
+
+      <p>
+        O Desenvolvedor não controla diretamente todas
+        as práticas de terceiros. Isso não exclui
+        suas obrigações legais ou de plataforma.
+      </p>
+
+      <h3>13. Alterações nesta Política</h3>
+
+      <p>
+        Esta Política pode ser atualizada em razão
+        de mudanças nas funções, armazenamento, SDKs,
+        publicidade, tratamento de idade,
+        políticas da plataforma ou legislação.
+      </p>
+
+      <p>
+        As atualizações serão publicadas nesta página
+        com a data revisada. Avisos adicionais
+        ou consentimentos deverão ser fornecidos
+        quando exigidos pela legislação.
+      </p>
+
+      <p>
+        A Política e as declarações de segurança de dados
+        do Google Play serão revisadas para refletir
+        a configuração real do Aplicativo.
+      </p>
+
+      <h3>14. Contato</h3>
+
+      <div class="info">
+
+        <p><strong>Desenvolvedor:</strong> JCraft Studio</p>
+
+        <p><strong>Aplicativo:</strong> Poker Odds Calculator</p>
+
+        <p>
+          Para consultas sobre privacidade, exclusão de dados,
+          publicidade, proteção de menores ou exercício
+          dos direitos dos titulares, consulte as informações
+          de contato do Desenvolvedor na página
+          do Aplicativo na Google Play Store.
+        </p>
+
+      </div>
+
+      <p>
+        Os dados de contato e o conteúdo das solicitações
+        fornecidos voluntariamente podem ser tratados
+        e conservados pelo período necessário
+        para responder e cumprir obrigações legais.
+      </p>
+
+      <p>
+        Evite enviar informações pessoais desnecessárias,
+        senhas, dados financeiros, informações de contas
+        de apostas ou credenciais de autenticação.
+      </p>
+
+      <a class="back-top" href="#top">Voltar ao início ↑</a>
+
+    </section>
+
+    <!-- ======================================= -->
+    <!-- INDONESIAN                              -->
+    <!-- ======================================= -->
+
+    <section id="id" class="card" lang="id">
+
+      <h2>Bahasa Indonesia</h2>
+
+      <p class="muted">
+        Terakhir diperbarui: 3 Desember 2026
+      </p>
+
+      <div class="highlight">
+
+        <strong>Informasi privasi penting</strong>
+
+        <p>
+          Poker Odds Calculator menyediakan perhitungan
+          probabilitas poker dan informasi statistik
+          sebagai referensi.
+        </p>
+
+        <p>
+          Kombinasi kartu, hasil perhitungan,
+          riwayat dan favorit pada umumnya
+          diproses secara lokal pada perangkat pengguna.
+        </p>
+
+        <p>
+          Versi dengan iklan menggunakan Unity LevelPlay
+          sebagai platform mediasi dan Meta Audience Network
+          sebagai jaringan iklan.
+        </p>
+
+        <p>
+          Informasi usia dari Google Play Age Signals API
+          hanya digunakan untuk kepatuhan hukum
+          dan pengalaman aplikasi yang sesuai usia,
+          bukan untuk penargetan iklan, pemasaran,
+          pembuatan profil atau analisis.
+        </p>
+
+      </div>
+
+      <div class="note">
+
+        <strong>Pemberitahuan mengenai perjudian</strong>
+
+        <p>
+          Aplikasi tidak menyediakan taruhan uang nyata,
+          operasi kasino, setoran, penarikan
+          atau hadiah uang tunai.
+          Hasil perhitungan tidak menjamin kemenangan
+          atau keuntungan.
+        </p>
+
+      </div>
+
+      <h3>1. Gambaran Umum</h3>
+
+      <p>
+        Kebijakan Privasi ini menjelaskan bagaimana
+        Poker Odds Calculator ("Aplikasi"),
+        yang dikembangkan oleh JCraft Studio ("Pengembang"),
+        menangani informasi pribadi dan data terkait.
+      </p>
+
+      <p>
+        Aplikasi menyediakan perhitungan probabilitas
+        dan informasi statistik tanpa memerlukan
+        pendaftaran akun.
+      </p>
+
+      <p>
+        Pengembang berupaya meminimalkan pemrosesan data
+        yang diperlukan untuk fungsi dasar.
+        SDK iklan dan layanan platform dapat memproses
+        informasi teknis tertentu secara independen.
+      </p>
+
+      <h3>2. Informasi yang Diproses</h3>
+
+      <h4>2.1 Data Fungsional</h4>
+
+      <p>
+        Informasi berikut dapat diproses
+        atau disimpan secara lokal:
+      </p>
+
+      <ul>
+        <li>Kombinasi kartu yang dipilih.</li>
+        <li>Data masukan dan kondisi perhitungan.</li>
+        <li>Pengaturan simulasi.</li>
+        <li>Hasil perhitungan probabilitas.</li>
+        <li>Riwayat perhitungan terbaru.</li>
+        <li>Kombinasi kartu favorit.</li>
+        <li>Bahasa dan preferensi Aplikasi.</li>
+        <li>Nilai lokal frekuensi dan interval iklan.</li>
+        <li>Status lokal pembatasan dan perlindungan.</li>
+      </ul>
+
+      <p>
+        Informasi tersebut digunakan untuk menyediakan
+        perhitungan, riwayat, pengelolaan favorit,
+        preferensi, dan fungsi Aplikasi yang didukung.
+      </p>
+
+      <p>
+        Pengembang tidak mengoperasikan server terpisah
+        untuk mengumpulkan kombinasi kartu,
+        hasil atau riwayat perhitungan.
+      </p>
+
+      <h4>2.2 Informasi yang Tidak Diwajibkan</h4>
+
+      <p>
+        Fungsi dasar tidak memerlukan nama asli,
+        email, nomor telepon, alamat, lokasi akurat,
+        nomor identitas, tanggal lahir lengkap,
+        dokumen identitas, kata sandi, informasi bank,
+        data pembayaran, akun perjudian
+        atau riwayat taruhan nyata.
+      </p>
+
+      <h4>2.3 Pembatasan Penggunaan Komersial</h4>
+
+      <p>
+        Pengembang tidak memberikan secara langsung
+        kombinasi kartu, hasil perhitungan,
+        riwayat atau favorit kepada layanan iklan
+        untuk penargetan, personalisasi, pemasaran,
+        pelacakan atau pembuatan profil pengguna.
+      </p>
+
+      <p>
+        Data tersebut tidak digunakan untuk menyimpulkan
+        kebiasaan perjudian, kondisi keuangan
+        atau perilaku pengambilan risiko secara komersial.
+      </p>
+
+      <h4>2.4 Informasi Usia</h4>
+
+      <p>
+        Aplikasi dapat memproses rentang usia,
+        status terkait usia dan sinyal yang disediakan
+        melalui Google Play Age Signals API
+        untuk kepatuhan hukum dan perlindungan sesuai usia.
+      </p>
+
+      <p>
+        Jika diizinkan dan informasi usia tidak tersedia
+        melalui Google Play, pengguna dapat diminta
+        mengonfirmasi apakah mereka sudah dewasa.
+        Lihat Bagian 8.
+      </p>
+
+      <h3>3. Penyimpanan Lokal</h3>
+
+      <p>
+        Kombinasi kartu, riwayat, favorit dan preferensi
+        diproses secara lokal untuk mendukung fungsi Aplikasi.
+      </p>
+
+      <p>
+        Perhitungan dasar dirancang agar tidak memerlukan
+        pengunggahan data ke server Pengembang.
+      </p>
+
+      <p>
+        Pengguna dapat menghapus data melalui fungsi
+        yang tersedia, pengaturan data aplikasi Android
+        atau penghapusan Aplikasi.
+      </p>
+
+      <div class="note">
+
+        <p>
+          Data dapat hilang setelah Aplikasi dihapus,
+          perangkat diatur ulang, data aplikasi dihapus,
+          sistem operasi berubah atau penyimpanan mengalami kerusakan.
+        </p>
+
+        <p>
+          Cadangan Android dapat memulihkan sebagian data.
+          Menghapus cache saja tidak menjamin seluruh
+          informasi tersimpan terhapus.
+        </p>
+
+        <p>
+          Tangkapan layar dan informasi yang dibagikan
+          secara eksternal dapat tetap disimpan secara terpisah.
+        </p>
+
+      </div>
+
+      <h3>4. Iklan dan Layanan Pihak Ketiga</h3>
+
+      <h4>4.1 Konfigurasi Iklan</h4>
+
+      <p>
+        Konfigurasi yang dicakup oleh revisi ini
+        menggunakan Unity LevelPlay untuk mediasi iklan
+        dan Meta Audience Network untuk penyediaan iklan.
+      </p>
+
+      <div class="info">
+
+        <p>
+          <strong>Unity LevelPlay:</strong>
+          mediasi, pengelolaan permintaan iklan,
+          pengukuran kinerja dan operasi terkait.
+        </p>
+
+        <p>
+          <strong>Meta Audience Network:</strong>
+          iklan banner dan interstisial,
+          pengukuran, personalisasi jika diizinkan,
+          keamanan dan pencegahan penipuan.
+        </p>
+
+      </div>
+
+      <h4>4.2 Format dan Frekuensi Iklan</h4>
+
+      <p>
+        Aplikasi dapat menampilkan iklan banner
+        dan iklan interstisial.
+      </p>
+
+      <p>
+        Iklan interstisial dapat muncul pada transisi alami,
+        misalnya setelah hasil perhitungan ditentukan.
+      </p>
+
+      <p>
+        Konfigurasi ini dirancang untuk menerapkan
+        interval minimum lima menit setelah penayangan
+        iklan interstisial sebelumnya.
+      </p>
+
+      <p>
+        Ketersediaan iklan bergantung pada kesiapan iklan,
+        koneksi jaringan, interval, langkah perlindungan
+        dan kebijakan yang berlaku.
+      </p>
+
+      <p>
+        Fungsi dasar yang didukung dirancang agar tetap
+        tersedia ketika iklan tidak tersedia atau dibatasi.
+      </p>
+
+      <h4>4.3 Informasi Terkait Iklan</h4>
+
+      <p>
+        Berdasarkan konfigurasi SDK, perangkat,
+        pilihan privasi dan hukum yang berlaku,
+        penyedia iklan dapat memproses:
+      </p>
+
+      <ul>
+        <li>Advertising ID Android dan pengenal lain yang diizinkan.</li>
+        <li>Alamat IP dan informasi koneksi jaringan.</li>
+        <li>Perkiraan lokasi berdasarkan alamat IP.</li>
+        <li>Model, produsen, sistem operasi dan bahasa perangkat.</li>
+        <li>Pengenal serta versi Aplikasi dan SDK iklan.</li>
+        <li>Permintaan iklan, tayangan, klik dan interaksi.</li>
+        <li>Aktivitas iklan, kesalahan, kerusakan dan diagnostik.</li>
+        <li>Informasi keamanan, penipuan dan lalu lintas tidak valid.</li>
+      </ul>
+
+      <p>
+        Tidak semua kategori selalu diproses pada setiap perangkat.
+        Perkiraan lokasi berdasarkan IP berbeda
+        dari akses langsung ke lokasi GPS yang akurat.
+      </p>
+
+      <h4>4.4 Tujuan Pemrosesan Iklan</h4>
+
+      <p>
+        Data dapat digunakan untuk menyediakan iklan,
+        mengukur kinerja, mengatur frekuensi,
+        mempersonalisasi iklan jika diizinkan oleh hukum,
+        mencegah penipuan, dan menjaga keamanan serta stabilitas.
+      </p>
+
+      <p>
+        Pengembang dapat melihat laporan iklan umum
+        dan statistik pendapatan agregat,
+        secara terpisah dari pemrosesan Google Play Age Signals.
+      </p>
+
+      <div class="highlight">
+
+        <p>
+          Sinyal usia dan status usia yang dikonfirmasi
+          tidak diberikan secara langsung kepada
+          Unity LevelPlay, Meta Audience Network
+          atau jaringan iklan lainnya.
+        </p>
+
+        <p>
+          Informasi tersebut tidak digunakan untuk
+          penargetan iklan, pemilihan iklan yang dipersonalisasi,
+          pemasaran, pelacakan, pembuatan profil, analisis,
+          analisis pendapatan berdasarkan usia
+          atau pengoptimalan iklan.
+        </p>
+
+      </div>
+
+      <h4>4.5 Pembagian dan Pemrosesan Internasional</h4>
+
+      <p>
+        Penyedia dapat membagikan informasi teknis
+        kepada mitra iklan, afiliasi dan penyedia layanan,
+        termasuk memprosesnya di luar negara pengguna,
+        sesuai kebijakan dan hukum yang berlaku.
+      </p>
+
+      <p>
+        Dokumen resmi penyedia dapat memberikan informasi
+        mengenai negara pemrosesan, mekanisme transfer,
+        masa penyimpanan dan langkah perlindungan.
+      </p>
+
+      <p>
+        Pengembang tidak mengirim kombinasi kartu,
+        riwayat, favorit atau sinyal usia untuk disimpan
+        pada server terpisah yang dioperasikan Pengembang,
+        serta tidak menjual atau menyewakan data tersebut.
+      </p>
+
+      <h4>4.6 Kebijakan Privasi Resmi</h4>
+
+      <div class="info">
+
+        <ul>
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank" rel="noopener noreferrer">
+              Kebijakan Privasi Unity
+            </a>
+          </li>
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank" rel="noopener noreferrer">
+              Kebijakan Privasi Pengguna Unity
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank" rel="noopener noreferrer">
+              Kebijakan Privasi Meta
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank" rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+              Kebijakan Privasi Google
+            </a>
+          </li>
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank" rel="noopener noreferrer">
+              Google Play Age Signals API
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <h4>4.7 Versi Sebelumnya</h4>
+
+      <p>
+        Versi sebelumnya mungkin menggunakan Unity Ads,
+        ironSource Ads dan iklan berhadiah.
+      </p>
+
+      <p>
+        Konfigurasi yang dicakup revisi ini menggunakan
+        iklan banner dan interstisial melalui
+        Meta Audience Network dan tidak mencakup
+        iklan berhadiah atau manfaat pembebasan iklan
+        yang diperoleh dengan menonton iklan berhadiah.
+      </p>
+
+      <p>
+        Versi sebelumnya dapat tetap tunduk pada
+        praktik pemrosesan penyedia yang digunakan
+        dalam versi tersebut.
+      </p>
+
+      <p>
+        Versi dengan iklan dinonaktifkan dapat membatasi
+        panggilan inisialisasi SDK yang dilakukan Aplikasi,
+        permintaan iklan dan penayangan iklan.
+      </p>
+
+      <p>
+        Keberadaan SDK, inisialisasi independen,
+        izin dan komunikasi jaringan bergantung
+        pada konfigurasi teknis versi yang didistribusikan.
+      </p>
+
+      <h3>5. Pilihan Privasi Iklan</h3>
+
+      <p>
+        Pengguna dapat mengelola kontrol privasi
+        yang tersedia di Android dan layanan iklan,
+        termasuk mengatur ulang atau menghapus
+        Advertising ID serta preferensi personalisasi.
+      </p>
+
+      <p>
+        Jika hukum mewajibkan persetujuan sebelumnya
+        atau mekanisme penolakan, persyaratan hukum
+        dan pilihan pengguna harus dihormati.
+      </p>
+
+      <p>
+        Konfirmasi usia dan persetujuan pemrosesan
+        data iklan merupakan prosedur terpisah.
+        Konfirmasi bahwa pengguna sudah dewasa
+        tidak menggantikan persetujuan yang diwajibkan hukum.
+      </p>
+
+      <p>
+        Membatasi iklan yang dipersonalisasi tidak selalu
+        menghentikan iklan yang tidak dipersonalisasi.
+      </p>
+
+      <h3>6. Penyimpanan, Penghapusan dan Hak Pengguna</h3>
+
+      <h4>6.1 Data Lokal dan Informasi Usia</h4>
+
+      <p>
+        Data perhitungan dan preferensi dapat disimpan
+        sampai dihapus oleh pengguna atau dihapus
+        bersama data Aplikasi.
+      </p>
+
+      <p>
+        Pengembang tidak memiliki server terpisah
+        untuk memulihkan catatan lokal yang telah dihapus.
+      </p>
+
+      <p>
+        Informasi terkait usia diproses secara lokal
+        dan dapat disimpan selama diperlukan
+        untuk menerapkan langkah perlindungan.
+        Pengembang tidak mengoperasikan basis data usia
+        pengguna yang terpisah.
+      </p>
+
+      <h4>6.2 Data Pihak Ketiga</h4>
+
+      <p>
+        Unity, Meta, Google dan penyedia lainnya
+        mengikuti kebijakan penyimpanan dan penghapusan
+        masing-masing serta hukum yang berlaku
+        untuk informasi yang mereka proses secara independen.
+      </p>
+
+      <p>
+        Menghapus data atau menghapus Aplikasi
+        tidak selalu menghapus informasi yang disimpan
+        oleh penyedia tersebut.
+      </p>
+
+      <h4>6.3 Hak Pengguna</h4>
+
+      <p>
+        Sesuai hukum yang berlaku, pengguna mungkin memiliki
+        hak untuk mengakses, memperbaiki, menghapus,
+        membatasi atau menolak pemrosesan,
+        menarik persetujuan, meminta portabilitas
+        jika berlaku, dan mengajukan keluhan
+        kepada otoritas yang berwenang.
+      </p>
+
+      <p>
+        Permintaan kepada Pengembang dapat diajukan
+        sesuai Bagian 14. Untuk informasi yang diproses
+        secara independen oleh pihak ketiga,
+        pengguna dapat menggunakan prosedur privasi
+        penyedia terkait.
+      </p>
+
+      <h4>6.4 Dasar Pemrosesan</h4>
+
+      <p>
+        Berdasarkan tujuan dan hukum yang berlaku,
+        pemrosesan dapat didasarkan pada penyediaan fungsi
+        yang diminta, kewajiban hukum, kepentingan sah
+        yang diizinkan atau persetujuan pengguna.
+      </p>
+
+      <p>
+        Jika persetujuan sebelumnya diwajibkan,
+        prosedur yang sesuai harus dilakukan
+        sebelum pemrosesan.
+      </p>
+
+      <h4>6.5 Halaman Kebijakan Privasi</h4>
+
+      <p>
+        Dokumen HTML ini menggunakan tautan internal
+        untuk navigasi bahasa dan tidak menyertakan
+        iklan pelacakan, skrip analisis, cookie
+        atau fungsi Local Storage.
+      </p>
+
+      <p>
+        Penyedia hosting dapat memproses alamat IP
+        dan informasi akses teknis untuk penyediaan
+        serta keamanan layanan web.
+      </p>
+
+      <h3>7. Sifat Aplikasi dan Tidak Menyediakan Perjudian</h3>
+
+      <p>
+        Aplikasi menyediakan perhitungan probabilitas
+        dan informasi statistik edukatif berdasarkan
+        algoritma, simulasi dan asumsi model.
+      </p>
+
+      <p>
+        Aplikasi tidak menyediakan taruhan uang nyata,
+        transaksi perjudian, operasi kasino,
+        setoran, penarikan, hadiah uang tunai,
+        pengelolaan akun perjudian atau perantara
+        transaksi taruhan nyata.
+      </p>
+
+      <p>
+        Kesalahan masukan, kondisi perhitungan,
+        ukuran sampel, ketidakpastian simulasi,
+        pembulatan atau kesalahan perangkat lunak
+        dapat memengaruhi hasil.
+      </p>
+
+      <div class="note">
+
+        <p>
+          Hasil perhitungan tidak menjamin kemenangan,
+          keuntungan atau hasil keuangan.
+        </p>
+
+        <p>
+          Informasi tidak boleh dijadikan dasar pasti
+          untuk taruhan, transaksi keuangan
+          atau keputusan berisiko tinggi.
+        </p>
+
+        <p>
+          Pengguna harus mematuhi hukum yang berlaku
+          dan tidak menggunakan Aplikasi untuk perjudian ilegal,
+          penipuan atau kegiatan melanggar hukum lainnya.
+        </p>
+
+      </div>
+
+      <h3>8. Privasi Anak dan Pengguna di Bawah Umur</h3>
+
+      <p>
+        Aplikasi tidak secara khusus ditujukan kepada
+        anak di bawah usia 13 tahun dan tidak dirancang
+        untuk secara sengaja mengumpulkan data pribadi
+        mereka yang dapat mengidentifikasi secara langsung.
+      </p>
+
+      <p>
+        Persyaratan tambahan dapat berlaku berdasarkan
+        target pengguna, peringkat konten,
+        wilayah, hukum dan kebijakan keluarga Google Play.
+      </p>
+
+      <h4>8.1 Google Play Age Signals API</h4>
+
+      <p>
+        Aplikasi dapat menggunakan Google Play Age Signals API
+        untuk mematuhi hukum yang berlaku dan menyediakan
+        pengalaman Aplikasi yang sesuai usia.
+      </p>
+
+      <p>
+        Rentang usia, status dan sinyal terkait
+        diproses secara lokal sejauh diperlukan.
+        Ketersediaan bergantung pada wilayah,
+        status akun Google Play, pengaturan
+        dan hukum yang berlaku.
+      </p>
+
+      <h4>8.2 Konfirmasi Usia dan Langkah Perlindungan</h4>
+
+      <p>
+        Jika pengguna diketahui berusia di bawah 18 tahun
+        atau tidak dapat menyelesaikan konfirmasi usia
+        yang diperlukan, Aplikasi dirancang untuk membatasi
+        panggilan inisialisasi SDK iklan yang dilakukan Aplikasi,
+        permintaan iklan dan penayangan iklan
+        selama pembatasan berlaku.
+      </p>
+
+      <p>
+        Langkah perlindungan juga dapat diterapkan
+        ketika konfirmasi sedang berlangsung,
+        sinyal tidak tersedia atau terjadi kesalahan.
+      </p>
+
+      <p>
+        Jika diizinkan oleh hukum dan persyaratan platform,
+        pengguna dapat diminta mengonfirmasi
+        apakah mereka sudah dewasa.
+      </p>
+
+      <p>
+        Konfirmasi berdasarkan pernyataan pengguna
+        tidak menggantikan prosedur verifikasi usia
+        yang diwajibkan oleh hukum.
+      </p>
+
+      <div class="highlight">
+
+        <p>
+          Fungsi dasar yang didukung, termasuk perhitungan,
+          hasil, riwayat, favorit dan preferensi,
+          dirancang agar tetap tersedia ketika iklan dibatasi,
+          dengan tetap mematuhi hukum
+          dan persyaratan kelayakan yang berlaku.
+        </p>
+
+        <p>
+          Pembatasan iklan tidak mengubah peringkat konten,
+          batas usia menurut hukum atau persyaratan akses
+          yang berlaku.
+        </p>
+
+      </div>
+
+      <h4>8.3 Pembatasan Tujuan Penggunaan Informasi Usia</h4>
+
+      <div class="highlight">
+
+        <p>
+          <strong>
+            Pengembang memproses informasi terkait usia
+            yang diterima melalui Google Play Age Signals API
+            semata-mata untuk kepatuhan terhadap hukum
+            yang berlaku dan penyediaan pengalaman Aplikasi
+            yang sesuai usia, serta tidak menggunakan
+            informasi tersebut untuk tujuan lainnya.
+          </strong>
+        </p>
+
+        <p>
+          Langkah perlindungan mencakup pembatasan paparan
+          iklan bagi pengguna di bawah umur
+          sebagaimana dijelaskan dalam Bagian 8.2.
+        </p>
+
+      </div>
+
+      <ul>
+        <li>
+          Tidak mengumpulkan secara langsung tanggal lahir lengkap,
+          nomor identitas, dokumen identitas atau foto dokumen
+          untuk konfirmasi usia.
+        </li>
+        <li>
+          Tidak mengirim sinyal usia ke server terpisah
+          yang dioperasikan Pengembang.
+        </li>
+        <li>
+          Tidak mengoperasikan basis data usia terpisah.
+        </li>
+        <li>
+          Tidak memberikan sinyal atau status usia
+          secara langsung kepada Unity LevelPlay,
+          Meta Audience Network atau jaringan iklan lainnya.
+        </li>
+        <li>
+          Tidak mengungkapkan sinyal usia kepada pihak ketiga
+          lainnya, kecuali diwajibkan oleh hukum.
+        </li>
+        <li>
+          Tidak menggunakan sinyal usia untuk penargetan iklan,
+          personalisasi, pemasaran, pelacakan atau pembuatan profil.
+        </li>
+        <li>
+          Tidak menggunakan sinyal usia untuk analisis umum,
+          analisis perilaku atau statistik penggunaan.
+        </li>
+        <li>
+          Tidak menggunakan sinyal usia untuk analisis
+          pendapatan, klik atau kinerja iklan berdasarkan usia.
+        </li>
+        <li>
+          Tidak menggunakan sinyal usia untuk pengoptimalan
+          pendapatan atau segmentasi pengguna secara komersial.
+        </li>
+        <li>
+          Tidak menjual atau menyediakan sinyal usia
+          sebagai produk data komersial.
+        </li>
+        <li>
+          Tidak menggabungkan sinyal usia dengan kombinasi kartu,
+          hasil, riwayat atau favorit untuk membuat profil komersial.
+        </li>
+        <li>
+          Tidak menggunakan sinyal usia untuk menyimpulkan
+          kebiasaan perjudian, kondisi keuangan
+          atau perilaku pengambilan risiko.
+        </li>
+        <li>
+          Tidak menggunakan sinyal usia untuk mengubah
+          atau memanipulasi algoritma, simulasi,
+          hasil atau catatan perhitungan.
+        </li>
+        <li>
+          Tidak menggunakan sinyal usia sebagai bukti kelayakan
+          untuk layanan taruhan atau perjudian nyata.
+        </li>
+      </ul>
+
+      <h4>8.4 Orang Tua dan Wali</h4>
+
+      <p>
+        Orang tua dan wali dapat menggunakan kontrol
+        yang tersedia di Android dan Google Play.
+      </p>
+
+      <p>
+        Kekhawatiran mengenai privasi pengguna di bawah umur
+        dapat disampaikan melalui kontak Pengembang
+        sebagaimana dijelaskan dalam Bagian 14.
+      </p>
+
+      <p>
+        Pengembang akan meninjau langkah yang sesuai
+        berdasarkan hukum yang berlaku.
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank" rel="noopener noreferrer">
+            Dokumentasi Google Play Age Signals API
+          </a>
+        </li>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank" rel="noopener noreferrer">
+            Kebijakan Privasi Google
+          </a>
+        </li>
+      </ul>
+
+      <h3>9. Hak Cipta dan Kekayaan Intelektual</h3>
+
+      <p>
+        Kode program, antarmuka, grafik, teks
+        dan implementasi algoritma asli merupakan milik
+        JCraft Studio atau pemegang hak yang sah.
+      </p>
+
+      <p>
+        Pengembang tidak mengklaim kepemilikan eksklusif
+        atas aturan umum poker, konsep kombinasi kartu,
+        rumus matematika, prinsip probabilitas
+        atau metode statistik itu sendiri.
+      </p>
+
+      <p>
+        Pengembang tidak mengklaim kepemilikan terpisah
+        atas riwayat perhitungan atau favorit pengguna.
+      </p>
+
+      <p>
+        Aplikasi tidak berafiliasi, disetujui, didukung
+        atau disponsori secara resmi oleh situs poker,
+        kasino, merek atau operator permainan.
+      </p>
+
+      <p>
+        Flutter, Unity, Meta, Android, Google Play
+        dan merek serta teknologi pihak ketiga lainnya
+        tetap menjadi hak pemilik masing-masing
+        dan tunduk pada lisensi yang berlaku.
+      </p>
+
+      <h3>10. Keamanan dan Batasan</h3>
+
+      <p>
+        Pengembang melakukan upaya yang wajar untuk
+        meminimalkan pemrosesan dan izin yang tidak diperlukan
+        serta menjaga keamanan dan stabilitas Aplikasi.
+      </p>
+
+      <p>
+        Data lokal dirancang untuk dikelola menggunakan
+        penyimpanan khusus aplikasi Android.
+      </p>
+
+      <p>
+        Izin Internet, status jaringan dan pengenal iklan
+        yang diizinkan dapat digunakan untuk
+        iklan dan fungsi platform terkait.
+      </p>
+
+      <p>
+        Perhitungan dasar tidak memerlukan akses
+        ke kontak, kamera, mikrofon atau lokasi GPS akurat.
+      </p>
+
+      <p>
+        Tidak ada metode penyimpanan atau komunikasi
+        elektronik yang menjamin keamanan mutlak.
+      </p>
+
+      <p>
+        Kerusakan perangkat, perubahan sistem operasi,
+        kesalahan penyimpanan, perangkat lunak berbahaya
+        atau gangguan layanan pihak ketiga dapat
+        menyebabkan gangguan atau kehilangan data.
+      </p>
+
+      <h3>11. Batasan Tanggung Jawab</h3>
+
+      <p>
+        Pengembang berupaya menyediakan informasi referensi
+        yang akurat dan bermanfaat, tetapi tidak menjamin
+        perhitungan bebas kesalahan, kompatibilitas
+        dengan semua perangkat, kesesuaian untuk semua tujuan
+        atau operasi tanpa gangguan.
+      </p>
+
+      <p>
+        Pengguna harus memverifikasi informasi secara independen
+        sebelum mengambil keputusan penting.
+      </p>
+
+      <p>
+        Aplikasi tidak memberikan nasihat keuangan,
+        investasi atau taruhan serta tidak menjamin keuntungan.
+      </p>
+
+      <p>
+        Tanggung jawab Pengembang hanya dapat dibatasi
+        sejauh diizinkan oleh hukum yang berlaku.
+      </p>
+
+      <p>
+        Kebijakan ini tidak menghapus kewajiban privasi,
+        hak konsumen yang wajib dilindungi
+        atau tanggung jawab yang tidak dapat dikecualikan.
+      </p>
+
+      <h3>12. Tautan Eksternal dan Kebijakan Pihak Ketiga</h3>
+
+      <p>
+        Situs web, iklan dan layanan pihak ketiga
+        diatur oleh kebijakan serta ketentuan
+        penyedia masing-masing.
+      </p>
+
+      <p>
+        Konten iklan tidak selalu merupakan rekomendasi,
+        persetujuan atau jaminan dari Pengembang.
+      </p>
+
+      <p>
+        Pengguna harus memeriksa keandalan dan legalitas
+        layanan eksternal sebelum memberikan informasi pribadi
+        atau melakukan transaksi.
+      </p>
+
+      <p>
+        Pengembang tidak secara langsung mengendalikan
+        seluruh praktik pihak ketiga.
+        Hal ini tidak menghapus kewajiban Pengembang
+        berdasarkan hukum atau persyaratan platform.
+      </p>
+
+      <h3>13. Perubahan Kebijakan</h3>
+
+      <p>
+        Kebijakan ini dapat diperbarui karena perubahan
+        fungsi, penyimpanan, SDK, layanan iklan,
+        pemrosesan informasi usia, kebijakan platform
+        atau hukum yang berlaku.
+      </p>
+
+      <p>
+        Pembaruan akan diterbitkan pada halaman ini
+        dengan tanggal yang diperbarui.
+        Pemberitahuan atau persetujuan tambahan harus
+        diberikan jika diwajibkan oleh hukum.
+      </p>
+
+      <p>
+        Kebijakan Privasi dan pengungkapan Keamanan Data
+        Google Play akan ditinjau agar sesuai dengan
+        konfigurasi serta praktik pemrosesan Aplikasi.
+      </p>
+
+      <h3>14. Informasi Pengembang dan Kontak</h3>
+
+      <div class="info">
+
+        <p><strong>Pengembang:</strong> JCraft Studio</p>
+
+        <p><strong>Aplikasi:</strong> Poker Odds Calculator</p>
+
+        <p>
+          Untuk pertanyaan privasi, penghapusan data,
+          privasi iklan, perlindungan pengguna di bawah umur
+          atau pelaksanaan hak pengguna, silakan gunakan
+          informasi kontak Pengembang pada halaman
+          Aplikasi di Google Play Store.
+        </p>
+
+      </div>
+
+      <p>
+        Informasi kontak dan isi pertanyaan yang diberikan
+        secara sukarela dapat diproses dan disimpan
+        selama diperlukan untuk menjawab pertanyaan
+        serta memenuhi kewajiban hukum.
+      </p>
+
+      <p>
+        Hindari mengirim informasi pribadi yang tidak diperlukan,
+        kata sandi, informasi keuangan, informasi akun perjudian
+        atau kredensial autentikasi.
+      </p>
+
+      <a class="back-top" href="#top">Kembali ke atas ↑</a>
+
+    </section>
+
+  </main>
+
+  <!-- ======================================= -->
+  <!-- FOOTER                                  -->
+  <!-- ======================================= -->
 
   <footer class="footer">
+
     <div class="divider"></div>
 
     <p>
-      © 2026 JCraft Studio.
-      All rights reserved.
+      <strong>JCraft Studio</strong>
     </p>
 
     <p>
@@ -1750,15 +5466,36 @@
     </p>
 
     <p>
-      Last updated: 2026-11-05
+      Privacy Policy · 개인정보처리방침
+    </p>
+
+    <p>
+      Política de Privacidad ·
+      Política de Privacidade ·
+      Kebijakan Privasi
+    </p>
+
+    <p>
+      Last updated: 2026-12-03
     </p>
 
     <p>
       Developer contact information:
       Google Play Store listing
     </p>
+
+    <p>
+      &copy; 2026 JCraft Studio.
+      All rights reserved.
+    </p>
+
+    <p>
+      <a href="#top">Back to top ↑</a>
+    </p>
+
   </footer>
 
 </div>
+
 </body>
 </html>
