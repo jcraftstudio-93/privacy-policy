@@ -1,31 +1,68 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Privacy Policy for Temperature Converter by JCraft Studio. Available in Korean and English.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+
   <title>Privacy Policy | Temperature Converter</title>
+
   <style>
     :root {
+      color-scheme: light;
+
       --bg: #f4f7fb;
       --card: #ffffff;
       --text: #0f172a;
       --sub: #475569;
       --line: #dbe3ee;
+
       --accent: #2563eb;
+      --accent-dark: #1d4ed8;
       --accent-soft: #eaf2ff;
+
+      --notice-border: #cfe0ff;
+      --notice-text: #173b87;
+
+      --warning-bg: #fff8eb;
+      --warning-border: #f1d5a1;
+      --warning-text: #80571d;
+
+      --surface-soft: #f8fafc;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
     }
 
     * {
       box-sizing: border-box;
     }
 
-    html, body {
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html,
+    body {
       margin: 0;
       padding: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: Arial, "Noto Sans KR", "Malgun Gothic", sans-serif;
-      line-height: 1.65;
+
+      font-family:
+        Arial,
+        "Noto Sans KR",
+        "Malgun Gothic",
+        sans-serif;
+
+      line-height: 1.75;
+      overflow-wrap: break-word;
+      word-break: keep-all;
     }
 
     .wrap {
@@ -36,27 +73,88 @@
 
     .topbar {
       display: flex;
-      justify-content: flex-end;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
       margin-bottom: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+
+      color: #ffffff;
+
+      background: linear-gradient(
+        135deg,
+        #60a5fa,
+        #2563eb
+      );
+
+      border-radius: 14px;
+      font-size: 25px;
+
+      box-shadow:
+        0 6px 16px rgba(37, 99, 235, 0.18);
+    }
+
+    .brand-name {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .developer-name {
+      font-size: 12px;
+      color: var(--sub);
     }
 
     .lang-switch {
       display: inline-flex;
+      flex-shrink: 0;
+
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: 999px;
-      overflow: hidden;
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+
+      padding: 3px;
+
+      box-shadow:
+        0 8px 24px rgba(15, 23, 42, 0.06);
     }
 
     .lang-switch button {
       border: 0;
+      border-radius: 999px;
       background: transparent;
       color: var(--sub);
+
       padding: 10px 16px;
+
       cursor: pointer;
+      font-family: inherit;
       font-size: 14px;
       font-weight: 700;
+
+      transition:
+        background 0.2s ease,
+        color 0.2s ease;
+    }
+
+    .lang-switch button:hover {
+      background: var(--accent-soft);
+      color: var(--accent-dark);
     }
 
     .lang-switch button.active {
@@ -64,18 +162,25 @@
       color: #ffffff;
     }
 
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 3px;
+    }
+
     .card {
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: 22px;
-      padding: 24px;
-      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+      padding: 28px;
+      box-shadow: var(--shadow);
     }
 
     h1 {
       margin: 0 0 8px;
       font-size: 30px;
-      line-height: 1.25;
+      line-height: 1.3;
+      letter-spacing: -0.025em;
     }
 
     .updated {
@@ -84,21 +189,70 @@
       font-size: 14px;
     }
 
-    .notice {
-      background: var(--accent-soft);
-      border: 1px solid #cfe0ff;
-      color: #173b87;
+    .notice,
+    .highlight,
+    .warning,
+    .service-box {
       border-radius: 16px;
-      padding: 14px 16px;
-      margin-bottom: 22px;
+      padding: 16px 18px;
+      margin: 16px 0 22px;
       font-size: 14px;
     }
 
+    .notice,
+    .highlight {
+      background: var(--accent-soft);
+      border: 1px solid var(--notice-border);
+      color: var(--notice-text);
+    }
+
+    .highlight {
+      border-left: 4px solid var(--accent);
+    }
+
+    .warning {
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      color: var(--warning-text);
+    }
+
+    .service-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+    }
+
+    .notice strong,
+    .highlight strong,
+    .warning strong,
+    .service-box strong {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .notice p:last-child,
+    .highlight p:last-child,
+    .warning p:last-child,
+    .service-box p:last-child {
+      margin-bottom: 0;
+    }
+
     h2 {
-      margin-top: 28px;
-      margin-bottom: 10px;
-      font-size: 20px;
-      line-height: 1.35;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      padding-bottom: 9px;
+
+      border-bottom: 1px solid var(--line);
+
+      font-size: 21px;
+      line-height: 1.4;
+      letter-spacing: -0.015em;
+    }
+
+    h3 {
+      margin: 24px 0 10px;
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--accent-dark);
     }
 
     p {
@@ -106,7 +260,7 @@
     }
 
     ul {
-      margin: 0 0 14px 20px;
+      margin: 8px 0 16px 22px;
       padding: 0;
     }
 
@@ -115,27 +269,101 @@
     }
 
     a {
-      color: var(--accent);
-      text-decoration: none;
+      color: var(--accent-dark);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
     }
 
     a:hover {
-      text-decoration: underline;
+      color: var(--accent);
     }
 
-    .lang-section {
-      display: none;
+    .lang-section[hidden] {
+      display: none !important;
     }
 
-    .lang-section.active {
-      display: block;
+    .muted {
+      color: var(--sub);
+      font-size: 13px;
+    }
+
+    code {
+      padding: 3px 6px;
+
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      border-radius: 5px;
+
+      font-family:
+        Consolas,
+        Monaco,
+        monospace;
+
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .table-wrapper {
+      width: 100%;
+      margin: 16px 0 20px;
+      overflow-x: auto;
+
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      min-width: 520px;
+      border-collapse: collapse;
+      background: var(--card);
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+
+      text-align: left;
+      vertical-align: top;
+
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    th {
+      background: var(--accent-soft);
+      color: var(--notice-text);
+      font-weight: 700;
+    }
+
+    td {
+      color: var(--sub);
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
     }
 
     .footer {
       margin-top: 28px;
+      padding: 18px 10px 0;
+      border-top: 1px solid var(--line);
+
       color: var(--sub);
       font-size: 13px;
       text-align: center;
+    }
+
+    .footer p {
+      margin: 5px 0;
+    }
+
+    .top-link {
+      display: inline-block;
+      margin-top: 10px;
+      font-weight: 700;
     }
 
     @media (max-width: 640px) {
@@ -143,8 +371,26 @@
         padding: 16px 12px 36px;
       }
 
+      .topbar {
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        width: 100%;
+      }
+
+      .lang-switch {
+        width: 100%;
+      }
+
+      .lang-switch button {
+        flex: 1;
+        padding: 10px 14px;
+        font-size: 13px;
+      }
+
       .card {
-        padding: 18px;
+        padding: 20px 17px;
         border-radius: 18px;
       }
 
@@ -153,234 +399,5249 @@
       }
 
       h2 {
-        font-size: 18px;
+        font-size: 19px;
+      }
+
+      h3 {
+        font-size: 16px;
+      }
+
+      .notice,
+      .highlight,
+      .warning,
+      .service-box {
+        padding: 14px;
+        border-radius: 12px;
+      }
+
+      body {
+        word-break: normal;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
       }
 
       .lang-switch button {
-        padding: 10px 14px;
-        font-size: 13px;
+        transition: none;
+      }
+    }
+
+    @media print {
+      :root {
+        --bg: #ffffff;
+        --card: #ffffff;
+        --text: #111111;
+        --sub: #444444;
+        --line: #dddddd;
+        --accent-soft: #f5f5f5;
+        --notice-border: #dddddd;
+        --notice-text: #222222;
+        --warning-bg: #ffffff;
+        --warning-border: #dddddd;
+        --warning-text: #333333;
+        --surface-soft: #f5f5f5;
+      }
+
+      .wrap {
+        max-width: none;
+        padding: 0;
+      }
+
+      .card {
+        border: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      .lang-switch,
+      .brand-icon,
+      .top-link {
+        display: none;
+      }
+
+      h1,
+      h2,
+      h3 {
+        break-after: avoid;
+      }
+
+      table {
+        min-width: 0;
+      }
+
+      th,
+      td {
+        padding: 8px;
+        font-size: 11px;
+      }
+
+      a {
+        color: #333333;
       }
     }
   </style>
-</head>
-<body>
-  <div class="wrap">
-    <div class="topbar">
-      <div class="lang-switch" aria-label="Language switcher">
-        <button id="btn-ko" class="active" type="button" onclick="setLang('ko')">한국어</button>
-        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
-      </div>
-    </div>
 
-    <div class="card">
-      <section id="lang-ko" class="lang-section active" lang="ko">
-        <h1>개인정보처리방침</h1>
-        <p class="updated">최종 업데이트일: 2026-03-23</p>
-
-        <div class="notice">
-          본 개인정보처리방침은 Temperature Converter 앱(이하 "앱")의 개인정보 처리 방침을 설명합니다.
-          개발자 정보는 Google Play 스토어의 개발자 정보 항목을 참고해 주세요.
-        </div>
-
-        <p>
-          본 앱은 온도 단위 변환 기능을 제공하기 위한 간단한 유틸리티 앱입니다.
-          본 앱은 사용자의 개인정보를 최소한으로 처리하는 방향으로 설계되었습니다.
-        </p>
-
-        <h2>1. 수집하는 정보</h2>
-        <p>개발자는 원칙적으로 사용자를 직접 식별할 수 있는 개인정보를 수집하거나 저장하지 않습니다.</p>
-        <p>다만 아래와 같은 정보가 기기 내부 또는 제3자 서비스에 의해 처리될 수 있습니다.</p>
-        <ul>
-          <li>앱 설정 정보 (예: 언어 설정, 테마 설정)</li>
-          <li>사용자가 앱 내에서 생성한 최근 기록 데이터</li>
-          <li>광고 제공 및 성능 측정을 위한 비개인식별 정보</li>
-          <li>기기 정보, 광고 ID, 앱 사용 정보 등 제3자 SDK가 자동으로 처리할 수 있는 정보</li>
-        </ul>
-
-        <h2>2. 정보 이용 목적</h2>
-        <p>앱은 다음 목적 범위 내에서만 정보를 이용할 수 있습니다.</p>
-        <ul>
-          <li>온도 변환 기능 제공</li>
-          <li>사용자 설정 저장</li>
-          <li>앱 품질 및 안정성 개선</li>
-          <li>광고 표시 및 광고 성과 측정</li>
-        </ul>
-
-        <h2>3. 기기 내 저장 정보</h2>
-        <p>
-          일부 데이터는 사용자 편의를 위해 사용자의 기기 내부에 저장될 수 있습니다.
-          예를 들어 최근 변환 기록, 테마 설정, 언어 설정 등이 이에 해당할 수 있습니다.
-        </p>
-        <p>
-          이러한 데이터는 일반적으로 외부 서버로 전송되지 않으며, 사용자가 앱을 삭제하거나 앱 데이터를 삭제할 경우 함께 제거될 수 있습니다.
-        </p>
-
-        <h2>4. 광고 및 제3자 서비스</h2>
-        <p>
-          본 앱은 광고 제공을 위해 제3자 서비스를 사용할 수 있습니다. 예를 들어 Google AdMob과 같은 광고 플랫폼이 사용될 수 있습니다.
-        </p>
-        <p>
-          이러한 제3자 서비스는 광고 제공, 부정 사용 방지, 성능 분석 등을 위해 기기 정보, 광고 ID, 앱 사용 정보 등을 자동으로 처리할 수 있습니다.
-        </p>
-        <p>
-          제3자 서비스의 데이터 처리 방식은 해당 서비스 제공자의 정책을 따릅니다.
-        </p>
-        <ul>
-          <li>Google Play 서비스</li>
-          <li>Google AdMob</li>
-          <li>기타 앱 운영에 필요한 합법적 제3자 서비스</li>
-        </ul>
-
-        <h2>5. 아동의 개인정보</h2>
-        <p>
-          본 앱은 특정 연령의 아동만을 주요 대상으로 설계되지 않았습니다.
-          개발자는 아동의 개인정보를 의도적으로 수집하지 않습니다.
-        </p>
-
-        <h2>6. 개인정보 보관 및 삭제</h2>
-        <p>
-          개발자가 직접 보관하는 개인정보는 원칙적으로 없습니다.
-          앱 내부 저장 데이터는 사용자의 기기에서 관리되며, 앱 삭제 또는 데이터 삭제 시 제거될 수 있습니다.
-        </p>
-
-        <h2>7. 외부 링크 및 제3자 정책</h2>
-        <p>
-          본 앱은 제3자 서비스와 연동될 수 있으며, 해당 서비스의 개인정보처리방침은 각 제공자의 정책에 따릅니다.
-          사용자는 필요 시 각 서비스의 정책을 별도로 확인해야 합니다.
-        </p>
-
-        <h2>8. 정책 변경</h2>
-        <p>
-          본 개인정보처리방침은 법령, 서비스 내용 또는 운영 정책 변경에 따라 수정될 수 있습니다.
-          중요한 변경이 있는 경우 이 페이지를 통해 최신 내용을 안내합니다.
-        </p>
-
-        <h2>9. 문의</h2>
-        <p>
-          개인정보처리방침 또는 앱 운영 관련 문의가 있는 경우,
-          Google Play 스토어에 표시된 개발자 연락처 정보를 참고해 주세요.
-        </p>
-      </section>
-
-      <section id="lang-en" class="lang-section" lang="en">
-        <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: 2026-03-23</p>
-
-        <div class="notice">
-          This Privacy Policy explains how the Temperature Converter app ("the App") handles information.
-          Please refer to the developer information shown on the Google Play Store for developer contact details.
-        </div>
-
-        <p>
-          The App is a simple utility designed to provide temperature conversion features.
-          The App is designed to minimize the handling of personal information.
-        </p>
-
-        <h2>1. Information We Collect</h2>
-        <p>
-          As a general rule, the developer does not directly collect or store personally identifiable information from users.
-        </p>
-        <p>
-          However, the following types of information may be processed locally on the device or by third-party services:
-        </p>
-        <ul>
-          <li>App preference data, such as language or theme settings</li>
-          <li>Recent history data created by the user inside the App</li>
-          <li>Non-personally identifying data used for advertising and performance measurement</li>
-          <li>Device information, advertising ID, and app usage data that may be processed automatically by third-party SDKs</li>
-        </ul>
-
-        <h2>2. How Information Is Used</h2>
-        <p>The App may use information only for the following purposes:</p>
-        <ul>
-          <li>Providing temperature conversion features</li>
-          <li>Saving user preferences</li>
-          <li>Improving app quality and stability</li>
-          <li>Displaying ads and measuring ad performance</li>
-        </ul>
-
-        <h2>3. Data Stored on the Device</h2>
-        <p>
-          Some data may be stored locally on the user's device for convenience.
-          This may include recent conversion history, theme settings, and language settings.
-        </p>
-        <p>
-          Such data is generally not transmitted to external servers by the developer and may be removed when the user deletes the App or clears app data.
-        </p>
-
-        <h2>4. Advertising and Third-Party Services</h2>
-        <p>
-          The App may use third-party services to provide advertisements. For example, advertising platforms such as Google AdMob may be used.
-        </p>
-        <p>
-          These third-party services may automatically process device information, advertising ID, and app usage information for purposes such as ad delivery, fraud prevention, and analytics.
-        </p>
-        <p>
-          The handling of such data is governed by the privacy policies of the relevant third-party providers.
-        </p>
-        <ul>
-          <li>Google Play Services</li>
-          <li>Google AdMob</li>
-          <li>Other lawful third-party services necessary for app operation</li>
-        </ul>
-
-        <h2>5. Children's Privacy</h2>
-        <p>
-          The App is not specifically directed to children as its primary audience.
-          The developer does not knowingly collect personal information from children.
-        </p>
-
-        <h2>6. Data Retention and Deletion</h2>
-        <p>
-          The developer does not generally retain personal information directly.
-          Any locally stored app data remains on the user's device and may be removed when the App is deleted or its data is cleared.
-        </p>
-
-        <h2>7. External Links and Third-Party Policies</h2>
-        <p>
-          The App may interact with third-party services, and their privacy practices are governed by their own policies.
-          Users should review those policies separately when necessary.
-        </p>
-
-        <h2>8. Changes to This Policy</h2>
-        <p>
-          This Privacy Policy may be updated due to legal requirements, service changes, or operational needs.
-          Any important updates will be reflected on this page.
-        </p>
-
-        <h2>9. Contact</h2>
-        <p>
-          For questions about this Privacy Policy or the App, please refer to the developer contact information provided on the Google Play Store listing.
-        </p>
-      </section>
-    </div>
-
-    <div class="footer">
-      © Temperature Converter
-    </div>
-  </div>
-
-  <script>
-    function setLang(lang) {
-      var ko = document.getElementById('lang-ko');
-      var en = document.getElementById('lang-en');
-      var btnKo = document.getElementById('btn-ko');
-      var btnEn = document.getElementById('btn-en');
-
-      if (lang === 'en') {
-        ko.classList.remove('active');
-        en.classList.add('active');
-        btnKo.classList.remove('active');
-        btnEn.classList.add('active');
-        document.documentElement.lang = 'en';
-      } else {
-        en.classList.remove('active');
-        ko.classList.add('active');
-        btnEn.classList.remove('active');
-        btnKo.classList.add('active');
-        document.documentElement.lang = 'ko';
+  <noscript>
+    <style>
+      .lang-switch {
+        display: none;
       }
+    </style>
+  </noscript>
+</head>
+
+<body>
+
+<main class="wrap" id="top">
+
+  <!-- HEADER -->
+
+  <header class="topbar">
+
+    <div class="brand">
+
+      <div class="brand-icon" aria-hidden="true">
+        🌡️
+      </div>
+
+      <div>
+
+        <div class="brand-name">
+          Temperature Converter
+        </div>
+
+        <div class="developer-name">
+          JCraft Studio
+        </div>
+
+      </div>
+
+    </div>
+
+    <nav
+      class="lang-switch"
+      aria-label="Language selection / 언어 선택">
+
+      <button
+        id="btn-ko"
+        class="active"
+        type="button"
+        aria-controls="lang-ko"
+        aria-pressed="true">
+        한국어
+      </button>
+
+      <button
+        id="btn-en"
+        type="button"
+        aria-controls="lang-en"
+        aria-pressed="false">
+        English
+      </button>
+
+    </nav>
+
+  </header>
+
+  <article class="card">
+
+    <!-- ====================================== -->
+    <!-- KOREAN PRIVACY POLICY                  -->
+    <!-- ====================================== -->
+
+    <section
+      id="lang-ko"
+      class="lang-section active"
+      lang="ko"
+      aria-labelledby="ko-title">
+
+      <h1 id="ko-title">
+        개인정보처리방침
+      </h1>
+
+      <p class="updated">
+        최종 업데이트일: 2026-12-03
+      </p>
+
+      <div class="notice">
+
+        <strong>Temperature Converter</strong>
+
+        <p>
+          본 개인정보처리방침은 JCraft Studio
+          (이하 "개발자")가 제공하는
+          온도변환기(Temperature Converter,
+          이하 "앱")의 개인정보 처리 방식을
+          설명합니다.
+        </p>
+
+        <p>
+          최신 개발자 정보 및 연락처는
+          Google Play 스토어의 해당 앱
+          등록정보를 참고하시기 바랍니다.
+        </p>
+
+      </div>
+
+      <p>
+        본 앱은 이용자가 입력한 온도 값을
+        지원되는 다른 온도 단위로 변환할 수 있도록
+        제공되는 일반적인 유틸리티 앱입니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 개인정보를 중요하게
+        생각하며, 앱 기능 제공에 필요한
+        개인정보 처리를 최소화하도록 설계합니다.
+      </p>
+
+      <p>
+        본 개인정보처리방침은 앱의 정보 처리 방식,
+        로컬 데이터 저장, 제3자 광고 서비스,
+        연령 관련 보호 조치 및 이용자의
+        개인정보 보호 권리를 설명합니다.
+      </p>
+
+      <div class="highlight">
+
+        <strong>핵심 개인정보 보호 안내</strong>
+
+        <p>
+          이용자가 입력한 온도 값,
+          선택한 온도 단위,
+          변환 결과 및 최근 변환 기록은
+          기본적으로 이용자의 기기 내부에서
+          처리하거나 저장하도록 설계되었습니다.
+        </p>
+
+        <p>
+          개발자는 온도 변환 데이터 및
+          최근 변환 기록을 수집하거나
+          동기화하기 위한 별도의
+          사용자 데이터 서버를 운영하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 이용자의 변환 입력값,
+          변환 결과 및 최근 기록을
+          광고 타기팅, 맞춤 광고 선정,
+          마케팅 또는 상업적인 사용자 프로파일링에
+          사용하지 않습니다.
+        </p>
+
+        <p>
+          광고 기능이 활성화된 배포본에서는
+          Unity LevelPlay를 광고 미디에이션
+          플랫폼으로 사용하고,
+          Meta Audience Network를
+          광고 제공 네트워크로 사용합니다.
+        </p>
+
+        <p>
+          본 앱은 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위해
+          Google Play Age Signals API를
+          이용할 수 있습니다.
+        </p>
+
+        <p>
+          해당 연령 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 프로파일링, 분석 또는
+          연령별 광고 수익 분석에
+          사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <!-- 1. INFORMATION -->
+
+      <h2>1. 수집 및 처리하는 정보</h2>
+
+      <h3>1.1 이용자가 입력하는 정보</h3>
+
+      <p>
+        본 앱은 온도 변환 기능을 제공하기 위해
+        다음 정보를 이용자의 기기 내부에서
+        처리할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>이용자가 입력한 온도 값</li>
+        <li>이용자가 선택한 변환 전 온도 단위</li>
+        <li>이용자가 선택한 변환 대상 온도 단위</li>
+        <li>계산된 온도 변환 결과</li>
+        <li>최근 온도 변환 기록</li>
+        <li>지원되는 변환 관련 환경설정</li>
+      </ul>
+
+      <p>
+        이러한 정보는 이용자가 요청한
+        온도 변환 계산 및 최근 기록 관리
+        기능을 제공하기 위해 처리됩니다.
+      </p>
+
+      <p>
+        개발자는 해당 정보를 별도의
+        개발자 운영 서버에서 수집하거나
+        저장하도록 앱을 설계하지 않았습니다.
+      </p>
+
+      <h3>1.2 앱 환경설정 정보</h3>
+
+      <p>
+        이용자의 편의를 위해 다음과 같은
+        환경설정 정보가 기기 내부에
+        저장될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>언어 설정</li>
+        <li>테마 및 화면 모드 설정</li>
+        <li>최근 변환 기록</li>
+        <li>지원되는 온도 단위 관련 설정</li>
+        <li>기타 앱 이용에 필요한 환경설정</li>
+        <li>광고 표시 간격 및 빈도 관리 관련 상태값</li>
+        <li>연령 관련 보호 조치 적용에 필요한 상태값</li>
+      </ul>
+
+      <h3>1.3 직접 요구하지 않는 개인정보</h3>
+
+      <p>
+        본 앱은 기본적인 온도 변환 기능을
+        제공하기 위해 다음 정보를
+        필수적으로 요구하지 않습니다.
+      </p>
+
+      <ul>
+        <li>이용자의 실제 이름</li>
+        <li>이메일 주소 및 전화번호</li>
+        <li>거주지 주소</li>
+        <li>정확한 생년월일</li>
+        <li>주민등록번호 및 기타 개인식별번호</li>
+        <li>신분증 또는 신분증 사진</li>
+        <li>계정 비밀번호 및 인증정보</li>
+        <li>연락처, 문자 메시지 및 통화 기록</li>
+        <li>정확한 GPS 위치 정보</li>
+        <li>은행 계좌 및 금융정보</li>
+        <li>신용카드 또는 기타 결제정보</li>
+        <li>의료기록 및 건강 관련 개인정보</li>
+      </ul>
+
+      <p>
+        본 앱은 별도의 개발자 운영
+        사용자 계정이나 회원가입 없이
+        기본 기능을 이용할 수 있도록
+        설계되었습니다.
+      </p>
+
+      <h3>1.4 온도 변환 데이터의 상업적 활용 제한</h3>
+
+      <div class="highlight">
+
+        <strong>변환 입력값 및 기록 보호</strong>
+
+        <p>
+          개발자는 이용자가 입력한 온도 값,
+          선택한 온도 단위, 변환 결과 및
+          최근 변환 기록을 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 추적 또는 상업적인
+          사용자 프로파일링을 위해
+          광고 SDK에 직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 온도 변환 데이터를 이용하여
+          이용자의 건강 상태, 체온,
+          거주 환경, 직업, 생활 습관 또는
+          기타 개인적 특성을 상업적으로
+          분석하거나 추론하지 않습니다.
+        </p>
+
+        <p>
+          온도 값이 입력되었다는 사실만으로
+          해당 값이 이용자의 실제 체온,
+          실제 기상 정보 또는 실제 주변 온도를
+          의미하는 것은 아닙니다.
+        </p>
+
+        <p>
+          개발자는 이용자의 변환 기록을
+          AI 모델 학습, 상업적인 데이터 상품 제작,
+          광고 수익 최적화 또는
+          이용자 특성 분석에 사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <h3>1.5 광고 관련 기술 정보</h3>
+
+      <p>
+        광고 기능이 활성화된 배포본에서는
+        Unity LevelPlay 및 Meta Audience Network가
+        광고 제공, 광고 성과 측정,
+        서비스 보안 및 부정행위 방지를 위해
+        일부 기기 정보와 광고 관련 기술 정보를
+        처리할 수 있습니다.
+      </p>
+
+      <p>
+        광고 ID, IP 주소 및 기기 식별자 등은
+        관련 법령에 따라 개인정보 또는
+        온라인 식별정보에 해당할 수 있습니다.
+      </p>
+
+      <p>
+        따라서 광고 관련 정보가
+        항상 익명 정보 또는 비개인정보인 것으로
+        간주되지는 않습니다.
+      </p>
+
+      <p>
+        구체적인 광고 관련 정보 처리 방식은
+        제4조에서 설명합니다.
+      </p>
+
+      <h3>1.6 연령 관련 정보</h3>
+
+      <p>
+        본 앱은 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        Google Play Age Signals API에서
+        제공하는 연령대, 연령 관련 상태 및
+        관련 신호를 필요한 범위에서
+        처리할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통한 연령 확인이
+        불가능한 경우에는 관련 법령 및
+        플랫폼 요구사항이 허용하는 범위에서
+        이용자에게 성인 여부를 직접
+        확인하도록 요청할 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 연령 확인을 위해
+        정확한 생년월일, 주민등록번호,
+        신분증 또는 신분증 사진을
+        직접 요구하지 않습니다.
+      </p>
+
+      <p>
+        연령 관련 정보의 이용 목적과 제한은
+        제5조에서 설명합니다.
+      </p>
+
+      <!-- 2. PURPOSES -->
+
+      <h2>2. 정보 이용 목적</h2>
+
+      <h3>2.1 기본 앱 기능 제공</h3>
+
+      <p>
+        앱에서 처리하는 정보는 해당 정보의
+        종류 및 처리 목적에 따라 다음과 같은
+        기능을 제공하기 위해 사용될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>온도 단위 변환 기능 제공</li>
+        <li>이용자가 입력한 온도 값의 계산</li>
+        <li>온도 변환 결과 표시</li>
+        <li>최근 변환 기록 관리</li>
+        <li>이용자 환경설정 유지</li>
+        <li>언어 및 화면 모드 설정 유지</li>
+        <li>앱 기능 유지 및 기술적 오류 대응</li>
+      </ul>
+
+      <h3>2.2 광고 및 서비스 운영</h3>
+
+      <p>
+        광고 기능이 활성화된 배포본에서는
+        앱의 무료 제공 및 지속적인 운영을 위해
+        다음과 같은 정보 처리가
+        이루어질 수 있습니다.
+      </p>
+
+      <ul>
+        <li>광고 요청 및 광고 콘텐츠 제공</li>
+        <li>광고 표시 시점 및 빈도 관리</li>
+        <li>광고 성과 측정 및 보고</li>
+        <li>법령에서 허용하는 광고 개인화</li>
+        <li>광고 사기 및 무효 트래픽 방지</li>
+        <li>광고 서비스 관련 기술적 오류 대응</li>
+        <li>서비스 보안 및 안정성 유지</li>
+      </ul>
+
+      <p>
+        위 광고 관련 정보 처리에는
+        Google Play Age Signals API를 통해
+        제공받은 연령 관련 정보를
+        광고 목적으로 이용하는 행위가
+        포함되지 않습니다.
+      </p>
+
+      <h3>2.3 연령 관련 정보의 이용 목적</h3>
+
+      <div class="highlight">
+
+        <strong>연령 정보의 목적 제한</strong>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를
+          관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위한
+          목적으로만 처리하며,
+          그 밖의 목적으로 사용하지 않습니다.
+        </p>
+
+        <p>
+          연령 관련 보호 조치에는
+          미성년자의 광고 노출 제한 등
+          제5조에서 설명하는 보호 조치가
+          포함될 수 있습니다.
+        </p>
+
+      </div>
+
+      <h3>2.4 개인정보 처리의 법적 근거</h3>
+
+      <p>
+        처리되는 정보의 종류,
+        이용 목적 및 적용 법령에 따라
+        다음과 같은 법적 근거가
+        적용될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>이용자가 요청한 앱 기능의 제공</li>
+        <li>관련 법적 의무의 이행</li>
+        <li>법령에서 허용하는 정당한 이익</li>
+        <li>관련 법령에서 요구하는 이용자의 동의</li>
+      </ul>
+
+      <p>
+        구체적인 개인정보 처리 근거는
+        이용자의 지역, 처리 목적,
+        정보의 종류 및 적용되는 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        개인정보처리방침을 게시하거나
+        이용자가 앱을 설치 또는 사용한다는
+        사실만으로 관련 법령에서 별도로
+        요구하는 개인정보 처리 동의가
+        충족되는 것은 아닙니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의를 요구하는
+        개인정보 처리에 대해서는
+        해당 처리에 필요한 적절한 동의 절차가
+        제공되어야 합니다.
+      </p>
+
+      <!-- 3. LOCAL DATA -->
+
+      <h2>3. 기기 내 저장 정보</h2>
+
+      <h3>3.1 로컬 데이터 처리 및 저장</h3>
+
+      <p>
+        앱은 이용자의 편의를 위해
+        다음 정보를 기기 내부에
+        저장할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>최근 온도 변환 기록</li>
+        <li>지원되는 변환 관련 상태 정보</li>
+        <li>이용자가 선택한 언어 설정</li>
+        <li>테마 및 화면 설정</li>
+        <li>기타 지원되는 앱 환경설정</li>
+        <li>광고 표시 간격 관리 관련 상태값</li>
+        <li>연령 관련 보호 조치에 필요한 상태값</li>
+      </ul>
+
+      <p>
+        기본적인 온도 변환 계산과
+        최근 변환 기록 관리는
+        개발자 운영 서버에 정보를
+        전송하지 않고 수행되도록
+        설계되었습니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 변환 기록을
+        수집하거나 동기화하기 위한
+        별도의 사용자 데이터 서버를
+        운영하지 않습니다.
+      </p>
+
+      <h3>3.2 인터넷 연결 및 오프라인 기능</h3>
+
+      <p>
+        기본적인 온도 변환 기능은
+        인터넷 연결 없이도 이용할 수 있도록
+        설계되었습니다.
+      </p>
+
+      <p>
+        다만 광고 제공, Google Play 관련 기능,
+        연령 확인 및 기타 외부 서비스 이용에는
+        인터넷 연결이 필요할 수 있습니다.
+      </p>
+
+      <p>
+        인터넷 연결 권한이 사용된다는 사실만으로
+        이용자의 온도 입력값이나 변환 결과가
+        개발자 운영 서버로 전송된다는
+        의미는 아닙니다.
+      </p>
+
+      <h3>3.3 앱 권한 및 이용 목적</h3>
+
+      <p>
+        광고 기능이 활성화된 배포본 또는
+        관련 플랫폼 기능을 사용하는 환경에서는
+        다음 권한이 사용될 수 있습니다.
+      </p>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">권한</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>
+                <code>android.permission.INTERNET</code>
+              </td>
+              <td>
+                광고 요청, 광고 콘텐츠 제공,
+                관련 플랫폼 기능 및
+                필요한 네트워크 통신
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>android.permission.ACCESS_NETWORK_STATE</code>
+              </td>
+              <td>
+                지원되는 경우
+                네트워크 연결 상태 확인
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>com.google.android.gms.permission.AD_ID</code>
+              </td>
+              <td>
+                운영체제 및 관련 정책에서 허용하는
+                광고 식별자 관련 접근
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        실제 권한 포함 여부 및 이용 범위는
+        앱 버전, Android 버전,
+        광고 SDK 구성 및
+        이용자의 기기 설정에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        기본적인 온도 변환 기능은
+        카메라, 마이크, 연락처,
+        문자 메시지, 통화 기록 또는
+        정확한 GPS 위치 정보에 대한 접근을
+        필수적으로 요구하지 않습니다.
+      </p>
+
+      <h3>3.4 실제 온도 측정 기능과의 구분</h3>
+
+      <p>
+        본 앱의 기본 기능은 이용자가 입력한
+        수치의 온도 단위를 변환하는 것입니다.
+      </p>
+
+      <p>
+        앱의 온도 변환 기능 자체는
+        이용자의 실제 체온,
+        실내 온도, 실외 온도 또는
+        기기의 물리적인 온도를
+        직접 측정하는 기능과 구분됩니다.
+      </p>
+
+      <p>
+        개발자는 온도 변환 입력값을 이용하여
+        이용자의 실제 위치, 주변 환경 또는
+        건강 상태를 추정하지 않습니다.
+      </p>
+
+      <h3>3.5 로컬 데이터 관리 및 백업</h3>
+
+      <p>
+        앱에 저장된 최근 변환 기록과
+        환경설정은 이용자의 기기에서
+        관리될 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 앱 데이터를 삭제하거나
+        앱을 제거하면 일반적으로
+        앱 전용 저장소의 데이터가
+        삭제됩니다.
+      </p>
+
+      <p>
+        다만 Android 운영체제의 백업 및
+        복원 설정에 따라 일부 정보가
+        복원될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 변환 기록을
+        별도의 서버에 저장하지 않으므로,
+        로컬에서 삭제되거나 손실된 정보를
+        개발자 서버에서 직접 복구할 수 없습니다.
+      </p>
+
+      <!-- 4. ADVERTISING -->
+
+      <h2>4. 광고 및 제3자 서비스</h2>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성은
+        무료 서비스 운영과 지속적인 유지 관리를 위해
+        <strong>Unity LevelPlay</strong>를
+        광고 미디에이션 플랫폼으로 사용하고,
+        <strong>Meta Audience Network</strong>를
+        광고 제공 네트워크로 사용하는 방식입니다.
+      </p>
+
+      <h3>4.1 Unity LevelPlay</h3>
+
+      <p>
+        Unity LevelPlay는 앱 내 광고 요청,
+        광고 네트워크 연결, 광고 표시,
+        광고 관리 및 광고 성과 보고 등을
+        지원하는 광고 미디에이션 플랫폼입니다.
+      </p>
+
+      <p>
+        광고 제공 과정에서 일부 기기 정보,
+        광고 관련 기술 정보,
+        오류 진단 정보 및
+        서비스 보안 관련 정보가
+        처리될 수 있습니다.
+      </p>
+
+      <h3>4.2 Meta Audience Network</h3>
+
+      <p>
+        Meta Audience Network는
+        앱 내부에 광고를 제공하는
+        제3자 광고 네트워크입니다.
+      </p>
+
+      <p>
+        Meta 및 관련 광고 기술 협력사는
+        광고 제공, 광고 성과 측정,
+        법령에서 허용하는 광고 개인화,
+        서비스 운영, 보안 및
+        부정행위 방지를 위해
+        관련 기술 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 정보 처리에는
+        Meta의 개인정보처리방침,
+        관련 서비스 요구사항 및
+        적용되는 법령이 적용됩니다.
+      </p>
+
+      <h3>4.3 광고 유형 및 표시 방식</h3>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성에서는
+        다음 광고 유형이 제공될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>배너 광고</li>
+        <li>전면 광고</li>
+      </ul>
+
+      <p>
+        배너 광고는 앱에서 지원하는
+        광고 표시 영역에 제공될 수 있습니다.
+      </p>
+
+      <p>
+        전면광고는 변환 작업 완료 또는
+        기타 지원되는 자연스러운
+        기능 전환 시점에 표시될 수 있습니다.
+      </p>
+
+      <p>
+        과도한 전면광고 노출을 줄이기 위해
+        이전 전면광고 표시 이후
+        <strong>3분의 최소 표시 간격
+        (쿨다운)</strong>을 적용하도록
+        설계되었습니다.
+      </p>
+
+      <p>
+        해당 시간이 경과했다는 사실만으로
+        전면광고가 자동으로 또는
+        반드시 표시되는 것은 아닙니다.
+      </p>
+
+      <p>
+        실제 광고 표시 여부는 광고 준비 상태,
+        네트워크 연결, 광고 표시 가능 시점,
+        광고 표시 간격, 이용자 보호 조치 및
+        관련 광고 서비스 정책에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <div class="highlight">
+
+        <strong>광고와 기본 변환 기능의 분리</strong>
+
+        <p>
+          광고 요청이 실패하거나,
+          광고가 준비되지 않았거나,
+          광고 기능이 제한되는 경우에도
+          관련 법령 및 플랫폼 이용 요건의
+          범위에서 다음 기본 기능은
+          계속 이용할 수 있도록 설계되었습니다.
+        </p>
+
+        <ul>
+          <li>온도 값 입력</li>
+          <li>온도 단위 선택</li>
+          <li>지원되는 온도 단위 변환</li>
+          <li>온도 변환 결과 확인</li>
+          <li>최근 변환 기록 관리</li>
+          <li>언어 및 테마 설정</li>
+          <li>기타 지원되는 기본 변환 기능</li>
+        </ul>
+
+        <p>
+          광고 시청은 기본적인 온도 변환 기능을
+          이용하기 위한 필수 조건이 아닙니다.
+        </p>
+
+      </div>
+
+      <h3>4.4 광고 서비스에서 처리할 수 있는 정보</h3>
+
+      <p>
+        Unity LevelPlay, Meta Audience Network 및
+        관련 광고 기술 협력사는
+        SDK 구성, 이용 환경, 기기 설정,
+        개인정보 보호 선택 및 적용 법령에 따라
+        다음 정보를 처리할 수 있습니다.
+      </p>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">정보 유형</th>
+              <th scope="col">처리될 수 있는 정보</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>광고 식별자</td>
+              <td>
+                Android 광고 ID 및
+                기타 허용된 식별자
+              </td>
+              <td>
+                광고 제공, 성과 측정,
+                빈도 관리 및 부정행위 방지
+              </td>
+            </tr>
+
+            <tr>
+              <td>기기 정보</td>
+              <td>
+                기기 모델, 제조사,
+                운영체제 및 버전, 언어
+              </td>
+              <td>
+                광고 호환성 및 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>네트워크 정보</td>
+              <td>
+                IP 주소 및 네트워크 연결 정보
+              </td>
+              <td>
+                광고 제공 및 서비스 보안
+              </td>
+            </tr>
+
+            <tr>
+              <td>대략적인 지역 정보</td>
+              <td>
+                IP 주소 등을 통해 추정되는 지역
+              </td>
+              <td>
+                광고 제공 및 관련 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>앱 관련 정보</td>
+              <td>
+                앱 식별자, 앱 버전 및 SDK 정보
+              </td>
+              <td>
+                서비스 운영 및 호환성 유지
+              </td>
+            </tr>
+
+            <tr>
+              <td>광고 이벤트</td>
+              <td>
+                광고 요청, 노출, 클릭 및 상호작용
+              </td>
+              <td>
+                광고 제공 및 광고 성과 측정
+              </td>
+            </tr>
+
+            <tr>
+              <td>진단 정보</td>
+              <td>
+                SDK 오류, 충돌 및 성능 진단 정보
+              </td>
+              <td>
+                서비스 안정성 및 문제 해결
+              </td>
+            </tr>
+
+            <tr>
+              <td>보안 정보</td>
+              <td>
+                광고 사기, 비정상 활동 및
+                무효 트래픽 관련 정보
+              </td>
+              <td>
+                부정행위 방지 및 서비스 보안
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        위 항목은 광고 서비스에서
+        처리될 수 있는 정보의 예시이며,
+        모든 이용 환경에서 모든 정보가
+        반드시 처리되는 것은 아닙니다.
+      </p>
+
+      <p>
+        실제 처리되는 정보는 SDK 버전 및 설정,
+        운영체제, 기기 환경,
+        개인정보 보호 선택,
+        이용자의 지역 및 관련 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        IP 주소 등을 통해 추정되는
+        대략적인 지역 정보는
+        기기의 정확한 GPS 위치 정보에
+        직접 접근하는 것과 구분됩니다.
+      </p>
+
+      <h3>4.5 광고 관련 정보의 이용 목적</h3>
+
+      <ul>
+        <li>광고 요청 및 광고 콘텐츠 제공</li>
+        <li>광고 표시 시점 및 빈도 관리</li>
+        <li>광고 성과 측정 및 보고</li>
+        <li>법령에서 허용하는 광고 개인화</li>
+        <li>광고 사기 및 무효 트래픽 방지</li>
+        <li>기술적 오류 진단 및 문제 해결</li>
+        <li>서비스 보안 및 안정성 유지</li>
+        <li>관련 법적 의무 이행</li>
+      </ul>
+
+      <p>
+        개발자는 광고 플랫폼에서 제공하는
+        일반적인 광고 성과 보고서 및
+        집계된 광고 수익 통계를
+        확인할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 일반적인 광고 보고서의 이용은
+        Google Play Age Signals API에서 제공받는
+        연령 관련 정보의 처리와 구분됩니다.
+      </p>
+
+      <h3>4.6 온도 변환 데이터 및 연령 정보의 광고 목적 사용 제한</h3>
+
+      <div class="highlight">
+
+        <strong>변환 데이터 및 연령 정보 보호</strong>
+
+        <p>
+          개발자는 온도 변환 입력값,
+          선택한 온도 단위, 변환 결과 및
+          최근 변환 기록을 광고 타기팅,
+          맞춤 광고 선정, 마케팅 또는
+          상업적인 사용자 프로파일링을 위해
+          광고 SDK에 직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 Google Play Age Signals API에서
+          제공받은 연령 신호 및 앱에서 확인한
+          연령 상태를 Unity LevelPlay,
+          Meta Audience Network 또는
+          기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          해당 연령 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 추적, 사용자 프로파일링,
+          분석, 연령별 광고 수익 분석 또는
+          광고 수익 최적화에 사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <p>
+        일반적인 광고 표시 시점과
+        빈도를 관리하기 위해
+        변환 작업 완료 여부 또는
+        최근 광고 표시 시각 등의
+        로컬 상태값이 사용될 수 있습니다.
+      </p>
+
+      <p>
+        이러한 광고 표시 시점 관리는
+        이용자가 입력한 실제 온도 값이나
+        변환 결과를 분석하는 것과
+        구분됩니다.
+      </p>
+
+      <h3>4.7 제3자 서비스 및 공식 개인정보처리방침</h3>
+
+      <div class="service-box">
+
+        <strong>Unity LevelPlay</strong>
+
+        <p>
+          이용 목적: 광고 미디에이션,
+          광고 관리, 광고 성과 측정 및
+          관련 서비스 운영
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 게임 플레이어 및 앱 사용자 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 개인정보 보호 FAQ
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Meta Audience Network</strong>
+
+        <p>
+          이용 목적: 배너 및 전면광고 제공,
+          광고 성과 측정, 서비스 운영 및
+          부정행위 방지
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Google Play 및 Android</strong>
+
+        <p>
+          이용 목적: 앱 배포,
+          Google Play Services 및
+          관련 플랫폼 기능 제공
+        </p>
+
+        <strong>Google Play Age Signals API</strong>
+
+        <p>
+          이용 목적: 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API 공식 문서
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <h3>4.8 광고 개인정보 보호 선택</h3>
+
+      <p>
+        이용자는 Android 및 광고 서비스에서
+        제공하는 개인정보 보호 기능을 통해
+        지원되는 광고 관련 선택 사항을
+        관리할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>Android 광고 ID 재설정 또는 삭제</li>
+        <li>지원되는 광고 개인화 설정 관리</li>
+        <li>광고 제공업체의 개인정보 보호 선택 기능 이용</li>
+        <li>관련 법령에 따른 개인정보 처리 동의 철회</li>
+        <li>관련 법령에 따른 처리 거부 및 제한</li>
+      </ul>
+
+      <p>
+        이용 가능한 개인정보 보호 설정은
+        Android 버전, 이용 지역,
+        광고 서비스 구성 및 적용 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        광고 개인화 설정을 변경하더라도
+        모든 광고가 중단되는 것은 아니며,
+        적용되는 법령과 이용자의 선택에 따라
+        비개인화 광고 또는 제한된 광고가
+        표시될 수 있습니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의 또는
+        처리 거부 절차를 요구하는 경우에는
+        해당 법적 요구사항 및
+        이용자의 선택이 존중되어야 합니다.
+      </p>
+
+      <p>
+        연령 확인과 광고 관련 개인정보 처리 동의는
+        서로 구분되는 절차입니다.
+      </p>
+
+      <p>
+        성인 여부가 확인되었다는 사실만으로
+        관련 법령에서 별도로 요구하는
+        광고 개인정보 처리 동의가
+        충족되는 것은 아닙니다.
+      </p>
+
+      <h3>4.9 이전 앱 버전 및 무광고 구성</h3>
+
+      <p>
+        이전에 배포된 앱 버전에서는
+        Google AdMob 또는 기타 기존 광고 서비스와
+        다른 광고 표시 방식이
+        사용되었을 수 있습니다.
+      </p>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성에서는
+        Unity LevelPlay를 통한
+        Meta Audience Network의
+        배너 및 전면광고를 사용하며,
+        Google AdMob, Unity Ads 및
+        보상형 광고는 현재 광고 구성에
+        포함하지 않는 방식입니다.
+      </p>
+
+      <p>
+        이전 버전을 계속 사용하는 경우에는
+        해당 버전에 포함된 광고 서비스의
+        개인정보처리방침 및 정보 처리 방식이
+        적용될 수 있습니다.
+      </p>
+
+      <p>
+        이전 Google 광고 서비스와 관련된
+        개인정보 보호 자료는
+        다음 링크에서 확인할 수 있습니다.
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://policies.google.com/technologies/ads"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 광고 관련 개인정보 보호 안내
+          </a>
+        </li>
+
+        <li>
+          <a href="https://support.google.com/admob/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google AdMob 도움말
+          </a>
+        </li>
+
+      </ul>
+
+      <p>
+        광고 기능이 비활성화된 배포본에서는
+        앱 코드에서 직접 수행하는
+        광고 SDK 초기화 호출,
+        광고 요청 및 광고 표시가
+        제한되도록 설계될 수 있습니다.
+      </p>
+
+      <p>
+        실제 광고 SDK 포함 여부,
+        SDK 자체 초기화 동작,
+        Android 권한 및 네트워크 통신 범위는
+        해당 배포 버전의 기술적 구성에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <!-- 5. CHILDREN AND AGE SIGNALS -->
+
+      <h2>5. 아동 및 미성년자 개인정보 보호</h2>
+
+      <p>
+        본 앱은 일반 이용자를 대상으로 하는
+        온도 단위 변환 유틸리티이며,
+        아동을 주요 대상으로
+        설계된 서비스가 아닙니다.
+      </p>
+
+      <p>
+        개발자는 기본적인 온도 변환 기능을
+        제공하기 위해 아동의 이름,
+        주소, 연락처, 학교 정보 또는
+        기타 직접 식별 가능한 개인정보를
+        의도적으로 요구하지 않습니다.
+      </p>
+
+      <p>
+        실제 대상 이용자층, 콘텐츠 등급,
+        앱 배포 지역 및 광고 서비스 구성에 따라
+        관련 법령, Google Play 가족 정책 및
+        광고 서비스의 추가적인 보호 요건이
+        적용될 수 있습니다.
+      </p>
+
+      <h3>5.1 Google Play Age Signals API</h3>
+
+      <p>
+        본 앱은 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        Google Play Age Signals API를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play에서 제공하는 연령대,
+        연령 관련 상태 및 관련 신호는
+        해당 목적에 필요한 범위에서
+        이용자의 기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        연령 신호의 제공 여부와 내용은
+        이용자의 지역, Google Play 계정 상태,
+        플랫폼 설정 및 적용 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <h3>5.2 연령 확인 및 이용자 보호 조치</h3>
+
+      <p>
+        앱은 미성년자 보호를 목적으로
+        연령 관련 상태에 따라
+        광고 기능을 제한할 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 만 18세 미만으로 확인되거나
+        연령 확인이 필요한 상황에서
+        확인을 완료하지 못한 경우에는
+        제한이 적용되는 동안 앱에서 직접 수행하는
+        광고 SDK 초기화 호출,
+        광고 요청 및 광고 표시를
+        제한하도록 설계되었습니다.
+      </p>
+
+      <p>
+        연령 확인이 진행 중이거나,
+        연령 신호가 제공되지 않거나,
+        확인 과정에서 오류가 발생하는 경우에도
+        필요한 보호 조치가 적용될 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통한 연령 확인이
+        불가능한 경우에는 관련 법령 및
+        플랫폼 요구사항이 허용하는 범위에서
+        이용자에게 성인 여부를 직접
+        확인하도록 요청할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 자체 확인은 이용자가 직접
+        제공한 응답을 확인하는 방식이며,
+        관련 법령에서 요구하는 별도의
+        연령 검증 절차를 대체하지 않습니다.
+      </p>
+
+      <p>
+        연령 확인이 요구되지 않는 이용 환경에서의
+        광고 제공 여부는 적용되는 법령,
+        플랫폼 요구사항 및 앱의 보호 설정에 따라
+        결정될 수 있습니다.
+      </p>
+
+      <div class="highlight">
+
+        <strong>광고 제한과 기본 기능 이용</strong>
+
+        <p>
+          연령 확인이 완료되지 않았거나
+          광고 기능이 제한되는 경우에도
+          관련 법령 및 플랫폼 이용 요건의
+          범위에서 다음과 같은 기본 기능은
+          계속 이용할 수 있도록 설계되었습니다.
+        </p>
+
+        <ul>
+          <li>온도 값 입력</li>
+          <li>온도 단위 선택</li>
+          <li>온도 단위 변환 계산</li>
+          <li>온도 변환 결과 확인</li>
+          <li>최근 변환 기록 관리</li>
+          <li>언어 및 테마 설정</li>
+          <li>기타 지원되는 기본 기능</li>
+        </ul>
+
+        <p>
+          이러한 보호 조치는 미성년자의
+          광고 노출을 제한하고
+          연령에 적합한 앱 이용 환경을
+          제공하기 위한 것입니다.
+        </p>
+
+        <p>
+          광고 제한은 앱의 콘텐츠 등급,
+          법적 이용 가능 연령 또는
+          플랫폼에서 정한 이용 자격을
+          변경하는 것이 아닙니다.
+        </p>
+
+      </div>
+
+      <h3>5.3 연령 관련 정보의 사용 목적 및 제한</h3>
+
+      <div class="highlight">
+
+        <strong>연령 정보의 목적 외 사용 금지</strong>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를
+          관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위한
+          목적으로만 처리하며,
+          그 밖의 목적으로 사용하지 않습니다.
+        </p>
+
+        <p>
+          앱에서 적용하는 연령 관련 보호 조치에는
+          제5.2조에서 설명하는 미성년자의
+          광고 노출 제한이 포함됩니다.
+        </p>
+
+        <p>
+          해당 연령 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 추적, 사용자 프로파일링,
+          분석 또는 기타 무관한 상업적 목적으로
+          사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <p>
+        개발자는 연령 관련 정보의 처리 과정에서
+        다음 개인정보 보호 원칙을 적용합니다.
+      </p>
+
+      <ul>
+
+        <li>
+          연령 확인을 위해 정확한 생년월일,
+          주민등록번호, 신분증 또는
+          신분증 사진을 직접 수집하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 별도의
+          개발자 운영 서버로 전송하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 저장하기 위한
+          별도의 사용자 연령 데이터베이스를
+          운영하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호 또는 연령 확인 상태를
+          Unity LevelPlay,
+          Meta Audience Network 또는
+          기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </li>
+
+        <li>
+          관련 법령에서 제공을 요구하는 경우를
+          제외하고 연령 신호를
+          다른 제3자에게 제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 타기팅 또는
+          맞춤 광고 선정에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 마케팅,
+          사용자 추적 또는
+          사용자 프로파일링에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 일반적인 서비스 분석,
+          사용자 행동 분석 또는
+          이용 통계에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 연령별 광고 수익,
+          광고 클릭률 또는 광고 성과를
+          분석하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 수익 최적화 또는
+          상업적인 이용자 분류에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 광고 표시 빈도,
+          광고 배치 또는 광고 수익성을
+          상업적으로 최적화하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 판매하거나 임대하거나
+          별도의 상업적 데이터 상품으로
+          제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 온도 변환 입력값,
+          변환 결과 또는 최근 변환 기록과
+          결합하여 상업적인 이용자 프로파일을
+          생성하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 이용자의
+          건강 상태, 체온, 직업,
+          생활 환경 또는 기타 개인적 특성을
+          분석하거나 추론하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여
+          온도 변환 계산식, 변환 결과,
+          계산 정확도 또는 이용자의
+          변환 기록을 상업적인 목적으로
+          변경하거나 조작하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용자의 구매 가능성,
+          광고 반응 가능성 또는
+          상업적인 소비 성향을 분석하는
+          목적으로 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용자의 법적 신원,
+          의료 상태 또는 기타 개인적 특성을
+          증명하는 수단으로 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 관련 정보의 처리를
+          관련 법령 준수 및 연령에 적합한
+          이용자 보호에 필요한 범위로
+          제한합니다.
+        </li>
+
+      </ul>
+
+      <h3>5.4 연령 확인과 광고 개인정보 동의의 구분</h3>
+
+      <p>
+        연령 확인 및 연령 관련 보호 조치와
+        광고 관련 개인정보 처리에 대한
+        동의 절차는 서로 구분됩니다.
+      </p>
+
+      <p>
+        성인 여부가 확인되었다는 사실만으로
+        관련 법령에서 요구하는
+        별도의 광고 개인정보 처리 동의가
+        충족되는 것은 아닙니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의,
+        처리 거부 또는 기타 개인정보 보호
+        선택 절차를 요구하는 경우
+        해당 요구사항 및 이용자의 선택이
+        존중되어야 합니다.
+      </p>
+
+      <h3>5.5 보호자 및 법정대리인</h3>
+
+      <p>
+        부모 또는 법정대리인은 Android 및
+        Google Play에서 제공하는
+        보호자 설정과 이용 제한 기능을
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        아동 또는 미성년자의 개인정보 처리와
+        관련된 문제가 발견되는 경우
+        제9조에서 안내하는 개발자 연락처를
+        통해 문의할 수 있습니다.
+      </p>
+
+      <p>
+        관련 문제가 확인되는 경우
+        개발자는 적용되는 법령 및 절차에 따라
+        필요한 조치를 검토합니다.
+      </p>
+
+      <h3>5.6 Google 공식 개인정보 보호 안내</h3>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API 공식 문서
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- 6. RETENTION, RIGHTS AND SECURITY -->
+
+      <h2>6. 개인정보 보관, 삭제 및 보호</h2>
+
+      <h3>6.1 로컬 데이터 보관 및 삭제</h3>
+
+      <p>
+        최근 변환 기록, 환경설정 및
+        기타 로컬 상태 정보는 이용자가 삭제하거나
+        앱 데이터가 제거될 때까지
+        기기 내부에 저장될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 다음 방법을 통해
+        로컬 데이터를 관리하거나
+        삭제할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>지원되는 최근 변환 기록 삭제 기능</li>
+        <li>지원되는 앱 환경설정 초기화 기능</li>
+        <li>Android 설정에서 앱 데이터 삭제</li>
+        <li>Android 설정에서 앱 캐시 삭제</li>
+        <li>앱 제거</li>
+      </ul>
+
+      <p>
+        앱 캐시만 삭제하는 경우에는
+        최근 변환 기록 및 환경설정이
+        모두 삭제되는 것은 아닐 수 있습니다.
+      </p>
+
+      <p>
+        Android 운영체제의 백업 및
+        복원 설정에 따라 일부 로컬 데이터가
+        복원될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 별도의 변환 기록 서버를
+        운영하지 않으므로,
+        로컬에서 삭제된 변환 기록을
+        개발자 서버에서 직접 복구할 수 없습니다.
+      </p>
+
+      <h3>6.2 연령 관련 정보의 보관</h3>
+
+      <p>
+        연령 관련 정보는 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공에
+        필요한 범위에서 기기 내부에서
+        처리됩니다.
+      </p>
+
+      <p>
+        연령 관련 보호 조치를 적용하기 위해
+        필요한 경우 해당 상태 정보가
+        필요한 기간 동안 기기 내부에서
+        유지될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 Google Play Age Signals 정보를
+        저장하기 위한 별도의 외부 서버 또는
+        사용자 연령 데이터베이스를
+        운영하지 않습니다.
+      </p>
+
+      <h3>6.3 제3자 광고 및 플랫폼 정보</h3>
+
+      <p>
+        Unity, Meta, Google 및
+        관련 서비스 제공업체가
+        독립적으로 처리하는 정보의
+        보관 기간과 삭제 방식은
+        해당 제공업체의 개인정보처리방침,
+        보관 정책 및 관련 법령에 따라
+        관리됩니다.
+      </p>
+
+      <p>
+        앱 데이터를 삭제하거나
+        앱을 제거하더라도
+        제3자 서비스에서 보유한 정보가
+        자동으로 삭제되는 것은 아닙니다.
+      </p>
+
+      <p>
+        제3자 서비스 관련 정보의 열람,
+        정정, 삭제 및 기타 개인정보 보호 요청은
+        해당 제공업체의 공식 개인정보 보호
+        절차를 참고할 수 있습니다.
+      </p>
+
+      <h3>6.4 사용자 계정 및 서버 데이터</h3>
+
+      <p>
+        본 앱은 별도의 개발자 운영
+        사용자 계정을 생성하지 않으며,
+        변환 기록을 수집하기 위한
+        별도의 사용자 데이터 서버를
+        운영하지 않습니다.
+      </p>
+
+      <p>
+        따라서 개발자 운영 사용자 계정에 대한
+        독립적인 계정 삭제 절차는
+        제공하지 않습니다.
+      </p>
+
+      <p>
+        다만 이용자가 개발자에게 문의하는
+        과정에서 자발적으로 제공한 개인정보에
+        대해서는 관련 법령에 따른
+        권리 행사가 가능합니다.
+      </p>
+
+      <h3>6.5 이용자의 개인정보 보호 권리</h3>
+
+      <p>
+        이용자는 관련 개인정보 보호 법령에 따라
+        다음과 같은 권리를 행사할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보 처리 정보 및 열람 요청</li>
+        <li>개인정보 정정 및 삭제 요청</li>
+        <li>개인정보 처리 제한 또는 반대</li>
+        <li>동의를 근거로 하는 처리에 대한 동의 철회</li>
+        <li>해당하는 경우 개인정보 이동 요청</li>
+        <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+      </ul>
+
+      <p>
+        이용자의 구체적인 권리 및
+        행사 방법은 이용자의 거주 지역과
+        적용되는 법령에 따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        개발자가 처리하는 개인정보에 관한
+        권리 행사 및 문의는
+        제9조에서 안내하는 개발자 연락처를
+        이용하시기 바랍니다.
+      </p>
+
+      <h3>6.6 개인정보 보호 및 보안 조치</h3>
+
+      <p>
+        개발자는 온도 변환 및 최근 기록 관리
+        기능을 기기 내부에서 제공하도록 설계하고,
+        불필요한 개인정보 처리와
+        권한 요청을 최소화하기 위해
+        노력합니다.
+      </p>
+
+      <p>
+        앱의 로컬 데이터는 Android에서 제공하는
+        앱 전용 저장 영역 등 지원되는
+        저장 방식을 이용하여 관리되도록
+        설계되었습니다.
+      </p>
+
+      <p>
+        광고 및 관련 플랫폼 서비스와의
+        통신에는 해당 서비스에서 제공하는
+        보안 통신 방식과 Android 운영체제의
+        보안 기능이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        어떠한 전자적 저장 방식이나
+        인터넷 통신 방식도
+        모든 보안 위험으로부터
+        완전한 보호를 보장할 수는 없습니다.
+      </p>
+
+      <p>
+        기기 분실, 악성 프로그램,
+        운영체제 취약점, 저장소 오류 또는
+        이용자의 실수로 인해
+        정보 노출이나 데이터 손실이
+        발생할 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 기기 잠금,
+        운영체제 및 앱의 보안 업데이트 등
+        적절한 보호 조치를 이용하는 것을
+        권장합니다.
+      </p>
+
+      <p>
+        이러한 안내는 관련 법령에 따라
+        개발자가 부담하는 개인정보 보호 의무를
+        배제하는 것을 의미하지 않습니다.
+      </p>
+
+      <h3>6.7 개인정보처리방침 웹페이지</h3>
+
+      <p>
+        본 개인정보처리방침 웹페이지는
+        이용자가 선택한 한국어 또는 영어
+        표시 언어를 기억하기 위해
+        브라우저의 Local Storage를
+        사용할 수 있습니다.
+      </p>
+
+      <p>
+        저장되는 언어 설정은
+        개인정보처리방침의 표시 언어를
+        유지하기 위한 목적으로만 사용되며,
+        광고 타기팅, 이용자 추적,
+        사용자 프로파일링 또는
+        상업적 분석에 사용하지 않습니다.
+      </p>
+
+      <p>
+        본 HTML 자체에는 이용자를 추적하기 위한
+        별도의 광고 또는 분석 스크립트가
+        포함되어 있지 않습니다.
+      </p>
+
+      <p>
+        이용자는 브라우저의 사이트 데이터
+        삭제 기능을 이용하여
+        저장된 언어 설정을 제거할 수 있습니다.
+      </p>
+
+      <p>
+        다만 웹페이지를 제공하는
+        호스팅 서비스는 웹페이지 제공,
+        안정성 및 보안을 위해
+        IP 주소와 접속 관련 기술 정보를
+        처리할 수 있습니다.
+      </p>
+
+      <!-- 7. THIRD PARTIES AND LIABILITY -->
+
+      <h2>7. 외부 서비스, 정보 공유 및 이용 안내</h2>
+
+      <h3>7.1 외부 링크 및 제3자 정책</h3>
+
+      <p>
+        앱 내 광고, 추천 링크 또는
+        지원되는 외부 연결 기능을 통해
+        외부 웹사이트나 다른 앱으로
+        이동할 수 있습니다.
+      </p>
+
+      <p>
+        외부 서비스로 이동한 이후에는
+        해당 서비스 제공업체의
+        개인정보처리방침, 이용약관 및
+        관련 법령이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        외부 광고 콘텐츠 또는 링크가
+        개발자의 추천, 승인 또는
+        해당 서비스에 대한 보증을
+        의미하는 것은 아닙니다.
+      </p>
+
+      <p>
+        이용자는 외부 서비스에 개인정보나
+        결제정보 등을 제공하기 전에
+        해당 서비스의 신뢰성과
+        개인정보 처리 방식을
+        별도로 확인하시기 바랍니다.
+      </p>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">서비스</th>
+              <th scope="col">이용 목적</th>
+              <th scope="col">공식 안내</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Unity LevelPlay</td>
+              <td>광고 미디에이션 및 관리</td>
+              <td>
+                <a href="https://unity.com/legal/privacy-policy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Meta Audience Network</td>
+              <td>배너 및 전면광고 제공</td>
+              <td>
+                <a href="https://www.facebook.com/privacy/policy/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play 및 Android</td>
+              <td>앱 배포 및 플랫폼 서비스</td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  개인정보처리방침
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play Age Signals API</td>
+              <td>
+                법령 준수 및 연령에 적합한
+                이용 환경 제공
+              </td>
+              <td>
+                <a href="https://developer.android.com/google/play/age-signals/overview"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  공식 개발자 문서
+                </a>
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <h3>7.2 이용자 데이터의 제공 및 판매 제한</h3>
+
+      <p>
+        개발자는 이용자가 입력한 온도 값,
+        변환 결과 및 최근 변환 기록을
+        판매하거나 임대하지 않습니다.
+      </p>
+
+      <p>
+        해당 정보를 광고 타기팅,
+        사용자 프로파일링 또는
+        상업적인 데이터 상품 제작을 위해
+        제3자에게 제공하지 않습니다.
+      </p>
+
+      <p>
+        이용자가 앱 화면의 내용을 직접 복사하거나
+        화면을 캡처하여 외부 서비스로 공유하는 경우,
+        해당 정보는 이용자가 선택한 외부 서비스에서
+        별도로 처리될 수 있습니다.
+      </p>
+
+      <h3>7.3 광고 서비스 및 관련 제3자</h3>
+
+      <p>
+        Unity, Meta 및 관련 광고 기술 협력사는
+        광고 제공, 광고 성과 측정,
+        서비스 운영, 보안 및 부정행위 방지를 위해
+        일부 기기 정보 및 광고 관련 기술 정보를
+        처리하거나 공유할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 정보는 적용되는 법령과
+        각 서비스 제공업체의 정책에 따라
+        광고주, 광고 기술 협력사,
+        계열사 및 서비스 제공업체와
+        공유될 수 있습니다.
+      </p>
+
+      <h3>7.4 연령 관련 정보의 제공 제한</h3>
+
+      <p>
+        개발자는 Google Play Age Signals API에서
+        제공받은 연령 신호 및 앱에서 확인한
+        연령 상태를 별도의 개발자 운영 서버로
+        전송하지 않습니다.
+      </p>
+
+      <p>
+        해당 정보를 Unity LevelPlay,
+        Meta Audience Network 또는
+        기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        관련 법령에서 제공을 요구하는 경우를
+        제외하고 Google Play Age Signals 정보를
+        다른 제3자에게 제공하지 않습니다.
+      </p>
+
+      <p>
+        연령 정보를 판매하거나 임대하거나
+        별도의 상업적 데이터 상품으로
+        제공하지 않습니다.
+      </p>
+
+      <h3>7.5 개인정보 국외 처리</h3>
+
+      <p>
+        Unity, Meta 및 Google 등
+        글로벌 서비스 제공업체는
+        자체 개인정보처리방침 및
+        관련 법령에 따라 이용자가 거주하는
+        국가 이외의 지역에서
+        관련 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        해당 서비스 제공업체는
+        서비스를 제공하기 위해
+        다른 국가에 위치한 서버,
+        계열사 또는 관련 서비스 제공업체를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        구체적인 개인정보 처리 국가,
+        국제 이전 방식, 보관 기간 및
+        보호 조치는 해당 서비스 제공업체의
+        공식 개인정보 보호 자료를
+        참고하시기 바랍니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 온도 변환 입력값,
+        변환 결과, 최근 변환 기록 또는
+        Google Play Age Signals 정보를
+        별도의 개발자 운영 서버에
+        저장하기 위해 국외로 전송하지 않습니다.
+      </p>
+
+      <p>
+        국외 이전과 관련하여 적용 법령에서
+        별도의 고지 또는 동의를 요구하는 경우
+        해당 요구사항이 적용됩니다.
+      </p>
+
+      <h3>7.6 법적 의무 및 적법한 요청</h3>
+
+      <p>
+        관련 법적 의무를 이행하거나
+        적법한 요청에 대응해야 하는 경우에는
+        적용되는 법령 및 플랫폼 요구사항에 따라
+        필요한 범위에서 정보가
+        처리되거나 제공될 수 있습니다.
+      </p>
+
+      <h3>7.7 온도 변환 결과의 정확성 및 기술적 한계</h3>
+
+      <p>
+        본 앱은 이용자가 입력한 값을
+        지원되는 온도 단위 간에
+        변환하기 위한 일반적인 계산 도구입니다.
+      </p>
+
+      <p>
+        개발자는 정확하고 안정적인
+        온도 변환 기능을 제공하기 위해
+        합리적으로 노력합니다.
+      </p>
+
+      <p>
+        다만 입력값, 수치의 표시 형식,
+        소수점 처리, 반올림,
+        부동소수점 연산, 지원되는 입력 범위,
+        기기 환경 또는 기술적 오류로 인해
+        표시되는 결과에 차이가
+        발생할 수 있습니다.
+      </p>
+
+      <p>
+        화면에 표시되는 소수점 자릿수와
+        실제 계산에 사용되는 내부 수치의
+        정밀도는 서로 다를 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 중요한 목적으로
+        계산 결과를 사용하는 경우
+        입력한 온도 값, 선택한 온도 단위 및
+        변환 결과를 별도로 확인하는 것을
+        권장합니다.
+      </p>
+
+      <h3>7.8 의료, 산업 및 안전 관련 이용 제한</h3>
+
+      <div class="warning">
+
+        <strong>중요한 계산 결과에 대한 주의사항</strong>
+
+        <p>
+          본 앱은 일반적인 온도 단위
+          변환을 지원하는 유틸리티이며,
+          의료기기, 전문 온도 측정 장비,
+          공인 계측 장비 또는
+          산업용 안전 제어 시스템이 아닙니다.
+        </p>
+
+        <p>
+          본 앱은 이용자의 실제 체온을
+          측정하거나 질병을 진단하거나
+          의료적 판단을 제공하기 위한
+          목적으로 설계되지 않았습니다.
+        </p>
+
+        <p>
+          의료적 판단, 실험실 측정,
+          산업 설비 운영, 화학 공정,
+          식품 안전 관리,
+          위험물 관리 또는 기타
+          안전에 중요한 작업에서
+          본 앱의 변환 결과를 유일한
+          판단 근거로 사용하지 않는 것을
+          권장합니다.
+        </p>
+
+        <p>
+          해당 작업에 요구되는 전문 장비,
+          정확한 측정 기준, 공식 자료 및
+          자격을 갖춘 전문가의 판단을
+          우선적으로 확인하시기 바랍니다.
+        </p>
+
+      </div>
+
+      <p>
+        본 앱은 특정 변환 결과가
+        모든 의료적, 과학적, 산업적,
+        상업적 또는 안전 관련 목적에
+        적합하다는 점을 보장하지 않습니다.
+      </p>
+
+      <h3>7.9 저작권 및 지식재산권</h3>
+
+      <p>
+        앱 및 본 웹페이지를 위해
+        개발자가 독자적으로 제작한
+        프로그램 코드, 사용자 인터페이스,
+        디자인, 아이콘, 그래픽, 문구 및
+        기타 자체 제작 콘텐츠에 관한 권리는
+        JCraft Studio 또는
+        정당한 권리자에게 귀속됩니다.
+      </p>
+
+      <p>
+        개발자는 일반적인 온도 단위,
+        섭씨, 화씨, 켈빈 등의
+        온도 단위 개념,
+        수학적 원리, 과학적 원리,
+        일반적인 온도 변환 공식 또는
+        단위 변환 방법 자체에 대해
+        독점적인 소유권을 주장하지 않습니다.
+      </p>
+
+      <p>
+        Flutter, Android, Google Play,
+        Google AdMob, Unity,
+        Unity LevelPlay, Unity Ads,
+        Meta, Meta Audience Network 및
+        기타 제3자 기술과 상표는
+        각각의 정당한 권리자에게 귀속되며
+        적용되는 라이선스를 따릅니다.
+      </p>
+
+      <p>
+        제3자 기술 및 서비스 명칭의 사용은
+        관련 기술 또는 서비스를 설명하기 위한
+        것이며, 별도의 명시가 없는 한
+        공식적인 제휴, 승인, 보증 또는
+        후원을 의미하지 않습니다.
+      </p>
+
+      <p>
+        이용자가 앱에서 직접 입력하거나
+        생성한 변환 기록에 대해 개발자는
+        별도의 소유권을 주장하지 않습니다.
+      </p>
+
+      <h3>7.10 공식 기관 및 전문 서비스와의 관계</h3>
+
+      <p>
+        본 앱은 독립적으로 개발된
+        일반적인 온도 단위 변환 도구입니다.
+      </p>
+
+      <p>
+        별도로 명시된 경우를 제외하고
+        특정 정부기관, 기상기관,
+        의료기관, 연구기관,
+        과학기술기관, 표준기관 또는
+        계측 장비 제조업체의
+        공식 서비스가 아닙니다.
+      </p>
+
+      <p>
+        본 앱에서 제공하는 계산 결과는
+        공인 측정 결과, 공식 기상 정보,
+        의료 진단 결과 또는
+        전문 계측 장비의 측정 결과를
+        대체하지 않습니다.
+      </p>
+
+      <h3>7.11 이용자의 책임 및 개발자의 책임 범위</h3>
+
+      <p>
+        이용자는 앱을 이용하는 과정에서
+        관련 법령 및 제3자의 권리를
+        존중해야 합니다.
+      </p>
+
+      <p>
+        다음과 같은 사유로 발생하는
+        손해 또는 분쟁에 관한 책임은
+        관련 법령 및 구체적인 발생 원인에 따라
+        판단됩니다.
+      </p>
+
+      <ul>
+        <li>이용자의 잘못된 온도 값 입력</li>
+        <li>잘못된 온도 단위 선택</li>
+        <li>변환 결과 또는 소수점 확인 누락</li>
+        <li>반올림 및 표시 정밀도에 따른 차이</li>
+        <li>지원 범위를 벗어나는 값의 입력</li>
+        <li>변환 결과의 부적절한 활용</li>
+        <li>전문 측정 장비를 대신한 앱 사용</li>
+        <li>의료, 산업 또는 안전 관련 판단에 대한 오용</li>
+        <li>최근 변환 기록의 삭제 또는 손실</li>
+        <li>기기 고장 및 운영체제 오류</li>
+        <li>외부 광고 서비스 또는 네트워크 장애</li>
+        <li>기타 기술적 오류 또는 호환성 문제</li>
+      </ul>
+
+      <p>
+        관련 법령에서 허용하는 범위에서
+        본 앱은 현재 제공되는 상태 및
+        이용 가능한 상태를 기준으로 제공됩니다.
+      </p>
+
+      <p>
+        개발자는 앱이 모든 기기와
+        모든 이용 환경에서
+        오류 없이 작동하거나
+        모든 변환 결과가 특정 목적에
+        적합하다는 점을 보장하지 않습니다.
+      </p>
+
+      <p>
+        개발자의 책임은 관련 법령에서
+        허용하는 범위 내에서만
+        제한될 수 있습니다.
+      </p>
+
+      <p>
+        본 개인정보처리방침의 어떠한 내용도
+        관련 법령상 배제하거나 제한할 수 없는
+        이용자의 권리, 개인정보 보호 의무 또는
+        개발자의 책임을 면제하거나
+        제한하지 않습니다.
+      </p>
+
+      <!-- 8. POLICY CHANGES -->
+
+      <h2>8. 개인정보처리방침 변경</h2>
+
+      <p>
+        본 개인정보처리방침은
+        다음과 같은 변경사항이 발생하는 경우
+        수정될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>관련 개인정보 보호 법령 변경</li>
+        <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+        <li>온도 변환 기능 및 계산 방식 변경</li>
+        <li>변환 기록 및 로컬 데이터 저장 방식 변경</li>
+        <li>광고 SDK 및 광고 네트워크 변경</li>
+        <li>광고 유형 및 광고 표시 방식 변경</li>
+        <li>연령 관련 정보 처리 방식 변경</li>
+        <li>연령 관련 보호 조치 변경</li>
+        <li>앱 권한 및 개인정보 처리 방식 변경</li>
+        <li>외부 서비스 및 플랫폼 구성 변경</li>
+      </ul>
+
+      <p>
+        변경된 개인정보처리방침은
+        본 페이지에 게시하며
+        최종 수정일을 갱신합니다.
+      </p>
+
+      <p>
+        관련 법령에서 요구하는 경우
+        중요한 변경사항에 대한 추가 안내 또는
+        동의 절차가 제공되어야 합니다.
+      </p>
+
+      <p>
+        향후 별도의 개발자 운영 서버,
+        사용자 계정, 클라우드 백업,
+        분석 도구 또는 추가 데이터 수집 기능이
+        도입되는 경우 실제 정보 처리 방식에 맞게
+        본 개인정보처리방침을
+        검토하고 갱신합니다.
+      </p>
+
+      <p>
+        앱의 실제 정보 처리 방식,
+        광고 SDK 구성,
+        연령 관련 보호 조치 및
+        앱 권한이 변경되는 경우
+        Google Play 데이터 보안 공개 내용도
+        실제 앱 구성에 맞게
+        검토하고 갱신합니다.
+      </p>
+
+      <p>
+        본 개정에서는 Unity LevelPlay 및
+        Meta Audience Network 광고 구성,
+        Google Play Age Signals API,
+        연령 정보의 목적 외 사용 금지,
+        광고 표시 간격,
+        온도 변환 데이터 보호,
+        개인정보 국외 처리,
+        개인정보 보호 권리 및
+        개발자의 책임 범위에 관한 내용을
+        반영했습니다.
+      </p>
+
+      <p class="muted">
+        이전 수정일: 2026년 3월 23일
+      </p>
+
+      <p>
+        <strong>
+          최종 수정일: 2026년 12월 3일
+        </strong>
+      </p>
+
+      <!-- 9. CONTACT -->
+
+      <h2>9. 문의 및 개발자 정보</h2>
+
+      <div class="service-box">
+
+        <strong>개발자 정보</strong>
+
+        <p>
+          개발자: JCraft Studio
+        </p>
+
+        <p>
+          앱: Temperature Converter
+          (온도변환기)
+        </p>
+
+        <p>
+          개인정보처리방침, 개인정보 처리,
+          로컬 데이터 삭제,
+          광고 관련 개인정보 보호 및
+          연령 관련 보호 조치에 관한 문의는
+          Google Play 스토어에 게시된
+          개발자 연락처를 통해
+          제출할 수 있습니다.
+        </p>
+
+        <p>
+          <strong>
+            Google Play 스토어 →
+            Temperature Converter 앱 상세 페이지 →
+            앱 지원 또는 개발자 연락처
+          </strong>
+        </p>
+
+        <p>
+          최신 개발자 정보 및
+          개인정보 문의 이메일 주소는
+          해당 앱의 Google Play 등록정보를
+          참고하시기 바랍니다.
+        </p>
+
+      </div>
+
+      <p>
+        다음 사항에 관한 문의도
+        해당 개발자 연락처를 통해
+        제출할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보처리방침 관련 문의</li>
+        <li>온도 변환 데이터 처리</li>
+        <li>최근 변환 기록 관리 및 삭제</li>
+        <li>개인정보 보호 권리 행사</li>
+        <li>광고 관련 개인정보 보호</li>
+        <li>연령 관련 정보 및 보호 조치</li>
+        <li>아동 및 미성년자 개인정보 보호</li>
+        <li>온도 변환 기능 및 계산 오류</li>
+        <li>앱 기능 및 기술적 오류</li>
+        <li>저작권 및 기타 권리 관련 문의</li>
+      </ul>
+
+      <p>
+        이용자가 문의 과정에서 자발적으로
+        제공한 연락처 및 문의 내용은
+        해당 문의에 대응하고
+        관련 법적 의무를 이행하기 위해
+        필요한 범위에서 처리될 수 있습니다.
+      </p>
+
+      <p>
+        문의 내용 및 관련 개인정보는
+        문의 대응 및 법적 의무 이행에 필요한
+        기간 동안 보관될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 문의 과정에서 불필요한
+        개인정보, 주민등록번호,
+        계정 비밀번호, 금융정보,
+        의료정보 또는 타인의 개인정보를
+        전송하지 않도록 주의하시기 바랍니다.
+      </p>
+
+      <p>
+        Unity, Meta 또는 Google 등
+        제3자 서비스에서 독립적으로
+        처리하는 개인정보에 관한 요청은
+        해당 제공업체의 공식 개인정보 보호
+        절차를 참고할 수 있습니다.
+      </p>
+
+      <p class="muted">
+        본 개인정보처리방침은 앱의 정보 처리 방식과
+        이용자의 개인정보 보호에 관한 내용을
+        설명하기 위한 문서이며,
+        관련 법령에서 보장하는 이용자의
+        개인정보 보호 권리를 제한하지 않습니다.
+      </p>
+
+    </section>
+
+    <!-- ====================================== -->
+    <!-- ENGLISH PRIVACY POLICY                 -->
+    <!-- ====================================== -->
+
+    <section
+      id="lang-en"
+      class="lang-section"
+      lang="en"
+      aria-labelledby="en-title">
+
+      <h1 id="en-title">
+        Privacy Policy
+      </h1>
+
+      <p class="updated">
+        Last updated: December 3, 2026
+      </p>
+
+      <div class="notice">
+
+        <strong>Temperature Converter</strong>
+
+        <p>
+          This Privacy Policy explains how
+          Temperature Converter (the "App"),
+          provided by JCraft Studio
+          (the "Developer", "we", "us", or "our"),
+          handles information.
+        </p>
+
+        <p>
+          Please refer to the App's Google Play Store
+          listing for current Developer information
+          and contact details.
+        </p>
+
+      </div>
+
+      <p>
+        The App is a general-purpose utility
+        designed to convert temperature values
+        entered by users between supported
+        temperature units.
+      </p>
+
+      <p>
+        The Developer values user privacy
+        and seeks to minimize personal information
+        processing necessary to provide
+        App functionality.
+      </p>
+
+      <p>
+        This Privacy Policy explains the App's
+        information processing practices,
+        local data storage,
+        third-party advertising services,
+        age-related safeguards,
+        and users' privacy rights.
+      </p>
+
+      <div class="highlight">
+
+        <strong>Important Privacy Information</strong>
+
+        <p>
+          Temperature values entered by users,
+          selected temperature units,
+          conversion results,
+          and recent conversion history
+          are generally designed to be processed
+          or stored locally on the user's device.
+        </p>
+
+        <p>
+          The Developer does not operate
+          a separate user data server
+          to collect or synchronize
+          temperature conversion data
+          or recent conversion history.
+        </p>
+
+        <p>
+          The Developer does not use
+          conversion inputs, conversion results,
+          or recent conversion history
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, or commercial user profiling.
+        </p>
+
+        <p>
+          Advertising-enabled releases use
+          Unity LevelPlay as the advertising
+          mediation platform and
+          Meta Audience Network as
+          the advertising delivery network.
+        </p>
+
+        <p>
+          The App may use the Google Play Age Signals API
+          to support compliance with applicable laws
+          and the provision of
+          age-appropriate App experiences.
+        </p>
+
+        <p>
+          Such age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user profiling, analytics,
+          or age-based advertising revenue analysis.
+        </p>
+
+      </div>
+
+      <!-- 1. INFORMATION -->
+
+      <h2>1. Information We Collect and Process</h2>
+
+      <h3>1.1 User-Entered Information</h3>
+
+      <p>
+        The App may process the following
+        information locally on the user's device
+        to provide temperature conversion functionality:
+      </p>
+
+      <ul>
+        <li>Temperature values entered by users.</li>
+        <li>Selected source temperature units.</li>
+        <li>Selected target temperature units.</li>
+        <li>Calculated temperature conversion results.</li>
+        <li>Recent temperature conversion history.</li>
+        <li>Supported conversion-related preferences.</li>
+      </ul>
+
+      <p>
+        Such information is processed
+        to provide requested temperature conversions
+        and recent history management functionality.
+      </p>
+
+      <p>
+        The App is not designed to collect
+        or store such information
+        through a separate Developer-operated server.
+      </p>
+
+      <h3>1.2 App Preference Information</h3>
+
+      <p>
+        For user convenience,
+        the following information
+        may be stored locally on the device:
+      </p>
+
+      <ul>
+        <li>Language preferences.</li>
+        <li>Theme and display mode settings.</li>
+        <li>Recent conversion history.</li>
+        <li>Supported temperature unit preferences.</li>
+        <li>Other App preferences necessary for operation.</li>
+        <li>Local advertising interval and frequency values.</li>
+        <li>Local status values necessary for age-related safeguards.</li>
+      </ul>
+
+      <h3>1.3 Personal Information Not Directly Required</h3>
+
+      <p>
+        The App does not require the following
+        information to provide
+        its core temperature conversion functionality:
+      </p>
+
+      <ul>
+        <li>Users' real names.</li>
+        <li>Email addresses and telephone numbers.</li>
+        <li>Residential addresses.</li>
+        <li>Exact dates of birth.</li>
+        <li>Government identification numbers.</li>
+        <li>Identity documents or photographs of identity documents.</li>
+        <li>Account passwords and authentication credentials.</li>
+        <li>Contacts, text messages, or call history.</li>
+        <li>Precise GPS location information.</li>
+        <li>Bank account and financial information.</li>
+        <li>Credit card or other payment information.</li>
+        <li>Medical records or health-related personal information.</li>
+      </ul>
+
+      <p>
+        The App is designed to provide
+        its core functionality without requiring
+        separate Developer-operated user accounts
+        or user registration.
+      </p>
+
+      <h3>1.4 Restrictions on Commercial Use of Conversion Data</h3>
+
+      <div class="highlight">
+
+        <strong>Protection of Conversion Inputs and History</strong>
+
+        <p>
+          The Developer does not directly provide
+          user-entered temperature values,
+          selected temperature units,
+          conversion results,
+          or recent conversion history
+          to advertising SDKs
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, tracking,
+          or commercial user profiling.
+        </p>
+
+        <p>
+          The Developer does not use
+          temperature conversion data
+          to commercially analyze or infer
+          users' health conditions,
+          body temperatures, living environments,
+          occupations, lifestyles,
+          or other personal characteristics.
+        </p>
+
+        <p>
+          Entering a temperature value
+          does not necessarily indicate
+          a user's actual body temperature,
+          actual weather conditions,
+          or actual surrounding temperature.
+        </p>
+
+        <p>
+          The Developer does not use
+          conversion history for AI model training,
+          commercial data product development,
+          advertising revenue optimization,
+          or analysis of users' personal characteristics.
+        </p>
+
+      </div>
+
+      <h3>1.5 Advertising-Related Technical Information</h3>
+
+      <p>
+        Advertising-enabled releases may use
+        Unity LevelPlay and Meta Audience Network,
+        which may process certain device
+        and advertising-related technical information
+        for advertisement delivery,
+        performance measurement,
+        security, and fraud prevention.
+      </p>
+
+      <p>
+        Advertising identifiers, IP addresses,
+        and device identifiers may constitute
+        personal information or online identifiers
+        under applicable laws.
+      </p>
+
+      <p>
+        Advertising-related information is therefore
+        not necessarily anonymous
+        or non-personal information.
+      </p>
+
+      <p>
+        Additional information regarding
+        advertising data processing
+        is provided in Section 4.
+      </p>
+
+      <h3>1.6 Age-Related Information</h3>
+
+      <p>
+        The App may process age ranges,
+        age-related status information,
+        and related signals provided through
+        the Google Play Age Signals API
+        to support compliance with applicable laws
+        and age-appropriate App experiences.
+      </p>
+
+      <p>
+        If age confirmation through Google Play
+        is unavailable, users may be asked
+        to confirm whether they are adults,
+        where permitted by applicable laws
+        and platform requirements.
+      </p>
+
+      <p>
+        The Developer does not directly request
+        exact dates of birth,
+        government identification numbers,
+        identity documents,
+        or photographs of identity documents
+        for age confirmation.
+      </p>
+
+      <p>
+        Processing purposes and restrictions
+        concerning age-related information
+        are described in Section 5.
+      </p>
+
+      <!-- 2. PROCESSING PURPOSES -->
+
+      <h2>2. How Information Is Used</h2>
+
+      <h3>2.1 Providing Core App Functionality</h3>
+
+      <p>
+        Depending on the information category
+        and relevant processing purpose,
+        information may be used to provide:
+      </p>
+
+      <ul>
+        <li>Temperature unit conversion functionality.</li>
+        <li>Calculation of user-entered temperature values.</li>
+        <li>Display of temperature conversion results.</li>
+        <li>Recent conversion history management.</li>
+        <li>Maintenance of user preferences.</li>
+        <li>Maintenance of language and display settings.</li>
+        <li>App maintenance and technical troubleshooting.</li>
+      </ul>
+
+      <h3>2.2 Advertising and Service Operations</h3>
+
+      <p>
+        Advertising-enabled releases may process
+        information for the following purposes
+        to support free operation
+        and ongoing maintenance of the App:
+      </p>
+
+      <ul>
+        <li>Requesting and delivering advertisements.</li>
+        <li>Managing advertising timing and frequency.</li>
+        <li>Measuring and reporting advertising performance.</li>
+        <li>Advertising personalization where legally permitted.</li>
+        <li>Preventing advertising fraud and invalid traffic.</li>
+        <li>Resolving advertising-related technical issues.</li>
+        <li>Maintaining service security and stability.</li>
+      </ul>
+
+      <p>
+        These advertising processing purposes
+        do not include using age-related information
+        received through the Google Play Age Signals API
+        for advertising purposes.
+      </p>
+
+      <h3>2.3 Purposes of Age-Related Information Processing</h3>
+
+      <div class="highlight">
+
+        <strong>Purpose Limitation of Age Information</strong>
+
+        <p>
+          The Developer processes age-related information
+          received through the Google Play Age Signals API
+          solely for compliance with applicable laws
+          and the provision of age-appropriate
+          App experiences,
+          and does not use such information
+          for any other purpose.
+        </p>
+
+        <p>
+          Age-related safeguards may include
+          restrictions on advertising exposure
+          for underage users,
+          as described in Section 5.
+        </p>
+
+      </div>
+
+      <h3>2.4 Legal Bases for Processing</h3>
+
+      <p>
+        Depending on the information processed,
+        processing purposes,
+        and applicable privacy laws,
+        personal information processing
+        may rely on legal bases including:
+      </p>
+
+      <ul>
+        <li>Providing functionality requested by users.</li>
+        <li>Compliance with applicable legal obligations.</li>
+        <li>Legitimate interests where permitted by law.</li>
+        <li>User consent where required by law.</li>
+      </ul>
+
+      <p>
+        Applicable legal bases may depend on
+        the user's region,
+        processing purposes,
+        information categories,
+        and applicable laws.
+      </p>
+
+      <p>
+        Publication of this Privacy Policy,
+        installation of the App,
+        or use of the App does not by itself
+        satisfy separate consent requirements
+        imposed by applicable privacy laws.
+      </p>
+
+      <p>
+        Where prior consent is legally required,
+        appropriate consent procedures
+        must precede the relevant processing.
+      </p>
+
+      <!-- 3. LOCAL DATA -->
+
+      <h2>3. Data Stored on the Device</h2>
+
+      <h3>3.1 Local Data Processing and Storage</h3>
+
+      <p>
+        For user convenience,
+        the App may store the following information
+        locally on the user's device:
+      </p>
+
+      <ul>
+        <li>Recent temperature conversion history.</li>
+        <li>Supported conversion-related status information.</li>
+        <li>User-selected language preferences.</li>
+        <li>Theme and display preferences.</li>
+        <li>Other supported App settings.</li>
+        <li>Local advertising interval information.</li>
+        <li>Status information necessary for age-related safeguards.</li>
+      </ul>
+
+      <p>
+        Core temperature conversion calculations
+        and recent history management
+        are designed to operate without transmitting
+        such information to a Developer-operated server.
+      </p>
+
+      <p>
+        The Developer does not operate
+        a separate user data server
+        to collect or synchronize users'
+        temperature conversion history.
+      </p>
+
+      <h3>3.2 Internet Connectivity and Offline Functionality</h3>
+
+      <p>
+        Core temperature conversion functionality
+        is designed to work without
+        an internet connection.
+      </p>
+
+      <p>
+        However, advertisement delivery,
+        Google Play-related functionality,
+        age confirmation,
+        and other external services
+        may require internet connectivity.
+      </p>
+
+      <p>
+        Internet access permission does not itself
+        mean that temperature inputs
+        or conversion results are transmitted
+        to a Developer-operated server.
+      </p>
+
+      <h3>3.3 App Permissions and Purposes</h3>
+
+      <p>
+        Advertising-enabled releases
+        and environments using related platform features
+        may use the following permissions:
+      </p>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">Permission</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>
+                <code>android.permission.INTERNET</code>
+              </td>
+              <td>
+                Advertisement requests,
+                ad content delivery,
+                platform functionality,
+                and necessary network communications
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>android.permission.ACCESS_NETWORK_STATE</code>
+              </td>
+              <td>
+                Network connectivity checks,
+                where supported
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>com.google.android.gms.permission.AD_ID</code>
+              </td>
+              <td>
+                Advertising identifier access,
+                where permitted by the operating system
+                and applicable policies
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        Actual permission inclusion and usage
+        may depend on App versions,
+        Android versions,
+        advertising SDK configurations,
+        and device settings.
+      </p>
+
+      <p>
+        Core temperature conversion functionality
+        does not require access to cameras,
+        microphones, contacts, text messages,
+        call history, or precise GPS location.
+      </p>
+
+      <h3>3.4 Distinction from Actual Temperature Measurement</h3>
+
+      <p>
+        The App's core functionality converts
+        numerical temperature values
+        entered by users between supported units.
+      </p>
+
+      <p>
+        Temperature conversion itself is distinct
+        from directly measuring users'
+        actual body temperatures,
+        indoor temperatures,
+        outdoor temperatures,
+        or physical device temperatures.
+      </p>
+
+      <p>
+        The Developer does not use
+        temperature conversion inputs
+        to infer users' actual locations,
+        surrounding environments,
+        or health conditions.
+      </p>
+
+      <h3>3.5 Local Data Management and Backups</h3>
+
+      <p>
+        Recent conversion history
+        and App preferences may be managed
+        on the user's device.
+      </p>
+
+      <p>
+        Clearing App data or uninstalling the App
+        generally removes information
+        stored in private application storage.
+      </p>
+
+      <p>
+        However, certain information may be restored
+        depending on Android operating system
+        backup and restoration settings.
+      </p>
+
+      <p>
+        Because the Developer does not store
+        users' conversion history
+        on a separate server,
+        locally deleted or lost information
+        cannot be directly recovered
+        from such a Developer-operated server.
+      </p>
+
+      <!-- 4. ADVERTISING -->
+
+      <h2>4. Advertising and Third-Party Services</h2>
+
+      <p>
+        The advertising configuration covered
+        by this revision uses
+        <strong>Unity LevelPlay</strong>
+        as its advertising mediation platform
+        and <strong>Meta Audience Network</strong>
+        as its advertising delivery network
+        to support free operation
+        and ongoing App maintenance.
+      </p>
+
+      <h3>4.1 Unity LevelPlay</h3>
+
+      <p>
+        Unity LevelPlay supports
+        advertisement requests,
+        advertising network integration,
+        advertisement display,
+        advertising management,
+        and performance reporting.
+      </p>
+
+      <p>
+        Certain device information,
+        advertising-related technical information,
+        error diagnostics,
+        and service security information
+        may be processed during
+        advertisement delivery.
+      </p>
+
+      <h3>4.2 Meta Audience Network</h3>
+
+      <p>
+        Meta Audience Network is a third-party
+        advertising network used to deliver
+        advertisements within the App.
+      </p>
+
+      <p>
+        Meta and related advertising technology partners
+        may process relevant technical information
+        for advertisement delivery,
+        performance measurement,
+        personalization where legally permitted,
+        service operations,
+        security, and fraud prevention.
+      </p>
+
+      <p>
+        Such information processing is subject
+        to Meta's privacy policy,
+        applicable service requirements,
+        and relevant laws.
+      </p>
+
+      <h3>4.3 Advertising Formats and Display</h3>
+
+      <p>
+        The advertising configuration covered
+        by this revision may provide:
+      </p>
+
+      <ul>
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
+      </ul>
+
+      <p>
+        Banner advertisements may appear
+        in supported advertising areas
+        within the App.
+      </p>
+
+      <p>
+        Interstitial advertisements may appear
+        at natural functional transitions,
+        such as completion of a conversion operation
+        or another supported transition.
+      </p>
+
+      <p>
+        To reduce excessive interstitial advertising,
+        this configuration is designed to apply
+        a <strong>minimum three-minute interval
+        (cooldown)</strong> after the previous
+        interstitial advertisement display.
+      </p>
+
+      <p>
+        Expiration of the cooldown interval
+        does not necessarily or automatically
+        trigger an interstitial advertisement.
+      </p>
+
+      <p>
+        Actual advertisement availability may depend
+        on advertisement readiness,
+        network connectivity,
+        eligible display opportunities,
+        advertising intervals,
+        user protection measures,
+        and applicable advertising service requirements.
+      </p>
+
+      <div class="highlight">
+
+        <strong>Separation of Advertising and Core Conversion Features</strong>
+
+        <p>
+          When advertisement requests fail,
+          advertisements are unavailable,
+          or advertising functionality is restricted,
+          the following supported core features
+          are designed to remain available,
+          subject to applicable laws
+          and platform eligibility requirements:
+        </p>
+
+        <ul>
+          <li>Entering temperature values.</li>
+          <li>Selecting temperature units.</li>
+          <li>Converting between supported temperature units.</li>
+          <li>Viewing temperature conversion results.</li>
+          <li>Managing recent conversion history.</li>
+          <li>Managing language and theme preferences.</li>
+          <li>Other supported core conversion features.</li>
+        </ul>
+
+        <p>
+          Viewing advertisements is not a prerequisite
+          for using core temperature conversion functionality.
+        </p>
+
+      </div>
+
+      <h3>4.4 Information Processed by Advertising Services</h3>
+
+      <p>
+        Depending on SDK configurations,
+        device environments, settings,
+        privacy choices, and applicable laws,
+        Unity LevelPlay, Meta Audience Network,
+        and related advertising technology partners
+        may process the following information:
+      </p>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Examples</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Advertising identifiers</td>
+              <td>
+                Android Advertising ID
+                and other permitted identifiers
+              </td>
+              <td>
+                Ad delivery, measurement,
+                frequency management, and fraud prevention
+              </td>
+            </tr>
+
+            <tr>
+              <td>Device information</td>
+              <td>
+                Device model, manufacturer,
+                operating system, version, and language
+              </td>
+              <td>
+                Compatibility and service operations
+              </td>
+            </tr>
+
+            <tr>
+              <td>Network information</td>
+              <td>
+                IP addresses and network connection information
+              </td>
+              <td>
+                Advertising delivery and security
+              </td>
+            </tr>
+
+            <tr>
+              <td>Approximate location</td>
+              <td>
+                Approximate geographical region
+                inferred from IP information
+              </td>
+              <td>
+                Advertising and related service operations
+              </td>
+            </tr>
+
+            <tr>
+              <td>Application information</td>
+              <td>
+                App identifiers, versions,
+                and SDK information
+              </td>
+              <td>
+                Service operations and compatibility
+              </td>
+            </tr>
+
+            <tr>
+              <td>Advertising events</td>
+              <td>
+                Ad requests, impressions,
+                clicks, and interactions
+              </td>
+              <td>
+                Advertising delivery and measurement
+              </td>
+            </tr>
+
+            <tr>
+              <td>Diagnostics</td>
+              <td>
+                SDK errors, crashes,
+                and performance diagnostics
+              </td>
+              <td>
+                Service stability and troubleshooting
+              </td>
+            </tr>
+
+            <tr>
+              <td>Security information</td>
+              <td>
+                Fraud, suspicious activity,
+                and invalid traffic information
+              </td>
+              <td>
+                Fraud prevention and service security
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        These categories are examples
+        of information that may be processed.
+        Not every category is necessarily processed
+        in every user environment.
+      </p>
+
+      <p>
+        Actual processing may vary according to
+        SDK versions and settings,
+        operating system versions,
+        device environments,
+        privacy choices,
+        geographic regions,
+        and applicable laws.
+      </p>
+
+      <p>
+        Approximate geographical information
+        inferred from IP addresses
+        is distinct from directly accessing
+        precise GPS location information.
+      </p>
+
+      <h3>4.5 Advertising Processing Purposes</h3>
+
+      <ul>
+        <li>Requesting and delivering advertisements.</li>
+        <li>Managing advertising timing and frequency.</li>
+        <li>Measuring and reporting advertising performance.</li>
+        <li>Advertising personalization where legally permitted.</li>
+        <li>Preventing advertising fraud and invalid traffic.</li>
+        <li>Diagnosing technical errors and resolving issues.</li>
+        <li>Maintaining service security and stability.</li>
+        <li>Complying with applicable legal obligations.</li>
+      </ul>
+
+      <p>
+        The Developer may access ordinary
+        advertising performance reports
+        and aggregated advertising revenue statistics
+        provided by advertising platforms.
+      </p>
+
+      <p>
+        Such reporting is separate from
+        processing age-related information
+        received through the Google Play Age Signals API.
+      </p>
+
+      <h3>4.6 Restrictions on Advertising Use of Conversion and Age Information</h3>
+
+      <div class="highlight">
+
+        <strong>Protection of Conversion and Age Information</strong>
+
+        <p>
+          The Developer does not directly provide
+          temperature conversion inputs,
+          selected temperature units,
+          conversion results,
+          or recent conversion history
+          to advertising SDKs
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing,
+          or commercial user profiling.
+        </p>
+
+        <p>
+          The Developer does not directly provide
+          age signals received through
+          the Google Play Age Signals API
+          or age-related status confirmed within the App
+          to Unity LevelPlay,
+          Meta Audience Network,
+          or other advertising networks.
+        </p>
+
+        <p>
+          Such age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, tracking,
+          user profiling, analytics,
+          age-based advertising revenue analysis,
+          or advertising revenue optimization.
+        </p>
+
+      </div>
+
+      <p>
+        Ordinary local state information,
+        such as completion of conversion operations
+        or recent advertisement display times,
+        may be used to manage advertising timing
+        and frequency.
+      </p>
+
+      <p>
+        Such advertising timing management
+        is distinct from analyzing actual
+        temperature values or conversion results
+        entered or generated by users.
+      </p>
+
+      <h3>4.7 Third-Party Services and Official Privacy Policies</h3>
+
+      <div class="service-box">
+
+        <strong>Unity LevelPlay</strong>
+
+        <p>
+          Purpose: Advertising mediation,
+          advertising management,
+          performance measurement,
+          and related service operations.
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Game Player and App User Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Game Player and App User Privacy FAQ
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Meta Audience Network</strong>
+
+        <p>
+          Purpose: Banner and interstitial
+          advertisement delivery,
+          performance measurement,
+          service operations,
+          and fraud prevention.
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Google Play and Android</strong>
+
+        <p>
+          Purpose: App distribution,
+          Google Play Services,
+          and related platform functionality.
+        </p>
+
+        <strong>Google Play Age Signals API</strong>
+
+        <p>
+          Purpose: Compliance with applicable laws
+          and the provision of
+          age-appropriate App experiences.
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API Documentation
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <h3>4.8 Advertising Privacy Choices</h3>
+
+      <p>
+        Users may manage supported advertising
+        privacy choices through Android settings
+        and available advertising provider controls.
+      </p>
+
+      <ul>
+        <li>Resetting or deleting the Android Advertising ID.</li>
+        <li>Managing supported advertising personalization settings.</li>
+        <li>Using available advertising provider privacy controls.</li>
+        <li>Withdrawing consent where applicable.</li>
+        <li>Exercising applicable opt-out or processing restriction rights.</li>
+      </ul>
+
+      <p>
+        Available privacy controls may depend on
+        Android versions, geographic regions,
+        advertising service configurations,
+        and applicable laws.
+      </p>
+
+      <p>
+        Restricting personalized advertising
+        does not necessarily stop all advertisements.
+        Depending on applicable laws
+        and users' choices,
+        non-personalized or limited advertisements
+        may continue to appear.
+      </p>
+
+      <p>
+        Where applicable laws require prior consent
+        or opt-out mechanisms,
+        those legal requirements
+        and users' choices must be respected.
+      </p>
+
+      <p>
+        Age confirmation and advertising-related
+        privacy consent are separate procedures.
+      </p>
+
+      <p>
+        Confirmation of adult status
+        does not satisfy separate advertising consent
+        requirements imposed by applicable law.
+      </p>
+
+      <h3>4.9 Previous Versions and Advertising-Disabled Releases</h3>
+
+      <p>
+        Previously distributed App versions
+        may have used Google AdMob
+        or other legacy advertising services
+        and different advertising display methods.
+      </p>
+
+      <p>
+        The advertising configuration covered
+        by this revision uses banner
+        and interstitial advertisements
+        through Meta Audience Network
+        using Unity LevelPlay.
+      </p>
+
+      <p>
+        Google AdMob, Unity Ads,
+        and rewarded advertisements
+        are not part of the current advertising
+        configuration described in this revision.
+      </p>
+
+      <p>
+        Users who continue using earlier App versions
+        may remain subject to the privacy policies
+        and information processing practices
+        of advertising services included in those versions.
+      </p>
+
+      <p>
+        Privacy resources for previous
+        Google advertising services include:
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://policies.google.com/technologies/ads"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Advertising Privacy Information
+          </a>
+        </li>
+
+        <li>
+          <a href="https://support.google.com/admob/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google AdMob Help
+          </a>
+        </li>
+
+      </ul>
+
+      <p>
+        Advertising-disabled releases may be designed
+        to restrict application-initiated
+        advertising SDK initialization calls,
+        advertisement requests,
+        and advertisement displays.
+      </p>
+
+      <p>
+        Actual advertising SDK inclusion,
+        independent SDK initialization behavior,
+        Android permissions,
+        and network communications depend on
+        the technical configuration
+        of the relevant distributed App version.
+      </p>
+
+      <!-- 5. CHILDREN AND AGE SIGNALS -->
+
+      <h2>5. Children's and Underage Users' Privacy</h2>
+
+      <p>
+        The App is a general-purpose
+        temperature conversion utility
+        and is not primarily directed to children.
+      </p>
+
+      <p>
+        The Developer does not intentionally require
+        children's names, addresses,
+        contact details, school information,
+        or other directly identifying personal information
+        to provide core conversion functionality.
+      </p>
+
+      <p>
+        Additional requirements may apply
+        depending on the actual target audience,
+        content rating, distribution regions,
+        advertising service configurations,
+        applicable laws,
+        Google Play Families policies,
+        and advertising service requirements.
+      </p>
+
+      <h3>5.1 Google Play Age Signals API</h3>
+
+      <p>
+        The App may use the Google Play Age Signals API
+        to support compliance with applicable laws
+        and the provision of
+        age-appropriate App experiences.
+      </p>
+
+      <p>
+        Age ranges, age-related status information,
+        and related signals provided by Google Play
+        are processed locally on the user's device
+        to the extent necessary for these purposes.
+      </p>
+
+      <p>
+        Availability and contents of age signals
+        may depend on the user's region,
+        Google Play account status,
+        platform settings, and applicable laws.
+      </p>
+
+      <h3>5.2 Age Checks and User Protection Measures</h3>
+
+      <p>
+        The App may restrict advertising functionality
+        based on age-related status
+        to protect underage users.
+      </p>
+
+      <p>
+        When a user is identified
+        as under 18 years of age,
+        or when required age confirmation
+        cannot be completed,
+        the App is designed to restrict
+        application-initiated advertising SDK
+        initialization calls,
+        advertisement requests,
+        and advertisement displays
+        while the restriction applies.
+      </p>
+
+      <p>
+        Appropriate safeguards may also apply
+        while age confirmation is pending,
+        when age signals are unavailable,
+        or when an error occurs
+        during the age confirmation process.
+      </p>
+
+      <p>
+        If age confirmation through Google Play
+        is unavailable, users may be asked
+        to confirm whether they are adults,
+        where permitted by applicable laws
+        and platform requirements.
+      </p>
+
+      <p>
+        Self-reported age confirmation
+        is based on information supplied by users
+        and does not replace separate
+        age verification procedures
+        required by applicable law.
+      </p>
+
+      <p>
+        Advertising availability in environments
+        where age confirmation is not required
+        may depend on applicable laws,
+        platform requirements,
+        and the App's protection settings.
+      </p>
+
+      <div class="highlight">
+
+        <strong>Advertising Restrictions and Core App Functionality</strong>
+
+        <p>
+          When age confirmation is incomplete
+          or advertising functionality is restricted,
+          the following supported core features
+          are designed to remain available,
+          subject to applicable laws
+          and platform eligibility requirements:
+        </p>
+
+        <ul>
+          <li>Entering temperature values.</li>
+          <li>Selecting temperature units.</li>
+          <li>Performing temperature conversion calculations.</li>
+          <li>Viewing temperature conversion results.</li>
+          <li>Managing recent conversion history.</li>
+          <li>Managing language and theme settings.</li>
+          <li>Other supported core features.</li>
+        </ul>
+
+        <p>
+          These protective measures are intended
+          to restrict advertising exposure
+          for underage users
+          and provide age-appropriate App experiences.
+        </p>
+
+        <p>
+          Advertising restrictions do not modify
+          the App's content rating,
+          legal minimum age requirements,
+          or applicable platform eligibility requirements.
+        </p>
+
+      </div>
+
+      <h3>5.3 Purpose and Limitations of Age-Related Information Use</h3>
+
+      <div class="highlight">
+
+        <strong>Purpose Limitation of Age-Related Information</strong>
+
+        <p>
+          The Developer processes age-related information
+          received through the Google Play Age Signals API
+          solely for compliance with applicable laws
+          and the provision of age-appropriate
+          App experiences,
+          and does not use such information
+          for any other purpose.
+        </p>
+
+        <p>
+          The App's age-related protective measures
+          include restrictions on advertising exposure
+          for underage users
+          as described in Section 5.2.
+        </p>
+
+        <p>
+          Such age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, tracking,
+          user profiling, analytics,
+          or other unrelated commercial purposes.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer applies the following
+        privacy principles when processing
+        age-related information:
+      </p>
+
+      <ul>
+
+        <li>
+          No direct collection of exact dates of birth,
+          government identification numbers,
+          identity documents,
+          or photographs of identity documents
+          for age confirmation.
+        </li>
+
+        <li>
+          No transmission of age signals
+          to a separate Developer-operated server.
+        </li>
+
+        <li>
+          No separate user age database
+          for storing age signals.
+        </li>
+
+        <li>
+          No direct provision of age signals
+          or age-related status information
+          to Unity LevelPlay,
+          Meta Audience Network,
+          or other advertising networks.
+        </li>
+
+        <li>
+          No disclosure of age signals
+          to other third parties except
+          where required by applicable law.
+        </li>
+
+        <li>
+          No use of age signals
+          for advertising targeting
+          or personalized advertisement selection.
+        </li>
+
+        <li>
+          No use of age signals for marketing,
+          user tracking, or user profiling.
+        </li>
+
+        <li>
+          No use of age signals
+          for general service analytics,
+          user behavior analytics,
+          or usage statistics.
+        </li>
+
+        <li>
+          No use of age signals to analyze
+          advertising revenue, click-through rates,
+          or advertising performance by age group.
+        </li>
+
+        <li>
+          No use of age signals
+          for advertising revenue optimization
+          or commercial user segmentation.
+        </li>
+
+        <li>
+          No use of age signals
+          to commercially optimize
+          advertising frequency,
+          advertisement placement,
+          or advertising profitability.
+        </li>
+
+        <li>
+          No sale, rental, or provision
+          of age signals as separate
+          commercial data products.
+        </li>
+
+        <li>
+          No combination of age signals
+          with temperature conversion inputs,
+          conversion results,
+          or recent conversion history
+          to create commercial user profiles.
+        </li>
+
+        <li>
+          No use of age signals to analyze
+          or infer users' health conditions,
+          body temperatures, occupations,
+          living environments,
+          or other personal characteristics.
+        </li>
+
+        <li>
+          No use of age signals to commercially
+          alter or manipulate temperature conversion formulas,
+          conversion results,
+          calculation accuracy,
+          or users' conversion history.
+        </li>
+
+        <li>
+          No use of age signals to analyze
+          purchasing likelihood,
+          advertising response likelihood,
+          or commercial consumption preferences.
+        </li>
+
+        <li>
+          No use of age signals as proof
+          of users' legal identities,
+          medical conditions,
+          or other personal characteristics.
+        </li>
+
+        <li>
+          Processing of age-related information
+          is limited to what is necessary
+          for legal compliance
+          and age-appropriate user protection.
+        </li>
+
+      </ul>
+
+      <h3>5.4 Separation of Age Confirmation and Advertising Consent</h3>
+
+      <p>
+        Age confirmation and age-related
+        protective measures are distinct from
+        consent procedures relating to
+        advertising data processing.
+      </p>
+
+      <p>
+        Confirmation of adult status
+        does not satisfy separate advertising-related
+        consent requirements imposed
+        by applicable law.
+      </p>
+
+      <p>
+        Where applicable law requires
+        prior consent, opt-out mechanisms,
+        or other privacy choices,
+        those requirements
+        and users' choices must be respected.
+      </p>
+
+      <h3>5.5 Parents and Legal Guardians</h3>
+
+      <p>
+        Parents and legal guardians may use
+        available Android and Google Play
+        parental controls and access restrictions.
+      </p>
+
+      <p>
+        Concerns regarding the processing
+        of children's or underage users'
+        personal information may be submitted
+        through the Developer contact information
+        described in Section 9.
+      </p>
+
+      <p>
+        Where relevant concerns are identified,
+        the Developer will review appropriate measures
+        in accordance with applicable laws
+        and available procedures.
+      </p>
+
+      <h3>5.6 Official Google Privacy Resources</h3>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API Documentation
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- 6. RETENTION, RIGHTS AND SECURITY -->
+
+      <h2>6. Data Retention, Deletion, and Protection</h2>
+
+      <h3>6.1 Local Data Retention and Deletion</h3>
+
+      <p>
+        Recent conversion history,
+        App preferences,
+        and other local status information
+        may remain stored on the user's device
+        until deleted by the user
+        or removed with the App's data.
+      </p>
+
+      <p>
+        Users may manage or delete
+        locally stored information through:
+      </p>
+
+      <ul>
+        <li>Supported recent conversion history deletion features.</li>
+        <li>Supported App preference reset features.</li>
+        <li>Clearing App data through Android settings.</li>
+        <li>Clearing App cache through Android settings.</li>
+        <li>Uninstalling the App.</li>
+      </ul>
+
+      <p>
+        Clearing cache alone may not remove
+        all recent conversion history
+        or App preferences.
+      </p>
+
+      <p>
+        Certain local information may be restored
+        depending on Android operating system
+        backup and restoration settings.
+      </p>
+
+      <p>
+        Because the Developer does not operate
+        a separate conversion history server,
+        locally deleted conversion history
+        cannot be directly recovered
+        from such a Developer-operated server.
+      </p>
+
+      <h3>6.2 Retention of Age-Related Information</h3>
+
+      <p>
+        Age-related information is processed locally
+        to the extent necessary
+        for compliance with applicable laws
+        and the provision of age-appropriate
+        App experiences.
+      </p>
+
+      <p>
+        Relevant age-related status information
+        may be maintained locally
+        for the period necessary
+        to apply protective measures.
+      </p>
+
+      <p>
+        The Developer does not operate
+        a separate external server
+        or user age database
+        for storing Google Play Age Signals information.
+      </p>
+
+      <h3>6.3 Third-Party Advertising and Platform Information</h3>
+
+      <p>
+        Information independently processed by
+        Unity, Meta, Google,
+        and related service providers
+        is retained and deleted
+        in accordance with their respective
+        privacy policies, retention practices,
+        and applicable laws.
+      </p>
+
+      <p>
+        Clearing App data or uninstalling the App
+        does not necessarily delete information
+        retained by third-party services.
+      </p>
+
+      <p>
+        Users may consult providers'
+        official privacy procedures
+        for access, correction, deletion,
+        and other privacy-related requests.
+      </p>
+
+      <h3>6.4 User Accounts and Server Data</h3>
+
+      <p>
+        The App does not create
+        separate Developer-operated user accounts
+        and does not use a separate user data server
+        to collect conversion history.
+      </p>
+
+      <p>
+        Accordingly, the App does not provide
+        an independent account deletion procedure
+        for Developer-operated user accounts.
+      </p>
+
+      <p>
+        Users may nevertheless exercise applicable
+        privacy rights concerning personal information
+        voluntarily provided when contacting
+        the Developer.
+      </p>
+
+      <h3>6.5 User Privacy Rights</h3>
+
+      <p>
+        Depending on applicable privacy laws,
+        users may have rights to:
+      </p>
+
+      <ul>
+        <li>Access information about personal data processing.</li>
+        <li>Request correction or deletion of personal information.</li>
+        <li>Restrict or object to processing.</li>
+        <li>Withdraw consent where processing is based on consent.</li>
+        <li>Request data portability where applicable.</li>
+        <li>Submit complaints to competent privacy authorities.</li>
+      </ul>
+
+      <p>
+        Specific privacy rights and procedures
+        may depend on the user's country or region
+        and applicable laws.
+      </p>
+
+      <p>
+        For information processed by the Developer,
+        users may exercise applicable rights
+        or submit inquiries using the Developer
+        contact information described in Section 9.
+      </p>
+
+      <h3>6.6 Privacy Protection and Security Measures</h3>
+
+      <p>
+        The Developer seeks to provide
+        temperature conversion and recent history
+        management locally
+        and minimize unnecessary information processing
+        and permission requests.
+      </p>
+
+      <p>
+        Local App information is designed
+        to be managed using supported storage methods,
+        including Android's app-specific storage.
+      </p>
+
+      <p>
+        Communications with advertising
+        and related platform services
+        may use security mechanisms provided
+        by those services
+        and Android operating system safeguards.
+      </p>
+
+      <p>
+        No method of electronic storage
+        or internet communication
+        can guarantee complete protection
+        against every possible security risk.
+      </p>
+
+      <p>
+        Data exposure or loss may arise from
+        device loss, malicious software,
+        operating system vulnerabilities,
+        storage failures, or user errors.
+      </p>
+
+      <p>
+        Users are encouraged to use appropriate
+        protective measures,
+        including device locking
+        and operating system and App security updates.
+      </p>
+
+      <p>
+        This does not exclude privacy protection
+        obligations imposed on the Developer
+        by applicable law.
+      </p>
+
+      <h3>6.7 Privacy Policy Website</h3>
+
+      <p>
+        This Privacy Policy webpage may use
+        browser Local Storage to remember
+        the user's preferred Korean
+        or English display language.
+      </p>
+
+      <p>
+        This language preference is used solely
+        to maintain the display language
+        of this Privacy Policy
+        and is not used for advertising targeting,
+        user tracking, user profiling,
+        or commercial analytics.
+      </p>
+
+      <p>
+        This HTML document itself does not include
+        separate advertising or analytics scripts
+        for tracking users.
+      </p>
+
+      <p>
+        Users may remove the stored
+        language preference
+        by clearing browser site data.
+      </p>
+
+      <p>
+        However, the website hosting provider
+        may process IP addresses
+        and technical access information
+        for website delivery,
+        stability, and security.
+      </p>
+
+      <!-- 7. THIRD PARTIES AND LIABILITY -->
+
+      <h2>7. External Services, Information Sharing, and Usage Notices</h2>
+
+      <h3>7.1 External Links and Third-Party Policies</h3>
+
+      <p>
+        Advertisements, recommendation links,
+        or supported external navigation features
+        may open external websites
+        or other applications.
+      </p>
+
+      <p>
+        External services may operate
+        under their respective privacy policies,
+        terms of service,
+        and applicable laws.
+      </p>
+
+      <p>
+        External advertising content or links
+        do not necessarily constitute
+        a recommendation, approval,
+        or guarantee by the Developer.
+      </p>
+
+      <p>
+        Users are encouraged to verify
+        the reliability and privacy practices
+        of external services
+        before providing personal information
+        or payment information.
+      </p>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">Service</th>
+              <th scope="col">Purpose</th>
+              <th scope="col">Official Resource</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Unity LevelPlay</td>
+              <td>Advertising mediation and management</td>
+              <td>
+                <a href="https://unity.com/legal/privacy-policy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Meta Audience Network</td>
+              <td>Banner and interstitial advertisement delivery</td>
+              <td>
+                <a href="https://www.facebook.com/privacy/policy/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play and Android</td>
+              <td>App distribution and platform services</td>
+              <td>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Privacy Policy
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Google Play Age Signals API</td>
+              <td>
+                Legal compliance and age-appropriate experiences
+              </td>
+              <td>
+                <a href="https://developer.android.com/google/play/age-signals/overview"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Official Documentation
+                </a>
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <h3>7.2 Restrictions on Disclosure and Sale of User Data</h3>
+
+      <p>
+        The Developer does not sell or rent
+        temperature values entered by users,
+        conversion results,
+        or recent conversion history.
+      </p>
+
+      <p>
+        Such information is not provided
+        to third parties
+        for advertising targeting,
+        user profiling,
+        or commercial data product development.
+      </p>
+
+      <p>
+        If users intentionally copy App content
+        or capture and share screenshots
+        through external services,
+        such information may be independently processed
+        by the external services selected by users.
+      </p>
+
+      <h3>7.3 Advertising Services and Related Third Parties</h3>
+
+      <p>
+        Unity, Meta,
+        and related advertising technology partners
+        may process or share certain device
+        and advertising-related technical information
+        for advertisement delivery,
+        performance measurement,
+        service operations, security,
+        and fraud prevention.
+      </p>
+
+      <p>
+        Such information may be shared
+        with advertisers, advertising technology partners,
+        affiliates, and service providers
+        subject to applicable laws
+        and their respective privacy policies.
+      </p>
+
+      <h3>7.4 Restrictions on Disclosure of Age Information</h3>
+
+      <p>
+        The Developer does not transmit
+        age signals received through
+        the Google Play Age Signals API
+        or age-related status confirmed within the App
+        to a separate Developer-operated server.
+      </p>
+
+      <p>
+        Such information is not directly provided
+        to Unity LevelPlay,
+        Meta Audience Network,
+        or other advertising networks.
+      </p>
+
+      <p>
+        Google Play Age Signals information
+        is not disclosed to other third parties
+        except where required by applicable law.
+      </p>
+
+      <p>
+        Age-related information is not sold,
+        rented, or provided as
+        separate commercial data products.
+      </p>
+
+      <h3>7.5 International Data Processing</h3>
+
+      <p>
+        Global service providers,
+        including Unity, Meta, and Google,
+        may process relevant information
+        outside the user's country of residence
+        in accordance with their respective
+        privacy policies and applicable laws.
+      </p>
+
+      <p>
+        Such providers may use servers,
+        affiliates,
+        or related service providers
+        located in other countries.
+      </p>
+
+      <p>
+        Information regarding processing locations,
+        international transfer arrangements,
+        retention periods, and safeguards
+        may be available through the providers'
+        official privacy resources.
+      </p>
+
+      <p>
+        The Developer does not internationally transmit
+        users' temperature conversion inputs,
+        conversion results,
+        recent conversion history,
+        or Google Play Age Signals information
+        for storage on a separate
+        Developer-operated server.
+      </p>
+
+      <p>
+        Where applicable laws require
+        separate notice or consent
+        for international transfers,
+        those requirements apply.
+      </p>
+
+      <h3>7.6 Legal Obligations and Lawful Requests</h3>
+
+      <p>
+        Information may be processed or disclosed
+        where required to comply with
+        applicable legal obligations
+        or lawful requests,
+        subject to applicable laws
+        and relevant platform requirements.
+      </p>
+
+      <h3>7.7 Conversion Accuracy and Technical Limitations</h3>
+
+      <p>
+        The App is a general-purpose calculation tool
+        that converts values entered by users
+        between supported temperature units.
+      </p>
+
+      <p>
+        The Developer makes reasonable efforts
+        to provide accurate and reliable
+        temperature conversion functionality.
+      </p>
+
+      <p>
+        However, displayed results may vary
+        due to input values,
+        numerical display formatting,
+        decimal processing,
+        rounding, floating-point arithmetic,
+        supported input ranges,
+        device environments,
+        or technical errors.
+      </p>
+
+      <p>
+        The number of decimal places displayed
+        on the screen may differ from
+        the internal numerical precision
+        used for calculations.
+      </p>
+
+      <p>
+        Users are encouraged to independently verify
+        entered temperature values,
+        selected temperature units,
+        and conversion results
+        before using results for important purposes.
+      </p>
+
+      <h3>7.8 Medical, Industrial, and Safety-Related Use</h3>
+
+      <div class="warning">
+
+        <strong>Important Calculation Notice</strong>
+
+        <p>
+          The App is a general-purpose utility
+          for temperature unit conversion.
+        </p>
+
+        <p>
+          It is not a medical device,
+          professional temperature measurement instrument,
+          certified metrology device,
+          or industrial safety control system.
+        </p>
+
+        <p>
+          The App is not designed
+          to measure users' actual body temperatures,
+          diagnose medical conditions,
+          or provide medical assessments.
+        </p>
+
+        <p>
+          Users should not rely exclusively
+          on the App's conversion results
+          for medical decisions,
+          laboratory measurements,
+          industrial equipment operations,
+          chemical processes,
+          food safety management,
+          hazardous material handling,
+          or other safety-critical activities.
+        </p>
+
+        <p>
+          Users should prioritize
+          appropriate professional equipment,
+          accurate measurement standards,
+          official information,
+          and the judgment of qualified professionals
+          where required.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer does not guarantee
+        that particular conversion results
+        will be suitable for every medical,
+        scientific, industrial, commercial,
+        or safety-related purpose.
+      </p>
+
+      <h3>7.9 Copyright and Intellectual Property</h3>
+
+      <p>
+        Rights in original software code,
+        user interfaces, designs,
+        icons, graphics, wording,
+        and other original materials
+        independently created for the App
+        and this webpage belong to JCraft Studio
+        or their lawful rights holders.
+      </p>
+
+      <p>
+        The Developer does not claim
+        exclusive ownership of ordinary
+        temperature units,
+        concepts such as Celsius,
+        Fahrenheit, or Kelvin,
+        mathematical principles,
+        scientific principles,
+        general temperature conversion formulas,
+        or unit conversion methods themselves.
+      </p>
+
+      <p>
+        Flutter, Android, Google Play,
+        Google AdMob, Unity,
+        Unity LevelPlay, Unity Ads,
+        Meta, Meta Audience Network,
+        and other third-party technologies
+        and trademarks remain the property
+        of their respective lawful rights holders
+        and are subject to applicable licenses.
+      </p>
+
+      <p>
+        References to third-party technologies
+        and services are intended
+        to identify relevant technologies
+        or services and do not imply
+        official affiliation,
+        approval, endorsement,
+        or sponsorship unless expressly stated.
+      </p>
+
+      <p>
+        The Developer does not claim
+        separate ownership of conversion history
+        entered or generated by users.
+      </p>
+
+      <h3>7.10 Relationship with Official Institutions and Professional Services</h3>
+
+      <p>
+        The App is an independently developed,
+        general-purpose temperature conversion utility.
+      </p>
+
+      <p>
+        Unless expressly stated,
+        it is not an official service
+        of any government authority,
+        meteorological organization,
+        medical institution,
+        research institution,
+        scientific organization,
+        standards organization,
+        or measurement equipment manufacturer.
+      </p>
+
+      <p>
+        Calculation results provided by the App
+        do not replace certified measurement results,
+        official weather information,
+        medical diagnoses,
+        or measurements obtained
+        using professional instruments.
+      </p>
+
+      <h3>7.11 User Responsibilities and Scope of Developer Liability</h3>
+
+      <p>
+        Users must respect applicable laws
+        and third-party rights
+        when using the App.
+      </p>
+
+      <p>
+        Responsibility for losses or disputes
+        arising from the following circumstances
+        is determined under applicable laws
+        and the specific causes
+        of the relevant incident:
+      </p>
+
+      <ul>
+        <li>Incorrect temperature values entered by users.</li>
+        <li>Incorrect temperature unit selection.</li>
+        <li>Failure to verify conversion results or decimal values.</li>
+        <li>Differences arising from rounding or display precision.</li>
+        <li>Entering values outside supported ranges.</li>
+        <li>Improper use of conversion results.</li>
+        <li>Using the App as a replacement for professional measuring equipment.</li>
+        <li>Misuse in medical, industrial, or safety-related decisions.</li>
+        <li>Deletion or loss of recent conversion history.</li>
+        <li>Device failures or operating system errors.</li>
+        <li>External advertising service or network disruptions.</li>
+        <li>Other technical errors or compatibility issues.</li>
+      </ul>
+
+      <p>
+        To the extent permitted by applicable law,
+        the App is provided on an
+        "as is" and "as available" basis.
+      </p>
+
+      <p>
+        The Developer does not guarantee
+        that the App will operate without errors
+        on every device or in every environment,
+        or that all conversion results
+        will be suitable for a particular purpose.
+      </p>
+
+      <p>
+        Developer liability may be limited
+        only to the extent permitted
+        by applicable law.
+      </p>
+
+      <p>
+        Nothing in this Privacy Policy
+        excludes or limits user rights,
+        mandatory privacy obligations,
+        or Developer liability
+        that cannot lawfully be excluded
+        or restricted.
+      </p>
+
+      <!-- 8. POLICY CHANGES -->
+
+      <h2>8. Changes to This Privacy Policy</h2>
+
+      <p>
+        This Privacy Policy may be updated
+        to reflect changes including:
+      </p>
+
+      <ul>
+        <li>Applicable privacy and data protection laws.</li>
+        <li>Google Play policies and platform requirements.</li>
+        <li>Temperature conversion functionality and calculation methods.</li>
+        <li>Conversion history and local data storage practices.</li>
+        <li>Advertising SDKs and advertising networks.</li>
+        <li>Advertising formats and display methods.</li>
+        <li>Age-related information processing practices.</li>
+        <li>Age-related protective measures.</li>
+        <li>App permissions and personal information processing.</li>
+        <li>External services and platform configurations.</li>
+      </ul>
+
+      <p>
+        Updated versions of this Privacy Policy
+        will be published on this page
+        with a revised update date.
+      </p>
+
+      <p>
+        Where required by applicable law,
+        material changes must involve
+        appropriate additional notice
+        or consent procedures.
+      </p>
+
+      <p>
+        If future versions introduce
+        separate Developer-operated servers,
+        user accounts, cloud backups,
+        analytics tools,
+        or additional data collection functionality,
+        this Privacy Policy will be reviewed
+        and updated to reflect
+        actual information processing practices.
+      </p>
+
+      <p>
+        If actual information processing,
+        advertising SDK configurations,
+        age-related safeguards,
+        or App permissions change,
+        applicable Google Play Data safety disclosures
+        will also be reviewed and updated
+        to reflect the actual App configuration.
+      </p>
+
+      <p>
+        This revision reflects
+        the Unity LevelPlay and
+        Meta Audience Network advertising configuration,
+        Google Play Age Signals API,
+        purpose limitation of age-related information,
+        advertising intervals,
+        protection of temperature conversion data,
+        international data processing,
+        user privacy rights,
+        and the scope of Developer liability.
+      </p>
+
+      <p class="muted">
+        Previous update: March 23, 2026
+      </p>
+
+      <p>
+        <strong>
+          Last updated: December 3, 2026
+        </strong>
+      </p>
+
+      <!-- 9. CONTACT -->
+
+      <h2>9. Contact and Developer Information</h2>
+
+      <div class="service-box">
+
+        <strong>Developer Information</strong>
+
+        <p>
+          Developer: JCraft Studio
+        </p>
+
+        <p>
+          App: Temperature Converter
+        </p>
+
+        <p>
+          For questions concerning
+          this Privacy Policy,
+          personal information processing,
+          local data deletion,
+          advertising privacy,
+          or age-related safeguards,
+          please use the Developer contact information
+          displayed on the App's
+          Google Play Store listing.
+        </p>
+
+        <p>
+          <strong>
+            Google Play Store →
+            Temperature Converter listing →
+            App support or Developer contact
+          </strong>
+        </p>
+
+        <p>
+          Current Developer information
+          and the email address for privacy inquiries
+          are available on the relevant
+          Google Play Store listing.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer contact information
+        may also be used for inquiries concerning:
+      </p>
+
+      <ul>
+        <li>This Privacy Policy.</li>
+        <li>Temperature conversion data processing.</li>
+        <li>Recent conversion history management and deletion.</li>
+        <li>Exercise of applicable privacy rights.</li>
+        <li>Advertising-related privacy concerns.</li>
+        <li>Age-related information and safeguards.</li>
+        <li>Children's and underage users' privacy.</li>
+        <li>Temperature conversion functionality and calculation errors.</li>
+        <li>App functionality and technical errors.</li>
+        <li>Copyright and other rights-related concerns.</li>
+      </ul>
+
+      <p>
+        Contact information and inquiry contents
+        voluntarily provided by users
+        may be processed to the extent necessary
+        to respond to inquiries
+        and fulfill applicable legal obligations.
+      </p>
+
+      <p>
+        Inquiry contents and related personal information
+        may be retained for the period necessary
+        to respond to inquiries
+        and comply with applicable legal obligations.
+      </p>
+
+      <p>
+        Users should avoid sending unnecessary
+        personal information,
+        government identification numbers,
+        account passwords,
+        financial information,
+        medical information,
+        or another person's personal information
+        when submitting inquiries.
+      </p>
+
+      <p>
+        For information independently processed
+        by Unity, Meta, Google,
+        or other third-party providers,
+        users may consult the relevant providers'
+        official privacy request procedures.
+      </p>
+
+      <p class="muted">
+        This Privacy Policy describes the App's
+        information processing and privacy practices
+        and does not restrict user privacy rights
+        guaranteed by applicable laws.
+      </p>
+
+    </section>
+
+  </article>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <p>
+      <strong>JCraft Studio</strong>
+    </p>
+
+    <p>
+      Temperature Converter
+    </p>
+
+    <p>
+      온도변환기
+    </p>
+
+    <p>
+      Privacy Policy · 개인정보처리방침
+    </p>
+
+    <p>
+      Last updated / 최종 수정일: 2026-12-03
+    </p>
+
+    <p>
+      &copy; <span id="current-year">2026</span>
+      JCraft Studio. All rights reserved.
+    </p>
+
+    <a
+      class="top-link"
+      href="#top"
+      data-ko="맨 위로 이동"
+      data-en="Back to top">
+      맨 위로 이동
+    </a>
+
+  </footer>
+
+</main>
+
+<!-- ====================================== -->
+<!-- LANGUAGE SWITCHING                     -->
+<!-- ====================================== -->
+
+<script>
+  (function () {
+
+    "use strict";
+
+    const STORAGE_KEY =
+      "temperature_converter_privacy_language";
+
+    const supportedLanguages =
+      ["ko", "en"];
+
+    const koreanSection =
+      document.getElementById("lang-ko");
+
+    const englishSection =
+      document.getElementById("lang-en");
+
+    const koreanButton =
+      document.getElementById("btn-ko");
+
+    const englishButton =
+      document.getElementById("btn-en");
+
+    const languageSections =
+      [koreanSection, englishSection];
+
+    const languageButtons =
+      [koreanButton, englishButton];
+
+    function setLang(language, savePreference) {
+
+      const selectedLanguage =
+        supportedLanguages.includes(language)
+          ? language
+          : "en";
+
+      document.documentElement.lang =
+        selectedLanguage;
+
+      languageSections.forEach(function (section) {
+
+        const active =
+          section.id ===
+          "lang-" + selectedLanguage;
+
+        section.hidden =
+          !active;
+
+        section.classList.toggle(
+          "active",
+          active
+        );
+
+        section.setAttribute(
+          "aria-hidden",
+          String(!active)
+        );
+
+      });
+
+      languageButtons.forEach(function (button) {
+
+        const active =
+          button.id ===
+          "btn-" + selectedLanguage;
+
+        button.classList.toggle(
+          "active",
+          active
+        );
+
+        button.setAttribute(
+          "aria-pressed",
+          String(active)
+        );
+
+      });
+
+      document.querySelectorAll(
+        "[data-ko][data-en]"
+      ).forEach(function (element) {
+
+        const translatedText =
+          element.dataset[selectedLanguage];
+
+        if (translatedText) {
+
+          element.textContent =
+            translatedText;
+
+        }
+
+      });
+
+      document.title =
+        selectedLanguage === "ko"
+          ? "개인정보처리방침 | 온도변환기"
+          : "Privacy Policy | Temperature Converter";
+
+      if (savePreference) {
+
+        try {
+
+          localStorage.setItem(
+            STORAGE_KEY,
+            selectedLanguage
+          );
+
+        } catch (error) {
+
+          // Language switching remains available
+          // when browser storage is unavailable.
+
+        }
+
+      }
+
     }
-  </script>
+
+    function resolveInitialLanguage() {
+
+      try {
+
+        const savedLanguage =
+          localStorage.getItem(STORAGE_KEY);
+
+        if (
+          supportedLanguages.includes(
+            savedLanguage
+          )
+        ) {
+
+          return savedLanguage;
+
+        }
+
+      } catch (error) {
+
+        // Ignore unavailable browser storage.
+
+      }
+
+      const browserLanguage = (
+        navigator.language ||
+        navigator.userLanguage ||
+        "en"
+      ).toLowerCase();
+
+      return browserLanguage.startsWith("ko")
+        ? "ko"
+        : "en";
+
+    }
+
+    koreanButton.addEventListener(
+      "click",
+      function () {
+
+        setLang("ko", true);
+
+      }
+    );
+
+    englishButton.addEventListener(
+      "click",
+      function () {
+
+        setLang("en", true);
+
+      }
+    );
+
+    document.getElementById(
+      "current-year"
+    ).textContent =
+      new Date().getFullYear();
+
+    setLang(
+      resolveInitialLanguage(),
+      false
+    );
+
+  })();
+</script>
+
 </body>
 </html>
