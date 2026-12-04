@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -6,9 +6,38 @@
         content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
 
+  <meta name="description"
+        content="Privacy Policy for Poker Hand Guide, an educational poker hand reference and comparison utility developed by JCraft Studio.">
+
+  <meta name="robots" content="index, follow">
+
   <title>Privacy Policy - Poker Hand Guide | JCraft Studio</title>
 
   <style>
+    :root {
+      color-scheme: light;
+
+      --primary: #0b3d2e;
+      --primary-light: #126b50;
+
+      --background: #f6f7f8;
+      --surface: #ffffff;
+      --surface-soft: #f6f8f7;
+
+      --text: #222222;
+      --muted: #666666;
+      --border: #e1e9e5;
+
+      --notice: #f1f7f4;
+      --notice-border: #0b3d2e;
+
+      --warning: #fff8e8;
+      --warning-border: #e3c582;
+      --warning-text: #79551c;
+
+      --shadow: 0 4px 24px rgba(11,61,46,.05);
+    }
+
     * {
       box-sizing: border-box;
     }
@@ -18,61 +47,123 @@
     }
 
     body {
-      font-family: Arial, Helvetica,
-        "Apple SD Gothic Neo", "Noto Sans KR",
+      font-family:
+        Arial,
+        Helvetica,
+        "Apple SD Gothic Neo",
+        "Noto Sans KR",
         sans-serif;
-      line-height: 1.7;
+
+      line-height: 1.75;
       margin: 0;
       padding: 0;
-      background: #f6f7f8;
-      color: #222;
+
+      background: var(--background);
+      color: var(--text);
+
       overflow-wrap: break-word;
     }
 
     main {
       max-width: 920px;
       margin: 0 auto;
-      padding: 32px 18px 56px;
-      background: #fff;
+      padding: 32px 24px 56px;
+
+      background: var(--surface);
+
       min-height: 100vh;
+      box-shadow: var(--shadow);
     }
 
-    h1, h2, h3 {
-      color: #0b3d2e;
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+
+      margin-bottom: 24px;
+    }
+
+    .brand-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 54px;
+      height: 54px;
+      flex-shrink: 0;
+
+      border-radius: 14px;
+
+      background: linear-gradient(
+        135deg,
+        #0b3d2e,
+        #126b50
+      );
+
+      color: #ffffff;
+      font-size: 30px;
+    }
+
+    .brand-name {
+      color: var(--primary);
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .brand-developer {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 4px;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      color: var(--primary);
       line-height: 1.4;
     }
 
     h1 {
-      font-size: 26px;
-      border-bottom: 2px solid #0b3d2e;
-      padding-bottom: 12px;
+      font-size: 28px;
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 14px;
       margin-top: 0;
     }
 
     h2 {
-      font-size: 21px;
-      margin-top: 36px;
-      border-top: 1px solid #ddd;
-      padding-top: 24px;
+      font-size: 23px;
+      margin-top: 24px;
+      margin-bottom: 14px;
     }
 
     h3 {
-      font-size: 17px;
-      margin-top: 27px;
+      font-size: 20px;
+      margin-top: 36px;
+      margin-bottom: 14px;
+
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+    }
+
+    h4 {
+      font-size: 16px;
+      margin-top: 24px;
       margin-bottom: 10px;
     }
 
-    p, li {
+    p,
+    li {
       font-size: 15px;
     }
 
     p {
-      margin: 10px 0;
+      margin: 10px 0 14px;
     }
 
     ul {
       padding-left: 22px;
-      margin: 12px 0;
+      margin: 12px 0 16px;
     }
 
     li {
@@ -80,76 +171,205 @@
     }
 
     a {
-      color: #126b50;
-      word-break: break-word;
+      color: var(--primary-light);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
     }
 
     a:hover {
-      text-decoration: underline;
+      color: var(--primary);
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #78bca1;
+      outline-offset: 4px;
     }
 
     .meta {
-      color: #555;
-      font-size: 14px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .notice,
+    .info-box,
+    .warning {
+      padding: 16px 18px;
+      margin: 18px 0;
     }
 
     .notice {
-      background: #f1f7f4;
-      border-left: 4px solid #0b3d2e;
-      padding: 14px 16px;
-      margin: 18px 0;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .notice p {
-      margin: 7px 0;
+      background: var(--notice);
+      border-left: 4px solid var(--notice-border);
+      border-radius: 0 10px 10px 0;
     }
 
     .info-box {
-      background: #f6f8f7;
-      border: 1px solid #e1e9e5;
-      border-radius: 10px;
-      padding: 14px 18px;
-      margin: 18px 0;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .warning {
+      background: var(--warning);
+      border: 1px solid var(--warning-border);
+      border-radius: 12px;
+      color: var(--warning-text);
+    }
+
+    .notice > strong,
+    .info-box > strong,
+    .warning > strong {
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .notice p:last-child,
+    .info-box p:last-child,
+    .warning p:last-child {
+      margin-bottom: 0;
+    }
+
+    .notice ul:last-child,
+    .info-box ul:last-child,
+    .warning ul:last-child {
+      margin-bottom: 0;
     }
 
     .lang-nav {
       background: #eef3f0;
-      padding: 14px 16px;
-      border-radius: 10px;
-      margin: 18px 0 28px;
+
+      padding: 7px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+
+      margin: 20px 0 28px;
+
       display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
+      gap: 10px;
     }
 
-    .lang-nav a {
-      color: #0b3d2e;
-      font-weight: bold;
-      text-decoration: none;
+    .lang-button {
+      flex: 1;
+
+      min-height: 44px;
+      padding: 11px 16px;
+
+      border: 0;
+      border-radius: 8px;
+
+      background: transparent;
+      color: var(--primary);
+
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+
+      cursor: pointer;
+
+      transition:
+        background .2s ease,
+        color .2s ease;
     }
 
-    .lang-nav a:hover {
-      text-decoration: underline;
+    .lang-button:hover {
+      background: #dce9e2;
+    }
+
+    .lang-button.active {
+      background: var(--primary);
+      color: #ffffff;
     }
 
     .section-divider {
       height: 2px;
-      background: #e1e9e5;
+      background: var(--border);
       margin: 45px 0;
+    }
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+
+      border: 1px solid var(--border);
+      border-radius: 12px;
+
+      margin: 18px 0;
+    }
+
+    table {
+      width: 100%;
+      min-width: 500px;
+      border-collapse: collapse;
+      background: var(--surface);
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+
+      border-bottom: 1px solid var(--border);
+
+      text-align: left;
+      vertical-align: top;
+
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    th {
+      background: var(--notice);
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    code {
+      display: inline;
+
+      padding: 3px 6px;
+      border-radius: 5px;
+
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+
+      color: var(--primary);
+
+      font-family: Consolas, Monaco, monospace;
+      font-size: 13px;
+
+      overflow-wrap: anywhere;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .top-link {
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 13px;
+      font-weight: 700;
     }
 
     footer {
       margin-top: 36px;
       padding-top: 18px;
-      border-top: 1px solid #ddd;
-      color: #666;
+
+      border-top: 1px solid var(--border);
+
+      color: var(--muted);
       font-size: 13px;
       text-align: center;
     }
 
     footer p {
       font-size: 13px;
+      margin: 6px 0;
     }
 
     @media (max-width: 600px) {
@@ -158,76 +378,234 @@
       }
 
       h1 {
-        font-size: 23px;
+        font-size: 24px;
       }
 
       h2 {
-        font-size: 19px;
+        font-size: 21px;
       }
 
       h3 {
+        font-size: 19px;
+      }
+
+      h4 {
         font-size: 16px;
       }
 
+      p,
+      li {
+        font-size: 14px;
+      }
+
       .notice,
-      .info-box {
-        padding: 12px 14px;
+      .info-box,
+      .warning {
+        padding: 13px 14px;
+      }
+
+      .brand-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 26px;
+      }
+
+      .lang-button {
+        padding: 10px 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .lang-button {
+        transition: none;
+      }
+    }
+
+    @media print {
+      :root {
+        --background: #ffffff;
+        --surface: #ffffff;
+        --surface-soft: #f5f5f5;
+        --text: #222222;
+        --muted: #555555;
+        --border: #dddddd;
+
+        --primary: #222222;
+        --primary-light: #333333;
+
+        --notice: #f5f5f5;
+        --notice-border: #888888;
+
+        --warning: #ffffff;
+        --warning-border: #dddddd;
+        --warning-text: #222222;
+
+        --shadow: none;
+      }
+
+      main {
+        max-width: none;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      .brand-icon,
+      .lang-nav,
+      .top-link {
+        display: none;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        break-after: avoid;
+      }
+
+      table {
+        min-width: 0;
+      }
+
+      th,
+      td {
+        padding: 8px;
+        font-size: 11px;
       }
     }
   </style>
+
+  <noscript>
+    <style>
+      .lang-nav {
+        display: none;
+      }
+    </style>
+  </noscript>
+
 </head>
 
 <body>
 
-<main>
+<main id="top">
+
+  <!-- ========================================== -->
+  <!-- HEADER                                     -->
+  <!-- ========================================== -->
 
   <header>
-    <h1>Privacy Policy - Poker Hand Guide</h1>
+
+    <div class="brand">
+
+      <div class="brand-icon" aria-hidden="true">
+        ♠
+      </div>
+
+      <div>
+
+        <div
+          class="brand-name"
+          data-en="Poker Hand Guide"
+          data-ko="초보자 포커 가이드">
+          Poker Hand Guide
+        </div>
+
+        <div class="brand-developer">
+          JCraft Studio
+        </div>
+
+      </div>
+
+    </div>
+
+    <h1
+      data-en="Privacy Policy - Poker Hand Guide"
+      data-ko="개인정보처리방침 - 초보자 포커 가이드">
+      Privacy Policy - Poker Hand Guide
+    </h1>
 
     <p class="meta">
-      Developer: JCraft Studio
+      Developer / 개발자: JCraft Studio
     </p>
 
-    <p class="meta">
-      Last updated: November 5, 2026<br>
-      최종 수정일: 2026년 11월 5일
+    <p
+      class="meta"
+      data-en="Previous Update: November 5, 2026"
+      data-ko="이전 수정일: 2026년 11월 5일">
+      Previous Update: November 5, 2026
     </p>
+
+    <p
+      class="meta"
+      data-en="Last Updated: December 4, 2026"
+      data-ko="최종 수정일: 2026년 12월 4일">
+      Last Updated: December 4, 2026
+    </p>
+
   </header>
 
-  <nav class="lang-nav" aria-label="Language navigation">
-    <a href="#en">English</a>
-    <a href="#ko">한국어</a>
-  </nav>
+  <nav
+    class="lang-nav"
+    aria-label="Language selection / 언어 선택">
 
+    <button
+      type="button"
+      id="show-en"
+      class="lang-button active"
+      aria-controls="en"
+      aria-pressed="true">
+      English
+    </button>
+
+    <button
+      type="button"
+      id="show-ko"
+      class="lang-button"
+      aria-controls="ko"
+      aria-pressed="false">
+      한국어
+    </button>
+
+  </nav>
 
   <!-- ========================================== -->
   <!-- ENGLISH VERSION                            -->
   <!-- ========================================== -->
 
-  <section id="en" lang="en">
+  <section
+    id="en"
+    lang="en"
+    aria-label="English Privacy Policy">
 
     <h2>Privacy Policy</h2>
 
     <p>
       This Privacy Policy explains how
-      Poker Hand Guide ("the App") handles
-      information when you use the application.
+      Poker Hand Guide (the "App")
+      handles information when users
+      access and use the application.
     </p>
 
     <p>
-      The App is developed and provided by
-      JCraft Studio ("Developer", "we", or "us").
+      The App is independently developed
+      and provided by JCraft Studio
+      (the "Developer", "we", "us", or "our").
     </p>
 
     <p>
-      We aim to minimize the collection of
-      personal information while providing
-      useful poker hand reference and
-      comparison features.
+      The Developer seeks to minimize
+      unnecessary personal information processing
+      while providing poker hand reference,
+      rules information, and card comparison
+      functionality.
     </p>
 
     <div class="notice">
-      <p><strong>Important Notice</strong></p>
+
+      <strong>Important Notice</strong>
 
       <p>
         Poker Hand Guide is an educational
@@ -238,371 +616,1359 @@
         The App does not provide real-money
         betting, gambling transactions,
         casino services, cash rewards,
-        wagering features, or guaranteed
-        winning predictions.
+        wagering functionality,
+        or guaranteed winning predictions.
       </p>
 
       <p>
-        No real money or items of monetary
-        value can be wagered through the App.
+        No real money or items of monetary value
+        can be wagered through the App.
       </p>
+
+      <p>
+        The App is not intended to provide
+        financial advice, gambling advice,
+        betting recommendations,
+        or strategies for obtaining
+        monetary returns through gambling.
+      </p>
+
     </div>
 
+    <div class="info-box">
+
+      <strong>Privacy Summary</strong>
+
+      <ul>
+
+        <li>
+          The App does not require
+          separate registration or
+          a Developer-operated user account.
+        </li>
+
+        <li>
+          Selected poker card combinations,
+          supported comparison histories,
+          and App preferences are
+          processed or stored locally.
+        </li>
+
+        <li>
+          The Developer does not operate
+          a separate server to collect
+          users' poker hand comparison records.
+        </li>
+
+        <li>
+          Advertising-enabled releases use
+          Unity LevelPlay as the mediation platform
+          and Meta Audience Network
+          as the configured advertising network.
+        </li>
+
+        <li>
+          The App may use the
+          Google Play Age Signals API
+          for legal compliance and
+          age-appropriate App experiences.
+        </li>
+
+        <li>
+          Age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, profiling, analytics,
+          or age-based advertising revenue analysis.
+        </li>
+
+        <li>
+          Poker hand comparison information
+          is not used to analyze
+          gambling behavior,
+          betting preferences,
+          financial circumstances,
+          or commercial user characteristics.
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 1. INFORMATION COLLECTION                  -->
+    <!-- ========================================== -->
 
     <h3>1. Information We Collect</h3>
 
+    <h4>1.1 Personal Information Not Directly Required</h4>
+
     <p>
       Poker Hand Guide does not require
-      users to create accounts or sign in.
+      users to create separate accounts
+      or sign in to Developer-operated services.
     </p>
 
     <p>
-      The App does not directly request
-      personal identity information such as:
+      The App does not directly require
+      the following information
+      to provide its core functionality:
     </p>
 
     <ul>
-      <li>Full name</li>
-      <li>Email address</li>
-      <li>Phone number</li>
-      <li>Home address</li>
-      <li>Government identification number</li>
-      <li>Payment card or banking information</li>
-      <li>Precise geographic location</li>
+      <li>Full name.</li>
+      <li>Email address.</li>
+      <li>Phone number.</li>
+      <li>Residential address.</li>
+      <li>Exact date of birth.</li>
+      <li>Government identification number.</li>
+      <li>Identity documents or identity document photographs.</li>
+      <li>Payment card information.</li>
+      <li>Banking or financial account information.</li>
+      <li>Precise geographic location.</li>
+      <li>Contact lists, messages, or call history.</li>
+      <li>Gambling account credentials.</li>
+      <li>Actual wagering or gambling transaction records.</li>
+      <li>Financial assets or income information.</li>
     </ul>
 
     <p>
-      The App may store certain
-      non-account-related information
-      locally on your device to support
-      its functionality.
+      The App does not provide
+      a separate Developer-operated
+      registration, login,
+      or cloud synchronization service
+      for poker hand comparison records.
+    </p>
+
+    <h4>1.2 Locally Processed App Information</h4>
+
+    <p>
+      Depending on supported functionality
+      and the user's preferences,
+      the App may process or store
+      the following information locally:
     </p>
 
     <div class="info-box">
+
       <ul>
+
         <li>
-          Selected language
+          Selected language.
         </li>
 
         <li>
-          Display or theme preferences
+          Display or theme preferences.
         </li>
 
         <li>
-          Recent poker hand comparison history
+          Selected poker card combinations.
+        </li>
+
+        <li>
+          Supported recent poker hand
+          comparison history.
+        </li>
+
+        <li>
+          Supported hand comparison results.
         </li>
 
         <li>
           Other settings required to restore
-          your app preferences
+          App preferences.
         </li>
+
       </ul>
+
     </div>
 
     <p>
-      These records are not automatically
-      uploaded to a server operated by
-      JCraft Studio.
+      These records are used to provide
+      the requested reference and comparison
+      functionality and maintain user preferences.
     </p>
 
     <p>
-      However, third-party advertising
-      services may independently collect
-      or process certain device and
-      advertising-related information,
-      as described below.
+      Such information is not automatically
+      uploaded to a server operated
+      by JCraft Studio.
     </p>
 
+    <h4>1.3 Advertising-Related Technical Information</h4>
+
+    <p>
+      Third-party advertising services
+      included in advertising-enabled releases
+      may independently process certain device
+      and advertising-related information.
+    </p>
+
+    <p>
+      Advertising identifiers, IP addresses,
+      and other online identifiers
+      may constitute personal information
+      under applicable laws.
+    </p>
+
+    <p>
+      Advertising-related information processing
+      is described separately in Section 2.
+    </p>
+
+    <h4>1.4 Age-Related Information</h4>
+
+    <p>
+      The App may process age ranges,
+      age-related status information,
+      and related signals received through
+      the Google Play Age Signals API
+      for compliance with applicable laws
+      and the provision of
+      age-appropriate App experiences.
+    </p>
+
+    <p>
+      Where confirmation through Google Play
+      is unavailable, the App may request
+      users to confirm whether they are adults,
+      where permitted by applicable laws
+      and platform requirements.
+    </p>
+
+    <p>
+      The Developer does not directly request
+      exact dates of birth,
+      government identification numbers,
+      identity documents,
+      or identity document photographs
+      for age confirmation.
+    </p>
+
+    <p>
+      The purposes and limitations
+      of age-related information processing
+      are described in Section 6.
+    </p>
+
+    <h4>1.5 Protection of Poker Hand Comparison Information</h4>
+
+    <div class="notice">
+
+      <strong>
+        Restrictions on Commercial Use
+        of Card Comparison Records
+      </strong>
+
+      <p>
+        The Developer does not use
+        selected cards, hand rankings,
+        comparison results,
+        or locally stored comparison histories
+        to analyze users' actual gambling behavior
+        or betting preferences.
+      </p>
+
+      <p>
+        Such information is not used
+        to commercially infer users'
+        financial circumstances,
+        gambling habits,
+        wagering amounts,
+        gambling-related financial risk,
+        or likelihood of participating
+        in gambling activities.
+      </p>
+
+      <p>
+        The Developer does not use
+        locally stored comparison information
+        for advertising targeting,
+        personalized advertisement selection,
+        user tracking,
+        commercial profiling,
+        AI model training,
+        or commercial data product development.
+      </p>
+
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 2. ADVERTISING AND THIRD-PARTY SERVICES     -->
+    <!-- ========================================== -->
 
     <h3>2. Advertising and Third-Party Services</h3>
 
     <p>
-      Poker Hand Guide uses third-party
-      advertising technology to support
-      the operation and continued
-      development of the free application.
+      Advertising-enabled releases covered
+      by this revised Privacy Policy
+      use third-party advertising technology
+      to support the operation and continued
+      maintenance of the free application.
     </p>
 
-    <p>
-      The App uses
-      <strong>Unity LevelPlay</strong>
-      as its advertising mediation platform.
-    </p>
-
-    <p>
-      Advertising services integrated
-      through the mediation platform
-      may include:
-    </p>
+    <h4>2.1 Advertising Mediation Platform</h4>
 
     <div class="info-box">
+
+      <strong>Unity LevelPlay</strong>
+
+      <p>
+        Unity LevelPlay is used as the
+        advertising mediation platform.
+      </p>
+
+      <p>
+        It supports advertisement requests,
+        advertising network integration,
+        advertisement display,
+        advertising management,
+        and advertising performance reporting.
+      </p>
+
+    </div>
+
+    <h4>2.2 Advertising Network</h4>
+
+    <div class="info-box">
+
+      <strong>Meta Audience Network</strong>
+
+      <p>
+        Meta Audience Network is the
+        configured advertising delivery network
+        for the advertising configuration
+        described in this revision.
+      </p>
+
+      <p>
+        Meta and related advertising technology
+        partners may process relevant information
+        for advertisement delivery,
+        performance measurement,
+        service operations,
+        security, fraud prevention,
+        and advertising personalization
+        where legally permitted.
+      </p>
+
+    </div>
+
+    <h4>2.3 Advertising Formats</h4>
+
+    <p>
+      The advertising configuration described
+      in this revised Privacy Policy
+      may provide the following advertisement formats:
+    </p>
+
+    <ul>
+      <li>Banner advertisements.</li>
+      <li>Interstitial advertisements.</li>
+    </ul>
+
+    <p>
+      Banner advertisements may appear
+      within supported advertising areas
+      in the App.
+    </p>
+
+    <p>
+      Interstitial advertisements may appear
+      at supported natural functional transitions
+      when relevant display conditions are met.
+    </p>
+
+    <p>
+      Minimum display intervals
+      and advertising frequency restrictions
+      may be applied to reduce
+      excessive interstitial advertising.
+    </p>
+
+    <p>
+      Expiration of an advertising interval
+      does not necessarily trigger
+      an advertisement automatically.
+    </p>
+
+    <p>
+      Actual advertisement availability
+      may depend on network connectivity,
+      advertisement readiness,
+      eligible display opportunities,
+      frequency restrictions,
+      age-related safeguards,
+      privacy choices,
+      and applicable advertising requirements.
+    </p>
+
+    <div class="notice">
+
+      <strong>
+        Separation of Advertising
+        and Core App Features
+      </strong>
+
+      <p>
+        When advertising is unavailable,
+        advertisement requests fail,
+        or advertising functionality is restricted,
+        supported core functionality
+        is designed to remain available,
+        subject to applicable laws
+        and platform eligibility requirements.
+      </p>
+
       <ul>
-        <li>
-          <strong>Unity LevelPlay</strong>
-          - Advertising mediation and
-          monetization management
-        </li>
-
-        <li>
-          <strong>Unity Ads</strong>
-          - Advertisement delivery,
-          measurement, and optimization
-        </li>
-
-        <li>
-          <strong>ironSource Ads</strong>
-          - Advertisement delivery,
-          measurement, and optimization
-        </li>
+        <li>Viewing poker hand rankings.</li>
+        <li>Viewing supported poker rules information.</li>
+        <li>Selecting card combinations.</li>
+        <li>Comparing supported poker hands.</li>
+        <li>Viewing comparison results.</li>
+        <li>Managing supported comparison history.</li>
+        <li>Changing language and display preferences.</li>
+        <li>Other supported core functionality.</li>
       </ul>
+
+      <p>
+        Viewing advertisements is not
+        a prerequisite for using
+        core reference and comparison functionality.
+      </p>
+
+    </div>
+
+    <h4>2.4 Information Processed by Advertising Services</h4>
+
+    <p>
+      Depending on SDK configurations,
+      device environments,
+      available privacy choices,
+      geographic regions,
+      and applicable laws,
+      Unity LevelPlay,
+      Meta Audience Network,
+      and related advertising technology partners
+      may process information including:
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">Data Category</th>
+            <th scope="col">Examples</th>
+            <th scope="col">Purpose</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>Advertising identifiers</td>
+            <td>
+              Android Advertising ID
+              and other permitted identifiers
+            </td>
+            <td>
+              Advertisement delivery,
+              measurement, frequency management,
+              and fraud prevention
+            </td>
+          </tr>
+
+          <tr>
+            <td>Device information</td>
+            <td>
+              Device manufacturer, model,
+              operating system,
+              operating system version,
+              and device language
+            </td>
+            <td>
+              Compatibility and service operations
+            </td>
+          </tr>
+
+          <tr>
+            <td>Network information</td>
+            <td>
+              IP addresses and
+              network connectivity information
+            </td>
+            <td>
+              Advertisement delivery
+              and service security
+            </td>
+          </tr>
+
+          <tr>
+            <td>Approximate location</td>
+            <td>
+              Approximate geographical information
+              inferred from IP addresses
+            </td>
+            <td>
+              Advertising delivery
+              and related service operations
+            </td>
+          </tr>
+
+          <tr>
+            <td>Application information</td>
+            <td>
+              App identifiers, App version,
+              installation-related information,
+              and SDK identifiers
+            </td>
+            <td>
+              Service operations
+              and technical compatibility
+            </td>
+          </tr>
+
+          <tr>
+            <td>Advertising events</td>
+            <td>
+              Advertisement requests,
+              impressions, clicks,
+              and advertising-related interactions
+            </td>
+            <td>
+              Advertising delivery
+              and performance measurement
+            </td>
+          </tr>
+
+          <tr>
+            <td>Diagnostic information</td>
+            <td>
+              SDK errors, crashes,
+              technical logs,
+              and performance information
+            </td>
+            <td>
+              Troubleshooting
+              and service stability
+            </td>
+          </tr>
+
+          <tr>
+            <td>Security information</td>
+            <td>
+              Suspicious activity,
+              advertising fraud,
+              and invalid traffic information
+            </td>
+            <td>
+              Fraud prevention
+              and service security
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
     </div>
 
     <p>
-      Depending on SDK configuration,
-      device settings, user choices,
-      region, and applicable law,
-      these services may process
-      information such as:
-    </p>
-
-    <ul>
-      <li>
-        Android Advertising ID,
-        where available and permitted
-      </li>
-
-      <li>
-        IP address and approximate
-        geographic location inferred
-        from IP information
-      </li>
-
-      <li>
-        Device model, manufacturer,
-        operating system version,
-        and device language
-      </li>
-
-      <li>
-        Application identifiers,
-        SDK identifiers, and
-        app installation information
-      </li>
-
-      <li>
-        Advertising requests,
-        impressions, clicks,
-        and rewarded-ad interactions
-      </li>
-
-      <li>
-        App activity associated
-        with advertising services
-      </li>
-
-      <li>
-        Diagnostic information,
-        technical logs,
-        and crash-related information
-      </li>
-    </ul>
-
-    <p>
-      These are examples of information
-      that may be processed.
+      These categories are examples
+      of information that may be processed.
       Not every category is necessarily
-      collected on every device.
+      processed on every device.
     </p>
 
     <p>
-      Such information may be used
-      to display advertisements,
-      measure ad performance,
-      prevent advertising fraud,
-      maintain service security,
-      and improve advertising systems.
+      Actual information processing
+      may vary according to SDK versions,
+      SDK configurations,
+      device settings,
+      user privacy choices,
+      geographic regions,
+      and applicable legal requirements.
     </p>
 
-    <p>
-      Advertising may be personalized
-      or non-personalized depending
-      on applicable legal requirements,
-      device settings, supported
-      consent mechanisms, and
-      the user's available choices.
-    </p>
+    <h4>2.5 Advertising Data Processing Purposes</h4>
 
     <p>
-      Advertising providers may process
-      or share relevant information
-      with their service providers,
-      advertising partners, and
-      other authorized recipients
-      as described in their
-      respective privacy policies.
-    </p>
-
-    <p>
-      JCraft Studio may access aggregated
-      advertising performance statistics
-      through the advertising dashboard.
-    </p>
-
-    <p>
-      For additional details,
-      please review the following
-      official privacy policies:
+      Advertising service providers
+      may process relevant technical information
+      for purposes including:
     </p>
 
     <ul>
-      <li>
-        <a
-          href="https://unity.com/legal/privacy-policy"
-          target="_blank"
-          rel="noopener noreferrer">
-          Unity Privacy Policy
-        </a>
-      </li>
-
-      <li>
-        <a
-          href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-          target="_blank"
-          rel="noopener noreferrer">
-          Unity Game Player and App User
-          Privacy Policy
-        </a>
-      </li>
+      <li>Advertisement delivery.</li>
+      <li>Advertising frequency management.</li>
+      <li>Advertising performance measurement.</li>
+      <li>Advertising personalization where legally permitted.</li>
+      <li>Advertising fraud and invalid traffic prevention.</li>
+      <li>Technical diagnostics and troubleshooting.</li>
+      <li>Service security and stability.</li>
+      <li>Compliance with applicable legal obligations.</li>
     </ul>
 
     <p>
-      Unity's privacy documentation
-      also covers relevant Unity Ads,
-      LevelPlay, and affiliated
-      advertising services.
+      JCraft Studio may access ordinary
+      aggregated advertising performance
+      and advertising revenue reports
+      through advertising dashboards.
     </p>
 
+    <p>
+      Such reports are distinct from
+      users' locally stored poker hand records
+      and age-related information received
+      through the Google Play Age Signals API.
+    </p>
+
+    <h4>2.6 Restrictions on Advertising Use of Poker Hand Records</h4>
+
+    <div class="notice">
+
+      <strong>Protection of User Comparison Records</strong>
+
+      <p>
+        The Developer does not directly provide
+        users' selected poker cards,
+        hand comparison results,
+        comparison histories,
+        or related local records
+        to advertising SDKs
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, tracking,
+        or commercial user profiling.
+      </p>
+
+      <p>
+        The Developer does not analyze
+        selected card combinations
+        to determine users' actual gambling habits,
+        betting behavior,
+        financial risk,
+        gambling preferences,
+        or potential interest
+        in gambling-related services.
+      </p>
+
+      <p>
+        Local comparison records
+        are not used to create
+        commercial gambling-related user profiles.
+      </p>
+
+    </div>
+
+    <p>
+      Ordinary local advertising state information,
+      such as recent advertisement display times,
+      display counts,
+      or supported functional transition states,
+      may be used to manage
+      advertising timing and frequency.
+    </p>
+
+    <p>
+      Such advertising management
+      is distinct from analyzing
+      the content of selected poker hands,
+      comparison results,
+      or gambling-related personal characteristics.
+    </p>
+
+    <h4>2.7 Restrictions on Advertising Use of Age Information</h4>
+
+    <div class="notice">
+
+      <strong>Protection of Age-Related Information</strong>
+
+      <p>
+        The Developer does not directly provide
+        Google Play Age Signals information
+        or age-related status confirmed
+        within the App to Unity LevelPlay,
+        Meta Audience Network,
+        or other advertising networks.
+      </p>
+
+      <p>
+        Age-related information is not used
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing,
+        user tracking,
+        profiling,
+        analytics,
+        age-based advertising revenue analysis,
+        or advertising revenue optimization.
+      </p>
+
+      <p>
+        Age-related protective measures
+        are separately described in Section 6.
+      </p>
+
+    </div>
+
+    <h4>2.8 Official Privacy Policies</h4>
+
+    <div class="info-box">
+
+      <strong>Unity LevelPlay</strong>
+
+      <p>
+        Purpose: Advertising mediation,
+        advertisement management,
+        performance reporting,
+        and related service operations.
+      </p>
+
+      <ul>
+
+        <li>
+          <a
+            href="https://unity.com/legal/privacy-policy"
+            target="_blank"
+            rel="noopener noreferrer">
+            Unity Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+            target="_blank"
+            rel="noopener noreferrer">
+            Unity Game Player and App User Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+            target="_blank"
+            rel="noopener noreferrer">
+            Unity Game Player and App User Privacy FAQ
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="info-box">
+
+      <strong>Meta Audience Network</strong>
+
+      <p>
+        Purpose: Banner and interstitial
+        advertisement delivery,
+        performance measurement,
+        service operations,
+        security, and fraud prevention.
+      </p>
+
+      <ul>
+
+        <li>
+          <a
+            href="https://www.facebook.com/privacy/policy/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Meta Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://www.facebook.com/audiencenetwork/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Meta Audience Network
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="info-box">
+
+      <strong>Google Play and Android</strong>
+
+      <p>
+        Purpose: Application distribution,
+        updates, related platform functionality,
+        and legally applicable age-related safeguards.
+      </p>
+
+      <ul>
+
+        <li>
+          <a
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://developer.android.com/google/play/age-signals/overview"
+            target="_blank"
+            rel="noopener noreferrer">
+            Google Play Age Signals API Documentation
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <h4>2.9 Previous App Versions</h4>
+
+    <p>
+      Previously distributed App versions
+      may have used Unity Ads,
+      ironSource Ads,
+      or other legacy advertising services.
+    </p>
+
+    <p>
+      Earlier versions may also have used
+      different advertising formats
+      and display mechanisms,
+      including rewarded advertisements
+      where supported.
+    </p>
+
+    <p>
+      The updated advertising configuration
+      described in this Privacy Policy
+      uses Unity LevelPlay with
+      Meta Audience Network
+      for banner and interstitial advertisements.
+    </p>
+
+    <p>
+      Unity Ads, ironSource Ads,
+      Unity AdQuality, and rewarded advertisements
+      are not part of the updated
+      advertising configuration
+      described in this revision.
+    </p>
+
+    <p>
+      Users who continue using earlier versions
+      may remain subject to the privacy practices
+      of advertising services included
+      in those versions.
+    </p>
+
+    <h4>2.10 Advertising-Disabled Releases</h4>
+
+    <p>
+      In releases or configurations
+      where advertising is disabled,
+      application-initiated advertising SDK
+      initialization calls,
+      advertisement requests,
+      and advertisement displays
+      may be restricted.
+    </p>
+
+    <p>
+      Actual SDK inclusion,
+      independent SDK initialization behavior,
+      permissions, and network communications
+      depend on the technical configuration
+      of the relevant distributed App version.
+    </p>
+
+    <h4>2.11 External Advertisements and Links</h4>
+
+    <p>
+      Advertisements displayed in the App
+      may contain links to external websites
+      or other applications.
+    </p>
+
+    <p>
+      External services are governed by
+      their own privacy policies,
+      terms of service,
+      and applicable laws.
+    </p>
+
+    <p>
+      Advertisements displayed by
+      third-party advertising networks
+      do not necessarily represent
+      recommendations, endorsements,
+      certifications, or guarantees
+      by the Developer.
+    </p>
+
+    <p>
+      The App does not independently provide
+      links intended to facilitate
+      deposits, withdrawals, monetary wagering,
+      or gambling transactions.
+    </p>
+
+    <p>
+      The Developer does not directly control
+      every advertisement or external service,
+      but this does not exclude obligations
+      imposed on the Developer by applicable laws
+      or advertising platform requirements.
+    </p>
+
+    <p>
+      Users should verify external services
+      before providing personal information,
+      payment information,
+      or other sensitive information.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 3. LOCAL APP DATA                          -->
+    <!-- ========================================== -->
 
     <h3>3. Local App Data</h3>
 
+    <h4>3.1 Information Stored Locally</h4>
+
     <p>
-      Poker Hand Guide may save recent
-      poker hand comparison records,
-      language preferences,
-      display settings, and
-      other app preferences
-      locally on your device.
+      Poker Hand Guide may store
+      the following information
+      on users' devices,
+      depending on supported functionality:
+    </p>
+
+    <ul>
+      <li>Selected language.</li>
+      <li>Theme and display preferences.</li>
+      <li>Selected poker card combinations.</li>
+      <li>Supported recent comparison records.</li>
+      <li>Supported poker hand comparison results.</li>
+      <li>Recent advertisement display time information.</li>
+      <li>Advertising frequency-control state information.</li>
+      <li>Status information necessary for age-related safeguards.</li>
+      <li>Other preferences required for App functionality.</li>
+    </ul>
+
+    <p>
+      These records may be used
+      to provide App functionality,
+      display supported history,
+      maintain preferences,
+      and apply relevant protective measures.
     </p>
 
     <p>
-      These records are used
-      to provide app functionality
-      and restore previously
-      selected preferences.
+      JCraft Studio does not automatically
+      receive users' selected poker hands
+      or comparison histories
+      through a Developer-operated server.
+    </p>
+
+    <h4>3.2 Local Data Deletion</h4>
+
+    <p>
+      Users may manage or delete
+      locally stored information through:
+    </p>
+
+    <ul>
+      <li>Supported in-app history deletion functionality.</li>
+      <li>Supported App preference reset functionality.</li>
+      <li>Clearing App cache through Android settings.</li>
+      <li>Clearing App data through Android settings.</li>
+      <li>Uninstalling the App.</li>
+    </ul>
+
+    <p>
+      Clearing cache alone may not remove
+      all saved preferences
+      or comparison records.
     </p>
 
     <p>
-      JCraft Studio does not
-      automatically receive
-      your selected poker hands
-      or locally stored comparison
-      history through a
+      Uninstalling the App generally removes
+      information stored in private App storage.
+    </p>
+
+    <p>
+      However, device backup and restoration
+      functionality may affect whether
+      local information can be restored
+      after reinstalling the App.
+    </p>
+
+    <p>
+      Information intentionally copied,
+      captured, exported, or shared
+      outside the App may remain
+      in external storage locations.
+    </p>
+
+    <h4>3.3 Internet Connectivity</h4>
+
+    <p>
+      Core poker hand reference
+      and comparison functionality
+      is designed to operate
+      without an internet connection.
+    </p>
+
+    <p>
+      Internet connectivity may be required
+      for advertisement delivery,
+      Google Play functionality,
+      age confirmation,
+      or external services.
+    </p>
+
+    <p>
+      Internet access permission
+      does not itself mean
+      that local poker comparison records
+      are transmitted to the Developer.
+    </p>
+
+    <h4>3.4 App Permissions</h4>
+
+    <p>
+      Advertising-enabled releases
+      or related platform functionality
+      may use the following Android permissions:
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">Permission</th>
+            <th scope="col">Purpose</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>
+              <code>android.permission.INTERNET</code>
+            </td>
+            <td>
+              Advertisement delivery,
+              platform functionality,
+              and necessary network communications
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>android.permission.ACCESS_NETWORK_STATE</code>
+            </td>
+            <td>
+              Network connectivity checks,
+              where supported
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>com.google.android.gms.permission.AD_ID</code>
+            </td>
+            <td>
+              Advertising identifier access
+              where permitted by applicable requirements
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      Actual permission inclusion
+      and permission usage may depend on
+      App versions, Android versions,
+      SDK configurations,
+      and device settings.
+    </p>
+
+    <p>
+      Core poker hand reference
+      and comparison functionality
+      does not require access
+      to precise GPS location,
+      contact lists, call history,
+      text messages, or financial accounts.
+    </p>
+
+    <h4>3.5 Privacy Policy Webpage</h4>
+
+    <p>
+      This Privacy Policy webpage may use
+      browser Local Storage
+      to remember the user's selected
+      English or Korean display language.
+    </p>
+
+    <p>
+      Such language preferences
+      are used solely to maintain
+      the display language of this webpage.
+    </p>
+
+    <p>
+      They are not used for
+      advertising targeting, tracking,
+      commercial profiling, or analytics.
+    </p>
+
+    <p>
+      This HTML document itself
+      does not include separate
+      advertising or analytics scripts
+      for tracking visitors.
+    </p>
+
+    <p>
+      Users may remove stored language preferences
+      by clearing browser site data.
+    </p>
+
+    <p>
+      The webpage hosting provider
+      may independently process IP addresses
+      and technical access information
+      for webpage delivery,
+      service stability, and security.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 4. DATA SHARING AND PROCESSING             -->
+    <!-- ========================================== -->
+
+    <h3>4. Data Sharing and Processing</h3>
+
+    <h4>4.1 User Records and Personal Information</h4>
+
+    <p>
+      JCraft Studio does not sell or rent
+      users' personal information,
+      locally stored poker card combinations,
+      hand comparison results,
+      comparison histories,
+      or App preferences.
+    </p>
+
+    <p>
+      The Developer does not provide
+      local comparison information
+      to gambling operators,
+      betting service providers,
+      casinos, financial institutions,
+      or advertising networks
+      for commercial profiling purposes.
+    </p>
+
+    <p>
+      The Developer does not use
+      local comparison information
+      to create commercial data products
+      or train AI models.
+    </p>
+
+    <p>
+      If users intentionally share
+      screenshots or other information
+      through external services,
+      such information may be processed
+      by the recipients or services
+      selected by users.
+    </p>
+
+    <h4>4.2 Advertising Service Providers</h4>
+
+    <p>
+      Unity, Meta,
+      and related advertising technology partners
+      may independently collect,
+      transmit, process, or share
+      certain advertising-related information
+      in accordance with their respective
+      privacy policies and applicable laws.
+    </p>
+
+    <p>
+      Such information may be shared
+      with authorized advertising partners,
+      advertisers, affiliates,
+      and service providers
+      for relevant advertising operations,
+      measurement, security,
+      and fraud prevention.
+    </p>
+
+    <h4>4.3 Age Information Disclosure Restrictions</h4>
+
+    <p>
+      The Developer does not transmit
+      age signals received through
+      the Google Play Age Signals API
+      or age-related status confirmed
+      within the App
+      to a separate Developer-operated server.
+    </p>
+
+    <p>
+      Such information is not directly provided
+      to Unity LevelPlay,
+      Meta Audience Network,
+      or other advertising networks.
+    </p>
+
+    <p>
+      Google Play Age Signals information
+      is not disclosed to other third parties
+      except where disclosure is required
+      by applicable law.
+    </p>
+
+    <p>
+      Age-related information is not sold,
+      rented, or provided
+      as a separate commercial data product.
+    </p>
+
+    <h4>4.4 International Data Processing</h4>
+
+    <p>
+      Unity, Meta, Google,
+      and related global service providers
+      may process relevant information
+      outside the user's country of residence.
+    </p>
+
+    <p>
+      Such providers may use servers,
+      affiliates, or service providers
+      located in other countries,
+      subject to applicable privacy laws
+      and relevant safeguards.
+    </p>
+
+    <p>
+      Specific information regarding
+      processing locations,
+      international transfer arrangements,
+      retention periods,
+      and privacy safeguards
+      may be available through
+      the relevant providers'
+      official privacy resources.
+    </p>
+
+    <p>
+      The Developer does not internationally
+      transmit users' local comparison records
+      or Google Play Age Signals information
+      for storage in a separate
       Developer-operated server.
     </p>
 
     <p>
-      You may delete locally stored
-      information by:
+      Where applicable law requires
+      separate notice or consent
+      concerning international data transfers,
+      those requirements apply.
+    </p>
+
+    <h4>4.5 Legal Bases for Processing</h4>
+
+    <p>
+      Depending on the relevant information,
+      processing purpose,
+      and applicable privacy laws,
+      personal information processing
+      may rely on legal bases including:
     </p>
 
     <ul>
-      <li>
-        Using available in-app
-        deletion features
-      </li>
-
-      <li>
-        Clearing the App's data
-        through Android settings
-      </li>
-
-      <li>
-        Uninstalling the App
-      </li>
+      <li>Providing functionality requested by users.</li>
+      <li>Compliance with applicable legal obligations.</li>
+      <li>Legitimate interests where permitted by law.</li>
+      <li>User consent where required by law.</li>
     </ul>
 
     <p>
-      Device backup and restore
-      features may affect whether
-      locally stored data can
-      be restored after reinstalling
-      the App.
+      Where prior consent is legally required,
+      appropriate consent procedures
+      must precede the relevant processing.
     </p>
 
-
-    <h3>4. Data Sharing and Processing</h3>
-
-    <p>
-      JCraft Studio does not sell
-      personal information collected
-      directly through the App.
-    </p>
+    <h4>4.6 Lawful Requests</h4>
 
     <p>
-      The App does not intentionally
-      transmit your selected poker
-      card combinations or comparison
-      history to a server operated
-      by JCraft Studio.
+      The Developer may process or disclose
+      information where required
+      to comply with applicable legal obligations
+      or lawful requests,
+      and only to the extent
+      that the Developer actually possesses
+      the relevant information.
     </p>
 
     <p>
-      Third-party advertising SDKs
-      may independently collect,
-      transmit, process, or share
-      certain advertising-related
-      information in accordance
-      with their applicable
-      privacy policies.
+      The Developer cannot directly provide
+      locally stored comparison records
+      or personal information
+      that it does not possess.
     </p>
 
-    <p>
-      Such information may be
-      processed outside the user's
-      country of residence,
-      subject to applicable
-      privacy laws and
-      the providers' safeguards.
-    </p>
-
+    <!-- ========================================== -->
+    <!-- 5. ADVERTISING CHOICES AND USER RIGHTS      -->
+    <!-- ========================================== -->
 
     <h3>5. Advertising Choices and User Rights</h3>
 
-    <p>
-      Users may be able to manage
-      certain advertising privacy
-      preferences through their
-      Android device settings.
-    </p>
+    <h4>5.1 Advertising Privacy Choices</h4>
 
     <p>
-      Supported controls may include
-      resetting or deleting the
-      device Advertising ID.
+      Users may manage supported advertising
+      privacy preferences through
+      Android device settings
+      and available advertising provider controls.
     </p>
+
+    <ul>
+      <li>Resetting or deleting the Android Advertising ID.</li>
+      <li>Managing supported advertising personalization settings.</li>
+      <li>Using available advertising provider privacy controls.</li>
+      <li>Withdrawing consent where applicable.</li>
+      <li>Exercising applicable opt-out rights.</li>
+    </ul>
 
     <p>
       Available privacy controls
       may differ depending on
-      the device, Android version,
-      country, and advertising provider.
-    </p>
-
-    <p>
-      Where required by applicable law,
-      appropriate consent or
-      opt-out mechanisms must
-      be provided and respected.
+      device models, Android versions,
+      geographic regions,
+      advertising configurations,
+      and applicable legal requirements.
     </p>
 
     <p>
@@ -612,231 +1978,1209 @@
     </p>
 
     <p>
-      Depending on applicable law,
-      users may have rights to
-      access, correct, delete,
-      or restrict the processing
-      of their personal information.
+      Where legally permitted,
+      non-personalized or limited advertisements
+      may continue to appear.
+    </p>
+
+    <h4>5.2 Consent and Privacy Requirements</h4>
+
+    <p>
+      Where applicable laws require
+      prior consent, opt-out mechanisms,
+      or other privacy choices,
+      such requirements and users' choices
+      must be respected.
     </p>
 
     <p>
-      For information processed
-      by advertising providers,
-      users may refer to the
-      privacy rights and request
-      procedures offered
-      by those providers.
+      Publication of this Privacy Policy,
+      installation of the App,
+      or use of the App does not by itself
+      satisfy separate consent requirements
+      imposed by applicable law.
     </p>
 
+    <p>
+      Confirmation of adult status
+      does not constitute consent
+      to advertising-related
+      personal information processing.
+    </p>
 
-    <h3>6. Children's Privacy</h3>
+    <h4>5.3 User Privacy Rights</h4>
 
     <p>
-      Poker Hand Guide is not
-      specifically designed
+      Depending on applicable privacy laws,
+      users may have rights to:
+    </p>
+
+    <ul>
+      <li>Request information about personal data processing.</li>
+      <li>Access personal information.</li>
+      <li>Request correction or deletion.</li>
+      <li>Restrict or object to processing.</li>
+      <li>Withdraw consent where processing relies on consent.</li>
+      <li>Request data portability where applicable.</li>
+      <li>Submit complaints to competent privacy authorities.</li>
+    </ul>
+
+    <p>
+      Specific rights and procedures
+      may depend on the user's country
+      or region and applicable laws.
+    </p>
+
+    <h4>5.4 Local Data and Account Deletion</h4>
+
+    <p>
+      Users may directly manage
+      locally stored comparison records
+      and preferences
+      through supported App functionality
+      or Android application storage settings.
+    </p>
+
+    <p>
+      Because the Developer does not operate
+      a separate user account system
+      for the App,
+      there is no separate
+      Developer-operated account deletion procedure.
+    </p>
+
+    <p>
+      Users may nevertheless exercise
+      applicable privacy rights
+      concerning information voluntarily
+      provided when contacting the Developer.
+    </p>
+
+    <h4>5.5 Third-Party Privacy Requests</h4>
+
+    <p>
+      For information independently processed
+      by advertising or platform providers,
+      users may consult
+      the relevant providers'
+      official privacy resources
+      and privacy request procedures.
+    </p>
+
+    <ul>
+
+      <li>
+        <a
+          href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+          target="_blank"
+          rel="noopener noreferrer">
+          Unity Privacy and User Rights
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="https://www.facebook.com/privacy/policy/"
+          target="_blank"
+          rel="noopener noreferrer">
+          Meta Privacy Policy and User Rights
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="https://policies.google.com/privacy"
+          target="_blank"
+          rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- ========================================== -->
+    <!-- 6. CHILDREN'S PRIVACY AND AGE SIGNALS       -->
+    <!-- ========================================== -->
+
+    <h3>6. Children's Privacy and Age-Related Safeguards</h3>
+
+    <p>
+      Poker Hand Guide is a poker rules
+      reference and hand comparison utility
+      and is not specifically designed
       for children under 13.
     </p>
 
     <p>
-      The App is intended
-      as a general poker rules
-      reference and hand comparison
-      utility.
-    </p>
-
-    <p>
       The Developer does not knowingly
-      design the App to directly
-      collect personal information
-      from children under 13.
+      require children's names,
+      contact information, addresses,
+      school information,
+      or other directly identifying
+      personal information
+      to provide core App functionality.
     </p>
 
     <p>
-      If a parent or guardian
-      believes that a child's
-      personal information has
-      been improperly processed
-      in connection with the App,
-      they may contact the
-      Developer for review.
+      Because the App concerns poker-related
+      educational information,
+      users must comply with
+      applicable local laws,
+      the App's content rating,
+      Google Play eligibility requirements,
+      and any applicable parental restrictions.
     </p>
 
+    <p>
+      Additional protections may apply
+      depending on the actual target audience,
+      distribution region,
+      applicable laws,
+      Google Play Families policies,
+      and advertising service requirements.
+    </p>
 
-    <h3>7. No Gambling or Betting Services</h3>
+    <h4>6.1 Google Play Age Signals API</h4>
+
+    <p>
+      The App may use the
+      Google Play Age Signals API
+      to support compliance with applicable laws
+      and the provision of
+      age-appropriate App experiences.
+    </p>
+
+    <p>
+      Age ranges, age-related status information,
+      and related signals provided by Google Play
+      are processed locally on users' devices
+      to the extent necessary
+      for these purposes.
+    </p>
+
+    <p>
+      Availability and contents
+      of age-related signals
+      may depend on the user's region,
+      Google Play account status,
+      platform settings,
+      and applicable laws.
+    </p>
+
+    <h4>6.2 Age Checks and Protective Measures</h4>
+
+    <p>
+      The App is designed to apply
+      age-related protective measures
+      intended to reduce
+      inappropriate advertising exposure
+      for underage users.
+    </p>
+
+    <p>
+      When a user is identified
+      as under 18 years of age,
+      or when required age confirmation
+      cannot be completed,
+      the App is designed to restrict
+      application-initiated advertising SDK
+      initialization calls,
+      advertisement requests,
+      and advertisement displays
+      while the applicable restriction remains.
+    </p>
+
+    <p>
+      Protective restrictions may also apply
+      while age confirmation is pending,
+      when age signals are unavailable,
+      or when an error occurs
+      during the age confirmation process.
+    </p>
+
+    <p>
+      If confirmation through Google Play
+      is unavailable,
+      the App may ask users
+      to confirm whether they are adults,
+      where permitted by applicable laws
+      and platform requirements.
+    </p>
+
+    <p>
+      Self-reported age confirmation
+      does not replace any separate
+      age verification procedure
+      required by applicable law
+      or platform requirements.
+    </p>
+
+    <p>
+      Advertising availability
+      in environments where age confirmation
+      is not required may depend on
+      applicable laws,
+      platform requirements,
+      and the App's protection settings.
+    </p>
 
     <div class="notice">
+
+      <strong>
+        Core Functionality During Advertising Restrictions
+      </strong>
+
       <p>
-        Poker Hand Guide is a
-        reference and educational utility.
+        When age confirmation is incomplete
+        or advertising functionality is restricted,
+        supported reference and comparison features
+        are designed to remain available,
+        subject to applicable laws
+        and platform eligibility requirements.
       </p>
 
       <p>
-        It does not offer:
+        These protections do not change
+        the App's content rating,
+        legal minimum age requirements,
+        or platform eligibility requirements.
       </p>
 
-      <ul>
-        <li>Real-money betting</li>
-        <li>Gambling transactions</li>
-        <li>Casino services</li>
-        <li>Cash prizes or cash rewards</li>
-        <li>Deposits or withdrawals</li>
-        <li>Wagering of money or valuable items</li>
-        <li>Guaranteed winning predictions</li>
-      </ul>
+      <p>
+        Confirmation of adult status
+        within the App does not establish
+        legal eligibility to gamble,
+        place monetary wagers,
+        enter casinos,
+        or participate in gambling-related services.
+      </p>
+
+    </div>
+
+    <h4>6.3 Purpose and Limitations of Age Information Use</h4>
+
+    <div class="notice">
+
+      <strong>
+        Purpose Limitation of Age-Related Information
+      </strong>
+
+      <p>
+        The Developer processes age-related information
+        received through the Google Play Age Signals API
+        solely for compliance with applicable laws
+        and the provision of age-appropriate
+        App experiences,
+        and does not use such information
+        for any other purpose.
+      </p>
+
+      <p>
+        The App's age-related protective measures
+        include restrictions on advertising exposure
+        for underage users,
+        as described in Section 6.2.
+      </p>
+
+      <p>
+        Such information is not used
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, tracking,
+        user profiling, analytics,
+        or unrelated commercial purposes.
+      </p>
+
     </div>
 
     <p>
-      The App is designed solely
-      to provide information
-      about poker hand rankings,
-      poker rules, and
-      comparisons of selected
+      The Developer applies the following
+      privacy principles when processing
+      age-related information:
+    </p>
+
+    <ul>
+
+      <li>
+        No direct collection
+        of exact dates of birth,
+        government identification numbers,
+        identity documents,
+        or identity document photographs
+        for age confirmation.
+      </li>
+
+      <li>
+        No transmission of age signals
+        to a separate Developer-operated server.
+      </li>
+
+      <li>
+        No separate user age database
+        for storing Google Play Age Signals information.
+      </li>
+
+      <li>
+        No direct provision of age signals
+        or age-related status
+        to Unity LevelPlay,
+        Meta Audience Network,
+        or other advertising networks.
+      </li>
+
+      <li>
+        No disclosure of age signals
+        to other third parties
+        except where required by applicable law.
+      </li>
+
+      <li>
+        No use of age signals
+        for advertising targeting
+        or personalized advertisement selection.
+      </li>
+
+      <li>
+        No use of age signals
+        for marketing,
+        user tracking,
+        or commercial user profiling.
+      </li>
+
+      <li>
+        No use of age signals
+        for general service analytics,
+        user behavior analytics,
+        or usage statistics.
+      </li>
+
+      <li>
+        No use of age signals
+        to analyze advertising revenue,
+        click-through rates,
+        or advertising performance by age group.
+      </li>
+
+      <li>
+        No use of age signals
+        for advertising revenue optimization
+        or commercial user segmentation.
+      </li>
+
+      <li>
+        No use of age signals
+        to commercially optimize
+        advertising frequency,
+        placement,
+        or profitability.
+      </li>
+
+      <li>
+        No sale, rental,
+        or commercial distribution
+        of age-related information.
+      </li>
+
+      <li>
+        No combination of age signals
+        with poker card selections,
+        hand rankings,
+        comparison results,
+        or comparison histories
+        to create commercial user profiles.
+      </li>
+
+      <li>
+        No use of age signals
+        to analyze actual gambling behavior,
+        betting preferences,
+        wagering tendencies,
+        or gambling participation likelihood.
+      </li>
+
+      <li>
+        No use of age signals
+        to infer financial circumstances,
+        gambling-related financial risks,
+        or commercial purchasing characteristics.
+      </li>
+
+      <li>
+        No use of age signals
+        to select or promote
+        gambling services,
+        casinos,
+        betting platforms,
+        or monetary wagering opportunities.
+      </li>
+
+      <li>
+        No provision of age signals
+        to gambling operators,
+        casino operators,
+        betting service providers,
+        or financial institutions
+        for commercial purposes.
+      </li>
+
+      <li>
+        No use of age signals
+        to commercially manipulate
+        poker hand rankings,
+        card comparison results,
+        or reference information.
+      </li>
+
+      <li>
+        No use of age signals
+        for AI model training
+        or commercial data product development.
+      </li>
+
+      <li>
+        No use of age signals
+        as proof of legal identity
+        or legal eligibility
+        to participate in gambling activities.
+      </li>
+
+      <li>
+        Processing is limited
+        to what is necessary
+        for legal compliance
+        and age-appropriate user protection.
+      </li>
+
+    </ul>
+
+    <h4>6.4 Age Confirmation and Advertising Consent</h4>
+
+    <p>
+      Age confirmation and
+      age-related protective measures
+      are separate from consent procedures
+      concerning advertising-related
+      personal information processing.
+    </p>
+
+    <p>
+      Confirmation of adult status
+      does not satisfy
+      separate advertising consent requirements
+      imposed by applicable laws.
+    </p>
+
+    <p>
+      Where prior consent,
+      opt-out mechanisms,
+      or other privacy choices are required,
+      those requirements and users' choices
+      must be respected.
+    </p>
+
+    <h4>6.5 Parents and Legal Guardians</h4>
+
+    <p>
+      Parents and legal guardians
+      may use available Android
+      and Google Play parental controls
+      and access restrictions.
+    </p>
+
+    <p>
+      Parents and guardians should
+      consider the App's poker-related
+      reference content,
+      applicable content ratings,
+      and local eligibility requirements
+      when managing children's access.
+    </p>
+
+    <p>
+      If a parent or guardian believes
+      that a child's personal information
+      has been improperly processed
+      in connection with the App,
+      they may contact the Developer
+      using the contact information
+      described in Section 12.
+    </p>
+
+    <p>
+      The Developer will review
+      appropriate protective and deletion measures
+      in accordance with applicable laws
+      and available procedures.
+    </p>
+
+    <h4>6.6 Official Google Privacy Resources</h4>
+
+    <ul>
+
+      <li>
+        <a
+          href="https://policies.google.com/privacy"
+          target="_blank"
+          rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="https://developer.android.com/google/play/age-signals/overview"
+          target="_blank"
+          rel="noopener noreferrer">
+          Google Play Age Signals API Documentation
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- ========================================== -->
+    <!-- 7. NO GAMBLING OR BETTING SERVICES         -->
+    <!-- ========================================== -->
+
+    <h3>7. No Gambling or Betting Services</h3>
+
+    <h4>7.1 Nature of the App</h4>
+
+    <p>
+      Poker Hand Guide is an educational
+      reference and card combination
+      comparison utility.
+    </p>
+
+    <p>
+      The App provides supported information
+      concerning poker hand rankings,
+      poker rules,
+      and comparisons of selected
       card combinations.
     </p>
 
+    <div class="notice">
+
+      <strong>
+        No Real-Money Gambling Functionality
+      </strong>
+
+      <p>
+        The App does not offer:
+      </p>
+
+      <ul>
+        <li>Real-money betting.</li>
+        <li>Gambling transactions.</li>
+        <li>Casino services.</li>
+        <li>Cash prizes or cash rewards.</li>
+        <li>Deposits or withdrawals.</li>
+        <li>Wagering of money or valuable items.</li>
+        <li>Management of actual gambling accounts.</li>
+        <li>Processing of gambling-related payments.</li>
+        <li>Guaranteed winning predictions.</li>
+        <li>Guaranteed financial returns.</li>
+      </ul>
+
+    </div>
+
     <p>
-      The App does not facilitate
-      participation in gambling
-      activities or transactions.
+      The App does not provide
+      functionality for users
+      to place monetary wagers
+      or conduct gambling transactions.
     </p>
 
+    <h4>7.2 Distinction Between Card Comparison and Gambling</h4>
+
+    <p>
+      Selecting and comparing card combinations
+      within the App is intended
+      to help users understand
+      supported poker hand ranking rules.
+    </p>
+
+    <p>
+      Comparison results do not represent
+      actual gambling transactions,
+      monetary gains,
+      legally recognized gambling outcomes,
+      or guaranteed future winning results.
+    </p>
+
+    <p>
+      The App does not use
+      poker hand comparison information
+      to recommend monetary wager amounts
+      or direct users to gambling transactions.
+    </p>
+
+    <h4>7.3 Responsible and Lawful Use</h4>
+
+    <div class="warning">
+
+      <strong>
+        Educational Information Only
+      </strong>
+
+      <p>
+        Poker hand ranking information
+        and comparison results
+        should not be treated
+        as guarantees of success
+        in actual card games
+        or gambling activities.
+      </p>
+
+      <p>
+        The App does not encourage
+        users to participate in gambling,
+        increase wagering amounts,
+        recover gambling losses,
+        or pursue financial returns
+        through gambling.
+      </p>
+
+      <p>
+        Users are responsible for complying
+        with applicable local laws
+        and restrictions concerning
+        poker and gambling-related activities.
+      </p>
+
+    </div>
+
+    <h4>7.4 No Affiliation with Gambling Operators</h4>
+
+    <p>
+      The App is independently developed
+      by JCraft Studio.
+    </p>
+
+    <p>
+      Unless expressly stated,
+      the App does not represent
+      and is not officially affiliated with
+      casinos, gambling operators,
+      online betting services,
+      poker tournament organizers,
+      or gambling regulatory authorities.
+    </p>
+
+    <p>
+      References to general poker rules,
+      hand names, and card combinations
+      are intended for educational
+      and reference purposes.
+    </p>
+
+    <p>
+      Such references do not imply
+      official approval,
+      certification,
+      sponsorship,
+      or commercial endorsement
+      by any gambling-related organization.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 8. SECURITY AND DATA RETENTION             -->
+    <!-- ========================================== -->
 
     <h3>8. Security and Data Retention</h3>
 
+    <h4>8.1 Data Security</h4>
+
     <p>
-      JCraft Studio makes reasonable
-      efforts to provide a safe
-      and reliable application.
+      JCraft Studio makes reasonable efforts
+      to provide a safe and reliable application
+      and minimize unnecessary information
+      processing and permission requests.
     </p>
 
     <p>
-      Local app data remains
-      on the user's device
-      until it is deleted
-      through supported controls
-      or removed with app data,
-      subject to device backup behavior.
+      Local App records may be managed
+      using supported Android security mechanisms,
+      including app-specific storage
+      and access controls.
     </p>
 
     <p>
-      Advertising providers may
-      retain information according
-      to their own retention
-      schedules and legal obligations.
+      Advertising and related platform communications
+      may use security mechanisms provided
+      by the relevant services
+      and Android operating system safeguards.
     </p>
 
     <p>
-      Security measures related
-      to third-party advertising
-      services are governed by
-      the relevant providers'
-      technical and organizational
-      safeguards.
+      No method of electronic storage
+      or internet communication
+      can be guaranteed to be completely secure.
     </p>
 
     <p>
-      No method of electronic
-      storage or data transmission
-      can be guaranteed to be
-      completely secure.
+      Data loss or exposure may result from
+      device loss, malicious software,
+      operating system vulnerabilities,
+      storage failures,
+      or user errors.
     </p>
 
+    <p>
+      Users are encouraged to maintain
+      appropriate device security,
+      operating system updates,
+      and App updates.
+    </p>
+
+    <p>
+      These notices do not exclude
+      privacy protection obligations
+      imposed on the Developer
+      by applicable law.
+    </p>
+
+    <h4>8.2 Local Data Retention</h4>
+
+    <p>
+      Locally stored App preferences
+      and supported comparison records
+      may remain on the user's device
+      until deleted through supported controls
+      or removed with App data.
+    </p>
+
+    <p>
+      Device backup and restoration behavior
+      may affect whether previously
+      stored information can be restored.
+    </p>
+
+    <p>
+      Because the Developer does not operate
+      a separate server for storing
+      users' poker hand comparison records,
+      locally deleted or lost records
+      cannot be directly recovered
+      from such a Developer-operated server.
+    </p>
+
+    <h4>8.3 Age Information Retention</h4>
+
+    <p>
+      Age-related information is processed locally
+      to the extent necessary
+      for compliance with applicable laws
+      and age-appropriate App experiences.
+    </p>
+
+    <p>
+      Status information necessary
+      for applying age-related safeguards
+      may be maintained locally
+      for the period necessary
+      for those purposes.
+    </p>
+
+    <p>
+      The Developer does not operate
+      a separate external server
+      or user age database
+      for storing Google Play Age Signals information.
+    </p>
+
+    <h4>8.4 Third-Party Data Retention</h4>
+
+    <p>
+      Information independently processed
+      by Unity, Meta, Google,
+      and related service providers
+      is retained and deleted
+      in accordance with
+      their respective privacy policies,
+      retention practices,
+      and applicable legal obligations.
+    </p>
+
+    <p>
+      Clearing App data
+      or uninstalling the App
+      does not necessarily delete
+      information already retained
+      by third-party services.
+    </p>
+
+    <p>
+      Users may consult the relevant providers'
+      official privacy request procedures.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 9. DISCLAIMER AND LIABILITY                -->
+    <!-- ========================================== -->
 
     <h3>9. Disclaimer and Limitation of Liability</h3>
+
+    <h4>9.1 Accuracy and Reference Information</h4>
 
     <p>
       Poker Hand Guide provides
       general reference information
-      regarding poker hand rankings
-      and comparison rules.
+      concerning poker hand rankings
+      and supported comparison rules.
     </p>
 
     <p>
-      The Developer aims to maintain
-      accurate information but
-      does not guarantee that
-      all content will be
-      error-free or suitable
-      for every purpose.
+      The Developer seeks to maintain
+      accurate and useful information.
     </p>
 
     <p>
-      Users should independently
-      verify important information
-      before making decisions
-      based on the App.
+      However, the Developer does not guarantee
+      that every description,
+      hand ranking,
+      comparison result,
+      or rule explanation
+      will be error-free or suitable
+      for every particular purpose.
     </p>
+
+    <h4>9.2 Differences Between Poker Rules</h4>
+
+    <p>
+      Poker rules and hand evaluation methods
+      may vary according to
+      game variants,
+      tournament rules,
+      house rules,
+      wild card rules,
+      tie-breaking methods,
+      and other applicable conditions.
+    </p>
+
+    <p>
+      Information displayed by the App
+      may not reflect every rule variation
+      or tournament-specific requirement.
+    </p>
+
+    <p>
+      Users should independently verify
+      relevant rules and comparison results
+      before relying on the App
+      for important decisions.
+    </p>
+
+    <h4>9.3 No Financial or Winning Guarantees</h4>
+
+    <p>
+      Poker hand rankings
+      and selected card comparison results
+      do not establish the outcome
+      of future card distributions,
+      actual games,
+      or financial transactions.
+    </p>
+
+    <p>
+      The App does not guarantee
+      winnings, profits,
+      monetary rewards,
+      prevention of financial losses,
+      or successful gambling outcomes.
+    </p>
+
+    <p>
+      Information provided by the App
+      is not financial advice,
+      investment advice,
+      gambling advice,
+      or professional legal advice.
+    </p>
+
+    <h4>9.4 Technical Limitations</h4>
+
+    <p>
+      App behavior and comparison results
+      may be affected by factors including:
+    </p>
+
+    <ul>
+      <li>Incorrect card selections.</li>
+      <li>Incomplete or invalid card combinations.</li>
+      <li>Differences between supported game rules.</li>
+      <li>Different hand evaluation or tie-breaking rules.</li>
+      <li>Application software errors.</li>
+      <li>Operating system compatibility issues.</li>
+      <li>Device failures or insufficient storage.</li>
+      <li>Deletion or loss of local comparison records.</li>
+      <li>Third-party service interruptions.</li>
+      <li>Other technical or environmental factors.</li>
+    </ul>
+
+    <p>
+      Users should independently verify
+      important reference information
+      and relevant comparison results.
+    </p>
+
+    <h4>9.5 User Responsibilities</h4>
+
+    <p>
+      Users must comply with applicable laws
+      and respect third-party rights
+      when accessing or using the App.
+    </p>
+
+    <p>
+      The App is not intended
+      to facilitate unlawful gambling,
+      fraudulent activities,
+      unauthorized financial transactions,
+      or other unlawful conduct.
+    </p>
+
+    <p>
+      Users should not rely on
+      the App's comparison results
+      as a basis for risking money
+      or valuable property.
+    </p>
+
+    <h4>9.6 Limitation of Liability</h4>
 
     <p>
       To the extent permitted
       by applicable law,
-      the Developer limits liability
-      arising from reliance on
-      informational content.
+      the App is provided on an
+      "as is" and "as available" basis.
     </p>
 
     <p>
-      Nothing in this section
-      limits liability that
-      cannot legally be excluded
-      or mandatory consumer rights.
+      Responsibility for losses or disputes
+      arising from reliance on
+      reference information,
+      incorrect user inputs,
+      rule differences,
+      technical errors,
+      external gambling activities,
+      or third-party services
+      is determined under applicable law
+      and the specific circumstances involved.
     </p>
 
+    <p>
+      Developer liability may be limited
+      only to the extent permitted
+      by applicable law.
+    </p>
+
+    <p>
+      Nothing in this Privacy Policy
+      excludes or restricts
+      mandatory consumer rights,
+      mandatory privacy protection obligations,
+      or Developer liability
+      that cannot lawfully be excluded
+      or restricted.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 10. COPYRIGHT AND INTELLECTUAL PROPERTY    -->
+    <!-- ========================================== -->
 
     <h3>10. Copyright and Intellectual Property</h3>
 
+    <h4>10.1 Original App Materials</h4>
+
     <p>
-      Original code, interface
-      designs, and text created
-      independently for the App
+      Rights in original software code,
+      user interface designs,
+      graphical elements,
+      layouts, icons, text,
+      and other independently created
+      App and webpage materials
       belong to JCraft Studio
-      or their respective
-      lawful rights holders.
+      or their respective lawful rights holders.
     </p>
 
     <p>
-      Third-party trademarks,
-      logos, and copyrighted
-      materials remain the
-      property of their
-      respective owners.
+      Unauthorized reproduction,
+      redistribution, or commercial use
+      of original materials
+      may infringe intellectual property rights
+      unless permitted by applicable law
+      or relevant licenses.
+    </p>
+
+    <h4>10.2 General Poker Rules and Card Symbols</h4>
+
+    <p>
+      The Developer does not claim
+      exclusive ownership
+      of general poker rules,
+      standard poker hand names,
+      ordinary card ranks,
+      traditional card suit symbols,
+      general hand ranking concepts,
+      or commonly used card comparison methods.
     </p>
 
     <p>
-      The App does not claim
-      ownership of third-party
-      intellectual property.
+      Such concepts are distinguished
+      from independently created
+      original software implementations,
+      original illustrations,
+      interface designs,
+      and explanatory materials.
     </p>
+
+    <h4>10.3 User-Generated Information</h4>
+
+    <p>
+      The Developer does not claim
+      separate ownership of users'
+      selected card combinations
+      or locally generated
+      comparison records.
+    </p>
+
+    <p>
+      Users must respect
+      applicable third-party rights
+      when using, copying,
+      or sharing App-related content.
+    </p>
+
+    <h4>10.4 Third-Party Technologies and Trademarks</h4>
+
+    <p>
+      Flutter, Android, Google Play,
+      Unity, Unity LevelPlay,
+      Unity Ads, ironSource Ads,
+      Unity AdQuality,
+      Meta, Meta Audience Network,
+      and other third-party technologies,
+      trademarks, and materials
+      remain the property
+      of their respective lawful rights holders
+      and are subject to applicable licenses.
+    </p>
+
+    <p>
+      References to third-party technologies
+      and services are intended
+      to identify relevant functionality
+      and do not imply
+      official endorsement or sponsorship.
+    </p>
+
+    <h4>10.5 Intellectual Property Inquiries</h4>
 
     <p>
       Intellectual property concerns
-      may be submitted to the
-      Developer for review.
+      may be submitted to the Developer
+      using the contact information
+      described in Section 12.
     </p>
 
+    <p>
+      The Developer will review
+      relevant concerns in accordance with
+      applicable laws and procedures.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 11. POLICY CHANGES                         -->
+    <!-- ========================================== -->
 
     <h3>11. Changes to This Policy</h3>
 
     <p>
-      This Privacy Policy may
-      be updated to reflect
-      changes in app features,
-      advertising services,
-      applicable laws,
-      or platform policies.
+      This Privacy Policy may be updated
+      to reflect changes including:
+    </p>
+
+    <ul>
+      <li>Applicable privacy and data protection laws.</li>
+      <li>Google Play policies and platform requirements.</li>
+      <li>Supported poker hand reference functionality.</li>
+      <li>Card comparison features and evaluation rules.</li>
+      <li>Local data storage and history management.</li>
+      <li>Advertising SDKs and advertising networks.</li>
+      <li>Advertising formats and display mechanisms.</li>
+      <li>Age-related information processing.</li>
+      <li>Age-related protective measures.</li>
+      <li>App permissions and privacy controls.</li>
+      <li>Third-party service configurations.</li>
+    </ul>
+
+    <p>
+      Updated versions of this Privacy Policy
+      will be published on this page
+      with a revised last-updated date.
     </p>
 
     <p>
-      Updated versions will
-      be published on this page
-      with a revised
-      last-updated date.
+      Where required by applicable law,
+      material changes must involve
+      appropriate additional notice
+      or consent procedures.
     </p>
 
+    <p>
+      If future App versions introduce
+      Developer-operated user accounts,
+      cloud synchronization,
+      external user data storage,
+      analytics tools,
+      or additional personal information processing,
+      this Privacy Policy will be reviewed
+      and updated to reflect
+      actual information processing practices.
+    </p>
+
+    <p>
+      If actual information processing,
+      advertising SDK configurations,
+      age-related safeguards,
+      or App permissions change,
+      applicable Google Play Data safety disclosures
+      will also be reviewed and updated
+      to reflect the actual App configuration.
+    </p>
+
+    <p>
+      This revision reflects
+      Unity LevelPlay and
+      Meta Audience Network integration,
+      Google Play Age Signals API,
+      limitations on age-related information use,
+      protection of local poker comparison records,
+      international data processing,
+      privacy rights,
+      and clarification of
+      non-gambling App functionality.
+    </p>
+
+    <p class="meta">
+      Previous Update: November 5, 2026
+    </p>
+
+    <p>
+      <strong>
+        Last Updated: December 4, 2026
+      </strong>
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 12. DEVELOPER CONTACT                      -->
+    <!-- ========================================== -->
 
     <h3>12. Developer Information and Contact</h3>
 
     <div class="info-box">
+
       <p>
         <strong>Developer:</strong>
         JCraft Studio
@@ -849,107 +3193,292 @@
 
       <p>
         <strong>Contact:</strong>
-        Please refer to the
-        developer contact information
-        on the Google Play Store
-        listing for this App.
+        Please refer to the Developer
+        contact information displayed
+        on the App's Google Play Store listing.
       </p>
+
+      <p>
+        Google Play Store →
+        Relevant App listing →
+        App support or Developer contact
+      </p>
+
     </div>
+
+    <p>
+      Users may contact the Developer
+      for inquiries concerning:
+    </p>
+
+    <ul>
+      <li>This Privacy Policy.</li>
+      <li>Personal information processing.</li>
+      <li>Local data management and deletion.</li>
+      <li>Poker hand comparison records.</li>
+      <li>Advertising-related privacy concerns.</li>
+      <li>Age-related information and safeguards.</li>
+      <li>Children's and underage users' privacy.</li>
+      <li>Exercise of applicable privacy rights.</li>
+      <li>Poker hand ranking or comparison errors.</li>
+      <li>App functionality and technical errors.</li>
+      <li>Copyright and intellectual property concerns.</li>
+    </ul>
+
+    <p>
+      Contact information and inquiry contents
+      voluntarily provided by users
+      may be processed to the extent necessary
+      to respond to inquiries
+      and comply with applicable legal obligations.
+    </p>
+
+    <p>
+      Inquiry-related information
+      may be retained for the period necessary
+      to respond to inquiries
+      and fulfill applicable legal obligations.
+    </p>
+
+    <p>
+      Users should avoid sending unnecessary
+      identity documents,
+      government identification numbers,
+      account passwords,
+      financial account information,
+      gambling account credentials,
+      actual wagering records,
+      or another person's personal information
+      when submitting inquiries.
+    </p>
+
+    <p>
+      The Developer contact channel
+      is intended for App-related
+      and privacy-related inquiries.
+    </p>
+
+    <p>
+      It does not provide gambling account support,
+      casino services, monetary transaction services,
+      betting recommendations,
+      or gambling-related financial advice.
+    </p>
+
+    <p>
+      For information independently processed
+      by Unity, Meta, Google,
+      or other third-party providers,
+      users may consult
+      the relevant providers'
+      official privacy request procedures.
+    </p>
+
+    <p class="meta">
+      This Privacy Policy describes
+      the App's information processing
+      and privacy practices
+      and does not restrict privacy rights
+      guaranteed by applicable laws.
+    </p>
+
+    <a class="top-link" href="#top">
+      Back to top
+    </a>
 
   </section>
 
-
-  <div class="section-divider"></div>
-
+  <div
+    class="section-divider"
+    id="language-divider"
+    aria-hidden="true">
+  </div>
 
   <!-- ========================================== -->
   <!-- KOREAN VERSION                             -->
   <!-- ========================================== -->
 
-  <section id="ko" lang="ko">
+  <section
+    id="ko"
+    lang="ko"
+    aria-label="한국어 개인정보처리방침">
 
     <h2>개인정보처리방침</h2>
 
     <p>
       본 개인정보처리방침은
-      Poker Hand Guide(초보자 포커 가이드)
-      앱 이용 과정에서 개인정보 및
-      관련 정보가 처리되는 방법을
-      안내합니다.
+      Poker Hand Guide
+      (초보자 포커 가이드, 이하 "앱")
+      이용 과정에서 개인정보 및 관련 정보가
+      처리되는 방식을 설명합니다.
     </p>
 
     <p>
       본 앱은 JCraft Studio
       (이하 "개발자")에서
-      개발하고 제공합니다.
+      독립적으로 개발하고 제공합니다.
     </p>
 
     <p>
       개발자는 이용자의 개인정보 보호를
       중요하게 생각하며,
-      앱 기능 제공에 필요한
-      정보 처리를 최소화하고자 합니다.
+      포커 족보 확인, 규칙 참고 및
+      카드 조합 비교 기능을 제공하는 과정에서
+      불필요한 개인정보 처리를
+      최소화하고자 합니다.
     </p>
 
     <div class="notice">
-      <p><strong>중요 안내</strong></p>
+
+      <strong>중요 안내</strong>
 
       <p>
         Poker Hand Guide는
-        포커 족보 확인과
+        포커 족보 확인 및
         카드 조합 비교를 위한
-        규칙 참고용 도구입니다.
+        교육용·참고용 유틸리티입니다.
       </p>
 
       <p>
-        본 앱은 실제 금전 거래,
-        베팅, 도박, 카지노 서비스,
-        현금 보상 또는 승부 예측
-        서비스를 제공하지 않습니다.
+        본 앱은 실제 금전 베팅,
+        도박 거래, 카지노 서비스,
+        현금 보상,
+        금전이나 가치 있는 물품을 건 베팅 또는
+        승리를 보장하는 예측 서비스를
+        제공하지 않습니다.
       </p>
 
       <p>
         이용자는 본 앱을 통해
-        금전이나 경제적 가치가
-        있는 물건을 걸고
-        베팅할 수 없습니다.
+        실제 금전 또는 경제적 가치가 있는
+        물품을 걸고 베팅할 수 없습니다.
       </p>
+
+      <p>
+        본 앱은 금융 자문,
+        도박 관련 자문,
+        베팅 권유 또는
+        도박을 통한 금전적 수익 획득 전략을
+        제공하기 위한 서비스가 아닙니다.
+      </p>
+
     </div>
 
+    <div class="info-box">
+
+      <strong>개인정보 처리 핵심 안내</strong>
+
+      <ul>
+
+        <li>
+          앱은 별도의 회원가입이나
+          개발자 운영 사용자 계정을
+          요구하지 않습니다.
+        </li>
+
+        <li>
+          선택한 포커 카드 조합,
+          지원되는 비교 기록 및
+          앱 환경설정은 이용자의 기기 내부에서
+          처리되거나 저장됩니다.
+        </li>
+
+        <li>
+          개발자는 이용자의 포커 패 비교 기록을
+          수집하기 위한 별도의 서버를
+          운영하지 않습니다.
+        </li>
+
+        <li>
+          광고 기능이 활성화된 배포본에서는
+          Unity LevelPlay를
+          광고 미디에이션 플랫폼으로 사용하고,
+          Meta Audience Network를
+          광고 제공 네트워크로 사용합니다.
+        </li>
+
+        <li>
+          본 앱은 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위해
+          Google Play Age Signals API를
+          이용할 수 있습니다.
+        </li>
+
+        <li>
+          연령 관련 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 프로파일링,
+          분석 또는 연령별 광고 수익 분석에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          포커 패 비교 정보는
+          실제 도박 행동, 베팅 성향,
+          경제적 상황 또는
+          상업적인 이용자 특성 분석에
+          사용하지 않습니다.
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 1. INFORMATION COLLECTION                  -->
+    <!-- ========================================== -->
 
     <h3>1. 개인정보 수집 여부</h3>
 
+    <h4>1.1 개발자가 직접 요구하지 않는 개인정보</h4>
+
     <p>
-      Poker Hand Guide는
-      회원가입이나 로그인을
+      Poker Hand Guide는 별도의 회원가입이나
+      개발자 운영 서비스에 대한 로그인을
       요구하지 않습니다.
     </p>
 
     <p>
-      본 앱은 다음과 같은
-      개인정보를 직접
-      입력받도록 설계되지 않았습니다.
+      본 앱은 기본적인 기능을 제공하기 위해
+      다음 정보를 직접 요구하지 않습니다.
     </p>
 
     <ul>
-      <li>이름</li>
+      <li>이용자의 실제 이름</li>
       <li>이메일 주소</li>
       <li>전화번호</li>
-      <li>주소</li>
-      <li>주민등록번호 등 고유식별정보</li>
-      <li>결제 및 금융정보</li>
+      <li>거주지 주소</li>
+      <li>정확한 생년월일</li>
+      <li>주민등록번호 및 기타 고유식별정보</li>
+      <li>신분증 또는 신분증 사진</li>
+      <li>결제 카드 정보</li>
+      <li>금융 계좌 및 은행 관련 정보</li>
       <li>정확한 위치정보</li>
+      <li>연락처, 문자 메시지 및 통화 기록</li>
+      <li>도박 서비스 계정 및 인증정보</li>
+      <li>실제 베팅 및 도박 거래 기록</li>
+      <li>개인의 금융자산 및 소득 정보</li>
     </ul>
 
     <p>
-      다만 앱 기능 제공을 위해
-      일부 비계정성 데이터가
-      사용자 기기 내부에
-      저장될 수 있습니다.
+      앱에는 포커 패 비교 기록을 관리하기 위한
+      별도의 개발자 운영 회원가입,
+      로그인 또는 클라우드 동기화 기능이
+      제공되지 않습니다.
+    </p>
+
+    <h4>1.2 기기 내부에서 처리되는 앱 정보</h4>
+
+    <p>
+      지원되는 기능과 이용자의 환경설정에 따라
+      다음 정보가 기기 내부에서
+      처리되거나 저장될 수 있습니다.
     </p>
 
     <div class="info-box">
+
       <ul>
+
         <li>
           선택한 언어
         </li>
@@ -959,383 +3488,1691 @@
         </li>
 
         <li>
-          최근 포커 패 비교 기록
+          이용자가 선택한 포커 카드 조합
         </li>
 
         <li>
-          기타 앱 설정 복원에
-          필요한 정보
+          지원되는 최근 포커 패 비교 기록
         </li>
+
+        <li>
+          지원되는 포커 패 비교 결과
+        </li>
+
+        <li>
+          기타 앱 설정 복원에 필요한 정보
+        </li>
+
       </ul>
+
     </div>
 
     <p>
-      이러한 정보는
-      개발자가 운영하는
-      별도의 서버로
-      자동 업로드되지 않습니다.
+      이러한 정보는 이용자가 요청한
+      포커 족보 참고 및 카드 조합 비교 기능을
+      제공하고 앱 환경설정을 유지하기 위해
+      사용됩니다.
     </p>
 
     <p>
-      단, 제3자 광고 서비스는
-      광고 제공 과정에서
-      일부 기기 및 광고 관련
-      정보를 별도로 처리할 수 있습니다.
+      해당 정보는 개발자가 운영하는
+      별도의 서버로 자동 업로드되지 않습니다.
     </p>
 
+    <h4>1.3 광고 관련 기술 정보</h4>
+
+    <p>
+      광고 기능이 활성화된 배포본에 포함된
+      제3자 광고 서비스는
+      일부 기기 정보와 광고 관련 기술 정보를
+      독립적으로 처리할 수 있습니다.
+    </p>
+
+    <p>
+      광고 ID, IP 주소 및 기타 온라인 식별정보는
+      적용되는 법령에 따라
+      개인정보에 해당할 수 있습니다.
+    </p>
+
+    <p>
+      광고 서비스의 정보 처리 방식은
+      제2조에서 별도로 설명합니다.
+    </p>
+
+    <h4>1.4 연령 관련 정보</h4>
+
+    <p>
+      본 앱은 관련 법령 준수 및
+      연령에 적합한 앱 이용 환경 제공을 위해
+      Google Play Age Signals API에서
+      제공하는 연령대, 연령 관련 상태 및
+      관련 신호를 필요한 범위에서
+      처리할 수 있습니다.
+    </p>
+
+    <p>
+      Google Play를 통한 연령 확인이
+      불가능한 경우에는 관련 법령 및
+      플랫폼 요구사항이 허용하는 범위에서
+      이용자에게 성인 여부를 직접
+      확인하도록 요청할 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 연령 확인을 위해
+      정확한 생년월일, 주민등록번호,
+      신분증 또는 신분증 사진을
+      직접 요구하지 않습니다.
+    </p>
+
+    <p>
+      연령 관련 정보의 이용 목적과 제한은
+      제6조에서 설명합니다.
+    </p>
+
+    <h4>1.5 포커 패 비교 정보의 개인정보 보호</h4>
+
+    <div class="notice">
+
+      <strong>
+        카드 조합 비교 기록의 상업적 활용 제한
+      </strong>
+
+      <p>
+        개발자는 이용자가 선택한 카드,
+        포커 족보, 비교 결과 또는
+        기기에 저장된 비교 기록을 이용하여
+        실제 도박 행동이나 베팅 성향을
+        분석하지 않습니다.
+      </p>
+
+      <p>
+        이러한 정보는 이용자의 경제적 상황,
+        도박 습관, 베팅 금액,
+        도박 관련 금융 위험 또는
+        도박 활동에 참여할 가능성을
+        상업적으로 추론하는 데
+        사용하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 로컬 비교 정보를
+        광고 타기팅,
+        맞춤 광고 선정,
+        사용자 추적,
+        상업적인 사용자 프로파일링,
+        AI 모델 학습 또는
+        상업적 데이터 상품 제작에
+        사용하지 않습니다.
+      </p>
+
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 2. ADVERTISING AND THIRD-PARTY SERVICES     -->
+    <!-- ========================================== -->
 
     <h3>2. 광고 및 제3자 서비스</h3>
 
     <p>
-      본 앱은 무료 서비스의
-      운영과 지속적인 개발 지원을 위해
+      본 개정 방침이 적용되는
+      광고 활성화 배포본에서는
+      무료 서비스 운영과
+      지속적인 앱 유지 관리를 위해
       제3자 광고 기술을 이용합니다.
     </p>
 
-    <p>
-      광고 미디에이션 플랫폼으로
-      <strong>Unity LevelPlay</strong>를
-      사용합니다.
-    </p>
-
-    <p>
-      연결된 광고 서비스에는
-      다음이 포함될 수 있습니다.
-    </p>
+    <h4>2.1 광고 미디에이션 플랫폼</h4>
 
     <div class="info-box">
+
+      <strong>Unity LevelPlay</strong>
+
+      <p>
+        Unity LevelPlay를
+        광고 미디에이션 플랫폼으로 사용합니다.
+      </p>
+
+      <p>
+        Unity LevelPlay는 광고 요청,
+        광고 네트워크 연결,
+        광고 표시, 광고 관리 및
+        광고 성과 보고 등을 지원합니다.
+      </p>
+
+    </div>
+
+    <h4>2.2 광고 제공 네트워크</h4>
+
+    <div class="info-box">
+
+      <strong>Meta Audience Network</strong>
+
+      <p>
+        Meta Audience Network는
+        본 개정 방침에서 설명하는 광고 구성의
+        광고 제공 네트워크입니다.
+      </p>
+
+      <p>
+        Meta 및 관련 광고 기술 협력사는
+        광고 제공, 광고 성과 측정,
+        서비스 운영, 보안,
+        부정행위 방지 및
+        법령에서 허용하는 광고 개인화를 위해
+        관련 정보를 처리할 수 있습니다.
+      </p>
+
+    </div>
+
+    <h4>2.3 광고 유형 및 표시 방식</h4>
+
+    <p>
+      본 개정 개인정보처리방침에서 설명하는
+      광고 구성에서는 다음 유형의 광고가
+      제공될 수 있습니다.
+    </p>
+
+    <ul>
+      <li>배너 광고</li>
+      <li>전면 광고</li>
+    </ul>
+
+    <p>
+      배너 광고는 앱에서 지원하는
+      광고 표시 영역에 제공될 수 있습니다.
+    </p>
+
+    <p>
+      전면광고는 지원되는 자연스러운
+      기능 전환 시점 및 광고 표시 조건이
+      충족되는 경우 제공될 수 있습니다.
+    </p>
+
+    <p>
+      과도한 전면광고 노출을 줄이기 위해
+      최소 광고 표시 간격 및
+      광고 노출 빈도 제한이
+      적용될 수 있습니다.
+    </p>
+
+    <p>
+      광고 표시 간격이 경과했다는 사실만으로
+      전면광고가 자동으로 표시되거나
+      반드시 표시되는 것은 아닙니다.
+    </p>
+
+    <p>
+      실제 광고 표시 여부는
+      네트워크 연결, 광고 준비 상태,
+      광고 표시 가능 시점,
+      광고 빈도 제한,
+      연령 관련 보호 조치,
+      개인정보 보호 선택 및
+      관련 광고 서비스 요구사항에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <div class="notice">
+
+      <strong>
+        광고와 기본 앱 기능의 분리
+      </strong>
+
+      <p>
+        광고가 준비되지 않았거나,
+        광고 요청이 실패하거나,
+        광고 기능이 제한되는 경우에도
+        관련 법령 및 플랫폼 이용 요건의 범위에서
+        다음 기본 기능은 계속 이용할 수 있도록
+        설계되었습니다.
+      </p>
+
       <ul>
-        <li>
-          <strong>Unity LevelPlay</strong>
-          - 광고 미디에이션 및
-          수익화 관리
-        </li>
-
-        <li>
-          <strong>Unity Ads</strong>
-          - 광고 제공 및
-          광고 성과 측정
-        </li>
-
-        <li>
-          <strong>ironSource Ads</strong>
-          - 광고 제공 및
-          광고 성과 측정
-        </li>
+        <li>포커 족보 순위 확인</li>
+        <li>지원되는 포커 규칙 확인</li>
+        <li>카드 조합 선택</li>
+        <li>지원되는 포커 패 비교</li>
+        <li>비교 결과 확인</li>
+        <li>지원되는 비교 기록 관리</li>
+        <li>언어 및 화면 설정 변경</li>
+        <li>기타 지원되는 기본 기능</li>
       </ul>
+
+      <p>
+        광고 시청은 기본적인 포커 규칙 참고 및
+        카드 조합 비교 기능을 이용하기 위한
+        필수 조건이 아닙니다.
+      </p>
+
+    </div>
+
+    <h4>2.4 광고 서비스에서 처리할 수 있는 정보</h4>
+
+    <p>
+      Unity LevelPlay,
+      Meta Audience Network 및
+      관련 광고 기술 협력사는
+      SDK 구성, 기기 환경,
+      개인정보 보호 선택,
+      이용 지역 및 적용 법령에 따라
+      다음 정보를 처리할 수 있습니다.
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">정보 유형</th>
+            <th scope="col">처리될 수 있는 정보</th>
+            <th scope="col">이용 목적</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>광고 식별자</td>
+            <td>
+              Android 광고 ID 및
+              기타 허용된 식별자
+            </td>
+            <td>
+              광고 제공, 성과 측정,
+              빈도 관리 및 부정행위 방지
+            </td>
+          </tr>
+
+          <tr>
+            <td>기기 정보</td>
+            <td>
+              기기 제조사, 모델명,
+              운영체제, 운영체제 버전,
+              기기 언어
+            </td>
+            <td>
+              기술적 호환성 및 서비스 운영
+            </td>
+          </tr>
+
+          <tr>
+            <td>네트워크 정보</td>
+            <td>
+              IP 주소 및 네트워크 연결 정보
+            </td>
+            <td>
+              광고 제공 및 서비스 보안
+            </td>
+          </tr>
+
+          <tr>
+            <td>대략적인 지역 정보</td>
+            <td>
+              IP 주소를 통해 추정되는 지역 정보
+            </td>
+            <td>
+              광고 제공 및 관련 서비스 운영
+            </td>
+          </tr>
+
+          <tr>
+            <td>앱 관련 정보</td>
+            <td>
+              앱 식별자, 앱 버전,
+              설치 관련 정보 및 SDK 식별자
+            </td>
+            <td>
+              서비스 운영 및 기술적 호환성
+            </td>
+          </tr>
+
+          <tr>
+            <td>광고 이벤트</td>
+            <td>
+              광고 요청, 노출, 클릭 및
+              광고 관련 상호작용
+            </td>
+            <td>
+              광고 제공 및 광고 성과 측정
+            </td>
+          </tr>
+
+          <tr>
+            <td>진단 정보</td>
+            <td>
+              SDK 오류, 충돌,
+              기술적 로그 및 성능 정보
+            </td>
+            <td>
+              문제 해결 및 서비스 안정성
+            </td>
+          </tr>
+
+          <tr>
+            <td>보안 정보</td>
+            <td>
+              비정상 활동,
+              광고 사기 및 무효 트래픽 정보
+            </td>
+            <td>
+              부정행위 방지 및 서비스 보안
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
     </div>
 
     <p>
-      해당 서비스는 SDK 설정,
-      기기 환경, 이용자의 선택,
-      지역 및 적용 법령에 따라
-      다음과 같은 정보를
+      위 항목은 광고 서비스에서
+      처리될 수 있는 정보의 예시이며,
+      모든 항목이 모든 기기에서
+      반드시 처리되는 것은 아닙니다.
+    </p>
+
+    <p>
+      실제 정보 처리 항목은
+      SDK 버전 및 구성, 기기 설정,
+      이용자의 개인정보 보호 선택,
+      이용 지역 및 적용 법령에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <h4>2.5 광고 정보의 이용 목적</h4>
+
+    <p>
+      광고 서비스 제공업체는
+      관련 기술 정보를 다음 목적으로
       처리할 수 있습니다.
     </p>
 
     <ul>
-      <li>
-        Android 광고 식별자
-        (Advertising ID,
-        사용 가능하고 허용되는 경우)
-      </li>
-
-      <li>
-        IP 주소 및 IP 주소를
-        기반으로 추정되는
-        대략적인 지역 정보
-      </li>
-
-      <li>
-        기기 모델, 제조사,
-        운영체제 버전 및
-        기기 언어
-      </li>
-
-      <li>
-        앱 식별자,
-        광고 SDK 식별자 및
-        앱 설치 관련 정보
-      </li>
-
-      <li>
-        광고 요청, 노출,
-        클릭 및 보상형 광고
-        이용 관련 정보
-      </li>
-
-      <li>
-        광고 서비스와 관련된
-        앱 활동 정보
-      </li>
-
-      <li>
-        오류, 충돌, 진단 및
-        성능 관련 정보
-      </li>
+      <li>광고 요청 및 광고 콘텐츠 제공</li>
+      <li>광고 노출 빈도 관리</li>
+      <li>광고 성과 측정 및 보고</li>
+      <li>법령에서 허용하는 광고 개인화</li>
+      <li>광고 사기 및 무효 트래픽 방지</li>
+      <li>기술적 오류 진단 및 문제 해결</li>
+      <li>서비스 보안 및 안정성 유지</li>
+      <li>관련 법적 의무 이행</li>
     </ul>
 
     <p>
-      위 항목은 광고 SDK에서
-      처리할 수 있는 정보의 예시이며,
-      모든 항목이 모든 기기에서
-      반드시 수집되는 것은 아닙니다.
+      개발자는 광고 플랫폼의 대시보드를 통해
+      일반적인 집계 광고 성과 및
+      광고 수익 보고서를 확인할 수 있습니다.
     </p>
 
     <p>
-      이러한 정보는 광고 제공,
-      광고 성과 측정,
-      부정 광고 방지,
-      서비스 보안 유지 및
-      광고 시스템 개선 등을 위해
+      이러한 광고 보고서의 이용은
+      이용자의 로컬 포커 패 비교 기록 및
+      Google Play Age Signals API를 통해
+      제공받는 연령 관련 정보의 처리와
+      구분됩니다.
+    </p>
+
+    <h4>2.6 포커 패 비교 기록의 광고 목적 사용 제한</h4>
+
+    <div class="notice">
+
+      <strong>이용자 카드 조합 비교 기록 보호</strong>
+
+      <p>
+        개발자는 이용자가 선택한 포커 카드,
+        패 비교 결과,
+        비교 기록 및 관련 로컬 데이터를
+        광고 타기팅, 맞춤 광고 선정,
+        마케팅, 사용자 추적 또는
+        상업적인 사용자 프로파일링을 위해
+        광고 SDK에 직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 이용자가 선택한 카드 조합을
+        분석하여 실제 도박 습관,
+        베팅 행동,
+        금융 위험,
+        도박 성향 또는
+        도박 서비스에 대한 관심 가능성을
+        판단하지 않습니다.
+      </p>
+
+      <p>
+        로컬 비교 기록을 이용하여
+        상업적인 도박 관련 이용자 프로파일을
+        생성하지 않습니다.
+      </p>
+
+    </div>
+
+    <p>
+      일반적인 광고 표시 시점 및
+      노출 빈도를 관리하기 위해
+      최근 광고 표시 시각,
+      광고 표시 횟수 또는
+      지원되는 기능 전환 관련 상태값이
       사용될 수 있습니다.
     </p>
 
     <p>
-      광고는 적용 법령,
-      기기 설정, 이용자 선택,
-      제공되는 동의 절차 등에 따라
-      맞춤형 또는 비맞춤형으로
-      표시될 수 있습니다.
+      이러한 광고 표시 관리는
+      이용자가 선택한 포커 카드의 내용,
+      비교 결과 또는
+      도박 관련 개인적 특성을
+      분석하는 것과 구분됩니다.
+    </p>
+
+    <h4>2.7 연령 정보의 광고 목적 사용 제한</h4>
+
+    <div class="notice">
+
+      <strong>연령 관련 개인정보 보호</strong>
+
+      <p>
+        개발자는 Google Play Age Signals API에서
+        제공받은 연령 신호 및
+        앱에서 확인한 연령 상태를
+        Unity LevelPlay,
+        Meta Audience Network 또는
+        기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        연령 관련 정보는 광고 타기팅,
+        맞춤 광고 선정, 마케팅,
+        사용자 추적, 사용자 프로파일링,
+        분석, 연령별 광고 수익 분석 또는
+        광고 수익 최적화에 사용하지 않습니다.
+      </p>
+
+      <p>
+        연령에 적합한 이용 환경 제공을 위한
+        보호 조치는 제6조에서 설명합니다.
+      </p>
+
+    </div>
+
+    <h4>2.8 제3자 서비스의 공식 개인정보처리방침</h4>
+
+    <div class="info-box">
+
+      <strong>Unity LevelPlay</strong>
+
+      <p>
+        이용 목적: 광고 미디에이션,
+        광고 관리, 광고 성과 보고 및
+        관련 서비스 운영
+      </p>
+
+      <ul>
+
+        <li>
+          <a
+            href="https://unity.com/legal/privacy-policy"
+            target="_blank"
+            rel="noopener noreferrer">
+            Unity 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+            target="_blank"
+            rel="noopener noreferrer">
+            Unity 게임 플레이어 및
+            앱 이용자 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+            target="_blank"
+            rel="noopener noreferrer">
+            Unity 개인정보 보호 FAQ
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="info-box">
+
+      <strong>Meta Audience Network</strong>
+
+      <p>
+        이용 목적: 배너 및 전면광고 제공,
+        광고 성과 측정, 서비스 운영,
+        보안 및 부정행위 방지
+      </p>
+
+      <ul>
+
+        <li>
+          <a
+            href="https://www.facebook.com/privacy/policy/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Meta 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://www.facebook.com/audiencenetwork/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Meta Audience Network
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="info-box">
+
+      <strong>Google Play 및 Android</strong>
+
+      <p>
+        이용 목적: 앱 배포, 업데이트,
+        관련 플랫폼 기능 및
+        법적으로 적용되는 연령 관련 보호 조치
+      </p>
+
+      <ul>
+
+        <li>
+          <a
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://developer.android.com/google/play/age-signals/overview"
+            target="_blank"
+            rel="noopener noreferrer">
+            Google Play Age Signals API 공식 문서
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <h4>2.9 이전 앱 버전</h4>
+
+    <p>
+      이전에 배포된 앱 버전에서는
+      Unity Ads, ironSource Ads 또는
+      기타 기존 광고 서비스가
+      사용되었을 수 있습니다.
     </p>
 
     <p>
-      광고 서비스 제공자는
-      자체 개인정보처리방침에 따라
-      관련 정보를 서비스 제공업체,
-      광고 파트너 및 기타
-      허용된 수신자와
+      이전 버전에서는 지원되는 경우
+      보상형 광고를 포함한
+      다른 광고 유형 및 광고 표시 방식이
+      사용되었을 수 있습니다.
+    </p>
+
+    <p>
+      본 개정 개인정보처리방침에서 설명하는
+      최신 광고 구성에서는
+      Unity LevelPlay를 통한
+      Meta Audience Network의
+      배너 및 전면광고를 사용합니다.
+    </p>
+
+    <p>
+      Unity Ads, ironSource Ads,
+      Unity AdQuality 및 보상형 광고는
+      본 개정 방침에서 설명하는
+      최신 광고 구성에 포함되지 않습니다.
+    </p>
+
+    <p>
+      이전 앱 버전을 계속 이용하는 경우
+      해당 버전에 포함된 광고 서비스의
+      개인정보 처리 방식이 적용될 수 있습니다.
+    </p>
+
+    <h4>2.10 무광고 배포본 및 광고 비활성화 구성</h4>
+
+    <p>
+      광고 기능이 비활성화된 배포본 또는
+      운영 구성에서는 앱 코드에서
+      직접 수행하는 광고 SDK 초기화 호출,
+      광고 요청 및 광고 표시가
+      제한될 수 있습니다.
+    </p>
+
+    <p>
+      실제 SDK 포함 여부,
+      SDK 자체 초기화 동작,
+      Android 권한 및 네트워크 통신 범위는
+      해당 배포 버전의 기술적 구성에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <h4>2.11 외부 광고 및 외부 링크</h4>
+
+    <p>
+      앱에 표시되는 광고에는
+      외부 웹사이트 또는 다른 앱으로
+      연결되는 링크가 포함될 수 있습니다.
+    </p>
+
+    <p>
+      외부 서비스 이용 시
+      해당 서비스의 개인정보처리방침,
+      이용약관 및 적용 법령이
+      적용될 수 있습니다.
+    </p>
+
+    <p>
+      제3자 광고 네트워크에서 제공하는 광고는
+      개발자의 추천, 승인, 인증 또는
+      품질 보증을 의미하지 않습니다.
+    </p>
+
+    <p>
+      본 앱은 입금, 출금,
+      실제 금전 베팅 또는 도박 거래를
+      지원하기 위한 외부 링크를
+      자체적으로 제공하지 않습니다.
+    </p>
+
+    <p>
+      개발자는 모든 광고 콘텐츠와
+      외부 서비스를 직접 통제하지 않지만,
+      이러한 안내가 관련 법령 또는
+      광고 플랫폼의 요구사항에 따라
+      개발자가 부담하는 의무를
+      배제하는 것은 아닙니다.
+    </p>
+
+    <p>
+      이용자는 외부 서비스에 개인정보,
+      결제정보 또는 기타 민감한 정보를
+      제공하기 전에 해당 서비스의 신뢰성과
+      개인정보 처리 방식을 확인하시기 바랍니다.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 3. LOCAL APP DATA                          -->
+    <!-- ========================================== -->
+
+    <h3>3. 기기 내 데이터 저장</h3>
+
+    <h4>3.1 로컬 저장 정보</h4>
+
+    <p>
+      본 앱은 지원되는 기능에 따라
+      다음 정보를 이용자의 기기 내부에
+      저장할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>선택한 언어</li>
+      <li>테마 및 화면 설정</li>
+      <li>이용자가 선택한 포커 카드 조합</li>
+      <li>지원되는 최근 비교 기록</li>
+      <li>지원되는 포커 패 비교 결과</li>
+      <li>최근 광고 표시 시각 관련 정보</li>
+      <li>광고 노출 빈도 관리 상태값</li>
+      <li>연령 관련 보호 조치에 필요한 상태값</li>
+      <li>기타 앱 기능에 필요한 환경설정</li>
+    </ul>
+
+    <p>
+      이러한 정보는 앱 기능 제공,
+      지원되는 기록 표시,
+      환경설정 유지 및
+      관련 보호 조치의 적용을 위해
+      사용될 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 이용자가 선택한 포커 카드 조합이나
+      비교 기록을 별도의 개발자 운영 서버를 통해
+      자동으로 수신하지 않습니다.
+    </p>
+
+    <h4>3.2 로컬 데이터 삭제</h4>
+
+    <p>
+      이용자는 다음 방법으로
+      기기에 저장된 정보를
+      관리하거나 삭제할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>지원되는 앱 내부 기록 삭제 기능</li>
+      <li>지원되는 앱 환경설정 초기화 기능</li>
+      <li>Android 설정에서 앱 캐시 삭제</li>
+      <li>Android 설정에서 앱 데이터 삭제</li>
+      <li>앱 제거</li>
+    </ul>
+
+    <p>
+      앱 캐시만 삭제하는 경우에는
+      저장된 환경설정이나 비교 기록이
+      모두 삭제되는 것은 아닐 수 있습니다.
+    </p>
+
+    <p>
+      앱을 제거하면 일반적으로
+      앱 전용 저장소에 저장된 정보가
+      삭제됩니다.
+    </p>
+
+    <p>
+      다만 기기의 백업 및 복원 기능에 따라
+      이전에 저장된 로컬 데이터가
+      앱 재설치 후 복원될 수 있습니다.
+    </p>
+
+    <p>
+      이용자가 앱 외부에 직접 복사하거나
+      화면을 캡처하거나 공유한 정보는
+      해당 외부 저장 위치에
+      남아 있을 수 있습니다.
+    </p>
+
+    <h4>3.3 인터넷 연결</h4>
+
+    <p>
+      기본적인 포커 족보 참고 및
+      카드 조합 비교 기능은
+      인터넷 연결 없이도 이용할 수 있도록
+      설계되었습니다.
+    </p>
+
+    <p>
+      다만 광고 제공,
+      Google Play 관련 기능,
+      연령 확인 또는 외부 서비스 이용에는
+      인터넷 연결이 필요할 수 있습니다.
+    </p>
+
+    <p>
+      인터넷 연결 권한이 사용된다는 사실만으로
+      로컬 포커 패 비교 기록이
+      개발자에게 전송된다는 의미는 아닙니다.
+    </p>
+
+    <h4>3.4 앱 권한 및 이용 목적</h4>
+
+    <p>
+      광고 기능이 활성화된 배포본 또는
+      관련 플랫폼 기능을 이용하는 환경에서는
+      다음 Android 권한이 사용될 수 있습니다.
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">권한</th>
+            <th scope="col">이용 목적</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>
+              <code>android.permission.INTERNET</code>
+            </td>
+            <td>
+              광고 제공, 플랫폼 기능 및
+              필요한 네트워크 통신
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>android.permission.ACCESS_NETWORK_STATE</code>
+            </td>
+            <td>
+              지원되는 경우 네트워크 연결 상태 확인
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>com.google.android.gms.permission.AD_ID</code>
+            </td>
+            <td>
+              관련 요구사항에서 허용하는
+              광고 식별자 접근
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      실제 권한 포함 여부와 이용 범위는
+      앱 버전, Android 버전,
+      SDK 구성 및 기기 설정에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <p>
+      기본적인 포커 족보 참고 및 비교 기능은
+      정확한 GPS 위치정보,
+      연락처, 통화 기록, 문자 메시지 또는
+      금융 계좌에 대한 접근을
+      필수적으로 요구하지 않습니다.
+    </p>
+
+    <h4>3.5 개인정보처리방침 웹페이지</h4>
+
+    <p>
+      본 개인정보처리방침 웹페이지는
+      이용자가 선택한 영어 또는 한국어
+      표시 언어를 기억하기 위해
+      브라우저의 Local Storage를
+      사용할 수 있습니다.
+    </p>
+
+    <p>
+      해당 언어 설정은
+      개인정보처리방침의 표시 언어를
+      유지하기 위한 목적으로만 사용됩니다.
+    </p>
+
+    <p>
+      해당 정보를 광고 타기팅,
+      이용자 추적, 상업적 프로파일링 또는
+      분석에 사용하지 않습니다.
+    </p>
+
+    <p>
+      본 HTML 자체에는 이용자를
+      추적하기 위한 별도의 광고 또는
+      분석 스크립트가 포함되어 있지 않습니다.
+    </p>
+
+    <p>
+      이용자는 브라우저의 사이트 데이터
+      삭제 기능을 이용하여
+      저장된 언어 설정을 제거할 수 있습니다.
+    </p>
+
+    <p>
+      다만 웹페이지를 제공하는
+      호스팅 서비스는 웹페이지 제공,
+      서비스 안정성 및 보안을 위해
+      IP 주소와 접속 관련 기술 정보를
+      독립적으로 처리할 수 있습니다.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 4. DATA SHARING AND PROCESSING             -->
+    <!-- ========================================== -->
+
+    <h3>4. 개인정보 공유 및 처리</h3>
+
+    <h4>4.1 이용자 기록 및 개인정보</h4>
+
+    <p>
+      JCraft Studio는 이용자의 개인정보,
+      로컬에 저장된 포커 카드 조합,
+      패 비교 결과, 비교 기록 및
+      앱 환경설정을 판매하거나 임대하지 않습니다.
+    </p>
+
+    <p>
+      개발자는 로컬 비교 정보를
+      도박 운영업체,
+      베팅 서비스 제공업체,
+      카지노, 금융기관 또는 광고 네트워크에
+      상업적인 사용자 프로파일링 목적으로
+      제공하지 않습니다.
+    </p>
+
+    <p>
+      개발자는 로컬 비교 정보를
+      상업적 데이터 상품 제작 또는
+      AI 모델 학습에 사용하지 않습니다.
+    </p>
+
+    <p>
+      이용자가 화면 캡처 또는 기타 정보를
+      외부 서비스에 직접 공유하는 경우,
+      해당 정보는 이용자가 선택한 수신자나
+      외부 서비스에서 별도로
+      처리될 수 있습니다.
+    </p>
+
+    <h4>4.2 광고 서비스 제공업체</h4>
+
+    <p>
+      Unity, Meta 및 관련 광고 기술 협력사는
+      자체 개인정보처리방침 및
+      적용 법령에 따라 일부 광고 관련 정보를
+      독립적으로 수집, 전송,
       처리하거나 공유할 수 있습니다.
     </p>
 
     <p>
-      개발자는 광고 대시보드를 통해
-      집계된 광고 성과 및
-      통계 정보를 확인할 수 있습니다.
+      이러한 정보는 광고 서비스 운영,
+      광고 성과 측정,
+      보안 및 부정행위 방지 등을 위해
+      허용된 광고 협력사, 광고주,
+      계열사 및 서비스 제공업체와
+      공유될 수 있습니다.
+    </p>
+
+    <h4>4.3 연령 관련 정보의 제공 제한</h4>
+
+    <p>
+      개발자는 Google Play Age Signals API에서
+      제공받은 연령 신호 및
+      앱에서 확인한 연령 상태를
+      별도의 개발자 운영 서버로
+      전송하지 않습니다.
     </p>
 
     <p>
-      자세한 사항은 다음 공식
-      개인정보처리방침을 참고하시기 바랍니다.
+      해당 정보를 Unity LevelPlay,
+      Meta Audience Network 또는
+      기타 광고 네트워크에
+      직접 전달하지 않습니다.
+    </p>
+
+    <p>
+      관련 법령에서 제공을 요구하는 경우를
+      제외하고 Google Play Age Signals 정보를
+      다른 제3자에게 제공하지 않습니다.
+    </p>
+
+    <p>
+      연령 관련 정보를 판매하거나 임대하거나
+      별도의 상업적 데이터 상품으로
+      제공하지 않습니다.
+    </p>
+
+    <h4>4.4 개인정보 국외 처리</h4>
+
+    <p>
+      Unity, Meta, Google 및
+      관련 글로벌 서비스 제공업체는
+      이용자가 거주하는 국가 이외의 지역에서
+      관련 정보를 처리할 수 있습니다.
+    </p>
+
+    <p>
+      해당 서비스 제공업체는
+      적용되는 개인정보 보호 법령과
+      관련 보호조치에 따라
+      다른 국가에 위치한 서버,
+      계열사 또는 서비스 제공업체를
+      이용할 수 있습니다.
+    </p>
+
+    <p>
+      구체적인 개인정보 처리 국가,
+      국제 이전 방식,
+      보관 기간 및 보호조치는
+      각 제공업체의 공식 개인정보 보호 자료를
+      참고하시기 바랍니다.
+    </p>
+
+    <p>
+      개발자는 이용자의 로컬 포커 패 비교 기록
+      또는 Google Play Age Signals 정보를
+      별도의 개발자 운영 서버에 저장하기 위해
+      국외로 전송하지 않습니다.
+    </p>
+
+    <p>
+      개인정보 국외 이전과 관련하여
+      적용 법령에서 별도의 고지 또는
+      동의를 요구하는 경우
+      해당 요구사항이 적용됩니다.
+    </p>
+
+    <h4>4.5 개인정보 처리의 법적 근거</h4>
+
+    <p>
+      처리되는 정보의 종류,
+      이용 목적 및 적용되는 개인정보 보호 법령에
+      따라 다음과 같은 법적 근거가
+      적용될 수 있습니다.
     </p>
 
     <ul>
-      <li>
-        <a
-          href="https://unity.com/legal/privacy-policy"
-          target="_blank"
-          rel="noopener noreferrer">
-          Unity 개인정보처리방침
-        </a>
-      </li>
+      <li>이용자가 요청한 앱 기능의 제공</li>
+      <li>관련 법적 의무의 이행</li>
+      <li>법령에서 허용하는 정당한 이익</li>
+      <li>관련 법령에서 요구하는 이용자의 동의</li>
+    </ul>
+
+    <p>
+      관련 법령에서 사전 동의를 요구하는 경우에는
+      해당 정보 처리에 앞서 적절한
+      동의 절차가 제공되어야 합니다.
+    </p>
+
+    <h4>4.6 법적 의무 및 적법한 요청</h4>
+
+    <p>
+      관련 법적 의무를 이행하거나
+      적법한 요청에 대응해야 하는 경우
+      개발자가 실제로 보유한 정보 중
+      필요한 범위의 정보가
+      관련 법령에 따라
+      처리되거나 제공될 수 있습니다.
+    </p>
+
+    <p>
+      개발자가 보유하지 않는
+      로컬 포커 패 비교 기록 또는
+      개인정보는 개발자가 직접
+      제공할 수 없습니다.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 5. ADVERTISING CHOICES AND USER RIGHTS      -->
+    <!-- ========================================== -->
+
+    <h3>5. 광고 설정 및 이용자 권리</h3>
+
+    <h4>5.1 광고 관련 개인정보 보호 설정</h4>
+
+    <p>
+      이용자는 Android 기기 설정 및
+      광고 서비스에서 제공하는
+      개인정보 보호 기능을 통해
+      지원되는 광고 관련 설정을
+      관리할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>Android 광고 ID 재설정 또는 삭제</li>
+      <li>지원되는 광고 개인화 설정 관리</li>
+      <li>광고 제공업체의 개인정보 보호 기능 이용</li>
+      <li>관련 법령에 따른 개인정보 처리 동의 철회</li>
+      <li>관련 법령에 따른 개인정보 처리 거부</li>
+    </ul>
+
+    <p>
+      이용 가능한 개인정보 보호 기능은
+      기기 모델, Android 버전,
+      이용 지역, 광고 구성 및
+      적용 법령에 따라 달라질 수 있습니다.
+    </p>
+
+    <p>
+      맞춤형 광고를 제한하더라도
+      모든 광고가 중단되는 것은 아닙니다.
+    </p>
+
+    <p>
+      관련 법령에서 허용하는 범위에서
+      비개인화 광고 또는 제한된 광고가
+      계속 표시될 수 있습니다.
+    </p>
+
+    <h4>5.2 개인정보 처리 동의</h4>
+
+    <p>
+      관련 법령에서 사전 동의,
+      처리 거부 또는 기타 개인정보 보호
+      선택 절차를 요구하는 경우에는
+      해당 요구사항과 이용자의 선택이
+      존중되어야 합니다.
+    </p>
+
+    <p>
+      개인정보처리방침의 게시,
+      앱 설치 또는 앱 이용만으로
+      관련 법령에서 별도로 요구하는
+      개인정보 처리 동의가
+      충족되는 것은 아닙니다.
+    </p>
+
+    <p>
+      성인 여부 확인은 광고 관련 개인정보 처리에
+      대한 동의를 의미하지 않습니다.
+    </p>
+
+    <h4>5.3 이용자의 개인정보 보호 권리</h4>
+
+    <p>
+      이용자는 적용되는 개인정보 보호 법령에 따라
+      다음 권리를 행사할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>개인정보 처리에 관한 정보 요청</li>
+      <li>개인정보 열람 요청</li>
+      <li>개인정보 정정 및 삭제 요청</li>
+      <li>개인정보 처리 제한 또는 반대</li>
+      <li>동의를 근거로 하는 처리에 대한 동의 철회</li>
+      <li>해당하는 경우 개인정보 이동 요청</li>
+      <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+    </ul>
+
+    <p>
+      구체적인 권리 및 행사 방법은
+      이용자의 거주 국가,
+      지역 및 적용 법령에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <h4>5.4 로컬 데이터 및 사용자 계정 삭제</h4>
+
+    <p>
+      이용자는 기기에 저장된 비교 기록과
+      환경설정을 지원되는 앱 기능 또는
+      Android 앱 저장공간 관리 기능을 통해
+      직접 관리할 수 있습니다.
+    </p>
+
+    <p>
+      본 앱은 별도의 개발자 운영
+      사용자 계정 시스템을 제공하지 않으므로
+      개발자 운영 계정에 대한
+      별도의 계정 삭제 절차는 제공하지 않습니다.
+    </p>
+
+    <p>
+      다만 이용자가 개발자에게 문의하는 과정에서
+      자발적으로 제공한 개인정보에 대해서는
+      관련 법령에 따른 권리 행사가 가능합니다.
+    </p>
+
+    <h4>5.5 제3자 서비스 관련 개인정보 보호 요청</h4>
+
+    <p>
+      광고 또는 플랫폼 제공업체에서
+      독립적으로 처리하는 개인정보와 관련하여
+      해당 제공업체의 공식 개인정보 보호 자료 및
+      권리 행사 절차를 참고할 수 있습니다.
+    </p>
+
+    <ul>
 
       <li>
         <a
           href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
           target="_blank"
           rel="noopener noreferrer">
-          Unity 앱 이용자 개인정보처리방침
+          Unity 개인정보 보호 및 이용자 권리 안내
         </a>
       </li>
+
+      <li>
+        <a
+          href="https://www.facebook.com/privacy/policy/"
+          target="_blank"
+          rel="noopener noreferrer">
+          Meta 개인정보처리방침 및 이용자 권리 안내
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="https://policies.google.com/privacy"
+          target="_blank"
+          rel="noopener noreferrer">
+          Google 개인정보처리방침
+        </a>
+      </li>
+
     </ul>
 
-    <p>
-      Unity 공식 개인정보 관련 문서에는
-      Unity Ads, LevelPlay 및
-      관련 광고 서비스의
-      정보 처리에 관한
-      내용이 포함되어 있습니다.
-    </p>
+    <!-- ========================================== -->
+    <!-- 6. CHILDREN'S PRIVACY AND AGE SIGNALS       -->
+    <!-- ========================================== -->
 
-
-    <h3>3. 기기 내 데이터 저장</h3>
+    <h3>6. 아동 및 미성년자 개인정보 보호</h3>
 
     <p>
-      본 앱은 최근 포커 패 비교 기록,
-      언어 설정, 테마 설정 및
-      기타 앱 환경설정 정보를
-      사용자 기기 내부에
-      저장할 수 있습니다.
+      Poker Hand Guide는
+      포커 규칙 참고 및 족보 비교를 위한
+      유틸리티이며,
+      만 13세 미만 아동을 특별히 대상으로
+      제작된 서비스가 아닙니다.
     </p>
 
     <p>
-      저장된 정보는
-      앱 기능 제공 및
-      이전 설정 복원을 위해
-      사용됩니다.
+      개발자는 기본적인 앱 기능을 제공하기 위해
+      아동의 이름, 연락처, 주소,
+      학교 정보 또는 기타 직접 식별 가능한
+      개인정보를 의도적으로 요구하지 않습니다.
     </p>
 
     <p>
-      개발자는 이용자가 선택한
-      포커 카드 조합이나
-      비교 기록을 별도의
-      개발자 운영 서버를 통해
-      자동으로 수신하지 않습니다.
+      본 앱은 포커 관련 참고 정보를 제공하므로
+      이용자는 현지 법령,
+      앱의 콘텐츠 등급,
+      Google Play 이용 자격 및
+      적용되는 보호자 이용 제한을
+      준수해야 합니다.
     </p>
 
     <p>
-      이용자는 다음 방법으로
-      로컬 데이터를 삭제할 수 있습니다.
+      실제 대상 이용자층,
+      앱 배포 지역,
+      적용 법령,
+      Google Play 가족 정책 및
+      광고 서비스의 요구사항에 따라
+      추가적인 보호 요건이 적용될 수 있습니다.
     </p>
 
-    <ul>
-      <li>
-        앱에서 제공하는
-        기록 삭제 기능 이용
-      </li>
-
-      <li>
-        Android 설정에서
-        앱 데이터 삭제
-      </li>
-
-      <li>
-        앱 제거
-      </li>
-    </ul>
+    <h4>6.1 Google Play Age Signals API</h4>
 
     <p>
-      다만 기기의 백업 및
-      복원 설정에 따라
-      일부 로컬 데이터가
-      앱 재설치 후 복원될 수 있습니다.
-    </p>
-
-
-    <h3>4. 개인정보 공유 및 처리</h3>
-
-    <p>
-      JCraft Studio는
-      앱의 기본 기능을 통해
-      직접 수집한 개인정보를
-      판매하지 않습니다.
-    </p>
-
-    <p>
-      본 앱은 사용자가 선택한
-      포커 카드 조합이나
-      비교 기록을
-      JCraft Studio가 운영하는
-      서버로 의도적으로
-      전송하지 않습니다.
-    </p>
-
-    <p>
-      다만 제3자 광고 SDK는
-      자체 개인정보처리방침에 따라
-      광고 관련 정보를
-      수집, 전송, 이용 또는
-      공유할 수 있습니다.
-    </p>
-
-    <p>
-      이러한 정보는
-      적용 가능한 개인정보 보호 법령과
-      광고 서비스 제공자의 보호조치에 따라
-      이용자 거주 국가 외부에서
-      처리될 수 있습니다.
-    </p>
-
-
-    <h3>5. 광고 설정 및 이용자 권리</h3>
-
-    <p>
-      이용자는 Android 기기에서
-      제공되는 개인정보 보호 설정을 통해
-      일부 광고 관련 설정을
-      관리할 수 있습니다.
-    </p>
-
-    <p>
-      지원되는 기기에서는
-      광고 식별자를 재설정하거나
-      삭제할 수 있습니다.
-    </p>
-
-    <p>
-      제공되는 개인정보 보호 기능은
-      기기 제조사, Android 버전,
-      국가 및 광고 제공자에 따라
-      달라질 수 있습니다.
-    </p>
-
-    <p>
-      관련 법령에 따라
-      광고 정보 처리에 관한
-      동의 또는 거부 절차가
-      요구되는 경우 해당 절차와
-      이용자의 선택이 준수되어야 합니다.
-    </p>
-
-    <p>
-      맞춤형 광고를 제한하더라도
-      일반 광고는 계속
-      표시될 수 있습니다.
-    </p>
-
-    <p>
-      이용자는 적용 가능한
-      개인정보 보호 법령에 따라
-      본인에 관한 개인정보의
-      열람, 정정, 삭제 또는
-      처리 제한 등을
-      요청할 권리를 가질 수 있습니다.
-    </p>
-
-    <p>
-      광고 제공자가 처리하는
-      개인정보에 관한 요청은
-      해당 서비스에서 제공하는
-      개인정보 보호 절차를
+      본 앱은 관련 법령 준수 및
+      연령에 적합한 앱 이용 환경 제공을 위해
+      Google Play Age Signals API를
       이용할 수 있습니다.
     </p>
 
-
-    <h3>6. 아동의 개인정보</h3>
-
     <p>
-      본 앱은 만 13세 미만
-      아동을 특별히 대상으로
-      제작되지 않았습니다.
+      Google Play에서 제공하는 연령대,
+      연령 관련 상태 및 관련 신호는
+      해당 목적에 필요한 범위에서
+      이용자의 기기 내부에서 처리됩니다.
     </p>
 
     <p>
-      본 앱은 일반적인
-      포커 규칙 참고와
-      족보 비교를 위한
-      유틸리티입니다.
+      연령 신호의 제공 여부와 내용은
+      이용자의 지역,
+      Google Play 계정 상태,
+      플랫폼 설정 및 적용 법령에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <h4>6.2 연령 확인 및 이용자 보호 조치</h4>
+
+    <p>
+      앱은 미성년자의 부적절한 광고 노출을
+      줄이기 위한 연령 관련 보호 조치를
+      적용하도록 설계되었습니다.
     </p>
 
     <p>
-      개발자는 만 13세 미만
-      아동의 개인정보를
-      고의로 직접 수집하도록
-      앱을 설계하지 않았습니다.
+      이용자가 만 18세 미만으로 확인되거나
+      연령 확인이 필요한 상황에서
+      확인을 완료하지 못한 경우에는
+      해당 제한이 유지되는 동안
+      앱 코드에서 직접 수행하는
+      광고 SDK 초기화 호출,
+      광고 요청 및 광고 표시를
+      제한하도록 설계되었습니다.
     </p>
 
     <p>
-      보호자가 아동의 개인정보가
-      부적절하게 처리되었다고
-      판단하는 경우
-      개발자에게 문의하여
-      관련 내용의 검토를
-      요청할 수 있습니다.
+      연령 확인이 진행 중이거나,
+      연령 신호가 제공되지 않거나,
+      연령 확인 과정에서 오류가 발생하는
+      경우에도 보호 조치가 적용될 수 있습니다.
     </p>
 
+    <p>
+      Google Play를 통한 연령 확인이
+      불가능한 경우에는 관련 법령 및
+      플랫폼 요구사항이 허용하는 범위에서
+      이용자에게 성인 여부를 직접
+      확인하도록 요청할 수 있습니다.
+    </p>
 
-    <h3>7. 도박 및 베팅 서비스 미제공</h3>
+    <p>
+      이러한 자체 확인은 관련 법령 또는
+      플랫폼 요구사항에서 별도로 요구하는
+      연령 검증 절차를 대체하지 않습니다.
+    </p>
+
+    <p>
+      연령 확인이 요구되지 않는 이용 환경에서의
+      광고 제공 여부는 적용 법령,
+      플랫폼 요구사항 및
+      앱의 보호 설정에 따라
+      결정될 수 있습니다.
+    </p>
 
     <div class="notice">
 
+      <strong>
+        광고 제한과 기본 앱 기능 이용
+      </strong>
+
       <p>
-        Poker Hand Guide는
-        규칙 참고 및
-        학습용 유틸리티입니다.
+        연령 확인이 완료되지 않았거나
+        광고 기능이 제한되는 경우에도
+        관련 법령 및 플랫폼 이용 요건의 범위에서
+        지원되는 기본 참고 및 비교 기능은
+        계속 이용할 수 있도록 설계되었습니다.
       </p>
 
       <p>
-        본 앱은 다음 서비스를
+        이러한 보호 조치는
+        앱의 콘텐츠 등급,
+        법적 이용 가능 연령 또는
+        플랫폼에서 정한 이용 자격을
+        변경하는 것이 아닙니다.
+      </p>
+
+      <p>
+        앱에서 성인 여부를 확인하였다는 사실은
+        이용자가 도박에 참여하거나,
+        금전 베팅을 하거나,
+        카지노에 입장하거나,
+        도박 관련 서비스를 이용할 수 있는
+        법적 자격을 증명하는 것이 아닙니다.
+      </p>
+
+    </div>
+
+    <h4>6.3 연령 관련 정보의 사용 목적 및 제한</h4>
+
+    <div class="notice">
+
+      <strong>연령 정보의 목적 외 사용 금지</strong>
+
+      <p>
+        개발자는 Google Play Age Signals API를 통해
+        제공받은 연령 관련 정보를
+        관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위한
+        목적으로만 처리하며,
+        그 밖의 목적으로 사용하지 않습니다.
+      </p>
+
+      <p>
+        앱에서 적용하는 연령 관련 보호 조치에는
+        제6.2조에서 설명하는
+        미성년자의 광고 노출 제한이 포함됩니다.
+      </p>
+
+      <p>
+        해당 연령 정보는 광고 타기팅,
+        맞춤 광고 선정,
+        마케팅, 사용자 추적,
+        사용자 프로파일링,
+        분석 또는 기타 무관한 상업적 목적으로
+        사용하지 않습니다.
+      </p>
+
+    </div>
+
+    <p>
+      개발자는 연령 관련 정보를 처리하는 과정에서
+      다음 개인정보 보호 원칙을 적용합니다.
+    </p>
+
+    <ul>
+
+      <li>
+        연령 확인을 위해 정확한 생년월일,
+        주민등록번호, 신분증 또는
+        신분증 사진을 직접 수집하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 별도의
+        개발자 운영 서버로 전송하지 않습니다.
+      </li>
+
+      <li>
+        Google Play Age Signals 정보를
+        저장하기 위한 별도의 사용자 연령
+        데이터베이스를 운영하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호 또는 연령 확인 상태를
+        Unity LevelPlay,
+        Meta Audience Network 또는
+        기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </li>
+
+      <li>
+        관련 법령에서 제공을 요구하는 경우를
+        제외하고 연령 신호를
+        다른 제3자에게 제공하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 광고 타기팅 또는
+        맞춤 광고 선정에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 마케팅,
+        사용자 추적 또는
+        상업적인 사용자 프로파일링에
+        사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 일반적인 서비스 분석,
+        사용자 행동 분석 또는
+        이용 통계에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        연령별 광고 수익,
+        광고 클릭률 또는
+        광고 성과를 분석하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 광고 수익 최적화 또는
+        상업적인 이용자 분류에
+        사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        광고 표시 빈도,
+        광고 배치 또는 광고 수익성을
+        상업적으로 최적화하지 않습니다.
+      </li>
+
+      <li>
+        연령 관련 정보를 판매하거나 임대하거나
+        상업적으로 유통하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 포커 카드 선택 정보,
+        족보 순위, 비교 결과 또는
+        비교 기록과 결합하여
+        상업적인 이용자 프로파일을
+        생성하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        실제 도박 행동,
+        베팅 성향,
+        금전 베팅 경향 또는
+        도박 참여 가능성을 분석하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        이용자의 경제적 상황,
+        도박 관련 금융 위험 또는
+        상업적인 구매 특성을
+        추론하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        도박 서비스,
+        카지노,
+        베팅 플랫폼 또는
+        금전 베팅 기회를 선정하거나
+        홍보하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 도박 운영업체,
+        카지노 운영업체,
+        베팅 서비스 제공업체 또는
+        금융기관에 상업적인 목적으로
         제공하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        포커 족보 순위,
+        카드 조합 비교 결과 또는
+        참고 정보를 상업적으로
+        변경하거나 조작하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 AI 모델 학습 또는
+        상업적인 데이터 상품 제작에
+        사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용자의 법적 신원 또는
+        도박 활동에 참여할 수 있는
+        법적 자격을 증명하는 수단으로
+        사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 관련 정보의 처리를
+        관련 법령 준수 및
+        연령에 적합한 이용자 보호를 위해
+        필요한 범위로 제한합니다.
+      </li>
+
+    </ul>
+
+    <h4>6.4 연령 확인과 광고 개인정보 동의의 구분</h4>
+
+    <p>
+      연령 확인 및 연령 관련 보호 조치와
+      광고 관련 개인정보 처리에 대한
+      동의 절차는 서로 구분됩니다.
+    </p>
+
+    <p>
+      성인 여부가 확인되었다는 사실만으로
+      관련 법령에서 요구하는 별도의
+      광고 개인정보 처리 동의가
+      충족되는 것은 아닙니다.
+    </p>
+
+    <p>
+      관련 법령에서 사전 동의,
+      처리 거부 또는 기타 개인정보 보호
+      선택 절차를 요구하는 경우
+      해당 요구사항과 이용자의 선택이
+      존중되어야 합니다.
+    </p>
+
+    <h4>6.5 보호자 및 법정대리인</h4>
+
+    <p>
+      부모 또는 법정대리인은
+      Android 및 Google Play에서 제공하는
+      보호자 설정과 이용 제한 기능을
+      이용할 수 있습니다.
+    </p>
+
+    <p>
+      보호자는 아동 및 미성년자의 앱 이용을
+      관리하는 과정에서 앱의 포커 관련
+      참고 콘텐츠, 콘텐츠 등급 및
+      현지 이용 자격 요건을
+      고려하시기 바랍니다.
+    </p>
+
+    <p>
+      아동 또는 미성년자의 개인정보가
+      부적절하게 처리되었다고 판단하는 경우
+      제12조에서 안내하는 개발자 연락처를 통해
+      관련 내용의 검토를 요청할 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 적용되는 법령 및 절차에 따라
+      필요한 보호 및 삭제 조치를 검토합니다.
+    </p>
+
+    <h4>6.6 Google 공식 개인정보 보호 안내</h4>
+
+    <ul>
+
+      <li>
+        <a
+          href="https://policies.google.com/privacy"
+          target="_blank"
+          rel="noopener noreferrer">
+          Google 개인정보처리방침
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="https://developer.android.com/google/play/age-signals/overview"
+          target="_blank"
+          rel="noopener noreferrer">
+          Google Play Age Signals API 공식 문서
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- ========================================== -->
+    <!-- 7. NO GAMBLING OR BETTING SERVICES         -->
+    <!-- ========================================== -->
+
+    <h3>7. 도박 및 베팅 서비스 미제공</h3>
+
+    <h4>7.1 앱의 서비스 성격</h4>
+
+    <p>
+      Poker Hand Guide는
+      교육용 규칙 참고 및
+      카드 조합 비교 유틸리티입니다.
+    </p>
+
+    <p>
+      본 앱은 지원되는 포커 족보 순위,
+      포커 규칙 및 이용자가 선택한
+      카드 조합의 비교 정보를 제공합니다.
+    </p>
+
+    <div class="notice">
+
+      <strong>실제 금전 도박 기능 미제공</strong>
+
+      <p>
+        본 앱은 다음 서비스를 제공하지 않습니다.
       </p>
 
       <ul>
@@ -1345,162 +5182,577 @@
         <li>현금 경품 또는 현금 보상</li>
         <li>입금 및 출금</li>
         <li>금전 또는 가치 있는 물품을 건 베팅</li>
+        <li>실제 도박 서비스 계정 관리</li>
+        <li>도박 관련 결제 처리</li>
         <li>당첨 또는 승리 보장 예측</li>
+        <li>금전적 수익 보장</li>
       </ul>
 
     </div>
 
     <p>
-      본 앱의 기능은
-      포커 족보 순서,
-      포커 규칙 및
-      선택한 카드 조합의
-      비교 정보 제공에
-      한정됩니다.
+      본 앱은 이용자가 금전 베팅을 하거나
+      도박 관련 거래를 진행할 수 있는
+      기능을 제공하지 않습니다.
+    </p>
+
+    <h4>7.2 카드 조합 비교와 도박의 구분</h4>
+
+    <p>
+      앱에서 카드 조합을 선택하고
+      비교하는 기능은
+      지원되는 포커 족보의 순위 및
+      비교 규칙을 이해하는 데
+      도움을 주기 위한 것입니다.
     </p>
 
     <p>
-      본 앱은 도박 활동에
-      참여하거나 관련 거래를
-      진행할 수 있는 기능을
-      제공하지 않습니다.
+      비교 결과는 실제 도박 거래,
+      금전적 이익,
+      법적으로 인정되는 도박 결과 또는
+      미래의 승리를 보장하는 결과를
+      의미하지 않습니다.
     </p>
 
+    <p>
+      앱은 포커 패 비교 정보를 이용하여
+      금전 베팅 금액을 권유하거나
+      이용자가 도박 거래를 진행하도록
+      유도하지 않습니다.
+    </p>
+
+    <h4>7.3 책임 있고 적법한 앱 이용</h4>
+
+    <div class="warning">
+
+      <strong>교육용 및 참고용 정보 안내</strong>
+
+      <p>
+        포커 족보 및 카드 비교 결과는
+        실제 카드 게임이나 도박 활동에서의
+        성공을 보장하는 정보로
+        해석해서는 안 됩니다.
+      </p>
+
+      <p>
+        본 앱은 이용자의 도박 참여,
+        베팅 금액 증가,
+        도박 손실의 회복 또는
+        도박을 통한 금전적 수익 추구를
+        권장하지 않습니다.
+      </p>
+
+      <p>
+        이용자는 포커 및 도박 관련 활동에
+        적용되는 현지 법령과 이용 제한을
+        준수해야 합니다.
+      </p>
+
+    </div>
+
+    <h4>7.4 도박 운영업체 및 관련 기관과의 관계</h4>
+
+    <p>
+      본 앱은 JCraft Studio에서
+      독립적으로 개발한 서비스입니다.
+    </p>
+
+    <p>
+      별도로 명시된 경우를 제외하고
+      카지노, 도박 운영업체,
+      온라인 베팅 서비스,
+      포커 토너먼트 운영업체 또는
+      도박 관련 규제기관을 대표하거나
+      이들과 공식적으로 제휴된
+      서비스가 아닙니다.
+    </p>
+
+    <p>
+      일반적인 포커 규칙, 족보 명칭 및
+      카드 조합에 대한 설명은
+      교육 및 참고를 위한 것입니다.
+    </p>
+
+    <p>
+      이러한 설명은 도박 관련 기관이나
+      서비스 제공업체의
+      공식 승인, 인증, 후원 또는
+      상업적인 추천을 의미하지 않습니다.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 8. SECURITY AND DATA RETENTION             -->
+    <!-- ========================================== -->
 
     <h3>8. 보안 및 데이터 보관</h3>
 
+    <h4>8.1 개인정보 보호 및 보안 조치</h4>
+
     <p>
-      JCraft Studio는
-      앱을 안전하고 안정적으로
-      제공하기 위해
-      합리적인 노력을 기울입니다.
+      JCraft Studio는 앱을 안전하고
+      안정적으로 제공하며
+      불필요한 정보 처리 및 권한 요청을
+      최소화하기 위해 합리적인 노력을 기울입니다.
     </p>
 
     <p>
-      기기 내부의 앱 데이터는
-      이용자가 삭제하거나
-      앱 데이터가 제거될 때까지
-      저장될 수 있으며,
-      기기 백업 정책의
-      영향을 받을 수 있습니다.
+      로컬 앱 기록은 Android에서 제공하는
+      앱 전용 저장 영역 및 접근 제어 기능 등
+      지원되는 보안 기능을 이용하여
+      관리될 수 있습니다.
     </p>
 
     <p>
-      광고 서비스 제공자는
-      자체 데이터 보관 정책 및
-      관련 법령에 따라
-      일부 정보를 보관할 수 있습니다.
-    </p>
-
-    <p>
-      제3자 광고 서비스와 관련된
-      데이터 보안은
-      각 제공자의 기술적·관리적
-      보호조치에 따라
-      관리됩니다.
+      광고 및 관련 플랫폼 서비스와의 통신에는
+      해당 서비스에서 제공하는 보안 통신 방식과
+      Android 운영체제의 보안 기능이
+      적용될 수 있습니다.
     </p>
 
     <p>
       다만 어떠한 전자적 저장 방식이나
       인터넷 데이터 전송 방식도
-      완전한 보안을
-      보장하지는 않습니다.
+      완전한 보안을 보장할 수는 없습니다.
     </p>
 
+    <p>
+      기기 분실, 악성 프로그램,
+      운영체제 취약점, 저장소 오류 또는
+      이용자의 실수로 인해
+      정보 노출이나 데이터 손실이
+      발생할 수 있습니다.
+    </p>
+
+    <p>
+      이용자는 적절한 기기 보안 설정,
+      운영체제 업데이트 및
+      앱 업데이트를 유지하는 것을 권장합니다.
+    </p>
+
+    <p>
+      이러한 안내는 관련 법령에 따라
+      개발자가 부담하는 개인정보 보호 의무를
+      배제하는 것을 의미하지 않습니다.
+    </p>
+
+    <h4>8.2 로컬 데이터 보관 기간</h4>
+
+    <p>
+      기기 내부에 저장된 앱 환경설정 및
+      지원되는 비교 기록은
+      이용자가 삭제하거나 앱 데이터가
+      제거될 때까지 보관될 수 있습니다.
+    </p>
+
+    <p>
+      기기의 백업 및 복원 방식에 따라
+      이전에 저장된 정보가 복원될 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 이용자의 포커 패 비교 기록을
+      저장하기 위한 별도의 서버를
+      운영하지 않으므로,
+      로컬에서 삭제되거나 손실된 기록을
+      개발자 서버에서 직접 복구할 수 없습니다.
+    </p>
+
+    <h4>8.3 연령 관련 정보의 보관</h4>
+
+    <p>
+      연령 관련 정보는
+      관련 법령 준수 및
+      연령에 적합한 앱 이용 환경 제공을 위해
+      필요한 범위에서 기기 내부에서
+      처리됩니다.
+    </p>
+
+    <p>
+      연령 관련 보호 조치 적용에 필요한
+      상태 정보는 해당 목적에 필요한 기간 동안
+      기기 내부에서 유지될 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 Google Play Age Signals 정보를
+      저장하기 위한 별도의 외부 서버 또는
+      사용자 연령 데이터베이스를
+      운영하지 않습니다.
+    </p>
+
+    <h4>8.4 제3자 서비스의 정보 보관</h4>
+
+    <p>
+      Unity, Meta, Google 및
+      관련 서비스 제공업체가
+      독립적으로 처리하는 정보는
+      각 서비스의 개인정보처리방침,
+      보관 정책 및 적용 법령에 따라
+      보관되거나 삭제될 수 있습니다.
+    </p>
+
+    <p>
+      앱 데이터를 삭제하거나
+      앱을 제거하더라도
+      제3자 서비스가 이미 보유한 정보까지
+      자동으로 삭제되는 것은 아닙니다.
+    </p>
+
+    <p>
+      이용자는 해당 서비스 제공업체의
+      공식 개인정보 보호 요청 절차를
+      참고할 수 있습니다.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 9. DISCLAIMER AND LIABILITY                -->
+    <!-- ========================================== -->
 
     <h3>9. 면책 및 책임의 제한</h3>
 
+    <h4>9.1 참고 정보의 정확성</h4>
+
     <p>
       Poker Hand Guide는
-      포커 족보 및 비교 규칙에 관한
-      일반적인 참고 정보를 제공합니다.
+      포커 족보 순위 및 지원되는
+      비교 규칙에 관한 일반적인
+      참고 정보를 제공합니다.
     </p>
 
     <p>
-      개발자는 정보의 정확성을
-      유지하기 위해 노력하지만,
-      모든 정보의 무오류성이나
-      특정 목적에 대한
-      적합성을 보장하지 않습니다.
+      개발자는 정확하고 유용한 정보를
+      유지하기 위해 노력합니다.
     </p>
 
     <p>
-      이용자는 본 앱의 정보를
-      바탕으로 중요한 판단을
-      내리기 전에
-      관련 내용을 직접
-      확인해야 합니다.
+      다만 모든 설명, 족보 순위,
+      비교 결과 또는 규칙 안내에
+      오류가 없거나
+      모든 특정 목적에 적합하다는 점을
+      보장하지 않습니다.
+    </p>
+
+    <h4>9.2 포커 규칙의 차이</h4>
+
+    <p>
+      포커 규칙 및 카드 조합의 평가 방식은
+      게임 종류, 토너먼트 규칙,
+      자체 운영 규칙,
+      와일드카드 규칙,
+      동점 처리 방식 및
+      기타 적용 조건에 따라
+      달라질 수 있습니다.
     </p>
 
     <p>
-      개발자는 관련 법령상
-      허용되는 범위에서
-      참고 정보에 대한
-      의존으로 발생한 손해에 관한
-      책임을 제한합니다.
+      앱에서 제공하는 정보가
+      모든 포커 규칙의 변형이나
+      특정 토너먼트의 요구사항을
+      반영하는 것은 아닐 수 있습니다.
     </p>
 
     <p>
-      본 조항은 법령상
-      제한할 수 없는 책임이나
-      이용자의 강행법규상 권리를
-      배제하지 않습니다.
+      이용자는 앱의 정보를 바탕으로
+      중요한 판단을 내리기 전에
+      관련 규칙 및 비교 결과를
+      독립적으로 확인하시기 바랍니다.
     </p>
 
+    <h4>9.3 금전적 수익 및 승리 보장 미제공</h4>
+
+    <p>
+      포커 족보 및 선택한 카드의 비교 결과는
+      미래에 배분될 카드,
+      실제 게임 결과 또는
+      금융 거래 결과를 확정하는
+      정보가 아닙니다.
+    </p>
+
+    <p>
+      본 앱은 승리, 수익,
+      금전적 보상,
+      금전적 손실 방지 또는
+      성공적인 도박 결과를
+      보장하지 않습니다.
+    </p>
+
+    <p>
+      앱에서 제공하는 정보는 금융 자문,
+      투자 자문, 도박 관련 자문 또는
+      전문적인 법률 자문이 아닙니다.
+    </p>
+
+    <h4>9.4 기술적 한계</h4>
+
+    <p>
+      앱의 동작 및 비교 결과는
+      다음 요인에 의해 영향을 받을 수 있습니다.
+    </p>
+
+    <ul>
+      <li>이용자의 잘못된 카드 선택</li>
+      <li>불완전하거나 유효하지 않은 카드 조합</li>
+      <li>지원되는 게임 규칙의 차이</li>
+      <li>패 평가 방식 또는 동점 처리 규칙의 차이</li>
+      <li>앱 프로그램 오류</li>
+      <li>운영체제 호환성 문제</li>
+      <li>기기 오류 또는 저장공간 부족</li>
+      <li>로컬 비교 기록의 삭제 또는 손실</li>
+      <li>제3자 서비스 장애</li>
+      <li>기타 기술적·환경적 요인</li>
+    </ul>
+
+    <p>
+      이용자는 중요한 참고 정보와
+      비교 결과를 독립적으로 확인하시기 바랍니다.
+    </p>
+
+    <h4>9.5 이용자의 책임</h4>
+
+    <p>
+      이용자는 앱을 이용하는 과정에서
+      관련 법령 및 제3자의 권리를
+      존중해야 합니다.
+    </p>
+
+    <p>
+      본 앱은 불법 도박,
+      사기 행위,
+      권한 없는 금융 거래 또는
+      기타 위법한 행위를 지원하기 위한
+      서비스가 아닙니다.
+    </p>
+
+    <p>
+      이용자는 앱의 비교 결과를
+      금전 또는 가치 있는 물품을
+      위험에 노출하는 판단의 근거로
+      사용하지 않도록 주의하시기 바랍니다.
+    </p>
+
+    <h4>9.6 개발자의 책임 범위</h4>
+
+    <p>
+      관련 법령에서 허용하는 범위에서
+      본 앱은 현재 제공되는 상태 및
+      이용 가능한 상태를 기준으로
+      제공됩니다.
+    </p>
+
+    <p>
+      참고 정보에 대한 의존,
+      이용자의 잘못된 입력,
+      게임 규칙 차이,
+      기술적 오류,
+      앱 외부에서의 도박 활동 또는
+      제3자 서비스로 발생한 손해 및 분쟁의
+      책임은 적용되는 법령과
+      구체적인 발생 원인에 따라 판단됩니다.
+    </p>
+
+    <p>
+      개발자의 책임은 관련 법령에서
+      허용하는 범위 내에서만
+      제한될 수 있습니다.
+    </p>
+
+    <p>
+      본 개인정보처리방침의 어떠한 내용도
+      관련 법령상 배제하거나 제한할 수 없는
+      이용자의 권리,
+      개인정보 보호 의무 또는
+      개발자의 책임을 면제하거나
+      제한하지 않습니다.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 10. COPYRIGHT AND INTELLECTUAL PROPERTY    -->
+    <!-- ========================================== -->
 
     <h3>10. 저작권 및 지식재산권</h3>
 
+    <h4>10.1 자체 제작 앱 콘텐츠</h4>
+
     <p>
-      본 앱을 위해 독자적으로 제작된
-      코드, UI 디자인 및
-      문구 등의 권리는
+      본 앱 및 웹페이지를 위해
+      개발자가 독자적으로 제작한
+      프로그램 코드,
+      사용자 인터페이스 디자인,
+      그래픽 요소, 레이아웃,
+      아이콘, 문구 및
+      기타 자체 제작 콘텐츠에 관한 권리는
       JCraft Studio 또는
-      해당 콘텐츠의
-      정당한 권리자에게
-      귀속됩니다.
+      정당한 권리자에게 귀속됩니다.
     </p>
 
     <p>
-      제3자의 상표, 로고,
-      저작물 및 기타
-      지식재산권은
-      각각의 정당한
-      권리자에게 귀속됩니다.
+      관련 법령 또는 적용되는 라이선스에서
+      허용하는 경우를 제외하고
+      자체 제작 콘텐츠의 무단 복제,
+      재배포 및 상업적 이용은
+      지식재산권 침해에 해당할 수 있습니다.
+    </p>
+
+    <h4>10.2 일반적인 포커 규칙 및 카드 기호</h4>
+
+    <p>
+      개발자는 일반적인 포커 규칙,
+      표준 포커 족보 명칭,
+      일반적인 카드 숫자 및 등급,
+      전통적인 카드 문양,
+      일반적인 족보 순위 개념 또는
+      통상적으로 사용되는 카드 조합 비교 방식
+      자체에 대한 독점적인 소유권을
+      주장하지 않습니다.
     </p>
 
     <p>
-      본 앱은 제3자의
-      지식재산권에 대한
-      소유권을 주장하지 않습니다.
+      이러한 일반적인 개념은
+      개발자가 독자적으로 제작한
+      프로그램 구현 코드,
+      자체 제작 이미지,
+      사용자 인터페이스 디자인 및
+      설명 콘텐츠와 구분됩니다.
+    </p>
+
+    <h4>10.3 이용자 생성 정보</h4>
+
+    <p>
+      개발자는 이용자가 선택한 카드 조합이나
+      기기에서 생성한 비교 기록에 대해
+      별도의 소유권을 주장하지 않습니다.
     </p>
 
     <p>
-      지식재산권 관련 우려가 있는 경우
-      개발자에게 검토를
-      요청할 수 있습니다.
+      이용자는 앱 관련 콘텐츠를 사용하거나,
+      복제하거나 공유하는 과정에서
+      적용되는 제3자의 권리를
+      존중해야 합니다.
     </p>
 
+    <h4>10.4 제3자 기술 및 상표</h4>
+
+    <p>
+      Flutter, Android, Google Play,
+      Unity, Unity LevelPlay,
+      Unity Ads, ironSource Ads,
+      Unity AdQuality,
+      Meta, Meta Audience Network 및
+      기타 제3자 기술, 상표와 콘텐츠는
+      각각의 정당한 권리자에게 귀속되며
+      적용되는 라이선스를 따릅니다.
+    </p>
+
+    <p>
+      제3자 기술 및 서비스의 명칭 사용은
+      관련 기능을 식별하기 위한 것이며,
+      해당 업체의 공식 승인이나
+      후원을 의미하지 않습니다.
+    </p>
+
+    <h4>10.5 지식재산권 관련 문의</h4>
+
+    <p>
+      지식재산권과 관련된 우려가 있는 경우
+      제12조에 안내된 개발자 연락처를 통해
+      검토를 요청할 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 적용되는 법령 및 절차에 따라
+      관련 문의 내용을 검토합니다.
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 11. POLICY CHANGES                         -->
+    <!-- ========================================== -->
 
     <h3>11. 개인정보처리방침 변경</h3>
 
     <p>
       본 개인정보처리방침은
-      앱 기능, 광고 서비스,
-      적용 법령 또는
-      플랫폼 정책의 변경에 따라
-      업데이트될 수 있습니다.
+      다음과 같은 변경사항을 반영하기 위해
+      개정될 수 있습니다.
     </p>
 
+    <ul>
+      <li>관련 개인정보 보호 법령 변경</li>
+      <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+      <li>지원되는 포커 족보 참고 기능 변경</li>
+      <li>카드 조합 비교 및 평가 규칙 변경</li>
+      <li>로컬 데이터 및 비교 기록 관리 방식 변경</li>
+      <li>광고 SDK 및 광고 네트워크 변경</li>
+      <li>광고 유형 및 표시 방식 변경</li>
+      <li>연령 관련 정보 처리 방식 변경</li>
+      <li>연령 관련 보호 조치 변경</li>
+      <li>앱 권한 및 개인정보 보호 기능 변경</li>
+      <li>제3자 서비스 구성 변경</li>
+    </ul>
+
     <p>
-      변경된 내용은
+      변경된 개인정보처리방침은
       최종 수정일을 갱신하여
       본 페이지에 게시합니다.
     </p>
 
+    <p>
+      관련 법령에서 요구하는 경우
+      중요한 변경사항에 대한 추가 안내 또는
+      동의 절차가 제공되어야 합니다.
+    </p>
+
+    <p>
+      향후 별도의 개발자 운영 사용자 계정,
+      클라우드 동기화,
+      외부 사용자 데이터 저장,
+      분석 도구 또는
+      추가적인 개인정보 처리 기능이
+      도입되는 경우 실제 정보 처리 방식에 맞게
+      본 개인정보처리방침을
+      검토하고 갱신합니다.
+    </p>
+
+    <p>
+      앱의 실제 정보 처리 방식,
+      광고 SDK 구성,
+      연령 관련 보호 조치 또는
+      앱 권한이 변경되는 경우
+      Google Play 데이터 보안 공개 내용도
+      실제 앱 구성에 맞게
+      검토하고 갱신합니다.
+    </p>
+
+    <p>
+      본 개정에서는 Unity LevelPlay 및
+      Meta Audience Network 광고 구성,
+      Google Play Age Signals API,
+      연령 정보의 목적 외 사용 금지,
+      로컬 포커 패 비교 기록 보호,
+      개인정보 국외 처리,
+      이용자의 개인정보 보호 권리 및
+      실제 도박 기능을 제공하지 않는
+      앱의 서비스 성격에 관한 내용을
+      반영했습니다.
+    </p>
+
+    <p class="meta">
+      이전 수정일: 2026년 11월 5일
+    </p>
+
+    <p>
+      <strong>
+        최종 수정일: 2026년 12월 4일
+      </strong>
+    </p>
+
+    <!-- ========================================== -->
+    <!-- 12. DEVELOPER CONTACT                      -->
+    <!-- ========================================== -->
 
     <h3>12. 개발자 정보 및 문의</h3>
 
     <div class="info-box">
+
       <p>
         <strong>개발자:</strong>
         JCraft Studio
@@ -1513,33 +5765,385 @@
 
       <p>
         <strong>문의:</strong>
-        본 앱의 Google Play
-        스토어 등록정보에 표시된
-        개발자 연락처를
+        본 앱의 Google Play 스토어 등록정보에
+        표시된 개발자 연락처를
         참고해 주시기 바랍니다.
       </p>
+
+      <p>
+        Google Play 스토어 →
+        해당 앱 상세 페이지 →
+        앱 지원 또는 개발자 연락처
+      </p>
+
     </div>
+
+    <p>
+      이용자는 다음 사항에 관한 문의를
+      개발자 연락처를 통해 제출할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>개인정보처리방침 관련 문의</li>
+      <li>개인정보 처리 관련 문의</li>
+      <li>로컬 데이터 관리 및 삭제</li>
+      <li>포커 패 비교 기록 관련 문의</li>
+      <li>광고 관련 개인정보 보호</li>
+      <li>연령 관련 정보 및 보호 조치</li>
+      <li>아동 및 미성년자 개인정보 보호</li>
+      <li>개인정보 보호 권리 행사</li>
+      <li>포커 족보 및 비교 결과 오류</li>
+      <li>앱 기능 및 기술적 오류</li>
+      <li>저작권 및 지식재산권 관련 문의</li>
+    </ul>
+
+    <p>
+      이용자가 문의 과정에서
+      자발적으로 제공한 연락처 및 문의 내용은
+      해당 문의에 대응하고 관련 법적 의무를
+      이행하기 위해 필요한 범위에서
+      처리될 수 있습니다.
+    </p>
+
+    <p>
+      문의 관련 정보는 문의 대응 및
+      법적 의무 이행에 필요한 기간 동안
+      보관될 수 있습니다.
+    </p>
+
+    <p>
+      이용자는 문의 과정에서
+      불필요한 신분증,
+      주민등록번호,
+      계정 비밀번호,
+      금융 계좌 정보,
+      도박 서비스 계정 인증정보,
+      실제 금전 베팅 기록 또는
+      타인의 개인정보를 전송하지 않도록
+      주의하시기 바랍니다.
+    </p>
+
+    <p>
+      개발자 연락처는 앱 이용 및
+      개인정보 관련 문의를 위한 것입니다.
+    </p>
+
+    <p>
+      해당 연락처는 도박 서비스 계정 지원,
+      카지노 서비스, 금전 거래,
+      베팅 권유 또는
+      도박 관련 금융 자문을
+      제공하는 연락 수단이 아닙니다.
+    </p>
+
+    <p>
+      Unity, Meta, Google 또는
+      기타 제3자 서비스에서
+      독립적으로 처리하는 개인정보에 관한 요청은
+      해당 제공업체의 공식 개인정보 보호
+      요청 절차를 참고할 수 있습니다.
+    </p>
+
+    <p class="meta">
+      본 개인정보처리방침은 앱의 정보 처리 방식과
+      이용자의 개인정보 보호에 관한 내용을
+      설명하기 위한 문서이며,
+      관련 법령에서 보장하는 이용자의
+      개인정보 보호 권리를 제한하지 않습니다.
+    </p>
+
+    <a class="top-link" href="#top">
+      페이지 위로 이동
+    </a>
 
   </section>
 
+  <!-- ========================================== -->
+  <!-- FOOTER                                     -->
+  <!-- ========================================== -->
 
   <footer>
+
     <p>
-      © 2026 JCraft Studio.
-      All rights reserved.
+      <strong>JCraft Studio</strong>
     </p>
 
     <p>
-      Privacy Policy /
-      개인정보처리방침
+      Poker Hand Guide
     </p>
 
     <p>
-      Last updated: November 5, 2026
+      Privacy Policy / 개인정보처리방침
     </p>
+
+    <p>
+      Previous Update / 이전 수정일:
+      2026-11-05
+    </p>
+
+    <p>
+      Last Updated / 최종 수정일:
+      2026-12-04
+    </p>
+
+    <p>
+      &copy; <span id="current-year">2026</span>
+      JCraft Studio. All rights reserved.
+    </p>
+
+    <a
+      class="top-link"
+      href="#top"
+      data-en="Back to top"
+      data-ko="맨 위로 이동">
+      Back to top
+    </a>
+
   </footer>
 
 </main>
+
+<!-- ========================================== -->
+<!-- LANGUAGE SWITCHING                         -->
+<!-- ========================================== -->
+
+<script>
+(function () {
+
+  "use strict";
+
+  const storageKey =
+    "poker-hand-guide-privacy-language";
+
+  const supportedLanguages =
+    ["en", "ko"];
+
+  const sections = {
+    en: document.getElementById("en"),
+    ko: document.getElementById("ko")
+  };
+
+  const buttons = {
+    en: document.getElementById("show-en"),
+    ko: document.getElementById("show-ko")
+  };
+
+  const divider =
+    document.getElementById("language-divider");
+
+  function selectLanguage(language, savePreference) {
+
+    const selectedLanguage =
+      supportedLanguages.includes(language)
+        ? language
+        : "en";
+
+    document.documentElement.lang =
+      selectedLanguage;
+
+    supportedLanguages.forEach(function (key) {
+
+      const active =
+        key === selectedLanguage;
+
+      sections[key].hidden =
+        !active;
+
+      sections[key].setAttribute(
+        "aria-hidden",
+        String(!active)
+      );
+
+      buttons[key].classList.toggle(
+        "active",
+        active
+      );
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+
+    });
+
+    if (divider) {
+      divider.hidden = true;
+    }
+
+    document.querySelectorAll(
+      "[data-en][data-ko]"
+    ).forEach(function (element) {
+
+      const translatedText =
+        element.dataset[selectedLanguage];
+
+      if (translatedText) {
+        element.textContent = translatedText;
+      }
+
+    });
+
+    document.title =
+      selectedLanguage === "ko"
+        ? "개인정보처리방침 - 초보자 포커 가이드 | JCraft Studio"
+        : "Privacy Policy - Poker Hand Guide | JCraft Studio";
+
+    if (savePreference) {
+
+      try {
+
+        localStorage.setItem(
+          storageKey,
+          selectedLanguage
+        );
+
+      } catch (error) {
+
+        // Language switching remains available
+        // if browser storage is unavailable.
+
+      }
+
+    }
+
+  }
+
+  function getHashLanguage() {
+
+    const hash =
+      window.location.hash
+        .replace(/^#/, "")
+        .toLowerCase();
+
+    if (
+      hash === "en" ||
+      hash === "privacy-en"
+    ) {
+      return "en";
+    }
+
+    if (
+      hash === "ko" ||
+      hash === "privacy-ko"
+    ) {
+      return "ko";
+    }
+
+    return null;
+
+  }
+
+  function resolveInitialLanguage() {
+
+    const hashLanguage =
+      getHashLanguage();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    try {
+
+      const savedLanguage =
+        localStorage.getItem(storageKey);
+
+      if (
+        supportedLanguages.includes(savedLanguage)
+      ) {
+        return savedLanguage;
+      }
+
+    } catch (error) {
+
+      // Ignore unavailable browser storage.
+
+    }
+
+    const browserLanguage = (
+      navigator.language ||
+      navigator.userLanguage ||
+      "en"
+    ).toLowerCase();
+
+    return browserLanguage.startsWith("ko")
+      ? "ko"
+      : "en";
+
+  }
+
+  function handleLanguageSelection(language) {
+
+    selectLanguage(
+      language,
+      true
+    );
+
+    try {
+
+      history.replaceState(
+        null,
+        "",
+        "#" + language
+      );
+
+    } catch (error) {
+
+      // Language switching remains available.
+
+    }
+
+  }
+
+  buttons.en.addEventListener(
+    "click",
+    function () {
+      handleLanguageSelection("en");
+    }
+  );
+
+  buttons.ko.addEventListener(
+    "click",
+    function () {
+      handleLanguageSelection("ko");
+    }
+  );
+
+  window.addEventListener(
+    "hashchange",
+    function () {
+
+      const hashLanguage =
+        getHashLanguage();
+
+      if (hashLanguage) {
+
+        selectLanguage(
+          hashLanguage,
+          false
+        );
+
+      }
+
+    }
+  );
+
+  const yearElement =
+    document.getElementById("current-year");
+
+  if (yearElement) {
+
+    yearElement.textContent =
+      new Date().getFullYear();
+
+  }
+
+  selectLanguage(
+    resolveInitialLanguage(),
+    false
+  );
+
+})();
+</script>
 
 </body>
 </html>
