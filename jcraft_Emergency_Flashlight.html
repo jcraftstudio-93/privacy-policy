@@ -1,18 +1,46 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
   <meta name="viewport"
-        content="width=device-width, initial-scale=1.0" />
+        content="width=device-width, initial-scale=1.0">
   <meta name="description"
-        content="Privacy Policy for Emergency Flashlight SOS by JCraft Studio" />
-  <meta name="robots" content="index, follow" />
+        content="Privacy Policy for Emergency Flashlight SOS by JCraft Studio. Available in Korean and English.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
 
-  <title>
-    Privacy Policy | Emergency Flashlight SOS
-  </title>
+  <title>Privacy Policy | Emergency Flashlight SOS</title>
 
   <style>
+    :root {
+      color-scheme: light;
+
+      --background: #f7f7f7;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text: #222222;
+      --heading: #111111;
+      --muted: #666666;
+      --border: #e5e5e5;
+
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+
+      --warning-background: #fff8e6;
+      --warning-border: #ffe1a3;
+      --warning-text: #79551b;
+
+      --privacy-background: #eff6ff;
+      --privacy-border: #bfdbfe;
+      --privacy-text: #1e3a8a;
+
+      --danger-background: #fff1f2;
+      --danger-border: #fecdd3;
+      --danger-text: #9f1239;
+
+      --shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    }
+
     * {
       box-sizing: border-box;
     }
@@ -22,122 +50,321 @@
     }
 
     body {
-      font-family: Arial, "Noto Sans KR", sans-serif;
-      line-height: 1.7;
+      font-family:
+        Arial,
+        "Noto Sans KR",
+        "Malgun Gothic",
+        sans-serif;
+
+      line-height: 1.75;
       margin: 0;
       padding: 24px;
-      background: #f7f7f7;
-      color: #222;
+
+      background: var(--background);
+      color: var(--text);
+
       overflow-wrap: break-word;
+      word-break: keep-all;
     }
 
     main {
       max-width: 920px;
       margin: 0 auto;
-      background: #fff;
-      padding: 28px;
-      border-radius: 14px;
-      box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+      padding: 30px;
+
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+
+      box-shadow: var(--shadow);
     }
 
-    h1, h2, h3 {
-      color: #111;
-      line-height: 1.35;
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .brand-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 54px;
+      height: 54px;
+      flex-shrink: 0;
+
+      background: linear-gradient(
+        135deg,
+        #333333,
+        #111111
+      );
+
+      color: #ffffff;
+      font-size: 26px;
+      border-radius: 16px;
+
+      box-shadow:
+        0 5px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .brand-name {
+      margin: 0;
+      color: var(--heading);
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .developer-name {
+      margin: 3px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      color: var(--heading);
+      line-height: 1.4;
     }
 
     h1 {
       font-size: 28px;
-      margin-top: 0;
+      margin: 0 0 12px;
+      letter-spacing: -0.025em;
     }
 
     h2 {
-      font-size: 22px;
-      margin-top: 36px;
-      border-top: 1px solid #e5e5e5;
-      padding-top: 28px;
+      font-size: 24px;
+      margin: 24px 0 16px;
     }
 
     h3 {
-      font-size: 18px;
-      margin-top: 24px;
+      font-size: 20px;
+      margin-top: 34px;
+      margin-bottom: 12px;
+      padding-top: 24px;
+
+      border-top: 1px solid var(--border);
     }
 
-    p, li {
+    h4 {
+      font-size: 16px;
+      margin-top: 22px;
+      margin-bottom: 10px;
+      color: var(--primary-dark);
+    }
+
+    p,
+    li {
       font-size: 15px;
+    }
+
+    p {
+      margin: 10px 0 14px;
     }
 
     ul {
       padding-left: 22px;
+      margin: 10px 0 16px;
     }
 
     li {
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
 
     a {
-      color: #2563eb;
-      text-decoration: none;
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
       overflow-wrap: anywhere;
     }
 
-    a:hover, a:focus {
-      text-decoration: underline;
+    a:hover {
+      color: var(--primary-dark);
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 3px;
+    }
+
+    .notice,
+    .privacy-notice,
+    .danger-notice,
+    .service-box {
+      padding: 16px 18px;
+      border-radius: 12px;
+      margin: 18px 0;
     }
 
     .notice {
-      background: #fff8e6;
-      border: 1px solid #ffe1a3;
-      padding: 14px 16px;
-      border-radius: 10px;
-      margin: 18px 0;
+      background: var(--warning-background);
+      border: 1px solid var(--warning-border);
+      color: var(--warning-text);
     }
 
     .privacy-notice {
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      padding: 14px 16px;
-      border-radius: 10px;
-      margin: 18px 0;
+      background: var(--privacy-background);
+      border: 1px solid var(--privacy-border);
+      color: var(--privacy-text);
+    }
+
+    .danger-notice {
+      background: var(--danger-background);
+      border: 1px solid var(--danger-border);
+      color: var(--danger-text);
+    }
+
+    .service-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+
+    .notice strong,
+    .privacy-notice strong,
+    .danger-notice strong,
+    .service-box strong {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .notice p:last-child,
+    .privacy-notice p:last-child,
+    .danger-notice p:last-child,
+    .service-box p:last-child {
+      margin-bottom: 0;
     }
 
     .lang-nav {
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
-      margin-bottom: 22px;
+      margin: 20px 0 24px;
     }
 
-    .lang-nav a {
-      text-decoration: none;
-      color: #fff;
-      background: #222;
-      padding: 8px 16px;
+    .lang-nav button {
+      border: 1px solid #dddddd;
       border-radius: 999px;
+
+      color: var(--text);
+      background: #f4f4f4;
+
+      padding: 10px 18px;
+
+      font-family: inherit;
       font-size: 14px;
+      font-weight: 700;
+
+      cursor: pointer;
+
+      transition:
+        background 0.2s ease,
+        color 0.2s ease;
+    }
+
+    .lang-nav button:hover {
+      background: #e5e5e5;
+    }
+
+    .lang-nav button.active {
+      color: #ffffff;
+      background: #222222;
+      border-color: #222222;
+    }
+
+    .language-section[hidden] {
+      display: none !important;
+    }
+
+    .date,
+    .muted {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    code {
+      padding: 3px 6px;
+
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+
+      font-family:
+        Consolas,
+        Monaco,
+        monospace;
+
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .table-wrapper {
+      width: 100%;
+      margin: 18px 0;
+      overflow-x: auto;
+
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      min-width: 520px;
+      border-collapse: collapse;
+      background: var(--surface);
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+
+      border-bottom: 1px solid var(--border);
+
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    th {
+      background: var(--privacy-background);
+      color: var(--privacy-text);
       font-weight: 700;
     }
 
-    .lang-nav a:hover {
-      background: #444;
-    }
-
-    .date {
-      color: #666;
-      font-size: 14px;
+    tr:last-child td {
+      border-bottom: 0;
     }
 
     .footer {
-      border-top: 1px solid #e5e5e5;
+      border-top: 1px solid var(--border);
       margin-top: 36px;
       padding-top: 20px;
+
       text-align: center;
-      color: #777;
+      color: var(--muted);
       font-size: 13px;
+    }
+
+    .footer p {
+      font-size: 13px;
+      margin: 5px 0;
+    }
+
+    .top-link {
+      display: inline-block;
+      margin-top: 12px;
+      font-weight: 700;
     }
 
     @media (max-width: 600px) {
       body {
         padding: 12px;
+        word-break: normal;
       }
 
       main {
@@ -150,948 +377,2633 @@
       }
 
       h2 {
-        font-size: 20px;
+        font-size: 22px;
       }
 
       h3 {
-        font-size: 17px;
+        font-size: 19px;
       }
 
-      p, li {
+      h4 {
+        font-size: 16px;
+      }
+
+      p,
+      li {
         font-size: 14px;
+      }
+
+      .lang-nav button {
+        flex: 1;
+      }
+
+      .notice,
+      .privacy-notice,
+      .danger-notice,
+      .service-box {
+        padding: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .lang-nav button {
+        transition: none;
+      }
+    }
+
+    @media print {
+      :root {
+        --background: #ffffff;
+        --surface: #ffffff;
+        --surface-soft: #f5f5f5;
+        --text: #111111;
+        --heading: #111111;
+        --muted: #444444;
+
+        --privacy-background: #f5f5f5;
+        --privacy-border: #dddddd;
+        --privacy-text: #222222;
+
+        --warning-background: #ffffff;
+        --warning-border: #dddddd;
+        --warning-text: #222222;
+
+        --danger-background: #ffffff;
+        --danger-border: #dddddd;
+        --danger-text: #222222;
+      }
+
+      body {
+        padding: 0;
+      }
+
+      main {
+        max-width: none;
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      .lang-nav,
+      .brand-icon,
+      .top-link {
+        display: none;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        break-after: avoid;
+      }
+
+      table {
+        min-width: 0;
+      }
+
+      th,
+      td {
+        padding: 8px;
+        font-size: 11px;
+      }
+
+      a {
+        color: #222222;
       }
     }
   </style>
+
+  <noscript>
+    <style>
+      .lang-nav {
+        display: none;
+      }
+    </style>
+  </noscript>
 </head>
 
 <body>
+
 <main id="top">
 
-  <h1>Privacy Policy / 개인정보처리방침</h1>
+  <!-- HEADER -->
 
-  <p>
-    <strong>Emergency Flashlight SOS</strong><br />
-    Developer: JCraft Studio
-  </p>
+  <header>
 
-  <p class="date">
-    Effective Date / 최초 시행일: April 30, 2026<br />
-    Last Updated / 최종 수정일: November 16, 2026
-  </p>
+    <div class="brand">
 
-  <nav class="lang-nav" aria-label="Language navigation">
-    <a href="#en">English</a>
-    <a href="#ko">한국어</a>
-  </nav>
+      <div class="brand-icon" aria-hidden="true">
+        🔦
+      </div>
 
-  <!-- =============================== -->
-  <!-- English Privacy Policy          -->
-  <!-- =============================== -->
+      <div>
+        <p class="brand-name">
+          Emergency Flashlight SOS
+        </p>
 
-  <section id="en" lang="en">
+        <p class="developer-name">
+          JCraft Studio
+        </p>
+      </div>
 
-    <h2>Privacy Policy</h2>
-
-    <p>
-      Emergency Flashlight SOS is provided by
-      JCraft Studio as a screen flashlight and
-      visual signal utility application.
-    </p>
-
-    <p>
-      This Privacy Policy explains how information
-      is handled when users access the application,
-      including local data storage and third-party
-      advertising services.
-    </p>
-
-    <div class="notice">
-      <strong>Important notice:</strong>
-      This application is a support tool for
-      screen lighting and visual signaling.
-      It is not an official emergency service,
-      rescue service, government service,
-      or public safety authority.
-      In a real emergency, please contact
-      local emergency services first.
     </div>
 
-    <div class="privacy-notice">
-      <strong>Privacy Summary</strong>
-      <ul>
-        <li>
-          The application does not require
-          account registration.
-        </li>
-        <li>
-          App preferences and basic usage records
-          may be stored locally on the device.
-        </li>
-        <li>
-          The Developer does not operate a server
-          that collects these local usage records.
-        </li>
-        <li>
-          The application uses Unity LevelPlay
-          and Unity Ads for advertising.
-          Advertising providers may process
-          certain device and usage information.
-        </li>
-      </ul>
-    </div>
+    <h1
+      data-ko="개인정보처리방침"
+      data-en="Privacy Policy">
+      Privacy Policy / 개인정보처리방침
+    </h1>
 
-    <h3>1. Information We Collect</h3>
+    <p class="date">
 
-    <p>
-      The application does not require account
-      registration and does not directly request
-      personally identifiable information such as:
+      <span
+        data-ko="최초 시행일: 2026년 4월 30일"
+        data-en="Effective Date: April 30, 2026">
+        Effective Date / 최초 시행일:
+        2026-04-30
+      </span>
+
+      <br>
+
+      <span
+        data-ko="최종 수정일: 2026년 12월 4일"
+        data-en="Last Updated: December 4, 2026">
+        Last Updated / 최종 수정일:
+        2026-12-04
+      </span>
+
     </p>
 
-    <ul>
-      <li>Name</li>
-      <li>Home address</li>
-      <li>Phone number</li>
-      <li>Email address</li>
-      <li>Government identification number</li>
-      <li>Precise location information</li>
-    </ul>
+    <nav
+      class="lang-nav"
+      aria-label="Language selection / 언어 선택">
+
+      <button
+        type="button"
+        id="btn-ko"
+        class="active"
+        aria-controls="ko"
+        aria-pressed="true">
+        한국어
+      </button>
+
+      <button
+        type="button"
+        id="btn-en"
+        aria-controls="en"
+        aria-pressed="false">
+        English
+      </button>
+
+    </nav>
+
+  </header>
+
+  <!-- ====================================== -->
+  <!-- KOREAN PRIVACY POLICY                  -->
+  <!-- ====================================== -->
+
+  <section
+    id="ko"
+    class="language-section active"
+    lang="ko"
+    aria-labelledby="ko-title">
+
+    <h2 id="ko-title">
+      개인정보처리방침
+    </h2>
 
     <p>
-      The application may store limited information
-      locally on the user's device, including:
-    </p>
-
-    <ul>
-      <li>Selected language settings</li>
-      <li>Selected theme or screen mode settings</li>
-      <li>Basic light usage history</li>
-      <li>
-        Advertisement display counts
-        or frequency-control information
-      </li>
-      <li>
-        Other settings required for
-        application functionality
-      </li>
-    </ul>
-
-    <p>
-      This locally stored information is used
-      for application functionality and
-      user experience improvements.
-      It is not intended to personally
-      identify individual users.
-    </p>
-
-    <p>
-      However, third-party advertising SDKs
-      may independently process device-related
-      and advertising-related information
-      as explained below.
-    </p>
-
-    <h3>2. Advertising</h3>
-
-    <p>
-      This application uses
-      <strong>Unity LevelPlay</strong>,
-      an advertising mediation platform,
-      to manage and display advertisements.
+      긴급 손전등 SOS
+      (Emergency Flashlight SOS, 이하 "앱")는
+      JCraft Studio(이하 "개발자")에서
+      제공하는 화면 조명 및 시각 신호용
+      유틸리티 앱입니다.
     </p>
 
     <p>
-      Advertisements may be delivered through
-      <strong>Unity Ads</strong> and other
-      advertising networks enabled in the
-      Unity LevelPlay mediation configuration.
-    </p>
-
-    <p>
-      The specific advertising networks
-      may change depending on the
-      Developer's advertising configuration.
-    </p>
-
-    <h3>2.1 Information Processed by Advertising Services</h3>
-
-    <p>
-      Advertising SDKs and their partners may
-      collect or process certain information
-      for advertisement delivery, measurement,
-      fraud prevention, security,
-      and related purposes.
-    </p>
-
-    <p>
-      This information may include:
-    </p>
-
-    <ul>
-      <li>
-        Advertising identifiers, including
-        Android Advertising ID where available
-      </li>
-      <li>
-        IP address and approximate location
-        inferred from IP information
-      </li>
-      <li>
-        Device model, manufacturer,
-        and operating system version
-      </li>
-      <li>
-        Application version and language
-      </li>
-      <li>
-        Advertisement requests, impressions,
-        clicks, and interactions
-      </li>
-      <li>
-        Diagnostic, performance,
-        and error information
-      </li>
-      <li>
-        Other technical information necessary
-        for advertisement delivery
-        and fraud prevention
-      </li>
-    </ul>
-
-    <p>
-      The actual information processed may vary
-      depending on the user's device,
-      location, privacy choices,
-      and active advertising networks.
-    </p>
-
-    <h3>2.2 Purposes of Advertising Data Processing</h3>
-
-    <p>
-      Advertising providers may process
-      relevant information for purposes including:
-    </p>
-
-    <ul>
-      <li>Delivering advertisements</li>
-      <li>Measuring advertising performance</li>
-      <li>Preventing advertising fraud</li>
-      <li>Maintaining service security</li>
-      <li>Managing advertisement frequency</li>
-      <li>Complying with legal obligations</li>
-    </ul>
-
-    <p>
-      Subject to applicable law and user
-      privacy choices, information may also
-      be used to provide personalized advertising.
-    </p>
-
-    <h3>2.3 Advertising Privacy Choices</h3>
-
-    <p>
-      Users may manage certain advertising
-      privacy settings through their device,
-      including available controls for
-      advertising identifiers and
-      personalized advertising.
-    </p>
-
-    <p>
-      Where required by applicable law,
-      appropriate consent or privacy choice
-      mechanisms must be provided.
-      Their availability and presentation depend
-      on the application's actual implementation
-      and the user's region.
-    </p>
-
-    <h3>3. Third-Party Services</h3>
-
-    <p>
-      The application may use third-party services
-      for application operation, advertising,
-      distribution, security, or platform compliance.
-    </p>
-
-    <p>
-      Such services may process information
-      according to their own privacy policies.
-    </p>
-
-    <p>Services may include:</p>
-
-    <ul>
-      <li>Unity LevelPlay</li>
-      <li>Unity Ads</li>
-      <li>
-        Other advertising networks activated
-        through Unity LevelPlay, if applicable
-      </li>
-      <li>Google Play services</li>
-      <li>Google Play distribution services</li>
-    </ul>
-
-    <p>
-      For information on Unity's
-      data processing practices,
-      please refer to:
-    </p>
-
-    <ul>
-      <li>
-        <a
-          href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Unity Game Player and App User Privacy Policy
-        </a>
-      </li>
-      <li>
-        <a
-          href="https://unity.com/legal/privacy-policy"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Unity Privacy Policy
-        </a>
-      </li>
-    </ul>
-
-    <p>
-      Other advertising partners may have
-      their own privacy policies and
-      data processing practices.
-    </p>
-
-    <h3>4. Camera Flash and Device Features</h3>
-
-    <p>
-      If a future version supports camera
-      flashlight control, the application
-      may request camera or flashlight-related
-      permission only to enable or disable
-      the device flashlight.
-    </p>
-
-    <p>
-      The application does not take photos,
-      record videos, record audio,
-      or upload camera content
-      as part of its current functionality.
-    </p>
-
-    <h3>5. Local Storage</h3>
-
-    <p>
-      Some application settings and basic
-      usage records may be stored locally
-      on the user's device.
-    </p>
-
-    <p>
-      These records are not automatically
-      uploaded to a Developer-operated server.
-    </p>
-
-    <p>
-      Locally stored data can generally
-      be removed by clearing application
-      data or uninstalling the application.
-    </p>
-
-    <h3>6. Data Sharing and Sale</h3>
-
-    <p>
-      The Developer does not sell
-      personally identifiable information
-      or locally stored application records.
-    </p>
-
-    <p>
-      The Developer does not intentionally
-      provide local flashlight usage history
-      to advertising providers.
-    </p>
-
-    <p>
-      However, third-party advertising SDKs
-      may process and share advertising-related
-      information as described in their
-      respective privacy policies.
-    </p>
-
-    <p>
-      Information may also be disclosed
-      when legally required, subject to
-      applicable laws and only to the extent
-      that the Developer possesses it.
-    </p>
-
-    <h3>7. Children's Privacy</h3>
-
-    <p>
-      The application is intended for
-      general utility use and is not
-      specifically directed toward children.
-    </p>
-
-    <p>
-      The Developer does not knowingly
-      request or directly collect
-      personal information from children.
-    </p>
-
-    <p>
-      If a parent or guardian has
-      privacy concerns, they may contact
-      the Developer using the information
-      available on Google Play.
-    </p>
-
-    <h3>8. Safety and Emergency Disclaimer</h3>
-
-    <p>
-      The application provides screen light
-      and visual signal patterns
-      for convenience.
-    </p>
-
-    <p>
-      Signal visibility may vary depending on:
-    </p>
-
-    <ul>
-      <li>Device brightness</li>
-      <li>Battery level</li>
-      <li>Screen condition</li>
-      <li>Surrounding lighting</li>
-      <li>Weather conditions</li>
-      <li>Distance</li>
-      <li>Other environmental factors</li>
-    </ul>
-
-    <p>
-      The application does not guarantee
-      rescue, emergency response,
-      signal visibility, or personal safety.
-    </p>
-
-    <p>
-      In urgent or dangerous situations,
-      use official emergency communication
-      methods and follow local safety instructions.
-    </p>
-
-    <h3>9. Copyright and Content</h3>
-
-    <p>
-      The application's interface, text,
-      layout, and original design elements
-      are created for this application.
-    </p>
-
-    <p>
-      The Developer does not claim ownership
-      of third-party trademarks, platform names,
-      operating system names, or service names.
-    </p>
-
-    <p>
-      Such names are used only where necessary
-      for identification or compatibility
-      explanations.
-    </p>
-
-    <h3>10. Changes to This Policy</h3>
-
-    <p>
-      This Privacy Policy may be updated
-      to reflect changes in application features,
-      advertising services, legal requirements,
-      or platform policies.
-    </p>
-
-    <p>
-      Material changes may be reflected
-      by updating the revision date
-      displayed on this page.
-    </p>
-
-    <h3>11. Developer Information and Contact</h3>
-
-    <p>
-      Developer: <strong>JCraft Studio</strong>
-    </p>
-
-    <p>
-      For developer contact details
-      or privacy-related inquiries,
-      please refer to the Developer's
-      Google Play profile or application listing.
-    </p>
-
-    <p>
-      <a href="#top">Back to top</a>
-    </p>
-
-  </section>
-
-  <!-- =============================== -->
-  <!-- Korean Privacy Policy           -->
-  <!-- =============================== -->
-
-  <section id="ko" lang="ko">
-
-    <h2>개인정보처리방침</h2>
-
-    <p>
-      긴급 손전등 SOS는 JCraft Studio에서 제공하는
-      화면 조명 및 시각 신호용 유틸리티 앱입니다.
-    </p>
-
-    <p>
-      본 개인정보처리방침은 앱 이용 시
+      본 개인정보처리방침은 앱 이용 과정에서
       개인정보 및 기기 정보가 처리되는 방식,
-      로컬 데이터 저장 및 제3자 광고 서비스
-      이용에 관한 내용을 설명합니다.
+      로컬 데이터 저장, 제3자 광고 서비스,
+      연령 관련 보호 조치,
+      이용자의 개인정보 보호 권리 및
+      앱의 안전한 이용에 관한 내용을 설명합니다.
     </p>
 
-    <div class="notice">
-      <strong>중요 안내:</strong>
-      이 앱은 화면 조명 및 시각 신호를
-      보조하기 위한 도구입니다.
+    <div class="danger-notice">
 
-      공식 긴급 구조 서비스, 정부 기관,
-      공공 안전 기관 또는 구조 기관을
-      대표하지 않습니다.
+      <strong>중요: 실제 긴급 상황에 관한 안내</strong>
 
-      실제 긴급 상황에서는 현지 긴급 전화 및
-      공식 구조 요청 수단을 우선적으로
-      이용하시기 바랍니다.
+      <p>
+        본 앱은 화면 조명 및 시각 신호를
+        보조하기 위한 일반적인 유틸리티입니다.
+      </p>
+
+      <p>
+        공식 긴급 구조 서비스, 경찰,
+        소방, 응급의료 서비스,
+        정부기관 또는 공공 안전 기관을
+        대표하거나 대체하지 않습니다.
+      </p>
+
+      <p>
+        앱에서 SOS 신호를 실행하더라도
+        해당 기능 자체가 구조기관에
+        구조 요청을 전송하거나
+        이용자의 위치를 전달하는 것은 아닙니다.
+      </p>
+
+      <p>
+        실제 긴급 상황에서는 현지 긴급 전화 및
+        공식 구조 요청 수단을 우선적으로 이용하고,
+        관련 기관의 안전 지침을 따르시기 바랍니다.
+      </p>
+
+      <p>
+        대한민국에서는 범죄 및 경찰 신고 시
+        112, 화재·구조·구급 요청 시
+        119 등 상황에 적합한 공식 연락 수단을
+        이용하시기 바랍니다.
+      </p>
+
     </div>
 
     <div class="privacy-notice">
+
       <strong>개인정보 처리 핵심 안내</strong>
+
       <ul>
+
         <li>
-          앱은 별도의 회원가입을 요구하지 않습니다.
+          앱은 별도의 회원가입이나
+          개발자 운영 사용자 계정을
+          요구하지 않습니다.
         </li>
+
         <li>
-          앱 설정 및 기본 사용 기록은
+          앱 설정 및 기본 조명 사용 기록은
           기기 내부에 저장될 수 있습니다.
         </li>
+
         <li>
           개발자는 이러한 로컬 사용 기록을
-          수집하는 별도 서버를 운영하지 않습니다.
+          수집하거나 동기화하기 위한
+          별도의 사용자 데이터 서버를
+          운영하지 않습니다.
         </li>
+
         <li>
-          광고는 Unity LevelPlay 및
-          Unity Ads를 통해 제공되며,
-          광고 서비스는 일부 기기 및
-          이용 정보를 처리할 수 있습니다.
+          광고 기능이 활성화된 배포본에서는
+          Unity LevelPlay를 광고 미디에이션
+          플랫폼으로 사용하고,
+          Meta Audience Network를
+          광고 제공 네트워크로 사용합니다.
         </li>
+
+        <li>
+          본 앱은 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위해
+          Google Play Age Signals API를
+          이용할 수 있습니다.
+        </li>
+
+        <li>
+          연령 관련 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 프로파일링, 분석 또는
+          연령별 광고 수익 분석에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          개발자는 손전등 및 SOS 신호 사용 기록을
+          이용하여 이용자의 실제 위치,
+          긴급 상황 발생 여부 또는
+          개인적인 위험 상태를 분석하지 않습니다.
+        </li>
+
       </ul>
+
     </div>
 
-    <h3>1. 수집하는 정보</h3>
+    <!-- 1. INFORMATION -->
+
+    <h3>1. 수집 및 처리하는 정보</h3>
+
+    <h4>1.1 직접 요구하지 않는 개인정보</h4>
 
     <p>
-      이 앱은 회원가입을 요구하지 않으며,
-      다음과 같이 개인을 직접 식별할 수 있는
-      정보를 별도로 요청하거나 직접 수집하지 않습니다.
+      본 앱은 별도의 회원가입 없이
+      기본 조명 및 시각 신호 기능을
+      이용할 수 있도록 설계되었습니다.
+    </p>
+
+    <p>
+      기본 기능을 제공하기 위해
+      다음 정보를 필수적으로 요구하지 않습니다.
     </p>
 
     <ul>
-      <li>이름</li>
-      <li>주소</li>
-      <li>전화번호</li>
-      <li>이메일 주소</li>
-      <li>주민등록번호 등 신원 식별 정보</li>
-      <li>정확한 위치 정보</li>
+      <li>이용자의 실제 이름</li>
+      <li>거주지 주소</li>
+      <li>전화번호 및 이메일 주소</li>
+      <li>정확한 생년월일</li>
+      <li>주민등록번호 및 기타 개인식별번호</li>
+      <li>신분증 또는 신분증 사진</li>
+      <li>정확한 GPS 위치 정보</li>
+      <li>연락처 및 긴급 연락처 목록</li>
+      <li>문자 메시지 및 통화 기록</li>
+      <li>계정 비밀번호 및 인증정보</li>
+      <li>은행 계좌 및 결제정보</li>
+      <li>의료기록 및 건강 관련 개인정보</li>
     </ul>
 
     <p>
-      앱 기능 제공을 위해 다음과 같은
-      제한적인 정보가 사용자 기기에
-      로컬로 저장될 수 있습니다.
+      다만 광고 서비스는 제2조에서 설명하는
+      광고 관련 기술 정보를 독립적으로
+      처리할 수 있습니다.
+    </p>
+
+    <h4>1.2 기기 내부에서 처리하는 정보</h4>
+
+    <p>
+      앱 기능 제공 및 이용자 편의를 위해
+      다음과 같은 제한적인 정보가
+      이용자의 기기 내부에서
+      처리되거나 저장될 수 있습니다.
     </p>
 
     <ul>
       <li>선택한 언어 설정</li>
       <li>선택한 테마 및 화면 모드 설정</li>
-      <li>앱 내 기본 조명 사용 기록</li>
-      <li>
-        일일 광고 노출 횟수 등
-        광고 빈도 제한을 위한 정보
-      </li>
-      <li>
-        기타 앱 기능에 필요한 설정 정보
-      </li>
+      <li>지원되는 화면 조명 설정</li>
+      <li>지원되는 화면 밝기 관련 설정</li>
+      <li>지원되는 시각 신호 모드 및 관련 설정</li>
+      <li>기본 조명 사용 기록</li>
+      <li>광고 표시 횟수 및 빈도 관리 관련 상태값</li>
+      <li>최근 광고 표시 시각 관련 상태값</li>
+      <li>연령 관련 보호 조치에 필요한 상태값</li>
+      <li>기타 앱 기능에 필요한 환경설정</li>
     </ul>
 
     <p>
-      이러한 로컬 저장 정보는
-      앱 기능 제공 및 사용자 경험 개선을 위해
-      사용되며, 사용자를 개인적으로
-      식별하기 위한 목적으로 사용되지 않습니다.
+      해당 정보는 앱 기능 제공,
+      이용자 환경설정 유지,
+      지원되는 기록 관리 및
+      필요한 보호 조치를 적용하기 위해
+      사용될 수 있습니다.
     </p>
 
     <p>
-      다만 제3자 광고 SDK는 아래에 설명된
-      기기 및 광고 관련 정보를
-      별도로 처리할 수 있습니다.
+      개발자는 이러한 로컬 데이터를
+      수집하거나 동기화하기 위한
+      별도의 사용자 데이터 서버를
+      운영하지 않습니다.
     </p>
+
+    <h4>1.3 손전등 및 SOS 사용 기록의 보호</h4>
+
+    <div class="privacy-notice">
+
+      <strong>조명 및 시각 신호 사용 정보 보호</strong>
+
+      <p>
+        개발자는 이용자의 손전등 사용 기록,
+        화면 조명 설정 및 SOS 신호 사용 정보를
+        광고 타기팅, 맞춤 광고 선정,
+        마케팅, 사용자 추적 또는
+        상업적인 사용자 프로파일링을 위해
+        광고 SDK에 직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 이러한 정보를 이용하여
+        이용자의 실제 위치, 이동 경로,
+        생활 습관, 수면 상태,
+        건강 상태 또는 위험 상황을
+        상업적으로 분석하거나 추론하지 않습니다.
+      </p>
+
+      <p>
+        앱에서 SOS 신호를 실행했다는 사실만으로
+        이용자가 실제 긴급 상황에 처해 있다는 것을
+        의미하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 SOS 신호 사용 여부를 이용하여
+        이용자의 긴급 상황 발생 여부를
+        판단하거나 별도의 긴급 상황
+        데이터베이스를 구축하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 로컬 조명 사용 기록을
+        AI 모델 학습, 상업적인 데이터 상품 제작,
+        광고 수익 최적화 또는
+        이용자 특성 분석에 사용하지 않습니다.
+      </p>
+
+    </div>
+
+    <h4>1.4 광고 관련 기술 정보</h4>
+
+    <p>
+      광고 기능이 활성화된 배포본에서는
+      Unity LevelPlay 및 Meta Audience Network가
+      광고 제공, 광고 성과 측정,
+      서비스 보안 및 부정행위 방지 등을 위해
+      일부 기기 정보와 광고 관련 기술 정보를
+      처리할 수 있습니다.
+    </p>
+
+    <p>
+      광고 ID, IP 주소 및 기기 식별자 등은
+      적용되는 법령에 따라 개인정보 또는
+      온라인 식별정보에 해당할 수 있습니다.
+    </p>
+
+    <p>
+      따라서 광고 관련 정보가 항상
+      익명 정보 또는 비개인정보에
+      해당하는 것은 아닙니다.
+    </p>
+
+    <h4>1.5 연령 관련 정보</h4>
+
+    <p>
+      본 앱은 관련 법령 준수 및
+      연령에 적합한 앱 이용 환경 제공을 위해
+      Google Play Age Signals API에서 제공하는
+      연령대, 연령 관련 상태 및 관련 신호를
+      필요한 범위에서 처리할 수 있습니다.
+    </p>
+
+    <p>
+      Google Play를 통한 연령 확인이
+      불가능한 경우에는 관련 법령 및
+      플랫폼 요구사항이 허용하는 범위에서
+      이용자에게 성인 여부를 직접
+      확인하도록 요청할 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 연령 확인을 위해
+      정확한 생년월일, 주민등록번호,
+      신분증 또는 신분증 사진을
+      직접 요구하지 않습니다.
+    </p>
+
+    <p>
+      연령 관련 정보의 이용 목적 및
+      처리 제한은 제7조에서 설명합니다.
+    </p>
+
+    <!-- 2. ADVERTISING -->
 
     <h3>2. 광고</h3>
 
     <p>
-      본 앱은 광고 제공을 위해
-      <strong>Unity LevelPlay</strong>
-      광고 미디에이션 플랫폼을 사용합니다.
+      본 개정 방침이 적용되는 광고 구성에서는
+      무료 서비스 운영과 지속적인 유지 관리를 위해
+      <strong>Unity LevelPlay</strong>를
+      광고 미디에이션 플랫폼으로 사용하고,
+      <strong>Meta Audience Network</strong>를
+      광고 제공 네트워크로 사용합니다.
+    </p>
+
+    <h4>2.1 Unity LevelPlay</h4>
+
+    <p>
+      Unity LevelPlay는 광고 요청,
+      광고 네트워크 연결, 광고 표시,
+      광고 관리 및 광고 성과 보고 등을
+      지원하는 광고 미디에이션 플랫폼입니다.
     </p>
 
     <p>
-      실제 광고는
-      <strong>Unity Ads</strong> 및
-      Unity LevelPlay에 활성화된
-      제휴 광고 네트워크를 통해
-      제공될 수 있습니다.
+      광고 제공 과정에서 일부 기기 정보,
+      광고 관련 기술 정보,
+      오류 진단 정보 및 서비스 보안 관련 정보가
+      처리될 수 있습니다.
+    </p>
+
+    <h4>2.2 Meta Audience Network</h4>
+
+    <p>
+      Meta Audience Network는 앱 내부에
+      광고를 제공하는 제3자 광고 네트워크입니다.
     </p>
 
     <p>
-      참여 광고 네트워크는
-      개발자의 광고 운영 설정에 따라
-      변경될 수 있습니다.
-    </p>
-
-    <h3>2.1 광고 서비스에서 처리할 수 있는 정보</h3>
-
-    <p>
-      광고 SDK 및 제휴 광고 제공업체는
+      Meta 및 관련 광고 기술 협력사는
       광고 제공, 광고 성과 측정,
-      부정 광고 방지, 서비스 보안,
-      관련 법적 의무 이행 등을 위해
-      일부 정보를 수집하거나 처리할 수 있습니다.
+      법령에서 허용하는 광고 개인화,
+      서비스 운영, 보안 및 부정행위 방지를 위해
+      관련 기술 정보를 처리할 수 있습니다.
     </p>
 
     <p>
-      처리될 수 있는 정보는 다음과 같습니다.
+      해당 정보의 처리에는 Meta의
+      개인정보처리방침, 관련 서비스 요구사항 및
+      적용되는 법령이 적용됩니다.
+    </p>
+
+    <h4>2.3 광고 유형 및 표시 방식</h4>
+
+    <p>
+      본 개정 방침이 적용되는 광고 구성에서는
+      다음과 같은 광고 유형이 제공될 수 있습니다.
     </p>
 
     <ul>
-      <li>
-        Android 광고 ID 등 광고 식별자
-      </li>
-
-      <li>
-        IP 주소 및 IP 주소를 통해
-        추정한 대략적인 위치 정보
-      </li>
-
-      <li>
-        기기 제조사, 모델명 및 운영체제 버전
-      </li>
-
-      <li>
-        앱 버전 및 언어 설정
-      </li>
-
-      <li>
-        광고 요청, 광고 노출,
-        클릭 및 광고 상호작용 정보
-      </li>
-
-      <li>
-        진단, 성능 및 오류 관련 정보
-      </li>
-
-      <li>
-        광고 제공과 부정행위 방지에
-        필요한 기타 기술 정보
-      </li>
+      <li>배너 광고</li>
+      <li>전면 광고</li>
     </ul>
 
     <p>
-      실제 처리되는 정보는 이용자의
-      기기 환경, 거주 국가,
-      개인정보 선택 사항 및
-      활성화된 광고 네트워크에 따라
+      배너 광고는 앱에서 지원하는
+      광고 표시 영역에 제공될 수 있습니다.
+    </p>
+
+    <p>
+      전면광고는 앱에서 지원하는
+      자연스러운 기능 전환 시점과
+      광고 표시 조건에 따라 제공될 수 있습니다.
+    </p>
+
+    <p>
+      과도한 전면광고 노출을 줄이기 위해
+      최소 광고 표시 간격 및
+      광고 노출 빈도 제한이 적용될 수 있습니다.
+    </p>
+
+    <p>
+      실제 광고 표시 여부는 광고 준비 상태,
+      네트워크 연결, 광고 표시 가능 시점,
+      광고 표시 간격, 이용자 보호 조치 및
+      관련 광고 서비스 정책에 따라
       달라질 수 있습니다.
     </p>
 
-    <h3>2.2 광고 정보의 이용 목적</h3>
+    <div class="privacy-notice">
+
+      <strong>광고와 기본 조명 기능의 분리</strong>
+
+      <p>
+        광고 요청이 실패하거나
+        광고가 준비되지 않았거나
+        광고 기능이 제한되는 경우에도
+        관련 법령 및 플랫폼 이용 요건의 범위에서
+        다음과 같은 기본 기능은
+        계속 이용할 수 있도록 설계되었습니다.
+      </p>
+
+      <ul>
+        <li>화면 조명 기능</li>
+        <li>지원되는 화면 밝기 설정</li>
+        <li>지원되는 시각 신호 기능</li>
+        <li>지원되는 SOS 신호 모드</li>
+        <li>언어 및 화면 모드 설정</li>
+        <li>기타 지원되는 기본 조명 기능</li>
+      </ul>
+
+      <p>
+        광고 시청은 기본적인 조명 및
+        시각 신호 기능을 이용하기 위한
+        필수 조건이 아닙니다.
+      </p>
+
+      <p>
+        실제 긴급 상황에서는 광고 표시 또는
+        앱의 신호 기능에 의존하지 말고
+        공식 긴급 연락 수단을
+        우선적으로 이용하시기 바랍니다.
+      </p>
+
+    </div>
+
+    <h4>2.4 광고 서비스에서 처리할 수 있는 정보</h4>
 
     <p>
-      광고 제공업체는 관련 정보를
-      다음과 같은 목적으로
-      처리할 수 있습니다.
+      Unity LevelPlay, Meta Audience Network 및
+      관련 광고 기술 협력사는 SDK 구성,
+      이용 환경, 기기 설정,
+      개인정보 보호 선택 및 적용 법령에 따라
+      다음 정보를 처리할 수 있습니다.
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">정보 유형</th>
+            <th scope="col">처리될 수 있는 정보</th>
+            <th scope="col">이용 목적</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>광고 식별자</td>
+            <td>
+              Android 광고 ID 및
+              기타 허용된 식별자
+            </td>
+            <td>
+              광고 제공, 성과 측정,
+              빈도 관리 및 부정행위 방지
+            </td>
+          </tr>
+
+          <tr>
+            <td>기기 정보</td>
+            <td>
+              기기 모델, 제조사,
+              운영체제 및 버전, 언어
+            </td>
+            <td>
+              광고 호환성 및 서비스 운영
+            </td>
+          </tr>
+
+          <tr>
+            <td>네트워크 정보</td>
+            <td>
+              IP 주소 및 네트워크 연결 정보
+            </td>
+            <td>
+              광고 제공 및 서비스 보안
+            </td>
+          </tr>
+
+          <tr>
+            <td>대략적인 지역 정보</td>
+            <td>
+              IP 주소 등을 통해 추정되는 지역
+            </td>
+            <td>
+              광고 제공 및 관련 서비스 운영
+            </td>
+          </tr>
+
+          <tr>
+            <td>앱 관련 정보</td>
+            <td>
+              앱 식별자, 앱 버전 및 SDK 정보
+            </td>
+            <td>
+              서비스 운영 및 호환성 유지
+            </td>
+          </tr>
+
+          <tr>
+            <td>광고 이벤트</td>
+            <td>
+              광고 요청, 노출,
+              클릭 및 상호작용
+            </td>
+            <td>
+              광고 제공 및 광고 성과 측정
+            </td>
+          </tr>
+
+          <tr>
+            <td>진단 정보</td>
+            <td>
+              SDK 오류, 충돌 및
+              성능 진단 정보
+            </td>
+            <td>
+              서비스 안정성 및 문제 해결
+            </td>
+          </tr>
+
+          <tr>
+            <td>보안 정보</td>
+            <td>
+              광고 사기, 비정상 활동 및
+              무효 트래픽 관련 정보
+            </td>
+            <td>
+              부정행위 방지 및 서비스 보안
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      위 항목은 광고 서비스에서
+      처리될 수 있는 정보의 예시이며,
+      모든 이용 환경에서 모든 정보가
+      반드시 처리되는 것은 아닙니다.
+    </p>
+
+    <p>
+      실제 처리되는 정보는 SDK 버전 및 설정,
+      운영체제, 기기 환경,
+      개인정보 보호 선택, 이용자의 지역 및
+      관련 법령에 따라 달라질 수 있습니다.
+    </p>
+
+    <p>
+      IP 주소 등을 통해 추정되는
+      대략적인 지역 정보는
+      기기의 정확한 GPS 위치 정보에
+      직접 접근하는 것과 구분됩니다.
+    </p>
+
+    <h4>2.5 광고 관련 정보의 이용 목적</h4>
+
+    <ul>
+      <li>광고 요청 및 광고 콘텐츠 제공</li>
+      <li>광고 표시 시점 및 빈도 관리</li>
+      <li>광고 성과 측정 및 보고</li>
+      <li>법령에서 허용하는 광고 개인화</li>
+      <li>광고 사기 및 무효 트래픽 방지</li>
+      <li>기술적 오류 진단 및 문제 해결</li>
+      <li>서비스 보안 및 안정성 유지</li>
+      <li>관련 법적 의무 이행</li>
+    </ul>
+
+    <p>
+      개발자는 광고 플랫폼에서 제공하는
+      일반적인 광고 성과 보고서 및
+      집계된 광고 수익 통계를
+      확인할 수 있습니다.
+    </p>
+
+    <p>
+      이러한 일반적인 광고 보고서의 이용은
+      Google Play Age Signals API에서 제공받는
+      연령 관련 정보의 처리와 구분됩니다.
+    </p>
+
+    <h4>
+      2.6 조명 사용 기록 및
+      연령 정보의 광고 목적 사용 제한
+    </h4>
+
+    <div class="privacy-notice">
+
+      <strong>이용 기록 및 연령 정보 보호</strong>
+
+      <p>
+        개발자는 이용자의 손전등 사용 기록,
+        SOS 신호 실행 기록,
+        화면 조명 설정 및 관련 로컬 데이터를
+        광고 타기팅, 맞춤 광고 선정,
+        마케팅 또는 상업적인 사용자 프로파일링을
+        위해 광고 SDK에 직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 Google Play Age Signals API에서
+        제공받은 연령 신호 및 앱에서 확인한
+        연령 상태를 Unity LevelPlay,
+        Meta Audience Network 또는
+        기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        해당 연령 정보는 광고 타기팅,
+        맞춤 광고 선정, 마케팅,
+        사용자 추적, 사용자 프로파일링,
+        분석, 연령별 광고 수익 분석 또는
+        광고 수익 최적화에 사용하지 않습니다.
+      </p>
+
+    </div>
+
+    <p>
+      일반적인 광고 표시 시점 및 빈도를
+      관리하기 위해 최근 광고 표시 시각,
+      광고 표시 횟수 또는
+      지원되는 기능 전환 관련 상태값이
+      사용될 수 있습니다.
+    </p>
+
+    <p>
+      이러한 광고 표시 관리는
+      이용자의 실제 긴급 상황,
+      건강 상태 또는 위험 정도를
+      분석하는 것과 구분됩니다.
+    </p>
+
+    <h4>2.7 광고 개인정보 선택 및 관리</h4>
+
+    <p>
+      이용자는 Android 및 광고 서비스에서
+      제공하는 개인정보 보호 기능을 통해
+      지원되는 광고 관련 선택 사항을
+      관리할 수 있습니다.
     </p>
 
     <ul>
-      <li>광고 제공 및 표시</li>
-      <li>광고 성과 측정</li>
-      <li>부정 광고 및 사기 방지</li>
-      <li>서비스 보안 유지</li>
-      <li>광고 노출 빈도 관리</li>
-      <li>관련 법령 준수</li>
+      <li>Android 광고 ID 재설정 또는 삭제</li>
+      <li>지원되는 광고 개인화 설정 관리</li>
+      <li>광고 제공업체의 개인정보 보호 선택 기능 이용</li>
+      <li>관련 법령에 따른 개인정보 처리 동의 철회</li>
+      <li>관련 법령에 따른 처리 거부 및 제한</li>
     </ul>
 
     <p>
-      이용자의 설정 및 관련 법률에서
-      요구하는 동의 조건에 따라
-      맞춤형 광고 제공 목적으로
-      정보를 이용할 수도 있습니다.
-    </p>
-
-    <h3>2.3 광고 개인정보 선택 및 관리</h3>
-
-    <p>
-      이용자는 기기 설정에서 제공하는
-      광고 식별자 및 맞춤형 광고 관련
-      개인정보 선택 기능을 이용할 수 있습니다.
-    </p>
-
-    <p>
-      관련 법률에서 요구하는 지역에서는
-      광고 데이터 처리에 관한 적절한 동의
-      또는 개인정보 선택 수단이
-      제공되어야 합니다.
-    </p>
-
-    <p>
-      실제 동의 및 개인정보 선택 기능은
-      앱의 구현과 이용자의 지역에 따라
+      이용 가능한 개인정보 보호 설정은
+      Android 버전, 이용 지역,
+      광고 서비스 구성 및 적용 법령에 따라
       달라질 수 있습니다.
     </p>
+
+    <p>
+      광고 개인화를 제한하더라도
+      모든 광고가 중단되는 것은 아니며,
+      적용되는 법령 및 이용자의 선택에 따라
+      비개인화 광고 또는 제한된 광고가
+      표시될 수 있습니다.
+    </p>
+
+    <p>
+      관련 법령에서 사전 동의 또는
+      처리 거부 절차를 요구하는 경우에는
+      해당 요구사항과 이용자의 선택이
+      존중되어야 합니다.
+    </p>
+
+    <p>
+      개인정보처리방침의 게시,
+      앱 설치 또는 앱 사용만으로
+      관련 법령에서 별도로 요구하는
+      개인정보 처리 동의가
+      충족되는 것은 아닙니다.
+    </p>
+
+    <p>
+      성인 여부 확인과 광고 관련
+      개인정보 처리 동의는
+      서로 구분되는 절차입니다.
+    </p>
+
+    <h4>2.8 이전 앱 버전 및 무광고 구성</h4>
+
+    <p>
+      이전에 배포된 앱 버전에서는
+      Unity Ads 또는 기타 기존 광고 서비스와
+      다른 광고 표시 방식이
+      사용되었을 수 있습니다.
+    </p>
+
+    <p>
+      본 개정 방침이 적용되는 광고 구성에서는
+      Unity LevelPlay를 통한
+      Meta Audience Network의
+      배너 및 전면광고를 사용합니다.
+    </p>
+
+    <p>
+      Unity Ads, Unity AdQuality 및
+      보상형 광고는 본 개정 방침에서 설명하는
+      최신 광고 구성에 포함하지 않는 방식입니다.
+    </p>
+
+    <p>
+      이전 앱 버전을 계속 사용하는 경우에는
+      해당 버전에 포함된 광고 서비스의
+      개인정보처리방침 및 정보 처리 방식이
+      적용될 수 있습니다.
+    </p>
+
+    <p>
+      광고 기능이 비활성화된 배포본에서는
+      앱 코드에서 직접 수행하는
+      광고 SDK 초기화 호출,
+      광고 요청 및 광고 표시가
+      제한되도록 설계될 수 있습니다.
+    </p>
+
+    <p>
+      실제 광고 SDK 포함 여부,
+      SDK 자체 초기화 동작,
+      Android 권한 및 네트워크 통신 범위는
+      해당 배포 버전의 기술적 구성에
+      따라 달라질 수 있습니다.
+    </p>
+
+    <!-- 3. THIRD-PARTY SERVICES -->
 
     <h3>3. 제3자 서비스</h3>
 
     <p>
-      앱은 서비스 운영, 광고,
-      배포, 보안 및 플랫폼 정책 준수를 위해
+      앱은 서비스 운영, 광고 제공,
+      앱 배포, 보안 및 플랫폼 정책 준수를 위해
       필요한 제3자 서비스를 사용할 수 있습니다.
     </p>
 
     <p>
-      이러한 서비스는 자체
-      개인정보처리방침에 따라
+      해당 서비스에서 처리하는 정보에는
+      각 서비스 제공업체의 개인정보처리방침,
+      이용약관 및 적용되는 법령이 적용됩니다.
+    </p>
+
+    <div class="service-box">
+
+      <strong>Unity LevelPlay</strong>
+
+      <p>
+        이용 목적: 광고 미디에이션,
+        광고 관리, 광고 성과 측정 및
+        관련 서비스 운영
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://unity.com/legal/privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity 게임 플레이어 및
+            앱 이용자 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity 개인정보 보호 FAQ
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="service-box">
+
+      <strong>Meta Audience Network</strong>
+
+      <p>
+        이용 목적: 배너 및 전면광고 제공,
+        광고 성과 측정, 서비스 운영,
+        보안 및 부정행위 방지
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://www.facebook.com/privacy/policy/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.facebook.com/audiencenetwork/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Audience Network
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="service-box">
+
+      <strong>Google Play 및 Android</strong>
+
+      <p>
+        이용 목적: 앱 배포,
+        Google Play Services 및
+        관련 플랫폼 기능 제공
+      </p>
+
+      <strong>Google Play Age Signals API</strong>
+
+      <p>
+        이용 목적: 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API 공식 문서
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <h4>3.1 외부 링크 및 광고 콘텐츠</h4>
+
+    <p>
+      앱에 표시되는 광고 또는
+      지원되는 외부 연결 기능을 통해
+      외부 웹사이트나 다른 앱으로
+      이동할 수 있습니다.
+    </p>
+
+    <p>
+      외부 서비스로 이동한 이후에는
+      해당 서비스 제공업체의 개인정보처리방침,
+      이용약관 및 관련 법령이
+      적용될 수 있습니다.
+    </p>
+
+    <p>
+      외부 광고 콘텐츠 또는 링크가
+      개발자의 추천, 승인 또는
+      해당 서비스에 대한 보증을
+      의미하는 것은 아닙니다.
+    </p>
+
+    <p>
+      이용자는 외부 서비스에 개인정보,
+      결제정보 등을 제공하기 전에
+      해당 서비스의 신뢰성과 개인정보 처리 방식을
+      별도로 확인하시기 바랍니다.
+    </p>
+
+    <p>
+      개발자는 제3자 서비스의 모든 콘텐츠,
+      운영 및 독립적인 개인정보 처리 방식을
+      직접 통제하지 않습니다.
+    </p>
+
+    <p>
+      다만 이러한 안내가 관련 법령 및
+      플랫폼 요구사항에 따라
+      개발자가 부담하는 의무와 책임을
+      배제하는 것은 아닙니다.
+    </p>
+
+    <!-- 4. DEVICE FEATURES -->
+
+    <h3>4. 카메라 플래시 및 기기 기능</h3>
+
+    <h4>4.1 화면 조명 기능</h4>
+
+    <p>
+      본 앱의 기본 조명 기능은
+      이용자의 기기 화면을 이용하여
+      조명 또는 시각 신호를 제공하는 방식입니다.
+    </p>
+
+    <p>
+      지원되는 기능에 따라 화면 색상,
+      화면 밝기, 화면 표시 상태 또는
+      시각 신호 패턴을 제어할 수 있습니다.
+    </p>
+
+    <p>
+      이러한 화면 제어는 이용자가 요청한
+      조명 및 시각 신호 기능을 제공하기 위해
+      필요한 범위에서 수행됩니다.
+    </p>
+
+    <h4>4.2 카메라 플래시 관련 기능</h4>
+
+    <p>
+      향후 버전에서 기기의 카메라 플래시
+      제어 기능을 제공하는 경우,
+      Android 버전 및 기기 환경에 따라
+      손전등을 켜거나 끄기 위한 목적으로
+      카메라 또는 플래시 관련 권한이
+      사용될 수 있습니다.
+    </p>
+
+    <p>
+      현재 방침에서 설명하는
+      기본 화면 조명 기능은
+      카메라를 이용한 사진 촬영이나
+      영상 녹화를 필요로 하지 않습니다.
+    </p>
+
+    <p>
+      카메라 플래시 제어 기능은
+      사진이나 동영상 촬영 기능과
+      구분됩니다.
+    </p>
+
+    <p>
+      본 앱의 현재 기본 기능에는
+      사진 촬영, 동영상 녹화,
+      음성 녹음 또는 카메라 콘텐츠를
+      개발자 운영 서버에 업로드하는
+      기능이 포함되지 않습니다.
+    </p>
+
+    <p>
+      향후 실제 카메라 플래시 기능 또는
+      새로운 개인정보 처리 기능이
+      추가되는 경우에는
+      해당 구현에 맞게 개인정보처리방침 및
+      관련 Google Play 공개 내용을
+      검토하고 갱신합니다.
+    </p>
+
+    <h4>4.3 위치정보 및 긴급 연락 기능</h4>
+
+    <p>
+      본 앱의 화면 조명 및 시각 신호 기능은
+      이용자의 정확한 GPS 위치 정보를
+      필수적으로 요구하지 않습니다.
+    </p>
+
+    <p>
+      개발자는 기본 SOS 신호 기능을 이용하여
+      이용자의 실제 위치,
+      이동 경로 또는 실시간 위치 기록을
+      별도의 개발자 운영 서버에서
+      수집하지 않습니다.
+    </p>
+
+    <p>
+      SOS 시각 신호 기능은
+      공식 구조기관에 자동으로
+      위치정보를 전송하거나
+      긴급 구조 요청을 접수하는
+      서비스가 아닙니다.
+    </p>
+
+    <p>
+      광고 서비스에서 IP 주소를 통해
+      대략적인 지역을 추정하는 경우에는
+      제2조 및 해당 서비스의 정책에 따른
+      별도의 정보 처리가 발생할 수 있습니다.
+    </p>
+
+    <h4>4.4 네트워크 및 광고 관련 권한</h4>
+
+    <p>
+      광고 기능이 활성화된 배포본 또는
+      관련 플랫폼 기능을 사용하는 환경에서는
+      다음 권한이 사용될 수 있습니다.
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">권한</th>
+            <th scope="col">이용 목적</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>
+              <code>android.permission.INTERNET</code>
+            </td>
+            <td>
+              광고 요청, 광고 콘텐츠 제공,
+              플랫폼 기능 및 필요한 네트워크 통신
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>android.permission.ACCESS_NETWORK_STATE</code>
+            </td>
+            <td>
+              지원되는 경우 네트워크 연결 상태 확인
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>com.google.android.gms.permission.AD_ID</code>
+            </td>
+            <td>
+              운영체제 및 관련 정책에서 허용하는
+              광고 식별자 관련 접근
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      실제 권한 포함 여부 및 이용 범위는
+      앱 버전, Android 버전,
+      광고 SDK 구성 및 이용자의
+      기기 설정에 따라 달라질 수 있습니다.
+    </p>
+
+    <h4>4.5 화면 상태 및 오프라인 이용</h4>
+
+    <p>
+      기본적인 화면 조명 및 시각 신호 기능은
+      인터넷 연결 없이도 이용할 수 있도록
+      설계되었습니다.
+    </p>
+
+    <p>
+      다만 광고 제공, Google Play 관련 기능,
+      연령 확인 및 기타 외부 서비스에는
+      인터넷 연결이 필요할 수 있습니다.
+    </p>
+
+    <p>
+      조명 기능을 사용하는 동안
+      화면 밝기 또는 화면 표시 상태가
+      변경될 수 있으며,
+      실제 동작 방식은 기기 및 운영체제의
+      제한 사항에 따라 달라질 수 있습니다.
+    </p>
+
+    <!-- 5. LOCAL STORAGE -->
+
+    <h3>5. 로컬 저장소 및 개인정보 보관</h3>
+
+    <h4>5.1 로컬 데이터 이용 목적</h4>
+
+    <p>
+      일부 앱 설정 및 기본 조명 사용 기록은
+      이용자의 기기에 로컬로 저장될 수 있습니다.
+    </p>
+
+    <p>
+      이러한 정보는 다음과 같은 목적으로
+      사용될 수 있습니다.
+    </p>
+
+    <ul>
+      <li>화면 조명 기능 제공</li>
+      <li>지원되는 시각 신호 기능 제공</li>
+      <li>이용자 환경설정 유지</li>
+      <li>기본 사용 기록 관리</li>
+      <li>광고 표시 간격 및 빈도 관리</li>
+      <li>앱 기능 유지 및 기술적 오류 대응</li>
+      <li>관련 법령 준수 및 이용자 보호</li>
+    </ul>
+
+    <p>
+      연령 관련 정보의 이용은
+      제7조에서 설명하는 목적 제한 원칙에 따르며,
+      위의 일반적인 광고 관리 또는
+      서비스 분석을 위해 사용하지 않습니다.
+    </p>
+
+    <h4>5.2 데이터 보관 및 삭제</h4>
+
+    <p>
+      로컬 앱 데이터는 이용자가 삭제하거나
+      앱 데이터가 제거될 때까지
+      기기 내부에 저장될 수 있습니다.
+    </p>
+
+    <p>
+      이용자는 다음과 같은 방법으로
+      로컬 데이터를 관리하거나
+      삭제할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>지원되는 앱 내부 기록 삭제 기능</li>
+      <li>지원되는 환경설정 초기화 기능</li>
+      <li>Android 설정에서 앱 데이터 삭제</li>
+      <li>Android 설정에서 앱 캐시 삭제</li>
+      <li>앱 제거</li>
+    </ul>
+
+    <p>
+      앱 캐시만 삭제하는 경우에는
+      저장된 환경설정 및 사용 기록이
+      모두 삭제되는 것은 아닐 수 있습니다.
+    </p>
+
+    <p>
+      앱을 제거하면 일반적으로
+      앱 전용 저장소에 보관된 데이터가
+      삭제됩니다.
+    </p>
+
+    <p>
+      다만 Android 운영체제의 백업 및
+      복원 설정에 따라 일부 로컬 데이터가
+      복원될 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 조명 사용 기록을 수집하기 위한
+      별도의 사용자 데이터 서버를
+      운영하지 않으므로,
+      로컬에서 삭제되거나 손실된 데이터를
+      개발자 서버에서 직접 복구할 수 없습니다.
+    </p>
+
+    <h4>5.3 연령 관련 정보의 보관</h4>
+
+    <p>
+      연령 관련 정보는 관련 법령 준수 및
+      연령에 적합한 앱 이용 환경 제공에
+      필요한 범위에서 기기 내부에서 처리됩니다.
+    </p>
+
+    <p>
+      연령 관련 보호 조치 적용을 위해
+      필요한 상태 정보는 해당 목적에
+      필요한 기간 동안
+      기기 내부에서 유지될 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 Google Play Age Signals 정보를
+      저장하기 위한 별도의 외부 서버 또는
+      사용자 연령 데이터베이스를
+      운영하지 않습니다.
+    </p>
+
+    <h4>5.4 제3자 서비스의 데이터 보관</h4>
+
+    <p>
+      Unity, Meta, Google 및 관련 서비스 제공업체가
+      독립적으로 처리하는 정보의 보관 기간과
+      삭제 방식은 해당 제공업체의
+      개인정보처리방침, 보관 정책 및
+      관련 법령에 따라 관리됩니다.
+    </p>
+
+    <p>
+      앱 데이터를 삭제하거나 앱을 제거하더라도
+      제3자 서비스에서 이미 보유한 정보가
+      자동으로 삭제되는 것은 아닙니다.
+    </p>
+
+    <p>
+      제3자 서비스 관련 개인정보 보호 요청은
+      해당 서비스 제공업체의 공식 개인정보 보호
+      절차를 참고할 수 있습니다.
+    </p>
+
+    <h4>5.5 사용자 계정 및 서버 데이터</h4>
+
+    <p>
+      본 앱은 별도의 개발자 운영
+      사용자 계정을 생성하지 않습니다.
+    </p>
+
+    <p>
+      따라서 개발자 운영 사용자 계정에 대한
+      독립적인 계정 삭제 절차는
+      제공하지 않습니다.
+    </p>
+
+    <p>
+      다만 이용자가 개발자에게 문의하는 과정에서
+      자발적으로 제공한 개인정보에 대해서는
+      관련 법령에 따른 권리 행사가 가능합니다.
+    </p>
+
+    <h4>5.6 개인정보 보호 권리</h4>
+
+    <p>
+      이용자는 관련 개인정보 보호 법령에 따라
+      다음과 같은 권리를 행사할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+      <li>개인정보 정정 및 삭제 요청</li>
+      <li>개인정보 처리 제한 또는 반대</li>
+      <li>동의를 근거로 하는 처리에 대한 동의 철회</li>
+      <li>해당하는 경우 개인정보 이동 요청</li>
+      <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+    </ul>
+
+    <p>
+      구체적인 권리 및 행사 방법은
+      이용자의 거주 지역과 적용되는 법령에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <p>
+      개발자가 처리하는 개인정보에 대한
+      권리 행사 및 문의는
+      제11조에서 안내하는 개발자 연락처를
+      이용하시기 바랍니다.
+    </p>
+
+    <h4>5.7 개인정보 보호 및 보안</h4>
+
+    <p>
+      개발자는 불필요한 개인정보 처리와
+      권한 요청을 최소화하고,
+      앱 환경설정 및 로컬 기록을
+      기기 내부에서 관리하도록 설계합니다.
+    </p>
+
+    <p>
+      로컬 데이터는 Android에서 제공하는
+      앱 전용 저장 영역 등 지원되는
+      저장 방식을 이용하여 관리될 수 있습니다.
+    </p>
+
+    <p>
+      광고 및 관련 플랫폼 서비스와의 통신에는
+      해당 서비스에서 제공하는 보안 통신 방식과
+      Android 운영체제의 보안 기능이
+      적용될 수 있습니다.
+    </p>
+
+    <p>
+      어떠한 전자적 저장 방식이나
+      인터넷 통신 방식도 모든 보안 위험으로부터
+      완전한 보호를 보장할 수는 없습니다.
+    </p>
+
+    <p>
+      기기 분실, 악성 프로그램,
+      운영체제 취약점, 저장소 오류 또는
+      이용자의 실수로 인해 정보 노출이나
+      데이터 손실이 발생할 수 있습니다.
+    </p>
+
+    <p>
+      이러한 안내는 관련 법령에 따라
+      개발자가 부담하는 개인정보 보호 의무를
+      배제하는 것을 의미하지 않습니다.
+    </p>
+
+    <h4>5.8 개인정보처리방침 웹페이지</h4>
+
+    <p>
+      본 개인정보처리방침 웹페이지는
+      이용자가 선택한 한국어 또는 영어
+      표시 언어를 기억하기 위해
+      브라우저의 Local Storage를
+      사용할 수 있습니다.
+    </p>
+
+    <p>
+      저장되는 언어 설정은
+      개인정보처리방침의 표시 언어를
+      유지하기 위한 목적으로만 사용됩니다.
+    </p>
+
+    <p>
+      해당 언어 설정은 광고 타기팅,
+      이용자 추적, 사용자 프로파일링 또는
+      상업적 분석에 사용하지 않습니다.
+    </p>
+
+    <p>
+      본 HTML 자체에는 이용자를 추적하기 위한
+      별도의 광고 또는 분석 스크립트가
+      포함되어 있지 않습니다.
+    </p>
+
+    <p>
+      이용자는 브라우저의 사이트 데이터 삭제
+      기능을 이용하여 저장된 언어 설정을
+      제거할 수 있습니다.
+    </p>
+
+    <p>
+      다만 웹페이지를 제공하는 호스팅 서비스는
+      웹페이지 제공, 안정성 및 보안을 위해
+      IP 주소와 접속 관련 기술 정보를
+      처리할 수 있습니다.
+    </p>
+
+    <!-- 6. SHARING -->
+
+    <h3>6. 데이터 공유, 판매 및 국외 처리</h3>
+
+    <h4>6.1 로컬 데이터의 제공 및 판매 제한</h4>
+
+    <p>
+      개발자는 이용자의 로컬 손전등 사용 기록,
+      화면 조명 설정 및 SOS 신호 사용 정보를
+      판매하거나 임대하지 않습니다.
+    </p>
+
+    <p>
+      해당 정보를 광고 타기팅,
+      사용자 프로파일링 또는
+      상업적인 데이터 상품 제작을 위해
+      제3자에게 제공하지 않습니다.
+    </p>
+
+    <p>
+      이용자가 앱 화면을 직접 캡처하거나
+      외부 서비스에 정보를 공유하는 경우에는
+      해당 정보가 이용자가 선택한 외부 서비스에서
+      별도로 처리될 수 있습니다.
+    </p>
+
+    <h4>6.2 광고 서비스 및 관련 제3자</h4>
+
+    <p>
+      Unity, Meta 및 관련 광고 기술 협력사는
+      광고 제공, 광고 성과 측정,
+      서비스 운영, 보안 및 부정행위 방지를 위해
+      일부 기기 정보 및 광고 관련 기술 정보를
+      처리하거나 공유할 수 있습니다.
+    </p>
+
+    <p>
+      이러한 정보는 적용되는 법령 및
+      각 서비스 제공업체의 정책에 따라
+      광고주, 광고 기술 협력사,
+      계열사 및 서비스 제공업체와
+      공유될 수 있습니다.
+    </p>
+
+    <h4>6.3 연령 관련 정보의 제공 제한</h4>
+
+    <p>
+      개발자는 Google Play Age Signals API에서
+      제공받은 연령 신호 및 앱에서 확인한
+      연령 상태를 별도의 개발자 운영 서버로
+      전송하지 않습니다.
+    </p>
+
+    <p>
+      해당 정보를 Unity LevelPlay,
+      Meta Audience Network 또는
+      기타 광고 네트워크에
+      직접 전달하지 않습니다.
+    </p>
+
+    <p>
+      관련 법령에서 제공을 요구하는 경우를
+      제외하고 Google Play Age Signals 정보를
+      다른 제3자에게 제공하지 않습니다.
+    </p>
+
+    <p>
+      연령 정보를 판매하거나 임대하거나
+      별도의 상업적 데이터 상품으로
+      제공하지 않습니다.
+    </p>
+
+    <h4>6.4 개인정보 국외 처리</h4>
+
+    <p>
+      Unity, Meta 및 Google 등
+      글로벌 서비스 제공업체는
+      자체 개인정보처리방침 및 관련 법령에 따라
+      이용자가 거주하는 국가 이외의 지역에서
       관련 정보를 처리할 수 있습니다.
     </p>
 
     <p>
-      사용될 수 있는 서비스의 예시는
-      다음과 같습니다.
+      해당 서비스 제공업체는
+      서비스를 제공하기 위해 다른 국가에 위치한
+      서버, 계열사 또는
+      관련 서비스 제공업체를 이용할 수 있습니다.
+    </p>
+
+    <p>
+      구체적인 개인정보 처리 국가,
+      국제 이전 방식, 보관 기간 및 보호 조치는
+      각 서비스 제공업체의 공식 개인정보 보호
+      자료를 참고하시기 바랍니다.
+    </p>
+
+    <p>
+      개발자는 이용자의 로컬 조명 사용 기록,
+      SOS 신호 사용 정보 또는
+      Google Play Age Signals 정보를
+      별도의 개발자 운영 서버에 저장하기 위해
+      국외로 전송하지 않습니다.
+    </p>
+
+    <p>
+      개인정보 국외 이전과 관련하여
+      적용 법령에서 별도의 고지 또는
+      동의를 요구하는 경우에는
+      해당 요구사항이 적용됩니다.
+    </p>
+
+    <h4>6.5 개인정보 처리의 법적 근거</h4>
+
+    <p>
+      정보의 종류, 이용 목적 및
+      적용되는 개인정보 보호 법령에 따라
+      다음과 같은 법적 근거가
+      적용될 수 있습니다.
     </p>
 
     <ul>
-      <li>Unity LevelPlay</li>
-      <li>Unity Ads</li>
-      <li>
-        Unity LevelPlay에 활성화된
-        기타 광고 네트워크(해당하는 경우)
-      </li>
-      <li>Google Play 서비스</li>
-      <li>Google Play 배포 관련 서비스</li>
+      <li>이용자가 요청한 앱 기능의 제공</li>
+      <li>관련 법적 의무의 이행</li>
+      <li>법령에서 허용하는 정당한 이익</li>
+      <li>관련 법령에서 요구하는 이용자의 동의</li>
     </ul>
 
     <p>
-      Unity의 개인정보 처리에 관한
-      자세한 내용은 다음 공식 문서를
-      참고하시기 바랍니다.
-    </p>
-
-    <ul>
-      <li>
-        <a
-          href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Unity 게임 플레이어 및
-          앱 이용자 개인정보처리방침
-        </a>
-      </li>
-
-      <li>
-        <a
-          href="https://unity.com/legal/privacy-policy"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Unity 개인정보처리방침
-        </a>
-      </li>
-    </ul>
-
-    <p>
-      그 밖에 활성화된 광고 파트너가
-      처리하는 정보에는 해당 업체의
-      개인정보처리방침이 적용됩니다.
-    </p>
-
-    <h3>4. 카메라 플래시 및 기기 기능</h3>
-
-    <p>
-      향후 버전에서 카메라 플래시
-      제어 기능을 제공하는 경우,
-      앱은 기기 손전등을 켜거나 끄기 위한
-      목적으로만 카메라 또는
-      플래시 관련 권한을 요청할 수 있습니다.
-    </p>
-
-    <p>
-      현재 앱은 사진 촬영,
-      동영상 녹화, 음성 녹음 또는
-      카메라 콘텐츠 업로드 기능을
-      제공하지 않습니다.
-    </p>
-
-    <h3>5. 로컬 저장소</h3>
-
-    <p>
-      일부 앱 설정 및 기본 사용 기록은
-      사용자 기기에 로컬로 저장될 수 있습니다.
-    </p>
-
-    <p>
-      이러한 기록은 개발자가 운영하는
-      서버로 자동 업로드되지 않습니다.
-    </p>
-
-    <p>
-      로컬 저장 데이터는 일반적으로
-      앱 데이터 삭제 또는
-      앱 삭제를 통해 제거할 수 있습니다.
-    </p>
-
-    <h3>6. 데이터 공유 및 판매</h3>
-
-    <p>
-      개발자는 개인을 직접 식별할 수 있는
-      개인정보나 기기에 저장된
-      앱 사용 기록을 판매하지 않습니다.
-    </p>
-
-    <p>
-      개발자는 기기에 저장된 손전등
-      사용 기록을 광고 제공업체에
-      의도적으로 전달하지 않습니다.
-    </p>
-
-    <p>
-      다만 제3자 광고 SDK는
-      각 업체의 개인정보처리방침에 따라
-      광고 관련 정보를 처리하거나
-      제3자와 공유할 수 있습니다.
-    </p>
-
-    <p>
-      법률상 필요한 경우에는
-      관련 법령에서 허용하는 범위 내에서
-      개발자가 실제 보유한 정보를
-      제공해야 할 수 있습니다.
-    </p>
-
-    <h3>7. 아동의 개인정보</h3>
-
-    <p>
-      이 앱은 일반 유틸리티 앱으로
-      아동을 특별히 대상으로 하지 않습니다.
-    </p>
-
-    <p>
-      개발자는 아동의 개인정보를
-      고의로 요구하거나 직접 수집하지 않습니다.
-    </p>
-
-    <p>
-      보호자가 개인정보 관련 우려가 있는 경우
-      Google Play에 표시된
-      개발자 연락처로 문의할 수 있습니다.
-    </p>
-
-    <h3>8. 안전 및 긴급 상황 관련 고지</h3>
-
-    <p>
-      이 앱은 편의를 위한 화면 조명 및
-      시각 신호 패턴을 제공합니다.
-    </p>
-
-    <p>
-      신호의 가시성은 다음 요소에 따라
+      구체적인 개인정보 처리 근거는
+      이용자의 지역, 처리되는 정보,
+      이용 목적 및 적용 법령에 따라
       달라질 수 있습니다.
     </p>
 
+    <p>
+      관련 법령에서 사전 동의를 요구하는 경우에는
+      해당 정보 처리에 앞서 적절한
+      동의 절차가 제공되어야 합니다.
+    </p>
+
+    <h4>6.6 법적 의무 및 적법한 요청</h4>
+
+    <p>
+      관련 법적 의무를 이행하거나
+      적법한 요청에 대응해야 하는 경우에는
+      적용되는 법령 및 플랫폼 요구사항에 따라
+      개발자가 실제로 보유한 정보 중
+      필요한 범위의 정보가
+      처리되거나 제공될 수 있습니다.
+    </p>
+
+    <!-- 7. CHILDREN AND AGE SIGNALS -->
+
+    <h3>7. 아동 및 미성년자 개인정보 보호</h3>
+
+    <p>
+      본 앱은 일반 이용자를 대상으로 하는
+      화면 조명 및 시각 신호용 유틸리티이며,
+      아동을 주요 대상으로 설계된
+      서비스가 아닙니다.
+    </p>
+
+    <p>
+      개발자는 기본적인 조명 기능을 제공하기 위해
+      아동의 이름, 연락처, 주소,
+      학교 정보 또는 기타 직접 식별 가능한
+      개인정보를 의도적으로 요구하지 않습니다.
+    </p>
+
+    <p>
+      실제 대상 이용자층, 콘텐츠 등급,
+      앱 배포 지역 및 광고 서비스 구성에 따라
+      관련 법령, Google Play 가족 정책 및
+      광고 서비스의 추가적인 보호 요건이
+      적용될 수 있습니다.
+    </p>
+
+    <h4>7.1 Google Play Age Signals API</h4>
+
+    <p>
+      본 앱은 관련 법령 준수 및
+      연령에 적합한 앱 이용 환경 제공을 위해
+      Google Play Age Signals API를
+      이용할 수 있습니다.
+    </p>
+
+    <p>
+      Google Play에서 제공하는 연령대,
+      연령 관련 상태 및 관련 신호는
+      해당 목적에 필요한 범위에서
+      이용자의 기기 내부에서 처리됩니다.
+    </p>
+
+    <p>
+      연령 신호의 제공 여부와 내용은
+      이용자의 지역, Google Play 계정 상태,
+      플랫폼 설정 및 적용 법령에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <h4>7.2 연령 확인 및 이용자 보호 조치</h4>
+
+    <p>
+      앱은 미성년자 보호를 목적으로
+      연령 관련 상태에 따라
+      광고 기능을 제한할 수 있습니다.
+    </p>
+
+    <p>
+      이용자가 만 18세 미만으로 확인되거나
+      연령 확인이 필요한 상황에서
+      확인을 완료하지 못한 경우에는
+      제한이 적용되는 동안
+      앱에서 직접 수행하는 광고 SDK 초기화 호출,
+      광고 요청 및 광고 표시를
+      제한하도록 설계되었습니다.
+    </p>
+
+    <p>
+      연령 확인이 진행 중이거나,
+      연령 신호가 제공되지 않거나,
+      연령 확인 과정에서 오류가 발생하는 경우에도
+      필요한 보호 조치가 적용될 수 있습니다.
+    </p>
+
+    <p>
+      Google Play를 통한 연령 확인이
+      불가능한 경우에는 관련 법령 및
+      플랫폼 요구사항이 허용하는 범위에서
+      이용자에게 성인 여부를 직접
+      확인하도록 요청할 수 있습니다.
+    </p>
+
+    <p>
+      이러한 자체 확인은 이용자가 직접
+      제공한 응답을 확인하는 방식이며,
+      관련 법령에서 요구하는 별도의
+      연령 검증 절차를 대체하지 않습니다.
+    </p>
+
+    <p>
+      연령 확인이 요구되지 않는 이용 환경에서의
+      광고 제공 여부는 적용되는 법령,
+      플랫폼 요구사항 및
+      앱의 보호 설정에 따라 결정될 수 있습니다.
+    </p>
+
+    <div class="privacy-notice">
+
+      <strong>광고 제한과 기본 조명 기능 이용</strong>
+
+      <p>
+        연령 확인이 완료되지 않았거나
+        광고 기능이 제한되는 경우에도
+        관련 법령 및 플랫폼 이용 요건의 범위에서
+        다음과 같은 기본 기능은
+        계속 이용할 수 있도록 설계되었습니다.
+      </p>
+
+      <ul>
+        <li>화면 조명 기능</li>
+        <li>지원되는 화면 밝기 설정</li>
+        <li>지원되는 시각 신호 기능</li>
+        <li>지원되는 SOS 신호 모드</li>
+        <li>언어 및 화면 모드 설정</li>
+        <li>기타 지원되는 기본 기능</li>
+      </ul>
+
+      <p>
+        이러한 보호 조치는 미성년자의
+        광고 노출을 제한하고
+        연령에 적합한 앱 이용 환경을
+        제공하기 위한 것입니다.
+      </p>
+
+      <p>
+        광고 제한은 앱의 콘텐츠 등급,
+        법적 이용 가능 연령 또는
+        플랫폼에서 정한 이용 자격을
+        변경하는 것이 아닙니다.
+      </p>
+
+    </div>
+
+    <h4>7.3 연령 관련 정보의 사용 목적 및 제한</h4>
+
+    <div class="privacy-notice">
+
+      <strong>연령 정보의 목적 외 사용 금지</strong>
+
+      <p>
+        개발자는 Google Play Age Signals API를 통해
+        제공받은 연령 관련 정보를
+        관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위한
+        목적으로만 처리하며,
+        그 밖의 목적으로 사용하지 않습니다.
+      </p>
+
+      <p>
+        앱에서 적용하는 연령 관련 보호 조치에는
+        제7.2조에서 설명하는 미성년자의
+        광고 노출 제한이 포함됩니다.
+      </p>
+
+      <p>
+        해당 연령 정보는 광고 타기팅,
+        맞춤 광고 선정, 마케팅,
+        사용자 추적, 사용자 프로파일링,
+        분석 또는 기타 무관한
+        상업적 목적으로 사용하지 않습니다.
+      </p>
+
+    </div>
+
+    <p>
+      개발자는 연령 관련 정보의 처리 과정에서
+      다음 개인정보 보호 원칙을 적용합니다.
+    </p>
+
     <ul>
-      <li>기기 화면 밝기</li>
-      <li>배터리 상태</li>
-      <li>화면 상태</li>
-      <li>주변 조명</li>
-      <li>날씨</li>
-      <li>거리</li>
-      <li>기타 환경 요인</li>
+
+      <li>
+        연령 확인을 위해 정확한 생년월일,
+        주민등록번호, 신분증 또는
+        신분증 사진을 직접 수집하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 별도의
+        개발자 운영 서버로 전송하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 저장하기 위한
+        별도의 사용자 연령 데이터베이스를
+        운영하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호 또는 연령 확인 상태를
+        Unity LevelPlay,
+        Meta Audience Network 또는
+        기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </li>
+
+      <li>
+        관련 법령에서 제공을 요구하는 경우를
+        제외하고 연령 신호를
+        다른 제3자에게 제공하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 광고 타기팅 또는
+        맞춤 광고 선정에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 마케팅,
+        사용자 추적 또는
+        사용자 프로파일링에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 일반적인 서비스 분석,
+        사용자 행동 분석 또는
+        이용 통계에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여 연령별 광고 수익,
+        광고 클릭률 또는 광고 성과를
+        분석하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 광고 수익 최적화 또는
+        상업적인 이용자 분류에
+        사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여 광고 표시 빈도,
+        광고 배치 또는 광고 수익성을
+        상업적으로 최적화하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 판매하거나 임대하거나
+        별도의 상업적 데이터 상품으로
+        제공하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 손전등 사용 기록,
+        SOS 신호 사용 정보 또는
+        화면 조명 관련 설정과 결합하여
+        상업적인 이용자 프로파일을
+        생성하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        이용자의 실제 위치, 이동 경로,
+        생활 환경, 건강 상태 또는
+        긴급 상황 발생 여부를
+        분석하거나 추론하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여 이용자의
+        위험 정도 또는 구조 필요성을
+        판단하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        화면 조명, SOS 신호 패턴 또는
+        기본 조명 기능을 상업적인 목적으로
+        변경하거나 제한하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용자의
+        법적 신원, 의료 상태 또는
+        구조 요청 자격을
+        증명하는 수단으로 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 AI 모델 학습 또는
+        상업적인 데이터 상품 제작에
+        사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 관련 정보의 처리를
+        관련 법령 준수 및 연령에 적합한
+        이용자 보호에 필요한 범위로
+        제한합니다.
+      </li>
+
+    </ul>
+
+    <h4>7.4 연령 확인과 광고 개인정보 동의의 구분</h4>
+
+    <p>
+      연령 확인 및 연령 관련 보호 조치와
+      광고 관련 개인정보 처리에 대한
+      동의 절차는 서로 구분됩니다.
+    </p>
+
+    <p>
+      성인 여부가 확인되었다는 사실만으로
+      관련 법령에서 요구하는 별도의
+      광고 개인정보 처리 동의가
+      충족되는 것은 아닙니다.
+    </p>
+
+    <p>
+      관련 법령에서 사전 동의,
+      처리 거부 또는 기타 개인정보 보호
+      선택 절차를 요구하는 경우
+      해당 요구사항과 이용자의 선택이
+      존중되어야 합니다.
+    </p>
+
+    <h4>7.5 보호자 및 법정대리인</h4>
+
+    <p>
+      부모 또는 법정대리인은 Android 및
+      Google Play에서 제공하는
+      보호자 설정과 이용 제한 기능을
+      이용할 수 있습니다.
+    </p>
+
+    <p>
+      보호자는 아동이 강한 화면 밝기,
+      반복적인 점멸 신호 및 SOS 모드를
+      안전하게 이용하도록 지도할 수 있습니다.
+    </p>
+
+    <p>
+      아동 또는 미성년자의 개인정보 처리와
+      관련된 문제가 발견되는 경우
+      제11조에서 안내하는 개발자 연락처를
+      통해 문의할 수 있습니다.
+    </p>
+
+    <p>
+      관련 문제가 확인되는 경우
+      개발자는 적용되는 법령 및 절차에 따라
+      필요한 조치를 검토합니다.
+    </p>
+
+    <h4>7.6 Google 공식 개인정보 보호 안내</h4>
+
+    <ul>
+
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google 개인정보처리방침
+        </a>
+      </li>
+
+      <li>
+        <a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Play Age Signals API 공식 문서
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- 8. SAFETY -->
+
+    <h3>8. 안전 및 긴급 상황 관련 고지</h3>
+
+    <h4>8.1 일반적인 조명 및 시각 신호 도구</h4>
+
+    <p>
+      본 앱은 이용자의 편의를 위해
+      화면 조명 및 지원되는 시각 신호 패턴을
+      제공하는 일반적인 유틸리티입니다.
+    </p>
+
+    <p>
+      본 앱은 공식 구조 요청 시스템,
+      전문 긴급 통신 장비,
+      공인 조난 신호 장비 또는
+      생명 안전 보장 장치가 아닙니다.
+    </p>
+
+    <p>
+      앱의 명칭에 사용되는
+      "Emergency", "Flashlight" 및 "SOS"는
+      앱의 일반적인 기능과 사용 목적을
+      설명하기 위한 것입니다.
+    </p>
+
+    <p>
+      해당 명칭은 정부기관의 승인,
+      공인 구조 장비 인증 또는
+      공식 긴급 서비스와의 제휴를
+      의미하지 않습니다.
+    </p>
+
+    <h4>8.2 실제 긴급 구조 요청과의 구분</h4>
+
+    <div class="danger-notice">
+
+      <strong>공식 긴급 연락 수단을 우선 이용하세요.</strong>
+
+      <p>
+        화면을 이용한 SOS 신호는
+        다른 사람에게 시각적으로
+        도움을 요청하기 위한 보조 수단입니다.
+      </p>
+
+      <p>
+        SOS 신호 기능을 실행하였다는 사실만으로
+        경찰, 소방, 응급의료 기관 또는
+        기타 구조기관에 신고가 접수되거나
+        구조 인력이 출동하는 것은 아닙니다.
+      </p>
+
+      <p>
+        실제 긴급 상황에서는 현지 긴급 전화,
+        공식 신고 시스템 또는
+        현지 구조기관에서 안내하는
+        적절한 연락 수단을 이용하시기 바랍니다.
+      </p>
+
+      <p>
+        본 앱의 화면 신호만을
+        유일한 구조 요청 수단으로
+        사용하지 마십시오.
+      </p>
+
+    </div>
+
+    <h4>8.3 시각 신호의 기술적 한계</h4>
+
+    <p>
+      화면 조명 및 SOS 신호의 밝기,
+      가시성, 전달 거리 및 표시 상태는
+      다음 요인에 따라 달라질 수 있습니다.
+    </p>
+
+    <ul>
+      <li>기기 화면 밝기 및 최대 출력</li>
+      <li>배터리 잔량 및 배터리 상태</li>
+      <li>화면 상태 및 화면 손상 여부</li>
+      <li>주변 조명 및 외부 환경</li>
+      <li>기상 조건</li>
+      <li>관찰자와 기기 사이의 거리</li>
+      <li>기기의 화면 자동 밝기 조절</li>
+      <li>절전 모드 및 운영체제 제한</li>
+      <li>화면 잠금 및 앱 백그라운드 전환</li>
+      <li>기기 발열 및 성능 제한</li>
+      <li>앱 또는 기기의 기술적 오류</li>
+      <li>기타 환경적 및 기술적 요인</li>
     </ul>
 
     <p>
-      이 앱은 구조, 긴급 대응,
-      신호의 가시성 또는
-      사용자의 안전을 보장하지 않습니다.
+      개발자는 모든 환경에서
+      화면 조명 또는 SOS 신호가
+      다른 사람에게 인식되거나
+      정확하게 해석된다는 점을
+      보장하지 않습니다.
     </p>
 
     <p>
-      긴급하거나 위험한 상황에서는
-      공식 긴급 연락 수단을 사용하고
-      현지 안전 지침을 따르시기 바랍니다.
+      본 앱은 구조 성공,
+      긴급 대응, 신호 수신,
+      신호의 가시성 또는 이용자의 안전을
+      보장하지 않습니다.
     </p>
+
+    <h4>8.4 화면 점멸 및 광과민성 관련 주의사항</h4>
+
+    <div class="danger-notice">
+
+      <strong>반복 점멸 및 강한 빛에 관한 안전 안내</strong>
+
+      <p>
+        지원되는 시각 신호 또는 SOS 모드에서는
+        화면의 밝기나 색상이 반복적으로
+        변화할 수 있습니다.
+      </p>
+
+      <p>
+        반복적인 점멸과 강한 시각 자극은
+        일부 사람에게 눈의 피로,
+        두통, 어지러움, 불편감 또는
+        광과민성 관련 증상을
+        유발할 수 있습니다.
+      </p>
+
+      <p>
+        광과민성 뇌전증 또는
+        점멸 자극에 민감한 이용자는
+        반복 점멸 기능을 피하시기 바랍니다.
+      </p>
+
+      <p>
+        이용 중 불편감이나 이상 증상이
+        발생하는 경우 즉시 사용을 중단하십시오.
+      </p>
+
+      <p>
+        다른 사람의 눈 가까이에서
+        강한 화면 조명이나 반복 점멸 기능을
+        사용하지 마십시오.
+      </p>
+
+      <p>
+        특히 아동 또는 점멸 자극에
+        민감한 사람이 주변에 있는 경우
+        해당 기능의 사용에 주의하시기 바랍니다.
+      </p>
+
+    </div>
+
+    <h4>8.5 배터리 소모 및 기기 발열</h4>
+
+    <p>
+      화면 조명, 높은 화면 밝기 및
+      반복적인 시각 신호 기능을
+      장시간 사용하는 경우
+      배터리 소모가 증가할 수 있습니다.
+    </p>
+
+    <p>
+      기기의 성능, 충전 상태,
+      주변 온도 및 사용 시간에 따라
+      기기 발열 또는 성능 저하가
+      발생할 수 있습니다.
+    </p>
+
+    <p>
+      기기가 과도하게 발열하거나
+      운영체제에서 온도 또는
+      배터리 관련 경고를 표시하는 경우에는
+      사용을 중단하고
+      기기 제조사의 안전 지침을
+      따르시기 바랍니다.
+    </p>
+
+    <p>
+      실제 긴급 상황에서는
+      구조 요청 및 통신에 필요한
+      배터리 잔량을 고려하여
+      조명 기능을 사용하시기 바랍니다.
+    </p>
+
+    <h4>8.6 교통 및 공공 안전 관련 주의사항</h4>
+
+    <p>
+      이용자는 화면 조명 또는 시각 신호가
+      다른 사람의 시야,
+      교통 안전 또는 공공 안전에
+      영향을 미치지 않도록 주의해야 합니다.
+    </p>
+
+    <ul>
+
+      <li>
+        차량 운전 중 직접 앱을 조작하지 마십시오.
+      </li>
+
+      <li>
+        운전자, 기계 조작자 또는
+        보행자의 시야를 방해하는 방식으로
+        강한 조명이나 점멸 신호를
+        사용하지 마십시오.
+      </li>
+
+      <li>
+        실제 긴급 상황이 아닌 경우
+        다른 사람에게 불필요한 혼란을
+        유발할 수 있는 방식으로
+        SOS 신호를 사용하지 마십시오.
+      </li>
+
+      <li>
+        경찰, 소방, 응급의료기관 등
+        공식 긴급기관을 사칭하기 위한
+        목적으로 앱을 사용하지 마십시오.
+      </li>
+
+      <li>
+        현지 교통법규,
+        공공 안전 지침 및 관련 법령을
+        준수하시기 바랍니다.
+      </li>
+
+    </ul>
+
+    <h4>8.7 전문 안전 장비와의 구분</h4>
+
+    <p>
+      본 앱은 일반적인 화면 조명 및
+      시각 신호 보조 도구입니다.
+    </p>
+
+    <p>
+      전문적인 산업 안전 장비,
+      해상 조난 신호 장비,
+      항공 비상 장비,
+      방재 설비 또는 공인 구조 장비를
+      대체하기 위한 목적으로
+      설계되지 않았습니다.
+    </p>
+
+    <p>
+      안전이 중요한 환경에서는
+      해당 환경에 적합한 전문 장비,
+      공식 안전 기준 및 관련 기관의
+      지침을 우선적으로 이용하시기 바랍니다.
+    </p>
+
+    <h4>8.8 이용자의 책임 및 개발자의 책임 범위</h4>
+
+    <p>
+      이용자는 본 앱을 이용하는 과정에서
+      관련 법령 및 제3자의 권리를 존중하고
+      앱의 기술적 한계를 고려해야 합니다.
+    </p>
+
+    <p>
+      다음과 같은 사유로 발생하는
+      손해 또는 분쟁에 관한 책임은
+      적용되는 법령 및 구체적인 발생 원인에 따라
+      판단됩니다.
+    </p>
+
+    <ul>
+      <li>이용자의 부적절한 앱 사용</li>
+      <li>화면 조명 또는 신호의 가시성 부족</li>
+      <li>시각 신호의 미인식 또는 오해</li>
+      <li>배터리 방전 및 기기 전원 종료</li>
+      <li>기기 발열 또는 성능 제한</li>
+      <li>화면 손상 및 기기 고장</li>
+      <li>운영체제의 기능 제한</li>
+      <li>네트워크 장애 및 외부 서비스 오류</li>
+      <li>광고 관련 서비스의 장애</li>
+      <li>반복 점멸 또는 강한 빛의 부적절한 사용</li>
+      <li>공식 긴급 연락 수단의 미사용 또는 지연</li>
+      <li>전문 안전 장비를 대신한 앱 사용</li>
+      <li>기타 기술적 오류 및 이용 환경의 차이</li>
+    </ul>
+
+    <p>
+      관련 법령에서 허용하는 범위에서
+      본 앱은 현재 제공되는 상태 및
+      이용 가능한 상태를 기준으로 제공됩니다.
+    </p>
+
+    <p>
+      개발자는 본 앱이 모든 기기 및
+      모든 이용 환경에서 오류 없이 작동하거나
+      특정 안전 목적에 적합하다는 점을
+      보장하지 않습니다.
+    </p>
+
+    <p>
+      개발자의 책임은 관련 법령에서 허용하는
+      범위 내에서만 제한될 수 있습니다.
+    </p>
+
+    <p>
+      본 개인정보처리방침의 어떠한 내용도
+      관련 법령상 배제하거나 제한할 수 없는
+      이용자의 권리,
+      개인정보 보호 의무 또는
+      개발자의 책임을 면제하거나
+      제한하지 않습니다.
+    </p>
+
+    <!-- 9. COPYRIGHT -->
 
     <h3>9. 저작권 및 콘텐츠</h3>
 
+    <h4>9.1 개발자의 지식재산권</h4>
+
     <p>
-      앱의 인터페이스, 문구,
-      레이아웃 및 원본 디자인 요소는
-      본 앱을 위해 제작되었습니다.
+      앱 및 본 웹페이지를 위해
+      개발자가 독자적으로 제작한
+      프로그램 코드, 사용자 인터페이스,
+      문구, 레이아웃, 아이콘,
+      그래픽 및 기타 자체 제작 콘텐츠에 관한
+      권리는 JCraft Studio 또는
+      정당한 권리자에게 귀속됩니다.
     </p>
 
     <p>
-      앱은 제3자의 상표, 플랫폼명,
-      운영체제명 또는 서비스명에 대한
-      소유권을 주장하지 않습니다.
+      개발자는 일반적인 손전등 기능,
+      화면 조명 방식, 시각 신호 개념,
+      SOS 신호 및 일반적인 신호 전달 방식 자체에
+      대해 독점적인 소유권을 주장하지 않습니다.
+    </p>
+
+    <h4>9.2 제3자 기술 및 상표</h4>
+
+    <p>
+      Flutter, Android, Google Play,
+      Unity, Unity LevelPlay, Unity Ads,
+      Unity AdQuality, Meta,
+      Meta Audience Network 및
+      기타 제3자 기술과 상표는
+      각각의 정당한 권리자에게 귀속되며
+      적용되는 라이선스를 따릅니다.
     </p>
 
     <p>
-      필요한 경우 해당 명칭은
-      식별 또는 호환성 설명을 위한
-      목적으로만 사용됩니다.
+      제3자 기술 및 서비스 명칭의 사용은
+      관련 기술, 호환성 또는 서비스를
+      설명하기 위한 것입니다.
     </p>
+
+    <p>
+      별도로 명시된 경우를 제외하고
+      해당 기업이나 기관의 공식적인 제휴,
+      승인, 보증 또는 후원을
+      의미하지 않습니다.
+    </p>
+
+    <h4>9.3 정부기관 및 긴급 구조기관과의 관계</h4>
+
+    <p>
+      본 앱은 독립적으로 개발된
+      일반적인 화면 조명 및 시각 신호 도구입니다.
+    </p>
+
+    <p>
+      별도로 명시된 경우를 제외하고
+      정부기관, 경찰, 소방기관,
+      응급의료기관, 재난 대응기관,
+      해양 구조기관 또는 기타 공공 안전 기관의
+      공식 서비스가 아닙니다.
+    </p>
+
+    <p>
+      관련 기관이나 일반적인 긴급 신호에 대한
+      언급은 이용자의 이해와
+      안전한 사용을 돕기 위한 것입니다.
+    </p>
+
+    <!-- 10. POLICY CHANGES -->
 
     <h3>10. 개인정보처리방침의 변경</h3>
 
     <p>
-      본 개인정보처리방침은
-      앱 기능, 광고 서비스,
-      법적 요구사항 또는
-      플랫폼 정책 변경에 따라
+      본 개인정보처리방침은 다음과 같은
+      변경사항을 반영하기 위해
       수정될 수 있습니다.
     </p>
 
+    <ul>
+      <li>관련 개인정보 보호 법령 변경</li>
+      <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+      <li>화면 조명 및 시각 신호 기능 변경</li>
+      <li>카메라 플래시 관련 기능 변경</li>
+      <li>앱 권한 및 기기 접근 방식 변경</li>
+      <li>로컬 데이터 저장 방식 변경</li>
+      <li>광고 SDK 및 광고 네트워크 변경</li>
+      <li>광고 유형 및 광고 표시 방식 변경</li>
+      <li>연령 관련 정보 처리 방식 변경</li>
+      <li>연령 관련 보호 조치 변경</li>
+      <li>외부 서비스 및 플랫폼 구성 변경</li>
+      <li>안전 관련 이용 안내 변경</li>
+    </ul>
+
     <p>
-      중요한 변경사항이 발생하면
-      이 페이지의 최종 수정일을
-      갱신하여 안내할 수 있습니다.
+      변경된 개인정보처리방침은
+      본 페이지에 게시하며
+      최종 수정일을 갱신합니다.
     </p>
+
+    <p>
+      관련 법령에서 요구하는 경우
+      중요한 변경사항에 대한 추가 안내 또는
+      동의 절차가 제공되어야 합니다.
+    </p>
+
+    <p>
+      향후 별도의 개발자 운영 서버,
+      사용자 계정, 위치정보 기능,
+      실제 긴급 연락 기능,
+      분석 도구 또는 추가 데이터 수집 기능이
+      도입되는 경우 실제 정보 처리 방식에 맞게
+      본 개인정보처리방침을
+      검토하고 갱신합니다.
+    </p>
+
+    <p>
+      앱의 실제 정보 처리 방식,
+      광고 SDK 구성, 연령 관련 보호 조치 및
+      앱 권한이 변경되는 경우
+      Google Play 데이터 보안 공개 내용도
+      실제 앱 구성에 맞게 검토하고 갱신합니다.
+    </p>
+
+    <p>
+      본 개정에서는 Unity LevelPlay 및
+      Meta Audience Network 광고 구성,
+      Google Play Age Signals API,
+      연령 정보의 목적 외 사용 금지,
+      조명 사용 기록 보호,
+      개인정보 국외 처리,
+      개인정보 보호 권리,
+      화면 점멸 관련 안전 안내,
+      긴급 구조 서비스와의 구분 및
+      개발자의 책임 범위에 관한 내용을
+      반영했습니다.
+    </p>
+
+    <p class="date">
+      최초 시행일: 2026년 4월 30일
+    </p>
+
+    <p class="date">
+      이전 수정일: 2026년 11월 16일
+    </p>
+
+    <p>
+      <strong>
+        최종 수정일: 2026년 12월 4일
+      </strong>
+    </p>
+
+    <!-- 11. CONTACT -->
 
     <h3>11. 개발자 정보 및 문의</h3>
 
+    <div class="service-box">
+
+      <strong>개발자 정보</strong>
+
+      <p>
+        개발자: JCraft Studio
+      </p>
+
+      <p>
+        앱: Emergency Flashlight SOS
+        (긴급 손전등 SOS)
+      </p>
+
+      <p>
+        개인정보처리방침, 개인정보 처리,
+        로컬 데이터 삭제,
+        광고 관련 개인정보 보호 및
+        연령 관련 보호 조치에 관한 문의는
+        Google Play 스토어에 게시된
+        개발자 연락처를 통해
+        제출할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play 스토어 →
+        Emergency Flashlight SOS 앱 상세 페이지 →
+        앱 지원 또는 개발자 연락처
+      </p>
+
+      <p>
+        최신 개발자 정보 및
+        개인정보 문의 이메일 주소는
+        해당 앱의 Google Play 등록정보를
+        참고하시기 바랍니다.
+      </p>
+
+    </div>
+
     <p>
-      개발자: <strong>JCraft Studio</strong>
+      다음 사항에 관한 문의도
+      해당 개발자 연락처를 통해
+      제출할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>개인정보처리방침 관련 문의</li>
+      <li>손전등 및 조명 사용 기록 처리</li>
+      <li>로컬 데이터 관리 및 삭제</li>
+      <li>개인정보 보호 권리 행사</li>
+      <li>광고 관련 개인정보 보호</li>
+      <li>연령 관련 정보 및 보호 조치</li>
+      <li>아동 및 미성년자 개인정보 보호</li>
+      <li>화면 조명 및 SOS 기능 관련 오류</li>
+      <li>앱 기능 및 기술적 오류</li>
+      <li>저작권 및 기타 권리 관련 문의</li>
+    </ul>
+
+    <p>
+      이용자가 문의 과정에서 자발적으로
+      제공한 연락처 및 문의 내용은
+      해당 문의에 대응하고
+      관련 법적 의무를 이행하기 위해
+      필요한 범위에서 처리될 수 있습니다.
     </p>
 
     <p>
-      개인정보 및 앱 이용 관련 문의는
-      Google Play 스토어에 표시된
-      개발자 연락처를 이용해 주시기 바랍니다.
+      문의 내용 및 관련 개인정보는
+      문의 대응 및 법적 의무 이행에 필요한
+      기간 동안 보관될 수 있습니다.
+    </p>
+
+    <p>
+      이용자는 문의 과정에서 불필요한
+      개인정보, 주민등록번호,
+      계정 비밀번호, 금융정보,
+      의료정보, 정확한 위치정보 또는
+      타인의 개인정보를 전송하지 않도록
+      주의하시기 바랍니다.
+    </p>
+
+    <p>
+      Unity, Meta 또는 Google 등
+      제3자 서비스에서 독립적으로
+      처리하는 개인정보에 관한 요청은
+      해당 제공업체의 공식 개인정보 보호
+      절차를 참고할 수 있습니다.
+    </p>
+
+    <div class="notice">
+
+      <strong>개발자 문의와 긴급 구조 요청의 구분</strong>
+
+      <p>
+        개발자 연락처는 앱 이용 및
+        개인정보 관련 문의를 위한 것입니다.
+      </p>
+
+      <p>
+        해당 연락처는 공식 긴급 구조 요청을
+        접수하거나 실시간 긴급 대응을
+        제공하는 연락 수단이 아닙니다.
+      </p>
+
+      <p>
+        실제 긴급 상황에서는
+        현지 긴급 전화 및 공식 구조 요청 수단을
+        우선적으로 이용하시기 바랍니다.
+      </p>
+
+    </div>
+
+    <p class="muted">
+      본 개인정보처리방침은 앱의 정보 처리 방식과
+      이용자의 개인정보 보호에 관한 내용을
+      설명하기 위한 문서이며,
+      관련 법령에서 보장하는 이용자의 권리를
+      제한하지 않습니다.
     </p>
 
     <p>
@@ -1100,10 +3012,2871 @@
 
   </section>
 
+  <!-- ====================================== -->
+  <!-- ENGLISH PRIVACY POLICY                 -->
+  <!-- ====================================== -->
+
+  <section
+    id="en"
+    class="language-section"
+    lang="en"
+    aria-labelledby="en-title">
+
+    <h2 id="en-title">
+      Privacy Policy
+    </h2>
+
+    <p>
+      Emergency Flashlight SOS (the "App")
+      is provided by JCraft Studio
+      (the "Developer", "we", "us", or "our")
+      as a screen lighting and visual signaling
+      utility application.
+    </p>
+
+    <p>
+      This Privacy Policy explains how
+      personal information and device information
+      may be processed when using the App,
+      including local data storage,
+      third-party advertising services,
+      age-related safeguards,
+      user privacy rights,
+      and important safety information.
+    </p>
+
+    <div class="danger-notice">
+
+      <strong>Important Emergency Notice</strong>
+
+      <p>
+        The App is a general-purpose support tool
+        for screen lighting and visual signaling.
+      </p>
+
+      <p>
+        It does not represent or replace
+        official emergency services, police,
+        fire departments, emergency medical services,
+        government authorities,
+        or public safety organizations.
+      </p>
+
+      <p>
+        Activating an SOS signal within the App
+        does not itself transmit an emergency request
+        or provide the user's location
+        to rescue authorities.
+      </p>
+
+      <p>
+        In a real emergency,
+        use local emergency telephone numbers
+        and official emergency communication methods
+        first, and follow applicable safety instructions.
+      </p>
+
+      <p>
+        In South Korea, appropriate official
+        emergency numbers include 112
+        for police assistance and 119
+        for fire, rescue, and emergency medical services.
+      </p>
+
+    </div>
+
+    <div class="privacy-notice">
+
+      <strong>Privacy Summary</strong>
+
+      <ul>
+
+        <li>
+          The App does not require
+          separate account registration
+          or a Developer-operated user account.
+        </li>
+
+        <li>
+          App preferences and basic lighting
+          usage records may be stored locally
+          on the user's device.
+        </li>
+
+        <li>
+          The Developer does not operate
+          a separate user data server
+          to collect or synchronize these local records.
+        </li>
+
+        <li>
+          Advertising-enabled releases use
+          Unity LevelPlay as the advertising
+          mediation platform and
+          Meta Audience Network as
+          the advertising delivery network.
+        </li>
+
+        <li>
+          The App may use the Google Play Age Signals API
+          to support compliance with applicable laws
+          and age-appropriate App experiences.
+        </li>
+
+        <li>
+          Age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user profiling, analytics,
+          or age-based advertising revenue analysis.
+        </li>
+
+        <li>
+          The Developer does not use
+          flashlight or SOS usage records
+          to analyze users' actual locations,
+          emergency situations, or personal risk status.
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- 1. INFORMATION -->
+
+    <h3>1. Information We Collect and Process</h3>
+
+    <h4>1.1 Personal Information Not Directly Required</h4>
+
+    <p>
+      The App is designed to provide
+      core lighting and visual signaling functionality
+      without requiring separate account registration.
+    </p>
+
+    <p>
+      The following information is not required
+      to provide its core functionality:
+    </p>
+
+    <ul>
+      <li>Users' real names.</li>
+      <li>Residential addresses.</li>
+      <li>Telephone numbers and email addresses.</li>
+      <li>Exact dates of birth.</li>
+      <li>Government identification numbers.</li>
+      <li>Identity documents or photographs of identity documents.</li>
+      <li>Precise GPS location information.</li>
+      <li>Contacts and emergency contact lists.</li>
+      <li>Text messages and call history.</li>
+      <li>Account passwords and authentication credentials.</li>
+      <li>Bank account and payment information.</li>
+      <li>Medical records and health-related personal information.</li>
+    </ul>
+
+    <p>
+      However, advertising services may independently
+      process advertising-related technical information
+      as described in Section 2.
+    </p>
+
+    <h4>1.2 Information Processed on the Device</h4>
+
+    <p>
+      To provide App functionality
+      and user convenience,
+      limited information may be processed
+      or stored locally on the user's device, including:
+    </p>
+
+    <ul>
+      <li>Selected language preferences.</li>
+      <li>Selected theme and display mode settings.</li>
+      <li>Supported screen lighting settings.</li>
+      <li>Supported screen brightness preferences.</li>
+      <li>Supported visual signal modes and related settings.</li>
+      <li>Basic lighting usage records.</li>
+      <li>Local advertising display count and frequency-control values.</li>
+      <li>Recent advertisement display time information.</li>
+      <li>Status information necessary for age-related safeguards.</li>
+      <li>Other preferences necessary for App functionality.</li>
+    </ul>
+
+    <p>
+      Such information may be used
+      to provide App functionality,
+      maintain user preferences,
+      manage supported records,
+      and apply necessary protective measures.
+    </p>
+
+    <p>
+      The Developer does not operate
+      a separate user data server
+      to collect or synchronize such local information.
+    </p>
+
+    <h4>1.3 Protection of Flashlight and SOS Usage Information</h4>
+
+    <div class="privacy-notice">
+
+      <strong>Protection of Lighting and Visual Signal Usage Data</strong>
+
+      <p>
+        The Developer does not directly provide
+        flashlight usage records,
+        screen lighting preferences,
+        or SOS signal usage information
+        to advertising SDKs
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, tracking,
+        or commercial user profiling.
+      </p>
+
+      <p>
+        The Developer does not use such information
+        to commercially analyze or infer
+        users' actual locations, movement patterns,
+        lifestyles, sleep status, health conditions,
+        or dangerous situations.
+      </p>
+
+      <p>
+        Activating an SOS signal within the App
+        does not necessarily indicate that
+        a user is experiencing an actual emergency.
+      </p>
+
+      <p>
+        The Developer does not use SOS activation
+        to determine whether a user is experiencing
+        an actual emergency
+        or establish a separate emergency situation database.
+      </p>
+
+      <p>
+        The Developer does not use local lighting
+        usage records for AI model training,
+        commercial data product development,
+        advertising revenue optimization,
+        or analysis of users' personal characteristics.
+      </p>
+
+    </div>
+
+    <h4>1.4 Advertising-Related Technical Information</h4>
+
+    <p>
+      Advertising-enabled releases may use
+      Unity LevelPlay and Meta Audience Network,
+      which may process certain device information
+      and advertising-related technical information
+      for advertisement delivery,
+      performance measurement,
+      security, and fraud prevention.
+    </p>
+
+    <p>
+      Advertising identifiers, IP addresses,
+      and device identifiers may constitute
+      personal information or online identifiers
+      under applicable laws.
+    </p>
+
+    <p>
+      Advertising-related information is therefore
+      not necessarily anonymous
+      or non-personal information.
+    </p>
+
+    <h4>1.5 Age-Related Information</h4>
+
+    <p>
+      The App may process age ranges,
+      age-related status information,
+      and related signals provided through
+      the Google Play Age Signals API
+      to support compliance with applicable laws
+      and age-appropriate App experiences.
+    </p>
+
+    <p>
+      If age confirmation through Google Play
+      is unavailable, users may be asked
+      to confirm whether they are adults,
+      where permitted by applicable laws
+      and platform requirements.
+    </p>
+
+    <p>
+      The Developer does not directly request
+      exact dates of birth,
+      government identification numbers,
+      identity documents,
+      or photographs of identity documents
+      for age confirmation.
+    </p>
+
+    <p>
+      Processing purposes and restrictions
+      concerning age-related information
+      are described in Section 7.
+    </p>
+
+    <!-- 2. ADVERTISING -->
+
+    <h3>2. Advertising</h3>
+
+    <p>
+      The advertising configuration covered
+      by this revision uses
+      <strong>Unity LevelPlay</strong>
+      as the advertising mediation platform
+      and <strong>Meta Audience Network</strong>
+      as the advertising delivery network
+      to support free operation
+      and ongoing App maintenance.
+    </p>
+
+    <h4>2.1 Unity LevelPlay</h4>
+
+    <p>
+      Unity LevelPlay supports advertisement requests,
+      advertising network integration,
+      advertisement display, advertising management,
+      and performance reporting.
+    </p>
+
+    <p>
+      Certain device information,
+      advertising-related technical information,
+      error diagnostics,
+      and service security information
+      may be processed during advertisement delivery.
+    </p>
+
+    <h4>2.2 Meta Audience Network</h4>
+
+    <p>
+      Meta Audience Network is a third-party
+      advertising network used to deliver
+      advertisements within the App.
+    </p>
+
+    <p>
+      Meta and related advertising technology partners
+      may process relevant technical information
+      for advertisement delivery,
+      performance measurement,
+      personalization where legally permitted,
+      service operations, security,
+      and fraud prevention.
+    </p>
+
+    <p>
+      Such information processing is subject
+      to Meta's privacy policy,
+      applicable service requirements,
+      and relevant laws.
+    </p>
+
+    <h4>2.3 Advertising Formats and Display</h4>
+
+    <p>
+      The advertising configuration covered
+      by this revision may provide:
+    </p>
+
+    <ul>
+      <li>Banner advertisements.</li>
+      <li>Interstitial advertisements.</li>
+    </ul>
+
+    <p>
+      Banner advertisements may appear
+      in supported advertising areas
+      within the App.
+    </p>
+
+    <p>
+      Interstitial advertisements may appear
+      at supported natural functional transitions
+      and subject to eligible advertising conditions.
+    </p>
+
+    <p>
+      Minimum advertising intervals
+      and frequency restrictions may be applied
+      to reduce excessive interstitial advertising.
+    </p>
+
+    <p>
+      Actual advertisement availability may depend on
+      advertisement readiness,
+      network connectivity,
+      eligible display opportunities,
+      advertising intervals,
+      user protection measures,
+      and applicable advertising service requirements.
+    </p>
+
+    <div class="privacy-notice">
+
+      <strong>Separation of Advertising and Core Lighting Features</strong>
+
+      <p>
+        When advertisement requests fail,
+        advertisements are unavailable,
+        or advertising functionality is restricted,
+        the following supported core features
+        are designed to remain available,
+        subject to applicable laws
+        and platform eligibility requirements:
+      </p>
+
+      <ul>
+        <li>Screen lighting functionality.</li>
+        <li>Supported screen brightness settings.</li>
+        <li>Supported visual signaling functionality.</li>
+        <li>Supported SOS signal modes.</li>
+        <li>Language and display mode preferences.</li>
+        <li>Other supported core lighting features.</li>
+      </ul>
+
+      <p>
+        Viewing advertisements is not a prerequisite
+        for using core lighting
+        and visual signaling functionality.
+      </p>
+
+      <p>
+        In a real emergency,
+        users should prioritize official emergency
+        communication methods rather than relying
+        on advertisement availability
+        or the App's signaling features.
+      </p>
+
+    </div>
+
+    <h4>2.4 Information Processed by Advertising Services</h4>
+
+    <p>
+      Depending on SDK configurations,
+      device environments, settings,
+      privacy choices, and applicable laws,
+      Unity LevelPlay, Meta Audience Network,
+      and related advertising technology partners
+      may process the following information:
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">Category</th>
+            <th scope="col">Examples</th>
+            <th scope="col">Purpose</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>Advertising identifiers</td>
+            <td>
+              Android Advertising ID
+              and other permitted identifiers
+            </td>
+            <td>
+              Ad delivery, measurement,
+              frequency management,
+              and fraud prevention
+            </td>
+          </tr>
+
+          <tr>
+            <td>Device information</td>
+            <td>
+              Device model, manufacturer,
+              operating system, version, and language
+            </td>
+            <td>
+              Compatibility and service operations
+            </td>
+          </tr>
+
+          <tr>
+            <td>Network information</td>
+            <td>
+              IP addresses and network connection information
+            </td>
+            <td>
+              Advertising delivery and security
+            </td>
+          </tr>
+
+          <tr>
+            <td>Approximate location</td>
+            <td>
+              Approximate geographical region
+              inferred from IP information
+            </td>
+            <td>
+              Advertising and related service operations
+            </td>
+          </tr>
+
+          <tr>
+            <td>Application information</td>
+            <td>
+              App identifiers, versions,
+              and SDK information
+            </td>
+            <td>
+              Service operations and compatibility
+            </td>
+          </tr>
+
+          <tr>
+            <td>Advertising events</td>
+            <td>
+              Ad requests, impressions,
+              clicks, and interactions
+            </td>
+            <td>
+              Advertising delivery and measurement
+            </td>
+          </tr>
+
+          <tr>
+            <td>Diagnostics</td>
+            <td>
+              SDK errors, crashes,
+              and performance diagnostics
+            </td>
+            <td>
+              Service stability and troubleshooting
+            </td>
+          </tr>
+
+          <tr>
+            <td>Security information</td>
+            <td>
+              Fraud, suspicious activity,
+              and invalid traffic information
+            </td>
+            <td>
+              Fraud prevention and service security
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      These categories are examples
+      of information that may be processed.
+      Not every category is necessarily processed
+      in every user environment.
+    </p>
+
+    <p>
+      Actual processing may vary according to
+      SDK versions and settings,
+      operating system versions,
+      device environments,
+      privacy choices,
+      geographic regions,
+      and applicable laws.
+    </p>
+
+    <p>
+      Approximate geographical information
+      inferred from IP addresses
+      is distinct from directly accessing
+      precise GPS location information.
+    </p>
+
+    <h4>2.5 Purposes of Advertising Data Processing</h4>
+
+    <ul>
+      <li>Requesting and delivering advertisements.</li>
+      <li>Managing advertising timing and frequency.</li>
+      <li>Measuring and reporting advertising performance.</li>
+      <li>Advertising personalization where legally permitted.</li>
+      <li>Preventing advertising fraud and invalid traffic.</li>
+      <li>Diagnosing technical errors and resolving issues.</li>
+      <li>Maintaining service security and stability.</li>
+      <li>Complying with applicable legal obligations.</li>
+    </ul>
+
+    <p>
+      The Developer may access ordinary
+      advertising performance reports
+      and aggregated advertising revenue statistics
+      provided by advertising platforms.
+    </p>
+
+    <p>
+      Such reporting is separate from
+      processing age-related information
+      received through the Google Play Age Signals API.
+    </p>
+
+    <h4>
+      2.6 Restrictions on Advertising Use
+      of Lighting Usage and Age Information
+    </h4>
+
+    <div class="privacy-notice">
+
+      <strong>Protection of Usage and Age Information</strong>
+
+      <p>
+        The Developer does not directly provide
+        flashlight usage records,
+        SOS activation records,
+        screen lighting settings,
+        or related local information
+        to advertising SDKs
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, or commercial user profiling.
+      </p>
+
+      <p>
+        The Developer does not directly provide
+        age signals received through
+        the Google Play Age Signals API
+        or age-related status confirmed within the App
+        to Unity LevelPlay,
+        Meta Audience Network,
+        or other advertising networks.
+      </p>
+
+      <p>
+        Such age-related information is not used
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, tracking,
+        user profiling, analytics,
+        age-based advertising revenue analysis,
+        or advertising revenue optimization.
+      </p>
+
+    </div>
+
+    <p>
+      Ordinary local state information,
+      such as recent advertisement display times,
+      advertisement display counts,
+      or supported functional transition states,
+      may be used to manage advertising timing
+      and frequency.
+    </p>
+
+    <p>
+      Such advertising management is distinct
+      from analyzing a user's actual emergency,
+      health condition, or level of danger.
+    </p>
+
+    <h4>2.7 Advertising Privacy Choices</h4>
+
+    <p>
+      Users may manage supported advertising
+      privacy choices through Android settings
+      and available advertising provider controls.
+    </p>
+
+    <ul>
+      <li>Resetting or deleting the Android Advertising ID.</li>
+      <li>Managing supported advertising personalization settings.</li>
+      <li>Using available advertising provider privacy controls.</li>
+      <li>Withdrawing consent where applicable.</li>
+      <li>Exercising applicable opt-out or processing restriction rights.</li>
+    </ul>
+
+    <p>
+      Available privacy controls may depend on
+      Android versions, geographic regions,
+      advertising service configurations,
+      and applicable laws.
+    </p>
+
+    <p>
+      Restricting personalized advertising
+      does not necessarily stop all advertisements.
+      Depending on applicable laws
+      and users' choices,
+      non-personalized or limited advertisements
+      may continue to appear.
+    </p>
+
+    <p>
+      Where applicable laws require
+      prior consent or opt-out mechanisms,
+      those requirements and user choices
+      must be respected.
+    </p>
+
+    <p>
+      Publication of this Privacy Policy,
+      installation of the App, or use of the App
+      does not by itself satisfy separate
+      privacy consent requirements
+      imposed by applicable law.
+    </p>
+
+    <p>
+      Age confirmation and advertising-related
+      privacy consent are separate procedures.
+    </p>
+
+    <h4>2.8 Previous Versions and Advertising-Disabled Releases</h4>
+
+    <p>
+      Previously distributed App versions
+      may have used Unity Ads
+      or other legacy advertising services
+      and different advertisement display methods.
+    </p>
+
+    <p>
+      The advertising configuration covered
+      by this revision uses banner
+      and interstitial advertisements
+      through Meta Audience Network
+      using Unity LevelPlay.
+    </p>
+
+    <p>
+      Unity Ads, Unity AdQuality,
+      and rewarded advertisements
+      are not part of the current advertising
+      configuration described in this revision.
+    </p>
+
+    <p>
+      Users who continue using earlier App versions
+      may remain subject to the privacy policies
+      and information processing practices
+      of advertising services included
+      in those versions.
+    </p>
+
+    <p>
+      Advertising-disabled releases may be designed
+      to restrict application-initiated
+      advertising SDK initialization calls,
+      advertisement requests,
+      and advertisement displays.
+    </p>
+
+    <p>
+      Actual advertising SDK inclusion,
+      independent SDK initialization behavior,
+      Android permissions,
+      and network communications depend on
+      the technical configuration
+      of the relevant distributed App version.
+    </p>
+
+    <!-- 3. THIRD-PARTY SERVICES -->
+
+    <h3>3. Third-Party Services</h3>
+
+    <p>
+      The App may use third-party services
+      for application operation, advertising,
+      distribution, security,
+      and platform compliance.
+    </p>
+
+    <p>
+      Information processed by such services
+      may be subject to their respective privacy policies,
+      terms of service, and applicable laws.
+    </p>
+
+    <div class="service-box">
+
+      <strong>Unity LevelPlay</strong>
+
+      <p>
+        Purpose: Advertising mediation,
+        advertising management,
+        performance measurement,
+        and related service operations.
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://unity.com/legal/privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity Game Player and App User Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity Game Player and App User Privacy FAQ
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="service-box">
+
+      <strong>Meta Audience Network</strong>
+
+      <p>
+        Purpose: Banner and interstitial
+        advertisement delivery,
+        performance measurement,
+        service operations, security,
+        and fraud prevention.
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://www.facebook.com/privacy/policy/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.facebook.com/audiencenetwork/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Audience Network
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="service-box">
+
+      <strong>Google Play and Android</strong>
+
+      <p>
+        Purpose: App distribution,
+        Google Play Services,
+        and related platform functionality.
+      </p>
+
+      <strong>Google Play Age Signals API</strong>
+
+      <p>
+        Purpose: Compliance with applicable laws
+        and the provision of
+        age-appropriate App experiences.
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API Documentation
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <h4>3.1 External Links and Advertising Content</h4>
+
+    <p>
+      Advertisements or supported external navigation
+      features may open external websites
+      or other applications.
+    </p>
+
+    <p>
+      External services may operate
+      under their respective privacy policies,
+      terms of service, and applicable laws.
+    </p>
+
+    <p>
+      External advertising content or links
+      do not necessarily constitute
+      a recommendation, approval,
+      or guarantee by the Developer.
+    </p>
+
+    <p>
+      Users are encouraged to verify
+      the reliability and privacy practices
+      of external services before providing
+      personal information or payment information.
+    </p>
+
+    <p>
+      The Developer does not directly control
+      all content, operations,
+      or independent privacy practices
+      of third-party services.
+    </p>
+
+    <p>
+      This does not exclude obligations
+      or responsibilities imposed on the Developer
+      by applicable laws or platform requirements.
+    </p>
+
+    <!-- 4. DEVICE FEATURES -->
+
+    <h3>4. Camera Flash and Device Features</h3>
+
+    <h4>4.1 Screen Lighting</h4>
+
+    <p>
+      The App's core lighting functionality
+      uses the user's device screen
+      to provide lighting or visual signals.
+    </p>
+
+    <p>
+      Depending on supported features,
+      the App may control screen colors,
+      screen brightness,
+      screen display states,
+      or visual signal patterns.
+    </p>
+
+    <p>
+      Such screen control is performed
+      to the extent necessary
+      to provide requested lighting
+      and visual signaling functionality.
+    </p>
+
+    <h4>4.2 Camera Flashlight Functionality</h4>
+
+    <p>
+      If future versions introduce
+      camera flashlight control,
+      camera or flashlight-related permissions
+      may be used to enable or disable
+      the device flashlight,
+      depending on Android versions
+      and device environments.
+    </p>
+
+    <p>
+      Core screen lighting functionality
+      described in this Policy
+      does not require taking photographs
+      or recording videos.
+    </p>
+
+    <p>
+      Camera flashlight control is distinct
+      from photography and video recording functionality.
+    </p>
+
+    <p>
+      The App's current core functionality
+      does not include taking photographs,
+      recording videos, recording audio,
+      or uploading camera content
+      to a Developer-operated server.
+    </p>
+
+    <p>
+      If actual camera flashlight functionality
+      or additional personal information processing
+      is introduced in future versions,
+      this Privacy Policy and relevant
+      Google Play disclosures will be reviewed
+      and updated to reflect the implementation.
+    </p>
+
+    <h4>4.3 Location Information and Emergency Communication</h4>
+
+    <p>
+      Core screen lighting
+      and visual signaling functionality
+      does not require access
+      to precise GPS location information.
+    </p>
+
+    <p>
+      The Developer does not use
+      core SOS signaling functionality
+      to collect users' actual locations,
+      movement patterns,
+      or real-time location histories
+      through a separate Developer-operated server.
+    </p>
+
+    <p>
+      The visual SOS signaling feature
+      is not a service that automatically
+      transmits location information
+      or submits emergency requests
+      to official rescue authorities.
+    </p>
+
+    <p>
+      Advertising services may independently infer
+      approximate geographical information
+      from IP addresses as described in Section 2
+      and their respective privacy policies.
+    </p>
+
+    <h4>4.4 Network and Advertising Permissions</h4>
+
+    <p>
+      Advertising-enabled releases and environments
+      using related platform features
+      may use the following permissions:
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">Permission</th>
+            <th scope="col">Purpose</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>
+              <code>android.permission.INTERNET</code>
+            </td>
+            <td>
+              Advertisement requests,
+              ad content delivery,
+              platform functionality,
+              and necessary network communications
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>android.permission.ACCESS_NETWORK_STATE</code>
+            </td>
+            <td>
+              Network connectivity checks,
+              where supported
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>com.google.android.gms.permission.AD_ID</code>
+            </td>
+            <td>
+              Advertising identifier access,
+              where permitted by the operating system
+              and applicable policies
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      Actual permission inclusion and usage
+      may depend on App versions,
+      Android versions,
+      advertising SDK configurations,
+      and device settings.
+    </p>
+
+    <h4>4.5 Screen States and Offline Functionality</h4>
+
+    <p>
+      Core screen lighting
+      and visual signaling functionality
+      is designed to work
+      without an internet connection.
+    </p>
+
+    <p>
+      However, advertisement delivery,
+      Google Play-related functionality,
+      age confirmation, and other external services
+      may require internet connectivity.
+    </p>
+
+    <p>
+      Screen brightness or display states
+      may change during lighting operations.
+    </p>
+
+    <p>
+      Actual functionality may depend on
+      device capabilities
+      and operating system restrictions.
+    </p>
+
+    <!-- 5. LOCAL STORAGE -->
+
+    <h3>5. Local Storage and Data Retention</h3>
+
+    <h4>5.1 Purposes of Local Data Processing</h4>
+
+    <p>
+      Certain App preferences
+      and basic lighting usage records
+      may be stored locally on the user's device.
+    </p>
+
+    <p>
+      Such information may be used for:
+    </p>
+
+    <ul>
+      <li>Providing screen lighting functionality.</li>
+      <li>Providing supported visual signaling functionality.</li>
+      <li>Maintaining user preferences.</li>
+      <li>Managing basic usage records.</li>
+      <li>Managing advertising intervals and frequency.</li>
+      <li>App maintenance and technical troubleshooting.</li>
+      <li>Compliance with applicable laws and user protection.</li>
+    </ul>
+
+    <p>
+      Age-related information is subject
+      to the purpose limitations described in Section 7
+      and is not used for ordinary advertising
+      management or service analytics
+      described above.
+    </p>
+
+    <h4>5.2 Data Retention and Deletion</h4>
+
+    <p>
+      Local App information may remain stored
+      on the user's device until deleted by the user
+      or removed with the App's data.
+    </p>
+
+    <p>
+      Users may manage or delete
+      locally stored information through:
+    </p>
+
+    <ul>
+      <li>Supported in-app record deletion features.</li>
+      <li>Supported App preference reset features.</li>
+      <li>Clearing App data through Android settings.</li>
+      <li>Clearing App cache through Android settings.</li>
+      <li>Uninstalling the App.</li>
+    </ul>
+
+    <p>
+      Clearing cache alone may not remove
+      all saved preferences or usage records.
+    </p>
+
+    <p>
+      Uninstalling the App generally removes
+      information stored in private App storage.
+    </p>
+
+    <p>
+      However, certain local information
+      may be restored depending on
+      Android backup and restoration settings.
+    </p>
+
+    <p>
+      Because the Developer does not operate
+      a separate user data server
+      for collecting lighting usage records,
+      locally deleted or lost information
+      cannot be directly recovered
+      from such a Developer-operated server.
+    </p>
+
+    <h4>5.3 Retention of Age-Related Information</h4>
+
+    <p>
+      Age-related information is processed locally
+      to the extent necessary
+      for compliance with applicable laws
+      and the provision of age-appropriate
+      App experiences.
+    </p>
+
+    <p>
+      Relevant age-related status information
+      may be maintained locally
+      for the period necessary
+      to apply protective measures.
+    </p>
+
+    <p>
+      The Developer does not operate
+      a separate external server
+      or user age database
+      for storing Google Play Age Signals information.
+    </p>
+
+    <h4>5.4 Third-Party Data Retention</h4>
+
+    <p>
+      Information independently processed by
+      Unity, Meta, Google,
+      and related service providers
+      is retained and deleted
+      in accordance with their respective
+      privacy policies, retention practices,
+      and applicable laws.
+    </p>
+
+    <p>
+      Clearing App data or uninstalling the App
+      does not necessarily delete information
+      already retained by third-party services.
+    </p>
+
+    <p>
+      Users may consult the relevant providers'
+      official privacy procedures
+      for third-party privacy-related requests.
+    </p>
+
+    <h4>5.5 User Accounts and Server Data</h4>
+
+    <p>
+      The App does not create separate
+      Developer-operated user accounts.
+    </p>
+
+    <p>
+      Accordingly, the App does not provide
+      an independent account deletion procedure
+      for Developer-operated user accounts.
+    </p>
+
+    <p>
+      Users may nevertheless exercise applicable
+      privacy rights concerning personal information
+      voluntarily provided when contacting the Developer.
+    </p>
+
+    <h4>5.6 User Privacy Rights</h4>
+
+    <p>
+      Depending on applicable privacy laws,
+      users may have rights to:
+    </p>
+
+    <ul>
+      <li>Access information about personal data processing.</li>
+      <li>Request correction or deletion of personal information.</li>
+      <li>Restrict or object to processing.</li>
+      <li>Withdraw consent where processing is based on consent.</li>
+      <li>Request data portability where applicable.</li>
+      <li>Submit complaints to competent privacy authorities.</li>
+    </ul>
+
+    <p>
+      Specific privacy rights and procedures
+      may depend on the user's country or region
+      and applicable laws.
+    </p>
+
+    <p>
+      For information processed by the Developer,
+      users may exercise applicable rights
+      or submit inquiries using the Developer
+      contact information described in Section 11.
+    </p>
+
+    <h4>5.7 Privacy Protection and Security</h4>
+
+    <p>
+      The Developer seeks to minimize
+      unnecessary information processing
+      and permission requests
+      and manage App preferences
+      and local records on users' devices.
+    </p>
+
+    <p>
+      Local information may be managed
+      using supported storage methods,
+      including Android's app-specific storage.
+    </p>
+
+    <p>
+      Communications with advertising
+      and related platform services
+      may use security mechanisms provided
+      by those services
+      and Android operating system safeguards.
+    </p>
+
+    <p>
+      No method of electronic storage
+      or internet communication
+      can guarantee complete protection
+      against every possible security risk.
+    </p>
+
+    <p>
+      Data exposure or loss may arise from
+      device loss, malicious software,
+      operating system vulnerabilities,
+      storage failures, or user errors.
+    </p>
+
+    <p>
+      This does not exclude privacy protection
+      obligations imposed on the Developer
+      by applicable law.
+    </p>
+
+    <h4>5.8 Privacy Policy Website</h4>
+
+    <p>
+      This Privacy Policy webpage may use
+      browser Local Storage to remember
+      the user's preferred Korean
+      or English display language.
+    </p>
+
+    <p>
+      This language preference is used solely
+      to maintain the display language
+      of this Privacy Policy.
+    </p>
+
+    <p>
+      It is not used for advertising targeting,
+      user tracking, user profiling,
+      or commercial analytics.
+    </p>
+
+    <p>
+      This HTML document itself does not include
+      separate advertising or analytics scripts
+      for tracking users.
+    </p>
+
+    <p>
+      Users may remove the stored language preference
+      by clearing browser site data.
+    </p>
+
+    <p>
+      However, the website hosting provider
+      may process IP addresses and technical
+      access information for website delivery,
+      stability, and security.
+    </p>
+
+    <!-- 6. SHARING -->
+
+    <h3>6. Data Sharing, Sale, and International Processing</h3>
+
+    <h4>6.1 Restrictions on Local Data Disclosure and Sale</h4>
+
+    <p>
+      The Developer does not sell or rent
+      users' local flashlight usage records,
+      screen lighting preferences,
+      or SOS signal usage information.
+    </p>
+
+    <p>
+      Such information is not provided
+      to third parties for advertising targeting,
+      user profiling,
+      or commercial data product development.
+    </p>
+
+    <p>
+      If users intentionally capture App screens
+      or share information through external services,
+      such information may be independently processed
+      by external services selected by users.
+    </p>
+
+    <h4>6.2 Advertising Services and Related Third Parties</h4>
+
+    <p>
+      Unity, Meta, and related advertising
+      technology partners may process or share
+      certain device information
+      and advertising-related technical information
+      for advertisement delivery,
+      performance measurement,
+      service operations, security,
+      and fraud prevention.
+    </p>
+
+    <p>
+      Such information may be shared
+      with advertisers, advertising technology partners,
+      affiliates, and service providers
+      subject to applicable laws
+      and their respective privacy policies.
+    </p>
+
+    <h4>6.3 Restrictions on Disclosure of Age Information</h4>
+
+    <p>
+      The Developer does not transmit
+      age signals received through
+      the Google Play Age Signals API
+      or age-related status confirmed within the App
+      to a separate Developer-operated server.
+    </p>
+
+    <p>
+      Such information is not directly provided
+      to Unity LevelPlay,
+      Meta Audience Network,
+      or other advertising networks.
+    </p>
+
+    <p>
+      Google Play Age Signals information
+      is not disclosed to other third parties
+      except where required by applicable law.
+    </p>
+
+    <p>
+      Age-related information is not sold,
+      rented, or provided
+      as separate commercial data products.
+    </p>
+
+    <h4>6.4 International Data Processing</h4>
+
+    <p>
+      Global service providers,
+      including Unity, Meta, and Google,
+      may process relevant information
+      outside the user's country of residence
+      in accordance with their respective
+      privacy policies and applicable laws.
+    </p>
+
+    <p>
+      Such providers may use servers,
+      affiliates, or related service providers
+      located in other countries.
+    </p>
+
+    <p>
+      Information regarding processing locations,
+      international transfer arrangements,
+      retention periods, and safeguards
+      may be available through the providers'
+      official privacy resources.
+    </p>
+
+    <p>
+      The Developer does not internationally transmit
+      users' local lighting usage records,
+      SOS signal usage information,
+      or Google Play Age Signals information
+      for storage on a separate
+      Developer-operated server.
+    </p>
+
+    <p>
+      Where applicable laws require
+      separate notice or consent
+      for international transfers,
+      those requirements apply.
+    </p>
+
+    <h4>6.5 Legal Bases for Processing</h4>
+
+    <p>
+      Depending on the information processed,
+      processing purposes,
+      and applicable privacy laws,
+      personal information processing
+      may rely on legal bases including:
+    </p>
+
+    <ul>
+      <li>Providing functionality requested by users.</li>
+      <li>Compliance with applicable legal obligations.</li>
+      <li>Legitimate interests where permitted by law.</li>
+      <li>User consent where required by law.</li>
+    </ul>
+
+    <p>
+      Applicable legal bases may depend on
+      the user's region, information categories,
+      processing purposes, and applicable laws.
+    </p>
+
+    <p>
+      Where prior consent is legally required,
+      appropriate consent procedures
+      must precede the relevant processing.
+    </p>
+
+    <h4>6.6 Legal Obligations and Lawful Requests</h4>
+
+    <p>
+      Information may be processed or disclosed
+      where required to comply with
+      applicable legal obligations or lawful requests,
+      subject to applicable laws
+      and platform requirements,
+      and only to the extent that
+      the Developer actually possesses
+      the relevant information.
+    </p>
+
+    <!-- 7. CHILDREN AND AGE SIGNALS -->
+
+    <h3>7. Children's and Underage Users' Privacy</h3>
+
+    <p>
+      The App is a general-purpose screen lighting
+      and visual signaling utility
+      and is not primarily directed to children.
+    </p>
+
+    <p>
+      The Developer does not intentionally require
+      children's names, contact details,
+      addresses, school information,
+      or other directly identifying personal information
+      to provide core lighting functionality.
+    </p>
+
+    <p>
+      Additional requirements may apply
+      depending on the actual target audience,
+      content rating, distribution regions,
+      advertising service configurations,
+      applicable laws, Google Play Families policies,
+      and advertising service requirements.
+    </p>
+
+    <h4>7.1 Google Play Age Signals API</h4>
+
+    <p>
+      The App may use the Google Play Age Signals API
+      to support compliance with applicable laws
+      and the provision of
+      age-appropriate App experiences.
+    </p>
+
+    <p>
+      Age ranges, age-related status information,
+      and related signals provided by Google Play
+      are processed locally on the user's device
+      to the extent necessary for these purposes.
+    </p>
+
+    <p>
+      Availability and contents of age signals
+      may depend on the user's region,
+      Google Play account status,
+      platform settings, and applicable laws.
+    </p>
+
+    <h4>7.2 Age Checks and User Protection Measures</h4>
+
+    <p>
+      The App may restrict advertising functionality
+      based on age-related status
+      to protect underage users.
+    </p>
+
+    <p>
+      When a user is identified
+      as under 18 years of age,
+      or when required age confirmation
+      cannot be completed,
+      the App is designed to restrict
+      application-initiated advertising SDK
+      initialization calls,
+      advertisement requests,
+      and advertisement displays
+      while the restriction applies.
+    </p>
+
+    <p>
+      Appropriate safeguards may also apply
+      while age confirmation is pending,
+      when age signals are unavailable,
+      or when an error occurs
+      during the age confirmation process.
+    </p>
+
+    <p>
+      If age confirmation through Google Play
+      is unavailable, users may be asked
+      to confirm whether they are adults,
+      where permitted by applicable laws
+      and platform requirements.
+    </p>
+
+    <p>
+      Self-reported age confirmation
+      is based on information supplied by users
+      and does not replace separate
+      age verification procedures
+      required by applicable law.
+    </p>
+
+    <p>
+      Advertising availability in environments
+      where age confirmation is not required
+      may depend on applicable laws,
+      platform requirements,
+      and the App's protection settings.
+    </p>
+
+    <div class="privacy-notice">
+
+      <strong>Advertising Restrictions and Core Lighting Functionality</strong>
+
+      <p>
+        When age confirmation is incomplete
+        or advertising functionality is restricted,
+        the following supported core features
+        are designed to remain available,
+        subject to applicable laws
+        and platform eligibility requirements:
+      </p>
+
+      <ul>
+        <li>Screen lighting functionality.</li>
+        <li>Supported screen brightness settings.</li>
+        <li>Supported visual signaling functionality.</li>
+        <li>Supported SOS signal modes.</li>
+        <li>Language and display preferences.</li>
+        <li>Other supported core features.</li>
+      </ul>
+
+      <p>
+        These safeguards are intended
+        to restrict advertising exposure
+        for underage users
+        and provide age-appropriate App experiences.
+      </p>
+
+      <p>
+        Advertising restrictions do not modify
+        the App's content rating,
+        legal minimum age requirements,
+        or applicable platform eligibility requirements.
+      </p>
+
+    </div>
+
+    <h4>7.3 Purpose and Limitations of Age-Related Information Use</h4>
+
+    <div class="privacy-notice">
+
+      <strong>Purpose Limitation of Age-Related Information</strong>
+
+      <p>
+        The Developer processes age-related information
+        received through the Google Play Age Signals API
+        solely for compliance with applicable laws
+        and the provision of age-appropriate
+        App experiences,
+        and does not use such information
+        for any other purpose.
+      </p>
+
+      <p>
+        The App's age-related protective measures
+        include restrictions on advertising exposure
+        for underage users
+        as described in Section 7.2.
+      </p>
+
+      <p>
+        Such age-related information is not used
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, tracking, user profiling,
+        analytics, or other unrelated commercial purposes.
+      </p>
+
+    </div>
+
+    <p>
+      The Developer applies the following
+      privacy principles when processing
+      age-related information:
+    </p>
+
+    <ul>
+
+      <li>
+        No direct collection of exact dates of birth,
+        government identification numbers,
+        identity documents,
+        or photographs of identity documents
+        for age confirmation.
+      </li>
+
+      <li>
+        No transmission of age signals
+        to a separate Developer-operated server.
+      </li>
+
+      <li>
+        No separate user age database
+        for storing age signals.
+      </li>
+
+      <li>
+        No direct provision of age signals
+        or age-related status information
+        to Unity LevelPlay,
+        Meta Audience Network,
+        or other advertising networks.
+      </li>
+
+      <li>
+        No disclosure of age signals
+        to other third parties except
+        where required by applicable law.
+      </li>
+
+      <li>
+        No use of age signals
+        for advertising targeting
+        or personalized advertisement selection.
+      </li>
+
+      <li>
+        No use of age signals
+        for marketing, user tracking,
+        or user profiling.
+      </li>
+
+      <li>
+        No use of age signals
+        for general service analytics,
+        user behavior analytics,
+        or usage statistics.
+      </li>
+
+      <li>
+        No use of age signals
+        to analyze advertising revenue,
+        click-through rates,
+        or advertising performance by age group.
+      </li>
+
+      <li>
+        No use of age signals
+        for advertising revenue optimization
+        or commercial user segmentation.
+      </li>
+
+      <li>
+        No use of age signals
+        to commercially optimize
+        advertising frequency,
+        advertisement placement,
+        or advertising profitability.
+      </li>
+
+      <li>
+        No sale, rental, or provision of age signals
+        as separate commercial data products.
+      </li>
+
+      <li>
+        No combination of age signals
+        with flashlight usage records,
+        SOS signal usage information,
+        or screen lighting preferences
+        to create commercial user profiles.
+      </li>
+
+      <li>
+        No use of age signals
+        to analyze or infer users' actual locations,
+        movement patterns, living environments,
+        health conditions,
+        or the occurrence of emergencies.
+      </li>
+
+      <li>
+        No use of age signals
+        to determine users' levels of danger
+        or need for rescue assistance.
+      </li>
+
+      <li>
+        No use of age signals
+        to commercially modify or restrict
+        screen lighting, SOS signal patterns,
+        or core lighting functionality.
+      </li>
+
+      <li>
+        No use of age signals as proof
+        of legal identity, medical status,
+        or eligibility for emergency assistance.
+      </li>
+
+      <li>
+        No use of age signals for AI model training
+        or commercial data product development.
+      </li>
+
+      <li>
+        Processing of age-related information
+        is limited to what is necessary
+        for legal compliance
+        and age-appropriate user protection.
+      </li>
+
+    </ul>
+
+    <h4>7.4 Separation of Age Confirmation and Advertising Consent</h4>
+
+    <p>
+      Age confirmation and age-related safeguards
+      are distinct from consent procedures
+      relating to advertising data processing.
+    </p>
+
+    <p>
+      Confirmation of adult status
+      does not satisfy separate advertising-related
+      consent requirements imposed
+      by applicable law.
+    </p>
+
+    <p>
+      Where applicable law requires
+      prior consent, opt-out mechanisms,
+      or other privacy choices,
+      those requirements and users' choices
+      must be respected.
+    </p>
+
+    <h4>7.5 Parents and Legal Guardians</h4>
+
+    <p>
+      Parents and legal guardians may use
+      available Android and Google Play
+      parental controls and access restrictions.
+    </p>
+
+    <p>
+      Parents and guardians may provide
+      appropriate guidance regarding
+      children's use of bright screen lighting,
+      repeated flashing signals,
+      and SOS modes.
+    </p>
+
+    <p>
+      Concerns regarding children's
+      or underage users' personal information
+      may be submitted through
+      the Developer contact information
+      described in Section 11.
+    </p>
+
+    <p>
+      Where relevant concerns are identified,
+      the Developer will review appropriate measures
+      in accordance with applicable laws
+      and available procedures.
+    </p>
+
+    <h4>7.6 Official Google Privacy Resources</h4>
+
+    <ul>
+
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </li>
+
+      <li>
+        <a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Play Age Signals API Documentation
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- 8. SAFETY -->
+
+    <h3>8. Safety and Emergency Disclaimer</h3>
+
+    <h4>8.1 General Lighting and Visual Signaling Tool</h4>
+
+    <p>
+      The App is a general-purpose utility
+      providing screen lighting
+      and supported visual signal patterns
+      for user convenience.
+    </p>
+
+    <p>
+      It is not an official emergency request system,
+      professional emergency communication device,
+      certified distress signaling device,
+      or life safety assurance system.
+    </p>
+
+    <p>
+      The terms "Emergency",
+      "Flashlight", and "SOS"
+      in the App's name
+      describe its general functionality
+      and intended use.
+    </p>
+
+    <p>
+      These terms do not imply
+      government approval,
+      certification as official rescue equipment,
+      or affiliation with official emergency services.
+    </p>
+
+    <h4>8.2 Distinction from Official Emergency Requests</h4>
+
+    <div class="danger-notice">
+
+      <strong>Prioritize Official Emergency Communication</strong>
+
+      <p>
+        Screen-based SOS signals are supplementary
+        visual methods intended to attract attention
+        or request assistance from nearby individuals.
+      </p>
+
+      <p>
+        Activating the SOS signal feature
+        does not itself submit a report to police,
+        fire departments, emergency medical services,
+        or other rescue authorities,
+        and does not dispatch emergency personnel.
+      </p>
+
+      <p>
+        In a real emergency,
+        users should use local emergency telephone numbers,
+        official reporting systems,
+        or other appropriate communication methods
+        recommended by local emergency authorities.
+      </p>
+
+      <p>
+        Do not rely on the App's visual signals
+        as the sole means of requesting emergency assistance.
+      </p>
+
+    </div>
+
+    <h4>8.3 Technical Limitations of Visual Signals</h4>
+
+    <p>
+      The brightness, visibility,
+      effective range, and display status
+      of screen lighting and SOS signals
+      may vary depending on:
+    </p>
+
+    <ul>
+      <li>Device screen brightness and maximum output.</li>
+      <li>Battery level and battery condition.</li>
+      <li>Screen condition and physical damage.</li>
+      <li>Surrounding lighting and external conditions.</li>
+      <li>Weather conditions.</li>
+      <li>Distance between the device and an observer.</li>
+      <li>Automatic screen brightness adjustments.</li>
+      <li>Power-saving modes and operating system restrictions.</li>
+      <li>Screen locking and background App transitions.</li>
+      <li>Device heating and performance limitations.</li>
+      <li>Technical errors affecting the App or device.</li>
+      <li>Other environmental and technical factors.</li>
+    </ul>
+
+    <p>
+      The Developer does not guarantee
+      that screen lighting or SOS signals
+      will be detected or correctly interpreted
+      by other individuals in every environment.
+    </p>
+
+    <p>
+      The App does not guarantee
+      successful rescue, emergency response,
+      signal reception, signal visibility,
+      or personal safety.
+    </p>
+
+    <h4>8.4 Flashing Lights and Photosensitivity</h4>
+
+    <div class="danger-notice">
+
+      <strong>Warning Regarding Repeated Flashing and Bright Lights</strong>
+
+      <p>
+        Supported visual signaling or SOS modes
+        may involve repeated changes
+        in screen brightness or color.
+      </p>
+
+      <p>
+        Repeated flashing and intense visual stimulation
+        may cause eye strain, headaches,
+        dizziness, discomfort,
+        or photosensitivity-related symptoms
+        in certain individuals.
+      </p>
+
+      <p>
+        Individuals with photosensitive epilepsy
+        or sensitivity to flashing stimuli
+        should avoid repeated flashing features.
+      </p>
+
+      <p>
+        Stop using the relevant feature immediately
+        if discomfort or unusual symptoms occur.
+      </p>
+
+      <p>
+        Do not use intense screen lighting
+        or repeated flashing features
+        close to another person's eyes.
+      </p>
+
+      <p>
+        Exercise particular caution
+        when children or individuals sensitive
+        to flashing stimuli are nearby.
+      </p>
+
+    </div>
+
+    <h4>8.5 Battery Consumption and Device Heating</h4>
+
+    <p>
+      Extended use of screen lighting,
+      high screen brightness,
+      and repeated visual signaling
+      may increase battery consumption.
+    </p>
+
+    <p>
+      Depending on device performance,
+      charging conditions,
+      ambient temperature,
+      and usage duration,
+      device heating or reduced performance
+      may occur.
+    </p>
+
+    <p>
+      If the device becomes excessively hot
+      or the operating system displays
+      temperature or battery warnings,
+      discontinue use and follow
+      the device manufacturer's safety instructions.
+    </p>
+
+    <p>
+      In actual emergencies,
+      consider preserving sufficient battery power
+      for emergency communication
+      when using lighting features.
+    </p>
+
+    <h4>8.6 Traffic and Public Safety</h4>
+
+    <p>
+      Users should ensure that screen lighting
+      and visual signals do not interfere with
+      other individuals' vision,
+      traffic safety, or public safety.
+    </p>
+
+    <ul>
+
+      <li>
+        Do not directly operate the App while driving.
+      </li>
+
+      <li>
+        Do not use intense lighting
+        or flashing signals in a manner
+        that obstructs the vision of drivers,
+        machinery operators, or pedestrians.
+      </li>
+
+      <li>
+        Do not use SOS signals outside actual emergencies
+        in a manner that causes unnecessary confusion.
+      </li>
+
+      <li>
+        Do not use the App to impersonate
+        police, fire departments,
+        emergency medical services,
+        or other official emergency authorities.
+      </li>
+
+      <li>
+        Comply with local traffic regulations,
+        public safety instructions,
+        and applicable laws.
+      </li>
+
+    </ul>
+
+    <h4>8.7 Distinction from Professional Safety Equipment</h4>
+
+    <p>
+      The App is a supplementary general-purpose
+      screen lighting and visual signaling tool.
+    </p>
+
+    <p>
+      It is not designed to replace
+      professional industrial safety equipment,
+      maritime distress signaling equipment,
+      aviation emergency equipment,
+      disaster prevention systems,
+      or certified rescue equipment.
+    </p>
+
+    <p>
+      In safety-critical environments,
+      users should prioritize
+      appropriate professional equipment,
+      official safety standards,
+      and instructions from relevant authorities.
+    </p>
+
+    <h4>8.8 User Responsibilities and Developer Liability</h4>
+
+    <p>
+      Users must respect applicable laws
+      and third-party rights
+      when using the App
+      and consider its technical limitations.
+    </p>
+
+    <p>
+      Responsibility for losses or disputes
+      arising from the following circumstances
+      is determined under applicable laws
+      and the specific causes of the relevant incident:
+    </p>
+
+    <ul>
+      <li>Improper use of the App.</li>
+      <li>Insufficient lighting or signal visibility.</li>
+      <li>Failure to detect or correctly interpret visual signals.</li>
+      <li>Battery depletion or device shutdown.</li>
+      <li>Device heating or performance restrictions.</li>
+      <li>Screen damage and device failures.</li>
+      <li>Operating system functionality restrictions.</li>
+      <li>Network disruptions and external service errors.</li>
+      <li>Advertising service disruptions.</li>
+      <li>Improper use of flashing or intense lighting.</li>
+      <li>Failure or delay in using official emergency communication.</li>
+      <li>Use of the App as a substitute for professional safety equipment.</li>
+      <li>Other technical errors and environmental differences.</li>
+    </ul>
+
+    <p>
+      To the extent permitted by applicable law,
+      the App is provided on an
+      "as is" and "as available" basis.
+    </p>
+
+    <p>
+      The Developer does not guarantee
+      that the App will operate without errors
+      on every device or in every environment,
+      or that it will be suitable
+      for a particular safety-related purpose.
+    </p>
+
+    <p>
+      Developer liability may be limited
+      only to the extent permitted
+      by applicable law.
+    </p>
+
+    <p>
+      Nothing in this Privacy Policy
+      excludes or limits user rights,
+      mandatory privacy obligations,
+      or Developer liability
+      that cannot lawfully be excluded or restricted.
+    </p>
+
+    <!-- 9. COPYRIGHT -->
+
+    <h3>9. Copyright and Content</h3>
+
+    <h4>9.1 Developer Intellectual Property</h4>
+
+    <p>
+      Rights in original software code,
+      user interfaces, wording,
+      layouts, icons, graphics,
+      and other original materials
+      independently created for the App
+      and this webpage belong to JCraft Studio
+      or their lawful rights holders.
+    </p>
+
+    <p>
+      The Developer does not claim
+      exclusive ownership of general flashlight functions,
+      screen lighting methods,
+      visual signaling concepts,
+      SOS signals,
+      or general signaling methods themselves.
+    </p>
+
+    <h4>9.2 Third-Party Technologies and Trademarks</h4>
+
+    <p>
+      Flutter, Android, Google Play,
+      Unity, Unity LevelPlay,
+      Unity Ads, Unity AdQuality,
+      Meta, Meta Audience Network,
+      and other third-party technologies
+      and trademarks remain the property
+      of their respective lawful rights holders
+      and are subject to applicable licenses.
+    </p>
+
+    <p>
+      References to third-party technologies
+      and services are intended to identify
+      relevant technologies,
+      compatibility, or services.
+    </p>
+
+    <p>
+      Unless expressly stated,
+      such references do not imply
+      official affiliation, approval,
+      endorsement, or sponsorship.
+    </p>
+
+    <h4>9.3 Relationship with Government and Emergency Authorities</h4>
+
+    <p>
+      The App is an independently developed,
+      general-purpose screen lighting
+      and visual signaling utility.
+    </p>
+
+    <p>
+      Unless expressly stated,
+      it is not an official service
+      of any government authority,
+      police department, fire department,
+      emergency medical service,
+      disaster response organization,
+      maritime rescue authority,
+      or other public safety organization.
+    </p>
+
+    <p>
+      References to relevant authorities
+      or general emergency signals
+      are intended to support user understanding
+      and safe use of the App.
+    </p>
+
+    <!-- 10. POLICY CHANGES -->
+
+    <h3>10. Changes to This Privacy Policy</h3>
+
+    <p>
+      This Privacy Policy may be updated
+      to reflect changes including:
+    </p>
+
+    <ul>
+      <li>Applicable privacy and data protection laws.</li>
+      <li>Google Play policies and platform requirements.</li>
+      <li>Screen lighting and visual signaling functionality.</li>
+      <li>Camera flashlight-related functionality.</li>
+      <li>App permissions and device access methods.</li>
+      <li>Local data storage practices.</li>
+      <li>Advertising SDKs and advertising networks.</li>
+      <li>Advertising formats and display methods.</li>
+      <li>Age-related information processing practices.</li>
+      <li>Age-related protective measures.</li>
+      <li>External services and platform configurations.</li>
+      <li>Safety-related usage notices.</li>
+    </ul>
+
+    <p>
+      Updated versions of this Privacy Policy
+      will be published on this page
+      with a revised update date.
+    </p>
+
+    <p>
+      Where required by applicable law,
+      material changes must involve
+      appropriate additional notice
+      or consent procedures.
+    </p>
+
+    <p>
+      If future versions introduce
+      separate Developer-operated servers,
+      user accounts, location functionality,
+      actual emergency communication functionality,
+      analytics tools, or additional data collection,
+      this Privacy Policy will be reviewed
+      and updated to reflect
+      actual information processing practices.
+    </p>
+
+    <p>
+      If actual information processing,
+      advertising SDK configurations,
+      age-related safeguards,
+      or App permissions change,
+      applicable Google Play Data safety disclosures
+      will also be reviewed and updated
+      to reflect the actual App configuration.
+    </p>
+
+    <p>
+      This revision reflects
+      the Unity LevelPlay and
+      Meta Audience Network advertising configuration,
+      Google Play Age Signals API,
+      purpose limitation of age-related information,
+      protection of lighting usage records,
+      international data processing,
+      user privacy rights,
+      flashing light safety notices,
+      distinction from official emergency services,
+      and the scope of Developer liability.
+    </p>
+
+    <p class="date">
+      Original Effective Date: April 30, 2026
+    </p>
+
+    <p class="date">
+      Previous Update: November 16, 2026
+    </p>
+
+    <p>
+      <strong>
+        Last Updated: December 4, 2026
+      </strong>
+    </p>
+
+    <!-- 11. CONTACT -->
+
+    <h3>11. Developer Information and Contact</h3>
+
+    <div class="service-box">
+
+      <strong>Developer Information</strong>
+
+      <p>
+        Developer: JCraft Studio
+      </p>
+
+      <p>
+        App: Emergency Flashlight SOS
+      </p>
+
+      <p>
+        For questions concerning
+        this Privacy Policy,
+        personal information processing,
+        local data deletion,
+        advertising privacy,
+        or age-related safeguards,
+        please use the Developer contact information
+        displayed on the App's Google Play Store listing.
+      </p>
+
+      <p>
+        Google Play Store →
+        Emergency Flashlight SOS listing →
+        App support or Developer contact
+      </p>
+
+      <p>
+        Current Developer information
+        and the email address for privacy inquiries
+        are available on the relevant
+        Google Play Store listing.
+      </p>
+
+    </div>
+
+    <p>
+      The Developer contact information
+      may also be used for inquiries concerning:
+    </p>
+
+    <ul>
+      <li>This Privacy Policy.</li>
+      <li>Flashlight and lighting usage information processing.</li>
+      <li>Local data management and deletion.</li>
+      <li>Exercise of applicable privacy rights.</li>
+      <li>Advertising-related privacy concerns.</li>
+      <li>Age-related information and safeguards.</li>
+      <li>Children's and underage users' privacy.</li>
+      <li>Screen lighting and SOS functionality errors.</li>
+      <li>App functionality and technical errors.</li>
+      <li>Copyright and other rights-related concerns.</li>
+    </ul>
+
+    <p>
+      Contact information and inquiry contents
+      voluntarily provided by users
+      may be processed to the extent necessary
+      to respond to inquiries
+      and fulfill applicable legal obligations.
+    </p>
+
+    <p>
+      Inquiry contents and related personal information
+      may be retained for the period necessary
+      to respond to inquiries
+      and comply with applicable legal obligations.
+    </p>
+
+    <p>
+      Users should avoid sending unnecessary
+      personal information,
+      government identification numbers,
+      account passwords, financial information,
+      medical information,
+      precise location information,
+      or another person's personal information
+      when submitting inquiries.
+    </p>
+
+    <p>
+      For information independently processed
+      by Unity, Meta, Google,
+      or other third-party providers,
+      users may consult the relevant providers'
+      official privacy request procedures.
+    </p>
+
+    <div class="notice">
+
+      <strong>Developer Inquiries Are Not Emergency Requests</strong>
+
+      <p>
+        The Developer contact information
+        is provided for App-related
+        and privacy-related inquiries.
+      </p>
+
+      <p>
+        It is not an official emergency reporting
+        or real-time emergency response channel.
+      </p>
+
+      <p>
+        In an actual emergency,
+        prioritize local emergency telephone numbers
+        and official emergency communication methods.
+      </p>
+
+    </div>
+
+    <p class="muted">
+      This Privacy Policy describes
+      the App's information processing
+      and privacy practices
+      and does not restrict user rights
+      guaranteed by applicable laws.
+    </p>
+
+    <p>
+      <a href="#top">Back to top</a>
+    </p>
+
+  </section>
+
+  <!-- ====================================== -->
+  <!-- FOOTER                                 -->
+  <!-- ====================================== -->
+
   <footer class="footer">
-    © 2026 JCraft Studio. All rights reserved.
+
+    <p>
+      <strong>JCraft Studio</strong>
+    </p>
+
+    <p>
+      Emergency Flashlight SOS
+    </p>
+
+    <p>
+      긴급 손전등 SOS
+    </p>
+
+    <p>
+      Privacy Policy · 개인정보처리방침
+    </p>
+
+    <p>
+      Effective Date / 최초 시행일:
+      2026-04-30
+    </p>
+
+    <p>
+      Last Updated / 최종 수정일:
+      2026-12-04
+    </p>
+
+    <p>
+      &copy; <span id="current-year">2026</span>
+      JCraft Studio. All rights reserved.
+    </p>
+
+    <a
+      class="top-link"
+      href="#top"
+      data-ko="맨 위로 이동"
+      data-en="Back to top">
+      맨 위로 이동
+    </a>
+
   </footer>
 
 </main>
+
+<!-- ====================================== -->
+<!-- LANGUAGE SWITCHING                     -->
+<!-- ====================================== -->
+
+<script>
+  (function () {
+
+    "use strict";
+
+    const STORAGE_KEY =
+      "emergency_flashlight_sos_privacy_language";
+
+    const supportedLanguages =
+      ["ko", "en"];
+
+    const koreanSection =
+      document.getElementById("ko");
+
+    const englishSection =
+      document.getElementById("en");
+
+    const koreanButton =
+      document.getElementById("btn-ko");
+
+    const englishButton =
+      document.getElementById("btn-en");
+
+    const sections =
+      [koreanSection, englishSection];
+
+    const buttons =
+      [koreanButton, englishButton];
+
+    function setLang(language, savePreference) {
+
+      const selectedLanguage =
+        supportedLanguages.includes(language)
+          ? language
+          : "en";
+
+      document.documentElement.lang =
+        selectedLanguage;
+
+      sections.forEach(function (section) {
+
+        const active =
+          section.id === selectedLanguage;
+
+        section.hidden =
+          !active;
+
+        section.classList.toggle(
+          "active",
+          active
+        );
+
+        section.setAttribute(
+          "aria-hidden",
+          String(!active)
+        );
+
+      });
+
+      buttons.forEach(function (button) {
+
+        const active =
+          button.id ===
+          "btn-" + selectedLanguage;
+
+        button.classList.toggle(
+          "active",
+          active
+        );
+
+        button.setAttribute(
+          "aria-pressed",
+          String(active)
+        );
+
+      });
+
+      document.querySelectorAll(
+        "[data-ko][data-en]"
+      ).forEach(function (element) {
+
+        const translatedText =
+          element.dataset[selectedLanguage];
+
+        if (translatedText) {
+
+          element.textContent =
+            translatedText;
+
+        }
+
+      });
+
+      document.title =
+        selectedLanguage === "ko"
+          ? "개인정보처리방침 | 긴급 손전등 SOS"
+          : "Privacy Policy | Emergency Flashlight SOS";
+
+      if (savePreference) {
+
+        try {
+
+          localStorage.setItem(
+            STORAGE_KEY,
+            selectedLanguage
+          );
+
+        } catch (error) {
+
+          // Language switching remains available
+          // when browser storage is unavailable.
+
+        }
+
+      }
+
+    }
+
+    function resolveInitialLanguage() {
+
+      const hash =
+        window.location.hash
+          .replace(/^#/, "")
+          .toLowerCase();
+
+      if (
+        supportedLanguages.includes(hash)
+      ) {
+
+        return hash;
+
+      }
+
+      try {
+
+        const savedLanguage =
+          localStorage.getItem(STORAGE_KEY);
+
+        if (
+          supportedLanguages.includes(
+            savedLanguage
+          )
+        ) {
+
+          return savedLanguage;
+
+        }
+
+      } catch (error) {
+
+        // Ignore unavailable browser storage.
+
+      }
+
+      const browserLanguage = (
+        navigator.language ||
+        navigator.userLanguage ||
+        "en"
+      ).toLowerCase();
+
+      return browserLanguage.startsWith("ko")
+        ? "ko"
+        : "en";
+
+    }
+
+    koreanButton.addEventListener(
+      "click",
+      function () {
+
+        setLang("ko", true);
+
+        if (
+          window.location.hash === "#en"
+        ) {
+
+          try {
+
+            history.replaceState(
+              null,
+              "",
+              "#ko"
+            );
+
+          } catch (error) {
+
+            // Language switching is still available.
+
+          }
+
+        }
+
+      }
+    );
+
+    englishButton.addEventListener(
+      "click",
+      function () {
+
+        setLang("en", true);
+
+        if (
+          window.location.hash === "#ko"
+        ) {
+
+          try {
+
+            history.replaceState(
+              null,
+              "",
+              "#en"
+            );
+
+          } catch (error) {
+
+            // Language switching is still available.
+
+          }
+
+        }
+
+      }
+    );
+
+    window.addEventListener(
+      "hashchange",
+      function () {
+
+        const hash =
+          window.location.hash
+            .replace(/^#/, "")
+            .toLowerCase();
+
+        if (
+          supportedLanguages.includes(hash)
+        ) {
+
+          setLang(hash, false);
+
+        }
+
+      }
+    );
+
+    document.getElementById(
+      "current-year"
+    ).textContent =
+      new Date().getFullYear();
+
+    setLang(
+      resolveInitialLanguage(),
+      false
+    );
+
+  })();
+</script>
+
 </body>
 </html>
