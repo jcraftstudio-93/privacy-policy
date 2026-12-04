@@ -1,25 +1,38 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
   <meta name="viewport"
-        content="width=device-width, initial-scale=1.0" />
+        content="width=device-width, initial-scale=1.0">
   <meta name="description"
-        content="Privacy Policy for JCraft Studio Study and D-Day Management App" />
-  <meta name="robots" content="index, follow" />
-  <title>Privacy Policy | JCraft Studio</title>
+        content="Privacy Policy for Study Records and D-Day Management by JCraft Studio. Available in Korean and English.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="dark">
+
+  <title>Privacy Policy | Study Records &amp; D-Day Management</title>
 
   <style>
     :root {
       color-scheme: dark;
+
       --bg: #0f1115;
       --surface: #171b22;
+      --surface-soft: #1d232c;
       --text: #f5f7fa;
       --muted: #a7b0bd;
       --body: #d6d9df;
       --accent: #63e6be;
+      --accent-hover: #96f2d7;
       --border: #2a2f38;
+
       --notice: #152c29;
+      --notice-border: #275549;
+
+      --warning: #30271a;
+      --warning-border: #66502d;
+      --warning-text: #f5d69b;
+
+      --shadow: 0 8px 28px rgba(0, 0, 0, 0.15);
     }
 
     * {
@@ -36,11 +49,17 @@
       background: var(--bg);
       color: var(--text);
       font-family:
-        -apple-system, BlinkMacSystemFont,
-        "Segoe UI", Roboto, Arial,
-        "Noto Sans KR", sans-serif;
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        "Noto Sans KR",
+        "Malgun Gothic",
+        sans-serif;
       line-height: 1.75;
       overflow-wrap: break-word;
+      word-break: keep-all;
     }
 
     .container {
@@ -49,10 +68,52 @@
       padding: 40px 20px;
     }
 
+    .header {
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .brand-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 54px;
+      height: 54px;
+      flex-shrink: 0;
+      border-radius: 16px;
+      background: linear-gradient(
+        135deg,
+        #63e6be,
+        #20c997
+      );
+      color: #0f1115;
+      font-size: 26px;
+      box-shadow: 0 6px 18px rgba(99, 230, 190, 0.12);
+    }
+
+    .brand-name {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .developer-name {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
     h1 {
       font-size: 30px;
       line-height: 1.35;
       margin: 0 0 12px;
+      letter-spacing: -0.025em;
     }
 
     h2 {
@@ -64,10 +125,13 @@
 
     h3 {
       font-size: 17px;
+      line-height: 1.5;
       margin: 24px 0 10px;
+      color: var(--text);
     }
 
-    p, li {
+    p,
+    li {
       color: var(--body);
       font-size: 15px;
     }
@@ -86,27 +150,30 @@
     }
 
     strong {
-      color: #ffffff;
+      color: var(--text);
     }
 
     a {
       color: var(--accent);
-      text-decoration: none;
+      text-decoration: underline;
+      text-underline-offset: 3px;
       overflow-wrap: anywhere;
     }
 
-    a:hover,
-    a:focus {
-      text-decoration: underline;
+    a:hover {
+      color: var(--accent-hover);
     }
 
-    .header {
-      margin-bottom: 24px;
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
     }
 
     .header .subtitle {
       font-size: 15px;
       color: var(--muted);
+      margin: 5px 0;
     }
 
     .card {
@@ -115,24 +182,69 @@
       border-radius: 18px;
       padding: 24px;
       margin: 18px 0;
+      box-shadow: var(--shadow);
     }
 
-    .notice {
-      background: var(--notice);
-      border: 1px solid #275549;
+    .card > h2:first-child {
+      margin-top: 0;
+    }
+
+    .notice,
+    .warning,
+    .service-box {
       border-radius: 14px;
       padding: 18px;
       margin: 22px 0;
     }
 
-    .notice ul {
+    .notice {
+      background: var(--notice);
+      border: 1px solid var(--notice-border);
+    }
+
+    .notice > strong {
+      color: var(--accent);
+    }
+
+    .warning {
+      background: var(--warning);
+      border: 1px solid var(--warning-border);
+    }
+
+    .warning > strong,
+    .warning p,
+    .warning li {
+      color: var(--warning-text);
+    }
+
+    .service-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+
+    .notice > strong,
+    .warning > strong,
+    .service-box > strong {
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .notice ul,
+    .warning ul,
+    .service-box ul {
       margin-bottom: 0;
     }
 
-    .date {
+    .notice p:last-child,
+    .warning p:last-child,
+    .service-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .date,
+    .muted {
       font-size: 13px;
       color: var(--muted);
-      margin-top: 12px;
     }
 
     .langbar {
@@ -153,13 +265,74 @@
       background: transparent;
       color: var(--body);
       cursor: pointer;
+      font-family: inherit;
       font-weight: 700;
       font-size: 14px;
+      transition:
+        background 0.2s ease,
+        color 0.2s ease;
+    }
+
+    .lang-button:hover {
+      background: var(--surface-soft);
     }
 
     .lang-button.active {
       background: var(--accent);
       color: #0f1115;
+    }
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin: 18px 0;
+    }
+
+    table {
+      width: 100%;
+      min-width: 520px;
+      border-collapse: collapse;
+      background: var(--surface);
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    th {
+      background: var(--notice);
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    td {
+      color: var(--body);
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    code {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 3px 6px;
+      font-family:
+        Consolas,
+        Monaco,
+        monospace;
+      font-size: 13px;
+      color: var(--accent);
+      overflow-wrap: anywhere;
     }
 
     .footer {
@@ -171,10 +344,17 @@
       font-size: 13px;
     }
 
+    .footer p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 5px 0;
+    }
+
     .top-link {
       display: inline-block;
       margin-top: 16px;
       font-size: 13px;
+      font-weight: 700;
     }
 
     [hidden] {
@@ -182,6 +362,10 @@
     }
 
     @media (max-width: 600px) {
+      body {
+        word-break: normal;
+      }
+
       .container {
         padding: 24px 14px;
       }
@@ -200,37 +384,162 @@
 
       .card {
         padding: 19px 17px;
+        border-radius: 15px;
       }
 
-      p, li {
+      p,
+      li {
         font-size: 14px;
+      }
+
+      .notice,
+      .warning,
+      .service-box {
+        padding: 14px;
+      }
+
+      .lang-button {
+        padding: 11px 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .lang-button {
+        transition: none;
+      }
+    }
+
+    @media print {
+      :root {
+        color-scheme: light;
+
+        --bg: #ffffff;
+        --surface: #ffffff;
+        --surface-soft: #f5f5f5;
+        --text: #111111;
+        --body: #222222;
+        --muted: #555555;
+        --accent: #176b53;
+        --border: #dddddd;
+        --notice: #f5f5f5;
+        --notice-border: #dddddd;
+        --warning: #ffffff;
+        --warning-border: #dddddd;
+        --warning-text: #333333;
+        --shadow: none;
+      }
+
+      .container {
+        max-width: none;
+        padding: 0;
+      }
+
+      .card {
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      .langbar,
+      .brand-icon,
+      .top-link {
+        display: none;
+      }
+
+      h1,
+      h2,
+      h3 {
+        break-after: avoid;
+      }
+
+      table {
+        min-width: 0;
+      }
+
+      th,
+      td {
+        padding: 8px;
+        font-size: 11px;
       }
     }
   </style>
+
+  <noscript>
+    <style>
+      .langbar {
+        display: none;
+      }
+    </style>
+  </noscript>
 </head>
 
 <body>
-<div class="container" id="top">
+
+<main class="container" id="top">
+
+  <!-- HEADER -->
 
   <header class="header">
-    <h1>Privacy Policy / 개인정보처리방침</h1>
-    <p class="subtitle">
+
+    <div class="brand">
+
+      <div class="brand-icon" aria-hidden="true">
+        📚
+      </div>
+
+      <div>
+
+        <div class="brand-name">
+          Study Records &amp; D-Day Management
+        </div>
+
+        <div class="developer-name">
+          JCraft Studio
+        </div>
+
+      </div>
+
+    </div>
+
+    <h1
+      data-ko="개인정보처리방침"
+      data-en="Privacy Policy">
+      Privacy Policy / 개인정보처리방침
+    </h1>
+
+    <p
+      class="subtitle"
+      data-ko="공부 기록 및 D-Day 관리"
+      data-en="Study Records &amp; D-Day Management">
       Study Records &amp; D-Day Management
     </p>
+
     <p class="subtitle">
       Developer: JCraft Studio
     </p>
-    <p class="date">
-      Last Updated / 최종 수정일:
-      November 16, 2026
+
+    <p
+      class="date"
+      data-ko="최종 수정일: 2026년 12월 4일"
+      data-en="Last Updated: December 4, 2026">
+      Last Updated / 최종 수정일: 2026-12-04
     </p>
+
   </header>
 
-  <nav class="langbar" aria-label="Language selection">
+  <nav
+    class="langbar"
+    aria-label="Language selection / 언어 선택">
+
     <button
       type="button"
       id="btn-ko"
       class="lang-button active"
+      aria-controls="privacy-ko"
       aria-pressed="true">
       한국어
     </button>
@@ -239,509 +548,2355 @@
       type="button"
       id="btn-en"
       class="lang-button"
+      aria-controls="privacy-en"
       aria-pressed="false">
       English
     </button>
+
   </nav>
 
   <!-- ================================== -->
   <!-- Korean Privacy Policy              -->
   <!-- ================================== -->
 
-  <section id="privacy-ko" lang="ko">
+  <section
+    id="privacy-ko"
+    lang="ko"
+    aria-labelledby="ko-title">
 
     <div class="card">
-      <h2>개인정보처리방침</h2>
+
+      <h2 id="ko-title">
+        개인정보처리방침
+      </h2>
 
       <p>
         JCraft Studio(이하 "개발자")는
-        공부 기록, D-Day 일정 및
-        세션 관리 기능을 제공하는
-        애플리케이션(이하 "앱")을 운영합니다.
+        공부 기록, D-Day 일정,
+        학습 목표 및 세션 관리 기능을
+        제공하는 애플리케이션
+        (이하 "앱")을 운영합니다.
       </p>
 
       <p>
         본 개인정보처리방침은
         앱 이용 과정에서 정보가
         수집, 이용, 저장, 공유 및
-        삭제되는 방식을 설명합니다.
+        삭제되는 방식과 제3자 광고 서비스,
+        연령 관련 보호 조치 및
+        이용자의 개인정보 보호 권리를
+        설명합니다.
       </p>
 
       <div class="notice">
+
         <strong>개인정보 처리 핵심 안내</strong>
+
         <ul>
+
           <li>
-            앱은 회원가입이나 로그인을
+            앱은 별도의 회원가입이나
+            개발자 운영 사용자 계정을
             요구하지 않습니다.
           </li>
+
           <li>
             공부 기록, D-Day 일정,
-            세션 기록 및 설정은
-            사용자 기기 내부에
-            저장될 수 있습니다.
+            세션 기록 및 환경설정은
+            이용자의 기기 내부에서
+            처리되거나 저장될 수 있습니다.
           </li>
+
           <li>
             개발자는 이러한 기록을
-            자체 서버로 자동 전송하거나
-            저장하지 않습니다.
+            수집하거나 동기화하기 위한
+            별도의 사용자 데이터 서버를
+            운영하지 않습니다.
           </li>
+
           <li>
-            광고 제공을 위해 Unity LevelPlay
-            및 Unity Ads를 사용하며,
-            제3자 광고 SDK가 일부
-            기기 및 이용 정보를
-            처리할 수 있습니다.
+            광고 기능이 활성화된 배포본에서는
+            Unity LevelPlay를 광고 미디에이션
+            플랫폼으로 사용하고,
+            Meta Audience Network를
+            광고 제공 네트워크로 사용합니다.
           </li>
+
+          <li>
+            본 앱은 관련 법령 준수 및
+            연령에 적합한 앱 이용 환경 제공을 위해
+            Google Play Age Signals API를
+            이용할 수 있습니다.
+          </li>
+
+          <li>
+            연령 관련 정보는 광고 타기팅,
+            맞춤 광고 선정, 마케팅,
+            사용자 프로파일링, 분석 또는
+            연령별 광고 수익 분석에
+            사용하지 않습니다.
+          </li>
+
+          <li>
+            개발자는 공부 기록 및 D-Day 일정을
+            광고 타기팅, 상업적인 학습 능력 평가,
+            사용자 프로파일링 또는
+            AI 모델 학습에 사용하지 않습니다.
+          </li>
+
         </ul>
+
       </div>
+
     </div>
 
     <div class="card">
 
+      <!-- 1. INFORMATION -->
+
       <h2>1. 개인정보 수집 및 이용</h2>
 
+      <h3>1.1 직접 요구하지 않는 개인정보</h3>
+
       <p>
-        본 앱은 주요 기능 제공을 위해
-        이용자의 이름, 이메일 주소,
-        전화번호, 주민등록번호 및
-        결제정보 등을 별도로 요구하거나
-        개발자가 직접 수집하지 않습니다.
+        본 앱은 별도의 계정 생성 없이
+        주요 공부 기록 및 일정 관리 기능을
+        이용할 수 있도록 설계되었습니다.
       </p>
 
       <p>
-        이용자는 별도의 계정 생성 없이
-        앱의 주요 기능을 사용할 수 있습니다.
+        기본 기능 제공을 위해 다음 정보를
+        필수적으로 요구하지 않습니다.
+      </p>
+
+      <ul>
+        <li>이용자의 실제 이름</li>
+        <li>이메일 주소 및 전화번호</li>
+        <li>거주지 주소</li>
+        <li>정확한 생년월일</li>
+        <li>주민등록번호 및 기타 개인식별번호</li>
+        <li>신분증 또는 신분증 사진</li>
+        <li>학교명 및 학생 식별번호</li>
+        <li>학교 계정 및 로그인 인증정보</li>
+        <li>공식 성적표 및 학적 기록</li>
+        <li>정확한 GPS 위치 정보</li>
+        <li>연락처, 문자 메시지 및 통화 기록</li>
+        <li>은행 계좌 및 결제정보</li>
+        <li>의료기록 및 건강 관련 개인정보</li>
+      </ul>
+
+      <p>
+        이용자가 공부 기록이나 일정의 제목,
+        설명 또는 지원되는 입력 항목에
+        개인정보를 자발적으로 포함하는 경우,
+        해당 정보가 로컬 기록의 일부로
+        저장될 수 있습니다.
       </p>
 
       <p>
-        다만 앱에 포함된 제3자 광고 SDK는
-        광고 제공 및 관련 서비스 운영을 위해
+        이용자는 앱 기능 제공에 필요하지 않은
+        주민등록번호, 계정 비밀번호,
+        민감한 학적 정보 및 타인의 개인정보 등을
+        입력하지 않도록 주의하시기 바랍니다.
+      </p>
+
+      <h3>1.2 이용자가 입력하거나 생성하는 정보</h3>
+
+      <p>
+        앱은 지원되는 기능에 따라 다음 정보를
+        이용자의 기기 내부에서
+        처리하거나 저장할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>공부 기록 및 학습 관련 정보</li>
+        <li>공부 세션 및 세션 기록</li>
+        <li>학습 시간 및 공부 시간 기록</li>
+        <li>D-Day 일정 및 목표 날짜</li>
+        <li>이용자가 설정한 학습 목표</li>
+        <li>지원되는 일정 제목 및 설명</li>
+        <li>지원되는 학습 기록 표시 및 통계 정보</li>
+        <li>언어 및 기타 앱 환경설정</li>
+      </ul>
+
+      <p>
+        이러한 정보는 이용자가 요청한
+        공부 기록 및 일정 관리 기능을
+        제공하기 위해 처리됩니다.
+      </p>
+
+      <p>
+        개발자는 공부 기록이나 D-Day 일정을
+        수집하거나 동기화하기 위한
+        별도의 사용자 데이터 서버를
+        운영하지 않습니다.
+      </p>
+
+      <h3>1.3 광고 관련 기술 정보</h3>
+
+      <p>
+        광고 기능이 활성화된 배포본에서는
+        제3자 광고 SDK가 광고 제공,
+        광고 성과 측정, 서비스 보안 및
+        부정행위 방지를 위해
         일부 기기 및 광고 관련 정보를
         처리할 수 있습니다.
       </p>
 
-      <h2>2. 기기 내부에 저장되는 정보</h2>
-
       <p>
-        앱은 주요 기능과 사용자 설정
-        유지를 위해 다음 정보를
-        기기 내부에 저장할 수 있습니다.
-      </p>
-
-      <ul>
-        <li>
-          공부 기록 및 학습 관련 정보
-        </li>
-        <li>
-          D-Day 일정 및 목표 날짜
-        </li>
-        <li>
-          공부 세션 및 이용 기록
-        </li>
-        <li>
-          언어 및 기타 앱 설정
-        </li>
-        <li>
-          광고 표시 횟수 및
-          빈도 제한 관련 설정
-        </li>
-        <li>
-          보상형 광고를 통한
-          광고 면제 상태 및 만료 시각
-          (해당 기능을 제공하는 경우)
-        </li>
-      </ul>
-
-      <p>
-        이러한 정보는 사용자 기기의
-        앱 로컬 저장공간에 저장될 수 있습니다.
+        광고 ID, IP 주소 및 기기 식별자 등은
+        적용되는 법령에 따라 개인정보 또는
+        온라인 식별정보에 해당할 수 있습니다.
       </p>
 
       <p>
-        개발자는 이용자의 공부 기록이나
-        D-Day 일정을 자체 서버에
-        자동 업로드하거나
-        원격으로 열람하지 않습니다.
+        광고 관련 정보의 구체적인 처리 방식은
+        제3조에서 설명합니다.
       </p>
 
-      <h2>3. 광고 및 제3자 서비스</h2>
+      <h3>1.4 연령 관련 정보</h3>
 
       <p>
-        본 앱은 서비스 운영을 위해
-        <strong>Unity LevelPlay</strong>
-        광고 미디에이션 플랫폼을 사용합니다.
-      </p>
-
-      <p>
-        실제 광고는
-        <strong>Unity Ads</strong> 및
-        Unity LevelPlay에 활성화된
-        다른 제휴 광고 네트워크를 통해
-        제공될 수 있습니다.
-      </p>
-
-      <p>
-        광고 네트워크 구성은
-        서비스 운영 설정에 따라
-        변경될 수 있습니다.
-      </p>
-
-      <p>
-        앱은 배너 광고, 전면 광고 및
-        이용자가 선택적으로 시청하는
-        보상형 광고 등을
-        제공할 수 있습니다.
-      </p>
-
-      <h3>3.1 광고 서비스에서 처리할 수 있는 정보</h3>
-
-      <p>
-        광고 SDK와 관련 제공업체는
-        광고 제공, 성과 측정,
-        노출 빈도 관리, 부정행위 방지
-        및 보안 목적을 위해
-        다음 정보를 처리할 수 있습니다.
-      </p>
-
-      <ul>
-        <li>
-          Android 광고 ID 등
-          광고 및 기기 관련 식별자
-        </li>
-        <li>
-          IP 주소 및 이를 통해
-          추정한 대략적인 위치 정보
-        </li>
-        <li>
-          기기 제조사, 모델명,
-          운영체제 및 앱 버전
-        </li>
-        <li>
-          기기 언어 및 앱 설정 관련 정보
-        </li>
-        <li>
-          광고 요청, 노출, 클릭
-          및 광고 상호작용 정보
-        </li>
-        <li>
-          오류, 진단 및 성능 관련 정보
-        </li>
-        <li>
-          부정행위 방지 및 보안에
-          필요한 기술 정보
-        </li>
-      </ul>
-
-      <p>
-        실제 처리 항목은
-        이용자의 기기, 거주 지역,
-        개인정보 선택 사항 및
-        활성화된 광고 네트워크에 따라
-        달라질 수 있습니다.
-      </p>
-
-      <h3>3.2 광고 정보의 이용 목적</h3>
-
-      <ul>
-        <li>광고 제공 및 표시</li>
-        <li>광고 성과 및 노출 측정</li>
-        <li>광고 노출 빈도 관리</li>
-        <li>부정 광고 및 사기 방지</li>
-        <li>서비스 보안 및 안정성 유지</li>
-        <li>관련 법적 의무 준수</li>
-      </ul>
-
-      <p>
-        이용자의 개인정보 선택 사항과
-        관련 법률에서 요구하는
-        동의 조건에 따라 맞춤형 광고
-        제공 목적으로도 정보가
-        처리될 수 있습니다.
-      </p>
-
-      <h3>3.3 광고 개인정보 선택</h3>
-
-      <p>
-        이용자는 기기 설정에서 제공되는
-        광고 식별자 및 맞춤형 광고 관련
-        개인정보 설정을 관리할 수 있습니다.
-      </p>
-
-      <p>
-        관련 법률에서 요구되는 경우
-        앱은 적절한 동의 또는
-        개인정보 선택 수단을
-        제공해야 합니다.
-      </p>
-
-      <p>
-        실제 동의 기능의 제공 방식은
-        앱의 구현과 이용자의
-        지역에 따라 달라질 수 있습니다.
-      </p>
-
-      <h3>3.4 광고 제공업체의 개인정보처리방침</h3>
-
-      <p>
-        광고 관련 정보는 Unity 및
-        활성화된 광고 네트워크에서
-        각 업체의 정책에 따라
-        처리될 수 있습니다.
-      </p>
-
-      <p>
-        Unity의 개인정보 처리에 관한
-        자세한 사항은 다음 공식 문서를
-        참고하시기 바랍니다.
-      </p>
-
-      <ul>
-        <li>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity 게임 플레이어 및
-            앱 이용자 개인정보처리방침
-          </a>
-        </li>
-        <li>
-          <a
-            href="https://unity.com/legal/privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity 개인정보처리방침
-          </a>
-        </li>
-      </ul>
-
-      <h2>4. 정보의 이용 목적</h2>
-
-      <ul>
-        <li>
-          공부 기록 및 학습 관리 기능 제공
-        </li>
-        <li>
-          D-Day 일정 및 목표 관리
-        </li>
-        <li>
-          공부 세션 및 기록 표시
-        </li>
-        <li>
-          사용자 설정 및 기록 복원
-        </li>
-        <li>
-          앱 기능 및 안정성 유지
-        </li>
-        <li>
-          광고 제공 및 성과 측정
-        </li>
-      </ul>
-
-      <p>
-        공부 기록 및 일정 관련 로컬 정보와
-        광고 SDK가 처리하는 정보는
-        서로 구분됩니다.
-      </p>
-
-      <h2>5. 데이터 공유 및 판매</h2>
-
-      <p>
-        개발자는 이용자의 공부 기록,
-        D-Day 일정, 세션 기록 및
-        기타 로컬 데이터를 판매하지 않습니다.
-      </p>
-
-      <p>
-        이러한 정보를 광고 제공업체에
-        의도적으로 전달하지 않습니다.
-      </p>
-
-      <p>
-        다만 광고 SDK는
-        광고 제공 및 관련 목적을 위해
-        광고 관련 정보를 처리하거나
-        제3자와 공유할 수 있습니다.
-      </p>
-
-      <h2>6. 데이터 보관 및 삭제</h2>
-
-      <p>
-        공부 기록, D-Day 일정 및
-        기타 앱 설정 정보는
-        이용자의 기기에 저장될 수 있습니다.
-      </p>
-
-      <p>
-        이용자는 앱에서 제공하는
-        삭제 기능 또는 Android의
-        앱 저장공간 관리 기능을 통해
-        관련 데이터를 삭제할 수 있습니다.
-      </p>
-
-      <p>
-        앱 삭제 시 일반적으로
-        앱 내부에 저장된 데이터도
-        삭제됩니다.
-      </p>
-
-      <p>
-        다만 운영체제의 백업 및 복원
-        기능에 따라 일부 데이터가
-        복원될 수 있습니다.
-      </p>
-
-      <p>
-        광고 SDK가 처리하는 데이터는
-        각 제3자 제공업체의
-        개인정보처리방침 및
-        보관 정책에 따릅니다.
-      </p>
-
-      <h2>7. 데이터 보안</h2>
-
-      <p>
-        개발자는 공부 기록과
-        일정 정보를 가능한 범위에서
-        사용자 기기 내부에
-        저장하도록 앱을 설계했습니다.
-      </p>
-
-      <p>
-        앱 내부 정보는 Android의
-        앱 저장공간 및 접근 제어
-        기능의 보호를 받을 수 있습니다.
-      </p>
-
-      <p>
-        다만 전자적 저장이나
-        전송 방식의 특성상
-        절대적인 보안을 보장할 수는 없습니다.
-      </p>
-
-      <h2>8. 아동의 개인정보</h2>
-
-      <p>
-        본 앱은 일반적인 공부 기록 및
-        일정 관리 유틸리티이며,
-        아동만을 주요 대상으로
-        설계된 서비스가 아닙니다.
-      </p>
-
-      <p>
-        개발자는 아동의 개인정보를
-        고의로 요구하거나
-        직접 수집하지 않습니다.
-      </p>
-
-      <h2>9. 국외 데이터 처리</h2>
-
-      <p>
-        Unity 및 다른 광고 제공업체는
-        광고 관련 정보를 이용자의
-        거주 국가가 아닌 지역에서
+        본 앱은 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        Google Play Age Signals API에서
+        제공하는 연령대, 연령 관련 상태 및
+        관련 신호를 필요한 범위에서
         처리할 수 있습니다.
       </p>
 
       <p>
-        관련 데이터 처리에는
-        각 업체의 개인정보처리방침 및
-        적용 가능한 데이터 보호
-        조치가 적용됩니다.
-      </p>
-
-      <h2>10. 이용자의 권리</h2>
-
-      <p>
-        이용자는 적용되는 법률에 따라
-        개인정보의 열람, 정정, 삭제,
-        처리 제한 또는 이의를
-        요청할 권리가 있을 수 있습니다.
+        Google Play를 통한 연령 확인이
+        불가능한 경우에는 관련 법령 및
+        플랫폼 요구사항이 허용하는 범위에서
+        이용자에게 성인 여부를 직접
+        확인하도록 요청할 수 있습니다.
       </p>
 
       <p>
-        이용자는 기기에 저장된
-        공부 기록과 일정을
-        앱 기능 또는 기기 설정을
-        통해 관리할 수 있습니다.
+        개발자는 연령 확인을 위해
+        정확한 생년월일, 주민등록번호,
+        신분증 또는 신분증 사진을
+        직접 요구하지 않습니다.
       </p>
 
       <p>
-        광고 서비스에서 처리되는
-        정보에 대한 권리 행사 방법은
-        각 서비스의 개인정보처리방침을
-        참고하시기 바랍니다.
+        연령 관련 정보의 이용 목적과 제한은
+        제8조에서 설명합니다.
       </p>
 
-      <h2>11. 저작권 및 지적재산권</h2>
+      <h3>1.5 학습 및 일정 데이터 보호</h3>
+
+      <div class="notice">
+
+        <strong>학습 기록의 상업적 활용 제한</strong>
+
+        <p>
+          개발자는 이용자의 공부 기록,
+          공부 시간, 세션 기록,
+          학습 목표, D-Day 일정 및
+          기타 학습 관련 로컬 데이터를
+          광고 타기팅, 맞춤 광고 선정,
+          마케팅, 사용자 추적 또는
+          상업적인 사용자 프로파일링을 위해
+          광고 SDK에 직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 이러한 정보를 이용하여
+          이용자의 학업 성취도, 학습 능력,
+          지적 능력, 학교생활,
+          생활 습관 또는 시험 합격 가능성을
+          상업적으로 평가하거나 추론하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 이용자의 공부 기록이나
+          목표 일정을 AI 모델 학습,
+          상업적인 데이터 상품 제작,
+          광고 수익 최적화 또는
+          상업적인 이용자 특성 분석에
+          사용하지 않습니다.
+        </p>
+
+        <p>
+          앱이 제공하는 학습 시간 집계나
+          지원되는 학습 기록 통계는
+          이용자의 기록 관리 편의를 위한
+          앱 기능과 구분됩니다.
+        </p>
+
+      </div>
+
+      <!-- 2. LOCAL DATA -->
+
+      <h2>2. 기기 내부에 저장되는 정보</h2>
+
+      <h3>2.1 로컬 저장 정보</h3>
 
       <p>
-        앱에 포함된 자체 제작 콘텐츠,
-        인터페이스, 디자인 및
-        그래픽 등은 관련 저작권 및
-        지적재산권 법률의 보호를
+        앱은 주요 기능 및 사용자 설정 유지를 위해
+        다음 정보를 기기 내부에
+        저장할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>공부 기록 및 학습 관련 정보</li>
+        <li>D-Day 일정 및 목표 날짜</li>
+        <li>공부 세션 및 이용 기록</li>
+        <li>학습 시간 및 관련 집계 정보</li>
+        <li>지원되는 학습 목표 및 환경설정</li>
+        <li>언어 및 화면 관련 설정</li>
+        <li>광고 표시 횟수 및 빈도 관리 상태값</li>
+        <li>최근 광고 표시 시각 관련 상태값</li>
+        <li>연령 관련 보호 조치에 필요한 상태값</li>
+        <li>기타 앱 기능에 필요한 설정 정보</li>
+      </ul>
+
+      <p>
+        이러한 정보는 Android의 앱 전용 저장공간 등
+        지원되는 로컬 저장 방식을 이용하여
+        관리될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 공부 기록,
+        D-Day 일정 및 세션 기록을
+        자체 서버에 자동 업로드하거나
+        원격으로 열람하지 않습니다.
+      </p>
+
+      <h3>2.2 인터넷 연결 및 오프라인 기능</h3>
+
+      <p>
+        기본적인 공부 기록 및 D-Day 일정 관리 기능은
+        인터넷 연결 없이도 이용할 수 있도록
+        설계되었습니다.
+      </p>
+
+      <p>
+        다만 광고 제공, Google Play 관련 기능,
+        연령 확인 및 기타 외부 서비스에는
+        인터넷 연결이 필요할 수 있습니다.
+      </p>
+
+      <p>
+        인터넷 연결 권한이 사용된다는 사실만으로
+        이용자의 공부 기록이나 일정 정보가
+        개발자 운영 서버로 전송된다는
+        의미는 아닙니다.
+      </p>
+
+      <h3>2.3 앱 권한 및 이용 목적</h3>
+
+      <p>
+        광고 기능이 활성화된 배포본 또는
+        관련 플랫폼 기능을 이용하는 환경에서는
+        다음 권한이 사용될 수 있습니다.
+      </p>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">권한</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>
+                <code>android.permission.INTERNET</code>
+              </td>
+              <td>
+                광고 요청, 광고 콘텐츠 제공,
+                플랫폼 기능 및 필요한 네트워크 통신
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>android.permission.ACCESS_NETWORK_STATE</code>
+              </td>
+              <td>
+                지원되는 경우 네트워크 연결 상태 확인
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>com.google.android.gms.permission.AD_ID</code>
+              </td>
+              <td>
+                운영체제 및 관련 정책에서 허용하는
+                광고 식별자 관련 접근
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        실제 권한 포함 여부 및 이용 범위는
+        앱 버전, Android 버전,
+        광고 SDK 구성 및 이용자의 기기 설정에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        기본적인 공부 기록 및 일정 관리 기능은
+        카메라, 마이크, 연락처,
+        통화 기록 또는 정확한 GPS 위치 정보에 대한
+        접근을 필수적으로 요구하지 않습니다.
+      </p>
+
+      <h3>2.4 사용자 기록 및 백업</h3>
+
+      <p>
+        이용자가 앱 데이터를 삭제하거나
+        앱을 제거하면 일반적으로
+        앱 전용 저장소의 데이터가 삭제됩니다.
+      </p>
+
+      <p>
+        다만 Android 운영체제의 백업 및
+        복원 설정에 따라 일부 데이터가
+        복원될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 공부 기록 및 일정 정보를
+        저장하는 별도의 사용자 데이터 서버를
+        운영하지 않으므로,
+        로컬에서 삭제되거나 손실된 데이터를
+        개발자 서버에서 직접 복구할 수 없습니다.
+      </p>
+
+      <!-- 3. ADVERTISING -->
+
+      <h2>3. 광고 및 제3자 서비스</h2>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성에서는
+        무료 서비스 운영 및 지속적인 유지 관리를 위해
+        <strong>Unity LevelPlay</strong>를
+        광고 미디에이션 플랫폼으로 사용하고,
+        <strong>Meta Audience Network</strong>를
+        광고 제공 네트워크로 사용합니다.
+      </p>
+
+      <h3>3.1 Unity LevelPlay</h3>
+
+      <p>
+        Unity LevelPlay는 광고 요청,
+        광고 네트워크 연결, 광고 표시,
+        광고 관리 및 광고 성과 보고 등을
+        지원하는 광고 미디에이션 플랫폼입니다.
+      </p>
+
+      <p>
+        광고 제공 과정에서 일부 기기 정보,
+        광고 관련 기술 정보,
+        오류 진단 정보 및 서비스 보안 관련 정보가
+        처리될 수 있습니다.
+      </p>
+
+      <h3>3.2 Meta Audience Network</h3>
+
+      <p>
+        Meta Audience Network는 앱 내부에
+        광고를 제공하는 제3자 광고 네트워크입니다.
+      </p>
+
+      <p>
+        Meta 및 관련 광고 기술 협력사는
+        광고 제공, 광고 성과 측정,
+        법령에서 허용하는 광고 개인화,
+        서비스 운영, 보안 및 부정행위 방지를 위해
+        관련 기술 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        해당 정보 처리에는 Meta의 개인정보처리방침,
+        관련 서비스 요구사항 및 적용되는 법령이
+        적용됩니다.
+      </p>
+
+      <h3>3.3 광고 유형 및 표시 방식</h3>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성에서는
+        다음과 같은 광고 유형이 제공될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>배너 광고</li>
+        <li>전면 광고</li>
+      </ul>
+
+      <p>
+        배너 광고는 앱에서 지원하는
+        광고 표시 영역에 제공될 수 있습니다.
+      </p>
+
+      <p>
+        전면광고는 지원되는 자연스러운
+        기능 전환 시점 및 광고 표시 조건에 따라
+        제공될 수 있습니다.
+      </p>
+
+      <p>
+        과도한 전면광고 노출을 줄이기 위해
+        최소 광고 표시 간격 및
+        광고 노출 빈도 제한이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        광고 표시 간격이 경과했다는 사실만으로
+        전면광고가 자동으로 또는 반드시
+        표시되는 것은 아닙니다.
+      </p>
+
+      <p>
+        실제 광고 표시 여부는 광고 준비 상태,
+        네트워크 연결, 광고 표시 가능 시점,
+        광고 표시 간격, 이용자 보호 조치 및
+        관련 광고 서비스 정책에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <div class="notice">
+
+        <strong>광고와 기본 학습 관리 기능의 분리</strong>
+
+        <p>
+          광고 요청이 실패하거나 광고가 준비되지
+          않았거나 광고 기능이 제한되는 경우에도,
+          관련 법령 및 플랫폼 이용 요건의 범위에서
+          다음과 같은 기본 기능은 계속 이용할 수
+          있도록 설계되었습니다.
+        </p>
+
+        <ul>
+          <li>공부 기록 작성 및 관리</li>
+          <li>지원되는 공부 세션 관리</li>
+          <li>공부 시간 기록 및 확인</li>
+          <li>D-Day 일정 및 목표 관리</li>
+          <li>기존 학습 기록 확인</li>
+          <li>지원되는 학습 기록 통계 확인</li>
+          <li>언어 및 앱 환경설정 관리</li>
+          <li>기타 지원되는 기본 기능</li>
+        </ul>
+
+        <p>
+          광고 시청은 기본적인 공부 기록 및
+          일정 관리 기능을 이용하기 위한
+          필수 조건이 아닙니다.
+        </p>
+
+      </div>
+
+      <h3>3.4 광고 서비스에서 처리할 수 있는 정보</h3>
+
+      <p>
+        Unity LevelPlay, Meta Audience Network 및
+        관련 광고 기술 협력사는 SDK 구성,
+        이용 환경, 기기 설정, 개인정보 보호 선택 및
+        적용 법령에 따라 다음 정보를
+        처리할 수 있습니다.
+      </p>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">정보 유형</th>
+              <th scope="col">처리될 수 있는 정보</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>광고 식별자</td>
+              <td>
+                Android 광고 ID 및
+                기타 허용된 식별자
+              </td>
+              <td>
+                광고 제공, 성과 측정,
+                빈도 관리 및 부정행위 방지
+              </td>
+            </tr>
+
+            <tr>
+              <td>기기 정보</td>
+              <td>
+                기기 제조사, 모델명,
+                운영체제 및 버전, 언어
+              </td>
+              <td>
+                광고 호환성 및 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>네트워크 정보</td>
+              <td>
+                IP 주소 및 네트워크 연결 정보
+              </td>
+              <td>
+                광고 제공 및 서비스 보안
+              </td>
+            </tr>
+
+            <tr>
+              <td>대략적인 지역 정보</td>
+              <td>
+                IP 주소 등을 통해 추정되는 지역
+              </td>
+              <td>
+                광고 제공 및 관련 서비스 운영
+              </td>
+            </tr>
+
+            <tr>
+              <td>앱 관련 정보</td>
+              <td>
+                앱 식별자, 앱 버전 및 SDK 정보
+              </td>
+              <td>
+                서비스 운영 및 호환성 유지
+              </td>
+            </tr>
+
+            <tr>
+              <td>광고 이벤트</td>
+              <td>
+                광고 요청, 노출,
+                클릭 및 상호작용
+              </td>
+              <td>
+                광고 제공 및 광고 성과 측정
+              </td>
+            </tr>
+
+            <tr>
+              <td>진단 정보</td>
+              <td>
+                SDK 오류, 충돌 및 성능 진단 정보
+              </td>
+              <td>
+                서비스 안정성 및 문제 해결
+              </td>
+            </tr>
+
+            <tr>
+              <td>보안 정보</td>
+              <td>
+                광고 사기, 비정상 활동 및
+                무효 트래픽 관련 정보
+              </td>
+              <td>
+                부정행위 방지 및 서비스 보안
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        위 항목은 광고 서비스에서 처리될 수 있는
+        정보의 예시이며, 모든 이용 환경에서
+        모든 정보가 반드시 처리되는 것은 아닙니다.
+      </p>
+
+      <p>
+        실제 처리되는 정보는 SDK 버전 및 설정,
+        운영체제, 기기 환경, 개인정보 보호 선택,
+        이용자의 지역 및 관련 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        IP 주소 등을 통해 추정되는
+        대략적인 지역 정보는
+        정확한 GPS 위치 정보에 직접 접근하는 것과
+        구분됩니다.
+      </p>
+
+      <h3>3.5 광고 관련 정보의 이용 목적</h3>
+
+      <ul>
+        <li>광고 요청 및 광고 콘텐츠 제공</li>
+        <li>광고 표시 시점 및 빈도 관리</li>
+        <li>광고 성과 측정 및 보고</li>
+        <li>법령에서 허용하는 광고 개인화</li>
+        <li>광고 사기 및 무효 트래픽 방지</li>
+        <li>기술적 오류 진단 및 문제 해결</li>
+        <li>서비스 보안 및 안정성 유지</li>
+        <li>관련 법적 의무 이행</li>
+      </ul>
+
+      <p>
+        개발자는 광고 플랫폼에서 제공하는
+        일반적인 광고 성과 보고서 및
+        집계된 광고 수익 통계를 확인할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 일반적인 광고 보고서의 이용은
+        Google Play Age Signals API를 통해
+        제공받는 연령 관련 정보의 처리와
+        구분됩니다.
+      </p>
+
+      <h3>
+        3.6 학습 기록 및 연령 정보의
+        광고 목적 사용 제한
+      </h3>
+
+      <div class="notice">
+
+        <strong>학습 데이터 및 연령 정보 보호</strong>
+
+        <p>
+          개발자는 공부 기록, 학습 시간,
+          세션 기록, D-Day 일정,
+          시험 목표 및 학습 관련 로컬 정보를
+          광고 타기팅, 맞춤 광고 선정,
+          마케팅 또는 상업적인 사용자 프로파일링을
+          위해 광고 SDK에 직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          개발자는 Google Play Age Signals API에서
+          제공받은 연령 신호 및 앱에서 확인한
+          연령 상태를 Unity LevelPlay,
+          Meta Audience Network 또는
+          기타 광고 네트워크에 직접 전달하지 않습니다.
+        </p>
+
+        <p>
+          해당 연령 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 추적, 사용자 프로파일링,
+          분석, 연령별 광고 수익 분석 또는
+          광고 수익 최적화에 사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <p>
+        일반적인 광고 표시 시점 및 빈도를
+        관리하기 위해 최근 광고 표시 시각,
+        광고 표시 횟수 또는 지원되는
+        기능 전환 관련 상태값이 사용될 수 있습니다.
+      </p>
+
+      <p>
+        이러한 광고 표시 관리는 이용자의
+        실제 공부 기록, 학습 능력,
+        시험 일정 및 학업 성취도를
+        분석하는 것과 구분됩니다.
+      </p>
+
+      <h3>3.7 광고 개인정보 선택 및 관리</h3>
+
+      <p>
+        이용자는 Android 및 광고 서비스에서
+        제공하는 개인정보 보호 기능을 통해
+        지원되는 광고 관련 선택 사항을
+        관리할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>Android 광고 ID 재설정 또는 삭제</li>
+        <li>지원되는 광고 개인화 설정 관리</li>
+        <li>광고 제공업체의 개인정보 보호 선택 기능 이용</li>
+        <li>관련 법령에 따른 개인정보 처리 동의 철회</li>
+        <li>관련 법령에 따른 처리 거부 및 제한</li>
+      </ul>
+
+      <p>
+        이용 가능한 개인정보 보호 설정은
+        Android 버전, 이용 지역,
+        광고 서비스 구성 및 적용 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        광고 개인화를 제한하더라도
+        모든 광고가 중단되는 것은 아니며,
+        적용되는 법령과 이용자의 선택에 따라
+        비개인화 광고 또는 제한된 광고가
+        표시될 수 있습니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의 또는
+        처리 거부 절차를 요구하는 경우에는
+        해당 요구사항과 이용자의 선택이
+        존중되어야 합니다.
+      </p>
+
+      <p>
+        개인정보처리방침의 게시,
+        앱 설치 또는 앱 이용만으로
+        관련 법령에서 별도로 요구하는
+        개인정보 처리 동의가 충족되는 것은 아닙니다.
+      </p>
+
+      <p>
+        성인 여부 확인과 광고 관련
+        개인정보 처리 동의는 서로 구분되는
+        절차입니다.
+      </p>
+
+      <h3>3.8 제3자 서비스 및 공식 개인정보처리방침</h3>
+
+      <div class="service-box">
+
+        <strong>Unity LevelPlay</strong>
+
+        <p>
+          이용 목적: 광고 미디에이션,
+          광고 관리, 광고 성과 측정 및
+          관련 서비스 운영
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 게임 플레이어 및
+              앱 이용자 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 개인정보 보호 FAQ
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Meta Audience Network</strong>
+
+        <p>
+          이용 목적: 배너 및 전면광고 제공,
+          광고 성과 측정, 서비스 운영,
+          보안 및 부정행위 방지
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Google Play 및 Android</strong>
+
+        <p>
+          이용 목적: 앱 배포,
+          Google Play Services 및
+          관련 플랫폼 기능 제공
+        </p>
+
+        <strong>Google Play Age Signals API</strong>
+
+        <p>
+          이용 목적: 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API 공식 문서
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <h3>3.9 이전 앱 버전 및 무광고 구성</h3>
+
+      <p>
+        이전에 배포된 앱 버전에서는
+        Unity Ads 또는 기타 기존 광고 서비스와
+        보상형 광고 등 다른 광고 표시 방식이
+        사용되었을 수 있습니다.
+      </p>
+
+      <p>
+        본 개정 방침이 적용되는 광고 구성에서는
+        Unity LevelPlay를 통한
+        Meta Audience Network의
+        배너 및 전면광고를 사용합니다.
+      </p>
+
+      <p>
+        Unity Ads, Unity AdQuality 및
+        보상형 광고는 본 개정 방침에서 설명하는
+        최신 광고 구성에 포함하지 않는 방식입니다.
+      </p>
+
+      <p>
+        이전 버전에서 제공되었던
+        보상형 광고 시청을 통한 광고 면제 기능은
+        본 개정 방침에서 설명하는
+        최신 광고 구성에 포함되지 않습니다.
+      </p>
+
+      <p>
+        이전 앱 버전을 계속 사용하는 경우에는
+        해당 버전에 포함된 광고 서비스의
+        개인정보처리방침 및 정보 처리 방식이
+        적용될 수 있습니다.
+      </p>
+
+      <p>
+        광고 기능이 비활성화된 배포본에서는
+        앱 코드에서 직접 수행하는
+        광고 SDK 초기화 호출, 광고 요청 및
+        광고 표시가 제한되도록 설계될 수 있습니다.
+      </p>
+
+      <p>
+        실제 광고 SDK 포함 여부,
+        SDK 자체 초기화 동작,
+        Android 권한 및 네트워크 통신 범위는
+        해당 배포 버전의 기술적 구성에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <h3>3.10 외부 링크 및 광고 콘텐츠</h3>
+
+      <p>
+        앱에 표시되는 광고 또는
+        지원되는 외부 연결 기능을 통해
+        외부 웹사이트나 다른 앱으로
+        이동할 수 있습니다.
+      </p>
+
+      <p>
+        외부 서비스로 이동한 이후에는
+        해당 서비스 제공업체의 개인정보처리방침,
+        이용약관 및 관련 법령이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        외부 광고 콘텐츠 또는 링크가
+        개발자의 추천, 승인 또는
+        해당 서비스에 대한 보증을
+        의미하는 것은 아닙니다.
+      </p>
+
+      <p>
+        이용자는 외부 서비스에 개인정보,
+        결제정보 등을 제공하기 전에
+        해당 서비스의 신뢰성과
+        개인정보 처리 방식을 확인하시기 바랍니다.
+      </p>
+
+      <!-- 4. PURPOSES -->
+
+      <h2>4. 정보의 이용 목적</h2>
+
+      <h3>4.1 기본 앱 기능 제공</h3>
+
+      <p>
+        앱에서 처리하는 정보는 해당 정보의
+        종류 및 처리 목적에 따라
+        다음과 같은 기능을 제공하기 위해
+        사용될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>공부 기록 및 학습 관리 기능 제공</li>
+        <li>D-Day 일정 및 목표 관리</li>
+        <li>공부 시간 및 세션 기록 관리</li>
+        <li>지원되는 학습 기록 집계 및 표시</li>
+        <li>사용자 환경설정 유지</li>
+        <li>지원되는 로컬 기록 및 설정 복원</li>
+        <li>앱 기능 및 안정성 유지</li>
+        <li>기술적 오류 대응 및 문제 해결</li>
+      </ul>
+
+      <p>
+        앱에서 이용자에게 제공하는
+        학습 시간 집계 및 기록 관련 통계는
+        이용자의 학습 관리 편의를 위한 것입니다.
+      </p>
+
+      <p>
+        이러한 로컬 학습 통계는
+        광고 SDK에서 수행하는 광고 성과 측정 및
+        상업적인 사용자 분석과 구분됩니다.
+      </p>
+
+      <h3>4.2 광고 및 서비스 운영</h3>
+
+      <p>
+        광고 기능이 활성화된 배포본에서는
+        앱의 무료 제공 및 지속적인 운영을 위해
+        제3조에서 설명하는 광고 관련
+        정보 처리가 이루어질 수 있습니다.
+      </p>
+
+      <p>
+        공부 기록 및 일정 관련 로컬 정보와
+        광고 SDK가 독립적으로 처리하는 정보는
+        서로 구분됩니다.
+      </p>
+
+      <h3>4.3 연령 관련 정보의 이용 목적</h3>
+
+      <div class="notice">
+
+        <strong>연령 정보의 목적 제한</strong>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를
+          관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위한
+          목적으로만 처리하며,
+          그 밖의 목적으로 사용하지 않습니다.
+        </p>
+
+        <p>
+          연령 관련 보호 조치에는
+          제8조에서 설명하는 미성년자의
+          광고 노출 제한이 포함될 수 있습니다.
+        </p>
+
+      </div>
+
+      <h3>4.4 개인정보 처리의 법적 근거</h3>
+
+      <p>
+        처리되는 정보의 종류, 이용 목적 및
+        적용되는 개인정보 보호 법령에 따라
+        다음과 같은 법적 근거가
+        적용될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>이용자가 요청한 앱 기능의 제공</li>
+        <li>관련 법적 의무의 이행</li>
+        <li>법령에서 허용하는 정당한 이익</li>
+        <li>관련 법령에서 요구하는 이용자의 동의</li>
+      </ul>
+
+      <p>
+        구체적인 개인정보 처리 근거는
+        이용자의 지역, 처리되는 정보,
+        이용 목적 및 적용 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의를 요구하는 경우에는
+        해당 정보 처리에 앞서 적절한
+        동의 절차가 제공되어야 합니다.
+      </p>
+
+      <!-- 5. SHARING -->
+
+      <h2>5. 데이터 공유 및 판매</h2>
+
+      <h3>5.1 로컬 학습 기록의 제공 및 판매 제한</h3>
+
+      <p>
+        개발자는 이용자의 공부 기록,
+        D-Day 일정, 세션 기록,
+        학습 목표 및 기타 로컬 데이터를
+        판매하거나 임대하지 않습니다.
+      </p>
+
+      <p>
+        이러한 정보를 광고 타기팅,
+        사용자 프로파일링, 상업적인 학습 능력 평가
+        또는 상업적 데이터 상품 제작을 위해
+        제3자에게 제공하지 않습니다.
+      </p>
+
+      <p>
+        이용자가 앱 화면을 직접 캡처하거나
+        지원되는 공유 기능 등을 이용하여
+        외부 서비스에 정보를 제공하는 경우에는
+        해당 정보가 이용자가 선택한 외부 서비스에서
+        별도로 처리될 수 있습니다.
+      </p>
+
+      <h3>5.2 광고 서비스 및 관련 제3자</h3>
+
+      <p>
+        Unity, Meta 및 관련 광고 기술 협력사는
+        광고 제공, 광고 성과 측정,
+        서비스 운영, 보안 및 부정행위 방지를 위해
+        일부 기기 정보 및 광고 관련 기술 정보를
+        처리하거나 공유할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 정보는 적용되는 법령과
+        각 서비스 제공업체의 정책에 따라
+        광고주, 광고 기술 협력사,
+        계열사 및 서비스 제공업체와
+        공유될 수 있습니다.
+      </p>
+
+      <h3>5.3 연령 관련 정보의 제공 제한</h3>
+
+      <p>
+        개발자는 Google Play Age Signals API에서
+        제공받은 연령 신호 및 앱에서 확인한
+        연령 상태를 별도의 개발자 운영 서버로
+        전송하지 않습니다.
+      </p>
+
+      <p>
+        해당 정보를 Unity LevelPlay,
+        Meta Audience Network 또는
+        기타 광고 네트워크에 직접 전달하지 않습니다.
+      </p>
+
+      <p>
+        관련 법령에서 제공을 요구하는 경우를
+        제외하고 Google Play Age Signals 정보를
+        다른 제3자에게 제공하지 않습니다.
+      </p>
+
+      <p>
+        연령 관련 정보를 판매하거나 임대하거나
+        별도의 상업적 데이터 상품으로
+        제공하지 않습니다.
+      </p>
+
+      <h3>5.4 법적 의무 및 적법한 요청</h3>
+
+      <p>
+        관련 법적 의무를 이행하거나
+        적법한 요청에 대응해야 하는 경우에는
+        적용되는 법령 및 플랫폼 요구사항에 따라
+        개발자가 실제로 보유한 정보 중
+        필요한 범위의 정보가
+        처리되거나 제공될 수 있습니다.
+      </p>
+
+      <!-- 6. RETENTION -->
+
+      <h2>6. 데이터 보관 및 삭제</h2>
+
+      <h3>6.1 로컬 데이터 보관</h3>
+
+      <p>
+        공부 기록, D-Day 일정, 세션 기록 및
+        기타 앱 환경설정 정보는
+        이용자가 삭제하거나 앱 데이터가
+        제거될 때까지 기기 내부에
+        저장될 수 있습니다.
+      </p>
+
+      <h3>6.2 로컬 데이터 삭제 방법</h3>
+
+      <p>
+        이용자는 다음과 같은 방법으로
+        로컬 데이터를 관리하거나
+        삭제할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>지원되는 앱 내부 공부 기록 삭제 기능</li>
+        <li>지원되는 D-Day 일정 삭제 기능</li>
+        <li>지원되는 공부 세션 기록 삭제 기능</li>
+        <li>지원되는 앱 환경설정 초기화 기능</li>
+        <li>Android 설정에서 앱 데이터 삭제</li>
+        <li>Android 설정에서 앱 캐시 삭제</li>
+        <li>앱 제거</li>
+      </ul>
+
+      <p>
+        앱 캐시만 삭제하는 경우에는
+        저장된 공부 기록, 일정 및 환경설정이
+        모두 삭제되는 것은 아닐 수 있습니다.
+      </p>
+
+      <p>
+        앱을 제거하면 일반적으로
+        앱 전용 저장소에 보관된 데이터가 삭제됩니다.
+      </p>
+
+      <p>
+        다만 Android 운영체제의 백업 및
+        복원 설정에 따라 일부 로컬 데이터가
+        복원될 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 별도로 복사하거나 외부 저장소,
+        다른 앱 또는 외부 서비스에 저장한 정보는
+        본 앱을 삭제하더라도
+        해당 저장 위치에 남아 있을 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 공부 기록을 저장하기 위한
+        별도의 사용자 데이터 서버를 운영하지 않으므로
+        로컬에서 삭제되거나 손실된 데이터를
+        개발자 서버에서 직접 복구할 수 없습니다.
+      </p>
+
+      <h3>6.3 연령 관련 정보의 보관</h3>
+
+      <p>
+        연령 관련 정보는 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공에
+        필요한 범위에서 기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        연령 관련 보호 조치 적용을 위해
+        필요한 경우 해당 상태 정보가
+        필요한 기간 동안 기기 내부에서
+        유지될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 Google Play Age Signals 정보를
+        저장하기 위한 별도의 외부 서버 또는
+        사용자 연령 데이터베이스를
+        운영하지 않습니다.
+      </p>
+
+      <h3>6.4 제3자 서비스의 데이터 보관</h3>
+
+      <p>
+        Unity, Meta, Google 및 관련 서비스 제공업체가
+        독립적으로 처리하는 정보의 보관 기간과
+        삭제 방식은 해당 제공업체의
+        개인정보처리방침, 보관 정책 및
+        관련 법령에 따라 관리됩니다.
+      </p>
+
+      <p>
+        앱 데이터를 삭제하거나 앱을 제거하더라도
+        제3자 서비스에서 이미 보유한 정보가
+        자동으로 삭제되는 것은 아닙니다.
+      </p>
+
+      <p>
+        제3자 서비스에서 처리하는 정보에 대한
+        개인정보 보호 요청은 해당 제공업체의
+        공식 개인정보 보호 절차를
+        참고할 수 있습니다.
+      </p>
+
+      <h3>6.5 사용자 계정 및 서버 데이터</h3>
+
+      <p>
+        본 앱은 별도의 개발자 운영
+        사용자 계정을 생성하지 않습니다.
+      </p>
+
+      <p>
+        따라서 개발자 운영 사용자 계정에 대한
+        독립적인 계정 삭제 절차는 제공하지 않습니다.
+      </p>
+
+      <p>
+        다만 이용자가 개발자에게 문의하는 과정에서
+        자발적으로 제공한 개인정보에 대해서는
+        관련 법령에 따른 권리 행사가 가능합니다.
+      </p>
+
+      <!-- 7. SECURITY -->
+
+      <h2>7. 데이터 보안</h2>
+
+      <h3>7.1 개인정보 보호 및 보안 조치</h3>
+
+      <p>
+        개발자는 공부 기록과 일정 정보를
+        이용자의 기기 내부에서 관리하도록 설계하고,
+        불필요한 개인정보 처리와 권한 요청을
+        최소화하기 위해 노력합니다.
+      </p>
+
+      <p>
+        로컬 데이터는 Android에서 제공하는
+        앱 전용 저장 영역 및 접근 제어 기능 등
+        지원되는 보안 기능의 보호를
         받을 수 있습니다.
       </p>
 
       <p>
-        관련 법률에서 허용하는
-        경우를 제외하고 무단 복제,
+        광고 및 관련 플랫폼 서비스와의 통신에는
+        해당 서비스에서 제공하는 보안 통신 방식과
+        Android 운영체제의 보안 기능이
+        적용될 수 있습니다.
+      </p>
+
+      <p>
+        어떠한 전자적 저장 방식이나 인터넷 통신 방식도
+        모든 보안 위험으로부터 완전한 보호를
+        보장할 수는 없습니다.
+      </p>
+
+      <p>
+        기기 분실, 악성 프로그램,
+        운영체제 취약점, 저장소 오류 또는
+        이용자의 실수로 인해
+        정보 노출이나 데이터 손실이 발생할 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 기기 잠금,
+        운영체제 및 앱의 보안 업데이트 등
+        적절한 보호 조치를 이용하는 것을
+        권장합니다.
+      </p>
+
+      <p>
+        이러한 안내는 관련 법령에 따라
+        개발자가 부담하는 개인정보 보호 의무를
+        배제하는 것을 의미하지 않습니다.
+      </p>
+
+      <h3>7.2 학습 기록 및 민감한 일정 관리</h3>
+
+      <p>
+        공부 기록이나 D-Day 일정에는
+        이용자가 직접 입력한 학교명,
+        시험 정보, 개인적인 목표 또는
+        기타 개인적인 내용이 포함될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 공용 기기 또는 다른 사람과
+        함께 사용하는 기기에서 기록을 관리할 경우
+        개인정보가 노출되지 않도록
+        주의하시기 바랍니다.
+      </p>
+
+      <p>
+        개발자는 이용자가 직접 입력한 기록을
+        공식 학적 정보 또는 검증된 교육기관의
+        기록으로 간주하지 않습니다.
+      </p>
+
+      <h3>7.3 개인정보처리방침 웹페이지</h3>
+
+      <p>
+        본 개인정보처리방침 웹페이지는
+        이용자가 선택한 한국어 또는 영어
+        표시 언어를 기억하기 위해
+        브라우저의 Local Storage를
+        사용할 수 있습니다.
+      </p>
+
+      <p>
+        저장되는 언어 설정은
+        개인정보처리방침의 표시 언어를
+        유지하기 위한 목적으로만 사용되며,
+        광고 타기팅, 이용자 추적,
+        사용자 프로파일링 또는
+        상업적 분석에 사용하지 않습니다.
+      </p>
+
+      <p>
+        본 HTML 자체에는 이용자를 추적하기 위한
+        별도의 광고 또는 분석 스크립트가
+        포함되어 있지 않습니다.
+      </p>
+
+      <p>
+        이용자는 브라우저의 사이트 데이터
+        삭제 기능을 이용하여
+        저장된 언어 설정을 제거할 수 있습니다.
+      </p>
+
+      <p>
+        다만 웹페이지를 제공하는 호스팅 서비스는
+        웹페이지 제공, 안정성 및 보안을 위해
+        IP 주소와 접속 관련 기술 정보를
+        처리할 수 있습니다.
+      </p>
+
+      <!-- 8. CHILDREN AND AGE SIGNALS -->
+
+      <h2>8. 아동 및 미성년자 개인정보 보호</h2>
+
+      <p>
+        본 앱은 일반적인 공부 기록 및
+        일정 관리 유틸리티로서
+        아동만을 주요 대상으로 설계된
+        서비스는 아닙니다.
+      </p>
+
+      <p>
+        다만 학생 및 미성년자가 이용할 수 있는
+        학습 관리 기능을 제공하므로,
+        개발자는 적용되는 법령 및 플랫폼 요구사항에
+        따른 이용자 보호 조치를 중요하게 고려합니다.
+      </p>
+
+      <p>
+        개발자는 기본 공부 기록 기능을 제공하기 위해
+        아동의 이름, 연락처, 주소,
+        학교 정보 또는 기타 직접 식별 가능한
+        개인정보를 의도적으로 요구하지 않습니다.
+      </p>
+
+      <p>
+        실제 대상 이용자층, 콘텐츠 등급,
+        앱 배포 지역 및 광고 서비스 구성에 따라
+        관련 법령, Google Play 가족 정책 및
+        광고 서비스의 추가적인 보호 요건이
+        적용될 수 있습니다.
+      </p>
+
+      <h3>8.1 Google Play Age Signals API</h3>
+
+      <p>
+        본 앱은 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위해
+        Google Play Age Signals API를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play에서 제공하는 연령대,
+        연령 관련 상태 및 관련 신호는
+        해당 목적에 필요한 범위에서
+        이용자의 기기 내부에서 처리됩니다.
+      </p>
+
+      <p>
+        연령 신호의 제공 여부와 내용은
+        이용자의 지역, Google Play 계정 상태,
+        플랫폼 설정 및 적용 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <h3>8.2 연령 확인 및 이용자 보호 조치</h3>
+
+      <p>
+        앱은 미성년자 보호를 목적으로
+        연령 관련 상태에 따라
+        광고 기능을 제한할 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 만 18세 미만으로 확인되거나
+        연령 확인이 필요한 상황에서
+        확인을 완료하지 못한 경우에는
+        제한이 적용되는 동안 앱에서 직접 수행하는
+        광고 SDK 초기화 호출,
+        광고 요청 및 광고 표시를
+        제한하도록 설계되었습니다.
+      </p>
+
+      <p>
+        연령 확인이 진행 중이거나
+        연령 신호가 제공되지 않거나
+        연령 확인 과정에서 오류가 발생하는 경우에도
+        필요한 보호 조치가 적용될 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통한 연령 확인이
+        불가능한 경우에는 관련 법령 및
+        플랫폼 요구사항이 허용하는 범위에서
+        이용자에게 성인 여부를 직접
+        확인하도록 요청할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 자체 확인은 이용자가 직접
+        제공한 응답을 확인하는 방식이며,
+        관련 법령에서 요구하는 별도의
+        연령 검증 절차를 대체하지 않습니다.
+      </p>
+
+      <p>
+        연령 확인이 요구되지 않는 이용 환경에서의
+        광고 제공 여부는 적용되는 법령,
+        플랫폼 요구사항 및 앱의 보호 설정에 따라
+        결정될 수 있습니다.
+      </p>
+
+      <div class="notice">
+
+        <strong>광고 제한과 기본 학습 관리 기능 이용</strong>
+
+        <p>
+          연령 확인이 완료되지 않았거나
+          광고 기능이 제한되는 경우에도
+          관련 법령 및 플랫폼 이용 요건의 범위에서
+          다음과 같은 기본 기능은 계속 이용할 수
+          있도록 설계되었습니다.
+        </p>
+
+        <ul>
+          <li>공부 기록 작성 및 관리</li>
+          <li>공부 세션 및 공부 시간 관리</li>
+          <li>D-Day 일정 및 목표 관리</li>
+          <li>기존 공부 기록 확인</li>
+          <li>지원되는 학습 기록 집계 및 표시</li>
+          <li>언어 및 기타 환경설정</li>
+          <li>기타 지원되는 기본 기능</li>
+        </ul>
+
+        <p>
+          이러한 보호 조치는 미성년자의
+          광고 노출을 제한하고
+          연령에 적합한 앱 이용 환경을
+          제공하기 위한 것입니다.
+        </p>
+
+        <p>
+          광고 제한은 앱의 콘텐츠 등급,
+          법적 이용 가능 연령 또는
+          플랫폼에서 정한 이용 자격을
+          변경하는 것이 아닙니다.
+        </p>
+
+      </div>
+
+      <h3>8.3 연령 관련 정보의 사용 목적 및 제한</h3>
+
+      <div class="notice">
+
+        <strong>연령 정보의 목적 외 사용 금지</strong>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를
+          관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위한
+          목적으로만 처리하며,
+          그 밖의 목적으로 사용하지 않습니다.
+        </p>
+
+        <p>
+          앱에서 적용하는 연령 관련 보호 조치에는
+          제8.2조에서 설명하는 미성년자의
+          광고 노출 제한이 포함됩니다.
+        </p>
+
+        <p>
+          해당 연령 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 추적, 사용자 프로파일링,
+          분석 또는 기타 무관한
+          상업적 목적으로 사용하지 않습니다.
+        </p>
+
+      </div>
+
+      <p>
+        개발자는 연령 관련 정보의 처리 과정에서
+        다음 개인정보 보호 원칙을 적용합니다.
+      </p>
+
+      <ul>
+
+        <li>
+          연령 확인을 위해 정확한 생년월일,
+          주민등록번호, 신분증 또는
+          신분증 사진을 직접 수집하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 별도의 개발자 운영 서버로
+          전송하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 저장하기 위한 별도의
+          사용자 연령 데이터베이스를
+          운영하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호 또는 연령 확인 상태를
+          Unity LevelPlay,
+          Meta Audience Network 또는
+          기타 광고 네트워크에
+          직접 전달하지 않습니다.
+        </li>
+
+        <li>
+          관련 법령에서 제공을 요구하는 경우를
+          제외하고 연령 신호를
+          다른 제3자에게 제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 타기팅 또는
+          맞춤 광고 선정에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 마케팅, 사용자 추적 또는
+          사용자 프로파일링에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 일반적인 서비스 분석,
+          사용자 행동 분석 또는
+          이용 통계에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 연령별 광고 수익,
+          광고 클릭률 또는 광고 성과를
+          분석하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 광고 수익 최적화 또는
+          상업적인 이용자 분류에 사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 광고 표시 빈도,
+          광고 배치 또는 광고 수익성을
+          상업적으로 최적화하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 판매하거나 임대하거나
+          별도의 상업적 데이터 상품으로
+          제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 공부 기록,
+          학습 시간, 세션 기록, D-Day 일정 또는
+          학습 목표와 결합하여 상업적인
+          이용자 프로파일을 생성하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 이용자의
+          학습 능력, 학업 성취도,
+          지적 능력 또는 시험 합격 가능성을
+          평가하거나 추론하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 이용자의
+          학교, 학년, 학적 상태 또는
+          교육 수준을 상업적으로 추론하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용하여 공부 기록,
+          학습 시간, D-Day 계산 결과 또는
+          세션 기록을 상업적인 목적으로
+          변경하거나 조작하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용자의 구매 가능성,
+          광고 반응 가능성 또는 상업적인
+          소비 성향을 분석하는 목적으로
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 AI 모델 학습 또는
+          상업적인 데이터 상품 제작에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 신호를 이용자의 법적 신원,
+          공식 학적 상태 또는 교육기관의
+          이용 자격을 증명하는 수단으로
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 관련 정보의 처리를
+          관련 법령 준수 및 연령에 적합한
+          이용자 보호에 필요한 범위로
+          제한합니다.
+        </li>
+
+      </ul>
+
+      <h3>8.4 연령 확인과 광고 개인정보 동의의 구분</h3>
+
+      <p>
+        연령 확인 및 연령 관련 보호 조치와
+        광고 관련 개인정보 처리에 대한
+        동의 절차는 서로 구분됩니다.
+      </p>
+
+      <p>
+        성인 여부가 확인되었다는 사실만으로
+        관련 법령에서 요구하는 별도의
+        광고 개인정보 처리 동의가
+        충족되는 것은 아닙니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의,
+        처리 거부 또는 기타 개인정보 보호
+        선택 절차를 요구하는 경우
+        해당 요구사항과 이용자의 선택이
+        존중되어야 합니다.
+      </p>
+
+      <h3>8.5 보호자 및 법정대리인</h3>
+
+      <p>
+        부모 또는 법정대리인은 Android 및
+        Google Play에서 제공하는
+        보호자 설정과 이용 제한 기능을
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        보호자는 아동 또는 미성년자가
+        공부 기록이나 일정에 불필요한
+        개인정보를 입력하지 않도록
+        지도할 수 있습니다.
+      </p>
+
+      <p>
+        아동 또는 미성년자의 개인정보 처리와
+        관련된 문제가 발견되는 경우
+        제14조에서 안내하는 개발자 연락처를
+        통해 문의할 수 있습니다.
+      </p>
+
+      <p>
+        관련 문제가 확인되는 경우
+        개발자는 적용되는 법령 및 절차에 따라
+        필요한 조치를 검토합니다.
+      </p>
+
+      <h3>8.6 Google 공식 개인정보 보호 안내</h3>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API 공식 문서
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- 9. INTERNATIONAL PROCESSING -->
+
+      <h2>9. 국외 데이터 처리</h2>
+
+      <p>
+        Unity, Meta 및 Google 등
+        글로벌 서비스 제공업체는
+        자체 개인정보처리방침 및 관련 법령에 따라
+        이용자가 거주하는 국가 이외의 지역에서
+        관련 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        해당 서비스 제공업체는
+        서비스를 제공하기 위해
+        다른 국가에 위치한 서버,
+        계열사 또는 관련 서비스 제공업체를
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        구체적인 개인정보 처리 국가,
+        국제 이전 방식, 보관 기간 및 보호 조치는
+        해당 서비스 제공업체의
+        공식 개인정보 보호 자료를
+        참고하시기 바랍니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 공부 기록,
+        D-Day 일정, 세션 기록,
+        학습 목표 또는 Google Play Age Signals 정보를
+        별도의 개발자 운영 서버에 저장하기 위해
+        국외로 전송하지 않습니다.
+      </p>
+
+      <p>
+        개인정보 국외 이전과 관련하여
+        적용 법령에서 별도의 고지 또는
+        동의를 요구하는 경우에는
+        해당 요구사항이 적용됩니다.
+      </p>
+
+      <!-- 10. USER RIGHTS -->
+
+      <h2>10. 이용자의 권리</h2>
+
+      <p>
+        이용자는 관련 개인정보 보호 법령에 따라
+        다음과 같은 권리를 행사할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+        <li>개인정보 정정 및 삭제 요청</li>
+        <li>개인정보 처리 제한 또는 반대</li>
+        <li>동의를 근거로 하는 처리에 대한 동의 철회</li>
+        <li>해당하는 경우 개인정보 이동 요청</li>
+        <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+      </ul>
+
+      <p>
+        구체적인 권리 및 행사 방법은
+        이용자의 거주 지역과 적용되는 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 기기에 저장된 공부 기록,
+        D-Day 일정 및 기타 로컬 정보를
+        지원되는 앱 기능 또는 Android 설정을
+        통해 관리할 수 있습니다.
+      </p>
+
+      <p>
+        개발자가 처리하는 개인정보에 대한
+        권리 행사 및 문의는
+        제14조에서 안내하는 개발자 연락처를
+        이용하시기 바랍니다.
+      </p>
+
+      <p>
+        광고 서비스에서 독립적으로 처리되는
+        정보에 대한 권리 행사 방법은
+        해당 서비스의 개인정보처리방침 및
+        공식 개인정보 보호 절차를
+        참고할 수 있습니다.
+      </p>
+
+      <!-- 11. COPYRIGHT -->
+
+      <h2>11. 저작권 및 지식재산권</h2>
+
+      <h3>11.1 개발자의 지식재산권</h3>
+
+      <p>
+        앱 및 본 웹페이지를 위해 개발자가
+        독자적으로 제작한 프로그램 코드,
+        사용자 인터페이스, 디자인,
+        아이콘, 그래픽, 문구 및
+        기타 자체 제작 콘텐츠에 관한 권리는
+        JCraft Studio 또는 정당한 권리자에게
+        귀속됩니다.
+      </p>
+
+      <p>
+        관련 법령 또는 적용되는 라이선스에서
+        허용하는 경우를 제외하고
+        자체 제작 콘텐츠의 무단 복제,
         재배포 및 상업적 이용은
         권리 침해에 해당할 수 있습니다.
       </p>
 
-      <h2>12. 면책 사항</h2>
+      <h3>11.2 이용자가 생성한 기록</h3>
 
       <p>
-        본 앱은 일반적인 공부 기록과
-        일정 관리를 지원하는
-        유틸리티입니다.
+        개발자는 이용자가 직접 입력하거나
+        생성한 공부 기록, 세션 기록,
+        학습 목표 및 D-Day 일정에 대해
+        별도의 소유권을 주장하지 않습니다.
       </p>
 
       <p>
-        개발자는 관련 법률에서
-        허용하는 범위 내에서
-        앱의 중단 없는 운영,
-        모든 기록의 정확성 및
-        특정 목적에 대한 적합성을
-        보장하지 않습니다.
+        이용자는 자신이 입력하거나 사용하는
+        콘텐츠에 관한 제3자의 저작권,
+        개인정보 및 기타 권리를
+        존중해야 합니다.
       </p>
+
+      <p>
+        개발자는 일반적인 공부 기록 방식,
+        학습 시간 관리 방법,
+        달력 체계, D-Day 계산 원리 또는
+        일반적인 일정 관리 개념 자체에 대해
+        독점적인 소유권을 주장하지 않습니다.
+      </p>
+
+      <h3>11.3 제3자 기술 및 상표</h3>
+
+      <p>
+        Flutter, Android, Google Play,
+        Unity, Unity LevelPlay, Unity Ads,
+        Unity AdQuality, Meta,
+        Meta Audience Network 및
+        기타 제3자 기술과 상표는
+        각각의 정당한 권리자에게 귀속되며
+        적용되는 라이선스를 따릅니다.
+      </p>
+
+      <p>
+        제3자 기술 및 서비스 명칭의 사용은
+        관련 기술, 호환성 또는 서비스를
+        설명하기 위한 것입니다.
+      </p>
+
+      <p>
+        별도로 명시된 경우를 제외하고
+        해당 기업이나 기관의 공식적인 제휴,
+        승인, 보증 또는 후원을
+        의미하지 않습니다.
+      </p>
+
+      <!-- 12. DISCLAIMER -->
+
+      <h2>12. 면책 사항 및 이용 안내</h2>
+
+      <h3>12.1 일반적인 학습 관리 도구</h3>
+
+      <p>
+        본 앱은 일반적인 공부 기록,
+        학습 시간 관리 및 일정 관리를
+        지원하는 유틸리티입니다.
+      </p>
+
+      <p>
+        본 앱은 공식 교육기관의 학적 관리 시스템,
+        공식 시험 접수 시스템,
+        성적 관리 시스템 또는 공인 교육 평가
+        서비스가 아닙니다.
+      </p>
+
+      <p>
+        별도로 명시된 경우를 제외하고
+        특정 학교, 대학교, 교육청,
+        정부기관, 시험 시행기관 또는
+        교육 서비스 제공업체를
+        대표하거나 이들과 공식적인 제휴 관계에
+        있지 않습니다.
+      </p>
+
+      <h3>12.2 공부 시간 및 세션 기록의 정확성</h3>
+
+      <p>
+        앱의 공부 시간 및 세션 기록은
+        이용자의 입력, 앱 실행 상태,
+        기기의 시간 정보 및 운영체제의
+        동작 환경에 따라 관리될 수 있습니다.
+      </p>
+
+      <p>
+        다음과 같은 요인으로 인해
+        기록 또는 표시 결과에 차이가
+        발생할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>이용자의 잘못된 입력</li>
+        <li>공부 세션의 시작 또는 종료 누락</li>
+        <li>앱의 강제 종료</li>
+        <li>Android 백그라운드 실행 제한</li>
+        <li>절전 모드 및 배터리 관리 설정</li>
+        <li>기기의 재부팅 또는 전원 종료</li>
+        <li>시스템 날짜 및 시간 변경</li>
+        <li>시간대 및 일광 절약 시간 변경</li>
+        <li>저장소 오류 및 데이터 손실</li>
+        <li>기타 기술적 오류 또는 호환성 문제</li>
+      </ul>
+
+      <p>
+        앱에 표시되는 공부 시간은
+        이용자가 실제로 학습에 집중한 시간이나
+        학습 내용의 이해 정도를
+        객관적으로 증명하는 자료가 아닙니다.
+      </p>
+
+      <h3>12.3 D-Day 및 시험 일정 관련 안내</h3>
+
+      <div class="warning">
+
+        <strong>중요한 시험 일정은 공식 자료를 확인하세요.</strong>
+
+        <p>
+          D-Day 계산 결과는 이용자가 입력한
+          목표 날짜, 기기의 날짜 및 시간 설정,
+          시간대와 앱의 계산 방식 등을
+          기준으로 제공될 수 있습니다.
+        </p>
+
+        <p>
+          날짜 입력 오류, 기기의 시간 설정 변경,
+          시간대 차이, 날짜 계산 기준 또는
+          기술적 오류로 인해
+          실제 일정과 차이가 발생할 수 있습니다.
+        </p>
+
+        <p>
+          시험 접수 마감일, 시험 응시일,
+          입학 일정, 제출 기한 및 기타
+          중요한 일정은 해당 기관의
+          공식 공고와 안내를 우선적으로
+          확인하시기 바랍니다.
+        </p>
+
+        <p>
+          본 앱의 D-Day 표시가
+          공식 시험 일정 또는 접수 가능 여부를
+          보증하는 것은 아닙니다.
+        </p>
+
+      </div>
+
+      <h3>12.4 학습 성과 및 목표 달성 관련 안내</h3>
+
+      <p>
+        본 앱은 이용자의 학습 계획과
+        기록 관리를 지원하기 위한 도구입니다.
+      </p>
+
+      <p>
+        개발자는 앱 사용을 통해
+        성적 향상, 시험 합격,
+        입학, 자격증 취득, 학습 목표 달성 또는
+        기타 특정한 학업 성과가
+        발생한다는 점을 보장하지 않습니다.
+      </p>
+
+      <p>
+        앱에서 제공하는 공부 시간 및
+        기록 관련 집계 정보는
+        전문적인 교육 평가,
+        심리 평가 또는 지적 능력 평가를
+        대체하지 않습니다.
+      </p>
+
+      <h3>12.5 데이터 백업 및 기록 관리</h3>
 
       <p>
         이용자는 중요한 공부 기록이나
-        일정을 별도로 백업하고
-        확인할 것을 권장합니다.
+        시험 일정 등을 적절한 방법으로
+        별도로 기록하거나 백업하는 것을
+        권장합니다.
       </p>
+
+      <p>
+        앱에서 별도의 백업 또는 내보내기 기능을
+        지원하는 경우에는 해당 기능을
+        이용할 수 있습니다.
+      </p>
+
+      <p>
+        앱 데이터 삭제, 앱 제거,
+        기기 변경, 기기 고장 또는
+        운영체제의 백업 및 복원 상태에 따라
+        로컬에 저장된 기록이 손실될 수 있습니다.
+      </p>
+
+      <h3>12.6 이용자의 책임 및 개발자의 책임 범위</h3>
+
+      <p>
+        이용자는 앱 이용 과정에서
+        관련 법령 및 제3자의 권리를 존중하고
+        앱의 기술적 한계를 고려해야 합니다.
+      </p>
+
+      <p>
+        다음과 같은 사유로 발생하는
+        손해 또는 분쟁에 관한 책임은
+        적용되는 법령 및 구체적인 발생 원인에
+        따라 판단됩니다.
+      </p>
+
+      <ul>
+        <li>이용자의 잘못된 공부 기록 입력</li>
+        <li>공부 세션의 시작 또는 종료 누락</li>
+        <li>D-Day 목표 날짜 입력 오류</li>
+        <li>시험 일정 또는 제출 기한 확인 누락</li>
+        <li>기기의 시간 및 시간대 설정 오류</li>
+        <li>로컬 공부 기록의 삭제 또는 손실</li>
+        <li>기기 고장 및 운영체제 오류</li>
+        <li>외부 광고 서비스 또는 네트워크 장애</li>
+        <li>앱의 기록을 공식 학적 자료로 부적절하게 활용한 경우</li>
+        <li>기타 기술적 오류 및 이용 환경의 차이</li>
+      </ul>
+
+      <p>
+        관련 법령에서 허용하는 범위에서
+        본 앱은 현재 제공되는 상태 및
+        이용 가능한 상태를 기준으로 제공됩니다.
+      </p>
+
+      <p>
+        개발자는 앱이 모든 기기 및
+        모든 이용 환경에서 오류 없이 작동하거나
+        모든 기록과 일정이 특정 목적에
+        적합하다는 점을 보장하지 않습니다.
+      </p>
+
+      <p>
+        개발자의 책임은 관련 법령에서 허용하는
+        범위 내에서만 제한될 수 있습니다.
+      </p>
+
+      <p>
+        본 개인정보처리방침의 어떠한 내용도
+        관련 법령상 배제하거나 제한할 수 없는
+        이용자의 권리, 개인정보 보호 의무 또는
+        개발자의 책임을 면제하거나 제한하지 않습니다.
+      </p>
+
+      <!-- 13. POLICY CHANGES -->
 
       <h2>13. 개인정보처리방침 변경</h2>
 
       <p>
-        본 개인정보처리방침은
-        관련 법률, 앱 기능,
-        광고 서비스 또는 데이터
-        처리 방식의 변경에 따라
+        본 개인정보처리방침은 다음과 같은
+        변경사항을 반영하기 위해
         수정될 수 있습니다.
       </p>
 
+      <ul>
+        <li>관련 개인정보 보호 법령 변경</li>
+        <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+        <li>공부 기록 및 학습 관리 기능 변경</li>
+        <li>D-Day 일정 및 계산 방식 변경</li>
+        <li>세션 기록 및 학습 시간 관리 방식 변경</li>
+        <li>로컬 데이터 저장 방식 변경</li>
+        <li>광고 SDK 및 광고 네트워크 변경</li>
+        <li>광고 유형 및 광고 표시 방식 변경</li>
+        <li>연령 관련 정보 처리 방식 변경</li>
+        <li>연령 관련 보호 조치 변경</li>
+        <li>앱 권한 및 개인정보 처리 방식 변경</li>
+        <li>외부 서비스 및 플랫폼 구성 변경</li>
+      </ul>
+
       <p>
-        중요한 변경사항은
-        관련 법률에서 요구하는 방식에
-        따라 안내하며, 본 페이지의
-        최종 수정일을 갱신할 수 있습니다.
+        변경된 개인정보처리방침은
+        본 페이지에 게시하며
+        최종 수정일을 갱신합니다.
       </p>
+
+      <p>
+        관련 법령에서 요구하는 경우
+        중요한 변경사항에 대한 추가 안내 또는
+        동의 절차가 제공되어야 합니다.
+      </p>
+
+      <p>
+        향후 별도의 개발자 운영 서버,
+        사용자 계정, 클라우드 백업,
+        학습 기록 동기화, 분석 도구 또는
+        추가 데이터 수집 기능이 도입되는 경우
+        실제 정보 처리 방식에 맞게
+        본 개인정보처리방침을 검토하고 갱신합니다.
+      </p>
+
+      <p>
+        앱의 실제 정보 처리 방식,
+        광고 SDK 구성, 연령 관련 보호 조치 및
+        앱 권한이 변경되는 경우
+        Google Play 데이터 보안 공개 내용도
+        실제 앱 구성에 맞게 검토하고 갱신합니다.
+      </p>
+
+      <p>
+        본 개정에서는 Unity LevelPlay 및
+        Meta Audience Network 광고 구성,
+        Google Play Age Signals API,
+        연령 정보의 목적 외 사용 금지,
+        학습 기록의 개인정보 보호,
+        개인정보 국외 처리,
+        개인정보 보호 권리 및
+        개발자의 책임 범위에 관한 내용을
+        반영했습니다.
+      </p>
+
+      <p class="date">
+        이전 수정일: 2026년 11월 16일
+      </p>
+
+      <p>
+        <strong>
+          최종 수정일: 2026년 12월 4일
+        </strong>
+      </p>
+
+      <!-- 14. CONTACT -->
 
       <h2>14. 개발자 정보 및 문의</h2>
 
+      <div class="service-box">
+
+        <strong>개발자 정보</strong>
+
+        <p>
+          개발자: JCraft Studio
+        </p>
+
+        <p>
+          앱: Study Records &amp; D-Day Management
+        </p>
+
+        <p>
+          개인정보처리방침, 개인정보 처리,
+          로컬 데이터 삭제,
+          광고 관련 개인정보 보호 및
+          연령 관련 보호 조치에 관한 문의는
+          Google Play 스토어에 게시된
+          개발자 연락처를 통해 제출할 수 있습니다.
+        </p>
+
+        <p>
+          Google Play 스토어 →
+          해당 앱 상세 페이지 →
+          앱 지원 또는 개발자 연락처
+        </p>
+
+        <p>
+          최신 개발자 정보 및
+          개인정보 문의 이메일 주소는
+          해당 앱의 Google Play 등록정보를
+          참고하시기 바랍니다.
+        </p>
+
+      </div>
+
       <p>
-        <strong>개발자:</strong>
-        JCraft Studio
+        다음 사항에 관한 문의도
+        해당 개발자 연락처를 통해
+        제출할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보처리방침 관련 문의</li>
+        <li>공부 기록 및 학습 데이터 처리</li>
+        <li>D-Day 일정 및 목표 정보 관리</li>
+        <li>로컬 데이터 관리 및 삭제</li>
+        <li>개인정보 보호 권리 행사</li>
+        <li>광고 관련 개인정보 보호</li>
+        <li>연령 관련 정보 및 보호 조치</li>
+        <li>아동 및 미성년자 개인정보 보호</li>
+        <li>공부 시간 및 D-Day 계산 오류</li>
+        <li>앱 기능 및 기술적 오류</li>
+        <li>저작권 및 기타 권리 관련 문의</li>
+      </ul>
+
+      <p>
+        이용자가 문의 과정에서 자발적으로
+        제공한 연락처 및 문의 내용은
+        해당 문의에 대응하고
+        관련 법적 의무를 이행하기 위해
+        필요한 범위에서 처리될 수 있습니다.
       </p>
 
       <p>
-        개인정보 보호 및 앱 이용 관련
-        문의는 Google Play 스토어에
-        게시된 해당 앱의 개발자 연락처를
-        참고하시기 바랍니다.
+        문의 내용 및 관련 개인정보는
+        문의 대응 및 법적 의무 이행에
+        필요한 기간 동안 보관될 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 문의 과정에서 불필요한
+        개인정보, 주민등록번호,
+        계정 비밀번호, 금융정보,
+        민감한 학적 정보 또는
+        타인의 개인정보를 전송하지 않도록
+        주의하시기 바랍니다.
+      </p>
+
+      <p>
+        Unity, Meta 또는 Google 등
+        제3자 서비스에서 독립적으로
+        처리하는 개인정보에 관한 요청은
+        해당 제공업체의 공식 개인정보 보호
+        절차를 참고할 수 있습니다.
+      </p>
+
+      <p class="muted">
+        본 개인정보처리방침은 앱의 정보 처리 방식과
+        이용자의 개인정보 보호에 관한 내용을
+        설명하기 위한 문서이며,
+        관련 법령에서 보장하는 이용자의
+        개인정보 보호 권리를 제한하지 않습니다.
       </p>
 
       <a class="top-link" href="#top">
@@ -749,506 +2904,2490 @@
       </a>
 
     </div>
+
   </section>
 
   <!-- ================================== -->
   <!-- English Privacy Policy             -->
   <!-- ================================== -->
 
-  <section id="privacy-en" lang="en" hidden>
+  <section
+    id="privacy-en"
+    lang="en"
+    aria-labelledby="en-title">
 
     <div class="card">
-      <h2>Privacy Policy</h2>
+
+      <h2 id="en-title">
+        Privacy Policy
+      </h2>
 
       <p>
-        JCraft Studio ("Developer") operates
-        this study record and D-Day
-        management application ("App").
+        JCraft Studio (the "Developer",
+        "we", "us", or "our") operates
+        this study record, D-Day scheduling,
+        learning goal, and session management
+        application (the "App").
       </p>
 
       <p>
-        This Privacy Policy explains
-        how information may be
-        collected, used, stored,
-        shared, and deleted
-        when using the App.
+        This Privacy Policy explains how information
+        may be collected, used, stored, shared,
+        and deleted when using the App,
+        including third-party advertising services,
+        age-related safeguards,
+        and users' privacy rights.
       </p>
 
       <div class="notice">
+
         <strong>Privacy Summary</strong>
+
         <ul>
+
           <li>
             The App does not require
-            registration or login.
+            separate registration
+            or a Developer-operated user account.
           </li>
+
           <li>
             Study records, D-Day schedules,
-            session history, and settings
-            may be stored locally.
+            session history, and preferences
+            may be processed or stored locally
+            on the user's device.
           </li>
+
           <li>
-            The Developer does not
-            automatically upload
-            these records to
-            Developer-operated servers.
+            The Developer does not operate
+            a separate user data server
+            to collect or synchronize such records.
           </li>
+
           <li>
-            The App uses Unity LevelPlay
-            and Unity Ads for advertising.
-            Advertising providers may process
-            device and advertising information.
+            Advertising-enabled releases use
+            Unity LevelPlay as the advertising
+            mediation platform and
+            Meta Audience Network as
+            the advertising delivery network.
           </li>
+
+          <li>
+            The App may use the Google Play Age Signals API
+            to support compliance with applicable laws
+            and age-appropriate App experiences.
+          </li>
+
+          <li>
+            Age-related information is not used
+            for advertising targeting,
+            personalized advertisement selection,
+            marketing, user profiling, analytics,
+            or age-based advertising revenue analysis.
+          </li>
+
+          <li>
+            The Developer does not use study records
+            or D-Day schedules for advertising targeting,
+            commercial assessment of learning abilities,
+            user profiling, or AI model training.
+          </li>
+
         </ul>
+
       </div>
+
     </div>
 
     <div class="card">
 
+      <!-- 1. INFORMATION -->
+
       <h2>1. Information Collection and Use</h2>
 
+      <h3>1.1 Personal Information Not Directly Required</h3>
+
       <p>
-        The App does not directly
-        require users to provide
-        names, email addresses,
-        telephone numbers,
-        government identification
-        numbers, or payment details
-        for its main features.
+        The App is designed to provide
+        core study record and scheduling functionality
+        without requiring users to create
+        separate accounts.
       </p>
 
       <p>
-        Users can access core
-        functionality without
-        creating an account.
-      </p>
-
-      <p>
-        However, advertising SDKs
-        may independently process
-        certain device and
-        advertising-related information.
-      </p>
-
-      <h2>2. Local Data Storage</h2>
-
-      <p>
-        The App may store
-        the following information
-        locally on the device:
+        The following information is not required
+        to provide core functionality:
       </p>
 
       <ul>
-        <li>Study records and related information</li>
-        <li>D-Day schedules and target dates</li>
-        <li>Study sessions and session history</li>
-        <li>Language and other App preferences</li>
-        <li>Ad display counts and frequency settings</li>
-        <li>
-          Rewarded ad exemption status
-          and expiration time,
-          where the feature is available
-        </li>
+        <li>Users' real names.</li>
+        <li>Email addresses and telephone numbers.</li>
+        <li>Residential addresses.</li>
+        <li>Exact dates of birth.</li>
+        <li>Government identification numbers.</li>
+        <li>Identity documents or photographs of identity documents.</li>
+        <li>School names and student identification numbers.</li>
+        <li>School accounts and authentication credentials.</li>
+        <li>Official academic transcripts and enrollment records.</li>
+        <li>Precise GPS location information.</li>
+        <li>Contacts, text messages, and call history.</li>
+        <li>Bank account and payment information.</li>
+        <li>Medical records and health-related personal information.</li>
       </ul>
 
       <p>
-        These records may be stored
-        using local application storage.
+        If users voluntarily include personal information
+        in study records, schedule titles,
+        descriptions, or supported input fields,
+        such information may be stored
+        as part of their local records.
       </p>
 
       <p>
-        The Developer does not
-        automatically upload
-        study records or schedules
-        to its own servers
-        or remotely access them.
+        Users should avoid entering unnecessary
+        government identification numbers,
+        account passwords, sensitive academic information,
+        or another person's personal information.
       </p>
+
+      <h3>1.2 Information Entered or Generated by Users</h3>
+
+      <p>
+        Depending on supported functionality,
+        the App may process or store
+        the following information locally:
+      </p>
+
+      <ul>
+        <li>Study records and learning-related information.</li>
+        <li>Study sessions and session history.</li>
+        <li>Learning duration and study time records.</li>
+        <li>D-Day schedules and target dates.</li>
+        <li>Learning goals configured by users.</li>
+        <li>Supported schedule titles and descriptions.</li>
+        <li>Supported learning record displays and statistics.</li>
+        <li>Language and other App preferences.</li>
+      </ul>
+
+      <p>
+        Such information is processed
+        to provide requested study record
+        and schedule management functionality.
+      </p>
+
+      <p>
+        The Developer does not operate
+        a separate user data server
+        to collect or synchronize users'
+        study records or D-Day schedules.
+      </p>
+
+      <h3>1.3 Advertising-Related Technical Information</h3>
+
+      <p>
+        Advertising-enabled releases may include
+        third-party advertising SDKs
+        that process certain device information
+        and advertising-related information
+        for advertisement delivery,
+        performance measurement,
+        security, and fraud prevention.
+      </p>
+
+      <p>
+        Advertising identifiers, IP addresses,
+        and device identifiers may constitute
+        personal information or online identifiers
+        under applicable laws.
+      </p>
+
+      <p>
+        Advertising-related data processing
+        is described in Section 3.
+      </p>
+
+      <h3>1.4 Age-Related Information</h3>
+
+      <p>
+        The App may process age ranges,
+        age-related status information,
+        and related signals provided through
+        the Google Play Age Signals API
+        to support compliance with applicable laws
+        and age-appropriate App experiences.
+      </p>
+
+      <p>
+        If age confirmation through Google Play
+        is unavailable, users may be asked
+        to confirm whether they are adults,
+        where permitted by applicable laws
+        and platform requirements.
+      </p>
+
+      <p>
+        The Developer does not directly request
+        exact dates of birth,
+        government identification numbers,
+        identity documents,
+        or photographs of identity documents
+        for age confirmation.
+      </p>
+
+      <p>
+        Processing purposes and restrictions
+        concerning age-related information
+        are described in Section 8.
+      </p>
+
+      <h3>1.5 Protection of Learning and Schedule Data</h3>
+
+      <div class="notice">
+
+        <strong>Restrictions on Commercial Use of Learning Records</strong>
+
+        <p>
+          The Developer does not directly provide
+          study records, study durations,
+          session history, learning goals,
+          D-Day schedules, or other local learning data
+          to advertising SDKs
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, tracking,
+          or commercial user profiling.
+        </p>
+
+        <p>
+          The Developer does not use such information
+          to commercially assess or infer
+          academic achievement, learning abilities,
+          intellectual abilities, school activities,
+          lifestyle patterns, or the likelihood
+          of passing examinations.
+        </p>
+
+        <p>
+          The Developer does not use
+          study records or target schedules
+          for AI model training,
+          commercial data product development,
+          advertising revenue optimization,
+          or commercial analysis of users'
+          personal characteristics.
+        </p>
+
+        <p>
+          Study duration summaries and supported
+          learning record statistics
+          provided within the App
+          are separate functionality intended
+          to support users' personal record management.
+        </p>
+
+      </div>
+
+      <!-- 2. LOCAL DATA -->
+
+      <h2>2. Local Data Storage</h2>
+
+      <h3>2.1 Information Stored Locally</h3>
+
+      <p>
+        The App may store the following information
+        locally to provide core functionality
+        and maintain user preferences:
+      </p>
+
+      <ul>
+        <li>Study records and learning-related information.</li>
+        <li>D-Day schedules and target dates.</li>
+        <li>Study sessions and usage history.</li>
+        <li>Study durations and related summaries.</li>
+        <li>Supported learning goals and preferences.</li>
+        <li>Language and display preferences.</li>
+        <li>Local advertising display count and frequency-control values.</li>
+        <li>Recent advertisement display time information.</li>
+        <li>Status information necessary for age-related safeguards.</li>
+        <li>Other settings necessary for App functionality.</li>
+      </ul>
+
+      <p>
+        Such information may be managed using
+        supported local storage mechanisms,
+        including Android's app-specific storage.
+      </p>
+
+      <p>
+        The Developer does not automatically upload
+        study records, D-Day schedules,
+        or session history to its own servers
+        or remotely access those records.
+      </p>
+
+      <h3>2.2 Internet Connectivity and Offline Functionality</h3>
+
+      <p>
+        Core study record and D-Day scheduling
+        functionality is designed to work
+        without an internet connection.
+      </p>
+
+      <p>
+        However, advertisement delivery,
+        Google Play-related functionality,
+        age confirmation, and other external services
+        may require internet connectivity.
+      </p>
+
+      <p>
+        Internet access permission does not itself mean
+        that study records or schedule information
+        are transmitted to a Developer-operated server.
+      </p>
+
+      <h3>2.3 App Permissions and Purposes</h3>
+
+      <p>
+        Advertising-enabled releases
+        and environments using related platform features
+        may use the following permissions:
+      </p>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">Permission</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>
+                <code>android.permission.INTERNET</code>
+              </td>
+              <td>
+                Advertisement requests,
+                ad content delivery,
+                platform functionality,
+                and necessary network communications
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>android.permission.ACCESS_NETWORK_STATE</code>
+              </td>
+              <td>
+                Network connectivity checks,
+                where supported
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>com.google.android.gms.permission.AD_ID</code>
+              </td>
+              <td>
+                Advertising identifier access,
+                where permitted by the operating system
+                and applicable policies
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        Actual permission inclusion and usage
+        may depend on App versions,
+        Android versions,
+        advertising SDK configurations,
+        and device settings.
+      </p>
+
+      <p>
+        Core study record and scheduling functionality
+        does not require access to cameras,
+        microphones, contacts, call history,
+        or precise GPS location information.
+      </p>
+
+      <h3>2.4 User Records and Backups</h3>
+
+      <p>
+        Clearing App data or uninstalling the App
+        generally removes information
+        stored in private application storage.
+      </p>
+
+      <p>
+        However, some information may be restored
+        depending on Android operating system
+        backup and restoration settings.
+      </p>
+
+      <p>
+        Because the Developer does not operate
+        a separate user data server
+        for study records or schedules,
+        locally deleted or lost information
+        cannot be directly recovered
+        from such a Developer-operated server.
+      </p>
+
+      <!-- 3. ADVERTISING -->
 
       <h2>3. Advertising and Third-Party Services</h2>
 
       <p>
-        The App uses
+        The advertising configuration covered
+        by this revision uses
         <strong>Unity LevelPlay</strong>
-        to manage advertisement mediation.
+        as its advertising mediation platform
+        and <strong>Meta Audience Network</strong>
+        as its advertising delivery network
+        to support free operation
+        and ongoing App maintenance.
+      </p>
+
+      <h3>3.1 Unity LevelPlay</h3>
+
+      <p>
+        Unity LevelPlay supports advertisement requests,
+        advertising network integration,
+        advertisement display,
+        advertising management,
+        and performance reporting.
       </p>
 
       <p>
-        Ads may be delivered through
-        <strong>Unity Ads</strong>
-        and other advertising networks
-        enabled in LevelPlay.
+        Certain device information,
+        advertising-related technical information,
+        error diagnostics,
+        and service security information
+        may be processed during advertisement delivery.
+      </p>
+
+      <h3>3.2 Meta Audience Network</h3>
+
+      <p>
+        Meta Audience Network is a third-party
+        advertising network used to deliver
+        advertisements within the App.
       </p>
 
       <p>
-        Participating advertising
-        networks may change depending
-        on the mediation configuration.
-      </p>
-
-      <p>
-        Advertising formats may
-        include banners,
-        interstitial ads,
-        and optional rewarded ads.
-      </p>
-
-      <h3>3.1 Data Processed by Advertising Services</h3>
-
-      <p>
-        Advertising SDKs and
-        their partners may process
-        information for ad delivery,
+        Meta and related advertising technology partners
+        may process relevant technical information
+        for advertisement delivery,
         performance measurement,
-        frequency management,
-        fraud prevention,
-        and security.
+        personalization where legally permitted,
+        service operations, security,
+        and fraud prevention.
+      </p>
+
+      <p>
+        Such information processing is subject
+        to Meta's privacy policy,
+        applicable service requirements,
+        and relevant laws.
+      </p>
+
+      <h3>3.3 Advertising Formats and Display</h3>
+
+      <p>
+        The advertising configuration covered
+        by this revision may provide:
       </p>
 
       <ul>
-        <li>
-          Advertising identifiers,
-          including Android Advertising ID
-        </li>
-        <li>
-          IP addresses and approximate
-          location inferred from them
-        </li>
-        <li>
-          Device manufacturer,
-          model, OS version,
-          and App version
-        </li>
-        <li>
-          Device language and
-          related settings
-        </li>
-        <li>
-          Ad requests, impressions,
-          clicks, and interactions
-        </li>
-        <li>
-          Diagnostic, performance,
-          and error data
-        </li>
-        <li>
-          Technical information used
-          for fraud prevention
-          and security
-        </li>
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
       </ul>
 
       <p>
-        Actual processing may vary
-        depending on the device,
-        region, privacy choices,
-        and enabled advertising networks.
+        Banner advertisements may appear
+        in supported advertising areas
+        within the App.
       </p>
 
-      <h3>3.2 Advertising Data Processing Purposes</h3>
+      <p>
+        Interstitial advertisements may appear
+        at supported natural functional transitions
+        and subject to eligible advertising conditions.
+      </p>
+
+      <p>
+        Minimum advertising intervals
+        and frequency restrictions may be applied
+        to reduce excessive interstitial advertising.
+      </p>
+
+      <p>
+        Expiration of an advertising interval
+        does not necessarily or automatically
+        trigger an interstitial advertisement.
+      </p>
+
+      <p>
+        Actual advertisement availability may depend on
+        advertisement readiness,
+        network connectivity,
+        eligible display opportunities,
+        advertising intervals,
+        user protection measures,
+        and applicable advertising service requirements.
+      </p>
+
+      <div class="notice">
+
+        <strong>
+          Separation of Advertising and Core Learning Features
+        </strong>
+
+        <p>
+          When advertisement requests fail,
+          advertisements are unavailable,
+          or advertising functionality is restricted,
+          the following supported core features
+          are designed to remain available,
+          subject to applicable laws
+          and platform eligibility requirements:
+        </p>
+
+        <ul>
+          <li>Creating and managing study records.</li>
+          <li>Managing supported study sessions.</li>
+          <li>Recording and reviewing study durations.</li>
+          <li>Managing D-Day schedules and goals.</li>
+          <li>Viewing existing learning records.</li>
+          <li>Viewing supported learning record statistics.</li>
+          <li>Managing language and App preferences.</li>
+          <li>Other supported core features.</li>
+        </ul>
+
+        <p>
+          Viewing advertisements is not a prerequisite
+          for using core study record
+          and schedule management functionality.
+        </p>
+
+      </div>
+
+      <h3>3.4 Information Processed by Advertising Services</h3>
+
+      <p>
+        Depending on SDK configurations,
+        device environments, settings,
+        privacy choices, and applicable laws,
+        Unity LevelPlay, Meta Audience Network,
+        and related advertising technology partners
+        may process the following information:
+      </p>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Examples</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Advertising identifiers</td>
+              <td>
+                Android Advertising ID
+                and other permitted identifiers
+              </td>
+              <td>
+                Ad delivery, measurement,
+                frequency management,
+                and fraud prevention
+              </td>
+            </tr>
+
+            <tr>
+              <td>Device information</td>
+              <td>
+                Device manufacturer, model,
+                operating system, version, and language
+              </td>
+              <td>
+                Compatibility and service operations
+              </td>
+            </tr>
+
+            <tr>
+              <td>Network information</td>
+              <td>
+                IP addresses and network connection information
+              </td>
+              <td>
+                Advertising delivery and security
+              </td>
+            </tr>
+
+            <tr>
+              <td>Approximate location</td>
+              <td>
+                Approximate geographical region
+                inferred from IP information
+              </td>
+              <td>
+                Advertising and related service operations
+              </td>
+            </tr>
+
+            <tr>
+              <td>Application information</td>
+              <td>
+                App identifiers, versions,
+                and SDK information
+              </td>
+              <td>
+                Service operations and compatibility
+              </td>
+            </tr>
+
+            <tr>
+              <td>Advertising events</td>
+              <td>
+                Ad requests, impressions,
+                clicks, and interactions
+              </td>
+              <td>
+                Advertising delivery and measurement
+              </td>
+            </tr>
+
+            <tr>
+              <td>Diagnostics</td>
+              <td>
+                SDK errors, crashes,
+                and performance diagnostics
+              </td>
+              <td>
+                Service stability and troubleshooting
+              </td>
+            </tr>
+
+            <tr>
+              <td>Security information</td>
+              <td>
+                Fraud, suspicious activity,
+                and invalid traffic information
+              </td>
+              <td>
+                Fraud prevention and service security
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        These categories are examples
+        of information that may be processed.
+        Not every category is necessarily processed
+        in every user environment.
+      </p>
+
+      <p>
+        Actual processing may vary according to
+        SDK versions and settings,
+        operating system versions,
+        device environments, privacy choices,
+        geographic regions, and applicable laws.
+      </p>
+
+      <p>
+        Approximate geographical information
+        inferred from IP addresses is distinct
+        from directly accessing precise
+        GPS location information.
+      </p>
+
+      <h3>3.5 Advertising Data Processing Purposes</h3>
 
       <ul>
-        <li>Advertisement delivery</li>
-        <li>Advertising performance measurement</li>
-        <li>Advertisement frequency management</li>
-        <li>Advertising fraud prevention</li>
-        <li>Service security and stability</li>
-        <li>Legal compliance</li>
+        <li>Requesting and delivering advertisements.</li>
+        <li>Managing advertising timing and frequency.</li>
+        <li>Measuring and reporting advertising performance.</li>
+        <li>Advertising personalization where legally permitted.</li>
+        <li>Preventing advertising fraud and invalid traffic.</li>
+        <li>Diagnosing technical errors and resolving issues.</li>
+        <li>Maintaining service security and stability.</li>
+        <li>Complying with applicable legal obligations.</li>
       </ul>
 
       <p>
-        Depending on applicable laws
-        and user privacy choices,
-        information may also be used
-        for personalized advertising.
-      </p>
-
-      <h3>3.3 Advertising Privacy Choices</h3>
-
-      <p>
-        Users may manage certain
-        advertising privacy settings
-        through their Android
-        device settings.
+        The Developer may access ordinary
+        advertising performance reports
+        and aggregated advertising revenue statistics
+        provided by advertising platforms.
       </p>
 
       <p>
-        Where required by applicable law,
-        appropriate consent or
-        privacy choice mechanisms
-        must be provided.
+        Such reporting is separate from
+        processing age-related information
+        received through the Google Play Age Signals API.
+      </p>
+
+      <h3>
+        3.6 Restrictions on Advertising Use
+        of Learning and Age Information
+      </h3>
+
+      <div class="notice">
+
+        <strong>Protection of Learning and Age Information</strong>
+
+        <p>
+          The Developer does not directly provide
+          study records, study durations,
+          session history, D-Day schedules,
+          examination goals, or local learning information
+          to advertising SDKs
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, or commercial user profiling.
+        </p>
+
+        <p>
+          The Developer does not directly provide
+          age signals received through
+          the Google Play Age Signals API
+          or age-related status confirmed within the App
+          to Unity LevelPlay,
+          Meta Audience Network,
+          or other advertising networks.
+        </p>
+
+        <p>
+          Such age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, tracking, user profiling,
+          analytics, age-based advertising revenue analysis,
+          or advertising revenue optimization.
+        </p>
+
+      </div>
+
+      <p>
+        Ordinary local state information,
+        such as recent advertisement display times,
+        advertisement display counts,
+        or supported functional transition states,
+        may be used to manage advertising timing
+        and frequency.
       </p>
 
       <p>
-        The availability of these
-        mechanisms depends on the
-        App's implementation
-        and the user's region.
+        Such advertising management is distinct from
+        analyzing users' actual study records,
+        learning abilities, examination schedules,
+        or academic achievement.
       </p>
 
-      <h3>3.4 Advertising Provider Policies</h3>
+      <h3>3.7 Advertising Privacy Choices</h3>
 
       <p>
-        Advertising-related information
-        may be processed by Unity
-        and enabled ad networks
-        under their respective policies.
-      </p>
-
-      <p>
-        More information about
-        Unity's privacy practices
-        is available at:
+        Users may manage supported advertising
+        privacy choices through Android settings
+        and available advertising provider controls.
       </p>
 
       <ul>
-        <li>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity Game Player
-            and App User Privacy Policy
-          </a>
-        </li>
-
-        <li>
-          <a
-            href="https://unity.com/legal/privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity Privacy Policy
-          </a>
-        </li>
+        <li>Resetting or deleting the Android Advertising ID.</li>
+        <li>Managing supported advertising personalization settings.</li>
+        <li>Using available advertising provider privacy controls.</li>
+        <li>Withdrawing consent where applicable.</li>
+        <li>Exercising applicable opt-out or processing restriction rights.</li>
       </ul>
+
+      <p>
+        Available privacy controls may depend on
+        Android versions, geographic regions,
+        advertising service configurations,
+        and applicable laws.
+      </p>
+
+      <p>
+        Restricting personalized advertising
+        does not necessarily stop all advertisements.
+        Depending on applicable laws and users' choices,
+        non-personalized or limited advertisements
+        may continue to appear.
+      </p>
+
+      <p>
+        Where applicable laws require
+        prior consent or opt-out mechanisms,
+        those requirements and users' choices
+        must be respected.
+      </p>
+
+      <p>
+        Publication of this Privacy Policy,
+        installation of the App, or use of the App
+        does not by itself satisfy separate privacy consent
+        requirements imposed by applicable law.
+      </p>
+
+      <p>
+        Age confirmation and advertising-related
+        privacy consent are separate procedures.
+      </p>
+
+      <h3>3.8 Third-Party Services and Official Privacy Policies</h3>
+
+      <div class="service-box">
+
+        <strong>Unity LevelPlay</strong>
+
+        <p>
+          Purpose: Advertising mediation,
+          advertising management,
+          performance measurement,
+          and related service operations.
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Game Player and App User Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Game Player and App User Privacy FAQ
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Meta Audience Network</strong>
+
+        <p>
+          Purpose: Banner and interstitial
+          advertisement delivery,
+          performance measurement,
+          service operations,
+          security, and fraud prevention.
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Google Play and Android</strong>
+
+        <p>
+          Purpose: App distribution,
+          Google Play Services,
+          and related platform functionality.
+        </p>
+
+        <strong>Google Play Age Signals API</strong>
+
+        <p>
+          Purpose: Compliance with applicable laws
+          and the provision of
+          age-appropriate App experiences.
+        </p>
+
+        <ul>
+
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API Documentation
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <h3>3.9 Previous Versions and Advertising-Disabled Releases</h3>
+
+      <p>
+        Previously distributed App versions
+        may have used Unity Ads
+        or other legacy advertising services
+        and different advertising display methods,
+        including rewarded advertisements.
+      </p>
+
+      <p>
+        The advertising configuration covered
+        by this revision uses banner and interstitial
+        advertisements through Meta Audience Network
+        using Unity LevelPlay.
+      </p>
+
+      <p>
+        Unity Ads, Unity AdQuality,
+        and rewarded advertisements
+        are not part of the current advertising
+        configuration described in this revision.
+      </p>
+
+      <p>
+        Advertisement exemption features
+        previously offered through rewarded advertisements
+        are not part of the current advertising
+        configuration described in this revision.
+      </p>
+
+      <p>
+        Users who continue using earlier App versions
+        may remain subject to the privacy policies
+        and information processing practices
+        of advertising services included in those versions.
+      </p>
+
+      <p>
+        Advertising-disabled releases may be designed
+        to restrict application-initiated
+        advertising SDK initialization calls,
+        advertisement requests,
+        and advertisement displays.
+      </p>
+
+      <p>
+        Actual advertising SDK inclusion,
+        independent SDK initialization behavior,
+        Android permissions,
+        and network communications depend on
+        the technical configuration
+        of the relevant distributed App version.
+      </p>
+
+      <h3>3.10 External Links and Advertising Content</h3>
+
+      <p>
+        Advertisements or supported external
+        navigation features may open external websites
+        or other applications.
+      </p>
+
+      <p>
+        External services may operate under
+        their respective privacy policies,
+        terms of service, and applicable laws.
+      </p>
+
+      <p>
+        External advertising content or links
+        do not necessarily constitute
+        a recommendation, approval,
+        or guarantee by the Developer.
+      </p>
+
+      <p>
+        Users are encouraged to verify
+        the reliability and privacy practices
+        of external services before providing
+        personal information or payment information.
+      </p>
+
+      <!-- 4. PURPOSES -->
 
       <h2>4. How Information Is Used</h2>
 
+      <h3>4.1 Providing Core App Functionality</h3>
+
+      <p>
+        Depending on the information category
+        and relevant processing purpose,
+        information may be used to provide:
+      </p>
+
       <ul>
-        <li>Providing study record features</li>
-        <li>Managing D-Day schedules and goals</li>
-        <li>Displaying study sessions and history</li>
-        <li>Restoring preferences and local records</li>
-        <li>Maintaining App functionality and stability</li>
-        <li>Delivering ads and measuring performance</li>
+        <li>Study record and learning management functionality.</li>
+        <li>D-Day schedule and goal management.</li>
+        <li>Study duration and session history management.</li>
+        <li>Supported learning record summaries and displays.</li>
+        <li>Maintenance of user preferences.</li>
+        <li>Supported restoration of local records and settings.</li>
+        <li>Maintenance of App functionality and stability.</li>
+        <li>Technical troubleshooting and issue resolution.</li>
       </ul>
 
       <p>
-        Locally stored study data
-        is separate from information
-        processed by advertising SDKs.
+        Study duration summaries and supported
+        learning record statistics
+        are intended to assist users
+        with personal learning management.
       </p>
+
+      <p>
+        Such local learning statistics
+        are distinct from advertising performance measurement
+        and commercial user analysis
+        performed by advertising services.
+      </p>
+
+      <h3>4.2 Advertising and Service Operations</h3>
+
+      <p>
+        Advertising-enabled releases may involve
+        advertising-related information processing
+        described in Section 3
+        to support free operation
+        and ongoing maintenance of the App.
+      </p>
+
+      <p>
+        Locally stored study records
+        and schedule information are separate from
+        information independently processed
+        by advertising SDKs.
+      </p>
+
+      <h3>4.3 Purposes of Age-Related Information Processing</h3>
+
+      <div class="notice">
+
+        <strong>Purpose Limitation of Age Information</strong>
+
+        <p>
+          The Developer processes age-related information
+          received through the Google Play Age Signals API
+          solely for compliance with applicable laws
+          and the provision of age-appropriate
+          App experiences,
+          and does not use such information
+          for any other purpose.
+        </p>
+
+        <p>
+          Age-related safeguards may include
+          restrictions on advertising exposure
+          for underage users,
+          as described in Section 8.
+        </p>
+
+      </div>
+
+      <h3>4.4 Legal Bases for Processing</h3>
+
+      <p>
+        Depending on the information processed,
+        processing purposes,
+        and applicable privacy laws,
+        personal information processing
+        may rely on legal bases including:
+      </p>
+
+      <ul>
+        <li>Providing functionality requested by users.</li>
+        <li>Compliance with applicable legal obligations.</li>
+        <li>Legitimate interests where permitted by law.</li>
+        <li>User consent where required by law.</li>
+      </ul>
+
+      <p>
+        Applicable legal bases may depend on
+        the user's region,
+        information categories,
+        processing purposes, and applicable laws.
+      </p>
+
+      <p>
+        Where prior consent is legally required,
+        appropriate consent procedures
+        must precede the relevant processing.
+      </p>
+
+      <!-- 5. SHARING -->
 
       <h2>5. Data Sharing and Sale</h2>
 
+      <h3>5.1 Restrictions on Local Learning Data Disclosure and Sale</h3>
+
       <p>
-        The Developer does not sell
-        study records, D-Day schedules,
-        session history, or
-        other locally stored data.
+        The Developer does not sell or rent
+        users' study records, D-Day schedules,
+        session history, learning goals,
+        or other locally stored data.
       </p>
 
       <p>
-        These records are not
-        intentionally provided
-        to advertising networks.
+        Such information is not provided
+        to third parties for advertising targeting,
+        user profiling,
+        commercial assessment of learning abilities,
+        or commercial data product development.
       </p>
 
       <p>
-        Advertising SDKs may process
-        or share advertising-related
-        information according to their
-        respective privacy policies.
+        If users intentionally capture App screens
+        or provide information to external services
+        through supported sharing features,
+        such information may be independently processed
+        by external services selected by users.
       </p>
+
+      <h3>5.2 Advertising Services and Related Third Parties</h3>
+
+      <p>
+        Unity, Meta, and related advertising
+        technology partners may process or share
+        certain device information
+        and advertising-related technical information
+        for advertisement delivery,
+        performance measurement,
+        service operations, security,
+        and fraud prevention.
+      </p>
+
+      <p>
+        Such information may be shared
+        with advertisers, advertising technology partners,
+        affiliates, and service providers
+        subject to applicable laws
+        and their respective privacy policies.
+      </p>
+
+      <h3>5.3 Restrictions on Disclosure of Age Information</h3>
+
+      <p>
+        The Developer does not transmit
+        age signals received through
+        the Google Play Age Signals API
+        or age-related status confirmed within the App
+        to a separate Developer-operated server.
+      </p>
+
+      <p>
+        Such information is not directly provided
+        to Unity LevelPlay,
+        Meta Audience Network,
+        or other advertising networks.
+      </p>
+
+      <p>
+        Google Play Age Signals information
+        is not disclosed to other third parties
+        except where required by applicable law.
+      </p>
+
+      <p>
+        Age-related information is not sold,
+        rented, or provided as separate
+        commercial data products.
+      </p>
+
+      <h3>5.4 Legal Obligations and Lawful Requests</h3>
+
+      <p>
+        Information may be processed or disclosed
+        where required to comply with
+        applicable legal obligations
+        or lawful requests,
+        subject to applicable laws
+        and platform requirements,
+        and only to the extent that
+        the Developer actually possesses
+        the relevant information.
+      </p>
+
+      <!-- 6. RETENTION -->
 
       <h2>6. Data Retention and Deletion</h2>
 
+      <h3>6.1 Local Data Retention</h3>
+
       <p>
         Study records, D-Day schedules,
-        and settings may be
-        stored locally on the device.
+        session history, and other App preferences
+        may remain stored locally
+        until deleted by users
+        or removed with the App's data.
       </p>
+
+      <h3>6.2 Local Data Deletion</h3>
 
       <p>
         Users may manage or delete
-        these records using
-        available App functions
-        or Android application
-        storage settings.
+        locally stored information through:
+      </p>
+
+      <ul>
+        <li>Supported in-app study record deletion features.</li>
+        <li>Supported D-Day schedule deletion features.</li>
+        <li>Supported study session history deletion features.</li>
+        <li>Supported App preference reset features.</li>
+        <li>Clearing App data through Android settings.</li>
+        <li>Clearing App cache through Android settings.</li>
+        <li>Uninstalling the App.</li>
+      </ul>
+
+      <p>
+        Clearing cache alone may not remove
+        all saved study records,
+        schedules, or App preferences.
       </p>
 
       <p>
-        Uninstalling the App generally
-        removes locally stored App data.
+        Uninstalling the App generally removes
+        information stored in private App storage.
       </p>
 
       <p>
-        Some information may be
-        restored through operating
-        system backup features.
+        However, certain local information
+        may be restored depending on Android
+        backup and restoration settings.
       </p>
 
       <p>
-        Advertising providers
-        retain and delete data
-        according to their policies.
+        Information intentionally copied
+        or saved to external storage,
+        other applications, or external services
+        may remain in those locations
+        after the App is uninstalled.
       </p>
+
+      <p>
+        Because the Developer does not operate
+        a separate user data server
+        for storing study records,
+        locally deleted or lost information
+        cannot be directly recovered
+        from such a Developer-operated server.
+      </p>
+
+      <h3>6.3 Retention of Age-Related Information</h3>
+
+      <p>
+        Age-related information is processed locally
+        to the extent necessary
+        for compliance with applicable laws
+        and the provision of age-appropriate
+        App experiences.
+      </p>
+
+      <p>
+        Relevant age-related status information
+        may be maintained locally
+        for the period necessary
+        to apply protective measures.
+      </p>
+
+      <p>
+        The Developer does not operate
+        a separate external server
+        or user age database
+        for storing Google Play Age Signals information.
+      </p>
+
+      <h3>6.4 Third-Party Data Retention</h3>
+
+      <p>
+        Information independently processed by
+        Unity, Meta, Google,
+        and related service providers
+        is retained and deleted
+        in accordance with their respective
+        privacy policies, retention practices,
+        and applicable laws.
+      </p>
+
+      <p>
+        Clearing App data or uninstalling the App
+        does not necessarily delete information
+        already retained by third-party services.
+      </p>
+
+      <p>
+        Users may consult the relevant providers'
+        official privacy procedures
+        for third-party privacy-related requests.
+      </p>
+
+      <h3>6.5 User Accounts and Server Data</h3>
+
+      <p>
+        The App does not create separate
+        Developer-operated user accounts.
+      </p>
+
+      <p>
+        Accordingly, the App does not provide
+        an independent account deletion procedure
+        for Developer-operated user accounts.
+      </p>
+
+      <p>
+        Users may nevertheless exercise applicable
+        privacy rights concerning personal information
+        voluntarily provided when contacting
+        the Developer.
+      </p>
+
+      <!-- 7. SECURITY -->
 
       <h2>7. Data Security</h2>
 
+      <h3>7.1 Privacy Protection and Security Measures</h3>
+
       <p>
-        The Developer aims to
-        store study records
-        and schedules locally
-        wherever reasonably possible.
+        The Developer seeks to manage
+        study records and schedule information
+        locally on users' devices
+        and minimize unnecessary personal information
+        processing and permission requests.
       </p>
 
       <p>
-        Locally stored information
-        may benefit from
-        Android application storage
+        Local information may benefit from
+        supported security mechanisms,
+        including Android's app-specific storage
         and access controls.
       </p>
 
       <p>
-        No electronic storage
-        or transmission method
-        guarantees absolute security.
-      </p>
-
-      <h2>8. Children's Privacy</h2>
-
-      <p>
-        The App is a general-purpose
-        study and schedule utility
-        and is not designed
-        exclusively for children.
+        Communications with advertising
+        and related platform services
+        may use security mechanisms provided
+        by those services
+        and Android operating system safeguards.
       </p>
 
       <p>
-        The Developer does not
-        knowingly request or
-        directly collect
-        children's personal information.
-      </p>
-
-      <h2>9. International Data Processing</h2>
-
-      <p>
-        Unity and other advertising
-        providers may process
-        advertising-related data
-        outside the user's
-        country of residence.
+        No method of electronic storage
+        or internet communication
+        can guarantee complete protection
+        against every possible security risk.
       </p>
 
       <p>
-        Such processing is governed
-        by the relevant provider's
-        privacy policy and
-        applicable safeguards.
+        Data exposure or loss may arise from
+        device loss, malicious software,
+        operating system vulnerabilities,
+        storage failures, or user errors.
       </p>
 
-      <h2>10. User Rights</h2>
+      <p>
+        Users are encouraged to use appropriate
+        protective measures,
+        including device locking
+        and operating system and App security updates.
+      </p>
 
       <p>
-        Depending on applicable
-        privacy laws, users may
-        have rights to access,
-        correct, delete, restrict,
-        or object to the processing
+        This does not exclude privacy protection
+        obligations imposed on the Developer
+        by applicable law.
+      </p>
+
+      <h3>7.2 Learning Records and Sensitive Schedules</h3>
+
+      <p>
+        Study records or D-Day schedules
+        may contain school names,
+        examination information,
+        personal goals, or other personal details
+        voluntarily entered by users.
+      </p>
+
+      <p>
+        Users should exercise appropriate caution
+        when managing records on shared
+        or publicly accessible devices
+        to avoid unintended disclosure
         of personal information.
       </p>
 
       <p>
-        Users may manage locally
-        stored records and schedules
-        through App features
+        The Developer does not treat
+        user-entered records as official academic records
+        or verified educational institution records.
+      </p>
+
+      <h3>7.3 Privacy Policy Website</h3>
+
+      <p>
+        This Privacy Policy webpage may use
+        browser Local Storage to remember
+        the user's preferred Korean
+        or English display language.
+      </p>
+
+      <p>
+        This language preference is used solely
+        to maintain the display language
+        of this Privacy Policy
+        and is not used for advertising targeting,
+        user tracking, user profiling,
+        or commercial analytics.
+      </p>
+
+      <p>
+        This HTML document itself does not include
+        separate advertising or analytics scripts
+        for tracking users.
+      </p>
+
+      <p>
+        Users may remove the stored language preference
+        by clearing browser site data.
+      </p>
+
+      <p>
+        However, the website hosting provider
+        may process IP addresses
+        and technical access information
+        for website delivery, stability, and security.
+      </p>
+
+      <!-- 8. CHILDREN AND AGE SIGNALS -->
+
+      <h2>8. Children's and Underage Users' Privacy</h2>
+
+      <p>
+        The App is a general-purpose
+        study record and schedule management utility
+        and is not designed exclusively
+        for children.
+      </p>
+
+      <p>
+        However, because the App provides
+        learning management functionality
+        that may be used by students and underage users,
+        the Developer considers user safeguards
+        required by applicable laws
+        and platform requirements important.
+      </p>
+
+      <p>
+        The Developer does not intentionally require
+        children's names, contact details,
+        addresses, school information,
+        or other directly identifying personal information
+        to provide core study record functionality.
+      </p>
+
+      <p>
+        Additional requirements may apply
+        depending on the actual target audience,
+        content rating, distribution regions,
+        advertising service configurations,
+        applicable laws, Google Play Families policies,
+        and advertising service requirements.
+      </p>
+
+      <h3>8.1 Google Play Age Signals API</h3>
+
+      <p>
+        The App may use the Google Play Age Signals API
+        to support compliance with applicable laws
+        and the provision of
+        age-appropriate App experiences.
+      </p>
+
+      <p>
+        Age ranges, age-related status information,
+        and related signals provided by Google Play
+        are processed locally on the user's device
+        to the extent necessary for these purposes.
+      </p>
+
+      <p>
+        Availability and contents of age signals
+        may depend on the user's region,
+        Google Play account status,
+        platform settings, and applicable laws.
+      </p>
+
+      <h3>8.2 Age Checks and User Protection Measures</h3>
+
+      <p>
+        The App may restrict advertising functionality
+        based on age-related status
+        to protect underage users.
+      </p>
+
+      <p>
+        When a user is identified
+        as under 18 years of age,
+        or when required age confirmation
+        cannot be completed,
+        the App is designed to restrict
+        application-initiated advertising SDK
+        initialization calls,
+        advertisement requests,
+        and advertisement displays
+        while the restriction applies.
+      </p>
+
+      <p>
+        Appropriate safeguards may also apply
+        while age confirmation is pending,
+        when age signals are unavailable,
+        or when an error occurs
+        during the age confirmation process.
+      </p>
+
+      <p>
+        If age confirmation through Google Play
+        is unavailable, users may be asked
+        to confirm whether they are adults,
+        where permitted by applicable laws
+        and platform requirements.
+      </p>
+
+      <p>
+        Self-reported age confirmation
+        is based on information supplied by users
+        and does not replace separate
+        age verification procedures
+        required by applicable law.
+      </p>
+
+      <p>
+        Advertising availability in environments
+        where age confirmation is not required
+        may depend on applicable laws,
+        platform requirements,
+        and the App's protection settings.
+      </p>
+
+      <div class="notice">
+
+        <strong>
+          Advertising Restrictions and Core Learning Functionality
+        </strong>
+
+        <p>
+          When age confirmation is incomplete
+          or advertising functionality is restricted,
+          the following supported core features
+          are designed to remain available,
+          subject to applicable laws
+          and platform eligibility requirements:
+        </p>
+
+        <ul>
+          <li>Creating and managing study records.</li>
+          <li>Managing study sessions and study durations.</li>
+          <li>Managing D-Day schedules and goals.</li>
+          <li>Viewing existing study records.</li>
+          <li>Viewing supported learning record summaries.</li>
+          <li>Managing language and other preferences.</li>
+          <li>Other supported core features.</li>
+        </ul>
+
+        <p>
+          These safeguards are intended
+          to restrict advertising exposure
+          for underage users
+          and provide age-appropriate App experiences.
+        </p>
+
+        <p>
+          Advertising restrictions do not modify
+          the App's content rating,
+          legal minimum age requirements,
+          or applicable platform eligibility requirements.
+        </p>
+
+      </div>
+
+      <h3>
+        8.3 Purpose and Limitations
+        of Age-Related Information Use
+      </h3>
+
+      <div class="notice">
+
+        <strong>Purpose Limitation of Age-Related Information</strong>
+
+        <p>
+          The Developer processes age-related information
+          received through the Google Play Age Signals API
+          solely for compliance with applicable laws
+          and the provision of age-appropriate
+          App experiences,
+          and does not use such information
+          for any other purpose.
+        </p>
+
+        <p>
+          The App's age-related protective measures
+          include restrictions on advertising exposure
+          for underage users,
+          as described in Section 8.2.
+        </p>
+
+        <p>
+          Such age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, tracking, user profiling,
+          analytics, or other unrelated commercial purposes.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer applies the following
+        privacy principles when processing
+        age-related information:
+      </p>
+
+      <ul>
+
+        <li>
+          No direct collection of exact dates of birth,
+          government identification numbers,
+          identity documents,
+          or photographs of identity documents
+          for age confirmation.
+        </li>
+
+        <li>
+          No transmission of age signals
+          to a separate Developer-operated server.
+        </li>
+
+        <li>
+          No separate user age database
+          for storing age signals.
+        </li>
+
+        <li>
+          No direct provision of age signals
+          or age-related status information
+          to Unity LevelPlay,
+          Meta Audience Network,
+          or other advertising networks.
+        </li>
+
+        <li>
+          No disclosure of age signals
+          to other third parties except
+          where required by applicable law.
+        </li>
+
+        <li>
+          No use of age signals
+          for advertising targeting
+          or personalized advertisement selection.
+        </li>
+
+        <li>
+          No use of age signals
+          for marketing, user tracking,
+          or user profiling.
+        </li>
+
+        <li>
+          No use of age signals
+          for general service analytics,
+          user behavior analytics,
+          or usage statistics.
+        </li>
+
+        <li>
+          No use of age signals
+          to analyze advertising revenue,
+          click-through rates,
+          or advertising performance by age group.
+        </li>
+
+        <li>
+          No use of age signals
+          for advertising revenue optimization
+          or commercial user segmentation.
+        </li>
+
+        <li>
+          No use of age signals
+          to commercially optimize
+          advertising frequency,
+          advertisement placement,
+          or advertising profitability.
+        </li>
+
+        <li>
+          No sale, rental, or provision
+          of age signals as separate
+          commercial data products.
+        </li>
+
+        <li>
+          No combination of age signals
+          with study records, study durations,
+          session history, D-Day schedules,
+          or learning goals
+          to create commercial user profiles.
+        </li>
+
+        <li>
+          No use of age signals
+          to assess or infer learning abilities,
+          academic achievement, intellectual abilities,
+          or the likelihood of passing examinations.
+        </li>
+
+        <li>
+          No use of age signals
+          to commercially infer users' schools,
+          grade levels, enrollment status,
+          or educational levels.
+        </li>
+
+        <li>
+          No use of age signals
+          to commercially alter or manipulate
+          study records, study durations,
+          D-Day calculations, or session history.
+        </li>
+
+        <li>
+          No use of age signals
+          to analyze purchasing likelihood,
+          advertising response likelihood,
+          or commercial consumption preferences.
+        </li>
+
+        <li>
+          No use of age signals
+          for AI model training
+          or commercial data product development.
+        </li>
+
+        <li>
+          No use of age signals as proof
+          of legal identity,
+          official academic enrollment status,
+          or educational institution eligibility.
+        </li>
+
+        <li>
+          Processing of age-related information
+          is limited to what is necessary
+          for legal compliance
+          and age-appropriate user protection.
+        </li>
+
+      </ul>
+
+      <h3>
+        8.4 Separation of Age Confirmation
+        and Advertising Consent
+      </h3>
+
+      <p>
+        Age confirmation and age-related safeguards
+        are distinct from consent procedures
+        relating to advertising data processing.
+      </p>
+
+      <p>
+        Confirmation of adult status
+        does not satisfy separate
+        advertising-related consent requirements
+        imposed by applicable law.
+      </p>
+
+      <p>
+        Where applicable law requires
+        prior consent, opt-out mechanisms,
+        or other privacy choices,
+        those requirements and users' choices
+        must be respected.
+      </p>
+
+      <h3>8.5 Parents and Legal Guardians</h3>
+
+      <p>
+        Parents and legal guardians may use
+        available Android and Google Play
+        parental controls and access restrictions.
+      </p>
+
+      <p>
+        Parents and guardians may guide
+        children and underage users
+        to avoid entering unnecessary
+        personal information
+        in study records or schedules.
+      </p>
+
+      <p>
+        Concerns regarding children's
+        or underage users' personal information
+        may be submitted through
+        the Developer contact information
+        described in Section 14.
+      </p>
+
+      <p>
+        Where relevant concerns are identified,
+        the Developer will review appropriate measures
+        in accordance with applicable laws
+        and available procedures.
+      </p>
+
+      <h3>8.6 Official Google Privacy Resources</h3>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API Documentation
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- 9. INTERNATIONAL PROCESSING -->
+
+      <h2>9. International Data Processing</h2>
+
+      <p>
+        Global service providers,
+        including Unity, Meta, and Google,
+        may process relevant information
+        outside the user's country of residence
+        in accordance with their respective
+        privacy policies and applicable laws.
+      </p>
+
+      <p>
+        Such providers may use servers,
+        affiliates, or related service providers
+        located in other countries.
+      </p>
+
+      <p>
+        Information regarding processing locations,
+        international transfer arrangements,
+        retention periods, and safeguards
+        may be available through the providers'
+        official privacy resources.
+      </p>
+
+      <p>
+        The Developer does not internationally transmit
+        users' study records, D-Day schedules,
+        session history, learning goals,
+        or Google Play Age Signals information
+        for storage on a separate
+        Developer-operated server.
+      </p>
+
+      <p>
+        Where applicable laws require
+        separate notice or consent
+        for international transfers,
+        those requirements apply.
+      </p>
+
+      <!-- 10. USER RIGHTS -->
+
+      <h2>10. User Rights</h2>
+
+      <p>
+        Depending on applicable privacy laws,
+        users may have rights to:
+      </p>
+
+      <ul>
+        <li>Access information about personal data processing.</li>
+        <li>Request correction or deletion of personal information.</li>
+        <li>Restrict or object to processing.</li>
+        <li>Withdraw consent where processing is based on consent.</li>
+        <li>Request data portability where applicable.</li>
+        <li>Submit complaints to competent privacy authorities.</li>
+      </ul>
+
+      <p>
+        Specific privacy rights and procedures
+        may depend on the user's country or region
+        and applicable laws.
+      </p>
+
+      <p>
+        Users may manage locally stored
+        study records, D-Day schedules,
+        and other local information
+        through supported App features
         or Android settings.
       </p>
 
       <p>
-        For advertising-related data,
-        please consult the
-        relevant provider's
-        privacy policy and
-        privacy request procedures.
+        For information processed by the Developer,
+        users may exercise applicable rights
+        or submit inquiries using the Developer
+        contact information described in Section 14.
       </p>
+
+      <p>
+        For information independently processed
+        by advertising services,
+        users may consult the relevant providers'
+        privacy policies
+        and official privacy request procedures.
+      </p>
+
+      <!-- 11. COPYRIGHT -->
 
       <h2>11. Copyright and Intellectual Property</h2>
 
+      <h3>11.1 Developer Intellectual Property</h3>
+
       <p>
-        Original App content,
-        interface elements,
-        graphics, and design
-        may be protected by
-        applicable copyright and
-        intellectual property laws.
+        Rights in original software code,
+        user interfaces, designs, icons,
+        graphics, wording,
+        and other original materials
+        independently created for the App
+        and this webpage belong to JCraft Studio
+        or their lawful rights holders.
       </p>
 
       <p>
         Unauthorized reproduction,
-        redistribution, or
-        commercial use may infringe
+        redistribution, or commercial use
+        of original materials may infringe
         intellectual property rights
-        unless permitted by law.
+        unless permitted by applicable law
+        or relevant licenses.
       </p>
 
-      <h2>12. Disclaimer</h2>
+      <h3>11.2 User-Generated Records</h3>
 
       <p>
-        The App is a general-purpose
-        study record and
-        scheduling utility.
-      </p>
-
-      <p>
-        To the extent permitted
-        by applicable law,
-        the Developer does not
-        guarantee uninterrupted service,
-        absolute accuracy,
-        or fitness for a
-        particular purpose.
+        The Developer does not claim
+        separate ownership of study records,
+        session history, learning goals,
+        or D-Day schedules
+        entered or generated by users.
       </p>
 
       <p>
-        Users are encouraged
-        to maintain backups
-        of important study records
-        and schedules.
-      </p>
-
-      <h2>13. Changes to This Policy</h2>
-
-      <p>
-        This Privacy Policy may be
-        updated to reflect changes
-        in laws, application features,
-        advertising services,
-        or data processing practices.
+        Users must respect third-party copyrights,
+        privacy rights, and other applicable rights
+        concerning content they enter or use.
       </p>
 
       <p>
-        Material changes will be
-        communicated where required
-        by applicable laws and
-        may be reflected through
-        an updated revision date.
+        The Developer does not claim
+        exclusive ownership of general study recording methods,
+        learning time management methods,
+        calendar systems, D-Day calculation principles,
+        or general scheduling concepts themselves.
       </p>
+
+      <h3>11.3 Third-Party Technologies and Trademarks</h3>
+
+      <p>
+        Flutter, Android, Google Play,
+        Unity, Unity LevelPlay, Unity Ads,
+        Unity AdQuality, Meta,
+        Meta Audience Network,
+        and other third-party technologies
+        and trademarks remain the property
+        of their respective lawful rights holders
+        and are subject to applicable licenses.
+      </p>
+
+      <p>
+        References to third-party technologies
+        and services are intended to identify
+        relevant technologies, compatibility,
+        or services.
+      </p>
+
+      <p>
+        Unless expressly stated,
+        such references do not imply
+        official affiliation,
+        approval, endorsement, or sponsorship.
+      </p>
+
+      <!-- 12. DISCLAIMER -->
+
+      <h2>12. Disclaimer and Usage Notices</h2>
+
+      <h3>12.1 General-Purpose Learning Management Tool</h3>
+
+      <p>
+        The App is a general-purpose utility
+        designed to support study records,
+        learning duration management,
+        and schedule management.
+      </p>
+
+      <p>
+        It is not an official educational
+        enrollment management system,
+        examination registration system,
+        academic grading system,
+        or certified educational assessment service.
+      </p>
+
+      <p>
+        Unless expressly stated,
+        the App does not represent
+        and is not officially affiliated with
+        any school, university,
+        education authority, government authority,
+        examination administrator,
+        or educational service provider.
+      </p>
+
+      <h3>12.2 Accuracy of Study Durations and Session Records</h3>
+
+      <p>
+        Study durations and session records
+        may be managed based on user inputs,
+        App execution states,
+        device time information,
+        and operating system environments.
+      </p>
+
+      <p>
+        Differences in recorded
+        or displayed results may arise from:
+      </p>
+
+      <ul>
+        <li>Incorrect information entered by users.</li>
+        <li>Failure to start or stop study sessions.</li>
+        <li>Forced termination of the App.</li>
+        <li>Android background execution restrictions.</li>
+        <li>Power-saving modes and battery management settings.</li>
+        <li>Device restarts or shutdowns.</li>
+        <li>Changes to system date and time.</li>
+        <li>Time zone and daylight-saving time changes.</li>
+        <li>Storage errors and data loss.</li>
+        <li>Other technical errors or compatibility issues.</li>
+      </ul>
+
+      <p>
+        Study durations displayed by the App
+        do not constitute objective proof
+        of the time users actually concentrated on learning
+        or their level of understanding
+        of educational materials.
+      </p>
+
+      <h3>12.3 D-Day and Examination Schedule Notices</h3>
+
+      <div class="warning">
+
+        <strong>
+          Verify Important Examination Dates
+          Using Official Sources
+        </strong>
+
+        <p>
+          D-Day calculation results may be based on
+          target dates entered by users,
+          device date and time settings,
+          time zones, and the App's calculation methods.
+        </p>
+
+        <p>
+          Differences from actual schedules
+          may arise from incorrect date inputs,
+          changes to device time settings,
+          time zone differences,
+          date calculation conventions,
+          or technical errors.
+        </p>
+
+        <p>
+          Users should prioritize official announcements
+          and instructions from relevant authorities
+          for examination registration deadlines,
+          examination dates, admission schedules,
+          submission deadlines,
+          and other important schedules.
+        </p>
+
+        <p>
+          D-Day displays provided by the App
+          do not guarantee official examination dates
+          or examination registration availability.
+        </p>
+
+      </div>
+
+      <h3>12.4 Learning Outcomes and Goal Achievement</h3>
+
+      <p>
+        The App is intended to assist users
+        with learning plans
+        and personal record management.
+      </p>
+
+      <p>
+        The Developer does not guarantee
+        that use of the App will result in
+        improved grades, successful examinations,
+        admission to educational institutions,
+        professional qualifications,
+        achievement of learning goals,
+        or other particular academic outcomes.
+      </p>
+
+      <p>
+        Study durations and record summaries
+        provided by the App do not replace
+        professional educational assessments,
+        psychological assessments,
+        or assessments of intellectual abilities.
+      </p>
+
+      <h3>12.5 Data Backups and Record Management</h3>
+
+      <p>
+        Users are encouraged to maintain
+        separate records or appropriate backups
+        of important study records,
+        examination schedules,
+        and other important information.
+      </p>
+
+      <p>
+        Where the App supports backup
+        or export functionality,
+        users may use such features.
+      </p>
+
+      <p>
+        Locally stored records may be lost
+        due to clearing App data,
+        uninstalling the App,
+        changing devices, device failures,
+        or operating system backup
+        and restoration conditions.
+      </p>
+
+      <h3>12.6 User Responsibilities and Developer Liability</h3>
+
+      <p>
+        Users must respect applicable laws
+        and third-party rights
+        when using the App
+        and consider its technical limitations.
+      </p>
+
+      <p>
+        Responsibility for losses or disputes
+        arising from the following circumstances
+        is determined under applicable laws
+        and the specific causes
+        of the relevant incident:
+      </p>
+
+      <ul>
+        <li>Incorrect study records entered by users.</li>
+        <li>Failure to start or stop study sessions.</li>
+        <li>Incorrect D-Day target date inputs.</li>
+        <li>Failure to verify examination dates or submission deadlines.</li>
+        <li>Incorrect device time or time zone settings.</li>
+        <li>Deletion or loss of local study records.</li>
+        <li>Device failures and operating system errors.</li>
+        <li>External advertising service or network disruptions.</li>
+        <li>Improper use of App records as official academic documentation.</li>
+        <li>Other technical errors and environmental differences.</li>
+      </ul>
+
+      <p>
+        To the extent permitted by applicable law,
+        the App is provided on an
+        "as is" and "as available" basis.
+      </p>
+
+      <p>
+        The Developer does not guarantee
+        that the App will operate without errors
+        on every device or in every environment,
+        or that all records and schedules
+        will be suitable for a particular purpose.
+      </p>
+
+      <p>
+        Developer liability may be limited
+        only to the extent permitted
+        by applicable law.
+      </p>
+
+      <p>
+        Nothing in this Privacy Policy
+        excludes or limits user rights,
+        mandatory privacy obligations,
+        or Developer liability
+        that cannot lawfully be excluded or restricted.
+      </p>
+
+      <!-- 13. POLICY CHANGES -->
+
+      <h2>13. Changes to This Privacy Policy</h2>
+
+      <p>
+        This Privacy Policy may be updated
+        to reflect changes including:
+      </p>
+
+      <ul>
+        <li>Applicable privacy and data protection laws.</li>
+        <li>Google Play policies and platform requirements.</li>
+        <li>Study record and learning management functionality.</li>
+        <li>D-Day scheduling and calculation methods.</li>
+        <li>Study session and study duration management.</li>
+        <li>Local data storage practices.</li>
+        <li>Advertising SDKs and advertising networks.</li>
+        <li>Advertising formats and display methods.</li>
+        <li>Age-related information processing practices.</li>
+        <li>Age-related protective measures.</li>
+        <li>App permissions and personal information processing.</li>
+        <li>External services and platform configurations.</li>
+      </ul>
+
+      <p>
+        Updated versions of this Privacy Policy
+        will be published on this page
+        with a revised update date.
+      </p>
+
+      <p>
+        Where required by applicable law,
+        material changes must involve
+        appropriate additional notice
+        or consent procedures.
+      </p>
+
+      <p>
+        If future versions introduce
+        separate Developer-operated servers,
+        user accounts, cloud backups,
+        learning record synchronization,
+        analytics tools,
+        or additional data collection functionality,
+        this Privacy Policy will be reviewed
+        and updated to reflect
+        actual information processing practices.
+      </p>
+
+      <p>
+        If actual information processing,
+        advertising SDK configurations,
+        age-related safeguards,
+        or App permissions change,
+        applicable Google Play Data safety disclosures
+        will also be reviewed and updated
+        to reflect the actual App configuration.
+      </p>
+
+      <p>
+        This revision reflects
+        the Unity LevelPlay and
+        Meta Audience Network advertising configuration,
+        Google Play Age Signals API,
+        purpose limitation of age-related information,
+        privacy protection of learning records,
+        international data processing,
+        user privacy rights,
+        and the scope of Developer liability.
+      </p>
+
+      <p class="date">
+        Previous Update: November 16, 2026
+      </p>
+
+      <p>
+        <strong>
+          Last Updated: December 4, 2026
+        </strong>
+      </p>
+
+      <!-- 14. CONTACT -->
 
       <h2>14. Developer Information and Contact</h2>
 
+      <div class="service-box">
+
+        <strong>Developer Information</strong>
+
+        <p>
+          Developer: JCraft Studio
+        </p>
+
+        <p>
+          App: Study Records &amp; D-Day Management
+        </p>
+
+        <p>
+          For questions concerning
+          this Privacy Policy,
+          personal information processing,
+          local data deletion,
+          advertising privacy,
+          or age-related safeguards,
+          please use the Developer contact information
+          displayed on the App's
+          Google Play Store listing.
+        </p>
+
+        <p>
+          Google Play Store →
+          Relevant App listing →
+          App support or Developer contact
+        </p>
+
+        <p>
+          Current Developer information
+          and the email address for privacy inquiries
+          are available on the relevant
+          Google Play Store listing.
+        </p>
+
+      </div>
+
       <p>
-        <strong>Developer:</strong>
-        JCraft Studio
+        The Developer contact information
+        may also be used for inquiries concerning:
+      </p>
+
+      <ul>
+        <li>This Privacy Policy.</li>
+        <li>Study records and learning data processing.</li>
+        <li>D-Day schedules and learning goal management.</li>
+        <li>Local data management and deletion.</li>
+        <li>Exercise of applicable privacy rights.</li>
+        <li>Advertising-related privacy concerns.</li>
+        <li>Age-related information and safeguards.</li>
+        <li>Children's and underage users' privacy.</li>
+        <li>Study duration and D-Day calculation errors.</li>
+        <li>App functionality and technical errors.</li>
+        <li>Copyright and other rights-related concerns.</li>
+      </ul>
+
+      <p>
+        Contact information and inquiry contents
+        voluntarily provided by users
+        may be processed to the extent necessary
+        to respond to inquiries
+        and fulfill applicable legal obligations.
       </p>
 
       <p>
-        For privacy-related
-        inquiries or other questions,
-        please refer to the
-        Developer Contact information
-        displayed on the App's
-        Google Play Store listing.
+        Inquiry contents and related personal information
+        may be retained for the period necessary
+        to respond to inquiries
+        and comply with applicable legal obligations.
+      </p>
+
+      <p>
+        Users should avoid sending unnecessary
+        personal information,
+        government identification numbers,
+        account passwords, financial information,
+        sensitive academic information,
+        or another person's personal information
+        when submitting inquiries.
+      </p>
+
+      <p>
+        For information independently processed
+        by Unity, Meta, Google,
+        or other third-party providers,
+        users may consult the relevant providers'
+        official privacy request procedures.
+      </p>
+
+      <p class="muted">
+        This Privacy Policy describes
+        the App's information processing
+        and privacy practices
+        and does not restrict user privacy rights
+        guaranteed by applicable laws.
       </p>
 
       <a class="top-link" href="#top">
@@ -1256,87 +5395,306 @@
       </a>
 
     </div>
+
   </section>
 
+  <!-- ================================== -->
+  <!-- FOOTER                             -->
+  <!-- ================================== -->
+
   <footer class="footer">
-    © 2026 JCraft Studio. All rights reserved.
+
+    <p>
+      <strong>JCraft Studio</strong>
+    </p>
+
+    <p>
+      Study Records &amp; D-Day Management
+    </p>
+
+    <p>
+      공부 기록 및 D-Day 관리
+    </p>
+
+    <p>
+      Privacy Policy · 개인정보처리방침
+    </p>
+
+    <p>
+      Last Updated / 최종 수정일: 2026-12-04
+    </p>
+
+    <p>
+      &copy; <span id="current-year">2026</span>
+      JCraft Studio. All rights reserved.
+    </p>
+
+    <a
+      class="top-link"
+      href="#top"
+      data-ko="맨 위로 이동"
+      data-en="Back to top">
+      맨 위로 이동
+    </a>
+
   </footer>
 
-</div>
+</main>
+
+<!-- ================================== -->
+<!-- LANGUAGE SWITCHING                 -->
+<!-- ================================== -->
 
 <script>
 (function () {
+
   "use strict";
 
-  const ko = document.getElementById("privacy-ko");
-  const en = document.getElementById("privacy-en");
+  const STORAGE_KEY =
+    "study_privacy_language";
 
-  const btnKo = document.getElementById("btn-ko");
-  const btnEn = document.getElementById("btn-en");
+  const supportedLanguages =
+    ["ko", "en"];
 
-  const STORAGE_KEY = "study_privacy_language";
+  const koreanSection =
+    document.getElementById("privacy-ko");
 
-  function setLanguage(language) {
-    const isKorean = language === "ko";
+  const englishSection =
+    document.getElementById("privacy-en");
 
-    ko.hidden = !isKorean;
-    en.hidden = isKorean;
+  const koreanButton =
+    document.getElementById("btn-ko");
 
-    btnKo.classList.toggle("active", isKorean);
-    btnEn.classList.toggle("active", !isKorean);
+  const englishButton =
+    document.getElementById("btn-en");
 
-    btnKo.setAttribute(
-      "aria-pressed",
-      String(isKorean)
-    );
+  const sections = {
+    ko: koreanSection,
+    en: englishSection
+  };
 
-    btnEn.setAttribute(
-      "aria-pressed",
-      String(!isKorean)
-    );
+  const buttons = {
+    ko: koreanButton,
+    en: englishButton
+  };
+
+  function setLanguage(language, savePreference) {
+
+    const selectedLanguage =
+      supportedLanguages.includes(language)
+        ? language
+        : "en";
 
     document.documentElement.lang =
-      isKorean ? "ko" : "en";
+      selectedLanguage;
+
+    supportedLanguages.forEach(function (key) {
+
+      const active =
+        key === selectedLanguage;
+
+      sections[key].hidden =
+        !active;
+
+      sections[key].setAttribute(
+        "aria-hidden",
+        String(!active)
+      );
+
+      buttons[key].classList.toggle(
+        "active",
+        active
+      );
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+
+    });
+
+    document.querySelectorAll(
+      "[data-ko][data-en]"
+    ).forEach(function (element) {
+
+      const translatedText =
+        element.dataset[selectedLanguage];
+
+      if (translatedText) {
+
+        element.textContent =
+          translatedText;
+
+      }
+
+    });
+
+    document.title =
+      selectedLanguage === "ko"
+        ? "개인정보처리방침 | 공부 기록 및 D-Day 관리"
+        : "Privacy Policy | Study Records & D-Day Management";
+
+    if (savePreference) {
+
+      try {
+
+        localStorage.setItem(
+          STORAGE_KEY,
+          selectedLanguage
+        );
+
+      } catch (error) {
+
+        // Language switching remains available
+        // when browser storage is unavailable.
+
+      }
+
+    }
+
+  }
+
+  function getHashLanguage() {
+
+    const hash =
+      window.location.hash
+        .replace(/^#/, "")
+        .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "privacy-ko"
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "privacy-en"
+    ) {
+      return "en";
+    }
+
+    return null;
+
+  }
+
+  function resolveInitialLanguage() {
+
+    const hashLanguage =
+      getHashLanguage();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
 
     try {
-      localStorage.setItem(
-        STORAGE_KEY,
-        language
-      );
+
+      const savedLanguage =
+        localStorage.getItem(STORAGE_KEY);
+
+      if (
+        supportedLanguages.includes(
+          savedLanguage
+        )
+      ) {
+        return savedLanguage;
+      }
+
     } catch (error) {
-      // Local storage may be unavailable.
+
+      // Ignore unavailable browser storage.
+
     }
+
+    const browserLanguage = (
+      navigator.language ||
+      navigator.userLanguage ||
+      "en"
+    ).toLowerCase();
+
+    return browserLanguage.startsWith("ko")
+      ? "ko"
+      : "en";
+
   }
 
-  btnKo.addEventListener("click", function () {
-    setLanguage("ko");
-  });
+  function handleLanguageSelection(language) {
 
-  btnEn.addEventListener("click", function () {
-    setLanguage("en");
-  });
+    setLanguage(language, true);
 
-  let savedLanguage = null;
+    const hashLanguage =
+      getHashLanguage();
 
-  try {
-    savedLanguage =
-      localStorage.getItem(STORAGE_KEY);
-  } catch (error) {
-    savedLanguage = null;
+    if (
+      hashLanguage &&
+      hashLanguage !== language
+    ) {
+
+      try {
+
+        history.replaceState(
+          null,
+          "",
+          "#privacy-" + language
+        );
+
+      } catch (error) {
+
+        // Language switching remains available.
+
+      }
+
+    }
+
   }
 
-  if (savedLanguage !== "ko" &&
-      savedLanguage !== "en") {
-    const browserLanguage =
-      (navigator.language || "en").toLowerCase();
+  koreanButton.addEventListener(
+    "click",
+    function () {
 
-    savedLanguage =
-      browserLanguage.startsWith("ko")
-        ? "ko"
-        : "en";
-  }
+      handleLanguageSelection("ko");
 
-  setLanguage(savedLanguage);
+    }
+  );
+
+  englishButton.addEventListener(
+    "click",
+    function () {
+
+      handleLanguageSelection("en");
+
+    }
+  );
+
+  window.addEventListener(
+    "hashchange",
+    function () {
+
+      const hashLanguage =
+        getHashLanguage();
+
+      if (hashLanguage) {
+
+        setLanguage(
+          hashLanguage,
+          false
+        );
+
+      }
+
+    }
+  );
+
+  document.getElementById(
+    "current-year"
+  ).textContent =
+    new Date().getFullYear();
+
+  setLanguage(
+    resolveInitialLanguage(),
+    false
+  );
 
 })();
 </script>
