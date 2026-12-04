@@ -1,29 +1,67 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+        content="Privacy Policy for JCraft Studio Vehicle Maintenance App. Available in Korean and English.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
 
-  <meta
-    name="description"
-    content="Privacy Policy for JCraft Studio Vehicle Maintenance App"
-  />
-
-  <title>Privacy Policy / 개인정보처리방침</title>
+  <title>Privacy Policy | Vehicle Maintenance</title>
 
   <style>
-    body {
-      margin: 0;
-      padding: 0;
-      background: #f5f7fb;
-      color: #1f2937;
-      font-family: Arial, "Noto Sans KR", sans-serif;
-      line-height: 1.7;
-      word-break: keep-all;
+    :root {
+      color-scheme: light;
+
+      --background: #f5f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text: #1f2937;
+      --heading: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+
+      --primary: #0f4c81;
+      --link: #2563eb;
+      --link-hover: #1d4ed8;
+
+      --notice: #eff6ff;
+      --notice-border: #bfdbfe;
+      --notice-text: #1e40af;
+
+      --warning: #fff8e7;
+      --warning-border: #f2d49b;
+      --warning-text: #80571d;
+
+      --shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
     }
 
     * {
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+
+      background: var(--background);
+      color: var(--text);
+
+      font-family:
+        Arial,
+        "Noto Sans KR",
+        "Malgun Gothic",
+        sans-serif;
+
+      line-height: 1.75;
+      word-break: keep-all;
+      overflow-wrap: break-word;
     }
 
     .container {
@@ -33,90 +71,328 @@
     }
 
     .card {
-      background: #ffffff;
+      background: var(--surface);
       border-radius: 18px;
       padding: 24px;
       margin-bottom: 20px;
-      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
-      border: 1px solid #e5e7eb;
+
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .brand-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 54px;
+      height: 54px;
+      flex-shrink: 0;
+
+      border-radius: 16px;
+
+      background: linear-gradient(
+        135deg,
+        #0f4c81,
+        #2563eb
+      );
+
+      color: #ffffff;
+      font-size: 27px;
+
+      box-shadow:
+        0 5px 16px rgba(15, 76, 129, 0.15);
+    }
+
+    .brand-name {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--heading);
+    }
+
+    .developer-name {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 4px;
     }
 
     h1 {
-      margin-top: 0;
+      margin: 0 0 14px;
       font-size: 28px;
-      color: #111827;
+      line-height: 1.4;
+      color: var(--heading);
+      letter-spacing: -0.025em;
     }
 
     h2 {
-      margin-top: 0;
-      color: #0f4c81;
+      margin-top: 34px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+
+      color: var(--primary);
       font-size: 20px;
+      line-height: 1.45;
+
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2:first-child {
+      margin-top: 0;
     }
 
     h3 {
       font-size: 16px;
-      color: #1f2937;
-      margin-top: 22px;
+      color: var(--text);
+      margin-top: 24px;
+      margin-bottom: 10px;
+      line-height: 1.5;
     }
 
-    p, li {
+    p,
+    li {
       font-size: 15px;
     }
 
+    p {
+      margin: 10px 0 14px;
+    }
+
     ul {
-      padding-left: 20px;
+      padding-left: 22px;
+      margin: 12px 0 16px;
     }
 
     li {
-      margin-bottom: 5px;
-    }
-
-    .lang-label {
-      display: inline-block;
-      padding: 6px 10px;
-      background: #e0f2fe;
-      color: #0f4c81;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: bold;
-      margin-bottom: 12px;
-    }
-
-    .notice {
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      border-radius: 12px;
-      padding: 16px;
-      margin: 16px 0;
-    }
-
-    .notice strong {
-      color: #1d4ed8;
-    }
-
-    .date {
-      color: #6b7280;
-      font-size: 13px;
-    }
-
-    .footer {
-      text-align: center;
-      color: #6b7280;
-      font-size: 13px;
-      padding: 10px 0 24px;
+      margin-bottom: 8px;
     }
 
     a {
-      color: #2563eb;
-      text-decoration: none;
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
       overflow-wrap: anywhere;
     }
 
     a:hover {
-      text-decoration: underline;
+      color: var(--link-hover);
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 4px;
+    }
+
+    .lang-label {
+      display: inline-block;
+
+      padding: 6px 10px;
+
+      background: #e0f2fe;
+      color: var(--primary);
+
+      border-radius: 999px;
+
+      font-size: 12px;
+      font-weight: bold;
+
+      margin-bottom: 12px;
+    }
+
+    .notice,
+    .warning,
+    .service-box {
+      border-radius: 12px;
+      padding: 16px;
+      margin: 18px 0;
+    }
+
+    .notice {
+      background: var(--notice);
+      border: 1px solid var(--notice-border);
+      color: var(--notice-text);
+    }
+
+    .notice > strong {
+      color: var(--link-hover);
+    }
+
+    .warning {
+      background: var(--warning);
+      border: 1px solid var(--warning-border);
+      color: var(--warning-text);
+    }
+
+    .warning > strong {
+      color: var(--warning-text);
+    }
+
+    .service-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+
+    .notice > strong,
+    .warning > strong,
+    .service-box > strong {
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .notice p:last-child,
+    .warning p:last-child,
+    .service-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .notice ul:last-child,
+    .warning ul:last-child,
+    .service-box ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .date,
+    .muted {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .langbar {
+      display: flex;
+      gap: 10px;
+
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+
+      padding: 6px;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+
+    .lang-button {
+      flex: 1;
+
+      padding: 11px 16px;
+      border: 0;
+      border-radius: 8px;
+
+      background: transparent;
+      color: var(--text);
+
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+
+      cursor: pointer;
+
+      transition:
+        background 0.2s ease,
+        color 0.2s ease;
+    }
+
+    .lang-button:hover {
+      background: #e0f2fe;
+    }
+
+    .lang-button.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+
+      border: 1px solid var(--border);
+      border-radius: 12px;
+
+      margin: 18px 0;
+    }
+
+    table {
+      width: 100%;
+      min-width: 500px;
+      border-collapse: collapse;
+      background: var(--surface);
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+
+      border-bottom: 1px solid var(--border);
+
+      text-align: left;
+      vertical-align: top;
+
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    th {
+      background: var(--notice);
+      color: var(--notice-text);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    code {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+
+      padding: 3px 6px;
+      border-radius: 5px;
+
+      font-family:
+        Consolas,
+        Monaco,
+        monospace;
+
+      font-size: 13px;
+      color: var(--primary);
+
+      overflow-wrap: anywhere;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 10px 0 24px;
+    }
+
+    .footer p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 6px 0;
+    }
+
+    .top-link {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    [hidden] {
+      display: none !important;
     }
 
     @media (max-width: 600px) {
+      body {
+        word-break: normal;
+      }
+
       .container {
         padding: 12px;
       }
@@ -134,767 +410,5867 @@
         font-size: 19px;
       }
 
-      p, li {
+      h3 {
+        font-size: 16px;
+      }
+
+      p,
+      li {
         font-size: 14px;
+      }
+
+      .notice,
+      .warning,
+      .service-box {
+        padding: 14px;
+      }
+
+      .brand-icon {
+        width: 48px;
+        height: 48px;
+      }
+
+      .lang-button {
+        padding: 11px 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .lang-button {
+        transition: none;
+      }
+    }
+
+    @media print {
+      :root {
+        --background: #ffffff;
+        --surface: #ffffff;
+        --surface-soft: #f5f5f5;
+        --text: #222222;
+        --heading: #111111;
+        --muted: #555555;
+        --border: #dddddd;
+
+        --notice: #f5f5f5;
+        --notice-border: #dddddd;
+        --notice-text: #222222;
+
+        --warning: #ffffff;
+        --warning-border: #dddddd;
+        --warning-text: #222222;
+
+        --shadow: none;
+      }
+
+      .container {
+        max-width: none;
+        padding: 0;
+      }
+
+      .card {
+        border: 0;
+        box-shadow: none;
+        padding: 0;
+      }
+
+      .langbar,
+      .brand-icon,
+      .top-link {
+        display: none;
+      }
+
+      h1,
+      h2,
+      h3 {
+        break-after: avoid;
+      }
+
+      table {
+        min-width: 0;
+      }
+
+      th,
+      td {
+        padding: 8px;
+        font-size: 11px;
+      }
+
+      a {
+        color: #222222;
       }
     }
   </style>
+
+  <noscript>
+    <style>
+      .langbar {
+        display: none;
+      }
+    </style>
+  </noscript>
 </head>
 
 <body>
 
-  <div class="container">
+<main class="container" id="top">
 
-    <!-- Header -->
-    <div class="card">
-      <h1>Privacy Policy / 개인정보처리방침</h1>
+  <!-- ================================== -->
+  <!-- HEADER                             -->
+  <!-- ================================== -->
 
-      <p>
-        This policy explains how the vehicle maintenance
-        application handles user information and
-        third-party advertising services.
-      </p>
+  <header class="card">
 
-      <p>
-        본 개인정보처리방침은 차량 소모품 관리 앱의
-        사용자 정보 처리 방식 및 제3자 광고 서비스
-        이용에 관한 내용을 설명합니다.
-      </p>
+    <div class="brand">
 
-      <p class="date">
-        Last updated / 최종 수정일: November 16, 2026
-      </p>
+      <div class="brand-icon" aria-hidden="true">
+        🚗
+      </div>
+
+      <div>
+
+        <div
+          class="brand-name"
+          data-ko="차량 소모품 관리"
+          data-en="Vehicle Maintenance">
+          차량 소모품 관리
+        </div>
+
+        <div class="developer-name">
+          JCraft Studio
+        </div>
+
+      </div>
+
     </div>
 
-    <!-- English -->
-    <div class="card">
+    <h1
+      data-ko="개인정보처리방침"
+      data-en="Privacy Policy">
+      Privacy Policy / 개인정보처리방침
+    </h1>
 
-      <div class="lang-label">English</div>
+    <p
+      data-ko="본 개인정보처리방침은 차량 소모품 관리 앱의 사용자 정보 처리 방식, 제3자 광고 서비스 및 연령 관련 보호 조치에 관한 내용을 설명합니다."
+      data-en="This Privacy Policy explains how the Vehicle Maintenance App processes user information, uses third-party advertising services, and applies age-related safeguards.">
+      본 개인정보처리방침은 차량 소모품 관리 앱의
+      사용자 정보 처리 방식, 제3자 광고 서비스 및
+      연령 관련 보호 조치에 관한 내용을 설명합니다.
+    </p>
 
-      <h2>1. Information Collection</h2>
+    <p
+      class="date"
+      data-ko="이전 수정일: 2026년 11월 16일"
+      data-en="Previous Update: November 16, 2026">
+      Previous Update / 이전 수정일: 2026-11-16
+    </p>
 
-      <p>
-        JCraft Studio ("Developer") does not require
-        users to create an account or directly collect
-        personal information such as names, email
-        addresses, telephone numbers, or payment
-        information through this application.
-      </p>
+    <p
+      class="date"
+      data-ko="최종 수정일: 2026년 12월 4일"
+      data-en="Last Updated: December 4, 2026">
+      Last Updated / 최종 수정일: 2026-12-04
+    </p>
 
-      <p>
-        Vehicle information, maintenance records,
-        mileage data, and application settings
-        are stored locally on the user's device.
-      </p>
+    <nav
+      class="langbar"
+      aria-label="Language selection / 언어 선택">
 
-      <p>
-        The Developer does not operate a server
-        that collects or stores these vehicle
-        maintenance records.
-      </p>
+      <button
+        type="button"
+        id="btn-ko"
+        class="lang-button active"
+        aria-controls="privacy-ko"
+        aria-pressed="true">
+        한국어
+      </button>
 
-      <p>
-        However, third-party advertising services
-        integrated into the application may
-        automatically process certain device-related
-        and usage information as described below.
-      </p>
+      <button
+        type="button"
+        id="btn-en"
+        class="lang-button"
+        aria-controls="privacy-en"
+        aria-pressed="false">
+        English
+      </button>
 
-      <h2>2. Local Storage</h2>
+    </nav>
 
-      <p>
-        The application may store the following
-        information locally on the user's device:
-      </p>
+  </header>
 
-      <ul>
-        <li>Vehicle profile information</li>
-        <li>Maintenance and service records</li>
-        <li>Consumable replacement cycle settings</li>
-        <li>Vehicle mileage records</li>
-        <li>Language preferences</li>
-        <li>Other application preferences</li>
-      </ul>
+  <!-- ================================== -->
+  <!-- KOREAN PRIVACY POLICY              -->
+  <!-- ================================== -->
 
-      <p>
-        This information is used to provide vehicle
-        maintenance tracking, replacement reminders,
-        and application functionality.
-      </p>
+  <section
+    id="privacy-ko"
+    class="card"
+    lang="ko"
+    aria-label="한국어 개인정보처리방침">
 
-      <p>
-        Vehicle records stored locally are not
-        automatically uploaded to the Developer's
-        servers or provided to advertisers.
-      </p>
+    <div class="lang-label">
+      한국어
+    </div>
 
-      <p>
-        Users can manage or delete locally stored
-        information through available application
-        features or the device's application settings.
-      </p>
+    <p>
+      JCraft Studio(이하 "개발자")는
+      차량 정보, 차량 정비 기록,
+      주행거리 및 소모품 교체 주기 등을
+      관리할 수 있는 차량 소모품 관리
+      애플리케이션(이하 "앱")을 운영합니다.
+    </p>
 
-      <h2>3. Advertisements and Third-Party Services</h2>
+    <p>
+      본 개인정보처리방침은 앱 이용 과정에서
+      개인정보 및 기기 정보가 처리되는 방식,
+      로컬 데이터 저장 및 삭제,
+      제3자 광고 서비스,
+      연령 관련 보호 조치 및
+      이용자의 개인정보 보호 권리를 설명합니다.
+    </p>
 
-      <p>
-        This application uses
-        <strong>Unity LevelPlay</strong>,
-        an advertising mediation platform,
-        to manage and display advertisements.
-      </p>
+    <div class="notice">
 
-      <p>
-        Advertisements may be provided through
-        <strong>Unity Ads</strong> and other
-        advertising networks enabled through
-        Unity LevelPlay mediation.
-      </p>
-
-      <p>
-        The specific advertising partners may
-        change depending on the application's
-        advertising configuration.
-      </p>
-
-      <h3>3.1 Information Processed by Advertising Services</h3>
-
-      <p>
-        Advertising SDKs and their partners may
-        automatically collect or process certain
-        information for advertising delivery,
-        performance measurement, fraud prevention,
-        security, and related purposes.
-      </p>
-
-      <p>
-        Such information may include:
-      </p>
+      <strong>개인정보 처리 핵심 안내</strong>
 
       <ul>
         <li>
-          Advertising identifiers,
-          such as Android Advertising ID
+          앱은 별도의 회원가입이나
+          개발자 운영 사용자 계정을
+          요구하지 않습니다.
         </li>
 
         <li>
-          IP address and approximate location
-          inferred from the IP address
+          차량 프로필, 정비 기록,
+          소모품 교체 주기 및 주행거리 기록은
+          이용자의 기기 내부에 저장됩니다.
         </li>
 
         <li>
-          Device manufacturer, model,
-          and operating system version
+          개발자는 이러한 차량 관리 기록을
+          수집하거나 동기화하기 위한
+          별도의 사용자 데이터 서버를
+          운영하지 않습니다.
         </li>
 
         <li>
-          Application version and language settings
+          광고 기능이 활성화된 배포본에서는
+          Unity LevelPlay를 광고 미디에이션
+          플랫폼으로 사용하고,
+          Meta Audience Network를
+          광고 제공 네트워크로 사용합니다.
         </li>
 
         <li>
-          Advertising requests, impressions,
-          clicks, and interactions
+          본 앱은 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위해
+          Google Play Age Signals API를
+          이용할 수 있습니다.
         </li>
 
         <li>
-          Diagnostic information, error reports,
-          and performance-related information
+          연령 관련 정보는 광고 타기팅,
+          맞춤 광고 선정, 마케팅,
+          사용자 프로파일링, 분석 또는
+          연령별 광고 수익 분석에
+          사용하지 않습니다.
         </li>
 
         <li>
-          Other technical information necessary
-          for advertising and fraud prevention
+          개발자는 이용자의 차량 관리 기록을
+          광고 타기팅, 상업적인 차량 소유자 분석,
+          보험 위험도 평가 또는
+          AI 모델 학습에 사용하지 않습니다.
         </li>
       </ul>
 
-      <p>
-        The actual categories of data processed
-        may vary depending on the device,
-        applicable laws, advertising network,
-        and user privacy choices.
-      </p>
+    </div>
 
-      <h3>3.2 Use of Advertising Information</h3>
+    <div class="warning">
+
+      <strong>차량 정비 및 안전 관련 중요 안내</strong>
 
       <p>
-        Advertising providers may use information
-        for purposes such as:
-      </p>
-
-      <ul>
-        <li>Delivering advertisements</li>
-        <li>Measuring advertisement performance</li>
-        <li>Preventing advertising fraud</li>
-        <li>Maintaining service security</li>
-        <li>Managing advertisement frequency</li>
-        <li>Complying with applicable laws</li>
-      </ul>
-
-      <p>
-        Depending on user settings and applicable
-        consent requirements, advertising data
-        may also be used for personalized advertising.
-      </p>
-
-      <h3>3.3 Privacy Policies of Advertising Providers</h3>
-
-      <p>
-        For details about how Unity processes
-        information, please refer to the following
-        official privacy policies:
-      </p>
-
-      <ul>
-        <li>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Unity Game Player and App User Privacy Policy
-          </a>
-        </li>
-
-        <li>
-          <a
-            href="https://unity.com/legal/privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Unity Privacy Policy
-          </a>
-        </li>
-      </ul>
-
-      <p>
-        Other enabled advertising networks may
-        process information according to their
-        respective privacy policies.
-      </p>
-
-      <h3>3.4 Advertising Privacy Choices</h3>
-
-      <p>
-        Users may manage certain advertising
-        privacy choices through their device
-        settings, including available options
-        relating to advertising identifiers
-        and personalized advertisements.
+        본 앱은 차량 관리 기록과
+        소모품 교체 시점 확인을 지원하는
+        일반적인 참고용 유틸리티입니다.
       </p>
 
       <p>
-        Where required by applicable law,
-        the application must provide appropriate
-        consent or privacy choice mechanisms.
-        The availability of these mechanisms
-        depends on the application's implementation
-        and the user's region.
-      </p>
-
-      <h2>4. Data Sharing and Sale</h2>
-
-      <p>
-        The Developer does not sell vehicle
-        maintenance records or other locally
-        stored vehicle information.
+        앱에서 표시하는 교체 예정일,
+        교체 주기 및 주행거리 관련 정보는
+        자동차 제조사의 공식 정비 지침이나
+        전문 정비사의 실제 차량 점검을
+        대체하지 않습니다.
       </p>
 
       <p>
-        Vehicle profiles, maintenance histories,
-        and mileage records are not intentionally
-        shared with advertising partners.
-      </p>
-
-      <p>
-        Advertising SDKs may independently
-        process and share certain advertising-related
-        information in accordance with their
-        own privacy policies.
-      </p>
-
-      <h2>5. Data Retention and Deletion</h2>
-
-      <p>
-        Vehicle maintenance information and
-        application preferences are stored
-        on the user's device.
-      </p>
-
-      <p>
-        Users may remove the data using
-        application features, clearing application
-        data, or uninstalling the application.
-      </p>
-
-      <p>
-        Information processed by Unity or
-        other advertising providers is subject
-        to their respective retention
-        and deletion policies.
-      </p>
-
-      <h2>6. Data Security</h2>
-
-      <p>
-        The Developer strives to protect the
-        application's functionality and locally
-        stored information.
-      </p>
-
-      <p>
-        However, no electronic storage or
-        transmission method can guarantee
-        absolute security.
-      </p>
-
-      <p>
-        Users are encouraged to maintain
-        appropriate device security and
-        back up important maintenance records.
-      </p>
-
-      <h2>7. Children's Privacy</h2>
-
-      <p>
-        This application is a general-purpose
-        vehicle maintenance utility and is not
-        primarily directed toward children.
-      </p>
-
-      <p>
-        The Developer does not knowingly
-        request or directly collect personal
-        information from children.
-      </p>
-
-      <h2>8. International Data Processing</h2>
-
-      <p>
-        Unity and other advertising partners
-        may process advertising-related information
-        in countries other than the user's
-        country of residence.
-      </p>
-
-      <p>
-        Such processing is subject to the
-        privacy policies and applicable data
-        protection safeguards of the
-        relevant service providers.
-      </p>
-
-      <h2>9. User Rights</h2>
-
-      <p>
-        Depending on applicable privacy laws,
-        users may have rights to access,
-        correct, delete, restrict, or object
-        to certain processing of personal data.
-      </p>
-
-      <p>
-        For information processed by advertising
-        providers, users should refer to the
-        relevant provider's privacy policy
-        and available privacy request mechanisms.
-      </p>
-
-      <h2>10. Changes to This Policy</h2>
-
-      <p>
-        This Privacy Policy may be updated
-        to reflect changes in application
-        functionality, advertising services,
-        or applicable regulations.
-      </p>
-
-      <p>
-        Material changes may be reflected
-        by updating the revision date
-        displayed on this page.
-      </p>
-
-      <h2>11. Developer Information</h2>
-
-      <p>
-        Developer: <strong>JCraft Studio</strong>
-      </p>
-
-      <p>
-        For questions or privacy-related inquiries,
-        please refer to the Developer contact
-        information displayed on Google Play.
+        차량의 안전과 직접 관련된 정비는
+        자동차 제조사의 공식 안내,
+        차량 사용 설명서 및
+        전문 정비사의 점검 결과를
+        우선적으로 참고하시기 바랍니다.
       </p>
 
     </div>
 
-    <!-- Korean -->
-    <div class="card">
+    <!-- ================================== -->
+    <!-- 1. INFORMATION COLLECTION          -->
+    <!-- ================================== -->
 
-      <div class="lang-label">한국어</div>
+    <h2>1. 개인정보 수집 여부</h2>
 
-      <h2>1. 개인정보 수집 여부</h2>
+    <h3>1.1 개발자가 직접 요구하지 않는 개인정보</h3>
+
+    <p>
+      본 앱은 별도의 사용자 계정을
+      생성하지 않고 기본적인 차량 관리 기능을
+      이용할 수 있도록 설계되었습니다.
+    </p>
+
+    <p>
+      기본 기능을 제공하기 위해
+      다음 정보를 필수적으로 요구하지 않습니다.
+    </p>
+
+    <ul>
+      <li>이용자의 실제 이름</li>
+      <li>이메일 주소 및 전화번호</li>
+      <li>거주지 주소</li>
+      <li>정확한 생년월일</li>
+      <li>주민등록번호 및 기타 고유 식별정보</li>
+      <li>신분증 또는 신분증 사진</li>
+      <li>운전면허증 및 운전면허번호</li>
+      <li>차량 등록 관련 본인 확인 서류</li>
+      <li>정확한 GPS 위치 정보</li>
+      <li>연락처 목록</li>
+      <li>문자 메시지 및 통화 기록</li>
+      <li>계정 비밀번호 및 인증정보</li>
+      <li>결제 카드 및 금융 계좌 정보</li>
+      <li>자동차 보험 가입 관련 개인정보</li>
+    </ul>
+
+    <p>
+      이용자가 지원되는 차량 프로필,
+      정비 기록 또는 기타 입력 항목에
+      개인정보를 자발적으로 포함하는 경우,
+      해당 정보가 로컬 기록의 일부로
+      저장될 수 있습니다.
+    </p>
+
+    <p>
+      이용자는 기본적인 차량 관리에
+      필요하지 않은 주민등록번호,
+      운전면허번호, 계정 비밀번호,
+      금융정보 또는 타인의 개인정보를
+      입력하지 않도록 주의하시기 바랍니다.
+    </p>
+
+    <h3>1.2 차량 관리 관련 정보</h3>
+
+    <p>
+      앱은 지원되는 기능에 따라
+      다음 정보를 이용자의 기기 내부에서
+      처리하거나 저장할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>이용자가 등록한 차량 프로필 정보</li>
+      <li>차량 정비 및 관리 기록</li>
+      <li>소모품 교체 주기 설정</li>
+      <li>소모품 교체 관련 기록</li>
+      <li>이용자가 입력한 주행거리 기록</li>
+      <li>지원되는 교체 예정 시점 관련 정보</li>
+      <li>지원되는 정비 알림 및 관리 설정</li>
+      <li>언어 및 기타 앱 환경설정</li>
+    </ul>
+
+    <p>
+      이러한 정보는 차량 관리,
+      정비 이력 표시,
+      소모품 교체 시점 확인 및
+      이용자가 요청한 앱 기능을
+      제공하기 위해 처리됩니다.
+    </p>
+
+    <p>
+      개발자는 차량 관리 기록을
+      수집하거나 저장하기 위한
+      별도의 사용자 데이터 서버를
+      운영하지 않습니다.
+    </p>
+
+    <h3>1.3 광고 관련 기술 정보</h3>
+
+    <p>
+      광고 기능이 활성화된 배포본에서는
+      앱에 포함된 제3자 광고 SDK가
+      광고 제공, 광고 성과 측정,
+      서비스 보안 및 부정행위 방지를 위해
+      일부 기기 정보와 광고 관련 정보를
+      처리할 수 있습니다.
+    </p>
+
+    <p>
+      광고 ID, IP 주소 및 기기 식별자 등은
+      적용되는 법령에 따라 개인정보 또는
+      온라인 식별정보에 해당할 수 있습니다.
+    </p>
+
+    <p>
+      따라서 광고 관련 정보가 항상
+      익명 정보 또는 비개인정보에
+      해당하는 것은 아닙니다.
+    </p>
+
+    <p>
+      광고 서비스의 정보 처리 방식은
+      제3조에서 별도로 설명합니다.
+    </p>
+
+    <h3>1.4 연령 관련 정보</h3>
+
+    <p>
+      본 앱은 관련 법령 준수 및
+      연령에 적합한 앱 이용 환경 제공을 위해
+      Google Play Age Signals API에서 제공하는
+      연령대, 연령 관련 상태 및 관련 신호를
+      필요한 범위에서 처리할 수 있습니다.
+    </p>
+
+    <p>
+      Google Play를 통한 연령 확인이
+      불가능한 경우에는 관련 법령 및
+      플랫폼 요구사항이 허용하는 범위에서
+      이용자에게 성인 여부를 직접
+      확인하도록 요청할 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 연령 확인을 위해
+      정확한 생년월일, 주민등록번호,
+      운전면허증, 신분증 또는
+      신분증 사진을 직접 요구하지 않습니다.
+    </p>
+
+    <p>
+      연령 관련 정보의 이용 목적과 제한은
+      제7조에서 설명합니다.
+    </p>
+
+    <h3>1.5 차량 관리 기록의 개인정보 보호</h3>
+
+    <div class="notice">
+
+      <strong>차량 관리 데이터의 상업적 활용 제한</strong>
 
       <p>
-        JCraft Studio(이하 "개발자")는
-        본 차량 소모품 관리 앱의 이용을 위해
-        이름, 이메일, 전화번호, 결제정보 등
-        사용자를 직접 식별할 수 있는 개인정보를
-        별도로 요구하거나 직접 수집하지 않습니다.
+        개발자는 이용자의 차량 프로필,
+        정비 이력, 소모품 교체 기록,
+        주행거리 및 기타 차량 관리 정보를
+        광고 타기팅, 맞춤 광고 선정,
+        마케팅, 사용자 추적 또는
+        상업적인 사용자 프로파일링을 위해
+        광고 SDK에 직접 전달하지 않습니다.
       </p>
 
       <p>
-        차량 정보, 정비 기록, 주행거리 및
-        앱 설정 정보는 사용자의 기기 내부에
-        저장됩니다.
+        개발자는 이러한 정보를 이용하여
+        이용자의 운전 습관, 이동 경로,
+        생활 패턴, 경제적 상황,
+        차량 구매 가능성 또는 보험 위험도를
+        상업적으로 분석하거나 추론하지 않습니다.
       </p>
 
       <p>
-        개발자는 이러한 차량 관리 기록을
-        수집하거나 저장하기 위한 별도의
-        서버를 운영하지 않습니다.
+        개발자는 차량 관리 기록을
+        보험료 산정, 신용 평가,
+        운전자 위험도 평가,
+        자동차 구매 성향 분석 또는
+        상업적인 차량 소유자 분류에
+        사용하지 않습니다.
       </p>
 
       <p>
-        다만 앱에 포함된 제3자 광고 서비스는
-        아래에 설명된 일부 기기 및 이용 정보를
-        자동으로 처리할 수 있습니다.
+        개발자는 이용자의 로컬 차량 관리 기록을
+        AI 모델 학습,
+        상업적인 데이터 상품 제작,
+        광고 수익 최적화 또는
+        개인적인 특성 분석에 사용하지 않습니다.
       </p>
 
-      <h2>2. 로컬 저장 데이터</h2>
+    </div>
+
+    <!-- ================================== -->
+    <!-- 2. LOCAL STORAGE                   -->
+    <!-- ================================== -->
+
+    <h2>2. 로컬 저장 데이터</h2>
+
+    <h3>2.1 기기 내부에 저장되는 정보</h3>
+
+    <p>
+      앱은 지원되는 기능과 이용자의
+      환경설정에 따라 다음 정보를
+      이용자의 기기 내부에 저장할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>차량 프로필 정보</li>
+      <li>차량 정비 및 관리 기록</li>
+      <li>소모품 교체 주기 설정</li>
+      <li>소모품 교체 및 관리 관련 기록</li>
+      <li>주행거리 기록</li>
+      <li>지원되는 교체 예정일 및 알림 설정</li>
+      <li>언어 및 화면 관련 환경설정</li>
+      <li>광고 표시 횟수 및 빈도 관리 상태값</li>
+      <li>최근 광고 표시 시각 관련 상태값</li>
+      <li>연령 관련 보호 조치에 필요한 상태값</li>
+      <li>기타 앱 기능에 필요한 환경설정</li>
+    </ul>
+
+    <p>
+      위 정보는 해당 배포 버전에서
+      관련 기능을 지원하는 경우에
+      처리되거나 저장될 수 있습니다.
+    </p>
+
+    <p>
+      기기 내부에 저장된 차량 관리 기록은
+      개발자의 별도 사용자 데이터 서버로
+      자동 업로드되거나 광고 제공업체에
+      직접 전달되지 않습니다.
+    </p>
+
+    <h3>2.2 로컬 정보의 이용 목적</h3>
+
+    <p>
+      차량 관리 관련 로컬 정보는
+      다음과 같은 목적으로 사용됩니다.
+    </p>
+
+    <ul>
+      <li>차량 프로필 관리</li>
+      <li>차량 정비 및 관리 이력 표시</li>
+      <li>소모품 교체 주기 관리</li>
+      <li>소모품 교체 시점 확인</li>
+      <li>이용자가 입력한 주행거리 관리</li>
+      <li>지원되는 정비 관련 알림 제공</li>
+      <li>이용자 환경설정 유지</li>
+      <li>기본 앱 기능 및 안정성 유지</li>
+    </ul>
+
+    <p>
+      앱에서 제공하는 차량 관리 기록의
+      집계 또는 표시 기능은 이용자의
+      차량 관리 편의를 위한 것입니다.
+    </p>
+
+    <p>
+      이러한 기능은 광고 SDK에서 수행하는
+      광고 성과 측정 또는 상업적인
+      사용자 행동 분석과 구분됩니다.
+    </p>
+
+    <h3>2.3 주행거리 및 위치정보의 구분</h3>
+
+    <p>
+      이용자가 직접 입력하거나 관리하는
+      차량 주행거리 기록은 정확한 GPS 위치정보,
+      실시간 차량 위치 또는 이동 경로 기록과
+      구분됩니다.
+    </p>
+
+    <p>
+      기본적인 차량 소모품 관리 기능은
+      이용자의 실시간 GPS 위치정보에 대한
+      접근을 필수적으로 요구하지 않습니다.
+    </p>
+
+    <p>
+      개발자는 로컬 주행거리 기록을
+      이용자의 실제 이동 경로,
+      방문 장소, 출퇴근 경로 또는
+      실시간 차량 위치를 추적하거나
+      상업적으로 분석하기 위해 사용하지 않습니다.
+    </p>
+
+    <p>
+      다만 광고 서비스는 IP 주소 등을 통해
+      대략적인 지역 정보를
+      독립적으로 추정할 수 있습니다.
+    </p>
+
+    <p>
+      이러한 광고 관련 지역 정보는
+      앱의 로컬 주행거리 기록과 구분됩니다.
+    </p>
+
+    <h3>2.4 인터넷 연결 및 오프라인 이용</h3>
+
+    <p>
+      기본적인 차량 프로필 및 정비 기록
+      관리 기능은 인터넷 연결 없이도
+      이용할 수 있도록 설계되었습니다.
+    </p>
+
+    <p>
+      다만 광고 제공, Google Play 관련 기능,
+      연령 확인 및 외부 서비스 이용에는
+      인터넷 연결이 필요할 수 있습니다.
+    </p>
+
+    <p>
+      인터넷 연결 권한이 사용된다는 사실만으로
+      이용자의 차량 정보나 정비 기록이
+      개발자 운영 서버로 전송된다는
+      의미는 아닙니다.
+    </p>
+
+    <h3>2.5 앱 권한 및 이용 목적</h3>
+
+    <p>
+      광고 기능이 활성화된 배포본 또는
+      관련 플랫폼 기능을 이용하는 환경에서는
+      다음과 같은 권한이 사용될 수 있습니다.
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">권한</th>
+            <th scope="col">이용 목적</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>
+              <code>android.permission.INTERNET</code>
+            </td>
+            <td>
+              광고 요청, 광고 콘텐츠 제공,
+              플랫폼 기능 및 필요한 네트워크 통신
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>android.permission.ACCESS_NETWORK_STATE</code>
+            </td>
+            <td>
+              지원되는 경우
+              네트워크 연결 상태 확인
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>com.google.android.gms.permission.AD_ID</code>
+            </td>
+            <td>
+              운영체제 및 관련 정책에서 허용하는
+              광고 식별자 관련 접근
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      실제 권한 포함 여부 및 이용 범위는
+      앱 버전, Android 버전,
+      광고 SDK 구성 및 기기 설정에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <p>
+      차량 정비 또는 소모품 교체 알림 기능이
+      제공되는 경우에는 운영체제에서 요구하는
+      알림 권한 또는 관련 시스템 기능을
+      사용할 수 있습니다.
+    </p>
+
+    <p>
+      알림 기능의 사용 여부 및 설정은
+      지원되는 앱 기능과
+      이용자의 Android 설정에 따라
+      관리될 수 있습니다.
+    </p>
+
+    <p>
+      기본적인 차량 기록 관리 기능은
+      연락처, 통화 기록, 문자 메시지,
+      금융 계좌 또는 정확한 GPS 위치정보에
+      대한 접근을 필수적으로 요구하지 않습니다.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 3. ADVERTISING                     -->
+    <!-- ================================== -->
+
+    <h2>3. 광고 및 제3자 서비스</h2>
+
+    <p>
+      본 개정 방침이 적용되는
+      광고 활성화 배포본에서는
+      무료 서비스 운영 및 지속적인
+      앱 유지 관리를 위해
+      <strong>Unity LevelPlay</strong>를
+      광고 미디에이션 플랫폼으로 사용하고,
+      <strong>Meta Audience Network</strong>를
+      광고 제공 네트워크로 사용합니다.
+    </p>
+
+    <h3>3.1 Unity LevelPlay</h3>
+
+    <p>
+      Unity LevelPlay는 광고 요청,
+      광고 네트워크 연결, 광고 표시,
+      광고 관리 및 광고 성과 보고 등을
+      지원하는 광고 미디에이션 플랫폼입니다.
+    </p>
+
+    <p>
+      광고 제공 과정에서 일부 기기 정보,
+      광고 관련 기술 정보,
+      오류 진단 정보 및
+      서비스 보안 관련 정보가
+      처리될 수 있습니다.
+    </p>
+
+    <h3>3.2 Meta Audience Network</h3>
+
+    <p>
+      Meta Audience Network는
+      앱 내부에 광고를 제공하는
+      제3자 광고 네트워크입니다.
+    </p>
+
+    <p>
+      Meta 및 관련 광고 기술 협력사는
+      광고 제공, 광고 성과 측정,
+      법령에서 허용하는 광고 개인화,
+      서비스 운영, 보안 및
+      부정행위 방지를 위해
+      관련 기술 정보를 처리할 수 있습니다.
+    </p>
+
+    <p>
+      이러한 정보 처리에는
+      Meta의 개인정보처리방침,
+      관련 서비스 요구사항 및
+      적용되는 법령이 적용됩니다.
+    </p>
+
+    <h3>3.3 광고 유형 및 표시 방식</h3>
+
+    <p>
+      본 개정 방침이 적용되는
+      광고 구성에서는 다음 유형의
+      광고가 제공될 수 있습니다.
+    </p>
+
+    <ul>
+      <li>배너 광고</li>
+      <li>전면 광고</li>
+    </ul>
+
+    <p>
+      배너 광고는 앱에서 지원하는
+      광고 표시 영역에 제공될 수 있습니다.
+    </p>
+
+    <p>
+      전면광고는 지원되는 자연스러운
+      기능 전환 시점 및
+      광고 표시 조건에 따라
+      제공될 수 있습니다.
+    </p>
+
+    <p>
+      과도한 전면광고 노출을 줄이기 위해
+      최소 광고 표시 간격 및
+      광고 노출 빈도 제한이 적용될 수 있습니다.
+    </p>
+
+    <p>
+      광고 표시 간격이 경과했다는 사실만으로
+      전면광고가 자동으로 또는
+      반드시 표시되는 것은 아닙니다.
+    </p>
+
+    <p>
+      실제 광고 표시 여부는
+      광고 준비 상태, 네트워크 연결,
+      광고 표시 가능 시점,
+      광고 표시 간격, 이용자 보호 조치 및
+      관련 광고 서비스 정책에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <div class="notice">
+
+      <strong>광고와 기본 차량 관리 기능의 분리</strong>
 
       <p>
-        앱은 다음 정보를 사용자의 기기
-        내부에 저장할 수 있습니다.
+        광고 요청이 실패하거나
+        광고가 준비되지 않았거나
+        광고 기능이 제한되는 경우에도
+        관련 법령 및 플랫폼 이용 요건의 범위에서
+        다음 기본 기능은 계속 이용할 수 있도록
+        설계되었습니다.
       </p>
 
       <ul>
-        <li>차량 프로필 정보</li>
-        <li>차량 정비 및 관리 기록</li>
+        <li>차량 프로필 관리</li>
+        <li>차량 정비 기록 관리</li>
         <li>소모품 교체 주기 설정</li>
-        <li>주행거리 기록</li>
-        <li>언어 설정</li>
-        <li>기타 앱 환경설정</li>
+        <li>주행거리 기록 관리</li>
+        <li>지원되는 교체 시점 확인 기능</li>
+        <li>기존 차량 관리 기록 확인</li>
+        <li>언어 및 앱 환경설정</li>
+        <li>기타 지원되는 기본 기능</li>
       </ul>
 
       <p>
-        이러한 정보는 차량 관리,
-        소모품 교체 시점 확인,
-        유지보수 기록 표시 및
-        앱 기능 제공에 사용됩니다.
+        광고 시청은 기본적인 차량 관리 기능을
+        이용하기 위한 필수 조건이 아닙니다.
+      </p>
+
+    </div>
+
+    <h3>3.4 광고 서비스에서 처리할 수 있는 정보</h3>
+
+    <p>
+      Unity LevelPlay, Meta Audience Network 및
+      관련 광고 기술 협력사는
+      SDK 구성, 이용 환경, 기기 설정,
+      개인정보 보호 선택 및 적용 법령에 따라
+      다음 정보를 처리할 수 있습니다.
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">정보 유형</th>
+            <th scope="col">처리될 수 있는 정보</th>
+            <th scope="col">이용 목적</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>광고 식별자</td>
+            <td>
+              Android 광고 ID 및
+              기타 허용된 식별자
+            </td>
+            <td>
+              광고 제공, 성과 측정,
+              빈도 관리 및 부정행위 방지
+            </td>
+          </tr>
+
+          <tr>
+            <td>기기 정보</td>
+            <td>
+              기기 제조사, 모델명,
+              운영체제 및 버전, 언어
+            </td>
+            <td>
+              광고 호환성 및 서비스 운영
+            </td>
+          </tr>
+
+          <tr>
+            <td>네트워크 정보</td>
+            <td>
+              IP 주소 및 네트워크 연결 정보
+            </td>
+            <td>
+              광고 제공 및 서비스 보안
+            </td>
+          </tr>
+
+          <tr>
+            <td>대략적인 지역 정보</td>
+            <td>
+              IP 주소 등을 통해 추정되는 지역
+            </td>
+            <td>
+              광고 제공 및 관련 서비스 운영
+            </td>
+          </tr>
+
+          <tr>
+            <td>앱 관련 정보</td>
+            <td>
+              앱 식별자, 앱 버전 및 SDK 정보
+            </td>
+            <td>
+              서비스 운영 및 호환성 유지
+            </td>
+          </tr>
+
+          <tr>
+            <td>광고 이벤트</td>
+            <td>
+              광고 요청, 노출,
+              클릭 및 상호작용
+            </td>
+            <td>
+              광고 제공 및 광고 성과 측정
+            </td>
+          </tr>
+
+          <tr>
+            <td>진단 정보</td>
+            <td>
+              SDK 오류, 충돌 및
+              성능 관련 진단 정보
+            </td>
+            <td>
+              서비스 안정성 및 문제 해결
+            </td>
+          </tr>
+
+          <tr>
+            <td>보안 정보</td>
+            <td>
+              광고 사기, 비정상 활동 및
+              무효 트래픽 관련 정보
+            </td>
+            <td>
+              부정행위 방지 및 서비스 보안
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      위 항목은 광고 서비스에서
+      처리될 수 있는 정보의 예시이며,
+      모든 이용 환경에서 모든 정보가
+      반드시 처리되는 것은 아닙니다.
+    </p>
+
+    <p>
+      실제 처리되는 정보는
+      SDK 버전 및 설정, 운영체제,
+      기기 환경, 개인정보 보호 선택,
+      이용자의 지역 및 관련 법령에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <p>
+      IP 주소 등을 통해 추정되는
+      대략적인 지역 정보는
+      정확한 GPS 위치정보에 직접 접근하거나
+      차량의 이동 경로를 추적하는 것과
+      구분됩니다.
+    </p>
+
+    <h3>3.5 광고 정보의 이용 목적</h3>
+
+    <p>
+      광고 서비스 제공업체는
+      관련 정보를 다음과 같은 목적으로
+      처리할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>광고 요청 및 광고 콘텐츠 제공</li>
+      <li>광고 표시 시점 및 빈도 관리</li>
+      <li>광고 성과 측정 및 보고</li>
+      <li>법령에서 허용하는 광고 개인화</li>
+      <li>광고 사기 및 무효 트래픽 방지</li>
+      <li>기술적 오류 진단 및 문제 해결</li>
+      <li>서비스 보안 및 안정성 유지</li>
+      <li>관련 법적 의무 이행</li>
+    </ul>
+
+    <p>
+      개발자는 광고 플랫폼에서 제공하는
+      일반적인 광고 성과 보고서 및
+      집계된 광고 수익 통계를
+      확인할 수 있습니다.
+    </p>
+
+    <p>
+      이러한 일반적인 광고 보고서의 이용은
+      Google Play Age Signals API를 통해
+      제공받는 연령 관련 정보의 처리와
+      구분됩니다.
+    </p>
+
+    <h3>3.6 차량 기록 및 연령 정보의 광고 목적 사용 제한</h3>
+
+    <div class="notice">
+
+      <strong>차량 관리 정보 및 연령 정보 보호</strong>
+
+      <p>
+        개발자는 차량 프로필,
+        차량 정비 이력, 주행거리,
+        소모품 교체 기록 및
+        기타 차량 관리 데이터를
+        광고 타기팅, 맞춤 광고 선정,
+        마케팅 또는 상업적인 사용자
+        프로파일링을 위해
+        광고 SDK에 직접 전달하지 않습니다.
       </p>
 
       <p>
-        기기 내부에 저장된 차량 관리 기록은
-        개발자의 서버로 자동 업로드되거나
-        광고 제공업체에 전달되지 않습니다.
+        개발자는 Google Play Age Signals API에서
+        제공받은 연령 신호 및
+        앱에서 확인한 연령 상태를
+        Unity LevelPlay,
+        Meta Audience Network 또는
+        기타 광고 네트워크에
+        직접 전달하지 않습니다.
       </p>
 
       <p>
-        사용자는 앱에서 제공하는 기능이나
-        기기의 앱 데이터 관리 기능을 통해
-        관련 정보를 관리하거나 삭제할 수 있습니다.
+        해당 연령 정보는 광고 타기팅,
+        맞춤 광고 선정, 마케팅,
+        사용자 추적, 사용자 프로파일링,
+        분석, 연령별 광고 수익 분석 또는
+        광고 수익 최적화에
+        사용하지 않습니다.
       </p>
 
-      <h2>3. 광고 및 제3자 서비스</h2>
+    </div>
+
+    <p>
+      일반적인 광고 표시 시점 및
+      노출 빈도를 관리하기 위해
+      최근 광고 표시 시각,
+      광고 표시 횟수 또는 지원되는
+      기능 전환 관련 상태값이
+      사용될 수 있습니다.
+    </p>
+
+    <p>
+      이러한 광고 표시 관리는
+      이용자의 실제 차량 정비 이력,
+      주행거리, 운전 습관,
+      자동차 구매 성향 또는 보험 위험도를
+      분석하는 것과 구분됩니다.
+    </p>
+
+    <h3>3.7 광고 개인정보 선택 및 관리</h3>
+
+    <p>
+      이용자는 Android 및 광고 서비스에서
+      제공하는 개인정보 보호 기능을 통해
+      지원되는 광고 관련 선택 사항을
+      관리할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>Android 광고 ID 재설정 또는 삭제</li>
+      <li>지원되는 광고 개인화 설정 관리</li>
+      <li>광고 제공업체의 개인정보 보호 선택 기능 이용</li>
+      <li>관련 법령에 따른 개인정보 처리 동의 철회</li>
+      <li>관련 법령에 따른 처리 거부 또는 제한</li>
+    </ul>
+
+    <p>
+      이용 가능한 개인정보 보호 설정은
+      Android 버전, 이용 지역,
+      광고 서비스 구성 및
+      적용 법령에 따라 달라질 수 있습니다.
+    </p>
+
+    <p>
+      광고 개인화를 제한하더라도
+      모든 광고가 중단되는 것은 아니며,
+      적용되는 법령 및 이용자의 선택에 따라
+      비개인화 광고 또는 제한된 광고가
+      표시될 수 있습니다.
+    </p>
+
+    <p>
+      관련 법령에서 사전 동의,
+      처리 거부 또는 기타 개인정보 보호
+      선택 절차를 요구하는 경우에는
+      해당 요구사항과 이용자의 선택이
+      존중되어야 합니다.
+    </p>
+
+    <p>
+      개인정보처리방침의 게시,
+      앱 설치 또는 앱 이용만으로
+      관련 법령에서 별도로 요구하는
+      개인정보 처리 동의가
+      충족되는 것은 아닙니다.
+    </p>
+
+    <p>
+      성인 여부 확인과 광고 관련
+      개인정보 처리 동의는
+      서로 구분되는 절차입니다.
+    </p>
+
+    <h3>3.8 제3자 서비스 및 공식 개인정보처리방침</h3>
+
+    <div class="service-box">
+
+      <strong>Unity LevelPlay</strong>
 
       <p>
-        본 앱은 광고 제공을 위해
-        <strong>Unity LevelPlay</strong>
-        광고 미디에이션 플랫폼을 사용합니다.
-      </p>
-
-      <p>
-        실제 광고는
-        <strong>Unity Ads</strong> 및
-        Unity LevelPlay에 활성화된
-        제휴 광고 네트워크를 통해
-        제공될 수 있습니다.
-      </p>
-
-      <p>
-        참여 광고 네트워크는
-        개발자의 광고 운영 설정에 따라
-        변경될 수 있습니다.
-      </p>
-
-      <h3>3.1 광고 서비스에서 처리할 수 있는 정보</h3>
-
-      <p>
-        광고 SDK 및 제휴 광고 제공업체는
-        광고 표시, 성과 측정,
-        부정 광고 방지, 서비스 보안 및
-        관련 법령 준수를 위해
-        일부 정보를 자동으로 수집하거나
-        처리할 수 있습니다.
-      </p>
-
-      <p>
-        처리될 수 있는 정보는 다음과 같습니다.
+        이용 목적: 광고 미디에이션,
+        광고 관리, 광고 성과 측정 및
+        관련 서비스 운영
       </p>
 
       <ul>
+
         <li>
-          Android 광고 ID 등 광고 식별자
+          <a href="https://unity.com/legal/privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity 개인정보처리방침
+          </a>
         </li>
 
         <li>
-          IP 주소 및 IP 주소를 기반으로
-          추정한 대략적인 위치 정보
-        </li>
-
-        <li>
-          기기 제조사, 모델명 및
-          운영체제 버전
-        </li>
-
-        <li>
-          앱 버전 및 언어 설정
-        </li>
-
-        <li>
-          광고 요청, 노출, 클릭 및
-          광고 상호작용 기록
-        </li>
-
-        <li>
-          앱 성능, 오류 및
-          진단 관련 정보
-        </li>
-
-        <li>
-          광고 제공 및 부정행위 방지에
-          필요한 기타 기술 정보
-        </li>
-      </ul>
-
-      <p>
-        실제 처리 항목은 기기 환경,
-        이용 국가, 활성화된 광고 네트워크,
-        개인정보 관련 설정 및 적용 법률에 따라
-        달라질 수 있습니다.
-      </p>
-
-      <h3>3.2 광고 정보의 이용 목적</h3>
-
-      <p>
-        광고 서비스 제공업체는 다음 목적을 위해
-        관련 정보를 이용할 수 있습니다.
-      </p>
-
-      <ul>
-        <li>광고 제공 및 표시</li>
-        <li>광고 성과 측정</li>
-        <li>부정 광고 및 사기 방지</li>
-        <li>서비스 보안 유지</li>
-        <li>광고 노출 빈도 관리</li>
-        <li>관련 법령 준수</li>
-      </ul>
-
-      <p>
-        이용자의 설정 및 관련 법률에서
-        요구하는 동의 조건에 따라
-        맞춤형 광고 제공 목적으로
-        정보가 이용될 수도 있습니다.
-      </p>
-
-      <h3>3.3 광고 제공업체 개인정보처리방침</h3>
-
-      <p>
-        Unity의 개인정보 처리에 관한
-        자세한 내용은 다음 공식 문서에서
-        확인할 수 있습니다.
-      </p>
-
-      <ul>
-        <li>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
             Unity 게임 플레이어 및
             앱 이용자 개인정보처리방침
           </a>
         </li>
 
         <li>
-          <a
-            href="https://unity.com/legal/privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Unity 개인정보처리방침
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity 개인정보 보호 FAQ
           </a>
         </li>
+
+      </ul>
+
+    </div>
+
+    <div class="service-box">
+
+      <strong>Meta Audience Network</strong>
+
+      <p>
+        이용 목적: 배너 및 전면광고 제공,
+        광고 성과 측정, 서비스 운영,
+        보안 및 부정행위 방지
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://www.facebook.com/privacy/policy/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.facebook.com/audiencenetwork/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Audience Network
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="service-box">
+
+      <strong>Google Play 및 Android</strong>
+
+      <p>
+        이용 목적: 앱 배포,
+        Google Play Services 및
+        관련 플랫폼 기능 제공
+      </p>
+
+      <strong>Google Play Age Signals API</strong>
+
+      <p>
+        이용 목적: 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API 공식 문서
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <h3>3.9 이전 앱 버전 및 무광고 구성</h3>
+
+    <p>
+      이전에 배포된 앱 버전에서는
+      Unity Ads 또는 기타 기존 광고 서비스와
+      다른 광고 표시 방식이
+      사용되었을 수 있습니다.
+    </p>
+
+    <p>
+      본 개정 방침에서 설명하는
+      광고 구성에서는 Unity LevelPlay를 통한
+      Meta Audience Network의
+      배너 및 전면광고를 사용합니다.
+    </p>
+
+    <p>
+      Unity Ads, Unity AdQuality 및
+      보상형 광고는 본 개정 방침에서
+      설명하는 최신 광고 구성에
+      포함하지 않는 방식입니다.
+    </p>
+
+    <p>
+      이전 앱 버전을 계속 사용하는 경우에는
+      해당 버전에 포함된 광고 서비스의
+      개인정보처리방침 및
+      정보 처리 방식이 적용될 수 있습니다.
+    </p>
+
+    <p>
+      광고 기능이 비활성화된 배포본에서는
+      앱 코드에서 직접 수행하는
+      광고 SDK 초기화 호출,
+      광고 요청 및 광고 표시가
+      제한되도록 설계될 수 있습니다.
+    </p>
+
+    <p>
+      실제 광고 SDK 포함 여부,
+      SDK 자체 초기화 동작,
+      Android 권한 및 네트워크 통신 범위는
+      해당 배포 버전의 기술적 구성에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <h3>3.10 외부 링크 및 광고 콘텐츠</h3>
+
+    <p>
+      앱에 표시되는 광고 또는
+      지원되는 외부 연결 기능을 통해
+      외부 웹사이트나 다른 앱으로
+      이동할 수 있습니다.
+    </p>
+
+    <p>
+      외부 서비스에 접속한 이후에는
+      해당 서비스 제공업체의
+      개인정보처리방침, 이용약관 및
+      관련 법령이 적용될 수 있습니다.
+    </p>
+
+    <p>
+      자동차, 자동차 부품, 소모품,
+      정비 서비스 또는 자동차 보험 관련
+      광고가 표시되는 경우에도
+      해당 광고는 개발자의 추천,
+      품질 보증 또는 공식적인 제휴 관계를
+      의미하지 않습니다.
+    </p>
+
+    <p>
+      이용자는 외부 서비스에서
+      자동차 부품 구매, 정비 예약,
+      보험 가입 또는 결제를 진행하기 전에
+      해당 서비스의 신뢰성과
+      개인정보 처리 방식을
+      별도로 확인하시기 바랍니다.
+    </p>
+
+    <p>
+      개발자는 제3자 서비스의
+      모든 콘텐츠 및 독립적인
+      개인정보 처리 방식을
+      직접 통제하지 않습니다.
+    </p>
+
+    <p>
+      다만 이러한 안내는 관련 법령에 따라
+      개발자가 부담하는 의무 및 책임을
+      배제하는 것을 의미하지 않습니다.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 4. DATA SHARING AND SALE           -->
+    <!-- ================================== -->
+
+    <h2>4. 개인정보의 공유 및 판매</h2>
+
+    <h3>4.1 차량 관리 정보의 공유 제한</h3>
+
+    <p>
+      개발자는 이용자의 차량 관리 기록,
+      차량 프로필, 정비 이력,
+      소모품 교체 정보 및 주행거리 기록을
+      판매하거나 임대하지 않습니다.
+    </p>
+
+    <p>
+      개발자는 이러한 정보를
+      광고 타기팅, 사용자 프로파일링,
+      보험 위험도 분석 또는
+      상업적인 데이터 상품 제작을 위해
+      제3자에게 제공하지 않습니다.
+    </p>
+
+    <p>
+      개발자는 로컬 차량 관리 기록을
+      자동차 제조사, 자동차 판매업체,
+      정비업체, 자동차 부품 판매업체,
+      보험회사 또는 금융회사에
+      상업적인 목적으로 제공하지 않습니다.
+    </p>
+
+    <p>
+      이용자가 앱 화면을 직접 캡처하거나
+      지원되는 공유 기능 등을 이용하여
+      외부 서비스에 정보를 제공하는 경우에는
+      해당 정보가 이용자가 선택한 외부 서비스에서
+      별도로 처리될 수 있습니다.
+    </p>
+
+    <h3>4.2 광고 서비스 및 관련 제3자</h3>
+
+    <p>
+      Unity, Meta 및 관련 광고 기술 협력사는
+      광고 제공, 광고 성과 측정,
+      서비스 운영, 보안 및
+      부정행위 방지를 위해
+      일부 기기 정보 및 광고 관련 기술 정보를
+      처리하거나 공유할 수 있습니다.
+    </p>
+
+    <p>
+      이러한 정보는 적용되는 법령 및
+      각 서비스 제공업체의 정책에 따라
+      광고주, 광고 기술 협력사,
+      계열사 및 서비스 제공업체와
+      공유될 수 있습니다.
+    </p>
+
+    <h3>4.3 연령 관련 정보의 제공 제한</h3>
+
+    <p>
+      개발자는 Google Play Age Signals API에서
+      제공받은 연령 신호 및
+      앱에서 확인한 연령 상태를
+      별도의 개발자 운영 서버로
+      전송하지 않습니다.
+    </p>
+
+    <p>
+      해당 정보를 Unity LevelPlay,
+      Meta Audience Network 또는
+      기타 광고 네트워크에
+      직접 전달하지 않습니다.
+    </p>
+
+    <p>
+      관련 법령에서 제공을 요구하는 경우를
+      제외하고 Google Play Age Signals 정보를
+      다른 제3자에게 제공하지 않습니다.
+    </p>
+
+    <p>
+      연령 관련 정보를 판매하거나 임대하거나
+      별도의 상업적 데이터 상품으로
+      제공하지 않습니다.
+    </p>
+
+    <h3>4.4 개인정보 처리의 법적 근거</h3>
+
+    <p>
+      처리되는 정보의 종류,
+      이용 목적 및 적용되는 개인정보
+      보호 법령에 따라 다음과 같은
+      법적 근거가 적용될 수 있습니다.
+    </p>
+
+    <ul>
+      <li>이용자가 요청한 앱 기능의 제공</li>
+      <li>관련 법적 의무의 이행</li>
+      <li>법령에서 허용하는 정당한 이익</li>
+      <li>관련 법령에서 요구하는 이용자의 동의</li>
+    </ul>
+
+    <p>
+      구체적인 개인정보 처리 근거는
+      이용자의 지역, 처리되는 정보,
+      이용 목적 및 적용 법령에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <p>
+      관련 법령에서 사전 동의를 요구하는 경우에는
+      해당 정보 처리에 앞서 적절한
+      동의 절차가 제공되어야 합니다.
+    </p>
+
+    <h3>4.5 법적 의무 및 적법한 요청</h3>
+
+    <p>
+      관련 법적 의무를 이행하거나
+      적법한 요청에 대응해야 하는 경우에는
+      적용되는 법령 및 플랫폼 요구사항에 따라
+      개발자가 실제로 보유한 정보 중
+      필요한 범위의 정보가
+      처리되거나 제공될 수 있습니다.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 5. RETENTION AND DELETION          -->
+    <!-- ================================== -->
+
+    <h2>5. 정보의 보관 및 삭제</h2>
+
+    <h3>5.1 로컬 데이터 보관</h3>
+
+    <p>
+      차량 프로필, 정비 기록,
+      소모품 교체 관련 정보,
+      주행거리 및 앱 설정 정보는
+      이용자가 삭제하거나
+      앱 데이터가 제거될 때까지
+      기기 내부에 저장될 수 있습니다.
+    </p>
+
+    <h3>5.2 로컬 데이터 삭제 방법</h3>
+
+    <p>
+      이용자는 다음 방법을 통해
+      로컬 데이터를 관리하거나
+      삭제할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>지원되는 차량 프로필 삭제 기능</li>
+      <li>지원되는 차량 정비 기록 삭제 기능</li>
+      <li>지원되는 소모품 관리 기록 삭제 기능</li>
+      <li>지원되는 앱 환경설정 초기화 기능</li>
+      <li>Android 설정에서 앱 데이터 삭제</li>
+      <li>Android 설정에서 앱 캐시 삭제</li>
+      <li>앱 제거</li>
+    </ul>
+
+    <p>
+      앱 캐시만 삭제하는 경우에는
+      저장된 차량 프로필, 정비 기록 및
+      환경설정이 모두 삭제되는 것은
+      아닐 수 있습니다.
+    </p>
+
+    <p>
+      앱을 제거하면 일반적으로
+      앱 전용 저장소의 데이터가
+      삭제됩니다.
+    </p>
+
+    <p>
+      다만 Android 운영체제의
+      백업 및 복원 설정에 따라
+      일부 데이터가 복원될 수 있습니다.
+    </p>
+
+    <p>
+      이용자가 별도로 복사하거나
+      외부 저장소, 다른 앱 또는
+      외부 서비스에 저장한 정보는
+      본 앱을 삭제하더라도
+      해당 저장 위치에 남아 있을 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 차량 관리 기록을 저장하기 위한
+      별도의 사용자 데이터 서버를
+      운영하지 않으므로,
+      로컬에서 삭제되거나 손실된 기록을
+      개발자 서버에서 직접 복구할 수 없습니다.
+    </p>
+
+    <h3>5.3 연령 관련 정보의 보관</h3>
+
+    <p>
+      연령 관련 정보는 관련 법령 준수 및
+      연령에 적합한 앱 이용 환경 제공에
+      필요한 범위에서
+      이용자의 기기 내부에서 처리됩니다.
+    </p>
+
+    <p>
+      연령 관련 보호 조치를 적용하기 위해
+      필요한 상태 정보는 해당 목적에
+      필요한 기간 동안
+      기기 내부에서 유지될 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 Google Play Age Signals 정보를
+      저장하기 위한 별도의 외부 서버 또는
+      사용자 연령 데이터베이스를
+      운영하지 않습니다.
+    </p>
+
+    <h3>5.4 제3자 서비스의 데이터 보관</h3>
+
+    <p>
+      Unity, Meta, Google 및
+      관련 서비스 제공업체가
+      독립적으로 처리하는 정보의 보관 기간과
+      삭제 방식은 해당 제공업체의
+      개인정보처리방침, 보관 정책 및
+      관련 법령에 따라 관리됩니다.
+    </p>
+
+    <p>
+      앱 데이터를 삭제하거나 앱을 제거하더라도
+      제3자 서비스에서 이미 보유한 정보가
+      자동으로 삭제되는 것은 아닙니다.
+    </p>
+
+    <p>
+      제3자 서비스 관련 개인정보 보호 요청은
+      해당 서비스 제공업체의
+      공식 개인정보 보호 절차를
+      참고할 수 있습니다.
+    </p>
+
+    <h3>5.5 사용자 계정 및 서버 데이터</h3>
+
+    <p>
+      본 앱은 별도의 개발자 운영
+      사용자 계정을 생성하지 않습니다.
+    </p>
+
+    <p>
+      따라서 개발자 운영 사용자 계정에 대한
+      독립적인 계정 삭제 절차는
+      제공하지 않습니다.
+    </p>
+
+    <p>
+      다만 이용자가 개발자에게 문의하는
+      과정에서 자발적으로 제공한
+      개인정보에 대해서는 관련 법령에 따른
+      권리 행사가 가능합니다.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 6. DATA SECURITY AND SAFETY        -->
+    <!-- ================================== -->
+
+    <h2>6. 데이터 보안 및 서비스 이용 안내</h2>
+
+    <h3>6.1 개인정보 보호 및 보안 조치</h3>
+
+    <p>
+      개발자는 앱의 안정성을 유지하고
+      불필요한 개인정보 처리와
+      권한 요청을 최소화하기 위해 노력합니다.
+    </p>
+
+    <p>
+      차량 관리 기록 및 환경설정은
+      Android에서 제공하는
+      앱 전용 저장 영역 및 접근 제어 기능 등
+      지원되는 보안 기능을 이용하여
+      관리될 수 있습니다.
+    </p>
+
+    <p>
+      광고 및 관련 플랫폼 서비스와의 통신에는
+      해당 서비스에서 제공하는 보안 통신 방식과
+      Android 운영체제의 보안 기능이
+      적용될 수 있습니다.
+    </p>
+
+    <p>
+      다만 어떠한 전자적 저장 방식이나
+      인터넷 통신 방식도
+      모든 보안 위험으로부터
+      완전한 보호를 보장할 수는 없습니다.
+    </p>
+
+    <p>
+      기기 분실, 악성 프로그램,
+      운영체제 취약점, 저장소 오류 또는
+      이용자의 실수로 인해
+      정보 노출이나 데이터 손실이
+      발생할 수 있습니다.
+    </p>
+
+    <p>
+      이용자는 기기 잠금,
+      운영체제 및 앱의 보안 업데이트 등
+      적절한 보호 조치를
+      이용하는 것을 권장합니다.
+    </p>
+
+    <p>
+      이러한 안내는 관련 법령에 따라
+      개발자가 부담하는 개인정보 보호 의무를
+      배제하는 것을 의미하지 않습니다.
+    </p>
+
+    <h3>6.2 차량 기록의 백업 및 관리</h3>
+
+    <p>
+      이용자는 중요한 차량 정비 이력,
+      소모품 교체 기록 및
+      기타 차량 관리 정보를
+      적절한 방법으로 별도 기록하거나
+      백업하는 것을 권장합니다.
+    </p>
+
+    <p>
+      앱에서 별도의 백업 또는 내보내기 기능을
+      지원하는 경우에는
+      해당 기능을 이용할 수 있습니다.
+    </p>
+
+    <p>
+      앱 데이터 삭제, 앱 제거,
+      기기 변경, 기기 고장 또는
+      운영체제의 백업 및 복원 상태에 따라
+      로컬에 저장된 차량 기록이
+      손실될 수 있습니다.
+    </p>
+
+    <p>
+      본 앱에 기록된 정비 이력은
+      자동차 제조사, 공식 서비스센터 또는
+      정비업체에서 발급한
+      공식적인 정비 증명서가 아닙니다.
+    </p>
+
+    <h3>6.3 개인정보처리방침 웹페이지</h3>
+
+    <p>
+      본 개인정보처리방침 웹페이지는
+      이용자가 선택한 한국어 또는 영어
+      표시 언어를 기억하기 위해
+      브라우저의 Local Storage를
+      사용할 수 있습니다.
+    </p>
+
+    <p>
+      저장되는 언어 설정은
+      개인정보처리방침의 표시 언어를
+      유지하기 위한 목적으로만 사용되며,
+      광고 타기팅, 이용자 추적,
+      사용자 프로파일링 또는
+      상업적 분석에 사용하지 않습니다.
+    </p>
+
+    <p>
+      본 HTML 자체에는 이용자를 추적하기 위한
+      별도의 광고 또는 분석 스크립트가
+      포함되어 있지 않습니다.
+    </p>
+
+    <p>
+      이용자는 브라우저의 사이트 데이터
+      삭제 기능을 이용하여
+      저장된 언어 설정을 제거할 수 있습니다.
+    </p>
+
+    <p>
+      다만 웹페이지를 제공하는 호스팅 서비스는
+      웹페이지 제공, 안정성 및 보안을 위해
+      IP 주소와 접속 관련 기술 정보를
+      처리할 수 있습니다.
+    </p>
+
+    <h3>6.4 차량 소모품 관리 도구의 성격</h3>
+
+    <p>
+      본 앱은 이용자가 입력한 차량 정보,
+      정비 기록, 주행거리 및
+      소모품 교체 주기를 관리하기 위한
+      일반적인 차량 관리 유틸리티입니다.
+    </p>
+
+    <p>
+      본 앱은 전문적인 자동차 진단 장비,
+      공식 차량 안전검사 시스템,
+      자동차 제조사의 정비 시스템 또는
+      전문 정비 서비스를 대체하지 않습니다.
+    </p>
+
+    <p>
+      앱에 표시되는 정비 정보나
+      교체 예정 시점이
+      차량의 실제 부품 상태,
+      고장 여부 또는 안전성을
+      직접 검증하는 것은 아닙니다.
+    </p>
+
+    <p>
+      이용자가 입력한 주행거리 및
+      정비 기록은 실제 차량 상태에 대한
+      전문적인 검사 결과로
+      간주되지 않습니다.
+    </p>
+
+    <h3>6.5 소모품 교체 주기 및 계산 결과의 한계</h3>
+
+    <p>
+      앱에서 제공하는 소모품 교체 예정일,
+      교체 주기, 남은 주행거리 및
+      관련 관리 정보는 이용자가 입력한 정보와
+      앱의 계산 방식에 따라
+      표시될 수 있습니다.
+    </p>
+
+    <p>
+      실제 소모품의 교체 필요 시점은
+      다음 요인에 따라 달라질 수 있습니다.
+    </p>
+
+    <ul>
+      <li>차량 제조사 및 차량 모델</li>
+      <li>차량 연식 및 실제 차량 상태</li>
+      <li>엔진 및 동력계통의 종류</li>
+      <li>사용하는 소모품의 종류와 규격</li>
+      <li>소모품 제조사의 권장 교체 주기</li>
+      <li>실제 운행 거리 및 운행 환경</li>
+      <li>기온 및 기상 조건</li>
+      <li>단거리 운행 및 정체 구간 운행 빈도</li>
+      <li>차량 적재 및 사용 환경</li>
+      <li>차량의 기존 정비 상태</li>
+      <li>제조사의 일반 및 가혹 조건 정비 기준</li>
+      <li>이용자의 입력 오류</li>
+      <li>기타 차량별 정비 요구사항</li>
+    </ul>
+
+    <div class="warning">
+
+      <strong>
+        제조사 정비 지침 및 실제 차량 점검을 우선하세요.
+      </strong>
+
+      <p>
+        앱에서 제공하는 일반적인 교체 주기나
+        이용자가 설정한 교체 주기는
+        모든 차량에 동일하게 적용되는
+        공식 정비 기준이 아닙니다.
+      </p>
+
+      <p>
+        엔진오일, 브레이크 관련 부품,
+        타이어, 냉각수, 배터리 및
+        기타 차량 소모품의 점검과 교체는
+        해당 차량 제조사의 사용 설명서,
+        공식 정비 지침 및
+        전문 정비사의 실제 점검 결과를
+        우선적으로 참고하시기 바랍니다.
+      </p>
+
+      <p>
+        앱에 교체 시점이 도래하지 않은 것으로
+        표시되더라도 실제 차량 상태에 따라
+        점검이나 교체가 필요할 수 있습니다.
+      </p>
+
+      <p>
+        앱의 표시 결과만을 근거로
+        필요한 차량 점검 또는 정비를
+        연기하지 마시기 바랍니다.
+      </p>
+
+    </div>
+
+    <h3>6.6 정비 알림의 기술적 한계</h3>
+
+    <p>
+      정비 또는 소모품 교체 알림 기능이
+      지원되는 경우에도 다음과 같은 요인에 의해
+      알림 표시가 지연되거나
+      정상적으로 이루어지지 않을 수 있습니다.
+    </p>
+
+    <ul>
+      <li>Android 알림 권한 비활성화</li>
+      <li>기기의 알림 차단 설정</li>
+      <li>방해 금지 모드</li>
+      <li>절전 모드 및 배터리 관리 설정</li>
+      <li>운영체제의 백그라운드 실행 제한</li>
+      <li>앱 강제 종료 또는 기기 재부팅</li>
+      <li>기기 전원 종료 또는 배터리 방전</li>
+      <li>시스템 날짜 및 시간 변경</li>
+      <li>시간대 또는 일광 절약 시간 변경</li>
+      <li>이용자가 입력한 교체 주기 오류</li>
+      <li>로컬 데이터 삭제 또는 손실</li>
+      <li>기타 기술적 오류 및 호환성 문제</li>
+    </ul>
+
+    <p>
+      개발자는 모든 기기 및 이용 환경에서
+      정비 관련 알림이 정확한 시각에
+      반드시 표시된다는 점을
+      보장하지 않습니다.
+    </p>
+
+    <p>
+      안전과 관련된 중요한 차량 정비 일정은
+      앱의 알림 기능에만 의존하지 않고
+      별도로 확인하시기 바랍니다.
+    </p>
+
+    <h3>6.7 차량 이상 및 안전 관련 안내</h3>
+
+    <div class="warning">
+
+      <strong>차량의 실제 이상 증상을 우선 확인하세요.</strong>
+
+      <p>
+        차량 경고등 점등, 비정상적인 소음,
+        제동 성능 저하, 과열, 누유,
+        타이어 손상 또는 기타 이상 증상이
+        발생하는 경우에는
+        앱의 교체 주기 표시와 관계없이
+        적절한 차량 점검을 받으시기 바랍니다.
+      </p>
+
+      <p>
+        본 앱은 차량 고장 발생 여부,
+        부품의 실제 잔여 수명,
+        차량의 안전 상태 또는
+        운행 가능 여부를
+        전문적으로 진단하는 서비스가 아닙니다.
+      </p>
+
+      <p>
+        차량의 안전 운행이 어려울 수 있는
+        상황에서는 안전한 장소에 정차하고
+        차량 제조사의 안전 지침 및
+        전문적인 지원을 이용하시기 바랍니다.
+      </p>
+
+      <p>
+        본 앱은 차량 고장 예방,
+        교통사고 방지 또는
+        이용자의 신체적 안전을
+        보장하지 않습니다.
+      </p>
+
+    </div>
+
+    <h3>6.8 운전 중 앱 이용 제한</h3>
+
+    <p>
+      이용자는 차량 운전 중
+      직접 앱을 조작하거나
+      차량 관리 기록을 입력하지 마십시오.
+    </p>
+
+    <p>
+      차량 관리 기록의 확인,
+      주행거리 입력 및 환경설정 변경은
+      차량이 안전하게 정차되어 있는
+      상태에서 진행하시기 바랍니다.
+    </p>
+
+    <p>
+      이용자는 현지 교통법규와
+      관련 안전 지침을 준수해야 합니다.
+    </p>
+
+    <h3>6.9 자동차 제조사 및 정비업체와의 관계</h3>
+
+    <p>
+      본 앱은 JCraft Studio에서
+      독립적으로 개발한
+      차량 소모품 관리 유틸리티입니다.
+    </p>
+
+    <p>
+      별도로 명시된 경우를 제외하고
+      특정 자동차 제조사, 자동차 판매업체,
+      공식 서비스센터, 정비업체,
+      보험회사, 금융회사 또는
+      정부기관을 대표하거나
+      이들과 공식적으로 제휴된
+      서비스가 아닙니다.
+    </p>
+
+    <p>
+      앱에서 자동차 관련 명칭,
+      일반적인 소모품 명칭 또는
+      제3자 서비스 정보가 표시되는 경우
+      해당 명칭은 정보 식별 및
+      이용자 편의를 위한 것입니다.
+    </p>
+
+    <p>
+      이러한 명칭의 사용은
+      관련 기업이나 기관의 승인,
+      인증, 품질 보증 또는
+      공식적인 후원을 의미하지 않습니다.
+    </p>
+
+    <h3>6.10 저작권 및 지식재산권</h3>
+
+    <p>
+      앱 및 본 웹페이지를 위해
+      개발자가 독자적으로 제작한
+      프로그램 코드, 사용자 인터페이스,
+      디자인, 레이아웃, 아이콘,
+      그래픽, 문구 및 기타 자체 제작
+      콘텐츠에 관한 권리는
+      JCraft Studio 또는
+      정당한 권리자에게 귀속됩니다.
+    </p>
+
+    <p>
+      관련 법령 또는 적용되는 라이선스에서
+      허용하는 경우를 제외하고
+      자체 제작 콘텐츠의 무단 복제,
+      재배포 및 상업적 이용은
+      권리 침해에 해당할 수 있습니다.
+    </p>
+
+    <p>
+      개발자는 이용자가 직접 입력하거나
+      생성한 차량 프로필,
+      정비 기록, 주행거리 및
+      소모품 교체 기록에 대해
+      별도의 소유권을 주장하지 않습니다.
+    </p>
+
+    <p>
+      개발자는 일반적인 차량 관리 방법,
+      소모품 교체 원리,
+      주행거리 계산 방식 또는
+      일반적인 정비 관리 개념 자체에 대해
+      독점적인 소유권을 주장하지 않습니다.
+    </p>
+
+    <p>
+      Flutter, Android, Google Play,
+      Unity, Unity LevelPlay, Unity Ads,
+      Unity AdQuality, Meta,
+      Meta Audience Network 및
+      기타 제3자 기술과 상표는
+      각각의 정당한 권리자에게 귀속되며
+      적용되는 라이선스를 따릅니다.
+    </p>
+
+    <p>
+      자동차 제조사 및 자동차 부품 제조사의
+      명칭, 상표, 로고 및 기타 권리는
+      해당 정당한 권리자에게 귀속됩니다.
+    </p>
+
+    <p>
+      이용자는 앱에 입력하거나 사용하는
+      콘텐츠와 관련하여 제3자의 저작권,
+      개인정보 및 기타 권리를
+      존중해야 합니다.
+    </p>
+
+    <h3>6.11 이용자의 책임 및 개발자의 책임 범위</h3>
+
+    <p>
+      이용자는 본 앱을 이용하는 과정에서
+      관련 법령 및 제3자의 권리를 존중하고
+      앱의 기술적 한계를 고려해야 합니다.
+    </p>
+
+    <p>
+      다음과 같은 사유로 발생하는
+      손해 또는 분쟁에 관한 책임은
+      적용되는 법령 및 구체적인 발생 원인에
+      따라 판단됩니다.
+    </p>
+
+    <ul>
+      <li>이용자의 잘못된 차량 정보 입력</li>
+      <li>주행거리 및 정비 이력 입력 오류</li>
+      <li>부적절한 소모품 교체 주기 설정</li>
+      <li>자동차 제조사의 정비 지침 미확인</li>
+      <li>실제 차량 상태와 앱 표시 결과의 차이</li>
+      <li>정비 알림의 지연 또는 미표시</li>
+      <li>필요한 차량 점검 또는 정비의 지연</li>
+      <li>차량 고장 및 소모품 손상</li>
+      <li>차량 정비 및 부품 구매 관련 비용</li>
+      <li>로컬 차량 기록의 삭제 또는 손실</li>
+      <li>기기 고장 및 운영체제 오류</li>
+      <li>외부 광고 서비스 또는 네트워크 장애</li>
+      <li>운전 중 앱의 부적절한 사용</li>
+      <li>기타 기술적 오류 및 이용 환경의 차이</li>
+    </ul>
+
+    <p>
+      관련 법령에서 허용하는 범위에서
+      본 앱은 현재 제공되는 상태 및
+      이용 가능한 상태를 기준으로
+      제공됩니다.
+    </p>
+
+    <p>
+      개발자는 앱이 모든 기기 및
+      모든 이용 환경에서 오류 없이 작동하거나
+      앱의 계산 결과가 모든 차량의
+      실제 정비 요구사항과
+      일치한다는 점을 보장하지 않습니다.
+    </p>
+
+    <p>
+      개발자의 책임은 관련 법령에서
+      허용하는 범위 내에서만
+      제한될 수 있습니다.
+    </p>
+
+    <p>
+      본 개인정보처리방침의 어떠한 내용도
+      관련 법령상 배제하거나 제한할 수 없는
+      이용자의 권리, 개인정보 보호 의무 또는
+      개발자의 책임을 면제하거나
+      제한하지 않습니다.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 7. CHILDREN AND AGE SIGNALS        -->
+    <!-- ================================== -->
+
+    <h2>7. 아동 및 미성년자 개인정보 보호</h2>
+
+    <p>
+      본 앱은 일반적인 차량 관리
+      유틸리티이며 아동을 주요 대상으로
+      설계된 서비스가 아닙니다.
+    </p>
+
+    <p>
+      개발자는 기본적인 차량 관리 기능을
+      제공하기 위해 아동의 이름,
+      연락처, 주소, 학교 정보 또는
+      기타 직접 식별 가능한 개인정보를
+      의도적으로 요구하지 않습니다.
+    </p>
+
+    <p>
+      실제 대상 이용자층, 콘텐츠 등급,
+      앱 배포 지역 및 광고 서비스 구성에 따라
+      관련 법령, Google Play 가족 정책 및
+      광고 서비스의 추가적인 보호 요건이
+      적용될 수 있습니다.
+    </p>
+
+    <h3>7.1 Google Play Age Signals API</h3>
+
+    <p>
+      본 앱은 관련 법령 준수 및
+      연령에 적합한 앱 이용 환경 제공을 위해
+      Google Play Age Signals API를
+      이용할 수 있습니다.
+    </p>
+
+    <p>
+      Google Play에서 제공하는 연령대,
+      연령 관련 상태 및 관련 신호는
+      해당 목적에 필요한 범위에서
+      이용자의 기기 내부에서 처리됩니다.
+    </p>
+
+    <p>
+      연령 신호의 제공 여부와 내용은
+      이용자의 지역, Google Play 계정 상태,
+      플랫폼 설정 및 적용 법령에 따라
+      달라질 수 있습니다.
+    </p>
+
+    <h3>7.2 연령 확인 및 이용자 보호 조치</h3>
+
+    <p>
+      앱은 미성년자 보호를 목적으로
+      연령 관련 상태에 따라
+      광고 기능을 제한할 수 있습니다.
+    </p>
+
+    <p>
+      이용자가 만 18세 미만으로 확인되거나
+      연령 확인이 필요한 상황에서
+      확인을 완료하지 못한 경우에는
+      제한이 적용되는 동안
+      앱에서 직접 수행하는
+      광고 SDK 초기화 호출,
+      광고 요청 및 광고 표시를
+      제한하도록 설계되었습니다.
+    </p>
+
+    <p>
+      연령 확인이 진행 중이거나,
+      연령 신호가 제공되지 않거나,
+      연령 확인 과정에서 오류가
+      발생하는 경우에도
+      필요한 보호 조치가 적용될 수 있습니다.
+    </p>
+
+    <p>
+      Google Play를 통한 연령 확인이
+      불가능한 경우에는 관련 법령 및
+      플랫폼 요구사항이 허용하는 범위에서
+      이용자에게 성인 여부를
+      직접 확인하도록 요청할 수 있습니다.
+    </p>
+
+    <p>
+      이러한 자체 확인은 이용자가 직접
+      제공한 응답을 확인하는 방식이며,
+      관련 법령에서 요구하는 별도의
+      연령 검증 절차를 대체하지 않습니다.
+    </p>
+
+    <p>
+      연령 확인이 요구되지 않는 이용 환경에서의
+      광고 제공 여부는 적용되는 법령,
+      플랫폼 요구사항 및
+      앱의 보호 설정에 따라
+      결정될 수 있습니다.
+    </p>
+
+    <div class="notice">
+
+      <strong>광고 제한과 기본 차량 관리 기능 이용</strong>
+
+      <p>
+        연령 확인이 완료되지 않았거나
+        광고 기능이 제한되는 경우에도
+        관련 법령 및 플랫폼 이용 요건의 범위에서
+        다음과 같은 기본 기능은
+        계속 이용할 수 있도록 설계되었습니다.
+      </p>
+
+      <ul>
+        <li>차량 프로필 관리</li>
+        <li>정비 기록 및 관리 이력 확인</li>
+        <li>소모품 교체 주기 관리</li>
+        <li>주행거리 기록 관리</li>
+        <li>지원되는 정비 및 교체 시점 확인</li>
+        <li>언어 및 기타 환경설정</li>
+        <li>기타 지원되는 기본 기능</li>
       </ul>
 
       <p>
-        그 밖에 활성화된 광고 네트워크가
-        처리하는 정보에는 해당 업체의
-        개인정보처리방침이 적용될 수 있습니다.
-      </p>
-
-      <h3>3.4 광고 개인정보 선택 및 관리</h3>
-
-      <p>
-        이용자는 기기 설정에서 제공하는
-        광고 식별자 및 맞춤형 광고 관련
-        개인정보 선택 기능을 이용할 수 있습니다.
+        이러한 보호 조치는
+        미성년자의 광고 노출을 제한하고
+        연령에 적합한 앱 이용 환경을
+        제공하기 위한 것입니다.
       </p>
 
       <p>
-        관련 법률에서 요구하는 지역에서는
-        광고 데이터 처리에 관한
-        적절한 동의 또는 개인정보 선택
-        수단이 제공되어야 합니다.
+        광고 제한은 앱의 콘텐츠 등급,
+        법적 이용 가능 연령 또는
+        플랫폼에서 정한 이용 자격을
+        변경하는 것이 아닙니다.
       </p>
 
       <p>
-        실제 동의 및 선택 기능의 제공 방식은
-        앱의 구현과 이용자의 지역에 따라
-        달라질 수 있습니다.
-      </p>
-
-      <h2>4. 개인정보의 공유 및 판매</h2>
-
-      <p>
-        개발자는 차량 관리 기록이나
-        기기 내부에 저장된 차량 정보를
-        판매하지 않습니다.
-      </p>
-
-      <p>
-        차량 프로필, 정비 이력 및
-        주행거리 기록을 광고 제공업체에
-        의도적으로 전달하지 않습니다.
-      </p>
-
-      <p>
-        다만 광고 SDK는 자체 서비스 제공을 위해
-        광고 관련 정보를 독립적으로
-        처리하거나 해당 정책에 따라
-        제3자와 공유할 수 있습니다.
-      </p>
-
-      <h2>5. 정보의 보관 및 삭제</h2>
-
-      <p>
-        차량 관리 기록 및 앱 설정 정보는
-        사용자 기기 내부에 저장됩니다.
-      </p>
-
-      <p>
-        사용자는 앱에서 제공하는 삭제 기능,
-        기기의 앱 데이터 삭제 기능 또는
-        앱 제거를 통해 해당 정보를
-        삭제할 수 있습니다.
-      </p>
-
-      <p>
-        Unity 및 기타 광고 서비스 제공업체에서
-        처리하는 정보의 보관과 삭제에는
-        각 업체의 개인정보처리방침이 적용됩니다.
-      </p>
-
-      <h2>6. 데이터 보안</h2>
-
-      <p>
-        개발자는 앱의 안정성과
-        기기 내부에 저장된 정보의 보안을
-        유지하기 위해 노력합니다.
-      </p>
-
-      <p>
-        다만 어떠한 전자적 저장 방식이나
-        정보 전송 방법도 절대적인 보안을
-        보장할 수는 없습니다.
-      </p>
-
-      <p>
-        중요한 차량 관리 기록은
-        별도로 백업하고 기기의
-        보안 설정을 적절히 유지할 것을
-        권장합니다.
-      </p>
-
-      <h2>7. 아동의 개인정보</h2>
-
-      <p>
-        본 앱은 일반적인 차량 관리
-        유틸리티이며 아동을 주요 대상으로
-        설계된 서비스가 아닙니다.
-      </p>
-
-      <p>
-        개발자는 아동의 개인정보를
-        고의로 요구하거나 직접 수집하지 않습니다.
-      </p>
-
-      <h2>8. 국외 데이터 처리</h2>
-
-      <p>
-        Unity 및 광고 제휴업체는
-        광고 관련 정보를 이용자의 거주 국가가
-        아닌 다른 국가에서 처리할 수 있습니다.
-      </p>
-
-      <p>
-        이러한 정보 처리에는 각 업체의
-        개인정보처리방침 및 관련
-        데이터 보호 조치가 적용됩니다.
-      </p>
-
-      <h2>9. 이용자의 권리</h2>
-
-      <p>
-        이용자는 적용되는 개인정보 보호법에 따라
-        개인정보의 열람, 정정, 삭제,
-        처리 제한 또는 처리에 대한
-        이의를 요청할 권리가 있을 수 있습니다.
-      </p>
-
-      <p>
-        광고 서비스 제공업체가 처리하는 정보에
-        관한 권리 행사 방법은
-        각 업체의 개인정보처리방침 및
-        개인정보 요청 절차를 참고하시기 바랍니다.
-      </p>
-
-      <h2>10. 개인정보처리방침의 변경</h2>
-
-      <p>
-        본 개인정보처리방침은
-        앱 기능, 광고 서비스 또는
-        관련 법령의 변경에 따라
-        수정될 수 있습니다.
-      </p>
-
-      <p>
-        중요한 변경사항이 발생하면
-        이 페이지의 최종 수정일을
-        갱신하여 안내할 수 있습니다.
-      </p>
-
-      <h2>11. 개발자 정보</h2>
-
-      <p>
-        개발자: <strong>JCraft Studio</strong>
-      </p>
-
-      <p>
-        개인정보 및 앱 이용 관련 문의는
-        Google Play 스토어에 표시된
-        개발자 연락처를 이용해 주시기 바랍니다.
+        앱에서 성인 여부를 확인하였다는 사실은
+        이용자의 운전면허 보유 여부,
+        실제 운전 가능 여부,
+        차량 소유 자격 또는
+        보험 가입 자격을
+        증명하는 것이 아닙니다.
       </p>
 
     </div>
 
-    <!-- Footer -->
-    <div class="footer">
-      © 2026 JCraft Studio. All rights reserved.
+    <h3>7.3 연령 관련 정보의 사용 목적 및 제한</h3>
+
+    <div class="notice">
+
+      <strong>연령 정보의 목적 외 사용 금지</strong>
+
+      <p>
+        개발자는 Google Play Age Signals API를 통해
+        제공받은 연령 관련 정보를
+        관련 법령 준수 및
+        연령에 적합한 앱 이용 환경 제공을 위한
+        목적으로만 처리하며,
+        그 밖의 목적으로 사용하지 않습니다.
+      </p>
+
+      <p>
+        앱에서 적용하는 연령 관련 보호 조치에는
+        제7.2조에서 설명하는
+        미성년자의 광고 노출 제한이
+        포함됩니다.
+      </p>
+
+      <p>
+        해당 연령 정보는 광고 타기팅,
+        맞춤 광고 선정, 마케팅,
+        사용자 추적, 사용자 프로파일링,
+        분석 또는 기타 무관한 상업적 목적으로
+        사용하지 않습니다.
+      </p>
+
     </div>
 
-  </div>
+    <p>
+      개발자는 연령 관련 정보를 처리하는 과정에서
+      다음 개인정보 보호 원칙을 적용합니다.
+    </p>
+
+    <ul>
+
+      <li>
+        연령 확인을 위해 정확한 생년월일,
+        주민등록번호, 운전면허증,
+        신분증 또는 신분증 사진을
+        직접 수집하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 별도의
+        개발자 운영 서버로 전송하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 저장하기 위한
+        별도의 사용자 연령 데이터베이스를
+        운영하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호 또는 연령 확인 상태를
+        Unity LevelPlay,
+        Meta Audience Network 또는
+        기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </li>
+
+      <li>
+        관련 법령에서 제공을 요구하는 경우를
+        제외하고 연령 신호를
+        다른 제3자에게 제공하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 광고 타기팅 또는
+        맞춤 광고 선정에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 마케팅,
+        사용자 추적 또는
+        사용자 프로파일링에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 일반적인 서비스 분석,
+        사용자 행동 분석 또는
+        이용 통계에 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여 연령별 광고 수익,
+        광고 클릭률 또는 광고 성과를
+        분석하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 광고 수익 최적화 또는
+        상업적인 이용자 분류에
+        사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여 광고 표시 빈도,
+        광고 배치 또는 광고 수익성을
+        상업적으로 최적화하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 판매하거나 임대하거나
+        별도의 상업적 데이터 상품으로
+        제공하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 차량 프로필,
+        정비 기록, 주행거리 또는
+        소모품 교체 기록과 결합하여
+        상업적인 이용자 프로파일을
+        생성하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        이용자의 운전 습관,
+        이동 경로, 생활 패턴 또는
+        경제적 상황을 상업적으로
+        분석하거나 추론하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        보험 위험도, 운전자 위험도,
+        자동차 보험료 또는
+        신용도를 평가하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        자동차 또는 자동차 부품의 구매 가능성,
+        정비 서비스 이용 가능성 또는
+        상업적인 소비 성향을 분석하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용하여
+        차량 관리 기록, 소모품 교체 주기,
+        주행거리 또는 정비 관련 계산 결과를
+        상업적인 목적으로 변경하거나
+        조작하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 자동차 제조사,
+        정비업체, 부품 판매업체,
+        보험회사 또는 금융회사에
+        상업적인 목적으로 제공하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 AI 모델 학습 또는
+        상업적인 데이터 상품 제작에
+        사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 신호를 이용자의
+        법적 신원, 운전면허 보유 여부,
+        차량 소유 자격 또는
+        자동차 보험 가입 자격을
+        증명하는 수단으로 사용하지 않습니다.
+      </li>
+
+      <li>
+        연령 관련 정보의 처리를
+        관련 법령 준수 및
+        연령에 적합한 이용자 보호에
+        필요한 범위로 제한합니다.
+      </li>
+
+    </ul>
+
+    <h3>7.4 연령 확인과 광고 개인정보 동의의 구분</h3>
+
+    <p>
+      연령 확인 및 연령 관련 보호 조치와
+      광고 관련 개인정보 처리에 대한
+      동의 절차는 서로 구분됩니다.
+    </p>
+
+    <p>
+      성인 여부가 확인되었다는 사실만으로
+      관련 법령에서 요구하는 별도의
+      광고 개인정보 처리 동의가
+      충족되는 것은 아닙니다.
+    </p>
+
+    <p>
+      관련 법령에서 사전 동의,
+      처리 거부 또는 기타 개인정보 보호
+      선택 절차를 요구하는 경우
+      해당 요구사항과 이용자의 선택이
+      존중되어야 합니다.
+    </p>
+
+    <h3>7.5 보호자 및 법정대리인</h3>
+
+    <p>
+      부모 또는 법정대리인은
+      Android 및 Google Play에서 제공하는
+      보호자 설정과 이용 제한 기능을
+      이용할 수 있습니다.
+    </p>
+
+    <p>
+      아동 또는 미성년자의 개인정보 처리와
+      관련된 문제가 발견되는 경우
+      제11조에서 안내하는
+      개발자 연락처를 통해 문의할 수 있습니다.
+    </p>
+
+    <p>
+      관련 문제가 확인되는 경우
+      개발자는 적용되는 법령 및 절차에 따라
+      필요한 보호 및 삭제 조치를 검토합니다.
+    </p>
+
+    <h3>7.6 Google 공식 개인정보 보호 안내</h3>
+
+    <ul>
+
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google 개인정보처리방침
+        </a>
+      </li>
+
+      <li>
+        <a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Play Age Signals API 공식 문서
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- ================================== -->
+    <!-- 8. INTERNATIONAL PROCESSING        -->
+    <!-- ================================== -->
+
+    <h2>8. 국외 데이터 처리</h2>
+
+    <p>
+      Unity, Meta 및 Google 등
+      글로벌 서비스 제공업체는
+      자체 개인정보처리방침 및 관련 법령에 따라
+      이용자가 거주하는 국가 이외의 지역에서
+      관련 정보를 처리할 수 있습니다.
+    </p>
+
+    <p>
+      해당 서비스 제공업체는
+      서비스를 제공하기 위해
+      다른 국가에 위치한 서버,
+      계열사 또는 관련 서비스 제공업체를
+      이용할 수 있습니다.
+    </p>
+
+    <p>
+      구체적인 개인정보 처리 국가,
+      국제 이전 방식, 보관 기간 및 보호 조치는
+      각 서비스 제공업체의
+      공식 개인정보 보호 자료를
+      참고하시기 바랍니다.
+    </p>
+
+    <p>
+      개발자는 이용자의 차량 프로필,
+      정비 기록, 주행거리,
+      소모품 교체 기록 또는
+      Google Play Age Signals 정보를
+      별도의 개발자 운영 서버에
+      저장하기 위해 국외로 전송하지 않습니다.
+    </p>
+
+    <p>
+      개인정보 국외 이전과 관련하여
+      적용 법령에서 별도의 고지 또는
+      동의를 요구하는 경우에는
+      해당 요구사항이 적용됩니다.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 9. USER RIGHTS                     -->
+    <!-- ================================== -->
+
+    <h2>9. 이용자의 권리</h2>
+
+    <h3>9.1 개인정보 보호 권리</h3>
+
+    <p>
+      이용자는 적용되는 개인정보 보호 법령에 따라
+      다음과 같은 권리를 행사할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+      <li>개인정보 정정 및 삭제 요청</li>
+      <li>개인정보 처리 제한 또는 반대</li>
+      <li>동의를 근거로 하는 처리에 대한 동의 철회</li>
+      <li>해당하는 경우 개인정보 이동 요청</li>
+      <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+    </ul>
+
+    <p>
+      구체적인 권리 및 행사 방법은
+      이용자의 거주 지역과
+      적용되는 법령에 따라 달라질 수 있습니다.
+    </p>
+
+    <h3>9.2 로컬 데이터 관리</h3>
+
+    <p>
+      이용자는 기기에 저장된 차량 정보,
+      정비 기록, 주행거리 및
+      기타 로컬 정보를 지원되는 앱 기능이나
+      Android의 앱 데이터 관리 기능을 통해
+      관리할 수 있습니다.
+    </p>
+
+    <p>
+      개발자가 처리하는 개인정보에 대한
+      권리 행사 및 문의는
+      제11조에서 안내하는
+      개발자 연락처를 이용하시기 바랍니다.
+    </p>
+
+    <h3>9.3 제3자 서비스 관련 권리 행사</h3>
+
+    <p>
+      Unity, Meta 및 Google 등
+      제3자 서비스가 독립적으로 처리하는
+      개인정보에 관한 보호 선택 및 권리 행사는
+      해당 제공업체의 공식 안내와
+      개인정보 보호 절차를 참고할 수 있습니다.
+    </p>
+
+    <ul>
+
+      <li>
+        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Unity 개인정보 보호 및 이용자 권리 안내
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.facebook.com/privacy/policy/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Meta 개인정보처리방침 및 이용자 권리 안내
+        </a>
+      </li>
+
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google 개인정보처리방침
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- ================================== -->
+    <!-- 10. POLICY CHANGES                 -->
+    <!-- ================================== -->
+
+    <h2>10. 개인정보처리방침의 변경</h2>
+
+    <p>
+      본 개인정보처리방침은
+      다음과 같은 변경사항을 반영하기 위해
+      수정될 수 있습니다.
+    </p>
+
+    <ul>
+      <li>관련 개인정보 보호 법령 변경</li>
+      <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+      <li>차량 프로필 관리 기능 변경</li>
+      <li>정비 기록 및 주행거리 관리 기능 변경</li>
+      <li>소모품 교체 주기 계산 방식 변경</li>
+      <li>정비 및 교체 알림 기능 변경</li>
+      <li>로컬 데이터 저장 방식 변경</li>
+      <li>광고 SDK 및 광고 네트워크 변경</li>
+      <li>광고 유형 및 표시 방식 변경</li>
+      <li>연령 관련 정보 처리 방식 변경</li>
+      <li>연령 관련 보호 조치 변경</li>
+      <li>앱 권한 및 개인정보 처리 방식 변경</li>
+      <li>외부 서비스 및 플랫폼 구성 변경</li>
+      <li>차량 정비 및 안전 관련 이용 안내 변경</li>
+    </ul>
+
+    <p>
+      변경된 개인정보처리방침은
+      본 페이지에 게시하며
+      최종 수정일을 갱신합니다.
+    </p>
+
+    <p>
+      관련 법령에서 요구하는 경우
+      중요한 변경사항에 대한 추가 안내 또는
+      동의 절차가 제공되어야 합니다.
+    </p>
+
+    <p>
+      향후 별도의 개발자 운영 서버,
+      사용자 계정, 클라우드 백업,
+      차량 기록 동기화, GPS 위치 관련 기능,
+      차량 진단 장비 연동, 분석 도구 또는
+      추가 개인정보 처리 기능이 도입되는 경우
+      실제 정보 처리 방식에 맞게
+      본 개인정보처리방침을
+      검토하고 갱신합니다.
+    </p>
+
+    <p>
+      앱의 실제 정보 처리 방식,
+      광고 SDK 구성, 연령 관련 보호 조치 및
+      앱 권한이 변경되는 경우
+      Google Play 데이터 보안 공개 내용도
+      실제 앱 구성에 맞게
+      검토하고 갱신합니다.
+    </p>
+
+    <p>
+      본 개정에서는 Unity LevelPlay 및
+      Meta Audience Network 광고 구성,
+      Google Play Age Signals API,
+      연령 정보의 목적 외 사용 금지,
+      차량 관리 기록의 개인정보 보호,
+      개인정보 국외 처리,
+      이용자의 개인정보 보호 권리,
+      차량 정비 관련 안전 안내 및
+      개발자의 책임 범위에 관한 내용을
+      반영했습니다.
+    </p>
+
+    <p class="date">
+      이전 수정일: 2026년 11월 16일
+    </p>
+
+    <p>
+      <strong>
+        최종 수정일: 2026년 12월 4일
+      </strong>
+    </p>
+
+    <!-- ================================== -->
+    <!-- 11. DEVELOPER CONTACT              -->
+    <!-- ================================== -->
+
+    <h2>11. 개발자 정보 및 문의</h2>
+
+    <div class="service-box">
+
+      <strong>개발자 정보</strong>
+
+      <p>
+        개발자: JCraft Studio
+      </p>
+
+      <p>
+        앱: Vehicle Maintenance
+        (차량 소모품 관리)
+      </p>
+
+      <p>
+        개인정보처리방침, 개인정보 처리,
+        로컬 데이터 삭제,
+        광고 관련 개인정보 보호,
+        연령 관련 보호 조치 및
+        앱 이용에 관한 문의는
+        Google Play 스토어에 게시된
+        개발자 연락처를 통해
+        제출할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play 스토어 →
+        해당 앱 상세 페이지 →
+        앱 지원 또는 개발자 연락처
+      </p>
+
+      <p>
+        최신 개발자 정보 및
+        개인정보 문의 이메일 주소는
+        해당 앱의 Google Play 등록정보를
+        참고하시기 바랍니다.
+      </p>
+
+    </div>
+
+    <p>
+      다음 사항에 관한 문의도
+      해당 개발자 연락처를 통해
+      제출할 수 있습니다.
+    </p>
+
+    <ul>
+      <li>개인정보처리방침 관련 문의</li>
+      <li>차량 정보 및 정비 기록의 처리</li>
+      <li>주행거리 및 소모품 관리 데이터 처리</li>
+      <li>로컬 데이터 관리 및 삭제</li>
+      <li>개인정보 보호 권리 행사</li>
+      <li>광고 관련 개인정보 보호</li>
+      <li>연령 관련 정보 및 보호 조치</li>
+      <li>아동 및 미성년자 개인정보 보호</li>
+      <li>정비 기록 및 교체 주기 표시 오류</li>
+      <li>지원되는 정비 알림 관련 오류</li>
+      <li>앱 기능 및 기술적 오류</li>
+      <li>저작권 및 기타 권리 관련 문의</li>
+    </ul>
+
+    <p>
+      이용자가 문의 과정에서
+      자발적으로 제공한 연락처 및 문의 내용은
+      해당 문의에 대응하고
+      관련 법적 의무를 이행하기 위해
+      필요한 범위에서 처리될 수 있습니다.
+    </p>
+
+    <p>
+      문의 내용 및 관련 개인정보는
+      문의 대응 및 법적 의무 이행에
+      필요한 기간 동안 보관될 수 있습니다.
+    </p>
+
+    <p>
+      이용자는 문의 과정에서 불필요한
+      개인정보, 주민등록번호,
+      운전면허번호, 계정 비밀번호,
+      차량 등록 관련 본인 확인 서류,
+      금융정보, 보험 관련 개인정보 또는
+      타인의 개인정보를 전송하지 않도록
+      주의하시기 바랍니다.
+    </p>
+
+    <p>
+      Unity, Meta 또는 Google 등
+      제3자 서비스에서 독립적으로 처리하는
+      개인정보에 관한 요청은
+      해당 제공업체의 공식 개인정보 보호
+      절차를 참고할 수 있습니다.
+    </p>
+
+    <div class="warning">
+
+      <strong>개발자 문의와 전문 차량 정비의 구분</strong>
+
+      <p>
+        개발자 연락처는 앱 이용 및
+        개인정보 관련 문의를 위한 것입니다.
+      </p>
+
+      <p>
+        해당 연락처는 자동차 고장 진단,
+        긴급출동 요청, 차량 정비 예약,
+        자동차 보험 사고 접수 또는
+        전문적인 차량 안전 판단을
+        제공하는 연락 수단이 아닙니다.
+      </p>
+
+      <p>
+        실제 차량 고장 또는
+        안전과 관련된 문제가 발생하는 경우
+        해당 차량 제조사,
+        전문 정비업체 또는 적절한
+        긴급 지원 서비스를 이용하시기 바랍니다.
+      </p>
+
+    </div>
+
+    <p class="muted">
+      본 개인정보처리방침은 앱의 정보 처리 방식과
+      이용자의 개인정보 보호에 관한 내용을
+      설명하기 위한 문서이며,
+      관련 법령에서 보장하는
+      이용자의 개인정보 보호 권리를
+      제한하지 않습니다.
+    </p>
+
+    <a class="top-link" href="#top">
+      페이지 위로 이동
+    </a>
+
+  </section>
+
+  <!-- ================================== -->
+  <!-- ENGLISH PRIVACY POLICY             -->
+  <!-- ================================== -->
+
+  <section
+    id="privacy-en"
+    class="card"
+    lang="en"
+    aria-label="English Privacy Policy">
+
+    <div class="lang-label">
+      English
+    </div>
+
+    <p>
+      JCraft Studio (the "Developer",
+      "we", "us", or "our") operates
+      the Vehicle Maintenance application
+      (the "App"), which supports
+      vehicle information management,
+      maintenance records, mileage records,
+      and consumable replacement schedules.
+    </p>
+
+    <p>
+      This Privacy Policy explains how
+      personal information and device information
+      may be processed when using the App,
+      including local data storage and deletion,
+      third-party advertising services,
+      age-related safeguards,
+      and users' privacy rights.
+    </p>
+
+    <div class="notice">
+
+      <strong>Privacy Summary</strong>
+
+      <ul>
+
+        <li>
+          The App does not require
+          separate registration
+          or a Developer-operated user account.
+        </li>
+
+        <li>
+          Vehicle profiles, maintenance records,
+          consumable replacement schedules,
+          and mileage records
+          are stored locally on users' devices.
+        </li>
+
+        <li>
+          The Developer does not operate
+          a separate user data server
+          to collect or synchronize such
+          vehicle maintenance records.
+        </li>
+
+        <li>
+          Advertising-enabled releases use
+          Unity LevelPlay as the advertising
+          mediation platform and
+          Meta Audience Network as
+          the advertising delivery network.
+        </li>
+
+        <li>
+          The App may use the Google Play Age Signals API
+          to support compliance with applicable laws
+          and age-appropriate App experiences.
+        </li>
+
+        <li>
+          Age-related information is not used
+          for advertising targeting,
+          personalized advertisement selection,
+          marketing, user profiling,
+          analytics, or age-based advertising
+          revenue analysis.
+        </li>
+
+        <li>
+          The Developer does not use
+          vehicle maintenance records
+          for advertising targeting,
+          commercial vehicle owner profiling,
+          insurance risk assessment,
+          or AI model training.
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="warning">
+
+      <strong>Important Vehicle Maintenance and Safety Notice</strong>
+
+      <p>
+        The App is a general-purpose
+        reference utility intended to assist users
+        with vehicle maintenance records
+        and consumable replacement schedules.
+      </p>
+
+      <p>
+        Replacement dates, replacement intervals,
+        and mileage-related information
+        displayed by the App do not replace
+        official manufacturer maintenance instructions
+        or actual vehicle inspections
+        conducted by qualified professionals.
+      </p>
+
+      <p>
+        For maintenance affecting vehicle safety,
+        users should prioritize
+        official manufacturer instructions,
+        vehicle owner's manuals,
+        and professional inspection results.
+      </p>
+
+    </div>
+
+    <!-- ================================== -->
+    <!-- 1. INFORMATION COLLECTION          -->
+    <!-- ================================== -->
+
+    <h2>1. Information Collection</h2>
+
+    <h3>1.1 Personal Information Not Directly Required</h3>
+
+    <p>
+      The App is designed to provide
+      core vehicle maintenance functionality
+      without requiring users
+      to create separate user accounts.
+    </p>
+
+    <p>
+      The following information is not required
+      to provide core App functionality:
+    </p>
+
+    <ul>
+      <li>Users' real names.</li>
+      <li>Email addresses and telephone numbers.</li>
+      <li>Residential addresses.</li>
+      <li>Exact dates of birth.</li>
+      <li>Government identification numbers.</li>
+      <li>Identity documents or photographs of identity documents.</li>
+      <li>Driver's licenses and driver's license numbers.</li>
+      <li>Identity verification documents for vehicle registration.</li>
+      <li>Precise GPS location information.</li>
+      <li>Contact lists.</li>
+      <li>Text messages and call history.</li>
+      <li>Account passwords and authentication credentials.</li>
+      <li>Payment card and financial account information.</li>
+      <li>Personal information relating to vehicle insurance enrollment.</li>
+    </ul>
+
+    <p>
+      If users voluntarily include personal information
+      in supported vehicle profiles,
+      maintenance records, or other input fields,
+      such information may be stored
+      as part of their local records.
+    </p>
+
+    <p>
+      Users should avoid entering unnecessary
+      government identification numbers,
+      driver's license numbers,
+      account passwords, financial information,
+      or another person's personal information.
+    </p>
+
+    <h3>1.2 Vehicle Maintenance Information</h3>
+
+    <p>
+      Depending on supported functionality,
+      the App may process or store
+      the following information locally
+      on users' devices:
+    </p>
+
+    <ul>
+      <li>Vehicle profiles registered by users.</li>
+      <li>Vehicle maintenance and service records.</li>
+      <li>Consumable replacement interval settings.</li>
+      <li>Consumable replacement records.</li>
+      <li>Mileage records entered by users.</li>
+      <li>Supported estimated replacement dates.</li>
+      <li>Supported maintenance reminders and management settings.</li>
+      <li>Language and other App preferences.</li>
+    </ul>
+
+    <p>
+      Such information is processed
+      to provide vehicle management,
+      maintenance history displays,
+      consumable replacement tracking,
+      and requested App functionality.
+    </p>
+
+    <p>
+      The Developer does not operate
+      a separate user data server
+      to collect or store
+      users' vehicle maintenance records.
+    </p>
+
+    <h3>1.3 Advertising-Related Technical Information</h3>
+
+    <p>
+      Advertising-enabled releases may include
+      third-party advertising SDKs
+      that process certain device information
+      and advertising-related information
+      for advertisement delivery,
+      performance measurement,
+      service security, and fraud prevention.
+    </p>
+
+    <p>
+      Advertising identifiers, IP addresses,
+      and device identifiers may constitute
+      personal information or online identifiers
+      under applicable laws.
+    </p>
+
+    <p>
+      Advertising-related information
+      is therefore not necessarily anonymous
+      or non-personal information.
+    </p>
+
+    <p>
+      Advertising-related data processing
+      is separately described in Section 3.
+    </p>
+
+    <h3>1.4 Age-Related Information</h3>
+
+    <p>
+      The App may process age ranges,
+      age-related status information,
+      and related signals provided through
+      the Google Play Age Signals API
+      to support compliance with applicable laws
+      and age-appropriate App experiences.
+    </p>
+
+    <p>
+      If age confirmation through Google Play
+      is unavailable, users may be asked
+      to confirm whether they are adults,
+      where permitted by applicable laws
+      and platform requirements.
+    </p>
+
+    <p>
+      The Developer does not directly request
+      exact dates of birth,
+      government identification numbers,
+      driver's licenses, identity documents,
+      or photographs of identity documents
+      for age confirmation.
+    </p>
+
+    <p>
+      Processing purposes and restrictions
+      concerning age-related information
+      are described in Section 7.
+    </p>
+
+    <h3>1.5 Protection of Vehicle Maintenance Information</h3>
+
+    <div class="notice">
+
+      <strong>
+        Restrictions on Commercial Use
+        of Vehicle Maintenance Records
+      </strong>
+
+      <p>
+        The Developer does not directly provide
+        vehicle profiles, maintenance histories,
+        consumable replacement records,
+        mileage records,
+        or other vehicle management information
+        to advertising SDKs
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, tracking,
+        or commercial user profiling.
+      </p>
+
+      <p>
+        The Developer does not use such information
+        to commercially analyze or infer
+        driving habits, travel routes,
+        lifestyle patterns,
+        financial circumstances,
+        vehicle purchasing likelihood,
+        or insurance risk.
+      </p>
+
+      <p>
+        The Developer does not use
+        vehicle maintenance records
+        for insurance premium calculations,
+        credit assessments,
+        driver risk assessments,
+        vehicle purchasing behavior analysis,
+        or commercial vehicle owner segmentation.
+      </p>
+
+      <p>
+        The Developer does not use
+        local vehicle maintenance records
+        for AI model training,
+        commercial data product development,
+        advertising revenue optimization,
+        or analysis of users' personal characteristics.
+      </p>
+
+    </div>
+
+    <!-- ================================== -->
+    <!-- 2. LOCAL STORAGE                   -->
+    <!-- ================================== -->
+
+    <h2>2. Local Storage</h2>
+
+    <h3>2.1 Information Stored Locally</h3>
+
+    <p>
+      Depending on supported functionality
+      and user preferences,
+      the App may store the following information
+      locally on users' devices:
+    </p>
+
+    <ul>
+      <li>Vehicle profile information.</li>
+      <li>Vehicle maintenance and service records.</li>
+      <li>Consumable replacement interval settings.</li>
+      <li>Consumable replacement and management records.</li>
+      <li>Vehicle mileage records.</li>
+      <li>Supported replacement dates and reminder settings.</li>
+      <li>Language and display preferences.</li>
+      <li>Local advertising display count and frequency-control values.</li>
+      <li>Recent advertisement display time information.</li>
+      <li>Status information necessary for age-related safeguards.</li>
+      <li>Other preferences necessary for App functionality.</li>
+    </ul>
+
+    <p>
+      These categories apply where
+      the relevant functionality is supported
+      by the distributed App version.
+    </p>
+
+    <p>
+      Locally stored vehicle maintenance records
+      are not automatically uploaded
+      to a separate Developer-operated
+      user data server or directly provided
+      to advertising service providers.
+    </p>
+
+    <h3>2.2 Purposes of Local Information Processing</h3>
+
+    <p>
+      Local vehicle maintenance information
+      is used for purposes including:
+    </p>
+
+    <ul>
+      <li>Managing vehicle profiles.</li>
+      <li>Displaying vehicle maintenance and service histories.</li>
+      <li>Managing consumable replacement intervals.</li>
+      <li>Checking estimated consumable replacement dates.</li>
+      <li>Managing mileage records entered by users.</li>
+      <li>Providing supported maintenance reminders.</li>
+      <li>Maintaining user preferences.</li>
+      <li>Maintaining core App functionality and stability.</li>
+    </ul>
+
+    <p>
+      Vehicle maintenance summaries
+      and record displays provided by the App
+      are intended to support users'
+      personal vehicle management.
+    </p>
+
+    <p>
+      Such functionality is distinct
+      from advertising performance measurement
+      or commercial user behavior analysis
+      performed by advertising SDKs.
+    </p>
+
+    <h3>2.3 Distinction Between Mileage and Location Information</h3>
+
+    <p>
+      Vehicle mileage records
+      entered or managed by users
+      are distinct from precise GPS location,
+      real-time vehicle location,
+      or travel route histories.
+    </p>
+
+    <p>
+      Core vehicle maintenance functionality
+      does not require access
+      to users' real-time GPS location information.
+    </p>
+
+    <p>
+      The Developer does not use local mileage records
+      to track or commercially analyze
+      users' actual travel routes,
+      visited locations, commuting routes,
+      or real-time vehicle locations.
+    </p>
+
+    <p>
+      However, advertising services may independently
+      infer approximate geographical information
+      from IP addresses.
+    </p>
+
+    <p>
+      Such advertising-related geographical information
+      is distinct from local mileage records
+      maintained within the App.
+    </p>
+
+    <h3>2.4 Internet Connectivity and Offline Functionality</h3>
+
+    <p>
+      Core vehicle profile
+      and maintenance record management functionality
+      is designed to work
+      without an internet connection.
+    </p>
+
+    <p>
+      However, advertisement delivery,
+      Google Play-related functionality,
+      age confirmation,
+      and external services
+      may require internet connectivity.
+    </p>
+
+    <p>
+      Internet access permission does not itself mean
+      that users' vehicle information
+      or maintenance records are transmitted
+      to a Developer-operated server.
+    </p>
+
+    <h3>2.5 App Permissions and Purposes</h3>
+
+    <p>
+      Advertising-enabled releases
+      and environments using related platform features
+      may use the following permissions:
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">Permission</th>
+            <th scope="col">Purpose</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>
+              <code>android.permission.INTERNET</code>
+            </td>
+            <td>
+              Advertisement requests,
+              ad content delivery,
+              platform functionality,
+              and necessary network communications
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>android.permission.ACCESS_NETWORK_STATE</code>
+            </td>
+            <td>
+              Network connectivity checks,
+              where supported
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <code>com.google.android.gms.permission.AD_ID</code>
+            </td>
+            <td>
+              Advertising identifier access,
+              where permitted by the operating system
+              and applicable policies
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      Actual permission inclusion and usage
+      may depend on App versions,
+      Android versions,
+      advertising SDK configurations,
+      and device settings.
+    </p>
+
+    <p>
+      Where maintenance or consumable
+      replacement reminders are supported,
+      notification permissions
+      or related system functionality
+      may be used as required
+      by the operating system.
+    </p>
+
+    <p>
+      Notification availability and settings
+      may be managed according to
+      supported App functionality
+      and users' Android settings.
+    </p>
+
+    <p>
+      Core vehicle record management functionality
+      does not require access to contacts,
+      call history, text messages,
+      financial accounts,
+      or precise GPS location information.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 3. ADVERTISING                     -->
+    <!-- ================================== -->
+
+    <h2>3. Advertisements and Third-Party Services</h2>
+
+    <p>
+      Advertising-enabled releases covered
+      by this revised Privacy Policy use
+      <strong>Unity LevelPlay</strong>
+      as the advertising mediation platform
+      and <strong>Meta Audience Network</strong>
+      as the advertising delivery network
+      to support free operation
+      and ongoing App maintenance.
+    </p>
+
+    <h3>3.1 Unity LevelPlay</h3>
+
+    <p>
+      Unity LevelPlay supports advertisement requests,
+      advertising network integration,
+      advertisement display,
+      advertising management,
+      and performance reporting.
+    </p>
+
+    <p>
+      Certain device information,
+      advertising-related technical information,
+      error diagnostics,
+      and service security information
+      may be processed during advertisement delivery.
+    </p>
+
+    <h3>3.2 Meta Audience Network</h3>
+
+    <p>
+      Meta Audience Network is
+      a third-party advertising network
+      used to deliver advertisements
+      within the App.
+    </p>
+
+    <p>
+      Meta and related advertising technology partners
+      may process relevant technical information
+      for advertisement delivery,
+      performance measurement,
+      personalization where legally permitted,
+      service operations, security,
+      and fraud prevention.
+    </p>
+
+    <p>
+      Such information processing is subject
+      to Meta's privacy policy,
+      applicable service requirements,
+      and relevant laws.
+    </p>
+
+    <h3>3.3 Advertising Formats and Display</h3>
+
+    <p>
+      The advertising configuration covered
+      by this revision may provide
+      the following advertisement formats:
+    </p>
+
+    <ul>
+      <li>Banner advertisements.</li>
+      <li>Interstitial advertisements.</li>
+    </ul>
+
+    <p>
+      Banner advertisements may appear
+      in supported advertising areas
+      within the App.
+    </p>
+
+    <p>
+      Interstitial advertisements may appear
+      at supported natural functional transitions
+      and subject to eligible advertising conditions.
+    </p>
+
+    <p>
+      Minimum advertising intervals
+      and frequency restrictions may be applied
+      to reduce excessive interstitial advertising.
+    </p>
+
+    <p>
+      Expiration of an advertising interval
+      does not necessarily or automatically
+      trigger an interstitial advertisement.
+    </p>
+
+    <p>
+      Actual advertisement availability may depend on
+      advertisement readiness,
+      network connectivity,
+      eligible display opportunities,
+      advertising intervals,
+      user protection measures,
+      and applicable advertising service requirements.
+    </p>
+
+    <div class="notice">
+
+      <strong>
+        Separation of Advertising
+        and Core Vehicle Management Features
+      </strong>
+
+      <p>
+        When advertisement requests fail,
+        advertisements are unavailable,
+        or advertising functionality is restricted,
+        the following supported core features
+        are designed to remain available,
+        subject to applicable laws
+        and platform eligibility requirements:
+      </p>
+
+      <ul>
+        <li>Managing vehicle profiles.</li>
+        <li>Managing vehicle maintenance records.</li>
+        <li>Configuring consumable replacement intervals.</li>
+        <li>Managing mileage records.</li>
+        <li>Checking supported replacement schedules.</li>
+        <li>Viewing existing vehicle maintenance records.</li>
+        <li>Managing language and App preferences.</li>
+        <li>Other supported core functionality.</li>
+      </ul>
+
+      <p>
+        Viewing advertisements is not a prerequisite
+        for using core vehicle maintenance functionality.
+      </p>
+
+    </div>
+
+    <h3>3.4 Information Processed by Advertising Services</h3>
+
+    <p>
+      Depending on SDK configurations,
+      device environments, settings,
+      privacy choices, and applicable laws,
+      Unity LevelPlay, Meta Audience Network,
+      and related advertising technology partners
+      may process the following information:
+    </p>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">Category</th>
+            <th scope="col">Examples</th>
+            <th scope="col">Purpose</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>Advertising identifiers</td>
+            <td>
+              Android Advertising ID
+              and other permitted identifiers
+            </td>
+            <td>
+              Ad delivery, measurement,
+              frequency management,
+              and fraud prevention
+            </td>
+          </tr>
+
+          <tr>
+            <td>Device information</td>
+            <td>
+              Device manufacturer, model,
+              operating system, version, and language
+            </td>
+            <td>
+              Compatibility and service operations
+            </td>
+          </tr>
+
+          <tr>
+            <td>Network information</td>
+            <td>
+              IP addresses and network connection information
+            </td>
+            <td>
+              Advertising delivery and security
+            </td>
+          </tr>
+
+          <tr>
+            <td>Approximate location</td>
+            <td>
+              Approximate geographical region
+              inferred from IP information
+            </td>
+            <td>
+              Advertising and related service operations
+            </td>
+          </tr>
+
+          <tr>
+            <td>Application information</td>
+            <td>
+              App identifiers, versions,
+              and SDK information
+            </td>
+            <td>
+              Service operations and compatibility
+            </td>
+          </tr>
+
+          <tr>
+            <td>Advertising events</td>
+            <td>
+              Ad requests, impressions,
+              clicks, and interactions
+            </td>
+            <td>
+              Advertising delivery and measurement
+            </td>
+          </tr>
+
+          <tr>
+            <td>Diagnostics</td>
+            <td>
+              SDK errors, crashes,
+              and performance diagnostics
+            </td>
+            <td>
+              Service stability and troubleshooting
+            </td>
+          </tr>
+
+          <tr>
+            <td>Security information</td>
+            <td>
+              Advertising fraud, suspicious activity,
+              and invalid traffic information
+            </td>
+            <td>
+              Fraud prevention and service security
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      These categories are examples
+      of information that may be processed.
+      Not every category is necessarily processed
+      in every user environment.
+    </p>
+
+    <p>
+      Actual processing may vary according to
+      SDK versions and settings,
+      operating system versions,
+      device environments, privacy choices,
+      geographic regions, and applicable laws.
+    </p>
+
+    <p>
+      Approximate geographical information
+      inferred from IP addresses
+      is distinct from directly accessing
+      precise GPS location information
+      or tracking vehicle travel routes.
+    </p>
+
+    <h3>3.5 Advertising Data Processing Purposes</h3>
+
+    <p>
+      Advertising service providers
+      may process relevant information
+      for purposes including:
+    </p>
+
+    <ul>
+      <li>Requesting and delivering advertisements.</li>
+      <li>Managing advertising timing and frequency.</li>
+      <li>Measuring and reporting advertising performance.</li>
+      <li>Advertising personalization where legally permitted.</li>
+      <li>Preventing advertising fraud and invalid traffic.</li>
+      <li>Diagnosing technical errors and resolving issues.</li>
+      <li>Maintaining service security and stability.</li>
+      <li>Complying with applicable legal obligations.</li>
+    </ul>
+
+    <p>
+      The Developer may access ordinary
+      advertising performance reports
+      and aggregated advertising revenue statistics
+      provided by advertising platforms.
+    </p>
+
+    <p>
+      Such reporting is separate from
+      processing age-related information
+      received through the Google Play Age Signals API.
+    </p>
+
+    <h3>
+      3.6 Restrictions on Advertising Use
+      of Vehicle and Age Information
+    </h3>
+
+    <div class="notice">
+
+      <strong>Protection of Vehicle and Age Information</strong>
+
+      <p>
+        The Developer does not directly provide
+        vehicle profiles, maintenance histories,
+        mileage records, consumable replacement records,
+        or other vehicle management data
+        to advertising SDKs
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, or commercial user profiling.
+      </p>
+
+      <p>
+        The Developer does not directly provide
+        age signals received through
+        the Google Play Age Signals API
+        or age-related status confirmed within the App
+        to Unity LevelPlay,
+        Meta Audience Network,
+        or other advertising networks.
+      </p>
+
+      <p>
+        Such age-related information is not used
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, tracking, user profiling,
+        analytics, age-based advertising revenue analysis,
+        or advertising revenue optimization.
+      </p>
+
+    </div>
+
+    <p>
+      Ordinary local state information,
+      such as recent advertisement display times,
+      advertisement display counts,
+      or supported functional transition states,
+      may be used to manage advertising timing
+      and frequency.
+    </p>
+
+    <p>
+      Such advertising management is distinct from
+      analyzing users' actual maintenance histories,
+      mileage, driving habits,
+      vehicle purchasing preferences,
+      or insurance risk.
+    </p>
+
+    <h3>3.7 Advertising Privacy Choices</h3>
+
+    <p>
+      Users may manage supported advertising
+      privacy choices through Android settings
+      and available advertising provider controls.
+    </p>
+
+    <ul>
+      <li>Resetting or deleting the Android Advertising ID.</li>
+      <li>Managing supported advertising personalization settings.</li>
+      <li>Using available advertising provider privacy controls.</li>
+      <li>Withdrawing consent where applicable.</li>
+      <li>Exercising applicable opt-out or processing restriction rights.</li>
+    </ul>
+
+    <p>
+      Available privacy controls may depend on
+      Android versions, geographic regions,
+      advertising service configurations,
+      and applicable laws.
+    </p>
+
+    <p>
+      Restricting personalized advertising
+      does not necessarily stop all advertisements.
+      Depending on applicable laws
+      and users' choices,
+      non-personalized or limited advertisements
+      may continue to appear.
+    </p>
+
+    <p>
+      Where applicable laws require
+      prior consent, opt-out mechanisms,
+      or other privacy choices,
+      those requirements and users' choices
+      must be respected.
+    </p>
+
+    <p>
+      Publication of this Privacy Policy,
+      installation of the App,
+      or use of the App does not by itself
+      satisfy separate privacy consent requirements
+      imposed by applicable law.
+    </p>
+
+    <p>
+      Age confirmation and advertising-related
+      privacy consent are separate procedures.
+    </p>
+
+    <h3>3.8 Third-Party Services and Official Privacy Policies</h3>
+
+    <div class="service-box">
+
+      <strong>Unity LevelPlay</strong>
+
+      <p>
+        Purpose: Advertising mediation,
+        advertising management,
+        performance measurement,
+        and related service operations.
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://unity.com/legal/privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity Game Player and App User Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+             target="_blank"
+             rel="noopener noreferrer">
+            Unity Game Player and App User Privacy FAQ
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="service-box">
+
+      <strong>Meta Audience Network</strong>
+
+      <p>
+        Purpose: Banner and interstitial
+        advertisement delivery,
+        performance measurement,
+        service operations, security,
+        and fraud prevention.
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://www.facebook.com/privacy/policy/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.facebook.com/audiencenetwork/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Meta Audience Network
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="service-box">
+
+      <strong>Google Play and Android</strong>
+
+      <p>
+        Purpose: App distribution,
+        Google Play Services,
+        and related platform functionality.
+      </p>
+
+      <strong>Google Play Age Signals API</strong>
+
+      <p>
+        Purpose: Compliance with applicable laws
+        and the provision of
+        age-appropriate App experiences.
+      </p>
+
+      <ul>
+
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API Documentation
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <h3>3.9 Previous Versions and Advertising-Disabled Releases</h3>
+
+    <p>
+      Previously distributed App versions
+      may have used Unity Ads
+      or other legacy advertising services
+      and different advertisement display methods.
+    </p>
+
+    <p>
+      The advertising configuration covered
+      by this revised Privacy Policy uses
+      banner and interstitial advertisements
+      through Meta Audience Network
+      using Unity LevelPlay.
+    </p>
+
+    <p>
+      Unity Ads, Unity AdQuality,
+      and rewarded advertisements
+      are not part of the current advertising
+      configuration described in this revision.
+    </p>
+
+    <p>
+      Users who continue using earlier App versions
+      may remain subject to the privacy policies
+      and information processing practices
+      of advertising services included
+      in those versions.
+    </p>
+
+    <p>
+      Advertising-disabled releases may be designed
+      to restrict application-initiated
+      advertising SDK initialization calls,
+      advertisement requests,
+      and advertisement displays.
+    </p>
+
+    <p>
+      Actual advertising SDK inclusion,
+      independent SDK initialization behavior,
+      Android permissions,
+      and network communications depend on
+      the technical configuration
+      of the relevant distributed App version.
+    </p>
+
+    <h3>3.10 External Links and Advertising Content</h3>
+
+    <p>
+      Advertisements or supported external
+      navigation features may open
+      external websites or other applications.
+    </p>
+
+    <p>
+      External services may operate under
+      their respective privacy policies,
+      terms of service, and applicable laws.
+    </p>
+
+    <p>
+      Advertisements relating to vehicles,
+      automotive parts, consumables,
+      maintenance services, or vehicle insurance
+      do not necessarily constitute
+      a recommendation, quality guarantee,
+      or official affiliation by the Developer.
+    </p>
+
+    <p>
+      Users should verify the reliability
+      and privacy practices of external services
+      before purchasing automotive parts,
+      booking maintenance services,
+      enrolling in insurance,
+      or making payments.
+    </p>
+
+    <p>
+      The Developer does not directly control
+      all third-party content
+      or independent privacy practices.
+    </p>
+
+    <p>
+      This does not exclude obligations
+      or responsibilities imposed on the Developer
+      by applicable laws.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 4. DATA SHARING AND SALE           -->
+    <!-- ================================== -->
+
+    <h2>4. Data Sharing and Sale</h2>
+
+    <h3>4.1 Restrictions on Vehicle Information Sharing</h3>
+
+    <p>
+      The Developer does not sell or rent
+      users' vehicle maintenance records,
+      vehicle profiles, maintenance histories,
+      consumable replacement information,
+      or mileage records.
+    </p>
+
+    <p>
+      Such information is not provided
+      to third parties for advertising targeting,
+      user profiling, insurance risk analysis,
+      or commercial data product development.
+    </p>
+
+    <p>
+      The Developer does not provide
+      local vehicle maintenance records
+      to automotive manufacturers,
+      vehicle dealers, maintenance businesses,
+      automotive parts retailers,
+      insurance companies, or financial institutions
+      for commercial purposes.
+    </p>
+
+    <p>
+      If users intentionally capture App screens
+      or provide information to external services
+      through supported sharing functionality,
+      such information may be independently processed
+      by external services selected by users.
+    </p>
+
+    <h3>4.2 Advertising Services and Related Third Parties</h3>
+
+    <p>
+      Unity, Meta, and related advertising
+      technology partners may process or share
+      certain device information
+      and advertising-related technical information
+      for advertisement delivery,
+      performance measurement,
+      service operations, security,
+      and fraud prevention.
+    </p>
+
+    <p>
+      Such information may be shared
+      with advertisers, advertising technology partners,
+      affiliates, and service providers
+      subject to applicable laws
+      and their respective privacy policies.
+    </p>
+
+    <h3>4.3 Restrictions on Disclosure of Age Information</h3>
+
+    <p>
+      The Developer does not transmit
+      age signals received through
+      the Google Play Age Signals API
+      or age-related status confirmed within the App
+      to a separate Developer-operated server.
+    </p>
+
+    <p>
+      Such information is not directly provided
+      to Unity LevelPlay,
+      Meta Audience Network,
+      or other advertising networks.
+    </p>
+
+    <p>
+      Google Play Age Signals information
+      is not disclosed to other third parties
+      except where required by applicable law.
+    </p>
+
+    <p>
+      Age-related information is not sold,
+      rented, or provided
+      as separate commercial data products.
+    </p>
+
+    <h3>4.4 Legal Bases for Processing</h3>
+
+    <p>
+      Depending on the information processed,
+      processing purposes,
+      and applicable privacy laws,
+      personal information processing
+      may rely on legal bases including:
+    </p>
+
+    <ul>
+      <li>Providing functionality requested by users.</li>
+      <li>Compliance with applicable legal obligations.</li>
+      <li>Legitimate interests where permitted by law.</li>
+      <li>User consent where required by law.</li>
+    </ul>
+
+    <p>
+      Applicable legal bases may depend on
+      the user's region, information categories,
+      processing purposes, and applicable laws.
+    </p>
+
+    <p>
+      Where prior consent is legally required,
+      appropriate consent procedures
+      must precede the relevant processing.
+    </p>
+
+    <h3>4.5 Legal Obligations and Lawful Requests</h3>
+
+    <p>
+      Information may be processed or disclosed
+      where required to comply with
+      applicable legal obligations or lawful requests,
+      subject to applicable laws
+      and platform requirements,
+      and only to the extent that
+      the Developer actually possesses
+      the relevant information.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 5. RETENTION AND DELETION          -->
+    <!-- ================================== -->
+
+    <h2>5. Data Retention and Deletion</h2>
+
+    <h3>5.1 Local Data Retention</h3>
+
+    <p>
+      Vehicle profiles, maintenance records,
+      consumable replacement information,
+      mileage records, and App preferences
+      may remain stored locally
+      until deleted by users
+      or removed with the App's data.
+    </p>
+
+    <h3>5.2 Local Data Deletion</h3>
+
+    <p>
+      Users may manage or delete
+      locally stored information through:
+    </p>
+
+    <ul>
+      <li>Supported vehicle profile deletion features.</li>
+      <li>Supported maintenance record deletion features.</li>
+      <li>Supported consumable management record deletion features.</li>
+      <li>Supported App preference reset features.</li>
+      <li>Clearing App data through Android settings.</li>
+      <li>Clearing App cache through Android settings.</li>
+      <li>Uninstalling the App.</li>
+    </ul>
+
+    <p>
+      Clearing cache alone may not remove
+      all saved vehicle profiles,
+      maintenance records, or App preferences.
+    </p>
+
+    <p>
+      Uninstalling the App generally removes
+      information stored in private App storage.
+    </p>
+
+    <p>
+      However, certain local information
+      may be restored depending on
+      Android backup and restoration settings.
+    </p>
+
+    <p>
+      Information intentionally copied
+      or saved to external storage,
+      other applications, or external services
+      may remain in those locations
+      after the App is uninstalled.
+    </p>
+
+    <p>
+      Because the Developer does not operate
+      a separate user data server
+      for storing vehicle maintenance records,
+      locally deleted or lost records
+      cannot be directly recovered
+      from such a Developer-operated server.
+    </p>
+
+    <h3>5.3 Retention of Age-Related Information</h3>
+
+    <p>
+      Age-related information is processed locally
+      to the extent necessary
+      for compliance with applicable laws
+      and the provision of
+      age-appropriate App experiences.
+    </p>
+
+    <p>
+      Relevant age-related status information
+      may be maintained locally
+      for the period necessary
+      to apply protective measures.
+    </p>
+
+    <p>
+      The Developer does not operate
+      a separate external server
+      or user age database
+      for storing Google Play Age Signals information.
+    </p>
+
+    <h3>5.4 Third-Party Data Retention</h3>
+
+    <p>
+      Information independently processed by
+      Unity, Meta, Google,
+      and related service providers
+      is retained and deleted
+      in accordance with their respective
+      privacy policies, retention practices,
+      and applicable laws.
+    </p>
+
+    <p>
+      Clearing App data or uninstalling the App
+      does not necessarily delete information
+      already retained by third-party services.
+    </p>
+
+    <p>
+      Users may consult the relevant providers'
+      official privacy procedures
+      for third-party privacy-related requests.
+    </p>
+
+    <h3>5.5 User Accounts and Server Data</h3>
+
+    <p>
+      The App does not create
+      separate Developer-operated user accounts.
+    </p>
+
+    <p>
+      Accordingly, the App does not provide
+      an independent account deletion procedure
+      for Developer-operated user accounts.
+    </p>
+
+    <p>
+      Users may nevertheless exercise applicable
+      privacy rights concerning personal information
+      voluntarily provided when contacting
+      the Developer.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 6. DATA SECURITY AND SAFETY        -->
+    <!-- ================================== -->
+
+    <h2>6. Data Security and Service Usage Notices</h2>
+
+    <h3>6.1 Privacy Protection and Security Measures</h3>
+
+    <p>
+      The Developer seeks to maintain
+      App stability and minimize unnecessary
+      personal information processing
+      and permission requests.
+    </p>
+
+    <p>
+      Vehicle maintenance records
+      and App preferences may be managed
+      using supported Android security mechanisms,
+      including app-specific storage
+      and access controls.
+    </p>
+
+    <p>
+      Communications with advertising
+      and related platform services
+      may use security mechanisms provided
+      by those services
+      and Android operating system safeguards.
+    </p>
+
+    <p>
+      No method of electronic storage
+      or internet communication
+      can guarantee complete protection
+      against every possible security risk.
+    </p>
+
+    <p>
+      Data exposure or loss may arise from
+      device loss, malicious software,
+      operating system vulnerabilities,
+      storage failures, or user errors.
+    </p>
+
+    <p>
+      Users are encouraged to use
+      appropriate protective measures,
+      including device locking
+      and operating system and App security updates.
+    </p>
+
+    <p>
+      This does not exclude privacy protection
+      obligations imposed on the Developer
+      by applicable law.
+    </p>
+
+    <h3>6.2 Vehicle Record Backups and Management</h3>
+
+    <p>
+      Users are encouraged to maintain
+      separate records or appropriate backups
+      of important vehicle maintenance histories,
+      consumable replacement records,
+      and other vehicle management information.
+    </p>
+
+    <p>
+      Where the App supports
+      backup or export functionality,
+      users may use such features.
+    </p>
+
+    <p>
+      Locally stored vehicle records
+      may be lost due to clearing App data,
+      uninstalling the App,
+      changing devices, device failures,
+      or operating system backup
+      and restoration conditions.
+    </p>
+
+    <p>
+      Maintenance histories recorded in the App
+      are not official maintenance certificates
+      issued by automotive manufacturers,
+      authorized service centers,
+      or maintenance businesses.
+    </p>
+
+    <h3>6.3 Privacy Policy Website</h3>
+
+    <p>
+      This Privacy Policy webpage may use
+      browser Local Storage to remember
+      the user's preferred Korean
+      or English display language.
+    </p>
+
+    <p>
+      This language preference is used solely
+      to maintain the display language
+      of this Privacy Policy
+      and is not used for advertising targeting,
+      user tracking, user profiling,
+      or commercial analytics.
+    </p>
+
+    <p>
+      This HTML document itself does not include
+      separate advertising or analytics scripts
+      for tracking users.
+    </p>
+
+    <p>
+      Users may remove the stored language preference
+      by clearing browser site data.
+    </p>
+
+    <p>
+      However, the website hosting provider
+      may process IP addresses
+      and technical access information
+      for website delivery, stability, and security.
+    </p>
+
+    <h3>6.4 Nature of the Vehicle Maintenance Utility</h3>
+
+    <p>
+      The App is a general-purpose
+      vehicle management utility intended
+      to help users manage entered vehicle information,
+      maintenance records, mileage,
+      and consumable replacement intervals.
+    </p>
+
+    <p>
+      The App does not replace
+      professional automotive diagnostic equipment,
+      official vehicle safety inspection systems,
+      manufacturer maintenance systems,
+      or professional maintenance services.
+    </p>
+
+    <p>
+      Maintenance information
+      and estimated replacement dates
+      displayed by the App
+      do not directly verify
+      actual component conditions,
+      vehicle malfunctions,
+      or vehicle safety.
+    </p>
+
+    <p>
+      Mileage and maintenance records
+      entered by users do not constitute
+      professional vehicle inspection results.
+    </p>
+
+    <h3>6.5 Limitations of Replacement Intervals and Calculations</h3>
+
+    <p>
+      Estimated consumable replacement dates,
+      replacement intervals, remaining mileage,
+      and related management information
+      displayed by the App
+      may be based on information entered by users
+      and the App's calculation methods.
+    </p>
+
+    <p>
+      Actual consumable replacement requirements
+      may vary depending on:
+    </p>
+
+    <ul>
+      <li>Vehicle manufacturer and model.</li>
+      <li>Vehicle age and actual vehicle condition.</li>
+      <li>Engine and powertrain type.</li>
+      <li>Consumable types and specifications.</li>
+      <li>Consumable manufacturer recommendations.</li>
+      <li>Actual driving distance and operating conditions.</li>
+      <li>Temperature and weather conditions.</li>
+      <li>Short-distance driving and traffic congestion frequency.</li>
+      <li>Vehicle loading and usage conditions.</li>
+      <li>Previous maintenance conditions.</li>
+      <li>Manufacturer normal and severe-service maintenance schedules.</li>
+      <li>Incorrect information entered by users.</li>
+      <li>Other vehicle-specific maintenance requirements.</li>
+    </ul>
+
+    <div class="warning">
+
+      <strong>
+        Prioritize Manufacturer Instructions
+        and Actual Vehicle Inspections
+      </strong>
+
+      <p>
+        General replacement intervals
+        provided by the App
+        or configured by users
+        are not official maintenance standards
+        applicable to every vehicle.
+      </p>
+
+      <p>
+        For inspection and replacement of engine oil,
+        brake-related components, tires,
+        coolant, batteries,
+        and other vehicle consumables,
+        users should prioritize
+        the relevant vehicle manufacturer's
+        owner's manual, official maintenance instructions,
+        and actual professional inspection results.
+      </p>
+
+      <p>
+        Inspection or replacement may be necessary
+        based on actual vehicle conditions
+        even if the App indicates
+        that a replacement interval
+        has not yet been reached.
+      </p>
+
+      <p>
+        Do not postpone necessary vehicle inspections
+        or maintenance solely on the basis
+        of information displayed by the App.
+      </p>
+
+    </div>
+
+    <h3>6.6 Technical Limitations of Maintenance Reminders</h3>
+
+    <p>
+      Where maintenance or consumable
+      replacement reminders are supported,
+      notifications may be delayed
+      or may fail to appear
+      due to factors including:
+    </p>
+
+    <ul>
+      <li>Disabled Android notification permissions.</li>
+      <li>Device notification restrictions.</li>
+      <li>Do Not Disturb mode.</li>
+      <li>Power-saving modes and battery management settings.</li>
+      <li>Operating system background execution restrictions.</li>
+      <li>Forced App termination or device restarts.</li>
+      <li>Device shutdown or battery depletion.</li>
+      <li>Changes to system date and time.</li>
+      <li>Time zone or daylight-saving time changes.</li>
+      <li>Incorrect replacement intervals entered by users.</li>
+      <li>Deletion or loss of local information.</li>
+      <li>Other technical errors and compatibility issues.</li>
+    </ul>
+
+    <p>
+      The Developer does not guarantee
+      that maintenance reminders
+      will always appear at an exact time
+      on every device or in every environment.
+    </p>
+
+    <p>
+      Users should independently verify
+      important safety-related maintenance schedules
+      rather than relying solely
+      on the App's reminder functionality.
+    </p>
+
+    <h3>6.7 Vehicle Malfunctions and Safety Notices</h3>
+
+    <div class="warning">
+
+      <strong>
+        Prioritize Actual Vehicle Warning Signs
+      </strong>
+
+      <p>
+        If vehicle warning lights,
+        abnormal noises, reduced braking performance,
+        overheating, fluid leaks,
+        tire damage, or other unusual conditions occur,
+        seek appropriate vehicle inspection
+        regardless of the replacement intervals
+        displayed by the App.
+      </p>
+
+      <p>
+        The App is not a professional diagnostic service
+        for determining vehicle malfunctions,
+        actual remaining component lifespan,
+        vehicle safety,
+        or whether a vehicle is safe to operate.
+      </p>
+
+      <p>
+        If safe vehicle operation may be compromised,
+        stop in a safe location
+        and follow manufacturer safety instructions
+        and appropriate professional assistance.
+      </p>
+
+      <p>
+        The App does not guarantee
+        prevention of vehicle failures,
+        prevention of traffic accidents,
+        or users' physical safety.
+      </p>
+
+    </div>
+
+    <h3>6.8 Restrictions on App Use While Driving</h3>
+
+    <p>
+      Do not directly operate the App
+      or enter vehicle management records
+      while driving.
+    </p>
+
+    <p>
+      Review maintenance records,
+      enter mileage,
+      and change App preferences
+      only when the vehicle is safely parked.
+    </p>
+
+    <p>
+      Users must comply with
+      applicable local traffic regulations
+      and safety instructions.
+    </p>
+
+    <h3>6.9 Relationship with Automotive Manufacturers and Service Providers</h3>
+
+    <p>
+      The App is an independently developed
+      vehicle maintenance utility
+      provided by JCraft Studio.
+    </p>
+
+    <p>
+      Unless expressly stated,
+      the App does not represent
+      and is not officially affiliated with
+      any automotive manufacturer,
+      vehicle dealer, authorized service center,
+      maintenance business,
+      insurance company,
+      financial institution,
+      or government authority.
+    </p>
+
+    <p>
+      References to automotive names,
+      ordinary consumable names,
+      or third-party service information
+      are intended for identification
+      and user convenience.
+    </p>
+
+    <p>
+      Such references do not imply
+      approval, certification,
+      quality assurance,
+      or official sponsorship
+      by the relevant organizations.
+    </p>
+
+    <h3>6.10 Copyright and Intellectual Property</h3>
+
+    <p>
+      Rights in original software code,
+      user interfaces, designs, layouts,
+      icons, graphics, wording,
+      and other original materials
+      independently created for the App
+      and this webpage belong to JCraft Studio
+      or their lawful rights holders.
+    </p>
+
+    <p>
+      Unauthorized reproduction,
+      redistribution, or commercial use
+      of original materials may infringe
+      intellectual property rights
+      unless permitted by applicable law
+      or relevant licenses.
+    </p>
+
+    <p>
+      The Developer does not claim
+      separate ownership of vehicle profiles,
+      maintenance records, mileage records,
+      or consumable replacement records
+      entered or generated by users.
+    </p>
+
+    <p>
+      The Developer does not claim
+      exclusive ownership of general
+      vehicle management methods,
+      consumable replacement principles,
+      mileage calculation methods,
+      or ordinary maintenance management
+      concepts themselves.
+    </p>
+
+    <p>
+      Flutter, Android, Google Play,
+      Unity, Unity LevelPlay, Unity Ads,
+      Unity AdQuality, Meta,
+      Meta Audience Network,
+      and other third-party technologies
+      and trademarks remain the property
+      of their respective lawful rights holders
+      and are subject to applicable licenses.
+    </p>
+
+    <p>
+      Names, trademarks, logos,
+      and other rights associated with
+      automotive manufacturers
+      and automotive component manufacturers
+      belong to their respective lawful rights holders.
+    </p>
+
+    <p>
+      Users must respect third-party copyrights,
+      privacy rights, and other applicable rights
+      concerning content they enter
+      or use within the App.
+    </p>
+
+    <h3>6.11 User Responsibilities and Developer Liability</h3>
+
+    <p>
+      Users must respect applicable laws
+      and third-party rights
+      when using the App
+      and consider its technical limitations.
+    </p>
+
+    <p>
+      Responsibility for losses or disputes
+      arising from the following circumstances
+      is determined under applicable laws
+      and the specific causes
+      of the relevant incident:
+    </p>
+
+    <ul>
+      <li>Incorrect vehicle information entered by users.</li>
+      <li>Incorrect mileage or maintenance history inputs.</li>
+      <li>Inappropriate consumable replacement interval settings.</li>
+      <li>Failure to verify manufacturer maintenance instructions.</li>
+      <li>Differences between actual vehicle conditions and App displays.</li>
+      <li>Delayed or missing maintenance reminders.</li>
+      <li>Delayed necessary vehicle inspections or maintenance.</li>
+      <li>Vehicle failures and consumable damage.</li>
+      <li>Vehicle maintenance and component purchasing costs.</li>
+      <li>Deletion or loss of local vehicle records.</li>
+      <li>Device failures and operating system errors.</li>
+      <li>External advertising service or network disruptions.</li>
+      <li>Improper use of the App while driving.</li>
+      <li>Other technical errors and environmental differences.</li>
+    </ul>
+
+    <p>
+      To the extent permitted by applicable law,
+      the App is provided on an
+      "as is" and "as available" basis.
+    </p>
+
+    <p>
+      The Developer does not guarantee
+      that the App will operate without errors
+      on every device or in every environment,
+      or that calculation results will correspond
+      to the actual maintenance requirements
+      of every vehicle.
+    </p>
+
+    <p>
+      Developer liability may be limited
+      only to the extent permitted
+      by applicable law.
+    </p>
+
+    <p>
+      Nothing in this Privacy Policy
+      excludes or limits user rights,
+      mandatory privacy obligations,
+      or Developer liability
+      that cannot lawfully be excluded or restricted.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 7. CHILDREN AND AGE SIGNALS        -->
+    <!-- ================================== -->
+
+    <h2>7. Children's and Underage Users' Privacy</h2>
+
+    <p>
+      The App is a general-purpose
+      vehicle maintenance utility
+      and is not primarily directed toward children.
+    </p>
+
+    <p>
+      The Developer does not intentionally require
+      children's names, contact details,
+      addresses, school information,
+      or other directly identifying personal information
+      to provide core vehicle maintenance functionality.
+    </p>
+
+    <p>
+      Additional requirements may apply
+      depending on the actual target audience,
+      content rating, distribution regions,
+      advertising service configurations,
+      applicable laws, Google Play Families policies,
+      and advertising service requirements.
+    </p>
+
+    <h3>7.1 Google Play Age Signals API</h3>
+
+    <p>
+      The App may use the Google Play Age Signals API
+      to support compliance with applicable laws
+      and the provision of
+      age-appropriate App experiences.
+    </p>
+
+    <p>
+      Age ranges, age-related status information,
+      and related signals provided by Google Play
+      are processed locally on users' devices
+      to the extent necessary for these purposes.
+    </p>
+
+    <p>
+      Availability and contents of age signals
+      may depend on the user's region,
+      Google Play account status,
+      platform settings, and applicable laws.
+    </p>
+
+    <h3>7.2 Age Checks and User Protection Measures</h3>
+
+    <p>
+      The App may restrict advertising functionality
+      based on age-related status
+      to protect underage users.
+    </p>
+
+    <p>
+      When a user is identified
+      as under 18 years of age,
+      or when required age confirmation
+      cannot be completed,
+      the App is designed to restrict
+      application-initiated advertising SDK
+      initialization calls,
+      advertisement requests,
+      and advertisement displays
+      while the restriction applies.
+    </p>
+
+    <p>
+      Appropriate safeguards may also apply
+      while age confirmation is pending,
+      when age signals are unavailable,
+      or when an error occurs
+      during the age confirmation process.
+    </p>
+
+    <p>
+      If age confirmation through Google Play
+      is unavailable, users may be asked
+      to confirm whether they are adults,
+      where permitted by applicable laws
+      and platform requirements.
+    </p>
+
+    <p>
+      Self-reported age confirmation
+      is based on information supplied by users
+      and does not replace separate
+      age verification procedures
+      required by applicable law.
+    </p>
+
+    <p>
+      Advertising availability in environments
+      where age confirmation is not required
+      may depend on applicable laws,
+      platform requirements,
+      and the App's protection settings.
+    </p>
+
+    <div class="notice">
+
+      <strong>
+        Advertising Restrictions
+        and Core Vehicle Management Functionality
+      </strong>
+
+      <p>
+        When age confirmation is incomplete
+        or advertising functionality is restricted,
+        the following supported core features
+        are designed to remain available,
+        subject to applicable laws
+        and platform eligibility requirements:
+      </p>
+
+      <ul>
+        <li>Managing vehicle profiles.</li>
+        <li>Viewing maintenance records and histories.</li>
+        <li>Managing consumable replacement intervals.</li>
+        <li>Managing mileage records.</li>
+        <li>Checking supported maintenance and replacement schedules.</li>
+        <li>Managing language and other preferences.</li>
+        <li>Other supported core functionality.</li>
+      </ul>
+
+      <p>
+        These safeguards are intended
+        to restrict advertising exposure
+        for underage users
+        and provide age-appropriate App experiences.
+      </p>
+
+      <p>
+        Advertising restrictions do not modify
+        the App's content rating,
+        legal minimum age requirements,
+        or applicable platform eligibility requirements.
+      </p>
+
+      <p>
+        Adult status confirmation within the App
+        does not constitute proof
+        of driver's license possession,
+        actual driving eligibility,
+        vehicle ownership eligibility,
+        or insurance enrollment eligibility.
+      </p>
+
+    </div>
+
+    <h3>
+      7.3 Purpose and Limitations
+      of Age-Related Information Use
+    </h3>
+
+    <div class="notice">
+
+      <strong>Purpose Limitation of Age-Related Information</strong>
+
+      <p>
+        The Developer processes age-related information
+        received through the Google Play Age Signals API
+        solely for compliance with applicable laws
+        and the provision of age-appropriate
+        App experiences,
+        and does not use such information
+        for any other purpose.
+      </p>
+
+      <p>
+        The App's age-related protective measures
+        include restrictions on advertising exposure
+        for underage users,
+        as described in Section 7.2.
+      </p>
+
+      <p>
+        Such age-related information is not used
+        for advertising targeting,
+        personalized advertisement selection,
+        marketing, tracking, user profiling,
+        analytics, or other unrelated commercial purposes.
+      </p>
+
+    </div>
+
+    <p>
+      The Developer applies the following
+      privacy principles when processing
+      age-related information:
+    </p>
+
+    <ul>
+
+      <li>
+        No direct collection of exact dates of birth,
+        government identification numbers,
+        driver's licenses, identity documents,
+        or photographs of identity documents
+        for age confirmation.
+      </li>
+
+      <li>
+        No transmission of age signals
+        to a separate Developer-operated server.
+      </li>
+
+      <li>
+        No separate user age database
+        for storing age signals.
+      </li>
+
+      <li>
+        No direct provision of age signals
+        or age-related status information
+        to Unity LevelPlay,
+        Meta Audience Network,
+        or other advertising networks.
+      </li>
+
+      <li>
+        No disclosure of age signals
+        to other third parties except
+        where required by applicable law.
+      </li>
+
+      <li>
+        No use of age signals
+        for advertising targeting
+        or personalized advertisement selection.
+      </li>
+
+      <li>
+        No use of age signals
+        for marketing, user tracking,
+        or user profiling.
+      </li>
+
+      <li>
+        No use of age signals
+        for general service analytics,
+        user behavior analytics,
+        or usage statistics.
+      </li>
+
+      <li>
+        No use of age signals
+        to analyze advertising revenue,
+        click-through rates,
+        or advertising performance by age group.
+      </li>
+
+      <li>
+        No use of age signals
+        for advertising revenue optimization
+        or commercial user segmentation.
+      </li>
+
+      <li>
+        No use of age signals
+        to commercially optimize
+        advertising frequency,
+        advertisement placement,
+        or advertising profitability.
+      </li>
+
+      <li>
+        No sale, rental, or provision of age signals
+        as separate commercial data products.
+      </li>
+
+      <li>
+        No combination of age signals
+        with vehicle profiles,
+        maintenance records, mileage records,
+        or consumable replacement records
+        to create commercial user profiles.
+      </li>
+
+      <li>
+        No use of age signals
+        to commercially analyze or infer
+        driving habits, travel routes,
+        lifestyle patterns,
+        or financial circumstances.
+      </li>
+
+      <li>
+        No use of age signals
+        to assess insurance risk,
+        driver risk,
+        vehicle insurance premiums,
+        or creditworthiness.
+      </li>
+
+      <li>
+        No use of age signals
+        to analyze vehicle purchasing likelihood,
+        automotive parts purchasing likelihood,
+        maintenance service usage likelihood,
+        or commercial consumption preferences.
+      </li>
+
+      <li>
+        No use of age signals
+        to commercially alter or manipulate
+        vehicle maintenance records,
+        consumable replacement intervals,
+        mileage records,
+        or maintenance calculation results.
+      </li>
+
+      <li>
+        No provision of age signals
+        to automotive manufacturers,
+        maintenance businesses,
+        automotive parts retailers,
+        insurance companies,
+        or financial institutions
+        for commercial purposes.
+      </li>
+
+      <li>
+        No use of age signals
+        for AI model training
+        or commercial data product development.
+      </li>
+
+      <li>
+        No use of age signals as proof
+        of legal identity,
+        driver's license possession,
+        vehicle ownership eligibility,
+        or vehicle insurance enrollment eligibility.
+      </li>
+
+      <li>
+        Processing of age-related information
+        is limited to what is necessary
+        for legal compliance
+        and age-appropriate user protection.
+      </li>
+
+    </ul>
+
+    <h3>
+      7.4 Separation of Age Confirmation
+      and Advertising Consent
+    </h3>
+
+    <p>
+      Age confirmation and age-related safeguards
+      are distinct from consent procedures
+      relating to advertising data processing.
+    </p>
+
+    <p>
+      Confirmation of adult status
+      does not satisfy separate
+      advertising-related consent requirements
+      imposed by applicable law.
+    </p>
+
+    <p>
+      Where applicable law requires
+      prior consent, opt-out mechanisms,
+      or other privacy choices,
+      those requirements and users' choices
+      must be respected.
+    </p>
+
+    <h3>7.5 Parents and Legal Guardians</h3>
+
+    <p>
+      Parents and legal guardians may use
+      available Android and Google Play
+      parental controls and access restrictions.
+    </p>
+
+    <p>
+      Concerns regarding children's
+      or underage users' personal information
+      may be submitted through
+      the Developer contact information
+      described in Section 11.
+    </p>
+
+    <p>
+      Where relevant concerns are identified,
+      the Developer will review appropriate
+      protective and deletion measures
+      in accordance with applicable laws
+      and available procedures.
+    </p>
+
+    <h3>7.6 Official Google Privacy Resources</h3>
+
+    <ul>
+
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </li>
+
+      <li>
+        <a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Play Age Signals API Documentation
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- ================================== -->
+    <!-- 8. INTERNATIONAL PROCESSING        -->
+    <!-- ================================== -->
+
+    <h2>8. International Data Processing</h2>
+
+    <p>
+      Global service providers,
+      including Unity, Meta, and Google,
+      may process relevant information
+      outside the user's country of residence
+      in accordance with their respective
+      privacy policies and applicable laws.
+    </p>
+
+    <p>
+      Such providers may use servers,
+      affiliates, or related service providers
+      located in other countries.
+    </p>
+
+    <p>
+      Information regarding processing locations,
+      international transfer arrangements,
+      retention periods, and safeguards
+      may be available through the providers'
+      official privacy resources.
+    </p>
+
+    <p>
+      The Developer does not internationally transmit
+      users' vehicle profiles,
+      maintenance records, mileage records,
+      consumable replacement records,
+      or Google Play Age Signals information
+      for storage on a separate
+      Developer-operated server.
+    </p>
+
+    <p>
+      Where applicable laws require
+      separate notice or consent
+      for international transfers,
+      those requirements apply.
+    </p>
+
+    <!-- ================================== -->
+    <!-- 9. USER RIGHTS                     -->
+    <!-- ================================== -->
+
+    <h2>9. User Rights</h2>
+
+    <h3>9.1 User Privacy Rights</h3>
+
+    <p>
+      Depending on applicable privacy laws,
+      users may have rights to:
+    </p>
+
+    <ul>
+      <li>Access information about personal data processing.</li>
+      <li>Request correction or deletion of personal information.</li>
+      <li>Restrict or object to processing.</li>
+      <li>Withdraw consent where processing is based on consent.</li>
+      <li>Request data portability where applicable.</li>
+      <li>Submit complaints to competent privacy authorities.</li>
+    </ul>
+
+    <p>
+      Specific privacy rights and procedures
+      may depend on the user's country or region
+      and applicable laws.
+    </p>
+
+    <h3>9.2 Local Data Management</h3>
+
+    <p>
+      Users may manage locally stored
+      vehicle information,
+      maintenance records,
+      mileage records, and other local information
+      through supported App functionality
+      or Android application storage settings.
+    </p>
+
+    <p>
+      For information processed by the Developer,
+      users may exercise applicable privacy rights
+      or submit inquiries using the Developer
+      contact information described in Section 11.
+    </p>
+
+    <h3>9.3 Third-Party Privacy Requests</h3>
+
+    <p>
+      For information independently processed
+      by third-party services,
+      including Unity, Meta, and Google,
+      users may consult the relevant providers'
+      official privacy resources
+      and privacy request procedures.
+    </p>
+
+    <ul>
+
+      <li>
+        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Unity Privacy and User Rights
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.facebook.com/privacy/policy/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Meta Privacy Policy and User Rights
+        </a>
+      </li>
+
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- ================================== -->
+    <!-- 10. POLICY CHANGES                 -->
+    <!-- ================================== -->
+
+    <h2>10. Changes to This Privacy Policy</h2>
+
+    <p>
+      This Privacy Policy may be updated
+      to reflect changes including:
+    </p>
+
+    <ul>
+      <li>Applicable privacy and data protection laws.</li>
+      <li>Google Play policies and platform requirements.</li>
+      <li>Vehicle profile management functionality.</li>
+      <li>Maintenance record and mileage management functionality.</li>
+      <li>Consumable replacement calculation methods.</li>
+      <li>Maintenance and replacement reminder functionality.</li>
+      <li>Local data storage practices.</li>
+      <li>Advertising SDKs and advertising networks.</li>
+      <li>Advertising formats and display methods.</li>
+      <li>Age-related information processing practices.</li>
+      <li>Age-related protective measures.</li>
+      <li>App permissions and personal information processing.</li>
+      <li>External services and platform configurations.</li>
+      <li>Vehicle maintenance and safety-related usage notices.</li>
+    </ul>
+
+    <p>
+      Updated versions of this Privacy Policy
+      will be published on this page
+      with a revised update date.
+    </p>
+
+    <p>
+      Where required by applicable law,
+      material changes must involve
+      appropriate additional notice
+      or consent procedures.
+    </p>
+
+    <p>
+      If future versions introduce
+      separate Developer-operated servers,
+      user accounts, cloud backups,
+      vehicle record synchronization,
+      GPS location functionality,
+      vehicle diagnostic equipment integration,
+      analytics tools,
+      or additional personal information processing,
+      this Privacy Policy will be reviewed
+      and updated to reflect
+      actual information processing practices.
+    </p>
+
+    <p>
+      If actual information processing,
+      advertising SDK configurations,
+      age-related safeguards,
+      or App permissions change,
+      applicable Google Play Data safety disclosures
+      will also be reviewed and updated
+      to reflect the actual App configuration.
+    </p>
+
+    <p>
+      This revision reflects
+      the Unity LevelPlay and
+      Meta Audience Network advertising configuration,
+      Google Play Age Signals API,
+      purpose limitation of age-related information,
+      privacy protection of vehicle maintenance records,
+      international data processing,
+      user privacy rights,
+      vehicle maintenance safety notices,
+      and the scope of Developer liability.
+    </p>
+
+    <p class="date">
+      Previous Update: November 16, 2026
+    </p>
+
+    <p>
+      <strong>
+        Last Updated: December 4, 2026
+      </strong>
+    </p>
+
+    <!-- ================================== -->
+    <!-- 11. DEVELOPER CONTACT              -->
+    <!-- ================================== -->
+
+    <h2>11. Developer Information and Contact</h2>
+
+    <div class="service-box">
+
+      <strong>Developer Information</strong>
+
+      <p>
+        Developer: JCraft Studio
+      </p>
+
+      <p>
+        App: Vehicle Maintenance
+      </p>
+
+      <p>
+        For questions concerning
+        this Privacy Policy,
+        personal information processing,
+        local data deletion,
+        advertising privacy,
+        age-related safeguards,
+        or App usage,
+        please use the Developer contact information
+        displayed on the App's
+        Google Play Store listing.
+      </p>
+
+      <p>
+        Google Play Store →
+        Relevant App listing →
+        App support or Developer contact
+      </p>
+
+      <p>
+        Current Developer information
+        and the email address for privacy inquiries
+        are available on the relevant
+        Google Play Store listing.
+      </p>
+
+    </div>
+
+    <p>
+      The Developer contact information
+      may also be used for inquiries concerning:
+    </p>
+
+    <ul>
+      <li>This Privacy Policy.</li>
+      <li>Vehicle information and maintenance record processing.</li>
+      <li>Mileage and consumable management data processing.</li>
+      <li>Local data management and deletion.</li>
+      <li>Exercise of applicable privacy rights.</li>
+      <li>Advertising-related privacy concerns.</li>
+      <li>Age-related information and safeguards.</li>
+      <li>Children's and underage users' privacy.</li>
+      <li>Maintenance record and replacement interval display errors.</li>
+      <li>Supported maintenance reminder errors.</li>
+      <li>App functionality and technical errors.</li>
+      <li>Copyright and other rights-related concerns.</li>
+    </ul>
+
+    <p>
+      Contact information and inquiry contents
+      voluntarily provided by users
+      may be processed to the extent necessary
+      to respond to inquiries
+      and fulfill applicable legal obligations.
+    </p>
+
+    <p>
+      Inquiry contents and related personal information
+      may be retained for the period necessary
+      to respond to inquiries
+      and comply with applicable legal obligations.
+    </p>
+
+    <p>
+      Users should avoid sending unnecessary
+      personal information,
+      government identification numbers,
+      driver's license numbers,
+      account passwords,
+      identity verification documents
+      relating to vehicle registration,
+      financial information,
+      insurance-related personal information,
+      or another person's personal information
+      when submitting inquiries.
+    </p>
+
+    <p>
+      For information independently processed
+      by Unity, Meta, Google,
+      or other third-party providers,
+      users may consult the relevant providers'
+      official privacy request procedures.
+    </p>
+
+    <div class="warning">
+
+      <strong>
+        Distinction Between Developer Inquiries
+        and Professional Vehicle Maintenance
+      </strong>
+
+      <p>
+        The Developer contact information
+        is provided for App-related
+        and privacy-related inquiries.
+      </p>
+
+      <p>
+        It is not a communication channel
+        for vehicle malfunction diagnosis,
+        emergency roadside assistance,
+        maintenance bookings,
+        vehicle insurance claims,
+        or professional vehicle safety assessments.
+      </p>
+
+      <p>
+        If actual vehicle failures
+        or safety-related issues occur,
+        users should contact
+        the relevant vehicle manufacturer,
+        a qualified maintenance provider,
+        or an appropriate emergency assistance service.
+      </p>
+
+    </div>
+
+    <p class="muted">
+      This Privacy Policy describes
+      the App's information processing
+      and privacy practices
+      and does not restrict user privacy rights
+      guaranteed by applicable laws.
+    </p>
+
+    <a class="top-link" href="#top">
+      Back to top
+    </a>
+
+  </section>
+
+  <!-- ================================== -->
+  <!-- FOOTER                             -->
+  <!-- ================================== -->
+
+  <footer class="footer">
+
+    <p>
+      <strong>JCraft Studio</strong>
+    </p>
+
+    <p>
+      Vehicle Maintenance
+    </p>
+
+    <p>
+      차량 소모품 관리
+    </p>
+
+    <p>
+      Privacy Policy · 개인정보처리방침
+    </p>
+
+    <p>
+      Last Updated / 최종 수정일:
+      2026-12-04
+    </p>
+
+    <p>
+      &copy; <span id="current-year">2026</span>
+      JCraft Studio. All rights reserved.
+    </p>
+
+    <a
+      class="top-link"
+      href="#top"
+      data-ko="맨 위로 이동"
+      data-en="Back to top">
+      맨 위로 이동
+    </a>
+
+  </footer>
+
+</main>
+
+<!-- ================================== -->
+<!-- LANGUAGE SWITCHING                 -->
+<!-- ================================== -->
+
+<script>
+(function () {
+
+  "use strict";
+
+  const STORAGE_KEY =
+    "vehicle_maintenance_privacy_language";
+
+  const supportedLanguages =
+    ["ko", "en"];
+
+  const sections = {
+    ko: document.getElementById("privacy-ko"),
+    en: document.getElementById("privacy-en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("btn-ko"),
+    en: document.getElementById("btn-en")
+  };
+
+  function setLanguage(language, savePreference) {
+
+    const selectedLanguage =
+      supportedLanguages.includes(language)
+        ? language
+        : "en";
+
+    document.documentElement.lang =
+      selectedLanguage;
+
+    supportedLanguages.forEach(function (key) {
+
+      const active =
+        key === selectedLanguage;
+
+      sections[key].hidden =
+        !active;
+
+      sections[key].setAttribute(
+        "aria-hidden",
+        String(!active)
+      );
+
+      buttons[key].classList.toggle(
+        "active",
+        active
+      );
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+
+    });
+
+    document.querySelectorAll(
+      "[data-ko][data-en]"
+    ).forEach(function (element) {
+
+      const translatedText =
+        element.dataset[selectedLanguage];
+
+      if (translatedText) {
+
+        element.textContent =
+          translatedText;
+
+      }
+
+    });
+
+    document.title =
+      selectedLanguage === "ko"
+        ? "개인정보처리방침 | 차량 소모품 관리"
+        : "Privacy Policy | Vehicle Maintenance";
+
+    if (savePreference) {
+
+      try {
+
+        localStorage.setItem(
+          STORAGE_KEY,
+          selectedLanguage
+        );
+
+      } catch (error) {
+
+        // Language switching remains available
+        // when browser storage is unavailable.
+
+      }
+
+    }
+
+  }
+
+  function getHashLanguage() {
+
+    const hash =
+      window.location.hash
+        .replace(/^#/, "")
+        .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "privacy-ko"
+    ) {
+
+      return "ko";
+
+    }
+
+    if (
+      hash === "en" ||
+      hash === "privacy-en"
+    ) {
+
+      return "en";
+
+    }
+
+    return null;
+
+  }
+
+  function resolveInitialLanguage() {
+
+    const hashLanguage =
+      getHashLanguage();
+
+    if (hashLanguage) {
+
+      return hashLanguage;
+
+    }
+
+    try {
+
+      const savedLanguage =
+        localStorage.getItem(STORAGE_KEY);
+
+      if (
+        supportedLanguages.includes(
+          savedLanguage
+        )
+      ) {
+
+        return savedLanguage;
+
+      }
+
+    } catch (error) {
+
+      // Ignore unavailable browser storage.
+
+    }
+
+    const browserLanguage = (
+      navigator.language ||
+      navigator.userLanguage ||
+      "en"
+    ).toLowerCase();
+
+    return browserLanguage.startsWith("ko")
+      ? "ko"
+      : "en";
+
+  }
+
+  function handleLanguageSelection(language) {
+
+    setLanguage(language, true);
+
+    try {
+
+      history.replaceState(
+        null,
+        "",
+        "#privacy-" + language
+      );
+
+    } catch (error) {
+
+      // Language switching remains available.
+
+    }
+
+  }
+
+  buttons.ko.addEventListener(
+    "click",
+    function () {
+
+      handleLanguageSelection("ko");
+
+    }
+  );
+
+  buttons.en.addEventListener(
+    "click",
+    function () {
+
+      handleLanguageSelection("en");
+
+    }
+  );
+
+  window.addEventListener(
+    "hashchange",
+    function () {
+
+      const hashLanguage =
+        getHashLanguage();
+
+      if (hashLanguage) {
+
+        setLanguage(
+          hashLanguage,
+          false
+        );
+
+      }
+
+    }
+  );
+
+  document.getElementById(
+    "current-year"
+  ).textContent =
+    new Date().getFullYear();
+
+  setLanguage(
+    resolveInitialLanguage(),
+    false
+  );
+
+})();
+</script>
 
 </body>
 </html>
