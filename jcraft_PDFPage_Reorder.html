@@ -1,808 +1,2575 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy | 개인정보처리방침</title>
-  <style>
-    :root {
-      --bg: #f6f7fb;
-      --card: #ffffff;
-      --text: #1f2937;
-      --sub: #4b5563;
-      --line: #e5e7eb;
-      --accent: #b91c1c;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<meta name="description" content="Privacy Policy for PDF and document processing application by JCraft Studio.">
+<meta name="color-scheme" content="light">
+<title>Privacy Policy | 개인정보처리방침</title>
 
-    * {
-      box-sizing: border-box;
-    }
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --sub: #4b5563;
+  --line: #e5e7eb;
+  --accent: #b91c1c;
+  --accent-dark: #991b1b;
+  --notice: #fef2f2;
+  --notice-border: #fecaca;
+  --soft: #f9fafb;
+  --warning: #fffbeb;
+  --warning-border: #fde68a;
+  --shadow: 0 8px 24px rgba(0,0,0,.04);
+}
 
-    body {
-      margin: 0;
-      font-family: Arial, "Noto Sans KR", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
+* { box-sizing: border-box; }
 
-    .wrap {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
 
-    .topbar {
-      display: flex;
-      justify-content: flex-end;
-      margin-bottom: 16px;
-    }
+body {
+  margin: 0;
+  font-family: Arial, "Noto Sans KR", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
 
-    .lang-switch {
-      display: inline-flex;
-      gap: 8px;
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 6px;
-    }
+.wrap {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
 
-    .lang-switch button {
-      border: 0;
-      background: transparent;
-      color: var(--sub);
-      padding: 8px 14px;
-      border-radius: 999px;
-      cursor: pointer;
-      font-size: 14px;
-      font-weight: 700;
-    }
+.header {
+  padding: 28px;
+  color: #fff;
+  background: linear-gradient(135deg,#991b1b,#b91c1c,#dc2626);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
 
-    .lang-switch button.active {
-      background: var(--accent);
-      color: #fff;
-    }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
 
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 28px 22px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
-    }
+.logo {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255,255,255,.25);
+  background: rgba(255,255,255,.15);
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 800;
+}
 
-    h1 {
-      margin: 0 0 8px;
-      font-size: 30px;
-      line-height: 1.25;
-    }
+.brand-name { font-size: 18px; font-weight: 800; }
+.brand-sub { font-size: 13px; opacity: .9; }
 
-    .updated {
-      margin: 0 0 22px;
-      color: var(--sub);
-      font-size: 14px;
-    }
+.header h1 {
+  margin: 0 0 10px;
+  font-size: clamp(25px,5vw,34px);
+  line-height: 1.35;
+}
 
-    h2 {
-      margin-top: 28px;
-      margin-bottom: 10px;
-      font-size: 20px;
-      color: var(--accent);
-    }
+.header p {
+  margin: 5px 0;
+  font-size: 13px;
+  color: rgba(255,255,255,.95);
+}
 
-    p, li {
-      font-size: 15px;
-      color: var(--text);
-    }
+.topbar {
+  display: flex;
+  justify-content: flex-end;
+  margin: 18px 0;
+}
 
-    ul {
-      padding-left: 20px;
-      margin: 10px 0;
-    }
+.lang-switch {
+  display: inline-flex;
+  gap: 8px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px;
+}
 
-    .notice {
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      border-radius: 14px;
-      padding: 14px 16px;
-      margin: 18px 0;
-    }
+.lang-switch button {
+  min-height: 40px;
+  border: 0;
+  background: transparent;
+  color: var(--sub);
+  padding: 8px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+}
 
-    .footer {
-      margin-top: 28px;
-      color: var(--sub);
-      font-size: 14px;
-    }
+.lang-switch button.active {
+  background: var(--accent);
+  color: #fff;
+}
 
-    [data-lang] {
-      display: none;
-    }
+.lang-switch button:hover:not(.active) {
+  background: var(--notice);
+}
 
-    [data-lang].active {
-      display: block;
-    }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 28px 24px;
+  margin: 16px 0;
+  box-shadow: var(--shadow);
+}
 
-    a {
-      color: var(--accent);
-      text-decoration: underline;
-      overflow-wrap: anywhere;
-    }
+h2 {
+  margin: 28px 0 12px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line);
+  font-size: 21px;
+  color: var(--accent);
+  line-height: 1.4;
+}
 
-    a:hover {
-      text-decoration: none;
-    }
+.card > h2:first-child { margin-top: 0; }
 
-    @media (max-width: 640px) {
-      .card {
-        padding: 22px 16px;
-        border-radius: 16px;
-      }
+h3 {
+  margin: 24px 0 10px;
+  font-size: 17px;
+  color: var(--accent-dark);
+}
 
-      h1 {
-        font-size: 25px;
-      }
+p, li {
+  font-size: 15px;
+  line-height: 1.75;
+}
 
-      h2 {
-        font-size: 18px;
-      }
-    }
-  </style>
+p { margin: 12px 0; }
+ul, ol { padding-left: 23px; margin: 10px 0; }
+li { margin-bottom: 7px; }
+
+.notice, .service-box, .warning {
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin: 18px 0;
+}
+
+.notice {
+  background: var(--notice);
+  border: 1px solid var(--notice-border);
+}
+
+.service-box {
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
+
+.warning {
+  background: var(--warning);
+  border: 1px solid var(--warning-border);
+}
+
+.notice > strong,
+.service-box > strong,
+.warning > strong {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.notice > :last-child,
+.service-box > :last-child,
+.warning > :last-child {
+  margin-bottom: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin: 18px 0;
+}
+
+table {
+  width: 100%;
+  min-width: 440px;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+
+th {
+  background: var(--notice);
+  color: var(--accent-dark);
+}
+
+tr:last-child td { border-bottom: 0; }
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+a:hover { text-decoration: none; }
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+code {
+  padding: 2px 5px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  font-family: Consolas, monospace;
+  font-size: 12px;
+}
+
+.toc { columns: 2; column-gap: 28px; }
+.toc li { break-inside: avoid; }
+
+.small {
+  font-size: 13px;
+  color: var(--sub);
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.footer {
+  margin-top: 28px;
+  padding: 24px 12px;
+  border-top: 1px solid var(--line);
+  color: var(--sub);
+  text-align: center;
+}
+
+.footer p { font-size: 13px; margin: 6px 0; }
+
+[hidden] { display: none !important; }
+
+@media (max-width: 640px) {
+  .wrap { padding: 12px 10px 32px; }
+  .header, .card { padding: 22px 16px; border-radius: 16px; }
+  .topbar { justify-content: center; }
+  .lang-switch { width: 100%; }
+  .lang-switch button { flex: 1; }
+  h2 { font-size: 19px; }
+  h3 { font-size: 16px; }
+  p, li { font-size: 14px; }
+  .toc { columns: 1; }
+  .notice, .service-box, .warning { padding: 14px; }
+  body { word-break: normal; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  body { background: #fff; }
+  .wrap { max-width: none; padding: 0; }
+  .header, .card {
+    padding: 0;
+    border: 0;
+    color: #111;
+    background: #fff;
+    box-shadow: none;
+  }
+  .header p { color: #333; }
+  .topbar, .logo, .toc-container, .top-link { display: none; }
+  h2, h3 { break-after: avoid; }
+  table { min-width: 0; }
+  th, td { padding: 8px; font-size: 11px; }
+}
+</style>
 </head>
 
 <body>
-  <div class="wrap">
-
-    <div class="topbar">
-      <div class="lang-switch" role="group" aria-label="Language switcher">
-        <button id="btn-ko" class="active" type="button"
-          onclick="setLang('ko')">한국어</button>
-        <button id="btn-en" type="button"
-          onclick="setLang('en')">English</button>
-      </div>
-    </div>
-
-    <div class="card">
-
-      <!-- ========================= -->
-      <!-- KOREAN PRIVACY POLICY     -->
-      <!-- ========================= -->
-
-      <section data-lang="ko" class="active">
-
-        <h1>개인정보처리방침</h1>
-        <p class="updated">최종 업데이트: 2026-11-13</p>
-
-        <p>
-          본 개인정보처리방침은 본 앱 및 관련 서비스에서
-          개인정보가 어떻게 처리되는지 설명합니다.
-          본 앱은 사용자의 정보를 최소한으로 처리하도록
-          설계되었으며, 앱 기능 제공에 필요한 범위에서
-          데이터를 다룹니다.
-        </p>
-
-        <div class="notice">
-          개발자 정보 및 연락처는
-          <strong>Google Play 스토어의 개발자 정보</strong>를
-          참고해 주세요.
-        </div>
-
-        <h2>1. 수집하는 정보</h2>
-
-        <p>
-          본 앱은 원칙적으로 회원가입을 요구하지 않으며,
-          다음과 같은 정보가 처리될 수 있습니다.
-        </p>
-
-        <ul>
-          <li>사용자가 직접 선택한 파일 정보</li>
-          <li>
-            앱 설정 정보
-            (예: 언어 설정, 일부 로컬 저장 정보)
-          </li>
-          <li>
-            광고 제공 및 앱 안정성 유지를 위한
-            제한적인 기술 정보
-          </li>
-        </ul>
-
-        <p>
-          본 앱은 사용자가 직접 선택하거나 입력하지 않은
-          민감한 개인정보를 별도로 수집하는 것을
-          목적으로 하지 않습니다.
-          다만 광고 제공업체의 SDK는 해당 업체의
-          개인정보처리방침에 따라 일부 정보를
-          처리할 수 있습니다.
-        </p>
-
-        <h2>2. 파일 및 문서 처리</h2>
-
-        <p>
-          본 앱에서 사용자가 선택한 PDF 또는
-          관련 문서는 앱 기능 수행을 위해
-          처리될 수 있습니다.
-        </p>
-
-        <p>
-          파일 처리는 가능한 한 사용자 기기 내에서
-          이루어지며, 별도로 안내하지 않는 한
-          개발자는 사용자의 파일 내용을
-          외부 서버에 업로드하거나
-          제3자에게 판매하지 않습니다.
-        </p>
-
-        <h2>3. 정보의 이용 목적</h2>
-
-        <ul>
-          <li>앱의 핵심 기능 제공</li>
-          <li>
-            설정 및 작업 기록 저장 등
-            사용자 편의 제공
-          </li>
-          <li>광고 표시 및 광고 성능 측정</li>
-          <li>서비스 운영 안정성 개선</li>
-          <li>오류 분석 및 앱 품질 향상</li>
-          <li>
-            광고 관련 부정행위 방지 및
-            보안 유지
-          </li>
-        </ul>
-
-        <h2>4. 제3자 서비스</h2>
-
-        <p>
-          본 앱은 광고 제공을 위해
-          <strong>Unity LevelPlay</strong>
-          광고 미디에이션 및
-          <strong>Unity Ads</strong>를 사용합니다.
-        </p>
-
-        <p>
-          Unity LevelPlay는 광고 미디에이션
-          플랫폼이며, 활성화된 광고 네트워크 및
-          관련 파트너가 광고 요청을 처리하거나
-          광고를 제공할 수 있습니다.
-        </p>
-
-        <p>
-          이러한 제3자 서비스는 광고 제공,
-          광고 성능 측정, 부정행위 방지 및
-          서비스 안정성 유지를 위해
-          관련 기술 정보를 처리할 수 있습니다.
-        </p>
-
-        <p>
-          제3자 서비스의 개인정보 처리에는
-          각 제공업체의 개인정보처리방침이
-          적용될 수 있습니다.
-        </p>
-
-        <p>
-          Unity의 개인정보 처리에 관한 자세한 내용은
-          다음 공식 문서를 참고해 주세요.
-        </p>
-
-        <p>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity Game Player and App User Privacy Policy
-          </a>
-        </p>
-
-        <h2>5. 광고 관련 안내</h2>
-
-        <p>
-          본 앱은 Unity LevelPlay 및
-          Unity Ads를 통해 광고를
-          표시할 수 있습니다.
-        </p>
-
-        <p>
-          광고 제공 과정에서 다음과 같은
-          정보가 처리될 수 있습니다.
-        </p>
-
-        <ul>
-          <li>기기 광고 식별자</li>
-          <li>IP 주소 및 IP 기반 대략적 위치</li>
-          <li>기기 모델 및 운영체제 정보</li>
-          <li>앱 및 광고 관련 기술 정보</li>
-          <li>광고 노출 및 상호작용 정보</li>
-          <li>오류 및 진단 정보</li>
-        </ul>
-
-        <p>
-          이러한 정보는 광고 제공,
-          성능 측정, 부정행위 방지 및
-          광고 서비스 운영을 위해
-          이용될 수 있습니다.
-        </p>
-
-        <p>
-          실제 처리되는 정보는 사용자의 기기,
-          지역, 개인정보 보호 설정 및
-          활성화된 광고 네트워크에 따라
-          달라질 수 있습니다.
-        </p>
-
-        <p>
-          광고 관련 개인정보 처리에 대한
-          자세한 내용은 Unity 및
-          실제 광고 제공업체의
-          개인정보처리방침을 참고해 주세요.
-        </p>
-
-        <h2>6. 데이터 보관</h2>
-
-        <p>
-          앱 내 설정값, 일부 작업 기록 및
-          편집 이력 등은 사용자 편의를 위해
-          기기에 저장될 수 있습니다.
-        </p>
-
-        <p>
-          사용자는 앱 내에서 제공되는 삭제 기능,
-          기기 설정의 앱 데이터 삭제 또는
-          앱 제거를 통해 로컬 데이터를
-          삭제할 수 있습니다.
-        </p>
-
-        <p>
-          광고 제공업체가 처리하는 정보의
-          보관 기간 및 삭제 방법은
-          해당 제공업체의 개인정보처리방침에
-          따를 수 있습니다.
-        </p>
-
-        <h2>7. 아동의 개인정보</h2>
-
-        <p>
-          본 앱은 특정 연령의 아동을 대상으로
-          개인정보를 의도적으로 직접 수집하도록
-          설계되지 않았습니다.
-        </p>
-
-        <p>
-          광고 관련 정보는 적용되는 법률,
-          이용자 설정 및 광고 제공업체의
-          개인정보처리방침에 따라
-          처리될 수 있습니다.
-        </p>
-
-        <h2>8. 보안</h2>
-
-        <p>
-          본 앱은 합리적인 수준의 보안 조치를
-          적용하고 불필요한 데이터 처리를
-          최소화하기 위해 노력합니다.
-        </p>
-
-        <p>
-          다만 인터넷 전송, 저장장치,
-          사용자 기기 및 제3자 서비스
-          이용 환경의 특성상 절대적인 보안을
-          보장할 수는 없습니다.
-        </p>
-
-        <h2>9. 저작권 및 사용자 책임</h2>
-
-        <p>
-          본 앱은 사용자가 보유하거나
-          적법한 이용 권한을 가진
-          문서 및 파일을 처리하기 위한
-          도구입니다.
-        </p>
-
-        <p>
-          사용자는 관련 파일의 저작권,
-          이용 허락, 편집 가능 여부 및
-          공개 가능 여부를 확인할 책임이 있습니다.
-        </p>
-
-        <p>
-          개발자는 사용자가 선택하거나
-          편집한 콘텐츠의 권리 관계를
-          보증하지 않습니다.
-          다만 관련 법령에 따른 개발자의
-          책임까지 배제하는 것은 아닙니다.
-        </p>
-
-        <h2>10. 법적 고지</h2>
-
-        <p>
-          본 문서는 일반적인 개인정보 처리
-          안내를 위한 것이며,
-          특정 국가 또는 지역의
-          법률 자문을 대체하지 않습니다.
-        </p>
-
-        <p>
-          실제 개인정보 처리와 관련된 사항은
-          적용 법령 및 플랫폼 정책에 따라
-          운영되며, 필요한 경우 본 방침을
-          수정할 수 있습니다.
-        </p>
-
-        <h2>11. 정책 변경</h2>
-
-        <p>
-          본 개인정보처리방침은 앱 기능,
-          광고 서비스 또는 관련 법령의
-          변경에 따라 업데이트될 수 있습니다.
-        </p>
-
-        <p>
-          변경된 개인정보처리방침은 본 페이지에
-          게시되며, 필요한 경우 별도의
-          안내가 제공될 수 있습니다.
-        </p>
-
-        <h2>12. 문의</h2>
-
-        <p>
-          개발자 정보 및 문의처는
-          Google Play 스토어에 표시된
-          공식 개발자 정보를 참고해 주세요.
-        </p>
-
-        <p class="footer">
-          본 페이지는 한국어와 영어를 지원합니다.
-        </p>
-
-      </section>
-
-      <!-- ========================= -->
-      <!-- ENGLISH PRIVACY POLICY    -->
-      <!-- ========================= -->
-
-      <section data-lang="en">
-
-        <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: 2026-11-13</p>
-
-        <p>
-          This Privacy Policy explains how information
-          may be processed in this app and related services.
-          The app is designed to minimize unnecessary
-          data processing and to handle information
-          as needed to provide its functionality.
-        </p>
-
-        <div class="notice">
-          For developer details and contact information,
-          please refer to the
-          <strong>developer information shown on Google Play</strong>.
-        </div>
-
-        <h2>1. Information We May Process</h2>
-
-        <p>
-          This app generally does not require
-          account registration.
-          The following information may be processed:
-        </p>
-
-        <ul>
-          <li>File information selected directly by the user</li>
-          <li>
-            App settings, such as language preferences
-            and limited locally stored information
-          </li>
-          <li>
-            Limited technical information related
-            to advertising and app stability
-          </li>
-        </ul>
-
-        <p>
-          This app is not intended to separately collect
-          sensitive personal information that users
-          have not directly selected or provided.
-          However, advertising SDK providers may process
-          certain data in accordance with their
-          respective privacy policies.
-        </p>
-
-        <h2>2. File and Document Handling</h2>
-
-        <p>
-          PDF files and related documents selected
-          by users may be processed to provide
-          the app's functionality.
-        </p>
-
-        <p>
-          Whenever possible, file processing is
-          performed on the user's device.
-          Unless otherwise disclosed, the developer
-          does not upload document contents to
-          external servers or sell them to third parties.
-        </p>
-
-        <h2>3. Purpose of Use</h2>
-
-        <ul>
-          <li>Providing the core features of the app</li>
-          <li>
-            Storing settings, work records
-            and other convenience features
-          </li>
-          <li>Displaying ads and measuring ad performance</li>
-          <li>Improving operational stability</li>
-          <li>Analyzing errors and improving app quality</li>
-          <li>
-            Preventing advertising fraud
-            and maintaining security
-          </li>
-        </ul>
-
-        <h2>4. Third-Party Services</h2>
-
-        <p>
-          This app uses
-          <strong>Unity LevelPlay</strong>
-          advertising mediation and
-          <strong>Unity Ads</strong>
-          for advertising services.
-        </p>
-
-        <p>
-          Unity LevelPlay is an advertising
-          mediation platform.
-          Enabled advertising networks and partners
-          may process advertising requests
-          or provide advertisements.
-        </p>
-
-        <p>
-          These third-party services may process
-          relevant technical information for
-          ad delivery, performance measurement,
-          fraud prevention and service stability.
-        </p>
-
-        <p>
-          The handling of personal information
-          by third parties may be governed
-          by their respective privacy policies.
-        </p>
-
-        <p>
-          For additional information about Unity's
-          data practices, please review:
-        </p>
-
-        <p>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity Game Player and App User Privacy Policy
-          </a>
-        </p>
-
-        <h2>5. Advertising Notice</h2>
-
-        <p>
-          This app may display advertisements
-          through Unity LevelPlay and Unity Ads.
-        </p>
-
-        <p>
-          During the delivery of advertisements,
-          the following types of information
-          may be processed:
-        </p>
-
-        <ul>
-          <li>Device advertising identifiers</li>
-          <li>IP addresses and IP-based approximate location</li>
-          <li>Device model and operating system information</li>
-          <li>App and advertising-related technical information</li>
-          <li>Ad impressions and interaction information</li>
-          <li>Error and diagnostic information</li>
-        </ul>
-
-        <p>
-          This information may be used to
-          deliver advertisements,
-          measure performance,
-          prevent fraud and operate
-          advertising services.
-        </p>
-
-        <p>
-          Actual data processing may vary
-          depending on the user's device,
-          region, privacy preferences
-          and enabled advertising networks.
-        </p>
-
-        <p>
-          For more information,
-          please refer to the privacy policies
-          of Unity and the advertising
-          providers actually used.
-        </p>
-
-        <h2>6. Data Retention</h2>
-
-        <p>
-          App settings, certain work records
-          and editing history may be stored
-          locally on the device
-          for user convenience.
-        </p>
-
-        <p>
-          Users may remove locally stored data
-          through available in-app deletion functions,
-          by clearing app data through device settings,
-          or by uninstalling the app.
-        </p>
-
-        <p>
-          Advertising providers may retain
-          information according to their
-          own privacy policies and
-          applicable retention periods.
-        </p>
-
-        <h2>7. Children's Privacy</h2>
-
-        <p>
-          This app is not designed to
-          intentionally collect personal information
-          directly from children of a specific age.
-        </p>
-
-        <p>
-          Advertising-related information may be
-          processed in accordance with applicable laws,
-          user settings and the privacy policies
-          of participating advertising providers.
-        </p>
-
-        <h2>8. Security</h2>
-
-        <p>
-          Reasonable efforts are made to
-          apply appropriate security measures
-          and minimize unnecessary data processing.
-        </p>
-
-        <p>
-          However, absolute security cannot
-          be guaranteed due to the nature
-          of networks, storage systems,
-          user devices and third-party services.
-        </p>
-
-        <h2>9. Copyright and User Responsibility</h2>
-
-        <p>
-          This app is intended for processing
-          documents and files that the user owns
-          or has lawful permission to use.
-        </p>
-
-        <p>
-          Users are responsible for verifying
-          copyright status, usage rights,
-          editing permissions and whether
-          content may be shared.
-        </p>
-
-        <p>
-          The developer does not guarantee
-          ownership or licensing status
-          of content selected or edited
-          by users. This does not exclude
-          responsibilities that cannot be
-          limited under applicable law.
-        </p>
-
-        <h2>10. Legal Notice</h2>
-
-        <p>
-          This document is provided as a
-          general privacy notice and does
-          not constitute legal advice
-          for any specific jurisdiction.
-        </p>
-
-        <p>
-          Actual data processing remains
-          subject to applicable laws
-          and platform requirements.
-          This policy may be updated
-          when necessary.
-        </p>
-
-        <h2>11. Changes to This Policy</h2>
-
-        <p>
-          This Privacy Policy may be updated
-          to reflect changes in app functionality,
-          advertising services or legal requirements.
-        </p>
-
-        <p>
-          Updated terms will be published
-          on this page and additional notice
-          may be provided where required.
-        </p>
-
-        <h2>12. Contact</h2>
-
-        <p>
-          For developer information
-          and contact details,
-          please refer to the official
-          developer information shown
-          on Google Play.
-        </p>
-
-        <p class="footer">
-          This page supports both Korean and English.
-        </p>
-
-      </section>
-
+<main class="wrap" id="top">
+
+<header class="header">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">PDF</div>
+    <div>
+      <div class="brand-name">JCraft Studio</div>
+      <div class="brand-sub">PDF &amp; Document Utility</div>
     </div>
   </div>
 
-  <script>
-    function setLang(lang) {
-      var selected = lang === 'ko' ? 'ko' : 'en';
-      var sections = document.querySelectorAll('[data-lang]');
-      var koBtn = document.getElementById('btn-ko');
-      var enBtn = document.getElementById('btn-en');
+  <h1 data-ko="개인정보처리방침"
+      data-en="Privacy Policy">
+    개인정보처리방침 / Privacy Policy
+  </h1>
 
-      sections.forEach(function(section) {
-        var active = section.getAttribute('data-lang') === selected;
-        section.classList.toggle('active', active);
-      });
+  <p>Developer / 개발자: JCraft Studio</p>
+  <p data-ko="이전 수정일: 2026년 11월 13일"
+     data-en="Previous Update: November 13, 2026">
+    Previous Update: 2026-11-13
+  </p>
+  <p data-ko="최종 수정일: 2026년 12월 7일"
+     data-en="Last Updated: December 7, 2026">
+    Last Updated: 2026-12-07
+  </p>
+</header>
 
-      koBtn.classList.toggle('active', selected === 'ko');
-      enBtn.classList.toggle('active', selected === 'en');
+<nav class="topbar" id="language-nav"
+     aria-label="Language selection / 언어 선택" hidden>
+  <div class="lang-switch" role="group"
+       aria-label="Language switcher">
+    <button id="btn-ko" type="button"
+            aria-controls="ko" aria-pressed="false">
+      한국어
+    </button>
+    <button id="btn-en" type="button"
+            aria-controls="en" aria-pressed="false">
+      English
+    </button>
+  </div>
+</nav>
 
-      koBtn.setAttribute('aria-pressed', String(selected === 'ko'));
-      enBtn.setAttribute('aria-pressed', String(selected === 'en'));
+<!-- ====================================== -->
+<!-- KOREAN PRIVACY POLICY                  -->
+<!-- ====================================== -->
 
-      document.documentElement.lang = selected;
+<section id="ko" data-lang="ko" lang="ko"
+         aria-label="한국어 개인정보처리방침">
 
-      try {
-        localStorage.setItem('privacy_language', selected);
-      } catch (e) {
-        // Local storage may be unavailable.
-      }
+<article class="card">
+<h2>개인정보처리방침 안내</h2>
+
+<p>JCraft Studio(이하 "개발자")는 본 PDF 및 문서 처리 애플리케이션(이하 "앱")을 독립적으로 개발하고 운영하며 이용자의 개인정보와 문서 정보 보호를 중요하게 생각합니다.</p>
+
+<p>본 개인정보처리방침은 앱 및 관련 서비스에서 처리되는 정보, 파일 처리 방식, 광고 서비스, 연령 관련 보호 조치, 데이터 보관 및 삭제, 이용자의 개인정보 보호 권리를 설명합니다.</p>
+
+<div class="notice">
+  <strong>개인정보 처리 핵심 안내</strong>
+  <ul>
+    <li>기본적인 문서 처리 기능은 별도의 회원가입이나 로그인을 요구하지 않습니다.</li>
+    <li>사용자가 선택한 PDF 및 관련 문서는 기본적으로 기기 내부에서 처리되도록 설계되었습니다.</li>
+    <li>개발자는 문서 내용을 수집하기 위한 별도의 중앙 저장 서버를 운영하지 않습니다.</li>
+    <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network의 배너 및 전면광고를 사용합니다.</li>
+    <li>보상형 광고는 최신 광고 구성에 포함되지 않습니다.</li>
+    <li>문서 내용, 파일명 및 파일 경로를 광고 타기팅이나 상업적 프로파일링에 사용하지 않습니다.</li>
+    <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+    <li>연령 정보는 광고 네트워크에 직접 전달하지 않습니다.</li>
+    <li>연령 정보는 광고 타기팅, 마케팅, 프로파일링, 분석 또는 광고 수익 최적화에 사용하지 않습니다.</li>
+  </ul>
+</div>
+
+<div class="warning">
+  <strong>중요 문서 보호 안내</strong>
+  <p>PDF 및 관련 문서에는 개인정보, 계약서, 금융정보, 의료정보, 전자서명 및 업무상 기밀정보가 포함될 수 있습니다.</p>
+  <p>중요한 문서를 처리하기 전에는 원본 파일을 별도로 안전하게 보관하고, 처리 결과가 정상적인지 직접 확인하시기 바랍니다.</p>
+</div>
+</article>
+
+<article class="card toc-container">
+<h2>목차</h2>
+<ol class="toc">
+  <li><a href="#ko-1">수집 및 처리하는 정보</a></li>
+  <li><a href="#ko-2">파일 및 문서 처리</a></li>
+  <li><a href="#ko-3">정보의 이용 목적</a></li>
+  <li><a href="#ko-4">제3자 서비스</a></li>
+  <li><a href="#ko-5">광고 관련 안내</a></li>
+  <li><a href="#ko-6">데이터 보관 및 삭제</a></li>
+  <li><a href="#ko-7">아동 및 미성년자 보호</a></li>
+  <li><a href="#ko-8">보안 및 앱 권한</a></li>
+  <li><a href="#ko-9">저작권 및 사용자 책임</a></li>
+  <li><a href="#ko-10">법적 고지 및 이용자 권리</a></li>
+  <li><a href="#ko-11">정책 변경</a></li>
+  <li><a href="#ko-12">개발자 및 문의</a></li>
+</ol>
+</article>
+
+<!-- 1. INFORMATION -->
+
+<article class="card" id="ko-1">
+<h2>1. 수집 및 처리하는 정보</h2>
+
+<h3>1.1 사용자가 직접 선택하는 정보</h3>
+
+<p>본 앱은 원칙적으로 별도의 회원가입, 로그인 또는 개발자가 운영하는 온라인 사용자 계정을 요구하지 않습니다.</p>
+
+<p>실제 지원되는 기능 및 이용자의 선택에 따라 다음 정보가 처리될 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="처리하는 정보">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>사용자가 선택한 PDF 및 관련 문서</td>
+  <td>문서 처리 기능 제공</td>
+  <td>기기 내부 처리</td>
+</tr>
+<tr>
+  <td>파일명, 파일 크기 및 관련 메타데이터</td>
+  <td>파일 식별 및 처리</td>
+  <td>기기 내부 처리</td>
+</tr>
+<tr>
+  <td>문서 내용 및 페이지 정보</td>
+  <td>지원되는 문서 작업 수행</td>
+  <td>기기 내부 처리</td>
+</tr>
+<tr>
+  <td>생성된 결과 파일</td>
+  <td>작업 결과 저장 및 열람</td>
+  <td>기기 또는 선택한 저장 위치</td>
+</tr>
+<tr>
+  <td>작업 기록 및 편집 이력</td>
+  <td>지원되는 사용자 편의 기능</td>
+  <td>기기 내부 저장</td>
+</tr>
+<tr>
+  <td>언어 및 앱 환경설정</td>
+  <td>사용자 환경 유지</td>
+  <td>기기 내부 저장</td>
+</tr>
+<tr>
+  <td>광고 표시 시각 및 빈도 관리 상태</td>
+  <td>광고 표시 빈도 관리</td>
+  <td>기기 내부 처리</td>
+</tr>
+<tr>
+  <td>광고 관련 기술 정보</td>
+  <td>광고 제공, 성과 측정 및 보안</td>
+  <td>광고 서비스 처리</td>
+</tr>
+<tr>
+  <td>연령 관련 정보</td>
+  <td>법령 준수 및 연령에 적합한 이용 환경 제공</td>
+  <td>필요한 범위의 기기 내부 처리</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>실제 처리 및 저장되는 정보는 앱 버전과 지원되는 기능에 따라 달라질 수 있습니다.</p>
+
+<h3>1.2 직접 요구하지 않는 개인정보</h3>
+
+<p>기본적인 문서 처리 기능을 이용하기 위해 다음 정보를 개발자에게 별도로 제공할 필요는 없습니다.</p>
+
+<ul>
+  <li>실제 이름, 이메일 주소 및 전화번호</li>
+  <li>거주지 주소</li>
+  <li>주민등록번호 및 정부 발급 개인식별번호</li>
+  <li>신분증 및 신분증 사진</li>
+  <li>정확한 생년월일</li>
+  <li>금융 계좌 및 결제 카드 인증정보</li>
+  <li>연락처 목록, 문자 메시지 및 통화 기록</li>
+  <li>정확한 GPS 위치정보</li>
+  <li>생체인식 정보</li>
+</ul>
+
+<p>다만 이용자가 직접 선택한 문서 내부에는 이러한 개인정보가 포함되어 있을 수 있습니다.</p>
+
+<p>문서 처리에 필요한 범위에서 해당 정보가 기기 내부에서 처리될 수 있으나, 개발자는 문서 내부의 개인정보를 별도로 추출하여 중앙 데이터베이스를 구축하거나 상업적 목적으로 활용하지 않습니다.</p>
+
+<h3>1.3 광고 관련 기술 정보</h3>
+
+<p>Unity LevelPlay 및 Meta Audience Network는 광고 제공 과정에서 광고 식별자, IP 주소, 기기 정보, 광고 상호작용 및 관련 기술 정보를 처리할 수 있습니다.</p>
+
+<p>광고 식별자 및 IP 주소 등은 적용 법령에 따라 개인정보에 해당할 수 있습니다.</p>
+
+<p>자세한 정보 처리 범위는 제4조 및 제5조를 참고하시기 바랍니다.</p>
+</article>
+
+<!-- 2. DOCUMENT PROCESSING -->
+
+<article class="card" id="ko-2">
+<h2>2. 파일 및 문서 처리</h2>
+
+<h3>2.1 로컬 문서 처리</h3>
+
+<p>이용자가 직접 선택한 PDF 또는 관련 문서는 앱에서 지원하는 문서 처리 기능을 제공하기 위해 처리될 수 있습니다.</p>
+
+<p>문서 처리는 기본적으로 이용자의 기기 내부에서 이루어지도록 설계되었습니다.</p>
+
+<p>개발자는 별도로 안내된 외부 기능이 없는 한 이용자의 문서 내용을 외부 서버로 자동 업로드하거나 중앙에서 수집하지 않습니다.</p>
+
+<p>기본적인 로컬 문서 처리 기능은 인터넷 연결 없이 이용할 수 있도록 설계되며, 광고 및 필요한 플랫폼 기능에는 인터넷 연결이 사용될 수 있습니다.</p>
+
+<h3>2.2 파일 접근 범위</h3>
+
+<p>앱은 지원되는 Android 파일 선택 기능 및 저장소 접근 방식을 통해 이용자가 선택하거나 접근을 허용한 파일을 처리할 수 있습니다.</p>
+
+<p>이용자가 문서 선택 기능에서 Google Drive 등 외부 저장소에 보관된 파일을 선택하는 경우, 해당 저장소 제공업체 또는 Android 시스템이 파일을 불러오는 과정에서 네트워크 통신을 수행할 수 있습니다.</p>
+
+<p>이는 개발자가 이용자의 문서를 별도의 서버에 자동 업로드하는 것과 구분됩니다.</p>
+
+<p>앱은 기본 문서 처리 기능과 무관한 모든 사용자 파일을 광고 또는 상업적 분석 목적으로 수집하도록 설계되지 않았습니다.</p>
+
+<h3>2.3 임시 파일 및 결과 파일</h3>
+
+<p>문서 처리 과정에서 작업 수행에 필요한 임시 파일, 캐시, 내부 복사본 또는 결과 파일이 생성될 수 있습니다.</p>
+
+<p>임시 파일과 캐시는 작업 완료 및 앱의 저장소 관리 방식에 따라 정리될 수 있습니다.</p>
+
+<p>다만 작업 중단, 앱 강제 종료, 기기 오류 또는 저장소 문제로 인해 일부 임시 파일이 남을 수 있습니다.</p>
+
+<p>이용자가 별도로 저장하거나 내보낸 결과 파일은 앱의 내부 데이터와 구분되며 이용자가 직접 관리해야 합니다.</p>
+
+<h3>2.4 개인정보 및 문서 내용의 보호</h3>
+
+<div class="notice">
+  <strong>문서 정보의 목적 외 사용 제한</strong>
+
+  <p>개발자는 이용자의 문서 내용 및 관련 파일 정보를 다음 목적으로 사용하지 않습니다.</p>
+
+  <ul>
+    <li>문서 내용 기반 광고 타기팅</li>
+    <li>맞춤 광고 선정 및 마케팅</li>
+    <li>파일명 및 파일 경로를 이용한 상업적 분석</li>
+    <li>개인정보 및 업무상 기밀정보의 상업적 프로파일링</li>
+    <li>금융 상태, 건강 상태 또는 직업에 관한 상업적 추론</li>
+    <li>문서 내용과 광고 식별자의 상업적 결합</li>
+    <li>문서 정보 판매, 임대 또는 거래</li>
+    <li>AI 모델 학습 및 상업적 데이터 상품 제작</li>
+    <li>연령 정보와 문서 정보를 결합한 상업적 분석</li>
+  </ul>
+</div>
+
+<p>개발자는 PDF 파일의 실제 내용, 파일명, 파일 경로, 문서 내부의 개인정보 또는 처리 결과 파일을 Unity LevelPlay, Meta Audience Network 및 기타 광고 SDK에 직접 전달하지 않습니다.</p>
+
+<h3>2.5 타인의 문서 및 개인정보</h3>
+
+<p>이용자가 다른 사람의 개인정보가 포함된 문서를 처리하는 경우 해당 문서에 접근하거나 편집할 수 있는 적절한 권한과 관련 법령에서 요구하는 적법한 처리 근거를 확보해야 합니다.</p>
+
+<p>계약서, 의료기록, 금융 문서 및 업무상 기밀문서는 관련 법령과 조직의 보안 규정에 따라 관리해야 합니다.</p>
+</article>
+
+<!-- 3. PURPOSE OF USE -->
+
+<article class="card" id="ko-3">
+<h2>3. 정보의 이용 목적</h2>
+
+<p>앱은 실제 정보의 유형에 따라 다음 목적에 필요한 범위에서 정보를 처리할 수 있습니다.</p>
+
+<ul>
+  <li>이용자가 요청한 PDF 및 문서 처리 기능 제공</li>
+  <li>문서 작업 결과 생성 및 저장</li>
+  <li>지원되는 작업 기록 및 편집 이력 관리</li>
+  <li>언어 및 환경설정 유지</li>
+  <li>광고 제공 및 광고 성과 측정</li>
+  <li>광고 표시 시점 및 빈도 관리</li>
+  <li>기술적 오류 대응 및 서비스 안정성 유지</li>
+  <li>광고 부정행위 및 무효 트래픽 방지</li>
+  <li>관련 법령 준수 및 연령에 적합한 이용 환경 제공</li>
+</ul>
+
+<p>모든 정보가 위의 모든 목적으로 사용되는 것은 아닙니다.</p>
+
+<p>문서 정보는 이용자가 요청한 문서 처리 기능을 제공하기 위해 사용하며 광고 및 상업적 분석 목적으로 사용하지 않습니다.</p>
+
+<p>Google Play Age Signals 정보는 제7조에 명시된 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</p>
+
+<p>연령 정보는 일반적인 앱 품질 분석, 오류 분석, 이용 통계 또는 광고 성과 측정에 사용하지 않습니다.</p>
+
+<p>정보의 유형 및 적용 법령에 따라 이용자가 요청한 기능 제공, 법적 의무 이행, 법령에서 허용하는 정당한 이익 또는 이용자의 동의가 처리의 법적 근거가 될 수 있습니다.</p>
+
+<p>관련 법령에서 별도의 동의를 요구하는 경우 해당 동의 절차가 적용되며 앱 설치 또는 본 방침의 열람만으로 별도의 법적 동의가 충족되는 것은 아닙니다.</p>
+</article>
+
+<!-- 4. THIRD PARTY SERVICES -->
+
+<article class="card" id="ko-4">
+<h2>4. 제3자 서비스</h2>
+
+<h3>4.1 Unity LevelPlay</h3>
+
+<p>본 앱의 광고 활성화 배포본은 Unity LevelPlay를 광고 미디에이션 플랫폼으로 사용합니다.</p>
+
+<p>Unity LevelPlay는 광고 요청, 광고 네트워크 연결, 광고 관리 및 일반적인 광고 성과 측정을 지원합니다.</p>
+
+<div class="service-box">
+  <strong>Unity 공식 개인정보 보호 안내</strong>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity 개인정보처리방침
+    </a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity 게임 플레이어 및 앱 이용자 개인정보처리방침
+    </a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+           target="_blank" rel="noopener noreferrer">
+      Unity 개인정보 보호 FAQ
+    </a></li>
+  </ul>
+</div>
+
+<h3>4.2 Meta Audience Network</h3>
+
+<p>Meta Audience Network는 본 개정 방침에서 설명하는 최신 광고 구성의 단독 광고 제공 네트워크입니다.</p>
+
+<p>광고 제공, 광고 성과 측정, 서비스 운영, 보안 및 광고 부정행위 방지를 위해 관련 기술 정보를 처리할 수 있습니다.</p>
+
+<div class="service-box">
+  <strong>Meta 공식 개인정보 보호 안내</strong>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/"
+           target="_blank" rel="noopener noreferrer">
+      Meta 개인정보처리방침
+    </a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/"
+           target="_blank" rel="noopener noreferrer">
+      Meta Audience Network
+    </a></li>
+  </ul>
+</div>
+
+<h3>4.3 Google Play 및 Android</h3>
+
+<p>앱은 배포, 업데이트, Android 시스템 기능 및 연령 관련 보호 조치를 위해 Google Play와 관련 플랫폼 기능을 이용할 수 있습니다.</p>
+
+<div class="service-box">
+  <strong>Google 공식 개인정보 보호 안내</strong>
+  <ul>
+    <li><a href="https://policies.google.com/privacy?hl=ko"
+           target="_blank" rel="noopener noreferrer">
+      Google 개인정보처리방침
+    </a></li>
+    <li><a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank" rel="noopener noreferrer">
+      Google Play Age Signals API 공식 문서
+    </a></li>
+  </ul>
+</div>
+
+<h3>4.4 이전 버전의 광고 구성</h3>
+
+<p>이전에 배포된 앱 버전에서는 Unity LevelPlay 및 Unity Ads를 사용하는 광고 구성이 제공되었습니다.</p>
+
+<p>본 개정 방침에서 설명하는 최신 광고 구성에서는 Unity LevelPlay를 통한 Meta Audience Network의 배너 및 전면광고를 사용합니다.</p>
+
+<p>Unity Ads, ironSource Ads, Unity AdQuality 및 보상형 광고는 해당 최신 광고 구성에 포함되지 않습니다.</p>
+
+<p>이전 앱 버전을 계속 이용하는 경우 해당 버전에 포함된 광고 서비스의 개인정보 처리 방식이 적용될 수 있습니다.</p>
+
+<h3>4.5 정보 공유 및 제3자 제공</h3>
+
+<p>개발자는 이용자가 선택한 문서 및 문서 내부의 개인정보를 판매하거나 임대하거나 광고 목적으로 제3자에게 제공하지 않습니다.</p>
+
+<p>다음과 같은 경우 관련 정보가 외부 서비스에서 처리될 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="제3자 서비스 및 처리 목적">
+<table>
+<thead>
+<tr>
+  <th scope="col">처리 대상</th>
+  <th scope="col">정보 및 처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Unity LevelPlay</td>
+  <td>광고 미디에이션 및 광고 관련 기술 정보</td>
+</tr>
+<tr>
+  <td>Meta Audience Network</td>
+  <td>광고 제공, 성과 측정 및 부정행위 방지</td>
+</tr>
+<tr>
+  <td>Google Play 및 Android</td>
+  <td>앱 배포, 플랫폼 기능 및 연령 관련 신호 제공</td>
+</tr>
+<tr>
+  <td>이용자가 직접 선택한 외부 저장소</td>
+  <td>이용자가 요청한 파일 불러오기, 저장 또는 공유</td>
+</tr>
+<tr>
+  <td>법령상 권한 있는 기관</td>
+  <td>적법한 요청에 따라 개발자가 실제 보유한 정보 중 필요한 범위</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>광고 제공업체는 각자의 개인정보처리방침과 적용 법령에 따라 광고 관련 정보를 독립적으로 처리하거나 관련 협력사와 공유할 수 있습니다.</p>
+
+<p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 관련 법령에 따른 거부 또는 제한 권리가 적용될 수 있습니다.</p>
+
+<h3>4.6 개인정보 국외 처리</h3>
+
+<p>Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는 이용자의 거주 국가 외부에서 관련 기술 정보를 처리할 수 있습니다.</p>
+
+<p>광고 식별자, IP 주소, 기기 정보 및 광고 관련 기술 정보는 글로벌 서비스 인프라에서 처리될 수 있습니다.</p>
+
+<p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 각 제공업체의 공식 개인정보 보호 자료를 참고하시기 바랍니다.</p>
+
+<p>개발자는 이용자의 문서 내용 또는 Google Play Age Signals 정보를 별도의 개발자 운영 서버에 저장하기 위해 국외로 전송하지 않습니다.</p>
+
+<p>이용자가 직접 외부 클라우드 저장소나 공유 서비스를 선택하는 경우 해당 서비스의 개인정보처리방침 및 보안 정책이 적용될 수 있습니다.</p>
+
+<p>관련 법령에서 국외 이전에 관한 별도의 고지, 동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
+</article>
+
+<!-- 5. ADVERTISING -->
+
+<article class="card" id="ko-5">
+<h2>5. 광고 관련 안내</h2>
+
+<h3>5.1 광고 유형 및 표시 방식</h3>
+
+<p>최신 광고 활성화 구성에서는 다음 광고 유형을 사용합니다.</p>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면 광고</li>
+</ul>
+
+<p>배너 광고는 지원되는 광고 영역에 표시될 수 있습니다.</p>
+
+<p>전면광고는 지원되는 자연스러운 기능 전환 시점에 광고 표시 조건이 충족되는 경우 제공될 수 있습니다.</p>
+
+<p>과도한 광고 표시를 줄이기 위해 최소 광고 표시 간격 및 로컬 광고 빈도 관리 규칙이 적용될 수 있습니다.</p>
+
+<p>광고 표시 간격이 경과했다는 사실만으로 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</p>
+
+<p>실제 광고 제공 여부는 광고 준비 상태, 네트워크 연결, 이용자의 개인정보 보호 선택, 연령 관련 보호 조치 및 적용되는 요구사항에 따라 달라질 수 있습니다.</p>
+
+<div class="notice">
+  <strong>광고와 문서 처리 기능의 분리</strong>
+
+  <p>광고가 준비되지 않았거나 광고 요청에 실패하거나 광고 기능이 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건의 범위에서 지원되는 기본 문서 처리 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+
+  <p>광고 시청은 기본적인 문서 처리 기능을 이용하기 위한 필수 조건이 아닙니다.</p>
+</div>
+
+<h3>5.2 광고 서비스에서 처리할 수 있는 정보</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="광고 관련 정보 처리">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>광고 식별자</td>
+  <td>Android 광고 ID 및 허용된 식별자</td>
+  <td>광고 제공 및 성과 측정</td>
+</tr>
+<tr>
+  <td>네트워크 정보</td>
+  <td>IP 주소 및 연결 상태</td>
+  <td>광고 요청 및 보안</td>
+</tr>
+<tr>
+  <td>대략적인 지역</td>
+  <td>IP 기반 추정 지역</td>
+  <td>광고 및 서비스 운영</td>
+</tr>
+<tr>
+  <td>기기 정보</td>
+  <td>기기 모델, 제조사, 운영체제 및 언어</td>
+  <td>서비스 운영 및 호환성</td>
+</tr>
+<tr>
+  <td>앱 정보</td>
+  <td>앱 식별자, 앱 버전 및 SDK 정보</td>
+  <td>서비스 운영 및 호환성</td>
+</tr>
+<tr>
+  <td>광고 이벤트</td>
+  <td>광고 요청, 노출, 클릭 및 상호작용</td>
+  <td>광고 성과 측정 및 빈도 관리</td>
+</tr>
+<tr>
+  <td>진단 정보</td>
+  <td>오류, 충돌 및 기술적 성능 정보</td>
+  <td>오류 해결 및 안정성 유지</td>
+</tr>
+<tr>
+  <td>보안 정보</td>
+  <td>무효 트래픽 및 비정상 광고 활동</td>
+  <td>사기 및 부정행위 방지</td>
+</tr>
+<tr>
+  <td>개인정보 보호 선택</td>
+  <td>해당되는 경우 동의 및 처리 제한 상태</td>
+  <td>개인정보 보호 선택 반영</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>실제 처리되는 정보는 SDK 버전, 기기 환경, 광고 설정, 개인정보 보호 선택, 이용 지역 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<h3>5.3 광고 정보의 이용 목적</h3>
+
+<ul>
+  <li>광고 요청 및 광고 콘텐츠 제공</li>
+  <li>광고 성과 측정 및 보고</li>
+  <li>광고 표시 빈도 관리</li>
+  <li>관련 법령 및 정책에서 허용하는 광고 개인화</li>
+  <li>광고 부정행위 및 무효 트래픽 방지</li>
+  <li>서비스 보안 및 기술적 오류 대응</li>
+  <li>관련 법적 의무 이행</li>
+</ul>
+
+<h3>5.4 문서 데이터와 광고 데이터의 분리</h3>
+
+<div class="notice">
+  <strong>광고 SDK에 제공하지 않는 문서 정보</strong>
+  <ul>
+    <li>PDF 및 관련 문서의 실제 내용</li>
+    <li>사용자가 선택한 원본 파일</li>
+    <li>문서 파일명 및 파일 경로</li>
+    <li>문서 내부의 텍스트, 이미지 및 개인정보</li>
+    <li>문서 제목, 작성자 등 문서 메타데이터</li>
+    <li>사용자가 입력한 문서 관련 정보</li>
+    <li>지원되는 문서 작업 기록 및 편집 이력의 구체적인 내용</li>
+    <li>처리된 결과 파일</li>
+    <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+  </ul>
+
+  <p>개발자는 이러한 정보를 광고 네트워크에 직접 전달하거나 광고 타기팅, 맞춤 광고 선정, 마케팅, 사용자 추적, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+</div>
+
+<p>일반적인 로컬 광고 빈도 관리를 위해 최근 광고 표시 시각, 표시 횟수 및 지원되는 기능 전환 상태가 사용될 수 있습니다.</p>
+
+<p>이러한 광고 빈도 관리는 문서의 실제 내용을 분석하거나 광고 타기팅에 활용하는 것과 구분됩니다.</p>
+
+<p>개발자는 일반적인 집계 광고 성과 및 수익 보고서를 확인할 수 있으나 이를 개별 이용자의 문서 정보 또는 연령 정보와 결합하여 분석하지 않습니다.</p>
+
+<h3>5.5 광고 개인화 및 개인정보 보호 선택</h3>
+
+<p>관련 법령, 이용자의 개인정보 보호 선택, 동의 상태 및 광고 서비스 구성에 따라 맞춤형 또는 비개인화 광고가 표시될 수 있습니다.</p>
+
+<p>이용자는 Android 설정 및 광고 제공업체에서 지원하는 개인정보 보호 기능을 이용하여 다음 사항을 관리할 수 있습니다.</p>
+
+<ul>
+  <li>Android 광고 ID 재설정 또는 삭제</li>
+  <li>지원되는 광고 개인화 설정 관리</li>
+  <li>광고 제공업체의 개인정보 보호 기능 이용</li>
+  <li>관련 법령에 따른 개인정보 처리 동의 철회</li>
+  <li>관련 법령에 따른 처리 거부 또는 제한</li>
+</ul>
+
+<p>맞춤형 광고를 제한하더라도 모든 광고가 중단되는 것은 아닙니다.</p>
+
+<p>관련 법령 또는 플랫폼 요구사항에서 사전 동의나 별도의 개인정보 보호 선택 절차를 요구하는 경우 해당 요구사항과 이용자의 선택이 존중되어야 합니다.</p>
+
+<p>앱 설치, 앱 이용 또는 성인 여부 확인만으로 법적으로 요구되는 별도의 광고 관련 동의가 충족되는 것은 아닙니다.</p>
+
+<h3>5.6 무광고 구성 및 광고 제한</h3>
+
+<p>광고 비활성화 구성에서는 앱 코드에서 직접 수행하는 광고 SDK 초기화 호출, 광고 요청 및 광고 표시를 제한하도록 설계될 수 있습니다.</p>
+
+<p>실제 SDK 포함 여부, SDK 자체 초기화 및 네트워크 통신 범위는 해당 앱 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+</article>
+
+<!-- 6. RETENTION AND DELETION -->
+
+<article class="card" id="ko-6">
+<h2>6. 데이터 보관 및 삭제</h2>
+
+<h3>6.1 로컬 데이터 보관</h3>
+
+<p>앱 환경설정, 지원되는 작업 기록, 편집 이력 및 문서 처리 관련 정보는 사용자 편의를 위해 기기 내부에 저장될 수 있습니다.</p>
+
+<p>해당 정보는 앱 기능을 제공하는 데 필요한 기간 또는 이용자가 삭제할 때까지 보관될 수 있습니다.</p>
+
+<p>문서 처리 과정에서 생성되는 임시 파일 및 캐시는 작업 수행과 기술적 저장소 관리에 필요한 범위에서 처리됩니다.</p>
+
+<p>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 이용 환경 제공에 필요한 범위와 기간으로 처리를 제한합니다.</p>
+
+<h3>6.2 로컬 데이터 삭제 방법</h3>
+
+<p>이용자는 지원되는 다음 방법으로 로컬 정보를 관리하거나 삭제할 수 있습니다.</p>
+
+<ul>
+  <li>앱 내부에서 지원하는 작업 기록 및 파일 삭제 기능</li>
+  <li>지원되는 앱 환경설정 초기화</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+  <li>파일 관리자에서 별도로 저장된 결과 파일 삭제</li>
+</ul>
+
+<p>캐시 삭제만으로 모든 작업 기록, 앱 환경설정 또는 결과 파일이 삭제되는 것은 아닙니다.</p>
+
+<p>앱을 제거하면 일반적으로 앱 전용 저장소의 데이터가 삭제되지만 Android 백업 및 복원 설정에 따라 일부 정보가 복원될 수 있습니다.</p>
+
+<h3>6.3 원본 및 외부 저장 파일</h3>
+
+<p>이용자가 선택한 원본 파일이나 앱 외부에 저장한 결과 파일은 앱 데이터 삭제 또는 앱 제거 이후에도 남아 있을 수 있습니다.</p>
+
+<p>다운로드 폴더, 외부 저장소, 클라우드 저장소, 메신저 및 이메일 등에 저장하거나 공유한 문서는 해당 위치에서 별도로 관리하거나 삭제해야 할 수 있습니다.</p>
+
+<div class="warning">
+  <strong>데이터 삭제 및 복구 안내</strong>
+
+  <p>문서 삭제, 앱 데이터 초기화 또는 저장소 정리 과정에서 중요한 파일이 영구적으로 삭제될 수 있습니다.</p>
+
+  <p>개발자는 이용자의 문서를 별도로 보관하지 않으므로 개발자가 보유하지 않는 원본 문서 또는 결과 파일을 원격으로 복구할 수 없습니다.</p>
+</div>
+
+<h3>6.4 제3자 서비스 데이터</h3>
+
+<p>Unity, Meta, Google 및 관련 서비스 제공업체가 독립적으로 처리하는 정보는 각 제공업체의 개인정보처리방침, 보관 정책 및 적용 법령에 따라 보관되거나 삭제될 수 있습니다.</p>
+
+<p>앱 데이터 삭제 또는 앱 제거만으로 제3자 서비스에서 이미 처리하거나 보유한 정보까지 자동으로 삭제되는 것은 아닙니다.</p>
+
+<h3>6.5 사용자 계정</h3>
+
+<p>앱은 별도의 개발자 운영 회원 계정을 생성하지 않으므로 독립적인 계정 삭제 절차를 제공하지 않습니다.</p>
+
+<p>개발자가 실제로 보유하는 개인정보에 관한 삭제 요청은 제12조에 명시된 연락처를 이용하시기 바랍니다.</p>
+</article>
+
+<!-- 7. AGE SIGNALS -->
+
+<article class="card" id="ko-7">
+<h2>7. 아동 및 미성년자 개인정보 보호</h2>
+
+<p>본 앱은 일반적인 PDF 및 문서 처리 유틸리티이며 특정 연령의 아동을 대상으로 개인정보를 의도적으로 직접 수집하도록 설계되지 않았습니다.</p>
+
+<p>실제 대상 이용자층, 콘텐츠 등급, 배포 지역, Google Play 정책 및 관련 법령에 따라 추가적인 보호 요건이 적용될 수 있습니다.</p>
+
+<h3>7.1 Google Play Age Signals API</h3>
+
+<p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+<p>Google Play에서 제공하는 연령대, 연령 관련 상태 및 관련 신호는 해당 목적에 필요한 범위에서 기기 내부에서 처리됩니다.</p>
+
+<p>연령 신호의 제공 여부 및 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 연령 확인을 위해 정확한 생년월일, 주민등록번호, 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+<p>이용자가 선택한 PDF 문서, 신분증 이미지 또는 문서 내부의 생년월일 등을 이용하여 앱 이용자의 실제 연령이나 신원을 추론하지 않습니다.</p>
+
+<h3>7.2 연령 확인 및 보호 조치</h3>
+
+<p>앱은 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서 미성년자 보호를 위한 연령 관련 보호 조치를 적용하도록 설계되었습니다.</p>
+
+<p>이용자가 만 18세 미만으로 확인되거나 연령 확인이 필요한 상황에서 확인을 완료하지 못한 경우에는 해당 보호 조치가 적용되는 동안 다음 동작을 제한하도록 설계되었습니다.</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너 및 전면광고 요청</li>
+  <li>배너 및 전면광고 표시</li>
+</ul>
+
+<p>연령 확인이 진행 중이거나 연령 신호를 받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도 필요한 보호 조치가 적용되도록 설계되었습니다.</p>
+
+<p>Google Play를 통한 연령 확인이 불가능한 경우에는 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 이용자에게 성인 여부에 대한 자체 확인을 요청할 수 있습니다.</p>
+
+<p>자체 확인은 관련 법령에서 별도로 요구하는 연령 검증 또는 보호자 승인 절차를 대체하지 않습니다.</p>
+
+<p>연령 확인이 요구되지 않는 이용 환경에서는 관련 법령, 플랫폼 요구사항 및 앱의 보호 설정에 따라 보호 조치를 적용합니다.</p>
+
+<div class="notice">
+  <strong>광고 제한 시 기본 기능 유지</strong>
+
+  <p>연령 확인이 완료되지 않았거나 광고가 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건의 범위에서 기본적인 파일 선택, PDF 문서 처리, 결과 파일 저장 및 지원되는 기본 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+</div>
+
+<h3>7.3 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals 정보 처리 원칙</strong>
+
+  <p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+
+  <p>연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준 또는 수익화 최적화 자료로 사용하지 않습니다.</p>
+
+  <p>연령 관련 보호 조치는 관련 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>연령 정보를 PDF 문서, 결과 파일 또는 문서 메타데이터에 별도로 삽입하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 또는 맞춤 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 사용자 추적 및 사용자 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 또는 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 광고 클릭률 또는 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 배치, 광고 빈도 또는 광고 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하거나 상업적 데이터 상품으로 제공하지 않습니다.</li>
+  <li>연령 정보와 문서 내용, 파일명, 작업 이력 또는 편집 기록을 결합하여 상업적인 사용자 프로파일을 생성하지 않습니다.</li>
+  <li>연령 정보를 이용하여 문서의 내용이나 처리 결과를 변경하거나 조작하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원, 문서 소유권, 문서의 진위 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+  <li>연령 정보의 처리는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한합니다.</li>
+</ul>
+
+<h3>7.4 앱 이용자와 문서 정보주체의 구분</h3>
+
+<p>Google Play Age Signals 정보는 해당 플랫폼 이용 환경과 관련된 앱 이용자에 관한 정보이며, PDF 또는 관련 문서에 포함된 모든 개인의 실제 연령을 검증하는 정보가 아닙니다.</p>
+
+<p>앱 이용자가 성인으로 확인되었다는 사실만으로 다른 사람의 문서를 열람하거나 편집하거나 개인정보를 처리할 권한이 부여되는 것은 아닙니다.</p>
+
+<h3>7.5 연령 확인과 개인정보 처리 동의</h3>
+
+<p>연령 확인, 파일 접근 권한, 타인의 개인정보 처리 권한 및 광고 관련 개인정보 처리 동의는 서로 구분되는 사항입니다.</p>
+
+<p>성인 여부 확인만으로 별도로 요구되는 개인정보 처리 동의 또는 광고 관련 동의가 충족되는 것은 아닙니다.</p>
+
+<h3>7.6 보호자 및 법정대리인</h3>
+
+<p>보호자 또는 법정대리인은 Android 및 Google Play에서 지원하는 보호자 설정을 이용할 수 있습니다.</p>
+
+<p>아동의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제12조의 개발자 연락처로 문의할 수 있습니다.</p>
+
+<p>개발자는 관련 법령 및 적용되는 절차에 따라 필요한 보호 및 삭제 조치를 검토합니다.</p>
+
+<p>Google Play 가족 정책이 적용되는 경우 해당 광고 SDK, 광고 콘텐츠, 데이터 처리 및 보호자 관련 요구사항을 별도로 준수해야 합니다. 연령 관련 보호 조치만으로 모든 가족 정책 요구사항이 충족되는 것은 아닙니다.</p>
+
+<h3>7.7 관련 공식 안내</h3>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko"
+         target="_blank" rel="noopener noreferrer">
+    Google 개인정보처리방침
+  </a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview"
+         target="_blank" rel="noopener noreferrer">
+    Google Play Age Signals API 공식 문서
+  </a></li>
+</ul>
+</article>
+
+<!-- 8. SECURITY -->
+
+<article class="card" id="ko-8">
+<h2>8. 보안 및 앱 권한</h2>
+
+<h3>8.1 앱 권한 및 시스템 기능</h3>
+
+<p>앱은 Android 버전, 실제 SDK 구성 및 지원되는 기능에 따라 다음 권한 또는 시스템 기능을 사용할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="앱 권한 및 이용 목적">
+<table>
+<thead>
+<tr>
+  <th scope="col">권한 또는 기능</th>
+  <th scope="col">이용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Android 시스템 파일 선택 기능</td>
+  <td>이용자가 선택한 PDF 및 관련 문서 접근</td>
+</tr>
+<tr>
+  <td>앱 전용 저장소</td>
+  <td>임시 파일, 작업 관련 정보 및 환경설정 저장</td>
+</tr>
+<tr>
+  <td>사용자가 승인한 저장 위치 접근</td>
+  <td>문서 불러오기 및 결과 파일 저장</td>
+</tr>
+<tr>
+  <td><code>android.permission.INTERNET</code></td>
+  <td>광고 및 필요한 플랫폼 통신</td>
+</tr>
+<tr>
+  <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+  <td>지원되는 네트워크 연결 상태 확인</td>
+</tr>
+<tr>
+  <td><code>com.google.android.gms.permission.AD_ID</code></td>
+  <td>관련 법령 및 정책에서 허용하는 광고 식별자 접근</td>
+</tr>
+<tr>
+  <td>Google Play 플랫폼 기능</td>
+  <td>앱 배포 및 적용되는 연령 관련 보호 조치</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>위 항목은 사용될 수 있는 권한 및 시스템 기능의 예시이며 실제 권한 포함 여부는 앱 버전 및 SDK 구성에 따라 달라질 수 있습니다.</p>
+
+<p>이용자는 Android 설정에서 지원되는 권한 및 개인정보 보호 설정을 관리할 수 있습니다.</p>
+
+<p>필요한 파일 접근 권한이 제한되는 경우 관련 문서 처리 기능이 정상적으로 작동하지 않을 수 있습니다.</p>
+
+<h3>8.2 데이터 보안</h3>
+
+<p>개발자는 불필요한 정보 처리 및 권한 요청을 최소화하고 합리적인 기술적·관리적 보호 조치를 유지하기 위해 노력합니다.</p>
+
+<p>기기 내부 정보는 Android 앱 전용 저장소, 접근 제어 및 지원되는 시스템 보안 기능을 이용하여 관리될 수 있습니다.</p>
+
+<p>로컬 저장 방식 자체가 모든 문서나 임시 파일에 별도의 암호화가 적용되었다는 의미는 아닙니다.</p>
+
+<p>기기, 운영체제, 저장장치, 인터넷 통신 또는 제3자 서비스의 완전한 보안은 보장할 수 없습니다.</p>
+
+<h3>8.3 문서 보안을 위한 이용자 주의사항</h3>
+
+<div class="warning">
+  <strong>중요 문서 관리 안내</strong>
+  <ul>
+    <li>중요한 원본 문서를 별도로 백업하시기 바랍니다.</li>
+    <li>기기 화면 잠금 및 접근 제한 기능을 사용하시기 바랍니다.</li>
+    <li>신뢰할 수 없는 출처의 문서를 처리하는 경우 주의하시기 바랍니다.</li>
+    <li>처리 결과 파일에 불필요한 개인정보가 포함되어 있는지 확인하시기 바랍니다.</li>
+    <li>외부로 공유하기 전에 문서의 내용 및 메타데이터를 확인하시기 바랍니다.</li>
+    <li>계약서, 금융 문서 및 업무상 기밀정보를 안전하게 보관하시기 바랍니다.</li>
+    <li>불필요한 임시 파일 및 결과 파일을 적절하게 관리하시기 바랍니다.</li>
+  </ul>
+</div>
+
+<p>본 앱은 전문적인 악성코드 탐지, 문서 보안 감사, 개인정보 비식별화 또는 안전한 데이터 완전 삭제를 보장하는 서비스가 아닙니다.</p>
+
+<h3>8.4 외부 서비스 및 링크</h3>
+
+<p>제3자 광고 또는 이용자가 선택한 외부 저장소 및 공유 기능을 통해 다른 웹사이트나 앱을 이용할 수 있습니다.</p>
+
+<p>외부 서비스에는 해당 제공업체의 개인정보처리방침, 이용약관 및 보안 정책이 적용됩니다.</p>
+
+<p>외부 광고 또는 링크는 개발자의 공식적인 추천, 보안 인증, 품질 보증 또는 제휴 관계를 의미하지 않습니다.</p>
+
+<h3>8.5 개인정보처리방침 웹페이지</h3>
+
+<p>본 웹페이지는 이용자가 선택한 한국어 또는 영어 표시 언어를 기억하기 위해 지원되는 경우 브라우저의 Local Storage를 사용합니다.</p>
+
+<p>저장 키는 <code>privacy_language</code>이며 표시 언어 유지 목적으로만 사용합니다.</p>
+
+<p>언어 설정은 광고 타기팅, 사용자 추적, 프로파일링 또는 상업적 분석에 사용하지 않습니다.</p>
+
+<p>본 HTML 자체에는 별도의 광고 또는 방문자 추적용 분석 스크립트가 포함되어 있지 않습니다.</p>
+
+<p>이용자는 브라우저의 사이트 데이터 삭제 기능을 이용하여 저장된 언어 설정을 제거할 수 있습니다.</p>
+
+<p>호스팅 서비스는 페이지 제공 및 보안을 위해 IP 주소와 관련 접속 정보를 독립적으로 처리할 수 있습니다.</p>
+</article>
+
+<!-- 9. COPYRIGHT -->
+
+<article class="card" id="ko-9">
+<h2>9. 저작권 및 사용자 책임</h2>
+
+<h3>9.1 문서 이용 권한</h3>
+
+<p>본 앱은 이용자가 소유하거나 적법하게 이용할 권한을 보유한 PDF 및 관련 문서를 처리하기 위한 도구입니다.</p>
+
+<p>이용자는 문서의 저작권, 소유권, 이용 허락, 편집 가능 여부 및 공개 가능 여부를 확인해야 합니다.</p>
+
+<p>앱을 이용하여 타인의 저작권, 개인정보 보호 권리, 영업비밀 또는 기타 법적 권리를 침해해서는 안 됩니다.</p>
+
+<p>개발자는 이용자가 선택하거나 처리한 문서의 권리 관계 또는 이용 허락 여부를 보증하지 않습니다.</p>
+
+<h3>9.2 이용자 문서에 대한 권리</h3>
+
+<p>개발자는 이용자가 선택한 원본 문서, 문서 내용, 첨부 이미지 또는 결과 파일에 대해 별도의 소유권을 주장하지 않습니다.</p>
+
+<p>해당 문서에 관한 기존 저작권 및 기타 권리는 이용자 또는 정당한 권리자에게 귀속됩니다.</p>
+
+<h3>9.3 앱의 지식재산권</h3>
+
+<p>개발자가 독자적으로 제작한 프로그램 코드, 사용자 인터페이스, 디자인, 아이콘, 문구 및 기타 자체 제작 콘텐츠에 관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+
+<p>관련 법령 및 적용 라이선스에서 허용하는 경우를 제외하고 자체 제작 콘텐츠의 무단 복제, 재배포 및 상업적 이용은 지식재산권 침해에 해당할 수 있습니다.</p>
+
+<p>PDF 형식, Flutter, Android, Google, Google Play, Unity, Unity LevelPlay, Meta 및 기타 제3자 기술과 상표에는 각 권리자의 권리 및 관련 라이선스가 적용됩니다.</p>
+
+<h3>9.4 독립적인 서비스 및 비제휴</h3>
+
+<p>본 앱은 JCraft Studio가 독립적으로 개발한 문서 처리 유틸리티입니다.</p>
+
+<p>별도로 명시하지 않는 한 Adobe, Google, Unity, Meta 또는 정부기관의 공식 제품이 아니며 해당 기업이나 기관과 공식적으로 제휴하거나 후원받는 서비스가 아닙니다.</p>
+</article>
+
+<!-- 10. LEGAL NOTICE AND RIGHTS -->
+
+<article class="card" id="ko-10">
+<h2>10. 법적 고지 및 이용자 권리</h2>
+
+<h3>10.1 문서 처리 기능의 한계</h3>
+
+<p>앱의 문서 처리 결과는 원본 파일의 형식, PDF 구조, 파일 크기, 기기 성능, 저장소 상태 및 지원되는 라이브러리의 기능에 따라 달라질 수 있습니다.</p>
+
+<p>다음과 같은 상황에서 문서 처리가 실패하거나 결과 파일이 원본과 다를 수 있습니다.</p>
+
+<ul>
+  <li>손상되었거나 지원되지 않는 문서 형식</li>
+  <li>복잡한 PDF 구조 또는 특수한 인코딩</li>
+  <li>암호화되었거나 접근이 제한된 문서</li>
+  <li>글꼴, 이미지, 주석 또는 양식 데이터의 호환성 문제</li>
+  <li>전자서명 또는 문서 인증 정보에 대한 처리 제한</li>
+  <li>저장 공간 부족 또는 파일 시스템 오류</li>
+  <li>앱 강제 종료, 기기 오류 또는 기타 기술적 문제</li>
+</ul>
+
+<p>위 항목은 문서 처리 시 발생할 수 있는 일반적인 제한이며 앱이 나열된 모든 문서 처리 기능을 지원한다는 의미는 아닙니다.</p>
+
+<p>문서를 수정하거나 다시 생성하는 과정에서 기존 전자서명 또는 문서 인증 정보의 유효성이 영향을 받을 수 있습니다.</p>
+
+<p>이용자는 중요한 법률 문서, 계약서, 증명서 및 금융 문서를 처리한 후 원본과 결과 파일의 내용을 직접 확인해야 합니다.</p>
+
+<h3>10.2 서비스 제공 및 책임 범위</h3>
+
+<p>본 앱은 관련 법령에서 허용하는 범위에서 현재 제공되는 상태 및 이용 가능한 상태를 기준으로 제공됩니다.</p>
+
+<p>개발자는 앱의 안정성 및 기능을 유지하기 위해 노력하지만 모든 문서의 정상적인 처리, 원본 형식의 완전한 유지 또는 모든 기기에서의 오류 없는 작동을 보장하지 않습니다.</p>
+
+<p>다음 사항으로 발생하는 손해 또는 분쟁에 관한 책임은 적용 법령 및 구체적인 발생 원인에 따라 판단됩니다.</p>
+
+<ul>
+  <li>문서 처리 오류 및 결과 파일 손상</li>
+  <li>원본 파일 또는 작업 결과의 손실</li>
+  <li>저장소 오류, 기기 고장 및 앱 제거</li>
+  <li>문서 정보의 잘못된 공개 또는 공유</li>
+  <li>저작권 및 개인정보 보호 관련 분쟁</li>
+  <li>외부 서비스 장애 및 광고 콘텐츠</li>
+</ul>
+
+<p>본 개인정보처리방침은 관련 법령상 제한하거나 배제할 수 없는 개발자의 책임, 개인정보 보호 의무 또는 이용자의 강행법규상 권리를 제한하거나 면제하지 않습니다.</p>
+
+<h3>10.3 개인정보 보호 권리</h3>
+
+<p>이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 판매, 공유 및 타기팅 광고에 대한 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>개발자가 실제로 처리하거나 보유하는 개인정보에 관한 권리 행사는 제12조에 명시된 개발자 연락처를 이용하시기 바랍니다.</p>
+
+<p>개발자는 이용자의 기기에만 저장된 문서를 원격으로 열람하거나 수정하거나 삭제할 수 없습니다.</p>
+
+<p>Unity, Meta, Google 및 기타 외부 서비스가 독립적으로 처리하는 정보에 대해서는 해당 제공업체의 개인정보 보호 절차를 참고하시기 바랍니다.</p>
+
+<p>이는 관련 법령에 따른 개발자의 개인정보 보호 의무를 배제하지 않습니다.</p>
+
+<h3>10.4 적용 법령</h3>
+
+<p>본 개인정보처리방침에는 대한민국의 관련 법령 및 앱이 제공되는 국가와 지역에서 강제적으로 적용되는 개인정보 보호법과 소비자 보호법이 적용될 수 있습니다.</p>
+
+<p>본 방침은 특정 국가 또는 지역에 관한 개별적인 법률 자문을 제공하기 위한 문서가 아니며 관련 법령에서 보장하는 이용자의 권리를 제한하지 않습니다.</p>
+</article>
+
+<!-- 11. POLICY CHANGES -->
+
+<article class="card" id="ko-11">
+<h2>11. 정책 변경</h2>
+
+<p>본 개인정보처리방침은 다음 사항의 변경에 따라 개정될 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 보호 관련 법령</li>
+  <li>Google Play 정책 및 플랫폼 요구사항</li>
+  <li>PDF 및 문서 처리 기능</li>
+  <li>파일 접근 및 저장 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>앱 권한 및 제3자 서비스 구성</li>
+</ul>
+
+<p>개정된 개인정보처리방침은 본 페이지에 게시하고 최종 수정일을 갱신합니다.</p>
+
+<p>관련 법령에서 요구하는 경우 중요한 변경사항에 대한 추가 안내 또는 별도의 동의 절차를 제공합니다.</p>
+
+<p>향후 외부 서버를 이용한 문서 처리, 클라우드 저장, 사용자 계정 또는 새로운 개인정보 처리 기능을 도입하는 경우 실제 정보 처리 방식에 맞게 본 방침을 검토하고 갱신합니다.</p>
+
+<p>실제 정보 처리 방식, 앱 권한 또는 광고 SDK 구성이 변경되는 경우 Google Play 데이터 보안 공개 내용도 실제 앱 구성에 맞게 검토하고 갱신합니다.</p>
+
+<div class="service-box">
+  <strong>개정 이력</strong>
+  <p>이전 수정일: 2026년 11월 13일</p>
+  <p><strong>최종 수정일: 2026년 12월 7일</strong></p>
+</div>
+
+<p>본 개정에서는 Unity LevelPlay 및 Meta Audience Network 광고 구성, Google Play Age Signals API, 문서 정보의 목적 외 사용 제한, 개인정보 삭제 및 이용자 권리에 관한 내용을 반영했습니다.</p>
+</article>
+
+<!-- 12. CONTACT -->
+
+<article class="card" id="ko-12">
+<h2>12. 개발자 및 문의</h2>
+
+<div class="service-box">
+  <strong>개발자 정보</strong>
+  <p>개발자: JCraft Studio</p>
+  <p>서비스 유형: PDF 및 문서 처리 유틸리티</p>
+  <p>개인정보 관련 문의, 데이터 삭제 요청 및 개인정보 보호 권리 행사는 Google Play 스토어의 공식 앱 등록정보에 게시된 개발자 연락처를 이용하시기 바랍니다.</p>
+  <p>Google Play 스토어 → 해당 앱 상세 페이지 → 앱 지원 또는 개발자 연락처</p>
+</div>
+
+<p>이용자가 문의 과정에서 자발적으로 제공하는 연락처, 문의 내용 및 첨부파일은 문의 대응 및 관련 법적 의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+<p>문의 과정에서 제공된 정보는 광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+
+<div class="notice">
+  <strong>문의 시 개인정보 및 문서 보호 안내</strong>
+
+  <p>실제 계약서, 신분증, 의료 문서, 금융 문서, 업무상 기밀문서, 문서 암호 또는 기타 불필요한 민감정보를 개발자에게 전송하지 마시기 바랍니다.</p>
+
+  <p>앱 오류를 설명할 때는 가능한 한 가상의 테스트 문서 또는 개인정보가 제거된 스크린샷을 사용하시기 바랍니다.</p>
+</div>
+
+<p class="small">본 페이지는 한국어와 영어를 지원합니다. 본 방침은 관련 법령에서 보장하는 이용자의 권리를 제한하지 않습니다.</p>
+
+<a href="#top" class="top-link">페이지 위로 이동</a>
+</article>
+
+</section>
+
+<!-- ====================================== -->
+<!-- ENGLISH PRIVACY POLICY                 -->
+<!-- ====================================== -->
+
+<section id="en" data-lang="en" lang="en"
+         aria-label="English Privacy Policy">
+
+<article class="card">
+<h2>Privacy Policy Overview</h2>
+
+<p>JCraft Studio (the "Developer", "we", "us", or "our") independently develops and operates this PDF and document processing application (the "App") and respects the privacy of users and the confidentiality of their documents.</p>
+
+<p>This Privacy Policy explains information processing, document handling, advertising services, age-related safeguards, data retention and deletion, and applicable user privacy rights.</p>
+
+<div class="notice">
+  <strong>Privacy Summary</strong>
+  <ul>
+    <li>No separate registration or login is required for core document processing functionality.</li>
+    <li>User-selected PDF files and related documents are designed to be processed primarily on the device.</li>
+    <li>The Developer does not operate a separate centralized server for collecting document contents.</li>
+    <li>The current advertising configuration uses Meta Audience Network through Unity LevelPlay for banner and interstitial advertisements.</li>
+    <li>Rewarded advertisements are not included in the current configuration.</li>
+    <li>Document contents, filenames, and file paths are not used for advertising targeting or commercial profiling.</li>
+    <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+    <li>Age information is not directly provided to advertising networks.</li>
+    <li>Age information is not used for advertising targeting, marketing, profiling, analytics, or advertising revenue optimization.</li>
+  </ul>
+</div>
+
+<div class="warning">
+  <strong>Important Document Protection Notice</strong>
+
+  <p>PDF files and related documents may contain personal information, contracts, financial records, medical information, electronic signatures, and confidential business information.</p>
+
+  <p>Users should securely preserve original copies of important documents and independently verify processing results.</p>
+</div>
+</article>
+
+<article class="card toc-container">
+<h2>Contents</h2>
+<ol class="toc">
+  <li><a href="#en-1">Information Collection and Processing</a></li>
+  <li><a href="#en-2">File and Document Handling</a></li>
+  <li><a href="#en-3">Purposes of Processing</a></li>
+  <li><a href="#en-4">Third-Party Services</a></li>
+  <li><a href="#en-5">Advertising Notice</a></li>
+  <li><a href="#en-6">Data Retention and Deletion</a></li>
+  <li><a href="#en-7">Children and Age Signals</a></li>
+  <li><a href="#en-8">Security and Permissions</a></li>
+  <li><a href="#en-9">Copyright and User Responsibility</a></li>
+  <li><a href="#en-10">Legal Notice and User Rights</a></li>
+  <li><a href="#en-11">Policy Changes</a></li>
+  <li><a href="#en-12">Developer and Contact</a></li>
+</ol>
+</article>
+
+<!-- 1. INFORMATION -->
+
+<article class="card" id="en-1">
+<h2>1. Information Collection and Processing</h2>
+
+<h3>1.1 User-Selected Information</h3>
+
+<p>The App generally does not require separate registration, login, or a Developer-operated online account.</p>
+
+<p>Depending on supported functionality and user selections, the following information may be processed.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Information processed">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing Method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>User-selected PDF files and related documents</td>
+  <td>Providing document processing functionality</td>
+  <td>Local device processing</td>
+</tr>
+<tr>
+  <td>Filenames, file sizes, and related metadata</td>
+  <td>File identification and processing</td>
+  <td>Local device processing</td>
+</tr>
+<tr>
+  <td>Document contents and page information</td>
+  <td>Performing supported document operations</td>
+  <td>Local device processing</td>
+</tr>
+<tr>
+  <td>Generated output files</td>
+  <td>Saving and viewing processing results</td>
+  <td>Device or selected storage location</td>
+</tr>
+<tr>
+  <td>Work records and editing history</td>
+  <td>Supported convenience features</td>
+  <td>Local device storage</td>
+</tr>
+<tr>
+  <td>Language and App preferences</td>
+  <td>Maintaining user preferences</td>
+  <td>Local device storage</td>
+</tr>
+<tr>
+  <td>Ad display times and frequency-control state</td>
+  <td>Managing advertising frequency</td>
+  <td>Local device processing</td>
+</tr>
+<tr>
+  <td>Advertising-related technical information</td>
+  <td>Ad delivery, measurement, and security</td>
+  <td>Advertising service processing</td>
+</tr>
+<tr>
+  <td>Age-related information</td>
+  <td>Legal compliance and age-appropriate experiences</td>
+  <td>Necessary local processing</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>Actual information processing and storage may vary according to the App version and supported functionality.</p>
+
+<h3>1.2 Personal Information Not Directly Required</h3>
+
+<p>Core document processing functionality does not require users to separately provide the following information to the Developer:</p>
+
+<ul>
+  <li>Real names, email addresses, and telephone numbers.</li>
+  <li>Residential addresses.</li>
+  <li>Government identification numbers.</li>
+  <li>Identity documents or photographs of identity documents.</li>
+  <li>Exact dates of birth.</li>
+  <li>Financial account and payment card credentials.</li>
+  <li>Contact lists, text messages, and call history.</li>
+  <li>Precise GPS location information.</li>
+  <li>Biometric identifiers.</li>
+</ul>
+
+<p>However, documents independently selected by users may contain such personal information.</p>
+
+<p>That information may be processed locally to the extent necessary for document functionality. The Developer does not separately extract personal information from documents to build centralized databases or use it for commercial purposes.</p>
+
+<h3>1.3 Advertising-Related Technical Information</h3>
+
+<p>Unity LevelPlay and Meta Audience Network may process advertising identifiers, IP addresses, device information, advertising interactions, and related technical information during advertising operations.</p>
+
+<p>Advertising identifiers, IP addresses, and similar information may constitute personal information under applicable laws.</p>
+
+<p>See Sections 4 and 5 for additional information.</p>
+</article>
+
+<!-- 2. DOCUMENT PROCESSING -->
+
+<article class="card" id="en-2">
+<h2>2. File and Document Handling</h2>
+
+<h3>2.1 Local Document Processing</h3>
+
+<p>PDF files and related documents selected directly by users may be processed to provide supported document functionality.</p>
+
+<p>Document processing is designed to take place primarily on users' devices.</p>
+
+<p>Unless separately disclosed for an external feature, the Developer does not automatically upload document contents to external servers or collect documents centrally.</p>
+
+<p>Core local document processing functionality is designed to operate without Internet connectivity. Advertising and necessary platform functionality may require an Internet connection.</p>
+
+<h3>2.2 File Access Scope</h3>
+
+<p>The App may process files selected by users or made accessible through supported Android file-selection and storage-access mechanisms.</p>
+
+<p>If users select files stored in an external storage service such as Google Drive through the system file picker, the relevant storage provider or Android system may perform network communications to retrieve those files.</p>
+
+<p>This is distinct from automatically uploading documents to a separate Developer-operated server.</p>
+
+<p>The App is not designed to collect unrelated user files for advertising or commercial analysis.</p>
+
+<h3>2.3 Temporary and Output Files</h3>
+
+<p>Document processing may generate temporary files, cached data, internal copies, or output files necessary to perform requested operations.</p>
+
+<p>Temporary files and cached data may be removed according to task completion and App storage-management practices.</p>
+
+<p>Some temporary files may remain due to interrupted operations, forced termination, device errors, or storage problems.</p>
+
+<p>Output files independently saved or exported by users are distinct from internal App data and must be managed by users.</p>
+
+<h3>2.4 Protection of Personal Information and Document Contents</h3>
+
+<div class="notice">
+  <strong>Restrictions on Other Uses of Document Information</strong>
+
+  <p>The Developer does not use users' document contents or related file information for:</p>
+
+  <ul>
+    <li>Advertising targeting based on document contents.</li>
+    <li>Personalized advertisement selection or marketing.</li>
+    <li>Commercial analysis of filenames or file paths.</li>
+    <li>Commercial profiling using personal or confidential business information.</li>
+    <li>Commercial inference of financial status, health conditions, or occupation.</li>
+    <li>Commercial combination of document information with advertising identifiers.</li>
+    <li>Sale, rental, or trading of document information.</li>
+    <li>AI model training or commercial data product development.</li>
+    <li>Commercial analysis combining age information with document information.</li>
+  </ul>
+</div>
+
+<p>The Developer does not directly provide PDF contents, filenames, file paths, personal information within documents, or generated output files to Unity LevelPlay, Meta Audience Network, or other advertising SDKs.</p>
+
+<h3>2.5 Documents and Personal Information of Other Individuals</h3>
+
+<p>Users processing documents containing another person's personal information must have appropriate access and editing authority and any lawful basis required by applicable laws.</p>
+
+<p>Contracts, medical records, financial documents, and confidential business documents should be handled in accordance with applicable laws and organizational security requirements.</p>
+</article>
+
+<!-- 3. PURPOSE -->
+
+<article class="card" id="en-3">
+<h2>3. Purposes of Processing</h2>
+
+<p>Depending on the relevant information category, the App may process information to the extent necessary for the following purposes:</p>
+
+<ul>
+  <li>Providing user-requested PDF and document processing functionality.</li>
+  <li>Generating and saving document processing results.</li>
+  <li>Managing supported work records and editing history.</li>
+  <li>Maintaining language and App preferences.</li>
+  <li>Delivering advertisements and measuring advertising performance.</li>
+  <li>Managing advertisement timing and frequency.</li>
+  <li>Technical troubleshooting and service stability.</li>
+  <li>Preventing advertising fraud and invalid traffic.</li>
+  <li>Legal compliance and age-appropriate App experiences.</li>
+</ul>
+
+<p>Not every information category is used for every listed purpose.</p>
+
+<p>Document information is used for user-requested document processing functionality and not for advertising or commercial analysis.</p>
+
+<p>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences as described in Section 7.</p>
+
+<p>Age information is not used for general App quality analysis, error analytics, usage statistics, or advertising performance measurement.</p>
+
+<p>Depending on the information category and applicable laws, legal bases may include providing requested functionality, compliance with legal obligations, legally permitted legitimate interests, or user consent.</p>
+
+<p>Where separate consent is legally required, the relevant consent requirements apply. Installing the App or reading this Policy does not itself satisfy separate legally required consent procedures.</p>
+</article>
+
+<!-- 4. THIRD PARTY SERVICES -->
+
+<article class="card" id="en-4">
+<h2>4. Third-Party Services</h2>
+
+<h3>4.1 Unity LevelPlay</h3>
+
+<p>Advertising-enabled releases use Unity LevelPlay as an advertising mediation platform.</p>
+
+<p>Unity LevelPlay supports advertising requests, advertising network integration, advertisement management, and ordinary advertising performance measurement.</p>
+
+<div class="service-box">
+  <strong>Official Unity Privacy Resources</strong>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity Privacy Policy
+    </a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity Game Player and App User Privacy Policy
+    </a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+           target="_blank" rel="noopener noreferrer">
+      Unity Privacy FAQ
+    </a></li>
+  </ul>
+</div>
+
+<h3>4.2 Meta Audience Network</h3>
+
+<p>Meta Audience Network is the sole configured advertising delivery network described in this revised Privacy Policy.</p>
+
+<p>It may process relevant technical information for advertising delivery, performance measurement, service operations, security, and advertising fraud prevention.</p>
+
+<div class="service-box">
+  <strong>Official Meta Privacy Resources</strong>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/"
+           target="_blank" rel="noopener noreferrer">
+      Meta Privacy Policy
+    </a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/"
+           target="_blank" rel="noopener noreferrer">
+      Meta Audience Network
+    </a></li>
+  </ul>
+</div>
+
+<h3>4.3 Google Play and Android</h3>
+
+<p>The App may use Google Play and related platform functionality for distribution, updates, Android system features, and age-related safeguards.</p>
+
+<div class="service-box">
+  <strong>Official Google Privacy Resources</strong>
+  <ul>
+    <li><a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+      Google Privacy Policy
+    </a></li>
+    <li><a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank" rel="noopener noreferrer">
+      Google Play Age Signals API Documentation
+    </a></li>
+  </ul>
+</div>
+
+<h3>4.4 Advertising Configurations in Previous Versions</h3>
+
+<p>Previously distributed App versions used advertising configurations involving Unity LevelPlay and Unity Ads.</p>
+
+<p>The current advertising configuration described in this revised Policy uses Meta Audience Network through Unity LevelPlay for banner and interstitial advertisements.</p>
+
+<p>Unity Ads, ironSource Ads, Unity AdQuality, and rewarded advertisements are not included in this current advertising configuration.</p>
+
+<p>Users continuing to use previous App versions may remain subject to the data processing practices of advertising services included in those versions.</p>
+
+<h3>4.5 Information Sharing and Disclosure</h3>
+
+<p>The Developer does not sell, rent, or disclose user-selected documents or personal information within those documents to third parties for advertising purposes.</p>
+
+<p>Information may be processed by external services in the following circumstances.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Third-party services and processing purposes">
+<table>
+<thead>
+<tr>
+  <th scope="col">Service or Recipient</th>
+  <th scope="col">Information and Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Unity LevelPlay</td>
+  <td>Advertising mediation and related technical information.</td>
+</tr>
+<tr>
+  <td>Meta Audience Network</td>
+  <td>Advertising delivery, measurement, and fraud prevention.</td>
+</tr>
+<tr>
+  <td>Google Play and Android</td>
+  <td>App distribution, platform functionality, and provision of age-related signals.</td>
+</tr>
+<tr>
+  <td>User-selected external storage services</td>
+  <td>User-requested file retrieval, storage, or sharing.</td>
+</tr>
+<tr>
+  <td>Competent authorities</td>
+  <td>Information actually possessed by the Developer to the extent necessary to comply with lawful requests.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>Advertising providers may independently process or share advertising-related information with relevant partners according to their respective privacy policies and applicable laws.</p>
+
+<p>In certain jurisdictions, disclosure of advertising identifiers or similar information may constitute a sale, sharing, or targeted advertising under applicable law. Relevant opt-out or restriction rights may apply.</p>
+
+<h3>4.6 International Data Processing</h3>
+
+<p>Unity, Meta, Google, and related global service providers may process relevant technical information outside users' countries of residence.</p>
+
+<p>Advertising identifiers, IP addresses, device information, and advertising-related technical information may be processed through global service infrastructure.</p>
+
+<p>Details concerning processing locations, transfer arrangements, retention periods, and safeguards may be available through the respective providers' official privacy resources.</p>
+
+<p>The Developer does not internationally transmit document contents or Google Play Age Signals information for storage on a separate Developer-operated server.</p>
+
+<p>If users independently select external cloud storage or sharing services, the relevant providers' privacy policies and security practices may apply.</p>
+
+<p>Where applicable laws require separate international transfer notices, consent, or safeguards, those requirements apply.</p>
+</article>
+
+<!-- 5. ADVERTISING -->
+
+<article class="card" id="en-5">
+<h2>5. Advertising Notice</h2>
+
+<h3>5.1 Advertising Formats and Display</h3>
+
+<p>The current advertising-enabled configuration uses the following advertising formats:</p>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>Banner advertisements may appear in supported advertising areas.</p>
+
+<p>Interstitial advertisements may appear at supported natural functional transitions when applicable display conditions are satisfied.</p>
+
+<p>Minimum display intervals and local frequency-control rules may be applied to reduce excessive advertisement displays.</p>
+
+<p>Expiration of an advertising interval does not automatically trigger or guarantee an advertisement.</p>
+
+<p>Actual advertising availability depends on ad readiness, network connectivity, user privacy choices, age-related safeguards, and applicable requirements.</p>
+
+<div class="notice">
+  <strong>Separation of Advertising and Document Processing</strong>
+
+  <p>Core supported document processing functionality is designed to remain available if advertisements are unavailable, ad requests fail, or advertising is restricted, subject to applicable laws and platform eligibility requirements.</p>
+
+  <p>Viewing advertisements is not a prerequisite for using core document processing functionality.</p>
+</div>
+
+<h3>5.2 Information Processed by Advertising Services</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Advertising-related information">
+<table>
+<thead>
+<tr>
+  <th scope="col">Category</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Advertising identifiers</td>
+  <td>Android Advertising ID and permitted identifiers</td>
+  <td>Ad delivery and measurement</td>
+</tr>
+<tr>
+  <td>Network information</td>
+  <td>IP addresses and connectivity</td>
+  <td>Advertising requests and security</td>
+</tr>
+<tr>
+  <td>Approximate location</td>
+  <td>Region inferred from IP information</td>
+  <td>Advertising and service operations</td>
+</tr>
+<tr>
+  <td>Device information</td>
+  <td>Model, manufacturer, operating system, and language</td>
+  <td>Operations and compatibility</td>
+</tr>
+<tr>
+  <td>App information</td>
+  <td>App identifiers, versions, and SDK information</td>
+  <td>Operations and compatibility</td>
+</tr>
+<tr>
+  <td>Advertising events</td>
+  <td>Ad requests, impressions, clicks, and interactions</td>
+  <td>Measurement and frequency management</td>
+</tr>
+<tr>
+  <td>Diagnostics</td>
+  <td>Errors, crashes, and technical performance information</td>
+  <td>Troubleshooting and stability</td>
+</tr>
+<tr>
+  <td>Security information</td>
+  <td>Invalid traffic and abnormal advertising activity</td>
+  <td>Fraud and abuse prevention</td>
+</tr>
+<tr>
+  <td>Privacy choices</td>
+  <td>Consent and processing restriction status, where applicable</td>
+  <td>Respecting privacy choices</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>Actual processing may vary according to SDK versions, device environments, advertising configurations, privacy choices, geographic regions, and applicable laws.</p>
+
+<h3>5.3 Advertising Data Processing Purposes</h3>
+
+<ul>
+  <li>Requesting and delivering advertisements.</li>
+  <li>Measuring and reporting advertising performance.</li>
+  <li>Managing advertisement display frequency.</li>
+  <li>Advertising personalization where permitted by applicable laws and policies.</li>
+  <li>Preventing advertising fraud and invalid traffic.</li>
+  <li>Service security and technical troubleshooting.</li>
+  <li>Compliance with applicable legal obligations.</li>
+</ul>
+
+<h3>5.4 Separation of Document Data and Advertising Data</h3>
+
+<div class="notice">
+  <strong>Document Information Not Provided to Advertising SDKs</strong>
+
+  <ul>
+    <li>Actual contents of PDF files and related documents.</li>
+    <li>Original files selected by users.</li>
+    <li>Document filenames and file paths.</li>
+    <li>Text, images, and personal information within documents.</li>
+    <li>Document titles, authors, and other metadata.</li>
+    <li>Document-related information entered by users.</li>
+    <li>Specific contents of supported work records and editing history.</li>
+    <li>Generated output files.</li>
+    <li>Google Play Age Signals information and age confirmation status.</li>
+  </ul>
+
+  <p>The Developer does not directly provide such information to advertising networks or use it for advertising targeting, personalized advertisement selection, marketing, user tracking, commercial profiling, or AI model training.</p>
+</div>
+
+<p>Ordinary local advertising frequency management may use recent display times, display counts, and supported functional transitions.</p>
+
+<p>Such frequency management is distinct from analyzing document contents or using them for advertising targeting.</p>
+
+<p>The Developer may access ordinary aggregated advertising performance and revenue reports but does not combine those reports with individual document information or age-related information.</p>
+
+<h3>5.5 Advertising Personalization and Privacy Choices</h3>
+
+<p>Personalized or non-personalized advertisements may be displayed depending on applicable laws, user privacy choices, consent status, and advertising configurations.</p>
+
+<p>Users may manage available privacy choices through Android settings and supported advertising provider controls, including:</p>
+
+<ul>
+  <li>Resetting or deleting the Android Advertising ID.</li>
+  <li>Managing supported advertising personalization settings.</li>
+  <li>Using available advertising provider privacy controls.</li>
+  <li>Withdrawing consent where applicable.</li>
+  <li>Exercising applicable opt-out or processing restriction rights.</li>
+</ul>
+
+<p>Restricting personalized advertising does not necessarily disable all advertisements.</p>
+
+<p>Where applicable laws or platform requirements require prior consent or separate privacy choices, those requirements and user choices must be respected.</p>
+
+<p>App installation, App use, or confirmation of adult status does not itself satisfy separate legally required advertising consent procedures.</p>
+
+<h3>5.6 Advertising-Disabled Configurations and Restrictions</h3>
+
+<p>Advertising-disabled configurations may be designed to restrict application-initiated advertising SDK initialization calls, advertisement requests, and advertisement displays.</p>
+
+<p>Actual SDK inclusion, independent SDK initialization, and network communications depend on the technical configuration of the relevant App version.</p>
+</article>
+
+<!-- 6. RETENTION -->
+
+<article class="card" id="en-6">
+<h2>6. Data Retention and Deletion</h2>
+
+<h3>6.1 Local Data Retention</h3>
+
+<p>App preferences, supported work records, editing history, and document processing information may be stored locally for user convenience.</p>
+
+<p>Such information may remain on the device for as long as necessary for App functionality or until deleted by users.</p>
+
+<p>Temporary files and cached data generated during document processing are handled to the extent necessary for requested operations and technical storage management.</p>
+
+<p>Google Play Age Signals information processing is limited to the scope and duration necessary for legal compliance and age-appropriate experiences.</p>
+
+<h3>6.2 Local Data Deletion</h3>
+
+<p>Users may manage or delete local information through available methods, including:</p>
+
+<ul>
+  <li>Supported in-App work record and file deletion functionality.</li>
+  <li>Supported App preference reset functionality.</li>
+  <li>Clearing App data through Android settings.</li>
+  <li>Uninstalling the App.</li>
+  <li>Deleting separately saved output files through file-management applications.</li>
+</ul>
+
+<p>Clearing cache alone may not remove all work records, App preferences, or output files.</p>
+
+<p>Uninstalling the App generally removes private App storage, although some information may be restored through Android backup and restoration settings.</p>
+
+<h3>6.3 Original Files and Externally Stored Files</h3>
+
+<p>Original files selected by users and output files saved outside the App may remain after App data deletion or uninstallation.</p>
+
+<p>Documents stored or shared through download folders, external storage, cloud storage, messaging applications, or email may need to be managed or deleted separately.</p>
+
+<div class="warning">
+  <strong>Data Deletion and Recovery Notice</strong>
+
+  <p>Important files may be permanently lost during document deletion, App data removal, or storage cleanup.</p>
+
+  <p>The Developer does not separately retain users' documents and cannot remotely recover original documents or output files that it does not possess.</p>
+</div>
+
+<h3>6.4 Third-Party Data</h3>
+
+<p>Information independently processed by Unity, Meta, Google, and related providers is retained or deleted according to their respective privacy policies, retention practices, and applicable laws.</p>
+
+<p>Clearing App data or uninstalling the App does not automatically delete information already processed or retained by third-party services.</p>
+
+<h3>6.5 User Accounts</h3>
+
+<p>Because the App does not create separate Developer-operated user accounts, it does not provide an independent account deletion procedure.</p>
+
+<p>Requests concerning personal information actually possessed by the Developer may be submitted using the contact information in Section 12.</p>
+</article>
+
+<!-- 7. AGE SIGNALS -->
+
+<article class="card" id="en-7">
+<h2>7. Children's Privacy and Age-Related Safeguards</h2>
+
+<p>The App is a general-purpose PDF and document processing utility and is not designed to intentionally collect personal information directly from children of a specific age.</p>
+
+<p>Additional safeguards may apply according to the actual target audience, content rating, distribution regions, Google Play policies, and applicable laws.</p>
+
+<h3>7.1 Google Play Age Signals API</h3>
+
+<p>The App may use the Google Play Age Signals API to support legal compliance and age-appropriate App experiences.</p>
+
+<p>Age ranges, age-related status, and related signals supplied through Google Play are processed locally to the extent necessary for these purposes.</p>
+
+<p>Signal availability and contents may depend on geographic regions, Google Play account status, platform settings, and applicable laws.</p>
+
+<p>The Developer does not directly request exact dates of birth, government identification numbers, identity documents, or photographs of identity documents for age confirmation.</p>
+
+<p>User-selected PDF documents, identity document images, or dates of birth contained in documents are not used to infer the actual age or identity of the App user.</p>
+
+<h3>7.2 Age Confirmation and Protective Measures</h3>
+
+<p>The App is designed to apply age-related safeguards for underage users to the extent permitted by applicable laws and platform requirements.</p>
+
+<p>When a user is identified as under 18, or required age confirmation cannot be completed, the App is designed to restrict the following while applicable safeguards remain in effect:</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner and interstitial advertisement requests.</li>
+  <li>Banner and interstitial advertisement displays.</li>
+</ul>
+
+<p>Necessary safeguards are also designed to apply while age confirmation is pending, when age signals are unavailable, or when an age confirmation error occurs.</p>
+
+<p>Where Google Play age confirmation is unavailable, self-reported adult confirmation may be requested only where permitted by applicable laws and platform requirements.</p>
+
+<p>Self-reported confirmation does not replace legally required age verification or parental approval procedures.</p>
+
+<p>Where age confirmation is not required, safeguards are applied according to applicable laws, platform requirements, and protective App settings.</p>
+
+<div class="notice">
+  <strong>Core Functionality During Advertising Restrictions</strong>
+
+  <p>When age confirmation is incomplete or advertising is restricted, basic file selection, PDF processing, output file storage, and supported core functionality are designed to remain available, subject to applicable laws and platform eligibility requirements.</p>
+</div>
+
+<h3>7.3 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals Processing Principles</strong>
+
+  <p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+
+  <p>Age signals are not used as advertising service inputs, advertising targeting criteria, or monetization optimization data.</p>
+
+  <p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+</div>
+
+<ul>
+  <li>No transmission of age information to a separate Developer-operated server.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No separate insertion of age information into PDF documents, output files, or document metadata.</li>
+  <li>No disclosure of age information to other third parties except where required by applicable law.</li>
+  <li>No use for advertising targeting or personalized advertisement selection.</li>
+  <li>No use for marketing, tracking, or user profiling.</li>
+  <li>No use for general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or performance analysis.</li>
+  <li>No commercial optimization of advertisement placement, frequency, or profitability.</li>
+  <li>No sale, rental, or distribution of age information as commercial data products.</li>
+  <li>No combination of age information with document contents, filenames, work history, or editing records to create commercial user profiles.</li>
+  <li>No modification or manipulation of document contents or processing results using age information.</li>
+  <li>No AI model training or commercial data product development.</li>
+  <li>No use as proof of legal identity, document ownership, document authenticity, or parental consent.</li>
+  <li>Processing limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</li>
+</ul>
+
+<h3>7.4 Distinction Between App Users and Document Data Subjects</h3>
+
+<p>Google Play Age Signals information concerns the App user associated with the relevant platform experience. It does not verify the actual ages of all individuals whose information appears in PDF files or related documents.</p>
+
+<p>Confirmation of adult status does not establish authorization to access, edit, or process another person's documents or personal information.</p>
+
+<h3>7.5 Age Confirmation and Privacy Consent</h3>
+
+<p>Age confirmation, file access permissions, authorization to process another person's personal information, and advertising-related privacy consent are separate matters.</p>
+
+<p>Confirmation of adult status does not satisfy separate legally required personal information processing or advertising consent requirements.</p>
+
+<h3>7.6 Parents and Legal Guardians</h3>
+
+<p>Parents and legal guardians may use supported Android and Google Play parental controls.</p>
+
+<p>Concerns regarding improper processing of children's personal information may be submitted using the Developer contact information in Section 12.</p>
+
+<p>The Developer will review appropriate protective and deletion measures in accordance with applicable laws and procedures.</p>
+
+<p>Where Google Play Families requirements apply, relevant advertising SDK, advertising content, data processing, and parental requirements must be satisfied separately. Age-related safeguards alone do not establish compliance with every Families requirement.</p>
+
+<h3>7.7 Official Privacy Resources</h3>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy"
+         target="_blank" rel="noopener noreferrer">
+    Google Privacy Policy
+  </a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview"
+         target="_blank" rel="noopener noreferrer">
+    Google Play Age Signals API Documentation
+  </a></li>
+</ul>
+</article>
+
+<!-- 8. SECURITY -->
+
+<article class="card" id="en-8">
+<h2>8. Security and App Permissions</h2>
+
+<h3>8.1 Permissions and System Capabilities</h3>
+
+<p>Depending on Android versions, actual SDK configurations, and supported functionality, the App may use the following permissions or system capabilities.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="App permissions and purposes">
+<table>
+<thead>
+<tr>
+  <th scope="col">Permission or Capability</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Android system file selection</td>
+  <td>Accessing PDF files and related documents selected by users.</td>
+</tr>
+<tr>
+  <td>App-specific storage</td>
+  <td>Storing temporary files, work-related information, and preferences.</td>
+</tr>
+<tr>
+  <td>User-authorized storage access</td>
+  <td>Retrieving documents and saving output files.</td>
+</tr>
+<tr>
+  <td><code>android.permission.INTERNET</code></td>
+  <td>Advertising and necessary platform communications.</td>
+</tr>
+<tr>
+  <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+  <td>Supported network connectivity checks.</td>
+</tr>
+<tr>
+  <td><code>com.google.android.gms.permission.AD_ID</code></td>
+  <td>Advertising identifier access where permitted by applicable laws and policies.</td>
+</tr>
+<tr>
+  <td>Google Play platform functionality</td>
+  <td>App distribution and applicable age-related safeguards.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>These are examples of permissions and system capabilities that may be used. Actual inclusion depends on the App version and SDK configuration.</p>
+
+<p>Users may manage supported permissions and privacy settings through Android settings.</p>
+
+<p>Related document processing functionality may not operate correctly if necessary file access permissions are restricted.</p>
+
+<h3>8.2 Data Security</h3>
+
+<p>The Developer makes reasonable efforts to minimize unnecessary information processing and permissions and maintain appropriate technical and organizational safeguards.</p>
+
+<p>Local information may be managed through Android app-specific storage, access controls, and supported system security mechanisms.</p>
+
+<p>Local storage alone does not guarantee that all documents or temporary files are separately encrypted.</p>
+
+<p>No device, operating system, storage system, Internet communication, or third-party service can guarantee complete security.</p>
+
+<h3>8.3 User Document Protection</h3>
+
+<div class="warning">
+  <strong>Important Document Management Guidance</strong>
+  <ul>
+    <li>Maintain separate backups of important original documents.</li>
+    <li>Use device screen locks and access restrictions.</li>
+    <li>Exercise caution when processing documents from untrusted sources.</li>
+    <li>Check output files for unnecessary personal information.</li>
+    <li>Review document contents and metadata before external sharing.</li>
+    <li>Securely store contracts, financial documents, and confidential business information.</li>
+    <li>Appropriately manage unnecessary temporary files and output files.</li>
+  </ul>
+</div>
+
+<p>The App is not a professional malware detection, document security auditing, personal information anonymization, or guaranteed secure data-erasure service.</p>
+
+<h3>8.4 External Services and Links</h3>
+
+<p>Third-party advertisements or user-selected storage and sharing functionality may involve other websites or applications.</p>
+
+<p>External services operate under their respective privacy policies, terms of service, and security practices.</p>
+
+<p>External advertisements or links do not necessarily represent official recommendations, security certifications, quality guarantees, or affiliations by the Developer.</p>
+
+<h3>8.5 Privacy Policy Webpage</h3>
+
+<p>This webpage uses browser Local Storage, where available, to remember the selected Korean or English display language.</p>
+
+<p>The storage key is <code>privacy_language</code> and is used solely to maintain the selected display language.</p>
+
+<p>Language preferences are not used for advertising targeting, tracking, profiling, or commercial analytics.</p>
+
+<p>This HTML document itself does not include separate advertising or visitor-tracking analytics scripts.</p>
+
+<p>Users may remove the stored language preference by clearing browser site data.</p>
+
+<p>The hosting provider may independently process IP addresses and related access information for webpage delivery and security.</p>
+</article>
+
+<!-- 9. COPYRIGHT -->
+
+<article class="card" id="en-9">
+<h2>9. Copyright and User Responsibility</h2>
+
+<h3>9.1 Authorization to Use Documents</h3>
+
+<p>The App is intended for processing PDF files and related documents that users own or have lawful permission to use.</p>
+
+<p>Users are responsible for verifying copyright status, ownership, usage rights, editing permissions, and whether documents may be disclosed.</p>
+
+<p>The App must not be used to infringe another person's copyright, privacy rights, trade secrets, or other legal rights.</p>
+
+<p>The Developer does not guarantee the ownership or licensing status of documents selected or processed by users.</p>
+
+<h3>9.2 Rights in User Documents</h3>
+
+<p>The Developer does not claim separate ownership of original documents, document contents, attached images, or output files selected or generated by users.</p>
+
+<p>Existing copyrights and other rights in those documents remain with users or their respective lawful rights holders.</p>
+
+<h3>9.3 App Intellectual Property</h3>
+
+<p>Rights in independently created software code, user interfaces, designs, icons, text, and other original content belong to JCraft Studio or their respective lawful rights holders.</p>
+
+<p>Unauthorized reproduction, redistribution, or commercial use of original content may infringe intellectual property rights unless permitted by applicable laws or relevant licenses.</p>
+
+<p>The PDF format, Flutter, Android, Google, Google Play, Unity, Unity LevelPlay, Meta, and other third-party technologies and trademarks are subject to their respective owners' rights and applicable licenses.</p>
+
+<h3>9.4 Independent Service and Non-Affiliation</h3>
+
+<p>The App is an independently developed document processing utility provided by JCraft Studio.</p>
+
+<p>Unless expressly stated, the App is not an official product of and is not officially affiliated with or sponsored by Adobe, Google, Unity, Meta, or government authorities.</p>
+</article>
+
+<!-- 10. LEGAL NOTICE -->
+
+<article class="card" id="en-10">
+<h2>10. Legal Notice and User Privacy Rights</h2>
+
+<h3>10.1 Limitations of Document Processing</h3>
+
+<p>Document processing results may vary according to original file formats, PDF structures, file sizes, device performance, storage conditions, and supported library capabilities.</p>
+
+<p>Document processing may fail or output files may differ from original documents in circumstances including:</p>
+
+<ul>
+  <li>Corrupted or unsupported document formats.</li>
+  <li>Complex PDF structures or unusual encoding.</li>
+  <li>Encrypted or access-restricted documents.</li>
+  <li>Compatibility issues involving fonts, images, annotations, or form data.</li>
+  <li>Limitations involving electronic signatures or document authentication information.</li>
+  <li>Insufficient storage capacity or file system errors.</li>
+  <li>Forced App termination, device errors, or other technical failures.</li>
+</ul>
+
+<p>These are general limitations to consider and do not indicate that the App supports every listed document processing feature.</p>
+
+<p>Editing or regenerating documents may affect the validity of existing electronic signatures or document authentication information.</p>
+
+<p>Users should independently verify original and output files after processing important legal documents, contracts, certificates, or financial documents.</p>
+
+<h3>10.2 Service Availability and Liability</h3>
+
+<p>To the extent permitted by applicable law, the App is provided on an "as is" and "as available" basis.</p>
+
+<p>The Developer makes reasonable efforts to maintain functionality and stability but does not guarantee successful processing of every document, complete preservation of original formatting, or error-free operation on every device.</p>
+
+<p>Responsibility for losses or disputes arising from the following circumstances is determined by applicable law and the specific circumstances involved:</p>
+
+<ul>
+  <li>Document processing errors and corrupted output files.</li>
+  <li>Loss of original documents or processing results.</li>
+  <li>Storage failures, device damage, or App uninstallation.</li>
+  <li>Improper disclosure or sharing of document information.</li>
+  <li>Copyright and privacy-related disputes.</li>
+  <li>Third-party service interruptions and advertising content.</li>
+</ul>
+
+<p>Nothing in this Privacy Policy excludes or restricts Developer liability, privacy obligations, or mandatory user rights that cannot lawfully be excluded or restricted.</p>
+
+<h3>10.3 User Privacy Rights</h3>
+
+<p>Depending on applicable privacy laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion of personal information.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>Requests concerning personal information actually processed or possessed by the Developer may be submitted using the contact information in Section 12.</p>
+
+<p>The Developer cannot remotely access, modify, or delete documents stored exclusively on users' devices.</p>
+
+<p>For information independently processed by Unity, Meta, Google, or other external services, users may consult the relevant providers' privacy request procedures.</p>
+
+<p>This does not exclude the Developer's privacy protection obligations under applicable laws.</p>
+
+<h3>10.4 Applicable Laws</h3>
+
+<p>This Privacy Policy may be subject to applicable laws of the Republic of Korea and mandatory privacy and consumer protection laws in countries and regions where the App is offered.</p>
+
+<p>This Policy is not intended to provide individual legal advice for any particular jurisdiction and does not restrict user rights guaranteed by applicable laws.</p>
+</article>
+
+<!-- 11. CHANGES -->
+
+<article class="card" id="en-11">
+<h2>11. Changes to This Privacy Policy</h2>
+
+<p>This Privacy Policy may be updated to reflect changes including:</p>
+
+<ul>
+  <li>Applicable privacy laws.</li>
+  <li>Google Play policies and platform requirements.</li>
+  <li>PDF and document processing functionality.</li>
+  <li>File access and storage practices.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>App permissions and third-party service configurations.</li>
+</ul>
+
+<p>Updated versions will be published on this webpage with a revised last-updated date.</p>
+
+<p>Material changes will involve appropriate additional notices or separate consent procedures where required by applicable law.</p>
+
+<p>If future versions introduce external server-based document processing, cloud storage, user accounts, or new personal information processing functionality, this Policy will be reviewed and updated to reflect actual practices.</p>
+
+<p>Google Play Data safety disclosures will also be reviewed and updated when actual information processing, App permissions, or advertising SDK configurations change.</p>
+
+<div class="service-box">
+  <strong>Revision History</strong>
+  <p>Previous Update: November 13, 2026</p>
+  <p><strong>Last Updated: December 7, 2026</strong></p>
+</div>
+
+<p>This revision reflects the Unity LevelPlay and Meta Audience Network advertising configuration, Google Play Age Signals API, restrictions on unrelated uses of document information, personal information deletion, and applicable user privacy rights.</p>
+</article>
+
+<!-- 12. CONTACT -->
+
+<article class="card" id="en-12">
+<h2>12. Developer and Contact Information</h2>
+
+<div class="service-box">
+  <strong>Developer Information</strong>
+  <p>Developer: JCraft Studio</p>
+  <p>Service Type: PDF and document processing utility</p>
+  <p>For privacy inquiries, data deletion requests, or exercise of privacy rights, please use the Developer contact information published on the App's official Google Play Store listing.</p>
+  <p>Google Play Store → Relevant App Listing → App Support or Developer Contact</p>
+</div>
+
+<p>Contact information, inquiry contents, and attachments voluntarily provided by users may be processed for the scope and duration necessary to respond to inquiries and comply with applicable legal obligations.</p>
+
+<p>Information voluntarily provided through contact channels is not used for advertising targeting, commercial profiling, or AI model training.</p>
+
+<div class="notice">
+  <strong>Protecting Personal Information and Documents When Contacting the Developer</strong>
+
+  <p>Users should avoid sending actual contracts, identity documents, medical documents, financial documents, confidential business files, document passwords, or other unnecessary sensitive information to the Developer.</p>
+
+  <p>When reporting technical issues, users are encouraged to use fictional test documents or screenshots with personal information removed whenever possible.</p>
+</div>
+
+<p class="small">This webpage supports Korean and English. Nothing in this Policy restricts user rights guaranteed by applicable laws.</p>
+
+<a href="#top" class="top-link">Back to top</a>
+</article>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  <p><strong>JCraft Studio</strong></p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Previous Update / 이전 수정일: 2026-11-13</p>
+  <p>Last Updated / 최종 수정일: 2026-12-07</p>
+  <p>&copy; <span id="current-year">2026</span> JCraft Studio. All rights reserved.</p>
+
+  <a href="#top" class="top-link"
+     data-ko="맨 위로 이동"
+     data-en="Back to top">
+    맨 위로 이동
+  </a>
+</footer>
+
+</main>
+
+<!-- LANGUAGE SWITCHING -->
+
+<script>
+(function () {
+  "use strict";
+
+  const STORAGE_KEY = "privacy_language";
+  const languages = ["ko", "en"];
+
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("btn-ko"),
+    en: document.getElementById("btn-en")
+  };
+
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
     }
 
-    (function initializeLanguage() {
-      var saved = null;
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
 
+    return null;
+  }
+
+  function resolveInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    try {
+      const savedLanguage =
+        localStorage.getItem(STORAGE_KEY);
+
+      if (languages.includes(savedLanguage)) {
+        return savedLanguage;
+      }
+    } catch (error) {
+      // Browser storage may be unavailable.
+    }
+
+    const browserLanguage =
+      (navigator.language || "en").toLowerCase();
+
+    return browserLanguage.startsWith("ko")
+      ? "ko"
+      : "en";
+  }
+
+  function setLang(language, savePreference) {
+    const selected = languages.includes(language)
+      ? language
+      : "ko";
+
+    document.documentElement.lang = selected;
+
+    languages.forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      buttons[key].classList.toggle(
+        "active",
+        active
+      );
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.querySelectorAll("[data-ko][data-en]")
+      .forEach(function (element) {
+        const translation = element.dataset[selected];
+
+        if (translation) {
+          element.textContent = translation;
+        }
+      });
+
+    document.title = selected === "ko"
+      ? "개인정보처리방침 | JCraft Studio"
+      : "Privacy Policy | JCraft Studio";
+
+    if (savePreference) {
       try {
-        saved = localStorage.getItem('privacy_language');
-      } catch (e) {
-        // Ignore unavailable storage.
+        localStorage.setItem(STORAGE_KEY, selected);
+      } catch (error) {
+        // Language switching remains available.
       }
+    }
+  }
 
-      if (saved === 'ko' || saved === 'en') {
-        setLang(saved);
-        return;
-      }
+  function changeLanguage(language) {
+    setLang(language, true);
 
-      var browserLang = (navigator.language || 'en').toLowerCase();
+    try {
+      history.replaceState(
+        null,
+        "",
+        "#" + language
+      );
+    } catch (error) {
+      window.location.hash = language;
+    }
 
-      if (browserLang.startsWith('ko')) {
-        setLang('ko');
-      } else {
-        setLang('en');
-      }
-    })();
-  </script>
+    window.scrollTo({
+      top: 0,
+      behavior: "instant"
+    });
+  }
+
+  buttons.ko.addEventListener("click", function () {
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  function scrollToHashTarget() {
+    const hash = window.location.hash.replace(/^#/, "");
+
+    let targetId = hash;
+
+    if (hash === "korean") {
+      targetId = "ko";
+    } else if (hash === "english") {
+      targetId = "en";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target && languageFromHash()) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  window.addEventListener("hashchange", function () {
+    const language = languageFromHash();
+
+    if (language) {
+      setLang(language, false);
+      scrollToHashTarget();
+    }
+  });
+
+  const yearElement =
+    document.getElementById("current-year");
+
+  if (yearElement) {
+    yearElement.textContent =
+      new Date().getFullYear();
+  }
+
+  setLang(resolveInitialLanguage(), false);
+
+  document.getElementById("language-nav").hidden = false;
+
+  scrollToHashTarget();
+})();
+</script>
 
 </body>
 </html>
