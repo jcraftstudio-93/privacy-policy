@@ -1,1453 +1,2182 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="light" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="index, follow">
+<meta name="description" content="Privacy Policy for the independent lottery number generation and statistics utility developed by JCraft Studio.">
+<title>개인정보처리방침 / Privacy Policy | JCraft Studio</title>
 
-  <title>
-    개인정보처리방침 / Privacy Policy | JCraft Studio
-  </title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --text: #222222;
+  --muted: #64748b;
+  --primary: #0b57d0;
+  --primary-dark: #16469b;
+  --border: #e2e8f0;
+  --soft: #f6f7f9;
+  --notice: #f3f6fb;
+  --notice-border: #dce5f5;
+  --warning: #fffbeb;
+  --warning-border: #fde68a;
+  --shadow: 0 6px 24px rgba(15,23,42,.05);
+}
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+* { box-sizing: border-box; }
 
-    body {
-      font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Roboto,
-        Arial,
-        "Apple SD Gothic Neo",
-        "Noto Sans KR",
-        sans-serif;
-      line-height: 1.75;
-      padding: 24px;
-      max-width: 920px;
-      margin: 0 auto;
-      color: #222;
-      background: #fff;
-      overflow-wrap: break-word;
-    }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
 
-    h1 {
-      font-size: 24px;
-      line-height: 1.4;
-      margin: 0 0 12px;
-    }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Arial, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  line-height: 1.75;
+  color: var(--text);
+  background: var(--bg);
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
 
-    h2 {
-      font-size: 18px;
-      margin: 28px 0 12px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid #eee;
-    }
+.wrap {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
 
-    p, li {
-      font-size: 14px;
-    }
+header {
+  padding: 28px;
+  border-radius: 20px;
+  color: #ffffff;
+  background: linear-gradient(135deg,#16469b,#0b57d0,#3478da);
+  box-shadow: var(--shadow);
+}
 
-    p {
-      margin: 10px 0;
-    }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
 
-    ul {
-      margin: 10px 0;
-      padding-left: 24px;
-    }
+.logo {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  border-radius: 15px;
+  border: 1px solid rgba(255,255,255,.3);
+  background: rgba(255,255,255,.15);
+  font-size: 26px;
+}
 
-    li {
-      margin-bottom: 7px;
-    }
+.brand-name { font-size: 19px; font-weight: 800; }
+.brand-sub { font-size: 13px; opacity: .9; }
 
-    a {
-      color: #0b57d0;
-      text-decoration: underline;
-      word-break: break-word;
-    }
+h1 {
+  margin: 0 0 12px;
+  font-size: clamp(24px,5vw,32px);
+  line-height: 1.4;
+}
 
-    .muted {
-      color: #666;
-    }
+header p {
+  margin: 6px 0;
+  font-size: 13px;
+  color: #eff6ff;
+}
 
-    .box {
-      background: #f6f7f9;
-      padding: 15px 18px;
-      border-radius: 10px;
-      margin: 14px 0;
-      border: 1px solid #e7e9ed;
-    }
+.lang-switch {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0;
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
 
-    .notice {
-      background: #f3f6fb;
-      border-color: #dce5f5;
-    }
+.lang-switch button {
+  flex: 1;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--soft);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
 
-    .hr {
-      height: 1px;
-      background: #e5e5e5;
-      margin: 35px 0;
-    }
+.lang-switch button.active {
+  background: var(--primary);
+  color: #ffffff;
+}
 
-    .lang-title {
-      font-size: 19px;
-      font-weight: 800;
-      margin: 25px 0 12px;
-    }
+.lang-switch button:hover:not(.active) {
+  background: var(--notice);
+}
 
-    .date {
-      font-size: 13px;
-      color: #666;
-      margin-bottom: 20px;
-    }
+.card {
+  margin: 16px 0;
+  padding: 26px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
 
-    .footer {
-      font-size: 12px;
-      color: #777;
-      text-align: center;
-      margin-top: 35px;
-    }
+h2 {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  color: var(--primary-dark);
+  font-size: 21px;
+  line-height: 1.4;
+}
 
-    strong, b {
-      font-weight: 700;
-    }
+h3 {
+  margin: 24px 0 10px;
+  font-size: 17px;
+  color: var(--primary-dark);
+}
 
-    @media (max-width: 600px) {
-      body {
-        padding: 18px 16px;
-      }
+p, li { font-size: 15px; }
+p { margin: 12px 0; }
+ul, ol { margin: 10px 0; padding-left: 24px; }
+li { margin-bottom: 7px; }
 
-      h1 {
-        font-size: 21px;
-      }
+a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
 
-      h2 {
-        font-size: 17px;
-      }
+a:hover { text-decoration: none; }
 
-      .box {
-        padding: 13px 14px;
-      }
-    }
-  </style>
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 4px;
+}
+
+.box, .notice, .warning {
+  margin: 16px 0;
+  padding: 16px 18px;
+  border-radius: 12px;
+}
+
+.box {
+  background: var(--soft);
+  border: 1px solid var(--border);
+}
+
+.notice {
+  background: var(--notice);
+  border: 1px solid var(--notice-border);
+}
+
+.warning {
+  background: var(--warning);
+  border: 1px solid var(--warning-border);
+}
+
+.box > strong,
+.notice > strong,
+.warning > strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.box > :last-child,
+.notice > :last-child,
+.warning > :last-child {
+  margin-bottom: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+th {
+  background: var(--notice);
+  color: var(--primary-dark);
+}
+
+tr:last-child td { border-bottom: 0; }
+
+code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: #eef2f7;
+  font-family: Consolas, monospace;
+  font-size: 12px;
+}
+
+.toc {
+  columns: 2;
+  column-gap: 28px;
+}
+
+.toc li { break-inside: avoid; }
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.footer {
+  margin-top: 32px;
+  padding: 24px 10px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  text-align: center;
+}
+
+.footer p { margin: 6px 0; font-size: 13px; }
+
+[hidden] { display: none !important; }
+
+@media (max-width: 600px) {
+  .wrap { padding: 12px 10px 32px; }
+  header, .card { padding: 20px 16px; border-radius: 16px; }
+  .logo { width: 46px; height: 46px; }
+  h2 { font-size: 19px; }
+  h3 { font-size: 16px; }
+  p, li { font-size: 14px; }
+  .toc { columns: 1; }
+  .box, .notice, .warning { padding: 14px; }
+  body { word-break: normal; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  body { background: #ffffff; }
+  .wrap { max-width: none; padding: 0; }
+  header, .card {
+    padding: 0;
+    border: 0;
+    background: #ffffff;
+    color: #111111;
+    box-shadow: none;
+  }
+  header p { color: #333333; }
+  .lang-switch, .logo, .toc-box, .top-link { display: none; }
+  h2, h3 { break-after: avoid; }
+  table { min-width: 0; }
+  th, td { padding: 8px; font-size: 11px; }
+}
+</style>
 </head>
 
 <body>
+<div class="wrap" id="top">
 
-  <header>
-    <h1>개인정보처리방침 / Privacy Policy</h1>
-
-    <p class="muted">
-      JCraft Studio
-    </p>
-
-    <p class="date">
-      최종 수정일 / Last updated:
-      2026-11-05
-    </p>
-  </header>
-
-  <!-- IMPORTANT NOTICE -->
-
-  <div class="box notice">
-    <p><b>중요 안내 / Important Notice</b></p>
-
-    <ul>
-      <li>
-        본 앱은 대한민국 정부, 동행복권 또는
-        기타 복권 운영기관의 공식 앱이 아니며,
-        해당 기관과 제휴하거나 승인받은 앱이 아닙니다.
-      </li>
-
-      <li>
-        본 앱은 번호 생성 및 통계 확인을 위한
-        참고용 도구이며, 복권 당첨이나 특정 결과를
-        보장하지 않습니다.
-      </li>
-
-      <li>
-        실제 복권 정보 및 당첨 결과는
-        공식 사이트에서 확인하시기 바랍니다.
-        <a href="https://www.dhlottery.co.kr"
-           target="_blank"
-           rel="noopener noreferrer">
-          https://www.dhlottery.co.kr
-        </a>
-      </li>
-
-      <li>
-        This is an independent reference app.
-        It is not an official government or
-        lottery organization application,
-        and it does not guarantee winning results.
-      </li>
-    </ul>
+<header>
+  <div class="brand">
+    <div class="logo" aria-hidden="true">123</div>
+    <div>
+      <div class="brand-name">JCraft Studio</div>
+      <div class="brand-sub"
+           data-ko="번호 생성 및 통계 유틸리티"
+           data-en="Number Generation &amp; Statistics Utility">
+        Number Generation &amp; Statistics Utility
+      </div>
+    </div>
   </div>
 
-  <div class="hr"></div>
-
-  <!-- ===================== KOREAN ===================== -->
-
-  <section lang="ko">
-
-    <div class="lang-title">[한국어]</div>
-
-    <h2>1. 개인정보처리방침 개요</h2>
-
-    <p>
-      JCraft Studio(이하 "개발자")는
-      이용자의 개인정보 보호를 중요하게 생각합니다.
-    </p>
-
-    <p>
-      본 개인정보처리방침은 앱 이용 과정에서
-      처리될 수 있는 개인정보 및 기기 관련 정보의
-      수집, 이용, 제공, 보관, 삭제 등에 관한
-      사항을 안내합니다.
-    </p>
-
-    <p>
-      본 앱은 회원가입 없이 사용할 수 있도록
-      설계되어 있으며, 앱의 기본 기능에 필요한
-      정보 처리를 최소화합니다.
-    </p>
-
-    <p>
-      다만 광고 제공을 위해 사용되는
-      제3자 광고 SDK는 개발자와 별도로
-      일부 기기 및 이용 정보를 처리할 수 있습니다.
-    </p>
-
-
-    <h2>2. 개인정보 수집 및 처리 항목</h2>
-
-    <p>
-      개발자는 앱의 기본 기능을 제공하기 위해
-      이용자의 이름, 전화번호, 이메일 주소,
-      주민등록번호 또는 정확한 위치정보를
-      직접 입력받거나 별도의 개발자 서버에
-      수집하도록 설계하지 않았습니다.
-    </p>
-
-    <div class="box">
-      <ul>
-        <li>
-          회원가입 및 로그인:
-          <b>필요하지 않음</b>
-        </li>
-
-        <li>
-          이름, 전화번호, 이메일 등
-          직접 입력을 통한 회원정보 수집:
-          <b>없음</b>
-        </li>
-
-        <li>
-          생성된 복권 번호 및 설정:
-          <b>기기 내부에 저장</b>
-        </li>
-
-        <li>
-          개발자 운영 서버로
-          생성 번호를 자동 전송하는 기능:
-          <b>없음</b>
-        </li>
-
-        <li>
-          광고 SDK를 통한 정보 처리:
-          <b>광고 제공 시 발생할 수 있음</b>
-        </li>
-      </ul>
-    </div>
-
-    <p>
-      광고 SDK에서 자동 처리하는 정보는
-      본 방침 제4조에서 별도로 설명합니다.
-    </p>
-
-
-    <h2>3. 기기 내부 저장 및 관리</h2>
-
-    <p>
-      본 앱에서 이용자가 생성하거나 저장하는
-      번호 조합, 이용 기록 및 언어 설정 등의
-      앱 설정값은 기기 내부 저장소에
-      저장될 수 있습니다.
-    </p>
-
-    <p>
-      해당 정보는 앱 기능과 기록 관리 목적으로
-      이용되며, 개발자가 운영하는 별도의 서버로
-      자동 전송되지 않습니다.
-    </p>
-
-    <ul>
-      <li>
-        저장 목적:
-        생성 번호 확인, 기록 유지, 설정 복원
-      </li>
-
-      <li>
-        저장 위치:
-        이용자 기기의 앱 전용 저장 영역
-      </li>
-
-      <li>
-        보관 기간:
-        이용자가 삭제하거나 앱 데이터가
-        제거될 때까지
-      </li>
-
-      <li>
-        삭제 방법:
-        앱에서 제공하는 삭제 기능 또는
-        기기 설정의 앱 데이터 삭제 기능
-      </li>
-    </ul>
-
-    <p>
-      앱 삭제 시 일반적으로 앱 전용 로컬 데이터도
-      제거되지만, 기기의 백업 및 복원 설정에 따라
-      일부 데이터가 복원될 수 있습니다.
-    </p>
-
-
-    <h2>4. 광고 및 제3자 서비스</h2>
-
-    <p>
-      본 앱은 무료 서비스의 운영과
-      지속적인 개발 지원을 위해
-      다음 광고 서비스를 이용할 수 있습니다.
-    </p>
-
-    <div class="box">
-      <ul>
-        <li>
-          <b>Unity LevelPlay</b>
-          - 광고 미디에이션 및 광고 운영 관리
-        </li>
-
-        <li>
-          <b>Unity Ads</b>
-          - 광고 제공 및 광고 성과 측정
-        </li>
-
-        <li>
-          <b>ironSource Ads</b>
-          - 광고 제공 및 광고 성과 측정
-        </li>
-      </ul>
-    </div>
-
-    <p>
-      광고 서비스 제공자는 광고 노출,
-      광고 성과 측정, 부정 이용 방지,
-      서비스 안정성 유지 및 관련 법령에 따른
-      목적을 위해 일부 정보를 자동으로
-      수집하거나 처리할 수 있습니다.
-    </p>
-
-    <p>
-      광고 서비스에서 처리될 수 있는
-      정보의 예시는 다음과 같습니다.
-    </p>
-
-    <ul>
-      <li>
-        Android 광고 식별자
-        (Advertising ID, 이용 가능하고
-        관련 설정에서 허용되는 경우)
-      </li>
-
-      <li>
-        IP 주소 및 IP 주소로 추정되는
-        대략적인 지역 정보
-      </li>
-
-      <li>
-        기기 모델, 제조사, 운영체제 버전,
-        언어 및 기기 설정 정보
-      </li>
-
-      <li>
-        앱 식별자, 광고 SDK 관련 식별자,
-        앱 실행 및 이용 관련 정보
-      </li>
-
-      <li>
-        광고 요청, 노출, 클릭 및
-        보상형 광고 이용 내역
-      </li>
-
-      <li>
-        광고 오류, 충돌 및 성능 관련
-        진단 정보
-      </li>
-    </ul>
-
-    <p>
-      위 항목은 광고 SDK 및 설정에 따라
-      처리될 수 있는 정보의 예시이며,
-      모든 항목이 모든 기기에서
-      항상 수집되는 것은 아닙니다.
-    </p>
-
-    <p>
-      이러한 데이터는 광고 서비스 제공자의
-      인프라에서 처리될 수 있으며,
-      적용 가능한 법령 및 각 제공자의
-      개인정보처리방침에 따라
-      보관, 이용 또는 공유될 수 있습니다.
-    </p>
-
-    <p>
-      개발자는 광고 서비스의 운영을 위한
-      통계 정보 및 집계된 성과 보고서를
-      확인할 수 있습니다.
-    </p>
-
-    <p>
-      제3자 광고 서비스의 개인정보 처리에
-      관한 자세한 내용은 아래 공식 정책을
-      참고하시기 바랍니다.
-    </p>
-
-    <ul>
-      <li>
-        <b>Unity 개인정보처리방침</b><br />
-        <a href="https://unity.com/legal/privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          https://unity.com/legal/privacy-policy
-        </a>
-      </li>
-
-      <li>
-        <b>Unity 앱 이용자 개인정보처리방침</b><br />
-        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Unity Game Player and App User Privacy Policy
-        </a>
-      </li>
-
-      <li>
-        <b>ironSource 개인정보처리방침</b><br />
-        <a href="https://developers.ironsrc.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/"
-           target="_blank"
-           rel="noopener noreferrer">
-          ironSource Mobile Privacy Policy
-        </a>
-      </li>
-    </ul>
-
-
-    <h2>5. 광고 식별자 및 개인정보 선택권</h2>
-
-    <p>
-      이용자는 Android 기기의 개인정보 보호
-      설정에서 광고 식별자를 재설정하거나
-      삭제하는 등 지원되는 광고 개인정보
-      보호 기능을 사용할 수 있습니다.
-    </p>
-
-    <p>
-      설정 위치와 제공되는 선택 항목은
-      기기 제조사 및 Android 버전에 따라
-      달라질 수 있습니다.
-    </p>
-
-    <p>
-      관련 법령에 따라 별도의 광고 개인정보
-      동의 또는 거부 절차가 요구되는 지역에서는
-      해당 절차와 이용자 선택이 적용되어야 합니다.
-    </p>
-
-    <p>
-      광고 식별자를 삭제하거나 맞춤형 광고
-      이용을 제한하더라도 일반 광고가
-      계속 표시될 수 있습니다.
-    </p>
-
-
-    <h2>6. 개인정보의 이용 목적</h2>
-
-    <p>
-      앱 및 관련 제3자 서비스에서 처리되는
-      정보는 다음 목적의 범위에서
-      이용될 수 있습니다.
-    </p>
-
-    <ul>
-      <li>
-        앱 기능 제공 및 사용자 설정 유지
-      </li>
-
-      <li>
-        광고 제공 및 광고 성과 측정
-      </li>
-
-      <li>
-        광고 노출 및 보상 처리
-      </li>
-
-      <li>
-        오류 분석 및 서비스 안정성 개선
-      </li>
-
-      <li>
-        부정 이용, 광고 사기 및
-        보안 위협 방지
-      </li>
-
-      <li>
-        관련 법령 및 플랫폼 정책에 따른
-        의무 이행
-      </li>
-    </ul>
-
-
-    <h2>7. 개인정보의 보관 및 삭제</h2>
-
-    <p>
-      개발자는 앱의 기본 기능을 통해
-      수집한 개인정보를 별도의
-      개발자 서버에 저장하지 않습니다.
-    </p>
-
-    <p>
-      기기 내부에 저장된 앱 데이터는
-      이용자가 제공된 기능을 통해
-      삭제하거나, 앱 데이터 삭제 및
-      앱 제거 등의 방법으로 관리할 수 있습니다.
-    </p>
-
-    <p>
-      광고 제공자가 수집한 정보의
-      보관 기간과 삭제 절차는
-      해당 서비스의 정책 및 관련 법령에
-      따라 달라질 수 있습니다.
-    </p>
-
-    <p>
-      광고 서비스가 보관하는 데이터에 대한
-      열람 및 삭제 요청은 해당 서비스에서
-      제공하는 개인정보 관련 절차를
-      이용할 수 있습니다.
-    </p>
-
-
-    <h2>8. 개인정보 보호 및 보안</h2>
-
-    <p>
-      개발자는 개인정보 처리 범위를
-      최소화하고, 앱의 기본 기능 데이터가
-      불필요하게 외부로 전송되지 않도록
-      설계하고자 노력합니다.
-    </p>
-
-    <p>
-      광고 서비스와 관련된 데이터 전송 및
-      보안 조치는 해당 제3자 서비스 제공자의
-      기술적·관리적 보호조치와
-      정책에 따라 이루어집니다.
-    </p>
-
-    <p>
-      다만 어떠한 전자적 저장 방식이나
-      인터넷 전송 방식도 완전한 보안을
-      보장할 수는 없습니다.
-    </p>
-
-
-    <h2>9. 국외 데이터 처리 및 제3자 제공</h2>
-
-    <p>
-      Unity LevelPlay 및 연결된 광고 서비스는
-      국제적으로 운영되는 서비스를
-      제공하므로 관련 데이터가
-      이용자의 거주 국가 외부에서
-      처리되거나 저장될 수 있습니다.
-    </p>
-
-    <p>
-      관련 개인정보 처리의 범위,
-      처리 주체 및 보호조치에 관한
-      상세 내용은 해당 광고 서비스 제공자의
-      공식 개인정보처리방침을 참고하시기 바랍니다.
-    </p>
-
-    <p>
-      법령상 별도의 국외 이전 고지 또는
-      동의가 필요한 경우에는
-      해당 요건을 준수해야 합니다.
-    </p>
-
-
-    <h2>10. 아동의 개인정보</h2>
-
-    <p>
-      본 앱은 만 13세 미만 아동을
-      특별히 대상으로 제작되지 않았습니다.
-    </p>
-
-    <p>
-      개발자는 만 13세 미만 아동의
-      개인정보를 고의로 직접 수집하도록
-      앱을 설계하지 않았습니다.
-    </p>
-
-    <p>
-      아동의 개인정보와 관련된 문제가
-      확인되는 경우 적용 가능한 법령 및
-      플랫폼 정책에 따라 검토하고
-      필요한 조치를 취합니다.
-    </p>
-
-
-    <h2>11. 공식 기관 비제휴 및 참고용 도구 안내</h2>
-
-    <div class="box">
-      <ul>
-        <li>
-          본 앱은 대한민국 정부, 동행복권
-          또는 복권 운영기관의 공식 앱이 아닙니다.
-        </li>
-
-        <li>
-          본 앱은 해당 기관과 제휴,
-          후원 또는 승인 관계에 있지 않습니다.
-        </li>
-
-        <li>
-          본 앱의 번호 생성 및 통계 기능은
-          이용자 편의를 위한 참고용입니다.
-        </li>
-
-        <li>
-          특정 번호의 당첨 가능성이나
-          복권 당첨 결과를 보장하지 않습니다.
-        </li>
-
-        <li>
-          공식 복권 정보 및 당첨 결과는
-          반드시 공식 사이트에서 확인하시기 바랍니다.
-        </li>
-      </ul>
-
-      <p>
-        공식 사이트:
-        <a href="https://www.dhlottery.co.kr"
-           target="_blank"
-           rel="noopener noreferrer">
-          https://www.dhlottery.co.kr
-        </a>
-      </p>
-    </div>
-
-
-    <h2>12. 책임의 제한</h2>
-
-    <p>
-      본 앱에서 제공하는 번호 생성,
-      통계 및 기타 참고 정보는
-      이용자의 편의를 위한 자료입니다.
-    </p>
-
-    <p>
-      개발자는 정보의 정확성 및
-      최신성을 유지하기 위해 노력하지만,
-      모든 정보의 완전성이나
-      특정 결과를 보장하지 않습니다.
-    </p>
-
-    <p>
-      이용자는 복권 구매 또는 기타
-      의사결정에 앞서 필요한 정보를
-      직접 확인하고 판단해야 합니다.
-    </p>
-
-    <p>
-      개발자는 관련 법령상 허용되는 범위에서
-      앱의 참고 정보에 대한 의존으로 발생한
-      손해에 관한 책임을 제한합니다.
-    </p>
-
-    <p>
-      본 조항은 관련 법령에 따라
-      제한할 수 없는 책임이나
-      이용자의 법적 권리를 배제하지 않습니다.
-    </p>
-
-
-    <h2>13. 저작권 및 지식재산권</h2>
-
-    <p>
-      본 앱의 개발자가 독자적으로 제작한
-      코드, UI 디자인, 문구 및 기타
-      창작 콘텐츠의 권리는
-      개발자 또는 정당한 권리자에게
-      귀속됩니다.
-    </p>
-
-    <p>
-      제3자의 상표, 로고, 저작물 및
-      기타 지식재산권은 각각의
-      정당한 권리자에게 귀속됩니다.
-    </p>
-
-    <p>
-      본 앱은 외부 기관이나 제3자의
-      상표 또는 저작물에 대해
-      소유권을 주장하지 않습니다.
-    </p>
-
-    <p>
-      권리 침해 가능성이 제기되는 경우
-      개발자는 관련 내용을 검토하고
-      필요한 조치를 취할 수 있습니다.
-    </p>
-
-
-    <h2>14. 이용자의 권리 및 문의</h2>
-
-    <p>
-      이용자는 적용 가능한 개인정보 보호
-      법령에 따라 본인에 관한 개인정보의
-      열람, 정정, 삭제 또는 처리 제한 등을
-      요청할 수 있습니다.
-    </p>
-
-    <p>
-      앱 내부에 저장된 데이터는
-      이용자가 직접 삭제할 수 있으며,
-      제3자 광고 서비스가 처리하는
-      데이터는 해당 서비스의
-      개인정보 관련 절차에 따라
-      권리를 행사할 수 있습니다.
-    </p>
-
-    <p>
-      개인정보 관련 문의는
-      Google Play 스토어에 게시된
-      JCraft Studio의 개발자 연락처를 통해
-      제출할 수 있습니다.
-    </p>
-
-
-    <h2>15. 개인정보처리방침의 변경</h2>
-
-    <p>
-      본 개인정보처리방침은
-      앱 기능, 광고 서비스,
-      관련 법령 또는 플랫폼 정책의
-      변경에 따라 수정될 수 있습니다.
-    </p>
-
-    <p>
-      변경된 방침은 본 페이지의
-      최종 수정일을 갱신하여 게시하며,
-      필요한 경우 앱 내 안내 등
-      적절한 방법으로 고지합니다.
-    </p>
-
-
-    <h2>16. 개발자 정보</h2>
-
-    <div class="box">
-      <p>
-        <b>개발자:</b> JCraft Studio
-      </p>
-
-      <p>
-        <b>서비스:</b>
-        Android 유틸리티 및 참고용 애플리케이션
-      </p>
-
-      <p>
-        <b>문의:</b>
-        Google Play 스토어의
-        JCraft Studio 개발자 연락처
-      </p>
-    </div>
-
-  </section>
-
-  <div class="hr"></div>
-
-  <!-- ===================== ENGLISH ===================== -->
-
-  <section lang="en">
-
-    <div class="lang-title">[English]</div>
-
-
-    <h2>1. Overview</h2>
-
-    <p>
-      JCraft Studio ("Developer") respects
-      the privacy of users of this application.
-    </p>
-
-    <p>
-      This Privacy Policy explains how information
-      may be collected, used, shared, stored,
-      and deleted in connection with the app.
-    </p>
-
-    <p>
-      The app is designed to operate without
-      user registration and to minimize
-      information processing required for
-      its core functionality.
-    </p>
-
-    <p>
-      However, third-party advertising SDKs
-      may process certain device and usage
-      information independently of
-      the Developer.
-    </p>
-
-
-    <h2>2. Information Collection</h2>
-
-    <p>
-      The app is not designed to directly
-      collect names, email addresses,
-      phone numbers, identification numbers,
-      or precise location information
-      for storage on a Developer-operated server.
-    </p>
-
-    <div class="box">
-      <ul>
-        <li>
-          User registration:
-          <b>Not required</b>
-        </li>
-
-        <li>
-          Direct collection of account
-          identity information:
-          <b>None</b>
-        </li>
-
-        <li>
-          Generated number sets
-          and preferences:
-          <b>Stored locally</b>
-        </li>
-
-        <li>
-          Automatic transmission of
-          generated numbers to
-          Developer-operated servers:
-          <b>None</b>
-        </li>
-
-        <li>
-          Processing by advertising SDKs:
-          <b>May occur</b>
-        </li>
-      </ul>
-    </div>
-
-    <p>
-      Information processed by advertising
-      services is described separately
-      in Section 4.
-    </p>
-
-
-    <h2>3. Local Data Storage</h2>
-
-    <p>
-      Generated or saved number sets,
-      usage history, and app preferences
-      may be stored locally on the
-      user's device.
-    </p>
-
-    <p>
-      Such information is used to support
-      the app's functionality and is not
-      automatically uploaded to a server
-      operated by the Developer.
-    </p>
-
-    <ul>
-      <li>
-        Purpose:
-        Saving number sets, history,
-        and preferences
-      </li>
-
-      <li>
-        Location:
-        App-specific device storage
-      </li>
-
-      <li>
-        Retention:
-        Until deleted by the user or
-        removed with app data
-      </li>
-
-      <li>
-        Deletion:
-        In-app deletion features
-        or device app-data controls
-      </li>
-    </ul>
-
-    <p>
-      Local app data is generally removed
-      when the app is uninstalled.
-      Depending on device backup settings,
-      some data may be restored.
-    </p>
-
-
-    <h2>4. Advertising and Third-Party Services</h2>
-
-    <p>
-      To support the operation and
-      continued development of this
-      free application, the app may
-      use the following advertising services:
-    </p>
-
-    <div class="box">
-      <ul>
-        <li>
-          <b>Unity LevelPlay</b>
-          - Advertising mediation
-        </li>
-
-        <li>
-          <b>Unity Ads</b>
-          - Ad delivery and measurement
-        </li>
-
-        <li>
-          <b>ironSource Ads</b>
-          - Ad delivery and measurement
-        </li>
-      </ul>
-    </div>
-
-    <p>
-      These providers may automatically
-      collect or process certain information
-      for advertising, performance measurement,
-      fraud prevention, service security,
-      and applicable compliance purposes.
-    </p>
-
-    <p>
-      Depending on the SDK configuration,
-      information may include:
-    </p>
-
-    <ul>
-      <li>
-        Android Advertising ID,
-        where available and permitted
-      </li>
-
-      <li>
-        IP address and approximate
-        geographic location inferred
-        from the IP address
-      </li>
-
-      <li>
-        Device model, manufacturer,
-        operating system version,
-        language, and device settings
-      </li>
-
-      <li>
-        App identifiers,
-        advertising SDK identifiers,
-        and app usage information
-      </li>
-
-      <li>
-        Ad requests, impressions,
-        clicks, and rewarded-ad events
-      </li>
-
-      <li>
-        Diagnostic, crash,
-        and performance information
-      </li>
-    </ul>
-
-    <p>
-      These are examples of information
-      that may be processed.
-      Not every category is necessarily
-      collected on every device.
-    </p>
-
-    <p>
-      Information may be processed
-      through the providers'
-      advertising infrastructure,
-      subject to their privacy policies
-      and applicable laws.
-    </p>
-
-    <p>
-      The Developer may access
-      aggregated advertising statistics
-      and performance reports.
-    </p>
-
-    <p>
-      For further details, please review:
-    </p>
-
-    <ul>
-      <li>
-        <b>Unity Privacy Policy</b><br />
-        <a href="https://unity.com/legal/privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          https://unity.com/legal/privacy-policy
-        </a>
-      </li>
-
-      <li>
-        <b>Unity Game Player and App User
-        Privacy Policy</b><br />
-        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank"
-           rel="noopener noreferrer">
-          Unity App User Privacy Policy
-        </a>
-      </li>
-
-      <li>
-        <b>ironSource Mobile Privacy Policy</b><br />
-        <a href="https://developers.ironsrc.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/"
-           target="_blank"
-           rel="noopener noreferrer">
-          ironSource Privacy Policy
-        </a>
-      </li>
-    </ul>
-
-
-    <h2>5. Advertising Identifiers and Privacy Choices</h2>
-
-    <p>
-      Users may be able to reset or delete
-      their Android Advertising ID through
-      supported privacy settings on
-      their devices.
-    </p>
-
-    <p>
-      Available settings and controls
-      may vary by device manufacturer
-      and Android version.
-    </p>
-
-    <p>
-      Where applicable law requires
-      advertising consent or
-      opt-out mechanisms,
-      such requirements and
-      user choices must be respected.
-    </p>
-
-    <p>
-      Limiting personalized advertising
-      or deleting an Advertising ID
-      does not necessarily prevent
-      all advertisements from appearing.
-    </p>
-
-
-    <h2>6. Purposes of Processing</h2>
-
-    <p>
-      Information may be processed
-      for the following purposes:
-    </p>
-
-    <ul>
-      <li>
-        Providing app functionality
-        and maintaining preferences
-      </li>
-
-      <li>
-        Displaying advertisements
-        and measuring performance
-      </li>
-
-      <li>
-        Managing rewarded advertising
-      </li>
-
-      <li>
-        Diagnosing errors
-        and improving service stability
-      </li>
-
-      <li>
-        Preventing fraud,
-        abuse, and security threats
-      </li>
-
-      <li>
-        Complying with applicable
-        legal and platform requirements
-      </li>
-    </ul>
-
-
-    <h2>7. Data Retention and Deletion</h2>
-
-    <p>
-      The Developer does not store
-      personal information collected
-      through the app's core functionality
-      on a separate Developer-operated server.
-    </p>
-
-    <p>
-      Users can manage locally stored
-      information through available
-      in-app deletion features
-      or device app-data controls.
-    </p>
-
-    <p>
-      Data processed by advertising
-      providers may be retained
-      according to their respective
-      policies and applicable laws.
-    </p>
-
-    <p>
-      Requests relating to data held
-      by advertising providers may
-      be submitted through the
-      privacy procedures offered
-      by those providers.
-    </p>
-
-
-    <h2>8. Data Security</h2>
-
-    <p>
-      The Developer seeks to minimize
-      unnecessary information processing
-      and external transmission of
-      data used by the app's
-      core functionality.
-    </p>
-
-    <p>
-      Data transmission and security
-      measures associated with
-      third-party advertising services
-      are governed by the providers'
-      technical and organizational
-      safeguards.
-    </p>
-
-    <p>
-      No electronic storage
-      or internet transmission method
-      can guarantee absolute security.
-    </p>
-
-
-    <h2>9. International Data Processing</h2>
-
-    <p>
-      Unity LevelPlay and its associated
-      advertising providers operate
-      internationally.
-    </p>
-
-    <p>
-      As a result, relevant information
-      may be processed or stored
-      outside the user's country
-      of residence.
-    </p>
-
-    <p>
-      Please refer to the providers'
-      privacy policies for further
-      information regarding
-      their processing activities,
-      data recipients, and safeguards.
-    </p>
-
-    <p>
-      Any additional notice or consent
-      requirements under applicable
-      data protection laws must
-      be observed.
-    </p>
-
-
-    <h2>10. Children's Privacy</h2>
-
-    <p>
-      This application is not specifically
-      designed for children under
-      the age of 13.
-    </p>
-
-    <p>
-      The Developer does not knowingly
-      design the app to directly collect
-      personal information from
-      children under 13.
-    </p>
-
-    <p>
-      If a children's privacy concern
-      is identified, the Developer
-      will review the issue and
-      take appropriate action
-      as required by applicable laws
-      and platform policies.
-    </p>
-
-
-    <h2>11. Non-Affiliation and Reference Disclaimer</h2>
-
-    <div class="box">
-      <ul>
-        <li>
-          This app is not an official
-          application of the Korean
-          government, Donghaeng Lottery,
-          or any lottery operator.
-        </li>
-
-        <li>
-          The app is not affiliated with,
-          sponsored by, or endorsed
-          by these organizations.
-        </li>
-
-        <li>
-          Number generation and
-          statistical features are
-          provided for informational
-          and reference purposes only.
-        </li>
-
-        <li>
-          The app does not guarantee
-          lottery winnings or
-          specific outcomes.
-        </li>
-
-        <li>
-          Official lottery results
-          should always be verified
-          through official sources.
-        </li>
-      </ul>
-
-      <p>
-        Official website:
-        <a href="https://www.dhlottery.co.kr"
-           target="_blank"
-           rel="noopener noreferrer">
-          https://www.dhlottery.co.kr
-        </a>
-      </p>
-    </div>
-
-
-    <h2>12. Limitation of Liability</h2>
-
-    <p>
-      Number generation, statistics,
-      and other reference information
-      are provided for the user's
-      convenience.
-    </p>
-
-    <p>
-      The Developer makes reasonable
-      efforts to maintain accurate
-      information but does not guarantee
-      completeness, continuous accuracy,
-      or any particular outcome.
-    </p>
-
-    <p>
-      Users are responsible for
-      independently verifying
-      relevant information before
-      making lottery purchases
-      or other decisions.
-    </p>
-
-    <p>
-      To the extent permitted by
-      applicable law, the Developer
-      limits liability for losses
-      arising from reliance on
-      reference information.
-    </p>
-
-    <p>
-      Nothing in this section excludes
-      liability that cannot legally
-      be excluded or limits
-      mandatory consumer rights.
-    </p>
-
-
-    <h2>13. Copyright and Intellectual Property</h2>
-
-    <p>
-      Original source code,
-      interface designs, text,
-      and other creative materials
-      developed independently
-      for this app belong to the
-      Developer or their
-      respective lawful owners.
-    </p>
-
-    <p>
-      Third-party trademarks,
-      logos, copyrighted materials,
-      and intellectual property
-      remain the property of
-      their respective owners.
-    </p>
-
-    <p>
-      The Developer does not claim
-      ownership of third-party
-      intellectual property.
-    </p>
-
-    <p>
-      Intellectual property concerns
-      may be submitted to the
-      Developer for review.
-    </p>
-
-
-    <h2>14. User Rights and Privacy Inquiries</h2>
-
-    <p>
-      Subject to applicable data
-      protection laws, users may
-      have rights to request access,
-      correction, deletion,
-      or restriction of processing
-      of personal information.
-    </p>
-
-    <p>
-      Locally stored app information
-      can be managed through
-      available device or
-      application controls.
-    </p>
-
-    <p>
-      For information processed
-      independently by advertising
-      providers, users may exercise
-      relevant rights through
-      those providers' privacy
-      request procedures.
-    </p>
-
-    <p>
-      Privacy-related inquiries
-      may be submitted using
-      the developer contact
-      information provided on
-      the JCraft Studio
-      Google Play Store listing.
-    </p>
-
-
-    <h2>15. Changes to This Privacy Policy</h2>
-
-    <p>
-      This Privacy Policy may be
-      updated to reflect changes
-      in app functionality,
-      advertising services,
-      legal requirements,
-      or platform policies.
-    </p>
-
-    <p>
-      Updates will be published
-      with a revised last-updated
-      date, and additional notice
-      may be provided where required.
-    </p>
-
-
-    <h2>16. Developer Information</h2>
-
-    <div class="box">
-      <p>
-        <b>Developer:</b>
-        JCraft Studio
-      </p>
-
-      <p>
-        <b>Service:</b>
-        Android Utility and
-        Reference Applications
-      </p>
-
-      <p>
-        <b>Contact:</b>
-        Developer contact information
-        on the JCraft Studio
-        Google Play Store listing
-      </p>
-    </div>
-
-  </section>
-
-  <div class="hr"></div>
-
-  <footer class="footer">
-    <p>
-      © 2026 JCraft Studio.
-      All rights reserved.
-    </p>
-
-    <p>
-      Privacy Policy /
-      개인정보처리방침
-    </p>
-
-    <p>
-      Last updated: 2026-11-05
-    </p>
-  </footer>
+  <h1 data-ko="개인정보처리방침" data-en="Privacy Policy">
+    개인정보처리방침 / Privacy Policy
+  </h1>
+
+  <p>Developer / 개발자: JCraft Studio</p>
+  <p data-ko="이전 수정일: 2026년 11월 5일"
+     data-en="Previous Update: November 5, 2026">
+    Previous Update: 2026-11-05
+  </p>
+  <p data-ko="최종 수정일: 2026년 12월 7일"
+     data-en="Last Updated: December 7, 2026">
+    Last Updated: 2026-12-07
+  </p>
+</header>
+
+<nav class="lang-switch" id="language-nav"
+     aria-label="Language selection / 언어 선택" hidden>
+  <button type="button" id="btn-ko"
+          aria-controls="ko" aria-pressed="false">
+    한국어
+  </button>
+  <button type="button" id="btn-en"
+          aria-controls="en" aria-pressed="false">
+    English
+  </button>
+</nav>
+
+<main>
+
+<!-- ========================================= -->
+<!-- KOREAN PRIVACY POLICY                     -->
+<!-- ========================================= -->
+
+<div id="ko" lang="ko">
+
+<section class="card">
+<h2>개인정보처리방침 안내</h2>
+
+<p><strong>JCraft Studio</strong>(이하 "개발자")는 본 번호 생성 및 통계 확인 애플리케이션(이하 "앱")을 독립적으로 개발하고 운영하며 이용자의 개인정보 보호를 중요하게 생각합니다.</p>
+
+<div class="warning">
+<strong>공식 기관 비제휴 및 중요 안내</strong>
+<ul>
+  <li>본 앱은 대한민국 정부, 동행복권 또는 기타 복권 운영기관의 공식 앱이 아닙니다.</li>
+  <li>해당 기관과 공식적으로 제휴하거나 후원 또는 승인을 받은 서비스가 아닙니다.</li>
+  <li>본 앱은 번호 생성 및 통계 확인을 위한 참고용 유틸리티입니다.</li>
+  <li>실제 복권 판매, 구매 대행, 결제, 금전 베팅 또는 당첨금 지급 서비스를 제공하지 않습니다.</li>
+  <li>번호 생성 결과 및 통계 정보는 복권 당첨이나 금전적 수익을 보장하지 않습니다.</li>
+  <li>공식 복권 정보 및 당첨 결과는 해당 복권 운영기관의 공식 자료를 통해 확인하시기 바랍니다.</li>
+</ul>
+<p>공식 정보 확인: <a href="https://www.dhlottery.co.kr" target="_blank" rel="noopener noreferrer">동행복권 공식 웹사이트</a></p>
+</div>
+
+<div class="notice">
+<strong>개인정보 처리 핵심 안내</strong>
+<ul>
+  <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+  <li>번호 조합, 생성 기록 및 사용자 설정은 기기 내부에 저장될 수 있습니다.</li>
+  <li>개발자는 해당 정보를 수집하기 위한 별도의 서버를 운영하지 않습니다.</li>
+  <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network의 배너 및 전면광고를 사용합니다.</li>
+  <li>보상형 광고는 최신 광고 구성에 포함되지 않습니다.</li>
+  <li>번호 생성 기록 및 통계 이용 기록을 광고 타기팅이나 상업적 프로파일링에 사용하지 않습니다.</li>
+  <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+  <li>연령 정보를 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>연령 정보를 광고, 마케팅, 프로파일링 또는 분석 목적으로 사용하지 않습니다.</li>
+</ul>
+</div>
+</section>
+
+<section class="card toc-box">
+<h2>목차</h2>
+<ol class="toc">
+  <li><a href="#ko-1">개인정보처리방침 개요</a></li>
+  <li><a href="#ko-2">개인정보 수집 및 처리 항목</a></li>
+  <li><a href="#ko-3">기기 내부 저장 및 관리</a></li>
+  <li><a href="#ko-4">광고 및 제3자 서비스</a></li>
+  <li><a href="#ko-5">광고 식별자 및 개인정보 선택권</a></li>
+  <li><a href="#ko-6">개인정보의 이용 목적</a></li>
+  <li><a href="#ko-7">개인정보의 보관 및 삭제</a></li>
+  <li><a href="#ko-8">개인정보 보호 및 보안</a></li>
+  <li><a href="#ko-9">국외 데이터 처리 및 제3자 제공</a></li>
+  <li><a href="#ko-10">아동 및 미성년자 보호</a></li>
+  <li><a href="#ko-11">공식 기관 비제휴 및 참고용 도구 안내</a></li>
+  <li><a href="#ko-12">책임의 제한</a></li>
+  <li><a href="#ko-13">저작권 및 지식재산권</a></li>
+  <li><a href="#ko-14">이용자의 권리 및 문의</a></li>
+  <li><a href="#ko-15">개인정보처리방침의 변경</a></li>
+  <li><a href="#ko-16">개발자 정보</a></li>
+</ol>
+</section>
+
+<!-- 1. OVERVIEW -->
+
+<section class="card" id="ko-1">
+<h2>1. 개인정보처리방침 개요</h2>
+
+<p>본 개인정보처리방침은 앱 이용 과정에서 처리될 수 있는 개인정보 및 기기 관련 정보의 수집, 이용, 제공, 보관, 삭제 및 이용자의 개인정보 보호 권리에 관한 사항을 안내합니다.</p>
+
+<p>본 앱은 복권 번호 생성, 생성된 번호 조합 확인, 번호 기록 관리 및 통계 정보 확인을 위한 참고용 유틸리티입니다.</p>
+
+<p>별도의 회원가입, 로그인 또는 개발자가 운영하는 온라인 사용자 계정을 요구하지 않습니다.</p>
+
+<p>개발자는 앱의 기본 기능에 필요한 개인정보 처리를 최소화하고 이용자가 생성하거나 저장하는 번호 조합 및 설정을 기기 내부에서 관리하도록 설계합니다.</p>
+
+<p>다만 광고 서비스 및 Google Play 플랫폼 기능을 제공하는 제3자 SDK는 해당 서비스에 필요한 기술 정보를 처리할 수 있습니다.</p>
+</section>
+
+<!-- 2. INFORMATION COLLECTION -->
+
+<section class="card" id="ko-2">
+<h2>2. 개인정보 수집 및 처리 항목</h2>
+
+<h3>2.1 앱에서 처리하는 정보</h3>
+
+<p>실제 지원되는 기능, 앱 버전 및 이용자의 선택에 따라 다음 정보가 처리될 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="개인정보 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>번호 생성 조건 및 사용자 설정</td><td>번호 생성 기능 제공</td><td>기기 내부 처리</td></tr>
+<tr><td>생성된 번호 조합</td><td>생성 결과 표시 및 관리</td><td>기기 내부 처리 및 저장</td></tr>
+<tr><td>저장된 번호 및 이용 기록</td><td>이전 기록 확인</td><td>로컬 저장</td></tr>
+<tr><td>통계 관련 데이터</td><td>통계 정보 표시</td><td>지원되는 앱 기능에 따른 처리</td></tr>
+<tr><td>언어 및 환경설정</td><td>사용자 환경 유지</td><td>로컬 저장</td></tr>
+<tr><td>광고 표시 시각 및 빈도 관리 상태</td><td>과도한 광고 표시 방지</td><td>필요한 로컬 처리</td></tr>
+<tr><td>광고 관련 기술 정보</td><td>광고 제공 및 성과 측정</td><td>광고 서비스 처리</td></tr>
+<tr><td>연령 관련 정보</td><td>법령 준수 및 연령에 적합한 이용 환경 제공</td><td>필요한 범위의 기기 내부 처리</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>2.2 직접 요구하지 않는 개인정보</h3>
+
+<p>개발자는 기본적인 번호 생성 및 통계 확인 기능을 제공하기 위해 다음 정보를 직접 요구하거나 별도의 회원정보 데이터베이스에 수집하지 않습니다.</p>
+
+<ul>
+  <li>이용자의 실제 이름, 이메일 주소 및 전화번호</li>
+  <li>주민등록번호 및 정부 발급 개인식별번호</li>
+  <li>거주지 주소 및 정확한 GPS 위치정보</li>
+  <li>은행 계좌번호 및 금융 계좌 인증정보</li>
+  <li>결제 카드번호 및 실제 결제 정보</li>
+  <li>복권 구매 계정 및 로그인 인증정보</li>
+  <li>실제 복권 구매 내역 및 당첨금 수령 정보</li>
+  <li>도박 계정, 베팅 내역 및 금융 거래 정보</li>
+  <li>연락처 목록, 개인 사진 및 생체인식 정보</li>
+</ul>
+
+<p>다만 IP 주소, 광고 식별자 및 일부 온라인 식별정보는 적용 법령에 따라 개인정보에 해당할 수 있으며 광고 SDK에서 처리될 수 있습니다.</p>
+
+<h3>2.3 번호 생성 및 통계 정보 보호</h3>
+
+<div class="notice">
+<strong>번호 생성 관련 데이터의 목적 외 사용 제한</strong>
+<ul>
+  <li>생성된 번호와 저장된 번호 조합을 광고 SDK에 직접 전달하지 않습니다.</li>
+  <li>번호 생성 기록 및 통계 이용 기록을 광고 타기팅에 사용하지 않습니다.</li>
+  <li>번호 생성 기록을 이용하여 실제 복권 구매 성향이나 도박 성향을 상업적으로 추론하지 않습니다.</li>
+  <li>이용자의 재산, 소득, 구매력 또는 베팅 가능성을 상업적으로 프로파일링하지 않습니다.</li>
+  <li>번호 생성 기록을 복권 판매업체 또는 도박 사업자에게 마케팅 목적으로 제공하지 않습니다.</li>
+  <li>번호 생성 기록 및 개인적인 설정 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>이용자의 개인적인 번호 기록을 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보와 번호 생성 기록을 결합하여 상업적 사용자 프로파일을 생성하지 않습니다.</li>
+</ul>
+</div>
+
+<p>특정 번호를 생성하거나 통계 정보를 확인했다는 사실만으로 실제 복권 구매 또는 도박 참여가 이루어졌다고 판단하지 않습니다.</p>
+</section>
+
+<!-- 3. LOCAL STORAGE -->
+
+<section class="card" id="ko-3">
+<h2>3. 기기 내부 저장 및 관리</h2>
+
+<p>본 앱에서 이용자가 생성하거나 저장하는 번호 조합, 이용 기록, 언어 설정 및 지원되는 환경설정은 기기 내부 저장소에 저장될 수 있습니다.</p>
+
+<div class="box">
+<ul>
+  <li><strong>저장 목적:</strong> 생성 번호 확인, 기록 관리 및 환경설정 유지</li>
+  <li><strong>저장 위치:</strong> 이용자 기기의 앱 전용 저장 영역</li>
+  <li><strong>보관 기간:</strong> 해당 기능에 필요한 기간 또는 이용자가 삭제하거나 앱 데이터가 제거될 때까지</li>
+  <li><strong>삭제 방법:</strong> 지원되는 앱 내부 삭제 기능 또는 Android 앱 데이터 관리 기능</li>
+</ul>
+</div>
+
+<p>개발자는 생성된 번호 조합 및 기록을 자체 서버로 자동 업로드하거나 원격으로 열람하지 않습니다.</p>
+
+<p>광고 표시 간격을 관리하기 위해 최근 광고 표시 시각과 관련 로컬 상태가 저장될 수 있습니다.</p>
+
+<p>연령에 적합한 보호 조치를 제공하기 위해 필요한 연령 확인 상태가 제한적으로 기기 내부에서 처리될 수 있습니다.</p>
+
+<p>이러한 연령 관련 정보는 번호 생성 기록이나 사용자 설정과 결합하여 상업적 데이터베이스를 구축하는 데 사용하지 않습니다.</p>
+
+<p>앱을 제거하면 일반적으로 앱 전용 로컬 데이터가 삭제되지만 Android 백업 및 복원 설정에 따라 일부 정보가 별도로 유지되거나 다시 복원될 수 있습니다.</p>
+</section>
+
+<!-- 4. ADVERTISING -->
+
+<section class="card" id="ko-4">
+<h2>4. 광고 및 제3자 서비스</h2>
+
+<h3>4.1 광고 서비스 구성</h3>
+
+<p>본 앱의 최신 광고 활성화 구성은 무료 서비스의 운영 및 지속적인 유지 관리를 위해 다음 광고 서비스를 사용합니다.</p>
+
+<div class="box">
+<strong>Unity LevelPlay</strong>
+<p>광고 요청, 광고 네트워크 연결, 광고 운영 관리 및 일반적인 광고 성과 측정을 지원하는 광고 미디에이션 플랫폼입니다.</p>
+</div>
+
+<div class="box">
+<strong>Meta Audience Network</strong>
+<p>본 개정 방침에서 설명하는 최신 광고 구성의 단독 광고 제공 네트워크입니다. 광고 제공, 성과 측정, 보안 및 부정행위 방지 등을 지원합니다.</p>
+</div>
+
+<p>최신 광고 구성에는 Unity Ads, ironSource Ads, Unity AdQuality 및 보상형 광고가 포함되지 않습니다.</p>
+
+<h3>4.2 광고 유형 및 표시 방식</h3>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면 광고</li>
+</ul>
+
+<p>배너광고는 지원되는 광고 영역에 표시될 수 있으며 전면광고는 자연스러운 기능 전환 시점에 광고 표시 조건을 충족하는 경우 제공될 수 있습니다.</p>
+
+<p>과도한 광고 표시를 줄이기 위해 최소 광고 표시 간격 및 로컬 광고 빈도 관리 규칙이 적용될 수 있습니다.</p>
+
+<p>광고 표시 간격이 경과했다는 사실만으로 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</p>
+
+<p>실제 광고 표시 여부는 광고 준비 상태, 네트워크 연결, 이용자의 개인정보 보호 선택, 연령 관련 보호 조치 및 적용되는 요구사항에 따라 달라질 수 있습니다.</p>
+
+<div class="notice">
+<strong>광고와 기본 기능의 분리</strong>
+<p>광고 요청에 실패하거나 광고가 준비되지 않았거나 광고가 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건의 범위에서 기본적인 번호 생성 및 통계 확인 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+<p>최신 광고 구성에서는 보상형 광고 시청을 통한 기능 해금 또는 광고 면제 기능을 제공하지 않습니다.</p>
+</div>
+
+<h3>4.3 광고 서비스에서 처리할 수 있는 정보</h3>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="광고 관련 개인정보">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>광고 식별자</td><td>Android 광고 ID 및 허용된 식별자</td><td>광고 제공 및 측정</td></tr>
+<tr><td>기기 정보</td><td>기기 모델, 제조사, 운영체제, 언어</td><td>서비스 운영 및 호환성</td></tr>
+<tr><td>네트워크 정보</td><td>IP 주소 및 연결 상태</td><td>광고 제공 및 보안</td></tr>
+<tr><td>대략적인 지역 정보</td><td>IP 주소를 통해 추정되는 지역</td><td>광고 및 서비스 운영</td></tr>
+<tr><td>앱 정보</td><td>앱 식별자, 버전 및 SDK 정보</td><td>서비스 운영</td></tr>
+<tr><td>광고 이벤트</td><td>광고 요청, 노출, 클릭 및 상호작용</td><td>성과 측정 및 빈도 관리</td></tr>
+<tr><td>진단 정보</td><td>오류, 충돌 및 성능 정보</td><td>오류 대응 및 안정성 유지</td></tr>
+<tr><td>보안 정보</td><td>무효 트래픽 및 비정상 광고 활동</td><td>부정행위 방지</td></tr>
+<tr><td>개인정보 보호 선택</td><td>해당되는 경우 동의 및 처리 제한 상태</td><td>이용자 선택 반영</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>위 항목은 광고 SDK 및 구성에 따라 처리될 수 있는 정보의 예시이며 모든 항목이 모든 기기에서 항상 처리되는 것은 아닙니다.</p>
+
+<p>실제 처리 범위는 SDK 버전, 기기 설정, 이용 지역, 개인정보 보호 선택 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<h3>4.4 광고 정보의 처리 목적</h3>
+
+<ul>
+  <li>광고 요청 및 광고 콘텐츠 제공</li>
+  <li>일반적인 광고 성과 측정 및 보고</li>
+  <li>광고 표시 빈도 관리</li>
+  <li>관련 법령 및 정책에서 허용하는 광고 개인화</li>
+  <li>광고 사기 및 무효 트래픽 방지</li>
+  <li>서비스 안정성 및 보안 유지</li>
+  <li>관련 법적 의무 이행</li>
+</ul>
+
+<p>위 목적은 일반적인 광고 관련 기술 정보에 관한 것이며 Google Play Age Signals 정보의 처리 목적에는 적용되지 않습니다.</p>
+
+<h3>4.5 번호 생성 기록과 광고 데이터의 분리</h3>
+
+<div class="notice">
+<strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+<ul>
+  <li>이용자가 생성한 복권 번호</li>
+  <li>저장된 번호 조합 및 번호 생성 기록</li>
+  <li>번호 생성 조건 및 개인적인 선택값</li>
+  <li>개인적인 통계 조회 및 이용 기록</li>
+  <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+</ul>
+<p>개발자는 이러한 정보를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하거나 광고 타기팅, 맞춤 광고 선정, 마케팅, 사용자 추적, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+</div>
+
+<p>개발자는 이용자의 번호 생성 기록을 바탕으로 특정 복권, 카지노, 스포츠 베팅 또는 금융상품 광고를 선정하도록 광고 서비스에 지시하지 않습니다.</p>
+
+<p>개발자는 일반적인 집계 광고 성과 및 수익 보고서를 확인할 수 있으나 이를 개별 이용자의 번호 생성 기록, 통계 이용 기록 또는 연령 정보와 결합하여 분석하지 않습니다.</p>
+
+<h3>4.6 제3자 서비스 개인정보처리방침</h3>
+
+<div class="box">
+<strong>Unity LevelPlay</strong>
+<p>이용 목적: 광고 미디에이션, 광고 관리 및 성과 측정</p>
+<ul>
+  <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></li>
+</ul>
+</div>
+
+<div class="box">
+<strong>Meta Audience Network</strong>
+<p>이용 목적: 광고 제공, 성과 측정, 보안 및 부정행위 방지</p>
+<ul>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+  <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+</ul>
+</div>
+
+<div class="box">
+<strong>Google Play 및 Android</strong>
+<p>이용 목적: 앱 배포, 플랫폼 기능 및 연령 관련 보호 조치</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+</ul>
+</div>
+
+<h3>4.7 이전 앱 버전 및 광고 비활성화 구성</h3>
+
+<p>이전 앱 버전에서는 Unity LevelPlay와 Unity Ads 및 ironSource Ads를 사용하는 광고 구성이 제공되었습니다.</p>
+
+<p>이전 버전에서는 보상형 광고가 제공되었을 수 있으며 해당 버전을 계속 사용하는 경우 그 버전에 포함된 광고 서비스의 정보 처리 방식이 적용될 수 있습니다.</p>
+
+<p>본 개정 방침에서 설명하는 최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network의 배너 및 전면광고만을 사용합니다.</p>
+
+<p>광고가 비활성화된 구성에서는 앱 코드에서 직접 수행하는 광고 SDK 초기화 호출, 광고 요청 및 광고 표시를 제한하도록 설계될 수 있습니다.</p>
+
+<p>실제 SDK 포함 여부, SDK 자체 초기화 및 네트워크 통신 범위는 해당 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+</section>
+
+<!-- 5. ADVERTISING PRIVACY CHOICES -->
+
+<section class="card" id="ko-5">
+<h2>5. 광고 식별자 및 개인정보 선택권</h2>
+
+<p>이용자는 Android 기기의 개인정보 보호 설정에서 광고 식별자를 재설정하거나 삭제하고 지원되는 광고 개인화 관련 선택을 관리할 수 있습니다.</p>
+
+<p>관련 기능의 위치 및 제공 범위는 기기 제조사, Android 버전 및 이용 지역에 따라 달라질 수 있습니다.</p>
+
+<p>광고 서비스는 관련 법령, 개인정보 보호 선택, 동의 상태 및 광고 구성에 따라 맞춤형 또는 비개인화 광고를 제공할 수 있습니다.</p>
+
+<p>광고 식별자를 삭제하거나 맞춤형 광고 이용을 제한하더라도 모든 광고 또는 모든 광고 관련 기술 정보의 처리가 중단되는 것은 아닙니다.</p>
+
+<p>관련 법령 또는 플랫폼 요구사항에서 별도의 광고 개인정보 처리 동의, 거부 또는 처리 제한 절차를 요구하는 경우 해당 요구사항 및 이용자의 선택이 존중되어야 합니다.</p>
+
+<p>앱 설치, 개인정보처리방침 열람 또는 성인 여부 확인만으로 별도로 요구되는 법적 동의가 충족되는 것은 아닙니다.</p>
+</section>
+
+<!-- 6. PROCESSING PURPOSES -->
+
+<section class="card" id="ko-6">
+<h2>6. 개인정보의 이용 목적</h2>
+
+<p>앱 및 관련 제3자 서비스는 정보 유형에 따라 다음 목적에 필요한 범위에서 정보를 처리할 수 있습니다.</p>
+
+<ul>
+  <li>번호 생성 및 생성 결과 표시</li>
+  <li>저장된 번호 조합 및 이용 기록 관리</li>
+  <li>통계 정보 확인 기능 제공</li>
+  <li>언어 및 사용자 환경설정 유지</li>
+  <li>배너 및 전면광고 제공</li>
+  <li>일반적인 광고 성과 측정 및 광고 빈도 관리</li>
+  <li>기술적 오류 대응 및 서비스 안정성 유지</li>
+  <li>광고 사기, 부정 이용 및 보안 위협 방지</li>
+  <li>관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공</li>
+</ul>
+
+<p>모든 정보가 위의 모든 목적으로 사용되는 것은 아닙니다. 번호 생성 정보, 광고 관련 기술 정보 및 연령 관련 정보는 각각의 처리 목적에 따라 구분됩니다.</p>
+
+<p>번호 생성 기록 및 개인적인 통계 이용 기록은 이용자가 요청한 기능 제공을 위해 처리하며 광고 타기팅이나 상업적 분석에 사용하지 않습니다.</p>
+
+<p>Google Play Age Signals 정보는 제10조에 명시된 법령 준수 및 연령에 적합한 이용 환경 제공 목적으로만 처리합니다.</p>
+
+<p>정보의 유형과 적용 법령에 따라 이용자가 요청한 기능 제공, 법적 의무 이행, 법령에서 허용하는 정당한 이익 또는 이용자의 동의가 개인정보 처리의 근거가 될 수 있습니다.</p>
+</section>
+
+<!-- 7. RETENTION AND DELETION -->
+
+<section class="card" id="ko-7">
+<h2>7. 개인정보의 보관 및 삭제</h2>
+
+<h3>7.1 로컬 데이터 보관</h3>
+
+<p>번호 생성 기록, 저장된 번호 조합 및 환경설정은 해당 기능에 필요한 기간 또는 이용자가 삭제할 때까지 기기 내부에 저장될 수 있습니다.</p>
+
+<p>개발자는 이러한 정보를 수집하거나 보관하기 위한 별도의 사용자 데이터베이스를 운영하지 않습니다.</p>
+
+<p>연령 관련 정보의 처리는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한합니다.</p>
+
+<h3>7.2 데이터 삭제 방법</h3>
+
+<ul>
+  <li>앱 내부에서 지원하는 번호 및 기록 삭제 기능</li>
+  <li>지원되는 환경설정 초기화 기능</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>캐시 삭제만으로 모든 번호 기록 및 환경설정이 삭제되는 것은 아닙니다.</p>
+
+<p>앱을 제거하면 일반적으로 앱 전용 저장소의 데이터가 삭제됩니다. 다만 Android 백업 및 복원 기능에 따라 일부 정보가 유지되거나 다시 복원될 수 있습니다.</p>
+
+<p>별도로 저장한 스크린샷, 복사한 번호 또는 외부 서비스에 공유한 정보는 앱 제거 이후에도 남아 있을 수 있으며 실제 저장 위치에서 별도로 삭제해야 할 수 있습니다.</p>
+
+<h3>7.3 제3자 서비스 데이터</h3>
+
+<p>Unity, Meta, Google 및 관련 서비스 제공업체가 처리하는 정보의 보관 기간 및 삭제 절차는 각 업체의 개인정보처리방침, 서비스 구성 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>앱 데이터 삭제 또는 앱 제거만으로 제3자 서비스에서 이미 처리하거나 보유한 정보까지 자동으로 삭제되는 것은 아닙니다.</p>
+
+<h3>7.4 사용자 계정 및 데이터 복구</h3>
+
+<p>본 앱은 개발자가 운영하는 별도의 사용자 계정을 생성하지 않으므로 독립적인 계정 삭제 절차를 제공하지 않습니다.</p>
+
+<p>개발자는 이용자의 기기에만 저장된 번호 생성 기록 및 설정을 원격으로 열람하거나 복구할 수 없습니다.</p>
+</section>
+
+<!-- 8. SECURITY -->
+
+<section class="card" id="ko-8">
+<h2>8. 개인정보 보호 및 보안</h2>
+
+<h3>8.1 데이터 보안</h3>
+
+<p>개발자는 불필요한 개인정보 처리와 권한 요청을 최소화하고 앱의 기본 기능 데이터가 불필요하게 외부로 전송되지 않도록 합리적인 기술적·관리적 보호 조치를 적용하기 위해 노력합니다.</p>
+
+<p>로컬 데이터는 Android 앱 전용 저장소, 접근 제어 및 지원되는 시스템 보안 기능을 이용하여 관리될 수 있습니다.</p>
+
+<p>로컬 저장 방식 자체가 모든 정보에 별도의 암호화가 적용되었다는 의미는 아닙니다.</p>
+
+<p>외부 광고 서비스의 데이터 전송 및 보안 조치에는 해당 제공업체의 기술적·관리적 보호조치와 정책이 적용됩니다.</p>
+
+<p>어떠한 전자적 저장 방식이나 인터넷 통신도 완전한 보안을 보장할 수 없습니다.</p>
+
+<p>이용자는 기기 화면 잠금 기능을 사용하고 운영체제 및 앱을 최신 상태로 유지하는 것을 권장합니다.</p>
+
+<h3>8.2 앱 권한 및 시스템 기능</h3>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="앱 권한 및 사용 목적">
+<table>
+<thead>
+<tr>
+  <th scope="col">권한 또는 기능</th>
+  <th scope="col">이용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>android.permission.INTERNET</code></td><td>광고 및 필요한 플랫폼 통신</td></tr>
+<tr><td><code>android.permission.ACCESS_NETWORK_STATE</code></td><td>네트워크 연결 상태 확인</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>관련 법령 및 정책에서 허용하는 광고 식별자 접근</td></tr>
+<tr><td>앱 전용 로컬 저장소</td><td>번호 생성 기록 및 사용자 설정 저장</td></tr>
+<tr><td>Google Play 플랫폼 기능</td><td>앱 배포 및 연령 관련 보호 조치</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>위 항목은 사용될 수 있는 권한 및 시스템 기능의 예시이며 실제 포함 여부는 앱 버전과 SDK 구성에 따라 달라질 수 있습니다.</p>
+
+<p>기본적인 번호 생성 기능은 카메라, 마이크, 연락처, 금융 계좌 또는 정확한 GPS 위치정보에 대한 접근을 필요로 하지 않습니다.</p>
+
+<h3>8.3 개인정보처리방침 웹페이지</h3>
+
+<p>본 웹페이지는 한국어 또는 영어 표시 언어를 기억하기 위해 지원되는 경우 브라우저의 Local Storage를 사용합니다.</p>
+
+<p>저장 키는 <code>lottery_statistics_privacy_language</code>이며 표시 언어 유지 목적으로만 사용합니다.</p>
+
+<p>언어 설정을 광고 타기팅, 사용자 추적 또는 상업적 분석에 사용하지 않습니다.</p>
+
+<p>본 HTML 자체에는 별도의 광고 또는 방문자 추적용 분석 스크립트가 포함되어 있지 않습니다.</p>
+
+<p>이용자는 브라우저의 사이트 데이터 삭제 기능을 이용하여 저장된 언어 설정을 제거할 수 있습니다.</p>
+
+<p>호스팅 서비스는 페이지 제공 및 보안을 위해 IP 주소와 관련 접속 정보를 독립적으로 처리할 수 있습니다.</p>
+</section>
+
+<!-- 9. INTERNATIONAL PROCESSING -->
+
+<section class="card" id="ko-9">
+<h2>9. 국외 데이터 처리 및 제3자 제공</h2>
+
+<h3>9.1 개인정보 공유 및 판매</h3>
+
+<p>개발자는 이용자의 번호 생성 기록, 저장된 번호 조합, 개인적인 환경설정 및 연령 정보를 판매하거나 임대하지 않으며 광고 목적으로 제3자에게 직접 제공하지 않습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="제3자 정보 처리">
+<table>
+<thead>
+<tr>
+  <th scope="col">처리 대상</th>
+  <th scope="col">정보 및 처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Unity LevelPlay</td><td>광고 미디에이션 및 관련 기술 정보</td></tr>
+<tr><td>Meta Audience Network</td><td>광고 제공, 성과 측정 및 부정행위 방지</td></tr>
+<tr><td>Google Play 및 Android</td><td>앱 배포, 플랫폼 기능 및 연령 관련 신호 제공</td></tr>
+<tr><td>이용자가 직접 선택한 외부 서비스</td><td>이용자가 독립적으로 복사하거나 공유한 정보</td></tr>
+<tr><td>법령상 권한 있는 기관</td><td>적법한 요청에 따라 개발자가 실제 보유한 정보 중 필요한 범위</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>광고 관련 기술 정보는 각 서비스 제공업체의 개인정보처리방침 및 적용 법령에 따라 관련 광고 파트너 및 기술 서비스 제공업체와 공유될 수 있습니다.</p>
+
+<p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 관련 거부 또는 처리 제한 권리가 적용될 수 있습니다.</p>
+
+<h3>9.2 국외 데이터 처리</h3>
+
+<p>Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는 이용자의 거주 국가 외부에서 서비스 제공에 필요한 기술 정보를 처리하거나 보관할 수 있습니다.</p>
+
+<p>광고 식별자, IP 주소, 기기 정보 및 광고 관련 기술 정보는 글로벌 서비스 인프라를 통해 처리될 수 있습니다.</p>
+
+<p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 실제 서비스 구성과 각 제공업체의 개인정보 보호 자료에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 번호 생성 기록 및 Google Play Age Signals 정보를 별도의 개발자 운영 서버에 저장하기 위해 국외로 전송하지 않습니다.</p>
+
+<p>관련 법령에서 별도의 국외 이전 고지, 동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
+
+<h3>9.3 외부 광고 및 웹사이트</h3>
+
+<p>제3자 광고 또는 공식 정보 확인 링크를 선택하면 외부 웹사이트나 앱으로 이동할 수 있습니다.</p>
+
+<p>외부 서비스에는 해당 제공업체의 개인정보처리방침, 이용약관 및 보안 정책이 적용되며 접속 과정에서 IP 주소 등의 기술 정보가 처리될 수 있습니다.</p>
+
+<p>외부 광고 또는 공식 정보 출처의 표시는 개발자의 복권 구매 권유, 도박 참여 권유, 품질 보증 또는 해당 기관과의 제휴 관계를 의미하지 않습니다.</p>
+</section>
+
+<!-- 10. AGE SIGNALS -->
+
+<section class="card" id="ko-10">
+<h2>10. 아동 및 미성년자 개인정보 보호</h2>
+
+<p>본 앱은 번호 생성 및 통계 확인을 위한 참고용 유틸리티이며 만 13세 미만 아동을 주요 대상으로 설계하거나 운영하지 않습니다.</p>
+
+<p>개발자는 만 13세 미만 아동의 개인정보를 의도적으로 직접 수집하지 않습니다.</p>
+
+<p>실제 대상 이용자층, 콘텐츠 등급, 배포 지역, Google Play 정책 및 관련 법령에 따라 추가적인 보호 요건이 적용될 수 있습니다.</p>
+
+<h3>10.1 Google Play Age Signals API</h3>
+
+<p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+<p>Google Play에서 제공하는 연령대, 연령 관련 상태 및 관련 신호는 해당 목적에 필요한 범위에서 기기 내부에서 처리됩니다.</p>
+
+<p>연령 신호의 제공 여부 및 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 연령 확인을 위해 정확한 생년월일, 주민등록번호, 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+<p>이용자의 번호 생성 기록이나 통계 이용 기록을 이용하여 실제 연령 또는 신원을 추론하지 않습니다.</p>
+
+<h3>10.2 연령 확인 및 보호 조치</h3>
+
+<p>앱은 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서 미성년자를 보호하기 위한 연령 관련 보호 조치를 적용하도록 설계되었습니다.</p>
+
+<p>이용자가 만 18세 미만으로 확인되거나 연령 확인이 필요한 상황에서 확인을 완료하지 못한 경우 해당 보호 조치가 적용되는 동안 다음 동작을 제한하도록 설계되었습니다.</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너 및 전면광고 요청</li>
+  <li>배너 및 전면광고 표시</li>
+</ul>
+
+<p>연령 확인이 진행 중이거나 연령 신호를 받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도 필요한 보호 조치가 적용되도록 설계되었습니다.</p>
+
+<p>Google Play를 통한 연령 확인이 불가능한 경우에는 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 이용자에게 성인 여부에 대한 자체 확인을 요청할 수 있습니다.</p>
+
+<p>자체 확인은 관련 법령에서 별도로 요구하는 연령 검증 또는 보호자 승인 절차를 대체하지 않습니다.</p>
+
+<p>연령 확인이 요구되지 않는 이용 환경에서는 관련 법령, 플랫폼 요구사항 및 앱의 보호 설정에 따라 보호 조치를 적용합니다.</p>
+
+<div class="notice">
+<strong>광고 제한 시 기본 기능 유지</strong>
+<p>연령 확인이 완료되지 않았거나 광고가 제한되는 경우에도 관련 법령, 콘텐츠 등급 및 플랫폼 이용 요건의 범위에서 기본적인 번호 생성 및 통계 확인 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+</div>
+
+<h3>10.3 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals 정보 처리 원칙</strong>
+<p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+<p>연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준 또는 수익화 최적화 자료로 사용하지 않습니다.</p>
+<p>연령 관련 보호 조치는 관련 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>연령 정보를 복권 운영기관, 복권 판매업체 또는 도박 사업자에게 마케팅 목적으로 제공하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>연령 정보를 광고 타기팅 또는 맞춤 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 사용자 추적 및 사용자 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 또는 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 광고 클릭률 또는 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 배치, 광고 빈도 또는 광고 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하거나 상업적 데이터 상품으로 제공하지 않습니다.</li>
+  <li>연령 정보와 번호 생성 기록 및 통계 이용 기록을 결합하여 상업적인 사용자 프로파일을 생성하지 않습니다.</li>
+  <li>연령 정보를 이용하여 복권 구매 성향, 도박 성향, 구매력 또는 금융 상태를 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 이용하여 번호 생성 알고리즘, 번호 조합 또는 생성 결과를 변경하거나 조작하지 않습니다.</li>
+  <li>연령 정보를 이용하여 통계 결과, 번호 출현 빈도 또는 당첨 가능성 관련 표시값을 조작하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원, 복권 구매 자격, 도박 참여 자격 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+  <li>연령 정보의 처리는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한합니다.</li>
+</ul>
+
+<h3>10.4 번호 생성 및 통계 기능과 연령 정보의 구분</h3>
+
+<p>번호 생성 결과는 지원되는 번호 생성 조건과 앱의 생성 알고리즘을 바탕으로 제공됩니다.</p>
+
+<p>통계 정보는 앱에서 사용하는 통계 자료 및 계산 방식에 따라 제공되며 연령 정보는 번호 생성 결과 또는 통계 계산 결과를 결정하기 위한 자료가 아닙니다.</p>
+
+<p>이용자가 성인으로 확인되었다는 사실은 실제 복권 구매 또는 도박 참여에 필요한 법적 자격을 증명하지 않습니다.</p>
+
+<h3>10.5 연령 확인과 개인정보 처리 동의</h3>
+
+<p>연령 확인과 광고 관련 개인정보 처리 동의는 서로 구분되는 사항입니다.</p>
+
+<p>성인 여부 확인만으로 별도로 요구되는 광고 관련 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+
+<h3>10.6 보호자 및 법정대리인</h3>
+
+<p>보호자 또는 법정대리인은 Android 및 Google Play에서 지원하는 보호자 설정을 이용할 수 있습니다.</p>
+
+<p>아동 또는 미성년자의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제16조의 개발자 연락처를 통해 문의할 수 있습니다.</p>
+
+<p>개발자는 적용 가능한 법령 및 플랫폼 요구사항에 따라 필요한 보호 및 삭제 조치를 검토합니다.</p>
+
+<p>Google Play 가족 정책이 적용되는 경우 관련 광고 SDK, 광고 콘텐츠, 개인정보 처리 및 보호자 관련 요구사항을 별도로 준수해야 합니다. 연령 관련 보호 조치만으로 모든 가족 정책 및 콘텐츠 등급 요구사항이 충족되는 것은 아닙니다.</p>
+
+<h3>10.7 관련 공식 안내</h3>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+</ul>
+</section>
+
+<!-- 11. NON-AFFILIATION -->
+
+<section class="card" id="ko-11">
+<h2>11. 공식 기관 비제휴 및 참고용 도구 안내</h2>
+
+<h3>11.1 공식 기관과의 구분</h3>
+
+<div class="box">
+<ul>
+  <li>본 앱은 대한민국 정부, 동행복권 또는 기타 복권 운영기관의 공식 앱이 아닙니다.</li>
+  <li>해당 기관과 공식적으로 제휴하거나 후원 또는 승인을 받은 앱이 아닙니다.</li>
+  <li>본 앱은 JCraft Studio가 독립적으로 개발한 참고용 유틸리티입니다.</li>
+  <li>공식 복권 정보 및 당첨 결과는 해당 복권 운영기관의 공식 자료를 통해 확인하시기 바랍니다.</li>
+</ul>
+<p><a href="https://www.dhlottery.co.kr" target="_blank" rel="noopener noreferrer">동행복권 공식 웹사이트</a></p>
+</div>
+
+<h3>11.2 실제 복권 및 도박 서비스 비해당</h3>
+
+<p>본 앱은 다음과 같은 실제 금전 거래 또는 도박 서비스를 제공하거나 중개하지 않습니다.</p>
+
+<ul>
+  <li>실제 복권 판매 및 구매 대행</li>
+  <li>복권 구매를 위한 결제 처리</li>
+  <li>온라인 도박 및 실제 금전 베팅</li>
+  <li>도박 계정 개설 및 거래 중개</li>
+  <li>금전 입금, 출금 또는 보관</li>
+  <li>복권 당첨금 지급 및 수령 대행</li>
+  <li>복권 구매 자격 또는 당첨금 수령 자격 인증</li>
+</ul>
+
+<p>본 앱은 복권 구매 또는 도박 참여를 권유하기 위한 서비스가 아닙니다.</p>
+
+<h3>11.3 번호 생성 및 통계 정보의 한계</h3>
+
+<p>앱에서 제공하는 번호 생성 및 통계 기능은 이용자의 편의를 위한 참고 자료입니다.</p>
+
+<p>과거 번호 출현 빈도, 통계적 패턴 또는 특정 번호 조합은 미래의 복권 당첨 결과를 예측하거나 보장하지 않습니다.</p>
+
+<p>공정하고 독립적으로 이루어지는 추첨에서는 과거에 특정 번호가 자주 또는 적게 출현했다는 사실만으로 해당 번호의 미래 당첨 가능성이 높아진다고 판단할 수 없습니다.</p>
+
+<p>통계 자료는 자료의 기준일, 집계 방식, 입력 데이터 또는 갱신 상태에 따라 실제 공식 정보와 차이가 발생할 수 있습니다.</p>
+
+<p>앱에서 제공하는 번호 및 통계는 공식적인 당첨 인증서, 복권 구매 증빙 또는 당첨금 지급 자격을 증명하는 자료가 아닙니다.</p>
+
+<div class="warning">
+<strong>당첨 및 금전적 수익 비보장</strong>
+<p>개발자는 특정 번호의 당첨, 당첨 확률 증가, 복권 구매 비용의 회수 또는 어떠한 금전적 수익도 보장하지 않습니다.</p>
+<p>공식 당첨 결과 및 복권 관련 법적 요건은 반드시 해당 운영기관의 공식 자료를 통해 확인하시기 바랍니다.</p>
+</div>
+</section>
+
+<!-- 12. LIABILITY -->
+
+<section class="card" id="ko-12">
+<h2>12. 책임의 제한</h2>
+
+<p>본 앱에서 제공하는 번호 생성 결과, 통계 및 기타 참고 정보는 이용자의 편의를 위한 자료입니다.</p>
+
+<p>개발자는 정보의 정확성과 최신성 및 앱의 안정성을 유지하기 위해 노력하지만 모든 정보의 완전성, 실시간 갱신, 모든 기기에서의 오류 없는 작동 또는 특정 결과를 보장하지 않습니다.</p>
+
+<p>자료의 갱신 지연, 통계 계산 오류, 잘못된 입력, 기기 저장소 오류 또는 외부 서비스 장애 등으로 정보에 차이가 발생할 수 있습니다.</p>
+
+<p>기기 분실, 앱 데이터 초기화 또는 앱 제거 등으로 저장된 번호 및 기록이 손실될 수 있습니다.</p>
+
+<p>번호 생성 결과나 통계 정보는 실제 복권 구매 및 금전적 의사결정을 위한 전문적인 자문을 대체하지 않습니다.</p>
+
+<p>앱 정보에 대한 의존, 기록 손실 또는 이용자가 독립적으로 수행한 금전 거래 등으로 발생하는 손해에 관한 책임은 적용 법령 및 구체적인 발생 원인에 따라 판단됩니다.</p>
+
+<p>본 조항은 관련 법령상 제한하거나 배제할 수 없는 개발자의 책임, 개인정보 보호 의무 또는 이용자의 법적 권리를 제한하거나 면제하지 않습니다.</p>
+</section>
+
+<!-- 13. INTELLECTUAL PROPERTY -->
+
+<section class="card" id="ko-13">
+<h2>13. 저작권 및 지식재산권</h2>
+
+<p>개발자가 독자적으로 제작한 프로그램 코드, 사용자 인터페이스, 디자인, 아이콘, 문구 및 기타 창작 콘텐츠에 관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+
+<p>관련 법령 및 적용 라이선스에서 허용하는 경우를 제외하고 자체 제작 콘텐츠의 무단 복제, 재배포 또는 상업적 이용은 지식재산권 침해에 해당할 수 있습니다.</p>
+
+<p>개발자는 이용자가 생성하거나 저장한 일반적인 번호 조합 및 개인적인 기록 자체에 대한 독점적 소유권을 주장하지 않습니다.</p>
+
+<p>공식 복권 추첨 결과, 일반적인 통계 계산 공식 및 외부 기관이 제공하는 자료 자체에 대한 독점적 소유권을 주장하지 않습니다.</p>
+
+<p>외부 데이터, 제3자 저작물, 상표 및 로고에는 해당 권리자의 권리와 적용되는 이용 조건 및 라이선스가 적용됩니다.</p>
+
+<p>Flutter, Android, Google, Google Play, Unity, Unity LevelPlay, Meta, 동행복권 및 기타 제3자 기술과 상표는 각각의 정당한 권리자에게 귀속됩니다.</p>
+
+<p>지식재산권 침해 가능성이 제기되는 경우 제16조의 개발자 연락처를 통해 문의할 수 있으며 개발자는 관련 내용을 검토하고 필요한 조치를 취할 수 있습니다.</p>
+</section>
+
+<!-- 14. USER RIGHTS -->
+
+<section class="card" id="ko-14">
+<h2>14. 이용자의 권리 및 문의</h2>
+
+<p>이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 판매, 공유 및 타기팅 광고에 대한 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>개발자가 실제로 처리하거나 보유하는 개인정보에 관한 권리 행사는 제16조에 명시된 개발자 연락처를 이용하시기 바랍니다.</p>
+
+<p>개발자는 이용자의 기기에만 저장된 번호 생성 기록 및 설정을 원격으로 열람하거나 수정하거나 삭제할 수 없습니다.</p>
+
+<p>이용자는 앱에서 지원하는 삭제 기능 또는 Android 앱 데이터 관리 기능을 통해 로컬 데이터를 직접 삭제할 수 있습니다.</p>
+
+<p>Unity 및 Meta에서 독립적으로 처리하는 정보에 대해서는 각 제공업체의 개인정보처리방침과 개인정보 보호 요청 절차를 참고하시기 바랍니다.</p>
+
+<p>이러한 제한은 관련 법령에 따른 개발자의 개인정보 보호 의무를 배제하지 않습니다.</p>
+</section>
+
+<!-- 15. CHANGES -->
+
+<section class="card" id="ko-15">
+<h2>15. 개인정보처리방침의 변경</h2>
+
+<p>본 개인정보처리방침은 다음 사항의 변경에 따라 개정될 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 보호 관련 법령</li>
+  <li>Google Play 정책 및 플랫폼 요구사항</li>
+  <li>번호 생성 및 통계 확인 기능</li>
+  <li>로컬 데이터 저장 및 삭제 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>앱 권한 및 제3자 서비스 구성</li>
+</ul>
+
+<p>개정된 개인정보처리방침은 본 웹페이지에 게시하고 최종 수정일을 갱신합니다.</p>
+
+<p>관련 법령에서 요구하는 경우 중요한 변경사항에 대한 추가 안내 또는 별도의 동의 절차를 제공합니다.</p>
+
+<p>실제 개인정보 처리 방식, 앱 권한 및 광고 SDK 구성이 변경되는 경우 Google Play 데이터 보안 공개 내용도 실제 앱 구성에 맞게 검토하고 갱신합니다.</p>
+
+<div class="box">
+<strong>개정 이력</strong>
+<p>이전 수정일: 2026년 11월 5일</p>
+<p><strong>최종 수정일: 2026년 12월 7일</strong></p>
+</div>
+
+<p>본 개정에서는 Unity LevelPlay 및 Meta Audience Network 광고 구성, 보상형 광고 제거, Google Play Age Signals API, 번호 생성 기록 및 통계 이용 기록의 목적 외 사용 제한과 공식 기관 비제휴에 관한 내용을 반영했습니다.</p>
+</section>
+
+<!-- 16. DEVELOPER -->
+
+<section class="card" id="ko-16">
+<h2>16. 개발자 정보</h2>
+
+<div class="box">
+<p><strong>개발자:</strong> JCraft Studio</p>
+<p><strong>서비스:</strong> Android 번호 생성 및 통계 확인 유틸리티</p>
+<p><strong>플랫폼:</strong> Google Play (Android)</p>
+<p><strong>문의:</strong> Google Play 스토어의 해당 앱 등록정보에 게시된 JCraft Studio 개발자 연락처</p>
+</div>
+
+<p>개인정보 보호 관련 문의, 데이터 삭제 요청, 개인정보 보호 권리 행사 및 앱 이용 관련 문의는 Google Play 스토어에 게시된 개발자 연락처를 이용하시기 바랍니다.</p>
+
+<p>이용자가 문의 과정에서 자발적으로 제공하는 연락처, 문의 내용 및 첨부파일은 문의 대응 및 관련 법적 의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+<p>문의 과정에서 제공된 정보는 광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+
+<p>문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는 관련 법령에 따른 보존 의무가 있는 경우를 제외하고 적절하게 삭제하도록 노력합니다.</p>
+
+<div class="notice">
+<strong>문의 시 개인정보 보호 안내</strong>
+<p>주민등록번호, 금융 계좌번호, 결제 카드번호, 복권 구매 인증정보 또는 불필요한 개인정보를 개발자에게 전송하지 마시기 바랍니다.</p>
+<p>앱 오류를 설명할 때는 가능한 한 개인정보가 제거된 스크린샷을 사용하시기 바랍니다.</p>
+<p>개발자 연락처는 앱 기능 및 개인정보 보호 관련 문의를 위한 것이며 복권 구매, 당첨 예측, 당첨금 지급, 도박 또는 금융 상담 서비스를 제공하지 않습니다.</p>
+</div>
+
+<p>본 개인정보처리방침에는 대한민국의 관련 법령 및 앱이 제공되는 국가와 지역에서 강제적으로 적용되는 개인정보 보호법과 소비자 보호법이 적용될 수 있습니다.</p>
+
+<p class="muted">본 방침은 관련 법령에서 보장하는 이용자의 권리를 제한하지 않습니다.</p>
+
+<a class="top-link" href="#top">페이지 위로 이동</a>
+</section>
+
+</div>
+
+<!-- ========================================= -->
+<!-- ENGLISH PRIVACY POLICY                    -->
+<!-- ========================================= -->
+
+<div id="en" lang="en">
+
+<section class="card">
+<h2>Privacy Policy Overview</h2>
+
+<p><strong>JCraft Studio</strong> (the "Developer", "we", "us", or "our") independently develops and operates this number generation and statistics application (the "App") and respects the privacy of its users.</p>
+
+<div class="warning">
+<strong>Important Notice and Non-Affiliation</strong>
+<ul>
+  <li>The App is not an official application of the Korean government, Donghaeng Lottery, or any other lottery operator.</li>
+  <li>The App is not officially affiliated with, sponsored by, or endorsed by these organizations.</li>
+  <li>The App is a reference utility for number generation and statistical information.</li>
+  <li>It does not provide actual lottery sales, purchasing services, payment processing, real-money betting, or prize payments.</li>
+  <li>Generated numbers and statistical information do not guarantee lottery winnings or financial returns.</li>
+  <li>Official lottery information and winning results should be verified through the relevant operator's official resources.</li>
+</ul>
+<p>Official information: <a href="https://www.dhlottery.co.kr" target="_blank" rel="noopener noreferrer">Donghaeng Lottery Official Website</a></p>
+</div>
+
+<div class="notice">
+<strong>Privacy Summary</strong>
+<ul>
+  <li>No separate registration or login is required.</li>
+  <li>Number combinations, generation history, and preferences may be stored locally.</li>
+  <li>The Developer does not operate a separate server to collect these records.</li>
+  <li>The current advertising configuration uses Meta Audience Network through Unity LevelPlay for banner and interstitial advertisements.</li>
+  <li>Rewarded advertisements are not included in the current configuration.</li>
+  <li>Number generation records and personal statistics usage history are not used for advertising targeting or commercial profiling.</li>
+  <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+  <li>Age information is not directly provided to advertising networks.</li>
+  <li>Age information is not used for advertising, marketing, profiling, or analytics.</li>
+</ul>
+</div>
+</section>
+
+<section class="card toc-box">
+<h2>Contents</h2>
+<ol class="toc">
+  <li><a href="#en-1">Overview</a></li>
+  <li><a href="#en-2">Information Collection</a></li>
+  <li><a href="#en-3">Local Data Storage</a></li>
+  <li><a href="#en-4">Advertising and Third-Party Services</a></li>
+  <li><a href="#en-5">Advertising Identifiers and Privacy Choices</a></li>
+  <li><a href="#en-6">Purposes of Processing</a></li>
+  <li><a href="#en-7">Data Retention and Deletion</a></li>
+  <li><a href="#en-8">Data Security</a></li>
+  <li><a href="#en-9">International Processing and Disclosure</a></li>
+  <li><a href="#en-10">Children and Age Signals</a></li>
+  <li><a href="#en-11">Non-Affiliation and Reference Disclaimer</a></li>
+  <li><a href="#en-12">Limitation of Liability</a></li>
+  <li><a href="#en-13">Copyright and Intellectual Property</a></li>
+  <li><a href="#en-14">User Rights and Privacy Inquiries</a></li>
+  <li><a href="#en-15">Changes to This Privacy Policy</a></li>
+  <li><a href="#en-16">Developer Information</a></li>
+</ol>
+</section>
+
+<!-- 1. OVERVIEW -->
+
+<section class="card" id="en-1">
+<h2>1. Overview</h2>
+
+<p>This Privacy Policy explains the collection, use, disclosure, retention, and deletion of personal and device-related information, as well as applicable user privacy rights.</p>
+
+<p>The App is a reference utility for generating lottery numbers, viewing generated number combinations, managing number records, and viewing statistical information.</p>
+
+<p>No separate registration, login, or Developer-operated online user account is required.</p>
+
+<p>The Developer seeks to minimize personal information processing required for core functionality and designs the App to manage generated or saved number combinations and preferences locally.</p>
+
+<p>Third-party SDKs providing advertising and Google Play platform functionality may process technical information necessary for their respective services.</p>
+</section>
+
+<!-- 2. INFORMATION COLLECTION -->
+
+<section class="card" id="en-2">
+<h2>2. Information Collection</h2>
+
+<h3>2.1 Information Processed by the App</h3>
+
+<p>Depending on supported functionality, App versions, and user selections, the following information may be processed.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Information processed by the App">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing Method</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Number generation conditions and preferences</td><td>Providing number generation functionality</td><td>Local processing</td></tr>
+<tr><td>Generated number combinations</td><td>Displaying and managing results</td><td>Local processing and storage</td></tr>
+<tr><td>Saved numbers and usage records</td><td>Reviewing previous records</td><td>Local storage</td></tr>
+<tr><td>Statistics-related data</td><td>Displaying statistical information</td><td>Processing according to supported App functionality</td></tr>
+<tr><td>Language and App preferences</td><td>Maintaining user settings</td><td>Local storage</td></tr>
+<tr><td>Ad display times and frequency-control state</td><td>Reducing excessive advertising</td><td>Necessary local processing</td></tr>
+<tr><td>Advertising-related technical information</td><td>Ad delivery and measurement</td><td>Advertising service processing</td></tr>
+<tr><td>Age-related information</td><td>Legal compliance and age-appropriate experiences</td><td>Necessary local processing</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>2.2 Personal Information Not Directly Required</h3>
+
+<p>The Developer does not directly require or collect the following information in a separate user account database to provide core number generation and statistical functionality:</p>
+
+<ul>
+  <li>Real names, email addresses, and telephone numbers.</li>
+  <li>Government-issued identification numbers.</li>
+  <li>Residential addresses and precise GPS locations.</li>
+  <li>Bank account numbers and financial account credentials.</li>
+  <li>Payment card numbers and actual payment information.</li>
+  <li>Lottery purchasing accounts and login credentials.</li>
+  <li>Actual lottery purchase histories and prize payment information.</li>
+  <li>Gambling accounts, betting records, and financial transaction information.</li>
+  <li>Contact lists, personal photographs, and biometric identifiers.</li>
+</ul>
+
+<p>However, IP addresses, advertising identifiers, and certain online identifiers may constitute personal information under applicable laws and may be processed by advertising SDKs.</p>
+
+<h3>2.3 Protection of Number Generation and Statistical Information</h3>
+
+<div class="notice">
+<strong>Restrictions on Other Uses of Number Generation Data</strong>
+<ul>
+  <li>No direct provision of generated numbers or saved number combinations to advertising SDKs.</li>
+  <li>No advertising targeting based on number generation records or personal statistics usage history.</li>
+  <li>No commercial inference of actual lottery purchasing or gambling behavior from number generation records.</li>
+  <li>No commercial profiling of users' assets, income, purchasing power, or betting likelihood.</li>
+  <li>No provision of number generation records to lottery sellers or gambling operators for marketing purposes.</li>
+  <li>No sale or rental of number generation records or personal preferences.</li>
+  <li>No AI model training or commercial data product development using users' personal number records.</li>
+  <li>No combination of age information and number generation records to create commercial user profiles.</li>
+</ul>
+</div>
+
+<p>Generating particular numbers or viewing statistical information does not establish that a user has purchased lottery tickets or participated in gambling.</p>
+</section>
+
+<!-- 3. LOCAL STORAGE -->
+
+<section class="card" id="en-3">
+<h2>3. Local Data Storage</h2>
+
+<p>Generated or saved number combinations, usage records, language preferences, and supported App settings may be stored locally on users' devices.</p>
+
+<div class="box">
+<ul>
+  <li><strong>Purpose:</strong> Viewing generated numbers, managing records, and maintaining preferences.</li>
+  <li><strong>Storage location:</strong> App-specific storage on the user's device.</li>
+  <li><strong>Retention:</strong> For as long as necessary for supported functionality or until deleted by users or removed with App data.</li>
+  <li><strong>Deletion:</strong> Supported in-App deletion features or Android application data-management controls.</li>
+</ul>
+</div>
+
+<p>The Developer does not automatically upload generated number combinations or records to its own servers or remotely access their contents.</p>
+
+<p>Recent ad display times and related local state may be stored to manage advertising frequency.</p>
+
+<p>Age confirmation status necessary for age-appropriate safeguards may be processed locally on a limited basis.</p>
+
+<p>Such age-related information is not combined with number generation records or user preferences to create commercial databases.</p>
+
+<p>Uninstalling the App generally removes private App storage. However, Android backup and restoration settings may retain or restore some information.</p>
+</section>
+
+<!-- 4. ADVERTISING -->
+
+<section class="card" id="en-4">
+<h2>4. Advertising and Third-Party Services</h2>
+
+<h3>4.1 Advertising Configuration</h3>
+
+<p>The current advertising-enabled configuration uses the following services to support free App operation and ongoing maintenance.</p>
+
+<div class="box">
+<strong>Unity LevelPlay</strong>
+<p>An advertising mediation platform supporting advertisement requests, advertising network integration, advertisement management, and ordinary performance measurement.</p>
+</div>
+
+<div class="box">
+<strong>Meta Audience Network</strong>
+<p>The sole configured advertising delivery network described in this revised Privacy Policy. It supports ad delivery, measurement, security, and fraud prevention.</p>
+</div>
+
+<p>Unity Ads, ironSource Ads, Unity AdQuality, and rewarded advertisements are not included in the current advertising configuration.</p>
+
+<h3>4.2 Advertising Formats and Display</h3>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>Banner advertisements may appear in supported advertising areas. Interstitial advertisements may appear at natural functional transitions when applicable display conditions are satisfied.</p>
+
+<p>Minimum advertising intervals and local frequency-control rules may be applied to reduce excessive advertisement displays.</p>
+
+<p>Expiration of an advertising interval does not automatically trigger or guarantee an advertisement.</p>
+
+<p>Actual advertisement availability depends on ad readiness, network connectivity, privacy choices, age-related safeguards, and applicable requirements.</p>
+
+<div class="notice">
+<strong>Separation of Advertising and Core Functionality</strong>
+<p>If advertisements are unavailable, requests fail, or advertising is restricted, core number generation and statistical functionality is designed to remain available, subject to applicable laws and platform eligibility requirements.</p>
+<p>The current advertising configuration does not provide rewarded feature unlocks or rewarded advertising exemptions.</p>
+</div>
+
+<h3>4.3 Information Processed by Advertising Services</h3>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Advertising-related information">
+<table>
+<thead>
+<tr>
+  <th scope="col">Category</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Advertising identifiers</td><td>Android Advertising ID and permitted identifiers</td><td>Ad delivery and measurement</td></tr>
+<tr><td>Device information</td><td>Device model, manufacturer, operating system, and language</td><td>Operations and compatibility</td></tr>
+<tr><td>Network information</td><td>IP addresses and connectivity</td><td>Ad delivery and security</td></tr>
+<tr><td>Approximate location</td><td>Region inferred from IP addresses</td><td>Advertising and operations</td></tr>
+<tr><td>App information</td><td>App identifiers, versions, and SDK information</td><td>Service operations</td></tr>
+<tr><td>Advertising events</td><td>Requests, impressions, clicks, and interactions</td><td>Measurement and frequency management</td></tr>
+<tr><td>Diagnostics</td><td>Errors, crashes, and performance information</td><td>Troubleshooting and stability</td></tr>
+<tr><td>Security information</td><td>Invalid traffic and abnormal advertising activity</td><td>Fraud prevention</td></tr>
+<tr><td>Privacy choices</td><td>Consent and processing restriction status, where applicable</td><td>Respecting user choices</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These are examples of information that may be processed according to SDK configurations. Not every category is necessarily processed on every device.</p>
+
+<p>Actual processing may vary according to SDK versions, device settings, geographic regions, privacy choices, and applicable laws.</p>
+
+<h3>4.4 Advertising Data Processing Purposes</h3>
+
+<ul>
+  <li>Requesting and delivering advertisements.</li>
+  <li>Measuring and reporting ordinary advertising performance.</li>
+  <li>Managing advertising frequency.</li>
+  <li>Advertising personalization where permitted by applicable laws and policies.</li>
+  <li>Preventing advertising fraud and invalid traffic.</li>
+  <li>Maintaining service stability and security.</li>
+  <li>Compliance with applicable legal obligations.</li>
+</ul>
+
+<p>These purposes concern ordinary advertising-related technical information and do not apply to Google Play Age Signals information.</p>
+
+<h3>4.5 Separation of Number Generation Records and Advertising Data</h3>
+
+<div class="notice">
+<strong>Information Not Directly Provided to Advertising SDKs</strong>
+<ul>
+  <li>Lottery numbers generated by users.</li>
+  <li>Saved number combinations and generation records.</li>
+  <li>Number generation conditions and personal selections.</li>
+  <li>Personal statistics viewing and usage records.</li>
+  <li>Google Play Age Signals information and age confirmation status.</li>
+</ul>
+<p>The Developer does not directly provide this information to Unity LevelPlay, Meta Audience Network, or other advertising networks, or use it for advertising targeting, personalized advertisement selection, marketing, tracking, commercial profiling, or AI model training.</p>
+</div>
+
+<p>The Developer does not instruct advertising services to select particular lottery, casino, sports betting, or financial product advertisements based on users' number generation records.</p>
+
+<p>The Developer may access ordinary aggregated advertising performance and revenue reports but does not combine those reports with individual number generation records, personal statistics usage history, or age information.</p>
+
+<h3>4.6 Official Third-Party Privacy Resources</h3>
+
+<div class="box">
+<strong>Unity LevelPlay</strong>
+<p>Purpose: Advertising mediation, management, and performance measurement.</p>
+<ul>
+  <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></li>
+</ul>
+</div>
+
+<div class="box">
+<strong>Meta Audience Network</strong>
+<p>Purpose: Advertisement delivery, measurement, security, and fraud prevention.</p>
+<ul>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+  <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+</ul>
+</div>
+
+<div class="box">
+<strong>Google Play and Android</strong>
+<p>Purpose: App distribution, platform functionality, and age-related safeguards.</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+</ul>
+</div>
+
+<h3>4.7 Previous Versions and Advertising-Disabled Configurations</h3>
+
+<p>Previous App versions used advertising configurations involving Unity LevelPlay, Unity Ads, and ironSource Ads.</p>
+
+<p>Previous versions may have included rewarded advertisements. Users continuing to use those versions may remain subject to the information processing practices of the advertising services included in those versions.</p>
+
+<p>The current advertising configuration described in this revised Policy uses only Meta Audience Network through Unity LevelPlay for banner and interstitial advertising.</p>
+
+<p>Advertising-disabled configurations may be designed to restrict application-initiated advertising SDK initialization calls, advertisement requests, and advertisement displays.</p>
+
+<p>Actual SDK inclusion, independent SDK initialization, and network communications depend on the technical configuration of the relevant release.</p>
+</section>
+
+<!-- 5. ADVERTISING PRIVACY CHOICES -->
+
+<section class="card" id="en-5">
+<h2>5. Advertising Identifiers and Privacy Choices</h2>
+
+<p>Users may reset or delete advertising identifiers and manage supported advertising personalization choices through Android privacy settings.</p>
+
+<p>Available settings and controls may vary by device manufacturer, Android version, and geographic region.</p>
+
+<p>Advertising services may provide personalized or non-personalized advertisements depending on applicable laws, privacy choices, consent status, and advertising configurations.</p>
+
+<p>Deleting an advertising identifier or restricting personalized advertising does not necessarily prevent all advertisements or all processing of advertising-related technical information.</p>
+
+<p>Where applicable laws or platform requirements require separate advertising consent, opt-out, or processing restriction mechanisms, those requirements and user choices must be respected.</p>
+
+<p>App installation, reading this Policy, or confirmation of adult status does not itself satisfy separately required legal consent procedures.</p>
+</section>
+
+<!-- 6. PROCESSING PURPOSES -->
+
+<section class="card" id="en-6">
+<h2>6. Purposes of Processing</h2>
+
+<p>Depending on the relevant information category, the App and associated third-party services may process information to the extent necessary for:</p>
+
+<ul>
+  <li>Generating numbers and displaying generated results.</li>
+  <li>Managing saved number combinations and usage records.</li>
+  <li>Providing statistical information.</li>
+  <li>Maintaining language preferences and user settings.</li>
+  <li>Delivering banner and interstitial advertisements.</li>
+  <li>Ordinary advertising measurement and frequency management.</li>
+  <li>Technical troubleshooting and service stability.</li>
+  <li>Preventing advertising fraud, abuse, and security threats.</li>
+  <li>Legal compliance and age-appropriate App experiences.</li>
+</ul>
+
+<p>Not every information category is used for every listed purpose. Number generation information, advertising-related technical information, and age-related information are processed for distinct purposes.</p>
+
+<p>Number generation records and personal statistics usage history are processed for user-requested functionality and not for advertising targeting or commercial analysis.</p>
+
+<p>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences as described in Section 10.</p>
+
+<p>Depending on information types and applicable laws, legal bases may include providing user-requested functionality, compliance with legal obligations, legally permitted legitimate interests, or user consent.</p>
+</section>
+
+<!-- 7. RETENTION AND DELETION -->
+
+<section class="card" id="en-7">
+<h2>7. Data Retention and Deletion</h2>
+
+<h3>7.1 Local Data Retention</h3>
+
+<p>Number generation records, saved number combinations, and preferences may remain locally for as long as necessary for supported functionality or until deleted by users.</p>
+
+<p>The Developer does not operate a separate user database for collecting or retaining these records.</p>
+
+<p>Age-related information processing is limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</p>
+
+<h3>7.2 Local Data Deletion</h3>
+
+<ul>
+  <li>Supported in-App number and record deletion functionality.</li>
+  <li>Supported preference reset functionality.</li>
+  <li>Clearing App data through Android settings.</li>
+  <li>Uninstalling the App.</li>
+</ul>
+
+<p>Clearing cache alone may not remove all number records or preferences.</p>
+
+<p>Uninstalling the App generally removes private App storage. However, Android backup and restoration settings may retain or restore some information.</p>
+
+<p>Independently saved screenshots, copied numbers, or information shared with external services may remain after uninstallation and may need to be deleted separately.</p>
+
+<h3>7.3 Third-Party Data</h3>
+
+<p>Retention periods and deletion procedures for information processed by Unity, Meta, Google, and related providers depend on their respective privacy policies, service configurations, and applicable laws.</p>
+
+<p>Clearing App data or uninstalling the App does not automatically delete information already processed or retained by third-party services.</p>
+
+<h3>7.4 User Accounts and Data Recovery</h3>
+
+<p>Because the App does not create separate Developer-operated user accounts, it does not provide an independent account deletion procedure.</p>
+
+<p>The Developer cannot remotely access or recover number generation records or preferences stored exclusively on users' devices.</p>
+</section>
+
+<!-- 8. SECURITY -->
+
+<section class="card" id="en-8">
+<h2>8. Data Security</h2>
+
+<h3>8.1 Security Measures</h3>
+
+<p>The Developer seeks to minimize unnecessary personal information processing and permission requests and maintain reasonable technical and organizational safeguards against unnecessary external transmission of core App data.</p>
+
+<p>Local data may be managed using Android app-specific storage, access controls, and supported system security mechanisms.</p>
+
+<p>Local storage alone does not guarantee that all information is separately encrypted.</p>
+
+<p>Third-party advertising data transmission and security measures are governed by the relevant providers' technical and organizational safeguards and policies.</p>
+
+<p>No electronic storage method or Internet communication can guarantee complete security.</p>
+
+<p>Users are encouraged to use device screen locks and maintain current operating system and App updates.</p>
+
+<h3>8.2 App Permissions and System Capabilities</h3>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="App permissions and purposes">
+<table>
+<thead>
+<tr>
+  <th scope="col">Permission or Capability</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>android.permission.INTERNET</code></td><td>Advertising and necessary platform communications.</td></tr>
+<tr><td><code>android.permission.ACCESS_NETWORK_STATE</code></td><td>Network connectivity checks.</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Advertising identifier access where permitted by applicable laws and policies.</td></tr>
+<tr><td>App-specific local storage</td><td>Storing number generation records and preferences.</td></tr>
+<tr><td>Google Play platform functionality</td><td>App distribution and age-related safeguards.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These are examples of permissions and system capabilities that may be used. Actual inclusion depends on App versions and SDK configurations.</p>
+
+<p>Core number generation functionality does not require access to cameras, microphones, contacts, financial accounts, or precise GPS locations.</p>
+
+<h3>8.3 Privacy Policy Webpage</h3>
+
+<p>This webpage uses browser Local Storage, where available, to remember the selected Korean or English display language.</p>
+
+<p>The storage key is <code>lottery_statistics_privacy_language</code> and is used solely to maintain the selected display language.</p>
+
+<p>Language preferences are not used for advertising targeting, tracking, or commercial analytics.</p>
+
+<p>This HTML document itself does not include separate advertisements or visitor-tracking analytics scripts.</p>
+
+<p>Users may remove stored language preferences by clearing browser site data.</p>
+
+<p>The hosting provider may independently process IP addresses and related access information for webpage delivery and security.</p>
+</section>
+
+<!-- 9. INTERNATIONAL PROCESSING -->
+
+<section class="card" id="en-9">
+<h2>9. International Data Processing and Third-Party Disclosure</h2>
+
+<h3>9.1 Information Sharing and Sale</h3>
+
+<p>The Developer does not sell or rent users' number generation records, saved number combinations, personal preferences, or age information, or directly disclose such information to third parties for advertising purposes.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Third-party processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Service or Recipient</th>
+  <th scope="col">Information and Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Unity LevelPlay</td><td>Advertising mediation and related technical information.</td></tr>
+<tr><td>Meta Audience Network</td><td>Advertisement delivery, measurement, and fraud prevention.</td></tr>
+<tr><td>Google Play and Android</td><td>App distribution, platform functionality, and age signal provision.</td></tr>
+<tr><td>User-selected external services</td><td>Information independently copied or shared by users.</td></tr>
+<tr><td>Competent authorities</td><td>Information actually possessed by the Developer to the extent necessary to comply with lawful requests.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Advertising-related technical information may be shared with relevant advertising partners and technology service providers according to their respective privacy policies and applicable laws.</p>
+
+<p>In certain jurisdictions, disclosure of advertising identifiers or similar information may constitute a sale, sharing, or targeted advertising under applicable law. Relevant opt-out or restriction rights may apply.</p>
+
+<h3>9.2 International Data Processing</h3>
+
+<p>Unity, Meta, Google, and related global service providers may process or retain technical information necessary for their services outside users' countries of residence.</p>
+
+<p>Advertising identifiers, IP addresses, device information, and advertising-related technical information may be processed through global service infrastructure.</p>
+
+<p>Specific processing locations, transfer arrangements, retention periods, and safeguards depend on actual service configurations and the respective providers' privacy resources.</p>
+
+<p>The Developer does not internationally transmit number generation records or Google Play Age Signals information for storage on a separate Developer-operated server.</p>
+
+<p>Where applicable laws require separate international transfer notices, consent, or safeguards, those requirements apply.</p>
+
+<h3>9.3 External Advertisements and Websites</h3>
+
+<p>Selecting third-party advertisements or official information links may open external websites or applications.</p>
+
+<p>External services operate under their respective privacy policies, terms of service, and security practices. They may process technical information such as connection IP addresses.</p>
+
+<p>External advertisements or official information references do not represent lottery purchasing recommendations, encouragement of gambling, quality guarantees, or affiliations by the Developer.</p>
+</section>
+
+<!-- 10. AGE SIGNALS -->
+
+<section class="card" id="en-10">
+<h2>10. Children's Privacy and Age-Related Safeguards</h2>
+
+<p>The App is a reference utility for number generation and statistical information and is not designed or operated primarily for children under the age of 13.</p>
+
+<p>The Developer does not knowingly collect personal information directly from children under 13.</p>
+
+<p>Additional safeguards may apply according to the actual target audience, content rating, distribution regions, Google Play policies, and applicable laws.</p>
+
+<h3>10.1 Google Play Age Signals API</h3>
+
+<p>The App may use the Google Play Age Signals API to support legal compliance and age-appropriate App experiences.</p>
+
+<p>Age ranges, age-related status, and related signals supplied through Google Play are processed locally to the extent necessary for these purposes.</p>
+
+<p>Signal availability and contents may depend on geographic regions, Google Play account status, platform settings, and applicable laws.</p>
+
+<p>The Developer does not directly request exact dates of birth, government identification numbers, identity documents, or photographs of identity documents for age confirmation.</p>
+
+<p>Number generation records and personal statistics usage history are not used to infer users' actual ages or identities.</p>
+
+<h3>10.2 Age Confirmation and Protective Measures</h3>
+
+<p>The App is designed to apply age-related safeguards for underage users to the extent permitted by applicable laws and platform requirements.</p>
+
+<p>When a user is identified as under 18, or required age confirmation cannot be completed, the App is designed to restrict the following while applicable safeguards remain in effect:</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner and interstitial advertisement requests.</li>
+  <li>Banner and interstitial advertisement displays.</li>
+</ul>
+
+<p>Necessary safeguards are also designed to apply while age confirmation is pending, when age signals are unavailable, or when an age confirmation error occurs.</p>
+
+<p>Where Google Play age confirmation is unavailable, self-reported adult confirmation may be requested only where permitted by applicable laws and platform requirements.</p>
+
+<p>Self-reported confirmation does not replace legally required age verification or parental approval procedures.</p>
+
+<p>Where age confirmation is not required, safeguards are applied according to applicable laws, platform requirements, and protective App settings.</p>
+
+<div class="notice">
+<strong>Core Functionality During Advertising Restrictions</strong>
+<p>When age confirmation is incomplete or advertising is restricted, core number generation and statistical functionality is designed to remain available, subject to applicable laws, content ratings, and platform eligibility requirements.</p>
+</div>
+
+<h3>10.3 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals Processing Principles</strong>
+<p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+<p>Age signals are not used as advertising service inputs, advertising targeting criteria, or monetization optimization data.</p>
+<p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+</div>
+
+<ul>
+  <li>No transmission of age information to a separate Developer-operated server.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No provision of age information to lottery operators, lottery sellers, or gambling operators for marketing purposes.</li>
+  <li>No disclosure of age information to other third parties except where required by applicable law.</li>
+  <li>No use for advertising targeting or personalized advertisement selection.</li>
+  <li>No use for marketing, tracking, or user profiling.</li>
+  <li>No use for general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or performance analysis.</li>
+  <li>No commercial optimization of advertising placement, frequency, or profitability.</li>
+  <li>No sale, rental, or distribution of age information as commercial data products.</li>
+  <li>No combination of age information with number generation records or statistics usage history to create commercial user profiles.</li>
+  <li>No commercial analysis of lottery purchasing behavior, gambling tendencies, purchasing power, or financial status using age information.</li>
+  <li>No modification or manipulation of number generation algorithms, number combinations, or generated results using age information.</li>
+  <li>No manipulation of statistical results, number occurrence frequencies, or displayed winning probability information using age information.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+  <li>No use as proof of legal identity, lottery purchasing eligibility, gambling eligibility, or parental consent.</li>
+  <li>Processing limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</li>
+</ul>
+
+<h3>10.4 Separation of Number Generation, Statistics, and Age Information</h3>
+
+<p>Generated numbers are based on supported number generation conditions and the App's generation algorithms.</p>
+
+<p>Statistical information is based on relevant statistical data and calculation methods. Age information is not used to determine generated numbers or statistical calculation results.</p>
+
+<p>Confirmation of adult status does not establish legal eligibility to purchase lottery tickets or participate in gambling.</p>
+
+<h3>10.5 Age Confirmation and Privacy Consent</h3>
+
+<p>Age confirmation and advertising-related privacy consent are separate matters.</p>
+
+<p>Confirmation of adult status does not satisfy separately required advertising consent procedures.</p>
+
+<h3>10.6 Parents and Legal Guardians</h3>
+
+<p>Parents and legal guardians may use supported Android and Google Play parental controls.</p>
+
+<p>Concerns regarding improper processing of children's or minors' personal information may be submitted using the Developer contact information in Section 16.</p>
+
+<p>The Developer will review appropriate protective and deletion measures in accordance with applicable laws and platform requirements.</p>
+
+<p>Where Google Play Families requirements apply, relevant advertising SDK, advertising content, personal information processing, and parental requirements must be satisfied separately. Age-related safeguards alone do not establish compliance with every Families or content rating requirement.</p>
+
+<h3>10.7 Official Resources</h3>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+</ul>
+</section>
+
+<!-- 11. NON-AFFILIATION -->
+
+<section class="card" id="en-11">
+<h2>11. Non-Affiliation and Reference Disclaimer</h2>
+
+<h3>11.1 Separation from Official Organizations</h3>
+
+<div class="box">
+<ul>
+  <li>The App is not an official application of the Korean government, Donghaeng Lottery, or any other lottery operator.</li>
+  <li>The App is not officially affiliated with, sponsored by, or endorsed by these organizations.</li>
+  <li>The App is an independently developed reference utility provided by JCraft Studio.</li>
+  <li>Official lottery information and winning results should be verified through the relevant lottery operator's official resources.</li>
+</ul>
+<p><a href="https://www.dhlottery.co.kr" target="_blank" rel="noopener noreferrer">Donghaeng Lottery Official Website</a></p>
+</div>
+
+<h3>11.2 No Actual Lottery or Gambling Services</h3>
+
+<p>The App does not provide or facilitate actual monetary transactions or gambling services, including:</p>
+
+<ul>
+  <li>Actual lottery sales or lottery purchasing services.</li>
+  <li>Payment processing for lottery purchases.</li>
+  <li>Online gambling or real-money betting.</li>
+  <li>Gambling account creation or transaction brokerage.</li>
+  <li>Monetary deposits, withdrawals, or custody of funds.</li>
+  <li>Lottery prize payments or prize collection services.</li>
+  <li>Certification of lottery purchasing or prize collection eligibility.</li>
+</ul>
+
+<p>The App is not intended to encourage actual lottery purchases or gambling participation.</p>
+
+<h3>11.3 Limitations of Number Generation and Statistical Information</h3>
+
+<p>Number generation and statistical features are provided for informational and reference purposes only.</p>
+
+<p>Historical number occurrence frequencies, statistical patterns, and particular number combinations do not predict or guarantee future lottery winnings.</p>
+
+<p>In fair and independent drawings, frequent or infrequent historical appearances of a particular number do not establish that the number is more likely to win in future drawings.</p>
+
+<p>Statistical information may differ from official information due to reference dates, aggregation methods, underlying data, or update status.</p>
+
+<p>Generated numbers and statistical information do not constitute official winning certificates, proof of lottery purchases, or evidence of eligibility to receive prizes.</p>
+
+<div class="warning">
+<strong>No Guarantee of Winnings or Financial Returns</strong>
+<p>The Developer does not guarantee particular winning numbers, increased winning probabilities, recovery of lottery purchasing costs, or any financial returns.</p>
+<p>Official winning results and applicable lottery requirements should be verified through the relevant operator's official resources.</p>
+</div>
+</section>
+
+<!-- 12. LIABILITY -->
+
+<section class="card" id="en-12">
+<h2>12. Limitation of Liability</h2>
+
+<p>Generated numbers, statistical information, and other reference materials are provided for user convenience.</p>
+
+<p>The Developer makes reasonable efforts to maintain accuracy, current information, and stability but does not guarantee completeness, real-time updates, error-free operation on every device, or any particular outcome.</p>
+
+<p>Information may differ due to update delays, statistical calculation errors, incorrect inputs, device storage errors, or external service interruptions.</p>
+
+<p>Saved numbers and records may be lost due to device loss, App data deletion, or uninstallation.</p>
+
+<p>Generated numbers and statistical information do not replace professional advice concerning actual lottery purchases or financial decisions.</p>
+
+<p>Responsibility for losses arising from reliance on App information, record loss, or monetary transactions independently undertaken by users is determined by applicable law and the specific circumstances involved.</p>
+
+<p>Nothing in this section excludes or restricts Developer liability, privacy obligations, or user rights that cannot lawfully be excluded or restricted.</p>
+</section>
+
+<!-- 13. INTELLECTUAL PROPERTY -->
+
+<section class="card" id="en-13">
+<h2>13. Copyright and Intellectual Property</h2>
+
+<p>Rights in independently created software code, user interfaces, designs, icons, text, and other original creative content belong to JCraft Studio or their respective lawful rights holders.</p>
+
+<p>Unauthorized reproduction, redistribution, or commercial use of original content may infringe intellectual property rights unless permitted by applicable laws or relevant licenses.</p>
+
+<p>The Developer does not claim exclusive ownership of ordinary number combinations generated or saved by users, or their personal records.</p>
+
+<p>The Developer does not claim exclusive ownership of official lottery drawing results, general statistical formulas, or data supplied by external organizations.</p>
+
+<p>External data, third-party copyrighted materials, trademarks, and logos remain subject to their respective owners' rights, applicable terms of use, and licenses.</p>
+
+<p>Flutter, Android, Google, Google Play, Unity, Unity LevelPlay, Meta, Donghaeng Lottery, and other third-party technologies and trademarks belong to their respective lawful rights holders.</p>
+
+<p>Intellectual property concerns may be submitted through the Developer contact information described in Section 16. The Developer may review such concerns and take appropriate action.</p>
+</section>
+
+<!-- 14. USER RIGHTS -->
+
+<section class="card" id="en-14">
+<h2>14. User Rights and Privacy Inquiries</h2>
+
+<p>Depending on applicable privacy laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion of personal information.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>Requests concerning personal information actually processed or possessed by the Developer may be submitted using the contact information in Section 16.</p>
+
+<p>The Developer cannot remotely access, modify, or delete number generation records and preferences stored exclusively on users' devices.</p>
+
+<p>Users may directly delete local information using supported App deletion features or Android application data-management settings.</p>
+
+<p>For information independently processed by Unity and Meta, users may consult the respective providers' privacy policies and privacy request procedures.</p>
+
+<p>These limitations do not exclude the Developer's applicable privacy protection obligations under relevant laws.</p>
+</section>
+
+<!-- 15. CHANGES -->
+
+<section class="card" id="en-15">
+<h2>15. Changes to This Privacy Policy</h2>
+
+<p>This Privacy Policy may be updated to reflect changes including:</p>
+
+<ul>
+  <li>Applicable privacy laws.</li>
+  <li>Google Play policies and platform requirements.</li>
+  <li>Number generation and statistical functionality.</li>
+  <li>Local data storage and deletion practices.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>App permissions and third-party service configurations.</li>
+</ul>
+
+<p>Updated versions will be published on this webpage with a revised last-updated date.</p>
+
+<p>Material changes will involve appropriate additional notices or separate consent procedures where required by applicable law.</p>
+
+<p>Google Play Data safety disclosures will also be reviewed and updated when actual information processing, App permissions, or advertising SDK configurations change.</p>
+
+<div class="box">
+<strong>Revision History</strong>
+<p>Previous Update: November 5, 2026</p>
+<p><strong>Last Updated: December 7, 2026</strong></p>
+</div>
+
+<p>This revision reflects the Unity LevelPlay and Meta Audience Network advertising configuration, removal of rewarded advertising, Google Play Age Signals API, restrictions on unrelated uses of number generation records and personal statistics usage history, and non-affiliation with official organizations.</p>
+</section>
+
+<!-- 16. DEVELOPER -->
+
+<section class="card" id="en-16">
+<h2>16. Developer Information</h2>
+
+<div class="box">
+<p><strong>Developer:</strong> JCraft Studio</p>
+<p><strong>Service:</strong> Android Number Generation and Statistics Utility</p>
+<p><strong>Platform:</strong> Google Play (Android)</p>
+<p><strong>Contact:</strong> JCraft Studio Developer contact information published on the App's Google Play Store listing.</p>
+</div>
+
+<p>For privacy inquiries, data deletion requests, exercise of privacy rights, or App support, please use the Developer contact information published on Google Play.</p>
+
+<p>Contact information, inquiry contents, and attachments voluntarily provided by users may be processed for the scope and duration necessary to respond to inquiries and comply with applicable legal obligations.</p>
+
+<p>Information voluntarily provided through contact channels is not used for advertising targeting, commercial profiling, or AI model training.</p>
+
+<p>The Developer seeks to appropriately delete inquiry-related information that is no longer necessary after its processing purpose has been fulfilled, except where retention is required by applicable laws.</p>
+
+<div class="notice">
+<strong>Protecting Personal Information When Contacting the Developer</strong>
+<p>Users should avoid submitting government identification numbers, financial account numbers, payment card numbers, lottery purchase credentials, or unnecessary personal information.</p>
+<p>When reporting technical issues, users are encouraged to use screenshots with personal information removed whenever possible.</p>
+<p>The Developer contact channel is intended for App functionality and privacy-related inquiries. It does not provide lottery purchasing, winning prediction, prize payment, gambling, or financial consulting services.</p>
+</div>
+
+<p>This Privacy Policy may be subject to applicable laws of the Republic of Korea and mandatory privacy and consumer protection laws in countries and regions where the App is offered.</p>
+
+<p class="muted">Nothing in this Policy restricts user rights guaranteed by applicable laws.</p>
+
+<a class="top-link" href="#top">Back to top</a>
+</section>
+
+</div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  <p><strong>JCraft Studio</strong></p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Previous Update / 이전 수정일: 2026-11-05</p>
+  <p>Last Updated / 최종 수정일: 2026-12-07</p>
+  <p>&copy; <span id="current-year">2026</span> JCraft Studio. All rights reserved.</p>
+  <a class="top-link" href="#top"
+     data-ko="맨 위로 이동"
+     data-en="Back to top">맨 위로 이동</a>
+</footer>
+
+</div>
+
+<!-- LANGUAGE SWITCHING -->
+
+<script>
+(function () {
+  "use strict";
+
+  const STORAGE_KEY = "lottery_statistics_privacy_language";
+  const languages = ["ko", "en"];
+
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("btn-ko"),
+    en: document.getElementById("btn-en")
+  };
+
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function resolveInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    try {
+      const savedLanguage =
+        localStorage.getItem(STORAGE_KEY);
+
+      if (languages.includes(savedLanguage)) {
+        return savedLanguage;
+      }
+    } catch (error) {
+      // Browser storage may be unavailable.
+    }
+
+    const browserLanguage =
+      (navigator.language || "en").toLowerCase();
+
+    return browserLanguage.startsWith("ko")
+      ? "ko"
+      : "en";
+  }
+
+  function setLanguage(language, savePreference) {
+    const selected = languages.includes(language)
+      ? language
+      : "ko";
+
+    document.documentElement.lang = selected;
+
+    languages.forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+      buttons[key].classList.toggle("active", active);
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.querySelectorAll("[data-ko][data-en]")
+      .forEach(function (element) {
+        const translation = element.dataset[selected];
+
+        if (translation) {
+          element.textContent = translation;
+        }
+      });
+
+    document.title = selected === "ko"
+      ? "개인정보처리방침 | JCraft Studio"
+      : "Privacy Policy | JCraft Studio";
+
+    if (savePreference) {
+      try {
+        localStorage.setItem(STORAGE_KEY, selected);
+      } catch (error) {
+        // Language switching remains available.
+      }
+    }
+  }
+
+  function changeLanguage(language) {
+    setLanguage(language, true);
+
+    try {
+      history.replaceState(
+        null,
+        "",
+        "#" + language
+      );
+    } catch (error) {
+      window.location.hash = language;
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    const hash =
+      window.location.hash.replace(/^#/, "");
+
+    let targetId = hash;
+
+    if (hash.toLowerCase() === "korean") {
+      targetId = "ko";
+    } else if (hash.toLowerCase() === "english") {
+      targetId = "en";
+    }
+
+    const target =
+      document.getElementById(targetId);
+
+    if (target && languageFromHash()) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.ko.addEventListener("click", function () {
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  window.addEventListener("hashchange", function () {
+    const language = languageFromHash();
+
+    if (language) {
+      setLanguage(language, false);
+      scrollToHashTarget();
+    }
+  });
+
+  const yearElement =
+    document.getElementById("current-year");
+
+  if (yearElement) {
+    yearElement.textContent =
+      new Date().getFullYear();
+  }
+
+  setLanguage(resolveInitialLanguage(), false);
+
+  document.getElementById("language-nav").hidden = false;
+
+  scrollToHashTarget();
+})();
+</script>
 
 </body>
 </html>
