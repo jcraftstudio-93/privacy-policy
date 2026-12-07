@@ -1,28 +1,82 @@
-<!-- privacy-policy.html -->
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport"
         content="width=device-width, initial-scale=1">
 
   <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
 
   <meta name="description"
-        content="Privacy Policy for Sutda Guide by JCraft Studio">
+        content="Privacy Policy for Sutda Guide, an offline Sutda hand-ranking reference, educational guide and quiz application developed by JCraft Studio.">
 
   <title>Privacy Policy | Sutda Guide</title>
 
   <style>
     :root {
       color-scheme: light dark;
+
+      --primary: #374151;
+      --accent: #4b5563;
+
+      --background: #f5f6f8;
+      --surface: #ffffff;
+      --surface-soft: #f8f9fb;
+
+      --text: #20242b;
+      --muted: #646b76;
+      --border: #dfe3e8;
+
+      --notice: #f0f3f7;
+      --notice-border: #6b7280;
+
+      --warning: #fff8e9;
+      --warning-border: #e5c98d;
+      --warning-text: #78541c;
+
+      --shadow: 0 8px 30px rgba(31,41,55,.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #e5e7eb;
+        --accent: #cbd5e1;
+
+        --background: #101216;
+        --surface: #1a1d23;
+        --surface-soft: #22262d;
+
+        --text: #f0f1f4;
+        --muted: #b2b8c2;
+        --border: #383e48;
+
+        --notice: #252b35;
+        --notice-border: #9ca3af;
+
+        --warning: #30271a;
+        --warning-border: #695330;
+        --warning-text: #f4d59a;
+
+        --shadow: none;
+      }
     }
 
     * {
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
+      margin: 0;
+      padding: 24px;
+
+      background: var(--background);
+      color: var(--text);
+
       font-family:
         system-ui,
         -apple-system,
@@ -32,118 +86,446 @@
         "Noto Sans KR",
         sans-serif;
 
-      line-height: 1.6;
-      margin: 0;
-      padding: 24px;
+      line-height: 1.75;
+      overflow-wrap: anywhere;
+      word-break: keep-all;
     }
 
     .wrap {
       max-width: 920px;
       margin: 0 auto;
+      padding-bottom: 36px;
+    }
+
+    .header {
+      padding: 30px;
+      border-radius: 22px;
+      color: #ffffff;
+      background: linear-gradient(
+        135deg,
+        #26313f,
+        #465363
+      );
+      box-shadow: var(--shadow);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .brand-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 56px;
+      height: 56px;
+
+      flex-shrink: 0;
+      border-radius: 15px;
+
+      border: 1px solid rgba(255,255,255,.25);
+      background: rgba(255,255,255,.12);
+
+      font-size: 24px;
+      font-weight: 800;
+    }
+
+    .brand-name {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .brand-developer {
+      margin-top: 3px;
+      font-size: 13px;
+      color: rgba(255,255,255,.85);
     }
 
     h1 {
-      margin: 0 0 8px;
-      font-size: 28px;
+      margin: 0 0 14px;
+      font-size: clamp(26px, 5vw, 36px);
+      line-height: 1.35;
+      letter-spacing: -.025em;
     }
 
     h2 {
-      margin-top: 0;
-      font-size: 20px;
+      margin: 0 0 14px;
+      font-size: 22px;
+      line-height: 1.4;
+      color: var(--primary);
     }
 
     h3 {
-      margin-top: 24px;
-      margin-bottom: 10px;
-      font-size: 16px;
+      margin: 24px 0 10px;
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--primary);
     }
 
     p {
       margin: 10px 0;
     }
 
-    .meta {
-      opacity: .85;
-      margin-bottom: 20px;
-      line-height: 1.8;
+    p,
+    li {
+      font-size: 15px;
     }
 
-    .card {
-      border: 1px solid rgba(127,127,127,.25);
-      border-radius: 14px;
-      padding: 16px 18px;
-      margin: 14px 0;
-    }
-
-    ul {
-      margin: 8px 0 8px 20px;
-      padding-left: 18px;
+    ul,
+    ol {
+      padding-left: 23px;
+      margin: 12px 0;
     }
 
     li {
       margin-bottom: 8px;
     }
 
-    .hr {
-      height: 1px;
-      background: rgba(127,127,127,.25);
-      margin: 18px 0;
+    .meta {
+      font-size: 13px;
+      line-height: 1.8;
+      color: rgba(255,255,255,.93);
+    }
+
+    .meta p {
+      font-size: 13px;
+      margin: 5px 0;
+    }
+
+    .card {
+      padding: 25px;
+      margin: 16px 0;
+
+      border: 1px solid var(--border);
+      border-radius: 20px;
+
+      background: var(--surface);
+      box-shadow: var(--shadow);
+
+      scroll-margin-top: 20px;
     }
 
     .small {
       font-size: 13px;
-      opacity: .85;
+      color: var(--muted);
     }
 
-    .lang {
-      display: grid;
-      gap: 16px;
-      align-items: start;
+    .lang-switch {
+      display: flex;
+      gap: 9px;
+
+      margin: 18px 0;
+      padding: 7px;
+
+      border: 1px solid var(--border);
+      border-radius: 15px;
+
+      background: var(--surface);
+    }
+
+    .lang-button {
+      display: block;
+      flex: 1;
+
+      padding: 12px 16px;
+      min-height: 44px;
+
+      border: 0;
+      border-radius: 10px;
+
+      background: transparent;
+      color: var(--muted);
+
+      font: inherit;
+      font-size: 14px;
+      font-weight: 750;
+      text-align: center;
+      text-decoration: none;
+
+      cursor: pointer;
+    }
+
+    .lang-button:hover {
+      background: var(--notice);
+      color: var(--primary);
+    }
+
+    .lang-button.active {
+      background: #374151;
+      color: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .lang-button.active {
+        background: #d1d5db;
+        color: #17202b;
+      }
+    }
+
+    .service-box,
+    .notice,
+    .warning {
+      padding: 16px 18px;
+      margin: 18px 0;
     }
 
     .service-box {
-      border: 1px solid rgba(127,127,127,.25);
-      border-radius: 12px;
-      padding: 14px;
-      margin: 18px 0;
-      background: rgba(127,127,127,.05);
-    }
-
-    .service-box p {
-      margin: 8px 0;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface-soft);
     }
 
     .notice {
-      border-left: 3px solid #6b7280;
-      padding: 12px 14px;
-      margin-top: 16px;
-      background: rgba(127,127,127,.06);
-      border-radius: 0 10px 10px 0;
+      border-left: 4px solid var(--notice-border);
+      border-radius: 0 12px 12px 0;
+      background: var(--notice);
+    }
+
+    .warning {
+      border: 1px solid var(--warning-border);
+      border-radius: 14px;
+      background: var(--warning);
+      color: var(--warning-text);
+    }
+
+    .service-box > strong,
+    .notice > strong,
+    .warning > strong {
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .service-box > :last-child,
+    .notice > :last-child,
+    .warning > :last-child {
+      margin-bottom: 0;
     }
 
     a {
-      color: inherit;
-      overflow-wrap: anywhere;
+      color: var(--accent);
+      font-weight: 650;
+      text-decoration: underline;
       text-underline-offset: 3px;
+      overflow-wrap: anywhere;
     }
 
-    @media (min-width: 860px) {
-      .lang {
-        grid-template-columns: 1fr 1fr;
-      }
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--notice-border);
+      outline-offset: 4px;
+    }
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+
+      margin: 18px 0;
+
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      min-width: 480px;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+
+      border-bottom: 1px solid var(--border);
+
+      text-align: left;
+      vertical-align: top;
+
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    th {
+      background: var(--notice);
+      color: var(--primary);
+      font-weight: 750;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    code {
+      padding: 3px 6px;
+      border-radius: 5px;
+
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+
+      color: var(--primary);
+
+      font-family: Consolas, Monaco, monospace;
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .toc {
+      columns: 2;
+      column-gap: 28px;
+    }
+
+    .toc li {
+      break-inside: avoid;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .top-link {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 13px;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+    }
+
+    footer p {
+      margin: 5px 0;
+      font-size: 13px;
     }
 
     @media (max-width: 600px) {
       body {
-        padding: 16px;
+        padding: 12px;
+        word-break: normal;
       }
 
-      h1 {
-        font-size: 25px;
+      .header {
+        padding: 23px 19px;
+        border-radius: 18px;
       }
 
       .card {
-        padding: 18px 16px;
+        padding: 20px 17px;
+        border-radius: 16px;
+      }
+
+      .brand-icon {
+        width: 47px;
+        height: 47px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+
+      h3 {
+        font-size: 16px;
+      }
+
+      p,
+      li {
+        font-size: 14px;
+      }
+
+      .notice,
+      .warning,
+      .service-box {
+        padding: 13px 14px;
+      }
+
+      .toc {
+        columns: 1;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    @media print {
+      :root {
+        color-scheme: light;
+
+        --primary: #222222;
+        --accent: #333333;
+        --background: #ffffff;
+        --surface: #ffffff;
+        --surface-soft: #f5f5f5;
+
+        --text: #222222;
+        --muted: #555555;
+        --border: #dddddd;
+
+        --notice: #f5f5f5;
+        --notice-border: #888888;
+
+        --warning: #ffffff;
+        --warning-border: #dddddd;
+        --warning-text: #222222;
+
+        --shadow: none;
+      }
+
+      body {
+        padding: 0;
+      }
+
+      .wrap {
+        max-width: none;
+      }
+
+      .header {
+        background: #ffffff;
+        color: #111111;
+        border-radius: 0;
+        padding: 0;
+      }
+
+      .meta,
+      .brand-developer {
+        color: #333333;
+      }
+
+      .card {
+        border: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      .lang-switch,
+      .brand-icon,
+      .toc-card,
+      .top-link {
+        display: none;
+      }
+
+      h1,
+      h2,
+      h3 {
+        break-after: avoid;
+      }
+
+      table {
+        min-width: 0;
+      }
+
+      th,
+      td {
+        padding: 8px;
+        font-size: 11px;
       }
     }
   </style>
@@ -151,931 +533,4250 @@
 
 <body>
 
-<div class="wrap">
+<main id="top" class="wrap">
 
-  <h1>Privacy Policy / 개인정보처리방침</h1>
+  <!-- HEADER -->
 
-  <div class="meta">
+  <header class="header">
 
-    App:
-    <b>Sutda Guide</b> (sutdaguide)
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true">
+        級
+      </div>
 
-    <p>
-      Effective date / 시행일:
-      <b>2026-11-09</b>
-    </p>
+      <div>
+        <div class="brand-name">Sutda Guide</div>
+        <div class="brand-developer">JCraft Studio</div>
+      </div>
+    </div>
 
-    <p>
-      Last updated / 최종 수정일:
-      <b>2026-11-09</b>
-    </p>
+    <h1 data-ko="개인정보처리방침"
+        data-en="Privacy Policy">
+      개인정보처리방침 / Privacy Policy
+    </h1>
 
-    <p>
-      Developer / 개발자:
-      <b>JCraft Studio</b>
-    </p>
+    <div class="meta">
 
-    <p>
-      Developer contact:
-      <b>
-        Please refer to the developer
-        information on the Google Play
-        Store listing.
-      </b>
-    </p>
+      <p>App: Sutda Guide (sutdaguide)</p>
 
-    <p>
-      개발자 연락처:
-      <b>
-        Google Play 스토어 앱 페이지의
-        개발자 정보를 참고해 주세요.
-      </b>
-    </p>
-
-  </div>
-
-  <div class="lang">
-
-    <!-- =================================== -->
-    <!-- KOREAN -->
-    <!-- =================================== -->
-
-    <section class="card" lang="ko">
-
-      <h2>한국어 (ko-KR)</h2>
-
-      <p>
-        본 앱 <b>Sutda Guide</b>는
-        섯다 족보, 가이드 및 퀴즈 기능을
-        제공하는 오프라인 유틸리티 앱입니다.
+      <p data-ko="개발자: JCraft Studio"
+         data-en="Developer: JCraft Studio">
+        Developer / 개발자: JCraft Studio
       </p>
 
-      <p>
-        앱의 주요 게임 정보 및 학습 기능은
-        인터넷 연결 없이 이용할 수 있습니다.
-        다만 앱 내 광고를 제공하는 과정에서는
-        인터넷 연결이 사용될 수 있습니다.
+      <p data-ko="최초 시행일: 2026년 11월 9일"
+         data-en="Effective Date: November 9, 2026">
+        Effective Date / 최초 시행일: 2026-11-09
       </p>
+
+      <p data-ko="최종 수정일: 2026년 12월 7일"
+         data-en="Last Updated: December 7, 2026">
+        Last Updated / 최종 수정일: 2026-12-07
+      </p>
+
+    </div>
+
+  </header>
+
+  <nav class="lang-switch"
+       aria-label="Language selection / 언어 선택">
+
+    <a id="show-ko"
+       class="lang-button"
+       href="#privacy-ko"
+       hreflang="ko"
+       aria-controls="privacy-ko">
+      한국어
+    </a>
+
+    <a id="show-en"
+       class="lang-button"
+       href="#privacy-en"
+       hreflang="en"
+       aria-controls="privacy-en">
+      English
+    </a>
+
+  </nav>
+
+  <!-- ===================================== -->
+  <!-- KOREAN PRIVACY POLICY                 -->
+  <!-- ===================================== -->
+
+  <section id="privacy-ko"
+           lang="ko"
+           aria-label="한국어 개인정보처리방침">
+
+    <article class="card">
+
+      <h2>개인정보처리방침</h2>
 
       <p>
         JCraft Studio(이하 "개발자")는
-        사용자의 개인정보를 최소한으로
-        처리하고, 앱 기능 제공에 필요한
-        범위에서만 정보를 이용하도록
-        노력합니다.
+        <strong>Sutda Guide</strong>
+        (이하 "앱")를 독립적으로 개발하고 운영하며,
+        이용자의 개인정보 보호를 중요하게 생각합니다.
       </p>
 
-      <!-- 1 -->
+      <p>
+        본 앱은 섯다 족보, 규칙 가이드 및 퀴즈 기능을
+        제공하는 오프라인 교육용·참고용 유틸리티입니다.
+      </p>
 
-      <h3>1) 수집 및 처리하는 정보</h3>
+      <p>
+        기본적인 족보 확인 및 학습 기능은 인터넷 연결 없이
+        이용할 수 있도록 설계되었습니다.
+        광고 제공 및 관련 플랫폼 기능을 이용하는 경우에는
+        인터넷 연결이 필요할 수 있습니다.
+      </p>
+
+      <div class="notice">
+
+        <strong>개인정보 처리 핵심 안내</strong>
+
+        <ul>
+          <li>별도의 회원가입이나 개발자 운영 사용자 계정을 요구하지 않습니다.</li>
+          <li>섯다 족보, 가이드 및 퀴즈 기능은 기본적으로 기기 내부에서 처리됩니다.</li>
+          <li>개발자는 이용자의 학습 기록을 수집하거나 저장하기 위한 별도의 서버를 운영하지 않습니다.</li>
+          <li>광고 활성화 배포본에서는 Unity LevelPlay와 Meta Audience Network를 사용합니다.</li>
+          <li>최신 광고 구성은 배너 및 전면광고를 사용하며 보상형 광고는 포함하지 않습니다.</li>
+          <li>퀴즈 응답 및 학습 기록을 광고 타기팅이나 도박 성향 분석에 사용하지 않습니다.</li>
+          <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+          <li>연령 정보는 광고 타기팅, 마케팅, 프로파일링, 분석 또는 수익 최적화에 사용하지 않습니다.</li>
+        </ul>
+
+      </div>
+
+      <div class="warning">
+
+        <strong>앱의 서비스 성격</strong>
+
+        <p>
+          본 앱은 섯다 족보와 규칙을 이해하기 위한
+          참고 및 학습용 애플리케이션입니다.
+        </p>
+
+        <p>
+          실제 금전 베팅, 입금, 출금, 현금 보상,
+          도박 거래 또는 금전적 수익을 보장하는
+          서비스를 제공하지 않습니다.
+        </p>
+
+        <p>
+          앱에서 제공하는 퀴즈 점수 및 학습 결과는
+          실제 금전 도박의 결과 또는 미래의 승리를
+          보장하는 정보가 아닙니다.
+        </p>
+
+      </div>
+
+    </article>
+
+    <article class="card toc-card">
+
+      <h2>목차</h2>
+
+      <ol class="toc">
+        <li><a href="#ko-1">수집 및 처리하는 정보</a></li>
+        <li><a href="#ko-2">정보의 이용 목적</a></li>
+        <li><a href="#ko-3">제3자 제공 및 광고 서비스</a></li>
+        <li><a href="#ko-4">데이터 보관 및 삭제</a></li>
+        <li><a href="#ko-5">아동 및 미성년자 보호</a></li>
+        <li><a href="#ko-6">보안 및 서비스 이용 안내</a></li>
+        <li><a href="#ko-7">외부 링크 및 웹페이지</a></li>
+        <li><a href="#ko-8">개인정보처리방침 변경</a></li>
+        <li><a href="#ko-9">개발자 정보 및 문의</a></li>
+      </ol>
+
+    </article>
+
+    <!-- 1. INFORMATION COLLECTION -->
+
+    <article id="ko-1" class="card">
+
+      <h2>1. 수집 및 처리하는 정보</h2>
+
+      <h3>1.1 직접 요구하지 않는 개인정보</h3>
+
+      <p>
+        본 앱은 별도의 회원가입, 로그인 또는
+        개발자 운영 사용자 계정 없이 기본적인 기능을
+        이용할 수 있도록 설계되었습니다.
+      </p>
+
+      <p>
+        개발자는 앱의 기본 기능을 제공하기 위해
+        다음 정보를 직접 입력하도록 요구하지 않습니다.
+      </p>
 
       <ul>
-
-        <li>
-          <b>사용자 입력 정보:</b>
-          앱의 기본 기능을 이용하기 위해
-          회원가입, 로그인, 이름,
-          전화번호 또는 이메일 주소 등을
-          입력할 필요가 없습니다.
-        </li>
-
-        <li>
-          <b>기기 식별 정보:</b>
-          개발자는 자체 서버에서
-          사용자를 식별하기 위한
-          기기 식별자를 직접
-          수집하도록 설계하지 않았습니다.
-        </li>
-
-        <li>
-          <b>광고 관련 정보:</b>
-          본 앱은 Unity LevelPlay
-          광고 미디에이션 플랫폼과
-          Unity Ads를 사용하며,
-          해당 광고 서비스에서
-          광고 제공을 위해
-          기기 및 광고 관련 정보를
-          처리할 수 있습니다.
-        </li>
-
-        <li>
-          <b>앱 관련 로컬 정보:</b>
-          앱의 환경설정 또는 퀴즈 진행과
-          관련된 정보가 실제 기능 구성에 따라
-          사용자 기기에 저장될 수 있습니다.
-        </li>
-
+        <li>실제 이름</li>
+        <li>이메일 주소 및 전화번호</li>
+        <li>거주지 주소</li>
+        <li>정확한 생년월일</li>
+        <li>주민등록번호 및 기타 개인식별번호</li>
+        <li>신분증 및 신분증 사진</li>
+        <li>계정 비밀번호 및 로그인 인증정보</li>
+        <li>결제 카드 및 금융 계좌 정보</li>
+        <li>정확한 GPS 위치정보</li>
+        <li>연락처, 문자 메시지 및 통화 기록</li>
+        <li>실제 도박 서비스 계정 및 인증정보</li>
+        <li>실제 금전 베팅 및 도박 거래 기록</li>
       </ul>
 
       <p>
-        개발자는 사용자가 앱에서 수행하는
-        섯다 족보 탐색이나 퀴즈 관련 정보를
-        광고 타겟팅 목적으로
-        광고 SDK에 의도적으로
-        제공하지 않습니다.
+        개발자는 별도의 사용자 식별 및 추적을 목적으로
+        기기 식별자를 자체 서버에서 직접 수집하도록
+        앱을 구성하지 않습니다.
       </p>
 
-      <!-- 2 -->
-
-      <h3>2) 정보의 이용 목적</h3>
+      <h3>1.2 기기 내부에서 처리되는 정보</h3>
 
       <p>
-        앱 또는 관련 제3자 서비스에서
-        처리되는 정보는 다음 목적에
+        실제 지원되는 기능 및 이용자의 설정에 따라
+        다음 정보가 기기 내부에서 처리되거나
+        저장될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>선택한 언어 및 앱 환경설정</li>
+        <li>지원되는 테마 및 화면 설정</li>
+        <li>섯다 족보 탐색 관련 상태값</li>
+        <li>퀴즈 문제 및 이용자가 선택한 응답</li>
+        <li>퀴즈 진행 상태</li>
+        <li>지원되는 퀴즈 점수 및 학습 기록</li>
+        <li>지원되는 정답 및 오답 기록</li>
+        <li>광고 표시 시각 및 빈도 관리에 필요한 상태값</li>
+        <li>연령 관련 보호 조치에 필요한 상태값</li>
+        <li>기타 앱 기능에 필요한 환경설정</li>
+      </ul>
+
+      <p>
+        이러한 정보는 족보 탐색, 가이드,
+        퀴즈 및 학습 기능 제공과 앱 환경설정 유지를
+        위해 필요한 범위에서 처리됩니다.
+      </p>
+
+      <p>
+        개발자는 이러한 로컬 데이터를 수집하기 위한
+        별도의 개발자 운영 서버를 운영하지 않으며,
+        해당 데이터를 자체 서버로 자동 전송하지 않습니다.
+      </p>
+
+      <h3>1.3 광고 관련 기술 정보</h3>
+
+      <p>
+        광고 기능이 활성화된 배포본에서는
+        제3자 광고 서비스가 광고 제공,
+        광고 성과 측정, 보안 및 부정행위 방지 등을 위해
+        일부 기기 정보와 광고 관련 기술 정보를
+        처리할 수 있습니다.
+      </p>
+
+      <p>
+        광고 ID, IP 주소 및 기타 온라인 식별정보는
+        적용되는 법령에 따라 개인정보에 해당할 수 있습니다.
+      </p>
+
+      <p>
+        광고 서비스의 정보 처리 방식은
+        제3조에서 설명합니다.
+      </p>
+
+      <h3>1.4 연령 관련 정보</h3>
+
+      <p>
+        본 앱은 관련 법령 준수 및 연령에 적합한
+        앱 이용 환경 제공을 위해 Google Play
+        Age Signals API에서 제공하는 연령대,
+        연령 관련 상태 및 관련 신호를
+        필요한 범위에서 처리할 수 있습니다.
+      </p>
+
+      <p>
+        Google Play를 통한 연령 확인이 불가능한 경우에는
+        관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서
+        이용자에게 성인 여부를 직접 확인하도록
+        요청할 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 연령 확인을 위해 정확한 생년월일,
+        주민등록번호, 신분증 또는 신분증 사진을
+        직접 요구하지 않습니다.
+      </p>
+
+      <p>
+        연령 관련 정보의 처리 목적과 제한은
+        제5조에서 별도로 설명합니다.
+      </p>
+
+      <h3>1.5 족보 탐색 및 퀴즈 정보 보호</h3>
+
+      <div class="notice">
+
+        <strong>학습 기록의 상업적 활용 제한</strong>
+
+        <p>
+          개발자는 이용자의 족보 탐색 기록,
+          퀴즈 응답, 정답 및 오답 기록,
+          학습 진행 상태 및 퀴즈 점수를
+          광고 타기팅이나 상업적인 사용자 분석을
+          위해 사용하지 않습니다.
+        </p>
+
+        <p>
+          또한 이러한 정보를 이용하여 이용자의
+          실제 도박 행동, 베팅 성향, 도박 습관,
+          경제적 상황 또는 도박 서비스 이용 가능성을
+          상업적으로 추론하지 않습니다.
+        </p>
+
+        <p>
+          이용자의 로컬 학습 및 퀴즈 관련 정보는
+          AI 모델 학습이나 상업적인 데이터 상품 제작에
+          사용하지 않습니다.
+        </p>
+
+      </div>
+
+    </article>
+
+    <!-- 2. PROCESSING PURPOSES -->
+
+    <article id="ko-2" class="card">
+
+      <h2>2. 정보의 이용 목적</h2>
+
+      <h3>2.1 기본 앱 기능 제공</h3>
+
+      <p>
+        앱에서 기기 내부에 처리하는 정보는
+        다음 목적에 사용될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>섯다 족보 및 순위 정보 제공</li>
+        <li>지원되는 섯다 규칙 및 가이드 제공</li>
+        <li>퀴즈 문제와 응답 처리</li>
+        <li>퀴즈 결과 및 학습 상태 표시</li>
+        <li>지원되는 학습 기록 관리</li>
+        <li>언어 및 화면 환경설정 유지</li>
+        <li>앱 기능 유지 및 안정적인 서비스 제공</li>
+      </ul>
+
+      <h3>2.2 광고 관련 정보 처리 목적</h3>
+
+      <p>
+        광고 서비스에서 처리하는 기술 정보는
+        다음 목적으로 사용될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>광고 요청 및 광고 콘텐츠 제공</li>
+        <li>광고 표시 시점 및 빈도 관리</li>
+        <li>광고 성과 측정 및 보고</li>
+        <li>법령에서 허용하는 광고 개인화</li>
+        <li>광고 사기 및 무효 트래픽 방지</li>
+        <li>서비스 보안 및 안정성 유지</li>
+        <li>기술적 오류 및 성능 진단</li>
+        <li>관련 법적 의무 이행</li>
+      </ul>
+
+      <p>
+        광고 관련 기술 정보 처리와 이용자의
+        족보 탐색 및 퀴즈 데이터 처리는 구분됩니다.
+      </p>
+
+      <h3>2.3 연령 관련 정보 처리 목적</h3>
+
+      <p>
+        연령 관련 정보는 관련 법령 준수 및
+        연령에 적합한 앱 이용 환경을 제공하기 위한
+        목적으로만 처리합니다.
+      </p>
+
+      <p>
+        연령 신호를 광고 타기팅, 사용자 분석,
+        이용자 분류 또는 광고 수익 최적화에
+        사용하지 않습니다.
+      </p>
+
+      <h3>2.4 개인정보 처리의 법적 근거</h3>
+
+      <p>
+        처리되는 정보의 유형, 이용 목적 및 적용 법령에
+        따라 다음과 같은 법적 근거가 적용될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>이용자가 요청한 앱 기능의 제공</li>
+        <li>관련 법적 의무의 이행</li>
+        <li>관련 법령에서 허용하는 정당한 이익</li>
+        <li>관련 법령에서 요구하는 이용자의 동의</li>
+      </ul>
+
+      <p>
+        사전 동의가 법적으로 요구되는 경우에는
+        관련 정보 처리에 앞서 적절한 동의 절차가
+        제공되어야 합니다.
+      </p>
+
+      <h3>2.5 이용 목적의 제한</h3>
+
+      <p>
+        개발자는 본 개인정보처리방침에서 설명하는
+        목적과 무관하게 이용자의 개인정보를
+        상업적으로 활용하지 않습니다.
+      </p>
+
+      <p>
+        특히 연령 관련 정보에는 제5조의 별도
+        목적 제한 원칙이 적용됩니다.
+      </p>
+
+    </article>
+
+    <!-- 3. ADVERTISING AND THIRD-PARTY SERVICES -->
+
+    <article id="ko-3" class="card">
+
+      <h2>3. 제3자 제공 및 광고 서비스</h2>
+
+      <h3>3.1 광고 서비스 구성</h3>
+
+      <p>
+        본 개정 방침에서 설명하는 광고 활성화 배포본에서는
+        무료 앱 운영 및 지속적인 유지 관리를 위해
+        다음 광고 서비스를 이용합니다.
+      </p>
+
+      <div class="service-box">
+
+        <strong>Unity LevelPlay</strong>
+
+        <p>
+          광고 미디에이션 플랫폼으로 사용되며
+          광고 요청, 광고 네트워크 연결,
+          광고 표시 및 광고 성과 보고 등을 지원합니다.
+        </p>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Meta Audience Network</strong>
+
+        <p>
+          최신 광고 구성에서 사용하는 단독 광고
+          제공 네트워크입니다.
+        </p>
+
+        <p>
+          배너 및 전면광고 제공, 광고 성과 측정,
+          관련 서비스 운영, 보안 및 부정행위 방지 등의
+          기능을 지원합니다.
+        </p>
+
+      </div>
+
+      <h3>3.2 광고 유형 및 표시 방식</h3>
+
+      <p>
+        본 개정 방침에서 설명하는 광고 구성은
+        다음 광고 유형을 사용합니다.
+      </p>
+
+      <ul>
+        <li>배너 광고</li>
+        <li>전면 광고</li>
+      </ul>
+
+      <p>
+        배너 광고는 앱에서 지원하는 광고 표시 영역에
+        제공될 수 있습니다.
+      </p>
+
+      <p>
+        전면광고는 지원되는 자연스러운 기능 전환 시점에
+        광고 표시 조건이 충족되는 경우 제공될 수 있습니다.
+      </p>
+
+      <p>
+        과도한 광고 노출을 줄이기 위해 최소 광고 표시
+        간격 및 광고 노출 빈도 제한이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        광고 표시 간격이 경과했다는 사실만으로
+        전면광고가 자동으로 표시되거나
+        반드시 표시되는 것은 아닙니다.
+      </p>
+
+      <p>
+        실제 광고 표시 여부는 광고 준비 상태,
+        네트워크 연결, 광고 표시 가능 시점,
+        빈도 제한, 연령 관련 보호 조치,
+        개인정보 보호 선택 및 관련 광고 서비스
+        요구사항에 따라 달라질 수 있습니다.
+      </p>
+
+      <div class="notice">
+
+        <strong>광고와 기본 앱 기능의 분리</strong>
+
+        <p>
+          광고 요청이 실패하거나 광고가 준비되지 않거나
+          광고 기능이 제한되는 경우에도
+          관련 법령 및 플랫폼 이용 요건의 범위에서
+          다음 기능을 계속 이용할 수 있도록 설계되었습니다.
+        </p>
+
+        <ul>
+          <li>섯다 족보 확인</li>
+          <li>지원되는 규칙 및 가이드 확인</li>
+          <li>퀴즈 문제 풀이</li>
+          <li>퀴즈 결과 확인</li>
+          <li>지원되는 학습 기록 관리</li>
+          <li>앱 환경설정 변경</li>
+          <li>기타 지원되는 기본 기능</li>
+        </ul>
+
+        <p>
+          광고 시청은 기본적인 족보 확인 및
+          학습 기능 이용을 위한 필수 조건이 아닙니다.
+        </p>
+
+      </div>
+
+      <h3>3.3 광고 서비스에서 처리할 수 있는 정보</h3>
+
+      <p>
+        Unity LevelPlay, Meta Audience Network 및
+        관련 광고 기술 협력사는 SDK 구성,
+        이용 환경, 기기 설정, 이용자의 개인정보 보호 선택
+        및 적용 법령에 따라 다음 정보를 처리할 수 있습니다.
+      </p>
+
+      <div class="table-wrapper"
+           role="region"
+           tabindex="0"
+           aria-label="광고 관련 정보 유형">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th scope="col">정보 유형</th>
+              <th scope="col">처리될 수 있는 정보</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>광고 식별자</td>
+              <td>Android 광고 ID 및 기타 허용된 식별자</td>
+              <td>광고 제공, 성과 측정 및 빈도 관리</td>
+            </tr>
+
+            <tr>
+              <td>기기 정보</td>
+              <td>기기 모델, 제조사, 운영체제 및 언어</td>
+              <td>호환성 및 서비스 운영</td>
+            </tr>
+
+            <tr>
+              <td>네트워크 정보</td>
+              <td>IP 주소 및 네트워크 연결 정보</td>
+              <td>광고 제공 및 서비스 보안</td>
+            </tr>
+
+            <tr>
+              <td>대략적인 지역 정보</td>
+              <td>IP 주소 등을 통해 추정되는 지역</td>
+              <td>광고 및 관련 서비스 운영</td>
+            </tr>
+
+            <tr>
+              <td>앱 관련 정보</td>
+              <td>앱 식별자, 앱 버전 및 SDK 정보</td>
+              <td>서비스 운영 및 호환성 유지</td>
+            </tr>
+
+            <tr>
+              <td>광고 이벤트</td>
+              <td>광고 요청, 노출, 클릭 및 상호작용</td>
+              <td>광고 성과 측정</td>
+            </tr>
+
+            <tr>
+              <td>진단 정보</td>
+              <td>SDK 오류, 충돌 및 성능 정보</td>
+              <td>문제 해결 및 서비스 안정성</td>
+            </tr>
+
+            <tr>
+              <td>보안 정보</td>
+              <td>비정상 활동 및 무효 트래픽 정보</td>
+              <td>광고 사기 및 부정행위 방지</td>
+            </tr>
+
+            <tr>
+              <td>개인정보 보호 선택</td>
+              <td>해당하는 경우 동의 및 처리 제한 관련 상태</td>
+              <td>개인정보 보호 선택 및 법적 요구사항 반영</td>
+            </tr>
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p>
+        위 항목은 처리될 수 있는 정보의 예시이며,
+        모든 항목이 모든 이용 환경에서 반드시
+        처리되는 것은 아닙니다.
+      </p>
+
+      <p>
+        실제 정보 처리 범위는 SDK 버전 및 구성,
+        운영체제, 기기 환경, 이용 지역,
+        개인정보 보호 선택 및 적용 법령에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        IP 주소를 통해 추정되는 대략적인 지역 정보는
+        기기의 정확한 GPS 위치에 직접 접근하는 것과
+        구분됩니다.
+      </p>
+
+      <h3>3.4 학습 및 퀴즈 정보의 광고 목적 사용 제한</h3>
+
+      <div class="notice">
+
+        <strong>이용자 학습 정보 보호</strong>
+
+        <p>
+          개발자는 이용자의 족보 탐색 기록,
+          선택한 카드 조합, 퀴즈 문제 응답,
+          정답 및 오답 기록, 학습 진행 상태 및
+          퀴즈 점수를 광고 SDK에 직접 전달하여
+          광고 타기팅이나 맞춤 광고 선정에 사용하지 않습니다.
+        </p>
+
+        <p>
+          이러한 정보는 이용자의 실제 도박 행동,
+          도박 참여 가능성, 베팅 성향,
+          금융 위험 또는 경제적 특성을
+          상업적으로 분석하는 데 사용하지 않습니다.
+        </p>
+
+        <p>
+          이용자의 학습 기록을 이용하여 도박 서비스,
+          베팅 플랫폼 또는 금전 도박 관련 광고를
+          선정하거나 홍보하지 않습니다.
+        </p>
+
+      </div>
+
+      <p>
+        일반적인 광고 표시 시점 및 빈도 관리를 위해
+        최근 광고 표시 시각, 광고 표시 횟수 또는
+        지원되는 기능 전환 관련 상태값이
         사용될 수 있습니다.
       </p>
 
-      <ul>
-        <li>
-          섯다 족보 탐색,
-          가이드 및 퀴즈 기능 제공
-        </li>
-
-        <li>
-          사용자 환경설정 및
-          앱 기능 유지
-        </li>
-
-        <li>
-          광고 표시 및
-          광고 성과 측정
-        </li>
-
-        <li>
-          광고 노출 빈도 관리 및
-          부정행위 방지
-        </li>
-
-        <li>
-          앱 안정성 유지 및
-          기술적 오류 진단
-        </li>
-
-      </ul>
-
-      <!-- 3 -->
-
-      <h3>3) 제3자 제공 및 광고 서비스</h3>
-
       <p>
-        개발자는 앱의 기본 기능을 위해
-        사용자의 개인정보를
-        별도의 개발자 서버에
-        수집·저장하지 않습니다.
+        이러한 광고 관리는 이용자의 실제 퀴즈 응답,
+        정답 여부 또는 학습 성향을 분석하는 것과
+        구분됩니다.
       </p>
 
-      <p>
-        또한 개발자가 직접 수집한
-        사용자 개인정보를
-        데이터 중개업체에
-        판매하지 않습니다.
-      </p>
+      <h3>3.5 연령 정보의 광고 목적 사용 제한</h3>
 
-      <p>
-        다만 광고 제공을 위해
-        다음과 같은 제3자 서비스를
-        이용합니다.
-      </p>
+      <div class="notice">
 
-      <div class="service-box">
+        <strong>연령 관련 개인정보 보호</strong>
 
         <p>
-          <b>Unity LevelPlay</b>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 신호 및 앱에서 확인한 연령 상태를
+          Unity LevelPlay, Meta Audience Network 또는
+          기타 광고 네트워크에 직접 전달하지 않습니다.
         </p>
 
         <p>
-          광고 요청, 광고 미디에이션 및
-          광고 표시 관리
-        </p>
-
-        <p>
-          <b>Unity Ads</b>
-        </p>
-
-        <p>
-          광고 제공, 광고 성과 측정 및
-          부정 트래픽 방지
+          해당 연령 정보는 광고 타기팅, 맞춤 광고 선정,
+          마케팅, 사용자 추적, 사용자 프로파일링,
+          일반적인 이용 분석, 연령별 광고 수익 분석 또는
+          광고 수익 최적화에 사용하지 않습니다.
         </p>
 
       </div>
 
       <p>
-        Unity 및 관련 광고 서비스 제공업체는
-        광고 제공 및 관련 기능을 위해
-        다음과 같은 정보를 처리할 수 있습니다.
-      </p>
-
-      <ul>
-
-        <li>
-          Android 광고 ID 등의
-          광고 관련 식별자
-        </li>
-
-        <li>
-          IP 주소 및 네트워크 관련 정보
-        </li>
-
-        <li>
-          IP 주소 등을 통해 추정되는
-          대략적인 지역 정보
-        </li>
-
-        <li>
-          기기 모델 및 운영체제 정보
-        </li>
-
-        <li>
-          앱 식별 정보 및 앱 버전
-        </li>
-
-        <li>
-          광고 요청, 노출, 클릭 및
-          광고 상호작용 정보
-        </li>
-
-        <li>
-          광고 성과 측정 및
-          부정행위 방지 정보
-        </li>
-
-        <li>
-          기술적 오류, 성능 및
-          진단 정보
-        </li>
-
-        <li>
-          해당되는 경우
-          동의 및 개인정보 보호
-          선택 관련 정보
-        </li>
-
-      </ul>
-
-      <p>
-        이러한 정보는 광고 제공,
-        광고 효과 측정,
-        광고 노출 빈도 조절,
-        서비스 보안 및
-        부정 사용 방지 등의
-        목적으로 처리될 수 있습니다.
+        개발자는 광고 플랫폼에서 제공하는 일반적인
+        집계 광고 성과 및 수익 보고서를
+        확인할 수 있습니다.
       </p>
 
       <p>
-        실제 정보 처리 범위는
-        SDK 구성, 연결된 광고 네트워크,
-        사용자의 기기 환경,
-        이용 지역, 개인정보 보호 선택 및
-        적용 법률에 따라 달라질 수 있습니다.
+        해당 광고 보고서와 이용자의 연령 정보 또는
+        로컬 학습 기록을 결합하여 분석하지 않습니다.
       </p>
 
-      <div class="service-box">
-
-        <p>
-          <b>Unity 공식 개인정보처리방침</b>
-        </p>
-
-        <p>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity Game Player and App User Privacy Policy
-          </a>
-        </p>
-
-        <p>
-          <b>Google Play 개인정보처리방침</b>
-        </p>
-
-        <p>
-          <a
-            href="https://policies.google.com/privacy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Google Privacy Policy
-          </a>
-        </p>
-
-      </div>
-
-      <!-- 4 -->
-
-      <h3>4) 데이터 보관 및 삭제</h3>
-
-      <ul>
-
-        <li>
-          본 앱은 개발자가 운영하는
-          별도의 서버에
-          사용자 정보를 저장하지 않습니다.
-        </li>
-
-        <li>
-          앱에 환경설정이나
-          퀴즈 관련 로컬 데이터가
-          저장되는 경우,
-          사용자가 Android 설정에서
-          앱 데이터를 삭제하거나
-          앱을 제거하면 일반적으로
-          해당 정보가 제거됩니다.
-        </li>
-
-        <li>
-          기기 백업 및 복원 설정에 따라
-          일부 정보가 다시
-          복원될 수 있습니다.
-        </li>
-
-        <li>
-          Unity 및 관련 광고 제공업체에서
-          처리하는 광고 관련 정보의
-          보관과 삭제는 각 업체의
-          개인정보처리방침에 따릅니다.
-        </li>
-
-      </ul>
+      <h3>3.6 개인정보의 공유 및 판매</h3>
 
       <p>
-        앱은 별도의 사용자 계정을
-        생성하지 않으므로
-        독립적인 계정 삭제 절차를
+        개발자는 이용자의 개인정보,
+        족보 탐색 기록, 퀴즈 기록 및 연령 관련 정보를
+        판매하거나 임대하지 않습니다.
+      </p>
+
+      <p>
+        해당 데이터를 도박 운영업체, 카지노,
+        베팅 서비스 제공업체, 광고주 또는
+        데이터 중개업체에 상업적인 사용자 분석을 위해
         제공하지 않습니다.
       </p>
 
-      <!-- 5 -->
-
-      <h3>5) 아동의 개인정보</h3>
+      <p>
+        다만 Unity, Meta 및 관련 광고 기술 협력사는
+        자체 개인정보처리방침 및 적용 법령에 따라
+        광고 관련 기술 정보를 독립적으로 처리하거나
+        관련 서비스 제공업체와 공유할 수 있습니다.
+      </p>
 
       <p>
-        본 앱은 일반 이용자를 대상으로 하는
-        섯다 족보 및 퀴즈 안내 앱이며,
-        아동의 개인정보를
-        의도적으로 직접 수집하도록
+        일부 관할 지역에서는 광고 식별자 등의 제공이
+        법률상 개인정보의 판매, 공유 또는
+        타기팅 광고에 해당할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 경우 관련 법령에 따른 개인정보 처리
+        거부 및 제한 권리가 적용될 수 있습니다.
+      </p>
+
+      <h3>3.7 개인정보의 국외 처리</h3>
+
+      <p>
+        Unity, Meta, Google 및 관련 글로벌 서비스
+        제공업체는 이용자의 거주 국가 외부에서
+        관련 정보를 처리할 수 있습니다.
+      </p>
+
+      <p>
+        구체적인 개인정보 처리 국가,
+        국외 이전 방식, 보관 기간 및 보호 조치는
+        해당 서비스 제공업체의 공식 개인정보 보호
+        자료를 참고하시기 바랍니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 로컬 학습 기록 및
+        Google Play Age Signals 정보를
+        별도의 개발자 운영 서버에 저장하기 위해
+        국외로 전송하지 않습니다.
+      </p>
+
+      <p>
+        관련 법령에서 국외 이전에 관한 별도의 고지,
+        동의 또는 보호 조치를 요구하는 경우
+        해당 요구사항이 적용됩니다.
+      </p>
+
+      <h3>3.8 광고 관련 개인정보 보호 선택</h3>
+
+      <p>
+        이용자는 Android 기기 및 관련 광고 서비스에서
+        제공하는 개인정보 보호 기능을 통해
+        지원되는 광고 관련 설정을 관리할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>Android 광고 ID 재설정 또는 삭제</li>
+        <li>지원되는 광고 개인화 설정 관리</li>
+        <li>광고 제공업체의 개인정보 보호 기능 이용</li>
+        <li>관련 법령에 따른 개인정보 처리 동의 철회</li>
+        <li>관련 법령에 따른 개인정보 처리 거부 또는 제한</li>
+      </ul>
+
+      <p>
+        이용 가능한 기능은 Android 버전,
+        기기 환경, 이용 지역, 광고 서비스 구성 및
+        관련 법령에 따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        맞춤형 광고를 제한하더라도 모든 광고가
+        중단되는 것은 아니며,
+        관련 법령과 이용자의 선택에 따라
+        비개인화 광고 또는 제한된 광고가
+        표시될 수 있습니다.
+      </p>
+
+      <p>
+        개인정보처리방침의 게시 또는 앱 설치만으로
+        관련 법령에서 별도로 요구하는 개인정보 처리
+        동의가 충족되는 것은 아닙니다.
+      </p>
+
+      <h3>3.9 제3자 서비스 공식 개인정보처리방침</h3>
+
+      <div class="service-box">
+
+        <strong>Unity LevelPlay</strong>
+
+        <p>
+          이용 목적: 광고 미디에이션,
+          광고 관리, 성과 측정 및 관련 서비스 운영
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 게임 플레이어 및 앱 이용자 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity 개인정보 보호 FAQ
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Meta Audience Network</strong>
+
+        <p>
+          이용 목적: 배너 및 전면광고 제공,
+          광고 성과 측정, 서비스 운영,
+          보안 및 부정행위 방지
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Google Play 및 Android</strong>
+
+        <p>
+          이용 목적: 앱 배포, 업데이트,
+          관련 플랫폼 기능 및 연령 관련 보호 조치
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google 개인정보처리방침
+            </a>
+          </li>
+
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API 공식 문서
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <h3>3.10 이전 앱 버전 및 무광고 구성</h3>
+
+      <p>
+        이전에 배포된 앱 버전에서는
+        Unity LevelPlay와 Unity Ads 또는
+        기타 기존 광고 서비스가 사용되었을 수 있습니다.
+      </p>
+
+      <p>
+        본 개정 방침에서 설명하는 최신 광고 구성에서는
+        Unity LevelPlay를 통한 Meta Audience Network의
+        배너 및 전면광고를 사용합니다.
+      </p>
+
+      <p>
+        Unity Ads, ironSource Ads,
+        Unity AdQuality 및 보상형 광고는
+        본 개정 방침에서 설명하는 최신 광고 구성에
+        포함되지 않습니다.
+      </p>
+
+      <p>
+        이전 앱 버전을 계속 사용하는 경우에는
+        해당 버전에 포함된 광고 서비스의
+        개인정보 처리 방식이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        광고가 비활성화된 배포본에서는 앱에서 직접
+        수행하는 광고 SDK 초기화 호출,
+        광고 요청 및 광고 표시가 제한되도록
+        설계될 수 있습니다.
+      </p>
+
+      <p>
+        실제 SDK 포함 여부, SDK 자체 초기화,
+        Android 권한 및 네트워크 통신 범위는
+        해당 앱 버전의 기술적 구성에 따라
+        달라질 수 있습니다.
+      </p>
+
+    </article>
+
+    <!-- 4. DATA RETENTION AND DELETION -->
+
+    <article id="ko-4" class="card">
+
+      <h2>4. 데이터 보관 및 삭제</h2>
+
+      <h3>4.1 기기 내부 데이터 보관</h3>
+
+      <p>
+        앱 환경설정, 지원되는 퀴즈 기록 및
+        학습 관련 로컬 데이터는 이용자가 삭제하거나
+        앱 데이터가 제거될 때까지 기기 내부에
+        보관될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 이용자의 학습 기록을 저장하기 위한
+        별도의 서버 또는 사용자 계정 데이터베이스를
+        운영하지 않습니다.
+      </p>
+
+      <h3>4.2 로컬 데이터 삭제 방법</h3>
+
+      <p>
+        이용자는 다음 방법을 통해 기기 내부에 저장된
+        데이터를 관리하거나 삭제할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>지원되는 앱 내부 학습 기록 삭제 기능</li>
+        <li>지원되는 퀴즈 기록 초기화 기능</li>
+        <li>지원되는 앱 환경설정 초기화 기능</li>
+        <li>Android 설정에서 앱 데이터 삭제</li>
+        <li>Android 설정에서 앱 캐시 삭제</li>
+        <li>앱 제거</li>
+      </ul>
+
+      <p>
+        앱 캐시만 삭제하는 경우에는 저장된 학습 기록과
+        환경설정이 모두 삭제되지 않을 수 있습니다.
+      </p>
+
+      <p>
+        앱을 제거하면 일반적으로 앱 전용 저장소의
+        데이터가 삭제됩니다.
+      </p>
+
+      <p>
+        다만 Android의 백업 및 복원 기능에 따라
+        이전에 저장된 일부 정보가 앱 재설치 후
+        다시 복원될 수 있습니다.
+      </p>
+
+      <p>
+        이용자가 별도로 저장하거나 화면을 캡처하거나
+        외부 서비스에 공유한 정보는 해당 저장 위치에
+        남아 있을 수 있습니다.
+      </p>
+
+      <h3>4.3 연령 관련 정보의 보관</h3>
+
+      <p>
+        연령 관련 정보의 처리는 관련 법령 준수 및
+        연령에 적합한 이용 환경 제공에 필요한
+        범위와 기간으로 제한합니다.
+      </p>
+
+      <p>
+        연령 관련 보호 조치를 적용하기 위해 필요한
+        상태값이 기기 내부에 유지될 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 Google Play Age Signals 정보를
+        저장하기 위한 별도의 외부 서버 또는
+        사용자 연령 데이터베이스를 운영하지 않습니다.
+      </p>
+
+      <h3>4.4 제3자 서비스의 데이터 보관</h3>
+
+      <p>
+        Unity, Meta, Google 및 관련 서비스 제공업체가
+        독립적으로 처리하는 정보는 각 제공업체의
+        개인정보처리방침, 보관 정책 및 적용 법령에
+        따라 보관되거나 삭제될 수 있습니다.
+      </p>
+
+      <p>
+        앱 데이터를 삭제하거나 앱을 제거하더라도
+        제3자 서비스에서 이미 보유한 정보가
+        자동으로 삭제되는 것은 아닙니다.
+      </p>
+
+      <h3>4.5 사용자 계정 삭제</h3>
+
+      <p>
+        본 앱은 개발자 운영 사용자 계정을
+        생성하지 않으므로 별도의 개발자 운영
+        계정 삭제 절차를 제공하지 않습니다.
+      </p>
+
+      <p>
+        다만 문의 과정에서 이용자가 개발자에게
+        자발적으로 제공한 개인정보에 대해서는
+        관련 법령에 따른 권리 행사가 가능합니다.
+      </p>
+
+      <h3>4.6 이용자의 개인정보 보호 권리</h3>
+
+      <p>
+        이용자는 적용되는 개인정보 보호 법령에 따라
+        다음 권리를 행사할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+        <li>개인정보 정정 및 삭제 요청</li>
+        <li>개인정보 처리 제한 또는 반대</li>
+        <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+        <li>해당하는 경우 개인정보 이동 요청</li>
+        <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고에 대한 거부</li>
+        <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+      </ul>
+
+      <p>
+        구체적인 권리 및 행사 방법은 이용자의 거주 국가,
+        지역 및 적용 법령에 따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        개발자가 보유하지 않는 기기 내부 학습 기록은
+        개발자가 원격으로 열람하거나 삭제할 수 없습니다.
+      </p>
+
+      <p>
+        개발자가 실제로 처리하는 개인정보와 관련된
+        권리 행사 요청은 제9조에 안내된
+        개발자 연락처를 이용하시기 바랍니다.
+      </p>
+
+      <p>
+        제3자 서비스가 독립적으로 처리하는 정보는
+        각 제공업체의 공식 개인정보 보호 요청 절차를
+        참고할 수 있습니다.
+      </p>
+
+      <p>
+        이러한 안내는 개발자가 관련 법령에 따라
+        부담하는 개인정보 보호 의무를
+        배제하지 않습니다.
+      </p>
+
+      <h3>4.7 적법한 정보 제공 요청</h3>
+
+      <p>
+        관련 법적 의무를 이행하기 위해 필요한 경우에는
+        개발자가 실제로 보유한 정보 중 필요한 범위의
+        정보를 관련 법령에 따라 처리하거나
+        제공할 수 있습니다.
+      </p>
+
+    </article>
+
+    <!-- 5. CHILDREN AND AGE SIGNALS -->
+
+    <article id="ko-5" class="card">
+
+      <h2>5. 아동 및 미성년자 개인정보 보호</h2>
+
+      <p>
+        본 앱은 섯다 족보와 규칙에 대한 참고 및
+        학습용 유틸리티이며,
+        아동의 개인정보를 의도적으로 직접 수집하도록
         설계되지 않았습니다.
       </p>
 
       <p>
-        광고 제공 및 관련 데이터 처리는
-        실제 대상 연령층,
-        Google Play 정책 및
-        적용 법률에 맞게 운영되어야 합니다.
+        본 앱은 섯다 관련 콘텐츠를 제공하므로
+        이용자는 적용되는 현지 법령,
+        앱의 콘텐츠 등급,
+        Google Play 이용 자격 및 보호자 이용 제한을
+        준수해야 합니다.
       </p>
 
       <p>
-        아동의 개인정보가
-        부적절하게 처리되었다고
-        판단되는 경우
-        Google Play 스토어의
-        개발자 연락처로 문의할 수 있습니다.
+        실제 대상 이용자층, 배포 지역,
+        Google Play 가족 정책 및 관련 광고 서비스
+        요구사항에 따라 추가적인 보호 요건이
+        적용될 수 있습니다.
       </p>
 
-      <!-- 6 -->
-
-      <h3>6) 보안</h3>
+      <h3>5.1 Google Play Age Signals API</h3>
 
       <p>
-        본 앱은 사용자의 개인정보를
-        별도의 개발자 서버에
-        저장하지 않으며,
-        Android의 기본 보안 기능을
-        활용하도록 설계되었습니다.
+        앱은 관련 법령 준수 및 연령에 적합한
+        앱 이용 환경 제공을 위해
+        Google Play Age Signals API를
+        이용할 수 있습니다.
       </p>
 
       <p>
-        Unity LevelPlay 및 Unity Ads 등
-        제3자 서비스는 자체
-        보안 조치와 정책에 따라
-        정보를 처리할 수 있습니다.
+        Google Play에서 제공하는 연령대,
+        연령 관련 상태 및 관련 신호는
+        해당 목적에 필요한 범위에서
+        이용자의 기기 내부에서 처리됩니다.
       </p>
 
       <p>
-        다만 어떠한 전자적 저장 방식이나
-        인터넷 전송 방식도
-        절대적인 보안을
-        보장할 수는 없습니다.
+        연령 신호의 제공 여부 및 내용은
+        이용 지역, Google Play 계정 상태,
+        플랫폼 설정 및 적용 법령에 따라
+        달라질 수 있습니다.
       </p>
 
-      <!-- 7 -->
-
-      <h3>7) 외부 링크</h3>
+      <h3>5.2 연령 확인 및 보호 조치</h3>
 
       <p>
-        앱에서 제공되는 광고 또는
-        외부 링크를 통해
-        제3자 웹사이트나 서비스로
-        이동할 수 있습니다.
+        본 앱은 관련 법령과 플랫폼 요구사항에서
+        허용하는 범위에서 미성년자의 부적절한 광고
+        노출을 줄이기 위한 보호 조치를
+        적용하도록 설계되었습니다.
       </p>
 
       <p>
-        외부 서비스의 개인정보 처리에는
-        해당 서비스 제공업체의
-        개인정보처리방침 및 이용약관이
-        적용됩니다.
-      </p>
-
-      <!-- 8 -->
-
-      <h3>8) 개인정보처리방침 변경</h3>
-
-      <p>
-        앱 기능, 광고 플랫폼,
-        관련 법률 및 Google Play 정책이
-        변경되는 경우
-        본 방침이 수정될 수 있습니다.
-      </p>
-
-      <p>
-        변경사항이 있는 경우
-        본 페이지의 시행일 및
-        최종 수정일을 갱신할 수 있습니다.
-      </p>
-
-      <p>
-        이번 개정에서는
-        광고 플랫폼 전환에 따라
-        Unity LevelPlay 및
-        Unity Ads 관련 내용을
-        반영했습니다.
-      </p>
-
-      <!-- 9 -->
-
-      <h3>9) 문의</h3>
-
-      <p>
-        <b>개발자: JCraft Studio</b>
-      </p>
-
-      <p>
-        개인정보 처리, 광고 및
-        앱 관련 문의는
-        Google Play 스토어의
-        Sutda Guide 앱 페이지에 표시된
-        개발자 연락처를 이용해 주세요.
-      </p>
-
-      <p class="small">
-        ※ Unity 및 광고 제공업체의
-        정보 처리 방식과 개인정보 관련
-        선택 사항은 각 업체의
-        공식 개인정보처리방침을
-        참고할 수 있습니다.
-      </p>
-
-    </section>
-
-    <!-- =================================== -->
-    <!-- ENGLISH -->
-    <!-- =================================== -->
-
-    <section class="card" lang="en">
-
-      <h2>English (en-US)</h2>
-
-      <p>
-        <b>Sutda Guide</b> is an
-        offline application providing
-        Sutda hand rankings,
-        guides, and quizzes.
-      </p>
-
-      <p>
-        Core reference and quiz features
-        can be used without an
-        internet connection.
-        However, an internet connection
-        may be used to load advertisements.
-      </p>
-
-      <p>
-        JCraft Studio ("Developer")
-        seeks to minimize personal
-        information processing and
-        use information only as necessary
-        to operate the App.
-      </p>
-
-      <!-- 1 -->
-
-      <h3>1) Information We Collect and Process</h3>
-
-      <ul>
-
-        <li>
-          <b>User-provided information:</b>
-          The App does not require
-          registration, sign-in,
-          names, phone numbers,
-          or email addresses
-          for its core features.
-        </li>
-
-        <li>
-          <b>Device identifiers:</b>
-          The Developer does not
-          independently collect device
-          identifiers for a
-          developer-operated backend.
-        </li>
-
-        <li>
-          <b>Advertising-related information:</b>
-          The App uses Unity LevelPlay
-          and Unity Ads, which may process
-          device and advertising-related
-          information for ad delivery.
-        </li>
-
-        <li>
-          <b>Local App information:</b>
-          Depending on the implemented
-          features, preferences or
-          quiz-related information
-          may be stored locally
-          on the user's device.
-        </li>
-
-      </ul>
-
-      <p>
-        The Developer does not
-        intentionally provide
-        Sutda ranking navigation
-        or quiz-related information
-        to advertising SDKs
-        for ad targeting.
-      </p>
-
-      <!-- 2 -->
-
-      <h3>2) How We Use Information</h3>
-
-      <p>
-        Information handled by the
-        App or related third-party
-        services may be used to:
+        이용자가 만 18세 미만으로 확인되거나
+        연령 확인이 필요한 상황에서 확인을
+        완료하지 못한 경우에는 해당 보호 조치가
+        적용되는 동안 다음 동작을 제한하도록
+        설계되었습니다.
       </p>
 
       <ul>
-
-        <li>
-          Provide Sutda hand-ranking
-          reference, guides, and quizzes.
-        </li>
-
-        <li>
-          Maintain App features
-          and user preferences.
-        </li>
-
-        <li>
-          Deliver advertisements
-          and measure ad performance.
-        </li>
-
-        <li>
-          Manage advertising frequency
-          and prevent invalid activity.
-        </li>
-
-        <li>
-          Maintain stability and
-          diagnose technical errors.
-        </li>
-
+        <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+        <li>배너 및 전면광고 요청</li>
+        <li>배너 및 전면광고 표시</li>
       </ul>
 
-      <!-- 3 -->
-
-      <h3>3) Sharing and Third-Party Services</h3>
-
       <p>
-        The Developer does not
-        collect or store
-        user information on a
-        separate developer-operated server
-        for the App's core features.
+        연령 확인이 진행 중이거나,
+        연령 신호를 받을 수 없거나,
+        확인 과정에서 오류가 발생하는 경우에도
+        필요한 보호 조치가 적용되도록 설계되었습니다.
       </p>
 
       <p>
-        The Developer does not sell
-        independently collected
-        user personal information
-        to data brokers.
+        Google Play를 통한 연령 확인이 불가능한 경우,
+        관련 법령 및 플랫폼 요구사항에서 허용하는
+        범위에서만 이용자에게 성인 여부에 대한
+        자체 확인을 요청할 수 있습니다.
       </p>
 
       <p>
-        However, the App uses
-        the following advertising services:
+        자체 확인은 관련 법령 또는 플랫폼 요구사항에서
+        별도로 요구하는 연령 검증이나 보호자 승인
+        절차를 대체하지 않습니다.
       </p>
 
-      <div class="service-box">
+      <p>
+        연령 확인이 요구되지 않는 이용 환경에서의
+        광고 제공 여부는 관련 법령,
+        플랫폼 요구사항 및 앱의 보호 설정에 따라
+        결정될 수 있습니다.
+      </p>
+
+      <div class="notice">
+
+        <strong>광고 제한 시 기본 기능 유지</strong>
 
         <p>
-          <b>Unity LevelPlay</b>
+          연령 확인이 완료되지 않았거나
+          광고 기능이 제한되는 경우에도
+          관련 법령 및 플랫폼 이용 요건의 범위에서
+          섯다 족보 확인, 가이드 열람 및 퀴즈 등
+          지원되는 기본 기능을 계속 이용할 수 있도록
+          설계되었습니다.
         </p>
 
         <p>
-          Advertising requests,
-          mediation, and management.
+          이러한 보호 조치는 앱의 콘텐츠 등급,
+          법적 이용 가능 연령 또는 플랫폼 이용 자격을
+          변경하는 것이 아닙니다.
         </p>
 
         <p>
-          <b>Unity Ads</b>
+          앱에서 성인 여부를 확인하였다는 사실은
+          실제 도박, 금전 베팅 또는 도박 관련 서비스에
+          참여할 수 있는 법적 자격을 증명하지 않습니다.
+        </p>
+
+      </div>
+
+      <h3>5.3 연령 관련 정보의 목적 외 사용 금지</h3>
+
+      <div class="notice">
+
+        <strong>Google Play Age Signals 정보 처리 원칙</strong>
+
+        <p>
+          개발자는 Google Play Age Signals API를 통해
+          제공받은 연령 관련 정보를 관련 법령 준수 및
+          연령에 적합한 앱 이용 환경 제공을 위한
+          목적으로만 처리하며, 그 밖의 목적으로
+          사용하지 않습니다.
         </p>
 
         <p>
-          Advertisement delivery,
-          measurement, and
-          invalid traffic prevention.
+          연령 관련 정보는 광고 서비스의 입력값,
+          맞춤 광고 선정 기준 또는 수익화 최적화
+          자료로 사용하지 않습니다.
+        </p>
+
+        <p>
+          연령 관련 보호 조치는 관련 법령 및
+          Google Play의 적용 가능한 요구사항에서
+          허용하는 범위에서만 수행합니다.
         </p>
 
       </div>
 
       <p>
-        Unity and related advertising
-        providers may process:
+        개발자는 연령 관련 정보를 처리하는 과정에서
+        다음 개인정보 보호 원칙을 적용합니다.
       </p>
 
       <ul>
 
         <li>
-          Android Advertising ID and
-          similar advertising identifiers.
+          연령 확인을 위해 정확한 생년월일,
+          주민등록번호, 신분증 또는 신분증 사진을
+          직접 수집하지 않습니다.
         </li>
 
         <li>
-          IP address and network information.
+          연령 신호를 별도의 개발자 운영 서버로
+          전송하지 않습니다.
         </li>
 
         <li>
-          Approximate location inferred
-          from IP address or related data.
+          Google Play Age Signals 정보를 저장하기 위한
+          별도의 사용자 연령 데이터베이스를 운영하지 않습니다.
         </li>
 
         <li>
-          Device model and
-          operating system.
+          연령 신호 및 앱에서 확인한 연령 상태를
+          Unity LevelPlay, Meta Audience Network 또는
+          기타 광고 네트워크에 직접 전달하지 않습니다.
         </li>
 
         <li>
-          App identifier and App version.
+          관련 법령에서 제공을 요구하는 경우를 제외하고
+          연령 신호를 다른 제3자에게 제공하지 않습니다.
         </li>
 
         <li>
-          Advertising requests,
-          impressions, clicks,
-          and interactions.
+          연령 정보를 광고 타기팅 또는
+          맞춤 광고 선정에 사용하지 않습니다.
         </li>
 
         <li>
-          Ad measurement and
-          fraud-prevention information.
+          연령 정보를 마케팅, 이용자 추적 또는
+          사용자 프로파일링에 사용하지 않습니다.
         </li>
 
         <li>
-          Technical errors,
-          performance, and
-          diagnostic information.
+          연령 정보를 일반적인 서비스 분석,
+          이용자 행동 분석 또는 이용 통계에
+          사용하지 않습니다.
         </li>
 
         <li>
-          Consent and privacy-choice
-          information, where applicable.
+          연령별 광고 수익, 광고 클릭률 및
+          광고 성과를 분석하지 않습니다.
+        </li>
+
+        <li>
+          연령 정보를 광고 배치, 광고 표시 빈도 및
+          광고 수익성의 상업적인 최적화에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 정보를 판매하거나 임대하거나
+          상업적인 데이터 상품으로 제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 정보와 족보 탐색 기록,
+          선택한 카드 조합, 퀴즈 응답,
+          정답 및 오답 기록 또는 학습 점수를
+          결합하여 상업적인 사용자 프로파일을
+          생성하지 않습니다.
+        </li>
+
+        <li>
+          연령 정보를 이용하여 실제 도박 행동,
+          베팅 성향, 도박 습관 또는
+          도박 참여 가능성을 분석하지 않습니다.
+        </li>
+
+        <li>
+          연령 정보를 이용하여 경제적 상황,
+          금융 위험 또는 구매 성향을
+          상업적으로 추론하지 않습니다.
+        </li>
+
+        <li>
+          연령 정보를 이용하여 카지노,
+          도박 서비스, 베팅 플랫폼 또는
+          금전 베팅 기회를 홍보하지 않습니다.
+        </li>
+
+        <li>
+          연령 정보를 도박 운영업체,
+          카지노 운영업체, 베팅 서비스 제공업체 또는
+          금융기관에 상업적인 목적으로 제공하지 않습니다.
+        </li>
+
+        <li>
+          연령 정보를 이용하여 섯다 족보 순위,
+          퀴즈 정답 또는 학습 결과를
+          상업적인 목적으로 조작하지 않습니다.
+        </li>
+
+        <li>
+          연령 정보를 AI 모델 학습 또는
+          상업적인 데이터 상품 제작에
+          사용하지 않습니다.
+        </li>
+
+        <li>
+          연령 정보를 이용자의 법적 신원 또는
+          실제 도박 활동에 참여할 수 있는 법적 자격을
+          증명하는 수단으로 사용하지 않습니다.
+        </li>
+
+        <li>
+          관련 법령 준수 및 연령에 적합한
+          이용자 보호에 필요한 범위와 기간으로
+          연령 정보의 처리를 제한합니다.
         </li>
 
       </ul>
 
+      <h3>5.4 연령 확인과 개인정보 처리 동의의 구분</h3>
+
       <p>
-        These data may be processed
-        for advertising delivery,
-        performance measurement,
-        frequency management,
-        security, and fraud prevention.
+        연령 확인 및 연령 관련 보호 조치와
+        광고 관련 개인정보 처리에 대한 동의는
+        서로 구분되는 절차입니다.
       </p>
 
       <p>
-        Actual processing may vary
-        depending on SDK configuration,
-        connected advertising networks,
-        device settings,
-        geographic region,
-        privacy choices,
+        성인 여부가 확인되었다는 사실만으로
+        관련 법령에서 별도로 요구하는 광고 관련
+        개인정보 처리 동의가 충족되는 것은 아닙니다.
+      </p>
+
+      <p>
+        관련 법령에서 사전 동의,
+        개인정보 처리 거부 또는 별도의 보호 선택을
+        요구하는 경우에는 해당 요구사항과
+        이용자의 선택이 존중되어야 합니다.
+      </p>
+
+      <h3>5.5 보호자 및 법정대리인</h3>
+
+      <p>
+        부모 또는 법정대리인은 Android 및
+        Google Play에서 지원하는 보호자 설정과
+        이용 제한 기능을 이용할 수 있습니다.
+      </p>
+
+      <p>
+        보호자는 아동 및 미성년자의 앱 이용을
+        관리하는 과정에서 섯다 관련 콘텐츠,
+        앱의 콘텐츠 등급 및 현지 이용 자격 요건을
+        고려하시기 바랍니다.
+      </p>
+
+      <p>
+        아동 또는 미성년자의 개인정보가
+        부적절하게 처리되었다고 판단하는 경우
+        제9조에 안내된 개발자 연락처로
+        문의할 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 관련 법령 및 적용되는 절차에 따라
+        필요한 보호 및 삭제 조치를 검토합니다.
+      </p>
+
+      <h3>5.6 Google 공식 안내</h3>
+
+      <ul>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API 공식 문서
+          </a>
+        </li>
+      </ul>
+
+    </article>
+
+    <!-- 6. SECURITY AND SERVICE NOTICES -->
+
+    <article id="ko-6" class="card">
+
+      <h2>6. 보안 및 서비스 이용 안내</h2>
+
+      <h3>6.1 개인정보 보호 및 보안</h3>
+
+      <p>
+        개발자는 불필요한 정보 처리 및 권한 요청을
+        최소화하고 앱을 안전하고 안정적으로
+        제공하기 위해 합리적인 노력을 기울입니다.
+      </p>
+
+      <p>
+        로컬 앱 데이터는 Android의 앱 전용 저장소,
+        접근 제어 기능 및 기타 지원되는 보안 기능을
+        이용하여 관리될 수 있습니다.
+      </p>
+
+      <p>
+        Unity LevelPlay, Meta Audience Network 및
+        관련 제3자 서비스는 자체 보안 조치와
+        개인정보 처리 정책에 따라 정보를
+        처리할 수 있습니다.
+      </p>
+
+      <p>
+        어떠한 전자적 저장 방식이나 인터넷 통신 방식도
+        완전한 보안을 보장할 수는 없습니다.
+      </p>
+
+      <p>
+        기기 분실, 악성 프로그램,
+        운영체제 취약점, 저장소 오류 또는
+        이용자의 실수 등으로 데이터 손실이나
+        정보 노출이 발생할 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 적절한 기기 보안 설정,
+        운영체제 및 앱 업데이트를 유지하는 것을
+        권장합니다.
+      </p>
+
+      <h3>6.2 인터넷 연결 및 앱 권한</h3>
+
+      <p>
+        기본적인 족보 확인, 가이드 및 퀴즈 기능은
+        인터넷 연결 없이 이용할 수 있도록
+        설계되었습니다.
+      </p>
+
+      <p>
+        광고 제공, Google Play 관련 기능,
+        연령 확인 또는 외부 서비스 이용을 위해
+        인터넷 연결이 필요할 수 있습니다.
+      </p>
+
+      <div class="table-wrapper"
+           role="region"
+           tabindex="0"
+           aria-label="앱 권한 및 이용 목적">
+
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">권한 또는 기능</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>
+                <code>android.permission.INTERNET</code>
+              </td>
+              <td>광고 제공 및 필요한 플랫폼 통신</td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>android.permission.ACCESS_NETWORK_STATE</code>
+              </td>
+              <td>지원되는 네트워크 연결 상태 확인</td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>com.google.android.gms.permission.AD_ID</code>
+              </td>
+              <td>관련 법령 및 정책에서 허용하는 광고 식별자 접근</td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+
+      <p>
+        실제 권한 포함 여부와 이용 범위는
+        앱 버전, Android 버전, SDK 구성 및
+        기기 설정에 따라 달라질 수 있습니다.
+      </p>
+
+      <p>
+        기본적인 족보 확인 및 퀴즈 기능은
+        연락처, 통화 기록, 문자 메시지,
+        금융 계좌 또는 정확한 GPS 위치에 대한
+        접근을 필수적으로 요구하지 않습니다.
+      </p>
+
+      <h3>6.3 실제 도박 및 금전 베팅 기능 미제공</h3>
+
+      <div class="warning">
+
+        <strong>교육용 및 참고용 애플리케이션</strong>
+
+        <p>
+          본 앱은 섯다 족보 및 규칙을 확인하고
+          퀴즈를 통해 관련 정보를 학습하기 위한
+          일반적인 참고용 유틸리티입니다.
+        </p>
+
+        <p>
+          본 앱은 다음 서비스를 제공하지 않습니다.
+        </p>
+
+        <ul>
+          <li>실제 금전 도박</li>
+          <li>금전 또는 경제적 가치가 있는 물품을 건 베팅</li>
+          <li>입금 및 출금 서비스</li>
+          <li>도박 관련 결제 및 금융 거래</li>
+          <li>현금 경품 및 현금 보상</li>
+          <li>실제 도박 계정의 생성 및 관리</li>
+          <li>카지노 또는 온라인 베팅 서비스</li>
+          <li>승리 또는 금전적 수익을 보장하는 서비스</li>
+        </ul>
+
+        <p>
+          앱에서 제공하는 학습 기능과 퀴즈 점수는
+          실제 도박 거래 또는 현금성 보상을
+          의미하지 않습니다.
+        </p>
+
+      </div>
+
+      <h3>6.4 책임 있고 적법한 이용</h3>
+
+      <p>
+        본 앱은 이용자의 실제 도박 참여,
+        금전 베팅 증가, 도박 손실 회복 또는
+        도박을 통한 금전적 수익 추구를
+        권장하기 위한 서비스가 아닙니다.
+      </p>
+
+      <p>
+        앱의 정보는 금융 자문, 투자 자문,
+        도박 관련 자문 또는 전문적인 법률 자문에
+        해당하지 않습니다.
+      </p>
+
+      <p>
+        이용자는 섯다 및 도박 관련 활동에 적용되는
+        현지 법령과 이용 제한을 준수해야 합니다.
+      </p>
+
+      <h3>6.5 섯다 족보 및 규칙의 기술적 한계</h3>
+
+      <p>
+        개발자는 정확하고 유용한 족보 및 규칙 정보를
+        제공하기 위해 노력합니다.
+      </p>
+
+      <p>
+        다만 섯다의 족보 구성, 순위,
+        특수 족보 적용, 동점 처리 및 기타 규칙은
+        지역별 관행, 게임 방식 및 개별 운영 규칙에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <p>
+        앱에서 제공하는 족보, 가이드, 퀴즈 문제,
+        정답 및 설명이 모든 규칙의 변형이나
+        모든 이용 환경을 반영하는 것은 아닐 수 있습니다.
+      </p>
+
+      <p>
+        이용자는 중요한 판단에 앱의 정보를 사용하기 전에
+        해당 규칙과 결과를 독립적으로 확인하시기 바랍니다.
+      </p>
+
+      <h3>6.6 학습 결과와 실제 게임 결과의 구분</h3>
+
+      <p>
+        앱의 퀴즈 점수, 정답률 또는 학습 결과는
+        이용자가 앱에서 수행한 학습 활동에 관한
+        참고 정보입니다.
+      </p>
+
+      <p>
+        이러한 정보는 실제 카드 게임의 승리 가능성,
+        도박 능력, 금전적 수익 또는
+        실제 도박 결과를 보장하지 않습니다.
+      </p>
+
+      <p>
+        본 앱은 도박을 통한 이익,
+        금전적 보상 또는 금전적 손실 방지를
+        보장하지 않습니다.
+      </p>
+
+      <h3>6.7 독립적인 서비스 및 비제휴</h3>
+
+      <p>
+        Sutda Guide는 JCraft Studio에서
+        독립적으로 개발한 참고용 애플리케이션입니다.
+      </p>
+
+      <p>
+        별도로 명시된 경우를 제외하고
+        특정 도박 운영업체, 카지노,
+        온라인 베팅 서비스, 화투 제조업체,
+        게임 운영업체 또는 관련 규제기관을
+        대표하거나 이들과 공식적으로 제휴된
+        서비스가 아닙니다.
+      </p>
+
+      <p>
+        섯다 족보, 화투, 카드 및 게임 규칙에 관한
+        일반적인 설명은 교육 및 참고 목적으로 제공되며,
+        관련 업체의 공식 승인, 후원 또는
+        인증을 의미하지 않습니다.
+      </p>
+
+      <h3>6.8 저작권 및 지식재산권</h3>
+
+      <p>
+        개발자가 독자적으로 제작한 프로그램 코드,
+        사용자 인터페이스, 디자인, 아이콘,
+        그래픽, 퀴즈 구성 및 설명 콘텐츠에 관한 권리는
+        JCraft Studio 또는 정당한 권리자에게
+        귀속됩니다.
+      </p>
+
+      <p>
+        관련 법령 또는 적용되는 라이선스에서
+        허용하는 경우를 제외하고 자체 제작 콘텐츠의
+        무단 복제, 재배포 및 상업적 이용은
+        지식재산권 침해에 해당할 수 있습니다.
+      </p>
+
+      <p>
+        개발자는 전통적인 섯다 규칙,
+        일반적인 족보 명칭,
+        전통적인 화투 개념 및 일반적인 카드 순위
+        자체에 대한 독점적인 소유권을
+        주장하지 않습니다.
+      </p>
+
+      <p>
+        전통적인 게임 개념 및 일반적인 규칙은
+        개별적으로 제작된 이미지, 삽화,
+        프로그램 코드, 디자인 및 설명 자료와
+        구분됩니다.
+      </p>
+
+      <p>
+        제3자가 제작한 화투 이미지,
+        삽화, 상표 및 기타 콘텐츠에 관한 권리는
+        해당 정당한 권리자에게 귀속됩니다.
+      </p>
+
+      <p>
+        개발자는 이용자가 기기 내부에서 생성한
+        퀴즈 응답 및 학습 기록에 대해
+        별도의 소유권을 주장하지 않습니다.
+      </p>
+
+      <p>
+        Flutter, Android, Google Play,
+        Unity, Unity LevelPlay, Meta 및
+        기타 제3자 기술과 상표는 각각의
+        정당한 권리자에게 귀속되며
+        적용되는 라이선스를 따릅니다.
+      </p>
+
+      <h3>6.9 개발자의 책임 범위</h3>
+
+      <p>
+        관련 법령에서 허용하는 범위에서
+        본 앱은 현재 제공되는 상태 및
+        이용 가능한 상태를 기준으로 제공됩니다.
+      </p>
+
+      <p>
+        개발자는 모든 기기에서 앱이 오류 없이 작동하거나
+        제공되는 모든 족보, 규칙, 퀴즈 및 학습 결과가
+        모든 특정 목적에 적합하다는 점을
+        보장하지 않습니다.
+      </p>
+
+      <p>
+        참고 정보에 대한 의존,
+        이용자의 잘못된 판단,
+        지역별 규칙 차이, 앱 오류,
+        데이터 손실, 외부 서비스 장애 또는
+        앱 외부에서의 실제 도박 활동으로
+        발생한 손해 및 분쟁에 관한 책임은
+        적용되는 법령과 구체적인 발생 원인에 따라
+        판단됩니다.
+      </p>
+
+      <p>
+        본 개인정보처리방침의 어떠한 내용도
+        관련 법령상 제한하거나 배제할 수 없는
+        개발자의 책임, 개인정보 보호 의무 또는
+        이용자의 강행법규상 권리를
+        제한하거나 면제하지 않습니다.
+      </p>
+
+    </article>
+
+    <!-- 7. EXTERNAL LINKS -->
+
+    <article id="ko-7" class="card">
+
+      <h2>7. 외부 링크 및 개인정보처리방침 웹페이지</h2>
+
+      <h3>7.1 외부 광고 및 서비스</h3>
+
+      <p>
+        앱에 표시되는 제3자 광고 또는
+        지원되는 외부 연결 기능을 통해
+        다른 웹사이트나 앱으로 이동할 수 있습니다.
+      </p>
+
+      <p>
+        외부 서비스에서 처리하는 개인정보에는
+        해당 서비스의 개인정보처리방침,
+        이용약관 및 관련 법령이 적용될 수 있습니다.
+      </p>
+
+      <p>
+        외부 광고 또는 링크는 개발자의 공식적인 추천,
+        인증, 품질 보증 또는 제휴 관계를
+        의미하지 않습니다.
+      </p>
+
+      <p>
+        본 앱은 실제 금전 베팅, 도박 계정 생성,
+        입금 또는 출금 등 도박 관련 거래를
+        지원하기 위한 외부 연결 기능을
+        자체적으로 제공하지 않습니다.
+      </p>
+
+      <p>
+        개발자는 모든 제3자 광고 콘텐츠를
+        직접 통제하지 않지만,
+        이는 관련 법령 및 광고 플랫폼에서 요구하는
+        개발자의 의무를 배제하지 않습니다.
+      </p>
+
+      <p>
+        이용자는 외부 서비스에 개인정보,
+        금융정보 또는 결제정보 등을 제공하기 전에
+        해당 서비스의 신뢰성과 개인정보 처리 방식을
+        확인하시기 바랍니다.
+      </p>
+
+      <h3>7.2 Google Play 및 플랫폼 서비스</h3>
+
+      <p>
+        앱은 앱 배포, 업데이트,
+        관련 플랫폼 기능 및 연령 관련 보호 조치를 위해
+        Google Play 서비스를 이용할 수 있습니다.
+      </p>
+
+      <p>
+        Google이 독립적으로 처리하는 정보에는
+        Google 개인정보처리방침 및 관련 서비스의
+        이용 조건이 적용됩니다.
+      </p>
+
+      <h3>7.3 개인정보처리방침 웹페이지</h3>
+
+      <p>
+        본 개인정보처리방침 웹페이지는 이용자가
+        선택한 한국어 또는 영어 표시 언어를
+        기억하기 위해 브라우저의 Local Storage를
+        사용할 수 있습니다.
+      </p>
+
+      <p>
+        저장되는 언어 설정은 표시 언어 유지 목적으로만
+        사용하며 광고 타기팅, 이용자 추적,
+        사용자 프로파일링 또는 상업적인 분석에
+        사용하지 않습니다.
+      </p>
+
+      <p>
+        본 HTML 자체에는 별도의 광고 또는
+        이용자 추적용 분석 스크립트가
+        포함되어 있지 않습니다.
+      </p>
+
+      <p>
+        이용자는 브라우저의 사이트 데이터
+        삭제 기능을 이용하여 저장된 언어 설정을
+        제거할 수 있습니다.
+      </p>
+
+      <p>
+        다만 웹페이지를 제공하는 호스팅 서비스는
+        웹페이지 제공, 서비스 안정성 및 보안을 위해
+        IP 주소 및 접속 관련 기술 정보를
+        독립적으로 처리할 수 있습니다.
+      </p>
+
+    </article>
+
+    <!-- 8. POLICY CHANGES -->
+
+    <article id="ko-8" class="card">
+
+      <h2>8. 개인정보처리방침 변경</h2>
+
+      <p>
+        본 개인정보처리방침은 다음과 같은
+        변경사항을 반영하기 위해 개정될 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보 보호 관련 법령 변경</li>
+        <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+        <li>섯다 족보 및 가이드 기능 변경</li>
+        <li>퀴즈 및 학습 기록 관리 방식 변경</li>
+        <li>광고 SDK 및 광고 네트워크 변경</li>
+        <li>광고 유형 및 표시 방식 변경</li>
+        <li>연령 관련 정보 처리 방식 변경</li>
+        <li>연령 관련 보호 조치 변경</li>
+        <li>앱 권한 및 외부 서비스 구성 변경</li>
+      </ul>
+
+      <p>
+        변경된 개인정보처리방침은 본 페이지에 게시하고
+        최종 수정일을 갱신합니다.
+      </p>
+
+      <p>
+        관련 법령에서 요구하는 경우 중요한 변경사항에
+        대한 추가 안내 또는 동의 절차가 제공됩니다.
+      </p>
+
+      <p>
+        향후 별도의 사용자 계정, 클라우드 동기화,
+        외부 학습 기록 저장, 사용자 분석 기능 또는
+        추가적인 개인정보 처리 기능을 도입하는 경우에는
+        실제 정보 처리 방식에 맞게 본 방침을
+        검토하고 갱신합니다.
+      </p>
+
+      <p>
+        실제 개인정보 처리 방식, 광고 SDK 구성,
+        연령 관련 보호 조치 또는 앱 권한이
+        변경되는 경우 Google Play 데이터 보안
+        공개 내용도 실제 앱 구성에 맞게
+        검토하고 갱신합니다.
+      </p>
+
+      <p>
+        본 개정에서는 Unity LevelPlay 및
+        Meta Audience Network 광고 구성,
+        Google Play Age Signals API,
+        학습 기록의 개인정보 보호,
+        이용자 권리 및 실제 금전 도박 서비스를
+        제공하지 않는 앱의 성격을 반영했습니다.
+      </p>
+
+      <div class="service-box">
+
+        <strong>개정 이력</strong>
+
+        <p>최초 시행일: 2026년 11월 9일</p>
+        <p>이전 수정일: 2026년 11월 9일</p>
+
+        <p>
+          <strong>최종 수정일: 2026년 12월 7일</strong>
+        </p>
+
+      </div>
+
+    </article>
+
+    <!-- 9. DEVELOPER CONTACT -->
+
+    <article id="ko-9" class="card">
+
+      <h2>9. 개발자 정보 및 문의</h2>
+
+      <div class="service-box">
+
+        <strong>개발자 정보</strong>
+
+        <p>개발자: JCraft Studio</p>
+        <p>앱 이름: Sutda Guide</p>
+
+        <p>
+          개인정보 관련 문의 및 이용자의 권리 행사에
+          관한 요청은 해당 앱의 Google Play
+          스토어 등록정보에 게시된 개발자 연락처를
+          이용하시기 바랍니다.
+        </p>
+
+        <p>
+          Google Play 스토어 →
+          Sutda Guide 앱 상세 페이지 →
+          앱 지원 또는 개발자 연락처
+        </p>
+
+      </div>
+
+      <p>
+        이용자는 다음 사항에 관한 문의를
+        개발자 연락처를 통해 제출할 수 있습니다.
+      </p>
+
+      <ul>
+        <li>개인정보처리방침 관련 문의</li>
+        <li>개인정보 처리 및 삭제 요청</li>
+        <li>개인정보 보호 권리 행사</li>
+        <li>로컬 데이터 및 학습 기록 관리</li>
+        <li>광고 관련 개인정보 보호</li>
+        <li>연령 관련 정보 및 보호 조치</li>
+        <li>아동 및 미성년자 개인정보 보호</li>
+        <li>섯다 족보 및 가이드 관련 오류</li>
+        <li>퀴즈 문제 및 정답 관련 오류</li>
+        <li>앱 기능 및 기술적 오류</li>
+        <li>저작권 및 지식재산권 관련 문의</li>
+      </ul>
+
+      <p>
+        이용자가 문의 과정에서 자발적으로 제공하는
+        연락처, 문의 내용 및 첨부파일은
+        해당 문의에 대응하고 관련 법적 의무를
+        이행하기 위해 필요한 범위 및 기간 동안
+        처리될 수 있습니다.
+      </p>
+
+      <p>
+        문의 관련 정보는 광고 타기팅,
+        상업적인 사용자 프로파일링,
+        도박 성향 분석 또는 AI 모델 학습을
+        위해 사용하지 않습니다.
+      </p>
+
+      <div class="warning">
+
+        <strong>문의 시 개인정보 보호 안내</strong>
+
+        <p>
+          불필요한 신분증, 주민등록번호,
+          비밀번호, 금융 계좌 정보,
+          도박 서비스 계정 정보,
+          실제 금전 베팅 기록 또는 타인의 개인정보를
+          보내지 않도록 주의하시기 바랍니다.
+        </p>
+
+        <p>
+          앱 오류 관련 화면을 전달하는 경우
+          개인정보가 포함되어 있는지
+          사전에 확인하시기 바랍니다.
+        </p>
+
+      </div>
+
+      <p>
+        개발자 연락처는 앱 이용 및 개인정보 보호
+        관련 문의를 위한 것이며,
+        실제 도박 거래, 베팅 권유,
+        카지노 서비스 또는 도박 관련 금융 자문을
+        제공하지 않습니다.
+      </p>
+
+      <p class="small">
+        본 개인정보처리방침은 앱의 개인정보 처리에 관한
+        투명성을 제공하기 위한 문서이며,
+        관련 법령에서 보장하는 이용자의 권리를
+        제한하지 않습니다.
+      </p>
+
+      <a class="top-link" href="#top">
+        페이지 위로 이동
+      </a>
+
+    </article>
+
+  </section>
+
+  <!-- ===================================== -->
+  <!-- ENGLISH PRIVACY POLICY                -->
+  <!-- ===================================== -->
+
+  <section id="privacy-en"
+           lang="en"
+           aria-label="English Privacy Policy">
+
+    <article class="card">
+
+      <h2>Privacy Policy</h2>
+
+      <p>
+        JCraft Studio (the "Developer", "we", "us", or "our")
+        independently develops and operates
+        <strong>Sutda Guide</strong> (the "App")
+        and respects the privacy of its users.
+      </p>
+
+      <p>
+        The App is an offline educational and reference utility
+        providing Sutda hand rankings, rule guides, and quizzes.
+      </p>
+
+      <p>
+        Core reference and learning features are designed to
+        operate without an internet connection.
+        Internet connectivity may be required for advertising
+        delivery and related platform functionality.
+      </p>
+
+      <div class="notice">
+
+        <strong>Privacy Summary</strong>
+
+        <ul>
+          <li>No separate registration or Developer-operated user account is required.</li>
+          <li>Core Sutda hand-ranking, guide, and quiz features are processed locally.</li>
+          <li>The Developer does not operate a separate server to collect or store user learning records.</li>
+          <li>Advertising-enabled releases use Unity LevelPlay and Meta Audience Network.</li>
+          <li>The current advertising configuration uses banner and interstitial ads without rewarded ads.</li>
+          <li>Quiz responses and learning records are not used for advertising targeting or gambling behavior analysis.</li>
+          <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+          <li>Age-related information is not used for advertising targeting, marketing, profiling, analytics, or revenue optimization.</li>
+        </ul>
+
+      </div>
+
+      <div class="warning">
+
+        <strong>Nature of the App</strong>
+
+        <p>
+          The App is intended to help users understand
+          Sutda hand rankings and supported game rules
+          through reference materials and learning activities.
+        </p>
+
+        <p>
+          The App does not provide real-money betting,
+          deposits, withdrawals, cash rewards,
+          gambling transactions, or guaranteed financial returns.
+        </p>
+
+        <p>
+          Quiz scores and learning results do not represent
+          actual gambling outcomes or guarantees of future winnings.
+        </p>
+
+      </div>
+
+    </article>
+
+    <article class="card toc-card">
+
+      <h2>Contents</h2>
+
+      <ol class="toc">
+        <li><a href="#en-1">Information Collection and Processing</a></li>
+        <li><a href="#en-2">Processing Purposes</a></li>
+        <li><a href="#en-3">Sharing and Advertising Services</a></li>
+        <li><a href="#en-4">Data Retention and Deletion</a></li>
+        <li><a href="#en-5">Children's Privacy and Age Signals</a></li>
+        <li><a href="#en-6">Security and Service Notices</a></li>
+        <li><a href="#en-7">External Links and Webpage</a></li>
+        <li><a href="#en-8">Policy Changes</a></li>
+        <li><a href="#en-9">Developer Contact</a></li>
+      </ol>
+
+    </article>
+
+    <!-- 1. INFORMATION COLLECTION -->
+
+    <article id="en-1" class="card">
+
+      <h2>1. Information We Collect and Process</h2>
+
+      <h3>1.1 Information Not Directly Required</h3>
+
+      <p>
+        The App is designed to provide core functionality
+        without separate registration, login,
+        or Developer-operated user accounts.
+      </p>
+
+      <p>
+        The Developer does not directly require the following
+        information to provide core App functionality:
+      </p>
+
+      <ul>
+        <li>Real names.</li>
+        <li>Email addresses and telephone numbers.</li>
+        <li>Residential addresses.</li>
+        <li>Exact dates of birth.</li>
+        <li>Government identification numbers.</li>
+        <li>Identity documents or photographs of identity documents.</li>
+        <li>Account passwords and authentication credentials.</li>
+        <li>Payment card and financial account information.</li>
+        <li>Precise GPS location information.</li>
+        <li>Contacts, text messages, and call history.</li>
+        <li>Actual gambling account credentials.</li>
+        <li>Real-money betting and gambling transaction records.</li>
+      </ul>
+
+      <p>
+        The App is not configured to independently collect
+        device identifiers through a Developer-operated
+        backend for separate user identification or tracking.
+      </p>
+
+      <h3>1.2 Locally Processed App Information</h3>
+
+      <p>
+        Depending on supported functionality and user preferences,
+        the following information may be processed or stored locally:
+      </p>
+
+      <ul>
+        <li>Selected language and App preferences.</li>
+        <li>Supported theme and display preferences.</li>
+        <li>Sutda hand-ranking navigation state.</li>
+        <li>Quiz questions and user-selected answers.</li>
+        <li>Quiz progress.</li>
+        <li>Supported quiz scores and learning records.</li>
+        <li>Supported correct and incorrect answer records.</li>
+        <li>Advertising display time and frequency-control state.</li>
+        <li>Status information necessary for age-related safeguards.</li>
+        <li>Other preferences required for App functionality.</li>
+      </ul>
+
+      <p>
+        Such information is processed as necessary to provide
+        reference, guide, quiz, and learning functionality
+        and maintain App preferences.
+      </p>
+
+      <p>
+        The Developer does not operate a separate server
+        to collect these local records and does not
+        automatically transmit them to a Developer-operated server.
+      </p>
+
+      <h3>1.3 Advertising-Related Technical Information</h3>
+
+      <p>
+        Third-party advertising services included in
+        advertising-enabled releases may process certain
+        device and advertising-related technical information
+        for ad delivery, measurement, security,
+        and fraud prevention.
+      </p>
+
+      <p>
+        Advertising identifiers, IP addresses, and other
+        online identifiers may constitute personal information
+        under applicable laws.
+      </p>
+
+      <p>
+        Advertising-related information processing
+        is described in Section 3.
+      </p>
+
+      <h3>1.4 Age-Related Information</h3>
+
+      <p>
+        The App may process age ranges, age-related status,
+        and related signals supplied through the Google Play
+        Age Signals API to the extent necessary for
+        legal compliance and age-appropriate App experiences.
+      </p>
+
+      <p>
+        If Google Play age confirmation is unavailable,
+        users may be asked to confirm whether they are adults,
+        where permitted by applicable laws and platform requirements.
+      </p>
+
+      <p>
+        The Developer does not directly request exact dates of birth,
+        government identification numbers, identity documents,
+        or photographs of identity documents for age confirmation.
+      </p>
+
+      <p>
+        Processing purposes and restrictions applicable to
+        age-related information are described in Section 5.
+      </p>
+
+      <h3>1.5 Protection of Reference and Quiz Information</h3>
+
+      <div class="notice">
+
+        <strong>Restrictions on Commercial Use of Learning Records</strong>
+
+        <p>
+          The Developer does not use hand-ranking navigation,
+          quiz answers, correct or incorrect answer records,
+          learning progress, or quiz scores for advertising
+          targeting or commercial user analysis.
+        </p>
+
+        <p>
+          Such information is not used to commercially infer
+          actual gambling behavior, betting preferences,
+          gambling habits, financial circumstances,
+          or likelihood of participating in gambling services.
+        </p>
+
+        <p>
+          Local learning and quiz records are not used for
+          AI model training or commercial data product development.
+        </p>
+
+      </div>
+
+    </article>
+
+    <!-- 2. PROCESSING PURPOSES -->
+
+    <article id="en-2" class="card">
+
+      <h2>2. How We Use Information</h2>
+
+      <h3>2.1 Core App Functionality</h3>
+
+      <p>
+        Locally processed information may be used to:
+      </p>
+
+      <ul>
+        <li>Provide Sutda hand rankings and reference information.</li>
+        <li>Provide supported rules and guides.</li>
+        <li>Process quiz questions and user answers.</li>
+        <li>Display quiz results and learning progress.</li>
+        <li>Manage supported learning records.</li>
+        <li>Maintain language and display preferences.</li>
+        <li>Maintain App functionality and stability.</li>
+      </ul>
+
+      <h3>2.2 Advertising Processing Purposes</h3>
+
+      <p>
+        Advertising services may process relevant technical
+        information for purposes including:
+      </p>
+
+      <ul>
+        <li>Requesting and delivering advertisements.</li>
+        <li>Managing advertising timing and frequency.</li>
+        <li>Measuring and reporting advertising performance.</li>
+        <li>Advertising personalization where legally permitted.</li>
+        <li>Preventing advertising fraud and invalid traffic.</li>
+        <li>Maintaining service security and stability.</li>
+        <li>Diagnosing technical errors and performance issues.</li>
+        <li>Complying with applicable legal obligations.</li>
+      </ul>
+
+      <p>
+        Advertising-related technical processing is distinct
+        from processing users' reference navigation
+        and quiz-related records.
+      </p>
+
+      <h3>2.3 Age-Related Processing Purposes</h3>
+
+      <p>
+        Age-related information is processed solely for
+        compliance with applicable laws and the provision
+        of age-appropriate App experiences.
+      </p>
+
+      <p>
+        Age signals are not used for advertising targeting,
+        user analytics, commercial user segmentation,
+        or advertising revenue optimization.
+      </p>
+
+      <h3>2.4 Legal Bases for Processing</h3>
+
+      <p>
+        Depending on the information, processing purpose,
+        and applicable laws, legal bases may include:
+      </p>
+
+      <ul>
+        <li>Providing functionality requested by users.</li>
+        <li>Compliance with applicable legal obligations.</li>
+        <li>Legitimate interests where permitted by law.</li>
+        <li>User consent where required by applicable law.</li>
+      </ul>
+
+      <p>
+        Where prior consent is legally required,
+        appropriate consent procedures must precede
+        the relevant processing.
+      </p>
+
+      <h3>2.5 Purpose Limitation</h3>
+
+      <p>
+        The Developer does not commercially use personal
+        information for purposes unrelated to those
+        described in this Privacy Policy.
+      </p>
+
+      <p>
+        Age-related information remains subject to the
+        additional purpose limitations in Section 5.
+      </p>
+
+    </article>
+
+    <!-- 3. ADVERTISING AND THIRD-PARTY SERVICES -->
+
+    <article id="en-3" class="card">
+
+      <h2>3. Sharing and Third-Party Advertising Services</h2>
+
+      <h3>3.1 Advertising Configuration</h3>
+
+      <p>
+        Advertising-enabled releases covered by this revised
+        Privacy Policy use the following services to support
+        free App operation and ongoing maintenance.
+      </p>
+
+      <div class="service-box">
+
+        <strong>Unity LevelPlay</strong>
+
+        <p>
+          Unity LevelPlay is used as the advertising mediation
+          platform and supports advertising requests,
+          network integration, advertisement display,
+          and performance reporting.
+        </p>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Meta Audience Network</strong>
+
+        <p>
+          Meta Audience Network is the sole configured advertising
+          delivery network in the current advertising configuration.
+        </p>
+
+        <p>
+          It supports banner and interstitial advertising,
+          performance measurement, service operations,
+          security, and fraud prevention.
+        </p>
+
+      </div>
+
+      <h3>3.2 Advertising Formats and Display</h3>
+
+      <p>
+        The advertising configuration described in this
+        revised Privacy Policy uses the following formats:
+      </p>
+
+      <ul>
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
+      </ul>
+
+      <p>
+        Banner advertisements may appear within supported
+        advertising areas of the App.
+      </p>
+
+      <p>
+        Interstitial advertisements may appear at supported
+        natural functional transitions when relevant
+        display conditions are met.
+      </p>
+
+      <p>
+        Minimum display intervals and advertising frequency
+        restrictions may be applied to reduce excessive advertising.
+      </p>
+
+      <p>
+        Expiration of an advertising interval does not
+        automatically trigger or guarantee an advertisement.
+      </p>
+
+      <p>
+        Actual advertising availability may depend on ad readiness,
+        network connectivity, eligible display opportunities,
+        frequency restrictions, age-related safeguards,
+        privacy choices, and applicable advertising requirements.
+      </p>
+
+      <div class="notice">
+
+        <strong>Separation of Advertising and Core App Features</strong>
+
+        <p>
+          If advertising requests fail, advertisements are unavailable,
+          or advertising is restricted, the following supported
+          functionality is designed to remain available,
+          subject to applicable laws and platform eligibility requirements:
+        </p>
+
+        <ul>
+          <li>Viewing Sutda hand rankings.</li>
+          <li>Viewing supported rules and guides.</li>
+          <li>Answering quiz questions.</li>
+          <li>Viewing quiz results.</li>
+          <li>Managing supported learning records.</li>
+          <li>Changing App preferences.</li>
+          <li>Other supported core functionality.</li>
+        </ul>
+
+        <p>
+          Viewing advertisements is not a prerequisite for
+          using core reference and learning functionality.
+        </p>
+
+      </div>
+
+      <h3>3.3 Information Processed by Advertising Services</h3>
+
+      <p>
+        Unity LevelPlay, Meta Audience Network,
+        and related advertising technology partners
+        may process the following information depending on
+        SDK configurations, device environments, privacy choices,
         and applicable laws.
       </p>
 
-      <div class="service-box">
+      <div class="table-wrapper"
+           role="region"
+           tabindex="0"
+           aria-label="Advertising-related data categories">
+
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Examples</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Advertising identifiers</td>
+              <td>Android Advertising ID and permitted identifiers</td>
+              <td>Ad delivery, measurement, and frequency management</td>
+            </tr>
+
+            <tr>
+              <td>Device information</td>
+              <td>Device model, manufacturer, operating system, language</td>
+              <td>Compatibility and service operations</td>
+            </tr>
+
+            <tr>
+              <td>Network information</td>
+              <td>IP addresses and network connectivity</td>
+              <td>Advertising delivery and security</td>
+            </tr>
+
+            <tr>
+              <td>Approximate location</td>
+              <td>Region inferred from IP information</td>
+              <td>Advertising and related operations</td>
+            </tr>
+
+            <tr>
+              <td>Application information</td>
+              <td>App identifiers, versions, and SDK information</td>
+              <td>Operations and compatibility</td>
+            </tr>
+
+            <tr>
+              <td>Advertising events</td>
+              <td>Requests, impressions, clicks, and interactions</td>
+              <td>Advertising performance measurement</td>
+            </tr>
+
+            <tr>
+              <td>Diagnostics</td>
+              <td>SDK errors, crashes, and performance information</td>
+              <td>Troubleshooting and stability</td>
+            </tr>
+
+            <tr>
+              <td>Security information</td>
+              <td>Suspicious activity and invalid traffic</td>
+              <td>Fraud and abuse prevention</td>
+            </tr>
+
+            <tr>
+              <td>Privacy choices</td>
+              <td>Consent and processing restriction status, where applicable</td>
+              <td>Respecting privacy choices and legal requirements</td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+
+      <p>
+        These are examples of information that may be processed.
+        Not every category is necessarily processed in every environment.
+      </p>
+
+      <p>
+        Actual processing may vary according to SDK versions,
+        configurations, operating systems, device environments,
+        geographic regions, privacy choices, and applicable laws.
+      </p>
+
+      <p>
+        Approximate location inferred from IP addresses
+        is distinct from direct access to precise GPS location.
+      </p>
+
+      <h3>3.4 Advertising Use Restrictions for Learning Information</h3>
+
+      <div class="notice">
+
+        <strong>Protection of User Learning Information</strong>
 
         <p>
-          <b>Unity Privacy Policy</b>
+          The Developer does not directly provide
+          hand-ranking navigation records, selected card combinations,
+          quiz responses, correct or incorrect answer records,
+          learning progress, or quiz scores to advertising SDKs
+          for advertising targeting or personalized ad selection.
         </p>
 
         <p>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Unity Game Player and App User Privacy Policy
-          </a>
+          Such information is not used to commercially analyze
+          actual gambling behavior, gambling participation likelihood,
+          betting preferences, financial risk,
+          or economic characteristics.
         </p>
 
         <p>
-          <b>Google Play Privacy Policy</b>
-        </p>
-
-        <p>
-          <a
-            href="https://policies.google.com/privacy"
-            target="_blank"
-            rel="noopener noreferrer">
-            Google Privacy Policy
-          </a>
+          User learning records are not used to select or promote
+          gambling services, betting platforms,
+          or real-money gambling advertisements.
         </p>
 
       </div>
 
-      <!-- 4 -->
+      <p>
+        Ordinary advertising state information,
+        such as recent ad display times, display counts,
+        or supported functional transition states,
+        may be used to manage advertising timing and frequency.
+      </p>
 
-      <h3>4) Data Retention and Deletion</h3>
+      <p>
+        Such advertising management is distinct from
+        analyzing users' actual quiz answers,
+        answer accuracy, or learning characteristics.
+      </p>
+
+      <h3>3.5 Advertising Use Restrictions for Age Information</h3>
+
+      <div class="notice">
+
+        <strong>Protection of Age-Related Information</strong>
+
+        <p>
+          The Developer does not directly provide age signals
+          received through the Google Play Age Signals API
+          or age-related status confirmed within the App
+          to Unity LevelPlay, Meta Audience Network,
+          or other advertising networks.
+        </p>
+
+        <p>
+          Such information is not used for advertising targeting,
+          personalized advertisement selection, marketing,
+          user tracking, profiling, general analytics,
+          age-based advertising revenue analysis,
+          or advertising revenue optimization.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer may access ordinary aggregated
+        advertising performance and revenue reports
+        through advertising dashboards.
+      </p>
+
+      <p>
+        Such reports are not combined with users' age-related
+        information or locally stored learning records for analysis.
+      </p>
+
+      <h3>3.6 Sharing and Sale of Personal Information</h3>
+
+      <p>
+        The Developer does not sell or rent users'
+        personal information, hand-ranking navigation records,
+        quiz records, or age-related information.
+      </p>
+
+      <p>
+        Such information is not provided to gambling operators,
+        casinos, betting service providers, advertisers,
+        or data brokers for commercial user analysis.
+      </p>
+
+      <p>
+        Unity, Meta, and related advertising technology partners
+        may independently process or share relevant advertising
+        information with service providers in accordance with
+        their respective privacy policies and applicable laws.
+      </p>
+
+      <p>
+        In certain jurisdictions, disclosure of advertising
+        identifiers or similar information may constitute
+        a sale, sharing, or targeted advertising under applicable law.
+      </p>
+
+      <p>
+        Relevant opt-out and processing restriction rights
+        may therefore apply.
+      </p>
+
+      <h3>3.7 International Data Processing</h3>
+
+      <p>
+        Unity, Meta, Google, and related global service providers
+        may process information outside the user's country of residence.
+      </p>
+
+      <p>
+        Information regarding processing locations,
+        international transfer arrangements, retention periods,
+        and safeguards may be available through the respective
+        providers' official privacy resources.
+      </p>
+
+      <p>
+        The Developer does not internationally transmit
+        local learning records or Google Play Age Signals information
+        for storage in a separate Developer-operated server.
+      </p>
+
+      <p>
+        Where applicable laws require separate international
+        transfer notices, consent, or other safeguards,
+        those requirements apply.
+      </p>
+
+      <h3>3.8 Advertising Privacy Choices</h3>
+
+      <p>
+        Users may manage supported advertising privacy preferences
+        through Android settings and available provider controls.
+      </p>
+
+      <ul>
+        <li>Resetting or deleting the Android Advertising ID.</li>
+        <li>Managing supported advertising personalization settings.</li>
+        <li>Using advertising provider privacy controls.</li>
+        <li>Withdrawing consent where applicable.</li>
+        <li>Exercising applicable opt-out or processing restriction rights.</li>
+      </ul>
+
+      <p>
+        Available controls may differ according to Android versions,
+        device environments, geographic regions,
+        advertising configurations, and applicable laws.
+      </p>
+
+      <p>
+        Restricting personalized advertising does not necessarily
+        disable all advertisements.
+        Non-personalized or limited advertising may continue
+        where permitted by law and user choices.
+      </p>
+
+      <p>
+        Publication of this Privacy Policy or installation
+        of the App does not itself satisfy separate
+        legally required consent procedures.
+      </p>
+
+      <h3>3.9 Official Third-Party Privacy Resources</h3>
+
+      <div class="service-box">
+
+        <strong>Unity LevelPlay</strong>
+
+        <p>
+          Purpose: Advertising mediation, advertising management,
+          performance measurement, and related service operations.
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://unity.com/legal/privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Game Player and App User Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+               target="_blank"
+               rel="noopener noreferrer">
+              Unity Privacy FAQ
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Meta Audience Network</strong>
+
+        <p>
+          Purpose: Banner and interstitial ad delivery,
+          measurement, service operations,
+          security, and fraud prevention.
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://www.facebook.com/privacy/policy/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/audiencenetwork/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Meta Audience Network
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="service-box">
+
+        <strong>Google Play and Android</strong>
+
+        <p>
+          Purpose: App distribution, updates,
+          related platform features, and age-related safeguards.
+        </p>
+
+        <ul>
+          <li>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google Play Age Signals API Documentation
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <h3>3.10 Previous Versions and Advertising-Disabled Releases</h3>
+
+      <p>
+        Previously distributed App versions may have used
+        Unity LevelPlay with Unity Ads or other legacy
+        advertising services.
+      </p>
+
+      <p>
+        The current advertising configuration described
+        in this revision uses Unity LevelPlay with
+        Meta Audience Network for banner and interstitial ads.
+      </p>
+
+      <p>
+        Unity Ads, ironSource Ads, Unity AdQuality,
+        and rewarded advertisements are not included
+        in the current advertising configuration
+        described by this Privacy Policy.
+      </p>
+
+      <p>
+        Users continuing to use previous App versions
+        may remain subject to the information processing
+        practices of advertising services included in those versions.
+      </p>
+
+      <p>
+        Advertising-disabled configurations may be designed
+        to restrict application-initiated advertising SDK
+        initialization calls, advertisement requests,
+        and advertisement displays.
+      </p>
+
+      <p>
+        Actual SDK inclusion, independent SDK initialization,
+        Android permissions, and network communications
+        depend on the technical configuration
+        of the relevant distributed App version.
+      </p>
+
+    </article>
+
+    <!-- 4. DATA RETENTION AND DELETION -->
+
+    <article id="en-4" class="card">
+
+      <h2>4. Data Retention and Deletion</h2>
+
+      <h3>4.1 Local Data Retention</h3>
+
+      <p>
+        App preferences, supported quiz histories,
+        and learning-related local records may remain
+        on the user's device until deleted by the user
+        or removed with App data.
+      </p>
+
+      <p>
+        The Developer does not operate a separate server
+        or user account database for storing user learning records.
+      </p>
+
+      <h3>4.2 Local Data Deletion Methods</h3>
+
+      <p>
+        Users may manage or delete locally stored information through:
+      </p>
+
+      <ul>
+        <li>Supported in-app learning history deletion.</li>
+        <li>Supported quiz record reset functionality.</li>
+        <li>Supported App preference reset functionality.</li>
+        <li>Clearing App data through Android settings.</li>
+        <li>Clearing App cache through Android settings.</li>
+        <li>Uninstalling the App.</li>
+      </ul>
+
+      <p>
+        Clearing cache alone may not remove all stored
+        learning records and preferences.
+      </p>
+
+      <p>
+        Uninstalling the App generally removes information
+        stored in private App storage.
+      </p>
+
+      <p>
+        However, Android backup and restoration settings
+        may allow previously stored information to be restored
+        after the App is reinstalled.
+      </p>
+
+      <p>
+        Information separately saved, captured in screenshots,
+        or shared through external services may remain
+        in the relevant external storage locations.
+      </p>
+
+      <h3>4.3 Age Information Retention</h3>
+
+      <p>
+        Processing of age-related information is limited
+        to the scope and duration necessary for legal compliance
+        and age-appropriate App experiences.
+      </p>
+
+      <p>
+        Status information necessary for age-related safeguards
+        may be maintained locally.
+      </p>
+
+      <p>
+        The Developer does not operate a separate external server
+        or user age database for storing Google Play Age Signals information.
+      </p>
+
+      <h3>4.4 Third-Party Data Retention</h3>
+
+      <p>
+        Information independently processed by Unity, Meta,
+        Google, and related providers is retained and deleted
+        according to their respective privacy policies,
+        retention practices, and applicable laws.
+      </p>
+
+      <p>
+        Clearing App data or uninstalling the App does not
+        necessarily delete information already retained
+        by third-party services.
+      </p>
+
+      <h3>4.5 User Account Deletion</h3>
+
+      <p>
+        Because the App does not create Developer-operated
+        user accounts, no separate Developer-operated
+        account deletion procedure is provided.
+      </p>
+
+      <p>
+        Users may nevertheless exercise applicable privacy rights
+        concerning personal information voluntarily provided
+        when contacting the Developer.
+      </p>
+
+      <h3>4.6 User Privacy Rights</h3>
+
+      <p>
+        Depending on applicable privacy laws,
+        users may have rights to:
+      </p>
+
+      <ul>
+        <li>Request information about and access to personal data processing.</li>
+        <li>Request correction or deletion of personal information.</li>
+        <li>Restrict or object to processing.</li>
+        <li>Withdraw consent where processing relies on consent.</li>
+        <li>Request data portability where applicable.</li>
+        <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+        <li>Submit complaints to competent privacy authorities.</li>
+      </ul>
+
+      <p>
+        Specific rights and procedures may depend on the
+        user's country or region and applicable laws.
+      </p>
+
+      <p>
+        The Developer cannot remotely access or delete local
+        learning records that it does not possess.
+      </p>
+
+      <p>
+        Requests concerning personal information actually
+        processed by the Developer may be submitted using
+        the contact information described in Section 9.
+      </p>
+
+      <p>
+        Users may consult the respective providers'
+        official privacy request procedures for information
+        independently processed by third-party services.
+      </p>
+
+      <p>
+        This does not exclude privacy protection obligations
+        imposed on the Developer by applicable law.
+      </p>
+
+      <h3>4.7 Lawful Information Requests</h3>
+
+      <p>
+        Where necessary to comply with legal obligations,
+        information actually possessed by the Developer
+        may be processed or disclosed to the necessary extent
+        in accordance with applicable law.
+      </p>
+
+    </article>
+
+    <!-- 5. CHILDREN AND AGE SIGNALS -->
+
+    <article id="en-5" class="card">
+
+      <h2>5. Children's Privacy and Age-Related Safeguards</h2>
+
+      <p>
+        The App is a Sutda hand-ranking reference and
+        educational utility and is not designed to intentionally
+        collect personal information directly from children.
+      </p>
+
+      <p>
+        Because the App contains Sutda-related content,
+        users must comply with applicable local laws,
+        the App's content rating, Google Play eligibility
+        requirements, and applicable parental restrictions.
+      </p>
+
+      <p>
+        Additional safeguards may apply according to
+        the App's actual target audience, distribution regions,
+        Google Play Families policies, and applicable
+        advertising service requirements.
+      </p>
+
+      <h3>5.1 Google Play Age Signals API</h3>
+
+      <p>
+        The App may use the Google Play Age Signals API
+        to support legal compliance and age-appropriate
+        App experiences.
+      </p>
+
+      <p>
+        Age ranges, age-related status, and related signals
+        supplied by Google Play are processed locally
+        to the extent necessary for these purposes.
+      </p>
+
+      <p>
+        Signal availability and contents may depend on
+        geographic regions, Google Play account status,
+        platform settings, and applicable laws.
+      </p>
+
+      <h3>5.2 Age Confirmation and Protective Measures</h3>
+
+      <p>
+        The App is designed to apply protective measures
+        intended to reduce inappropriate advertising exposure
+        for underage users within the scope permitted by
+        applicable laws and platform requirements.
+      </p>
+
+      <p>
+        When a user is identified as under 18,
+        or required age confirmation cannot be completed,
+        the App is designed to restrict the following
+        while applicable protective measures remain in effect:
+      </p>
+
+      <ul>
+        <li>Application-initiated advertising SDK initialization calls.</li>
+        <li>Banner and interstitial advertisement requests.</li>
+        <li>Banner and interstitial advertisement displays.</li>
+      </ul>
+
+      <p>
+        Necessary protective measures are also designed
+        to apply while age confirmation is pending,
+        when age signals are unavailable,
+        or when an age confirmation error occurs.
+      </p>
+
+      <p>
+        If Google Play age confirmation is unavailable,
+        self-reported adult confirmation may be requested
+        only where permitted by applicable laws
+        and platform requirements.
+      </p>
+
+      <p>
+        Self-reported confirmation does not replace legally
+        required age verification or parental approval procedures.
+      </p>
+
+      <p>
+        Advertising availability in environments where
+        age confirmation is not required may depend on
+        applicable laws, platform requirements,
+        and the App's protective settings.
+      </p>
+
+      <div class="notice">
+
+        <strong>Core Functionality During Advertising Restrictions</strong>
+
+        <p>
+          When age confirmation is incomplete or advertising
+          is restricted, supported core functionality,
+          including hand-ranking references, guides, and quizzes,
+          is designed to remain available, subject to applicable
+          laws and platform eligibility requirements.
+        </p>
+
+        <p>
+          These protective measures do not change
+          the App's content rating, legal minimum age,
+          or platform eligibility requirements.
+        </p>
+
+        <p>
+          Confirmation of adult status within the App
+          does not establish legal eligibility to gamble,
+          place monetary wagers, or participate in gambling services.
+        </p>
+
+      </div>
+
+      <h3>5.3 Purpose Limitation of Age-Related Information</h3>
+
+      <div class="notice">
+
+        <strong>Google Play Age Signals Processing Principles</strong>
+
+        <p>
+          The Developer processes age-related information
+          received through the Google Play Age Signals API
+          solely for compliance with applicable laws
+          and the provision of age-appropriate App experiences,
+          and does not use such information for any other purpose.
+        </p>
+
+        <p>
+          Age-related information is not used as advertising
+          service inputs, personalized advertisement selection
+          criteria, or monetization optimization data.
+        </p>
+
+        <p>
+          Age-related protective measures are applied only
+          within the scope permitted by applicable laws
+          and relevant Google Play requirements.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer applies the following privacy principles
+        when processing age-related information:
+      </p>
 
       <ul>
 
         <li>
-          The App does not store user
-          information on a separate
-          developer-operated server.
+          No direct collection of exact dates of birth,
+          government identification numbers, identity documents,
+          or identity document photographs for age confirmation.
         </li>
 
         <li>
-          If preferences or quiz-related
-          information are stored locally,
-          clearing App data or uninstalling
-          the App generally removes
-          that information.
+          No transmission of age signals to a separate
+          Developer-operated server.
         </li>
 
         <li>
-          Some information may be restored
-          through device backup and
-          restoration settings.
+          No separate user age database for storing
+          Google Play Age Signals information.
         </li>
 
         <li>
-          Advertising data processed
-          by Unity and related providers
-          is retained and deleted under
-          their respective policies.
+          No direct provision of age signals or age-related status
+          to Unity LevelPlay, Meta Audience Network,
+          or other advertising networks.
+        </li>
+
+        <li>
+          No disclosure of age signals to other third parties
+          except where required by applicable law.
+        </li>
+
+        <li>
+          No use for advertising targeting or
+          personalized advertisement selection.
+        </li>
+
+        <li>
+          No use for marketing, user tracking,
+          or user profiling.
+        </li>
+
+        <li>
+          No use for general service analytics,
+          behavioral analytics, or usage statistics.
+        </li>
+
+        <li>
+          No age-based advertising revenue,
+          click-through rate, or advertising performance analysis.
+        </li>
+
+        <li>
+          No commercial optimization of advertisement placement,
+          frequency, or profitability.
+        </li>
+
+        <li>
+          No sale, rental, or distribution as
+          commercial data products.
+        </li>
+
+        <li>
+          No combination of age information with hand-ranking
+          navigation records, selected card combinations,
+          quiz answers, answer records, or learning scores
+          to create commercial user profiles.
+        </li>
+
+        <li>
+          No use to analyze actual gambling behavior,
+          betting preferences, gambling habits,
+          or likelihood of participating in gambling.
+        </li>
+
+        <li>
+          No commercial inference of financial circumstances,
+          financial risk, or purchasing preferences.
+        </li>
+
+        <li>
+          No use to promote casinos, gambling services,
+          betting platforms, or monetary wagering opportunities.
+        </li>
+
+        <li>
+          No commercial disclosure to gambling operators,
+          casino operators, betting service providers,
+          or financial institutions.
+        </li>
+
+        <li>
+          No commercial manipulation of Sutda hand rankings,
+          quiz answers, or learning results.
+        </li>
+
+        <li>
+          No AI model training or commercial
+          data product development.
+        </li>
+
+        <li>
+          No use as proof of legal identity or
+          legal eligibility to participate in gambling activities.
+        </li>
+
+        <li>
+          Processing limited to the scope and duration
+          necessary for legal compliance and
+          age-appropriate user protection.
         </li>
 
       </ul>
 
-      <p>
-        The App does not create
-        independent user accounts,
-        so no separate account
-        deletion process is provided.
-      </p>
-
-      <!-- 5 -->
-
-      <h3>5) Children's Privacy</h3>
+      <h3>5.4 Age Confirmation and Privacy Consent</h3>
 
       <p>
-        The App is intended for
-        a general audience and is not
-        designed to intentionally collect
-        personal information directly
-        from children.
+        Age confirmation and age-related protective measures
+        are separate from consent procedures concerning
+        advertising-related personal information processing.
       </p>
 
       <p>
-        Advertising and related
-        data processing must comply
-        with applicable laws,
-        Google Play policies, and
-        the App's actual target audience.
+        Confirmation of adult status does not satisfy
+        separate advertising-related consent requirements
+        imposed by applicable law.
       </p>
 
       <p>
-        If you believe a child's
-        information has been
-        handled improperly,
-        please contact the Developer
-        through the Google Play listing.
+        Where prior consent, opt-out mechanisms,
+        or other privacy choices are legally required,
+        those requirements and users' choices must be respected.
       </p>
 
-      <!-- 6 -->
-
-      <h3>6) Security</h3>
+      <h3>5.5 Parents and Legal Guardians</h3>
 
       <p>
-        The App is not designed
-        to store personal information
-        on a developer-operated server
-        and relies on standard
-        Android security mechanisms.
+        Parents and legal guardians may use supported Android
+        and Google Play parental controls and access restrictions.
       </p>
 
       <p>
-        Third-party advertising
-        providers may use their
-        own security safeguards
-        and data-handling policies.
+        Parents and guardians should consider the App's
+        Sutda-related content, content rating,
+        and local eligibility requirements when managing
+        children's access to the App.
       </p>
 
       <p>
-        However, no electronic
-        storage or transmission
-        method can guarantee
-        absolute security.
-      </p>
-
-      <!-- 7 -->
-
-      <h3>7) External Links</h3>
-
-      <p>
-        Advertisements or external
-        links may direct users
-        to third-party websites
-        or services.
+        Concerns regarding improper processing of children's
+        or underage users' personal information may be
+        submitted using the Developer contact information
+        described in Section 9.
       </p>
 
       <p>
-        The privacy policies and
-        terms of those services
-        apply to their handling
-        of information.
+        The Developer will review appropriate protective
+        and deletion measures in accordance with
+        applicable laws and procedures.
       </p>
 
-      <!-- 8 -->
+      <h3>5.6 Official Google Privacy Resources</h3>
 
-      <h3>8) Changes to This Policy</h3>
+      <ul>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+
+        <li>
+          <a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Play Age Signals API Documentation
+          </a>
+        </li>
+      </ul>
+
+    </article>
+
+    <!-- 6. SECURITY AND SERVICE NOTICES -->
+
+    <article id="en-6" class="card">
+
+      <h2>6. Security and Service Usage Notices</h2>
+
+      <h3>6.1 Privacy Protection and Security</h3>
 
       <p>
-        This Policy may be revised
-        when App features,
-        advertising services,
-        applicable laws,
-        or Google Play policies change.
+        The Developer makes reasonable efforts to minimize
+        unnecessary information processing and permission requests
+        and provide a safe and reliable application.
       </p>
 
       <p>
-        The Effective Date and
-        Last Updated date may
-        be revised when changes
-        are published.
+        Local App data may be managed using supported Android
+        security mechanisms, including app-specific storage
+        and access controls.
       </p>
 
       <p>
-        This revision reflects
-        the transition to
-        Unity LevelPlay and Unity Ads.
-      </p>
-
-      <!-- 9 -->
-
-      <h3>9) Contact</h3>
-
-      <p>
-        <b>Developer: JCraft Studio</b>
+        Unity LevelPlay, Meta Audience Network,
+        and related third-party services may process information
+        using their own security safeguards and privacy practices.
       </p>
 
       <p>
-        For privacy or App-related
-        inquiries, please refer to
-        the Developer contact information
-        on the official Sutda Guide
-        Google Play Store listing.
+        No method of electronic storage or internet communication
+        can guarantee complete security.
+      </p>
+
+      <p>
+        Data loss or information exposure may result from
+        device loss, malicious software, operating system vulnerabilities,
+        storage failures, or user errors.
+      </p>
+
+      <p>
+        Users are encouraged to maintain appropriate device security,
+        operating system updates, and App updates.
+      </p>
+
+      <h3>6.2 Internet Connectivity and App Permissions</h3>
+
+      <p>
+        Core hand-ranking references, guides, and quizzes
+        are designed to operate without an internet connection.
+      </p>
+
+      <p>
+        Internet connectivity may be required for advertising,
+        Google Play functionality, age confirmation,
+        or access to external services.
+      </p>
+
+      <div class="table-wrapper"
+           role="region"
+           tabindex="0"
+           aria-label="App permissions and purposes">
+
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Permission or Feature</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>
+                <code>android.permission.INTERNET</code>
+              </td>
+              <td>Advertising delivery and necessary platform communications.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>android.permission.ACCESS_NETWORK_STATE</code>
+              </td>
+              <td>Supported network connectivity checks.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <code>com.google.android.gms.permission.AD_ID</code>
+              </td>
+              <td>Advertising identifier access where permitted by applicable requirements.</td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+
+      <p>
+        Actual permission inclusion and usage may vary
+        according to App versions, Android versions,
+        SDK configurations, and device settings.
+      </p>
+
+      <p>
+        Core hand-ranking and quiz functionality does not
+        require access to contacts, call history, text messages,
+        financial accounts, or precise GPS locations.
+      </p>
+
+      <h3>6.3 No Real-Money Gambling or Betting Services</h3>
+
+      <div class="warning">
+
+        <strong>Educational and Reference Application</strong>
+
+        <p>
+          The App is a general-purpose reference utility
+          intended to help users understand Sutda hand rankings,
+          supported rules, and related information through quizzes.
+        </p>
+
+        <p>The App does not provide:</p>
+
+        <ul>
+          <li>Real-money gambling.</li>
+          <li>Wagering of money or items of monetary value.</li>
+          <li>Deposit or withdrawal services.</li>
+          <li>Gambling-related payments or financial transactions.</li>
+          <li>Cash prizes or cash rewards.</li>
+          <li>Creation or management of actual gambling accounts.</li>
+          <li>Casino or online betting services.</li>
+          <li>Guaranteed winnings or financial returns.</li>
+        </ul>
+
+        <p>
+          Learning features and quiz scores do not represent
+          actual gambling transactions or cash-equivalent rewards.
+        </p>
+
+      </div>
+
+      <h3>6.4 Responsible and Lawful Use</h3>
+
+      <p>
+        The App is not intended to encourage actual gambling,
+        increased monetary wagering, recovery of gambling losses,
+        or pursuit of financial returns through gambling.
+      </p>
+
+      <p>
+        Information provided by the App is not financial advice,
+        investment advice, gambling advice, or professional legal advice.
+      </p>
+
+      <p>
+        Users must comply with applicable local laws and
+        restrictions concerning Sutda and gambling-related activities.
+      </p>
+
+      <h3>6.5 Limitations of Sutda Rankings and Rules</h3>
+
+      <p>
+        The Developer seeks to provide accurate and useful
+        hand-ranking and rule information.
+      </p>
+
+      <p>
+        However, Sutda hand rankings, special hand rules,
+        tie-breaking methods, and other conditions may differ
+        according to regional practices, game variants,
+        and individual house rules.
+      </p>
+
+      <p>
+        Hand-ranking information, guides, quiz questions,
+        answers, and explanations may not reflect every
+        possible rule variation or usage environment.
+      </p>
+
+      <p>
+        Users should independently verify relevant rules and
+        results before relying on the App for important decisions.
+      </p>
+
+      <h3>6.6 Learning Results and Actual Game Outcomes</h3>
+
+      <p>
+        Quiz scores, answer accuracy, and learning results
+        are reference information concerning users'
+        learning activities within the App.
+      </p>
+
+      <p>
+        Such information does not guarantee actual game success,
+        gambling ability, financial returns,
+        or actual gambling outcomes.
+      </p>
+
+      <p>
+        The App does not guarantee gambling profits,
+        monetary rewards, or prevention of financial losses.
+      </p>
+
+      <h3>6.7 Independent Service and Non-Affiliation</h3>
+
+      <p>
+        Sutda Guide is an independently developed
+        reference application provided by JCraft Studio.
+      </p>
+
+      <p>
+        Unless expressly stated, the App does not represent
+        and is not officially affiliated with gambling operators,
+        casinos, online betting services, Hwatu card manufacturers,
+        game operators, or relevant regulatory authorities.
+      </p>
+
+      <p>
+        References to Sutda hand rankings, Hwatu cards,
+        and general game rules are provided for educational
+        and reference purposes and do not imply official
+        approval, sponsorship, or certification.
+      </p>
+
+      <h3>6.8 Copyright and Intellectual Property</h3>
+
+      <p>
+        Rights in independently created software code,
+        user interfaces, designs, icons, graphics,
+        quiz structures, and explanatory materials belong
+        to JCraft Studio or their respective lawful rights holders.
+      </p>
+
+      <p>
+        Unauthorized reproduction, redistribution, or commercial use
+        of original materials may infringe intellectual property rights
+        unless permitted by applicable law or relevant licenses.
+      </p>
+
+      <p>
+        The Developer does not claim exclusive ownership
+        of traditional Sutda rules, general hand names,
+        traditional Hwatu concepts, or general card-ranking
+        concepts themselves.
+      </p>
+
+      <p>
+        Traditional game concepts and general rules are distinct
+        from individually created images, illustrations,
+        software implementations, designs,
+        and explanatory materials.
+      </p>
+
+      <p>
+        Rights in third-party Hwatu illustrations,
+        card images, trademarks, and other materials
+        remain with their respective lawful rights holders.
+      </p>
+
+      <p>
+        The Developer does not claim separate ownership
+        of users' locally generated quiz responses
+        or learning records.
+      </p>
+
+      <p>
+        Flutter, Android, Google Play, Unity,
+        Unity LevelPlay, Meta, and other third-party technologies
+        and trademarks remain the property of their respective
+        lawful rights holders and are subject to applicable licenses.
+      </p>
+
+      <h3>6.9 Developer Liability</h3>
+
+      <p>
+        To the extent permitted by applicable law,
+        the App is provided on an "as is"
+        and "as available" basis.
+      </p>
+
+      <p>
+        The Developer does not guarantee error-free operation
+        on every device or that all rankings, rules,
+        quizzes, and learning results are suitable
+        for every particular purpose.
+      </p>
+
+      <p>
+        Responsibility for losses or disputes arising from
+        reliance on reference information, incorrect user judgments,
+        regional rule differences, App errors, data loss,
+        third-party service interruptions,
+        or gambling activities outside the App
+        is determined by applicable law
+        and the specific circumstances involved.
+      </p>
+
+      <p>
+        Nothing in this Privacy Policy excludes or restricts
+        Developer liability, privacy protection obligations,
+        or mandatory user rights that cannot lawfully
+        be restricted or excluded.
+      </p>
+
+    </article>
+
+    <!-- 7. EXTERNAL LINKS -->
+
+    <article id="en-7" class="card">
+
+      <h2>7. External Links and Privacy Policy Webpage</h2>
+
+      <h3>7.1 External Advertisements and Services</h3>
+
+      <p>
+        Third-party advertisements or supported external
+        navigation features may open other websites or apps.
+      </p>
+
+      <p>
+        Information processed by external services may be
+        subject to their respective privacy policies,
+        terms of service, and applicable laws.
+      </p>
+
+      <p>
+        External advertisements or links do not necessarily
+        represent official recommendations, certifications,
+        quality guarantees, or affiliations by the Developer.
+      </p>
+
+      <p>
+        The App does not independently provide external
+        navigation features intended to facilitate
+        real-money wagering, gambling account creation,
+        deposits, withdrawals, or gambling transactions.
+      </p>
+
+      <p>
+        The Developer does not directly control every
+        third-party advertisement, but this does not exclude
+        obligations imposed by applicable laws
+        or advertising platform requirements.
+      </p>
+
+      <p>
+        Users should verify external services and their privacy
+        practices before providing personal, financial,
+        or payment information.
+      </p>
+
+      <h3>7.2 Google Play and Platform Services</h3>
+
+      <p>
+        The App may use Google Play services for distribution,
+        updates, related platform functionality,
+        and age-related safeguards.
+      </p>
+
+      <p>
+        Information independently processed by Google
+        is subject to Google's Privacy Policy
+        and relevant service terms.
+      </p>
+
+      <h3>7.3 Privacy Policy Webpage</h3>
+
+      <p>
+        This webpage may use browser Local Storage
+        to remember the user's selected Korean or English
+        display language.
+      </p>
+
+      <p>
+        The stored language preference is used solely
+        to maintain the selected display language.
+        It is not used for advertising targeting,
+        user tracking, profiling, or commercial analytics.
+      </p>
+
+      <p>
+        This HTML document itself does not include
+        separate advertising or visitor-tracking analytics scripts.
+      </p>
+
+      <p>
+        Users may remove the stored language preference
+        by clearing browser site data.
+      </p>
+
+      <p>
+        The webpage hosting provider may independently
+        process IP addresses and technical access information
+        for webpage delivery, service stability, and security.
+      </p>
+
+    </article>
+
+    <!-- 8. POLICY CHANGES -->
+
+    <article id="en-8" class="card">
+
+      <h2>8. Changes to This Privacy Policy</h2>
+
+      <p>
+        This Privacy Policy may be updated to reflect
+        changes including:
+      </p>
+
+      <ul>
+        <li>Applicable privacy and data protection laws.</li>
+        <li>Google Play policies and platform requirements.</li>
+        <li>Sutda hand-ranking and guide functionality.</li>
+        <li>Quiz and learning history management.</li>
+        <li>Advertising SDKs and advertising networks.</li>
+        <li>Advertising formats and display mechanisms.</li>
+        <li>Age-related information processing.</li>
+        <li>Age-related protective measures.</li>
+        <li>App permissions and external service configurations.</li>
+      </ul>
+
+      <p>
+        Updated versions of this Privacy Policy will be
+        published on this webpage with a revised
+        last-updated date.
+      </p>
+
+      <p>
+        Where required by applicable law,
+        material changes will involve appropriate
+        additional notice or consent procedures.
+      </p>
+
+      <p>
+        If future versions introduce separate user accounts,
+        cloud synchronization, external learning record storage,
+        user analytics, or additional personal information processing,
+        this Privacy Policy will be reviewed and updated
+        to reflect actual information processing practices.
+      </p>
+
+      <p>
+        Google Play Data safety disclosures will also
+        be reviewed and updated when actual data processing,
+        advertising SDK configurations, age-related safeguards,
+        or App permissions change.
+      </p>
+
+      <p>
+        This revision reflects the Unity LevelPlay and
+        Meta Audience Network advertising configuration,
+        Google Play Age Signals API,
+        protection of learning records, user privacy rights,
+        and clarification of the App's non-gambling functionality.
+      </p>
+
+      <div class="service-box">
+
+        <strong>Revision History</strong>
+
+        <p>Original Effective Date: November 9, 2026</p>
+
+        <p>Previous Update: November 9, 2026</p>
+
+        <p>
+          <strong>Last Updated: December 7, 2026</strong>
+        </p>
+
+      </div>
+
+    </article>
+
+    <!-- 9. DEVELOPER CONTACT -->
+
+    <article id="en-9" class="card">
+
+      <h2>9. Developer Information and Contact</h2>
+
+      <div class="service-box">
+
+        <strong>Developer Information</strong>
+
+        <p>Developer: JCraft Studio</p>
+
+        <p>Application: Sutda Guide</p>
+
+        <p>
+          For privacy inquiries and requests concerning
+          applicable privacy rights, please use the Developer
+          contact information published on the App's
+          official Google Play Store listing.
+        </p>
+
+        <p>
+          Google Play Store →
+          Sutda Guide App Listing →
+          App Support or Developer Contact
+        </p>
+
+      </div>
+
+      <p>
+        Users may contact the Developer regarding:
+      </p>
+
+      <ul>
+        <li>This Privacy Policy.</li>
+        <li>Personal information processing and deletion.</li>
+        <li>Exercise of applicable privacy rights.</li>
+        <li>Local data and learning record management.</li>
+        <li>Advertising-related privacy concerns.</li>
+        <li>Age-related information and safeguards.</li>
+        <li>Children's and underage users' privacy.</li>
+        <li>Sutda hand-ranking and guide errors.</li>
+        <li>Quiz question and answer errors.</li>
+        <li>App functionality and technical issues.</li>
+        <li>Copyright and intellectual property concerns.</li>
+      </ul>
+
+      <p>
+        Contact information, inquiry contents,
+        and attachments voluntarily provided by users
+        may be processed for the scope and duration
+        necessary to respond to inquiries
+        and comply with applicable legal obligations.
+      </p>
+
+      <p>
+        Inquiry-related information is not used for
+        advertising targeting, commercial user profiling,
+        gambling behavior analysis, or AI model training.
+      </p>
+
+      <div class="warning">
+
+        <strong>Privacy Precautions When Contacting the Developer</strong>
+
+        <p>
+          Users should avoid sending unnecessary identity documents,
+          identification numbers, passwords, financial account
+          information, gambling account credentials,
+          real-money wagering records, or another person's
+          personal information.
+        </p>
+
+        <p>
+          Before submitting screenshots concerning App errors,
+          users should check whether they contain personal information.
+        </p>
+
+      </div>
+
+      <p>
+        The Developer contact channel is intended for
+        App-related and privacy-related inquiries.
+        It does not provide gambling transactions,
+        betting recommendations, casino services,
+        or gambling-related financial advice.
       </p>
 
       <p class="small">
-        Note: Please refer to
-        the respective providers'
-        official privacy policies
-        for additional information
-        about advertising data processing
-        and privacy choices.
+        This Privacy Policy is provided to explain
+        the App's information processing practices
+        and does not restrict user rights guaranteed
+        by applicable laws.
       </p>
 
-    </section>
+      <a class="top-link" href="#top">
+        Back to top
+      </a>
 
-  </div>
+    </article>
 
-  <div class="hr"></div>
+  </section>
 
-  <p class="small">
-    This page is provided for App
-    privacy transparency and
-    applicable store requirements.
+  <!-- FOOTER -->
 
-    / 본 페이지는 앱의 개인정보 처리에 대한
-    이용자 안내 및 관련 스토어 요구사항을
-    위해 제공됩니다.
-  </p>
+  <footer>
 
-</div>
+    <p><strong>JCraft Studio</strong></p>
+
+    <p>Sutda Guide</p>
+
+    <p>Privacy Policy / 개인정보처리방침</p>
+
+    <p>Effective Date / 최초 시행일: 2026-11-09</p>
+
+    <p>Last Updated / 최종 수정일: 2026-12-07</p>
+
+    <p>
+      &copy; <span id="current-year">2026</span>
+      JCraft Studio. All rights reserved.
+    </p>
+
+    <a class="top-link"
+       href="#top"
+       data-ko="맨 위로 이동"
+       data-en="Back to top">
+      맨 위로 이동
+    </a>
+
+  </footer>
+
+</main>
+
+<!-- LANGUAGE SWITCHING -->
+
+<script>
+(function () {
+
+  "use strict";
+
+  const storageKey = "sutda-guide-privacy-language";
+
+  const supportedLanguages = ["ko", "en"];
+
+  const sections = {
+    ko: document.getElementById("privacy-ko"),
+    en: document.getElementById("privacy-en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("show-ko"),
+    en: document.getElementById("show-en")
+  };
+
+  function getHashLanguage() {
+
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "privacy-ko" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "privacy-en" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+
+  }
+
+  function resolveInitialLanguage() {
+
+    const hashLanguage = getHashLanguage();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    try {
+
+      const savedLanguage =
+        localStorage.getItem(storageKey);
+
+      if (
+        supportedLanguages.includes(savedLanguage)
+      ) {
+        return savedLanguage;
+      }
+
+    } catch (error) {
+
+      // Language switching remains available
+      // if browser storage is unavailable.
+
+    }
+
+    const browserLanguage =
+      (navigator.language || "en").toLowerCase();
+
+    return browserLanguage.startsWith("ko")
+      ? "ko"
+      : "en";
+
+  }
+
+  function selectLanguage(language, savePreference) {
+
+    const selectedLanguage =
+      supportedLanguages.includes(language)
+        ? language
+        : "ko";
+
+    document.documentElement.lang =
+      selectedLanguage;
+
+    supportedLanguages.forEach(function (key) {
+
+      const active = key === selectedLanguage;
+
+      sections[key].hidden = !active;
+
+      buttons[key].classList.toggle(
+        "active",
+        active
+      );
+
+      if (active) {
+
+        buttons[key].setAttribute(
+          "aria-current",
+          "true"
+        );
+
+      } else {
+
+        buttons[key].removeAttribute(
+          "aria-current"
+        );
+
+      }
+
+    });
+
+    document.querySelectorAll(
+      "[data-ko][data-en]"
+    ).forEach(function (element) {
+
+      const translatedText =
+        element.dataset[selectedLanguage];
+
+      if (translatedText) {
+        element.textContent = translatedText;
+      }
+
+    });
+
+    document.title =
+      selectedLanguage === "ko"
+        ? "개인정보처리방침 | Sutda Guide"
+        : "Privacy Policy | Sutda Guide";
+
+    if (savePreference) {
+
+      try {
+
+        localStorage.setItem(
+          storageKey,
+          selectedLanguage
+        );
+
+      } catch (error) {
+
+        // Ignore unavailable browser storage.
+
+      }
+
+    }
+
+  }
+
+  function changeLanguage(event, language) {
+
+    event.preventDefault();
+
+    selectLanguage(language, true);
+
+    try {
+
+      history.replaceState(
+        null,
+        "",
+        "#privacy-" + language
+      );
+
+    } catch (error) {
+
+      window.location.hash =
+        "privacy-" + language;
+
+    }
+
+  }
+
+  buttons.ko.addEventListener(
+    "click",
+    function (event) {
+      changeLanguage(event, "ko");
+    }
+  );
+
+  buttons.en.addEventListener(
+    "click",
+    function (event) {
+      changeLanguage(event, "en");
+    }
+  );
+
+  window.addEventListener(
+    "hashchange",
+    function () {
+
+      const language = getHashLanguage();
+
+      if (language) {
+        selectLanguage(language, false);
+      }
+
+      const targetId =
+        window.location.hash.replace(/^#/, "");
+
+      const target =
+        document.getElementById(targetId);
+
+      if (target && language) {
+
+        target.scrollIntoView({
+          block: "start"
+        });
+
+      }
+
+    }
+  );
+
+  const yearElement =
+    document.getElementById("current-year");
+
+  if (yearElement) {
+
+    yearElement.textContent =
+      new Date().getFullYear();
+
+  }
+
+  selectLanguage(
+    resolveInitialLanguage(),
+    false
+  );
+
+  const initialId =
+    window.location.hash.replace(/^#/, "");
+
+  const initialTarget =
+    document.getElementById(initialId);
+
+  if (initialTarget && getHashLanguage()) {
+
+    initialTarget.scrollIntoView({
+      block: "start"
+    });
+
+  }
+
+})();
+</script>
 
 </body>
 </html>
