@@ -4,1054 +4,2730 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light">
 <meta name="description" content="Privacy Policy for BodyLog - Weight & BMI Tracker by JCraft Studio">
+
 <title>BodyLog Privacy Policy | 개인정보처리방침</title>
 
 <style>
+:root {
+  color-scheme: light;
+  --background: #f7f8fa;
+  --surface: #ffffff;
+  --surface-soft: #f5f6f8;
+  --primary: #25282d;
+  --primary-dark: #17191c;
+  --text: #25282d;
+  --muted: #686d76;
+  --border: #e7e9ed;
+  --link: #315da8;
+  --warning: #fff8ed;
+  --warning-border: #f3dfbd;
+  --warning-text: #5c4930;
+  --shadow: 0 8px 30px rgba(0,0,0,.04);
+}
+
 * { box-sizing: border-box; }
+
 html { scroll-behavior: smooth; }
+
 body {
   margin: 0;
   padding: 0;
-  background: #f7f8fa;
-  color: #25282d;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
-    "Noto Sans KR", "Noto Sans", Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Segoe UI", "Noto Sans KR", "Noto Sans", Arial, sans-serif;
   line-height: 1.75;
-  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
 }
+
 .container {
   width: min(920px, calc(100% - 32px));
-  margin: 40px auto;
+  margin: 32px auto;
+  padding-bottom: 24px;
 }
-.card {
-  background: #ffffff;
-  border: 1px solid #e7e9ed;
-  border-radius: 20px;
-  padding: 42px;
-  box-shadow: 0 8px 30px rgba(0,0,0,.04);
-}
+
 .header {
-  margin-bottom: 32px;
-  padding-bottom: 28px;
-  border-bottom: 1px solid #eceef1;
-}
-.app-name {
-  margin: 0 0 8px;
-  font-size: 15px;
-  font-weight: 700;
-  color: #60656f;
-}
-h1 {
-  margin: 0 0 12px;
-  font-size: 34px;
-  line-height: 1.3;
-  color: #17191c;
-}
-.subtitle {
-  margin: 0;
-  color: #686d76;
-  font-size: 15px;
-}
-.language-buttons {
-  display: flex;
-  gap: 10px;
-  margin-top: 24px;
-  flex-wrap: wrap;
-}
-.language-button {
-  border: 1px solid #dfe2e7;
-  background: #fff;
-  color: #33373d;
-  padding: 10px 18px;
-  border-radius: 999px;
-  cursor: pointer;
-  font-size: 14px;
-  font-weight: 600;
-  transition: background .2s ease;
-}
-.language-button:hover { background: #f1f3f5; }
-.language-button.active {
-  background: #17191c;
+  padding: 30px;
+  border-radius: 22px;
+  background: linear-gradient(135deg,
+    #17191c, #292d32, #454b54);
   color: #fff;
-  border-color: #17191c;
+  box-shadow: var(--shadow);
 }
-.language-button:focus-visible {
-  outline: 2px solid #315da8;
-  outline-offset: 3px;
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
 }
-.language-section { display: none; }
-.language-section.active { display: block; }
+
+.brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 15px;
+  background: rgba(255,255,255,.12);
+  font-size: 25px;
+}
+
+.brand-name {
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.brand-developer {
+  font-size: 13px;
+  opacity: .9;
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: clamp(26px, 5vw, 36px);
+  line-height: 1.3;
+}
+
 h2 {
-  margin-top: 38px;
-  margin-bottom: 14px;
+  margin: 0 0 14px;
   font-size: 22px;
   line-height: 1.4;
-  color: #1d2024;
+  color: var(--primary-dark);
 }
+
 h3 {
-  margin-top: 24px;
-  margin-bottom: 8px;
+  margin: 24px 0 10px;
   font-size: 17px;
-  color: #292d32;
+  color: var(--primary);
 }
-p { margin: 10px 0; }
-ul {
-  margin: 10px 0 16px;
-  padding-left: 24px;
+
+p, li { font-size: 15px; }
+p { margin: 12px 0; }
+ul, ol { margin: 12px 0; padding-left: 24px; }
+li { margin-bottom: 8px; }
+
+.meta p {
+  margin: 5px 0;
+  font-size: 13px;
+  color: rgba(255,255,255,.95);
 }
-li { margin: 7px 0; }
-.notice {
-  margin: 20px 0;
-  padding: 18px 20px;
-  background: #f5f6f8;
-  border-radius: 12px;
-  color: #41464e;
+
+.language-buttons {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0;
+  padding: 7px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: var(--surface);
 }
-.warning {
-  margin: 20px 0;
-  padding: 18px 20px;
-  background: #fff8ed;
-  border: 1px solid #f3dfbd;
-  border-radius: 12px;
-  color: #5c4930;
-}
-a {
-  color: #315da8;
-  overflow-wrap: anywhere;
-}
-.info-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 14px 0 22px;
+
+.language-button {
+  flex: 1;
+  min-height: 44px;
+  padding: 11px 16px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: var(--surface-soft);
+  color: var(--primary);
+  cursor: pointer;
+  font-family: inherit;
   font-size: 14px;
-}
-.info-table th,
-.info-table td {
-  border: 1px solid #e4e6ea;
-  padding: 12px;
-  vertical-align: top;
-  text-align: left;
-}
-.info-table th {
-  width: 28%;
-  background: #f7f8fa;
   font-weight: 700;
 }
-.footer {
-  margin-top: 42px;
-  padding-top: 24px;
-  border-top: 1px solid #eceef1;
-  text-align: center;
-  color: #7a7f87;
+
+.language-button:hover { background: #e9ebef; }
+
+.language-button.active {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  color: #fff;
+}
+
+.language-button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--link);
+  outline-offset: 3px;
+}
+
+.card {
+  margin: 16px 0;
+  padding: 25px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 20px;
+}
+
+.notice, .warning, .service-box {
+  margin: 18px 0;
+  padding: 16px 18px;
+  border-radius: 12px;
+}
+
+.notice {
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+}
+
+.warning {
+  background: var(--warning);
+  border: 1px solid var(--warning-border);
+  color: var(--warning-text);
+}
+
+.service-box {
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+}
+
+.notice > strong,
+.warning > strong,
+.service-box > strong {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
+
+a {
+  color: var(--link);
+  font-weight: 600;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.info-table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+}
+
+.info-table th,
+.info-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+.info-table th {
+  background: var(--surface-soft);
+  font-weight: 700;
+}
+
+.info-table tr:last-child td,
+.info-table tr:last-child th {
+  border-bottom: 0;
+}
+
+code {
+  padding: 3px 5px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface-soft);
+  font-family: Consolas, Monaco, monospace;
   font-size: 13px;
 }
+
+.toc {
+  columns: 2;
+  column-gap: 30px;
+}
+
+.toc li { break-inside: avoid; }
+
+.small {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+[hidden] { display: none !important; }
+
+.top-link {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 13px;
+}
+
+.footer {
+  margin-top: 30px;
+  padding: 22px 10px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  text-align: center;
+}
+
+.footer p {
+  margin: 6px 0;
+  font-size: 13px;
+}
+
 @media (max-width: 640px) {
   .container {
     width: calc(100% - 20px);
-    margin: 10px auto 24px;
+    margin: 12px auto;
   }
-  .card {
-    padding: 26px 20px;
-    border-radius: 15px;
-  }
-  h1 { font-size: 27px; }
+
+  .header { padding: 24px 19px; border-radius: 18px; }
+  .card { padding: 20px 17px; border-radius: 15px; }
+  .brand-icon { width: 46px; height: 46px; }
   h2 { font-size: 20px; }
-  .info-table th,
-  .info-table td {
-    display: block;
-    width: 100%;
+  h3 { font-size: 16px; }
+  p, li { font-size: 14px; }
+  .toc { columns: 1; }
+  body { word-break: normal; }
+  .notice, .warning, .service-box { padding: 13px 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  :root {
+    --background: #fff;
+    --surface: #fff;
+    --surface-soft: #f5f5f5;
+    --shadow: none;
+    --warning: #fff;
+    --warning-border: #ddd;
+    --warning-text: #222;
   }
-  .info-table th { border-bottom: 0; }
+
+  .container { width: 100%; margin: 0; padding: 0; }
+  .header { background: #fff; color: #222; padding: 0; }
+  .meta p { color: #333; }
+  .card { border: 0; padding: 0; box-shadow: none; }
+  .language-buttons, .brand-icon, .toc-card, .top-link {
+    display: none;
+  }
+
+  h1, h2, h3 { break-after: avoid; }
+  .info-table { min-width: 0; }
+  .info-table th, .info-table td {
+    font-size: 11px;
+    padding: 8px;
+  }
 }
 </style>
 </head>
 
 <body>
-<div class="container">
-<main class="card">
+<main class="container" id="top">
+
+<!-- HEADER -->
 
 <header class="header">
-  <p class="app-name">BodyLog - Weight & BMI Tracker</p>
-  <h1>Privacy Policy
-    <span style="display:block">개인정보처리방침</span>
+  <div class="brand">
+    <div class="brand-icon" aria-hidden="true">⚖</div>
+    <div>
+      <div class="brand-name">BodyLog</div>
+      <div class="brand-developer">JCraft Studio</div>
+    </div>
+  </div>
+
+  <h1 data-ko="개인정보처리방침" data-en="Privacy Policy">
+    Privacy Policy / 개인정보처리방침
   </h1>
-  <p class="subtitle">
-    Effective date / 시행일: November 9, 2026<br>
-    Last updated / 최종 수정일: November 9, 2026
-  </p>
-  <nav class="language-buttons" aria-label="Language selection">
-    <button id="btn-ko" class="language-button active"
-            type="button" aria-pressed="true"
-            onclick="showLanguage('ko')">한국어</button>
-    <button id="btn-en" class="language-button"
-            type="button" aria-pressed="false"
-            onclick="showLanguage('en')">English</button>
-  </nav>
+
+  <div class="meta">
+    <p>BodyLog - Weight &amp; BMI Tracker</p>
+    <p>Developer / 개발자: JCraft Studio</p>
+    <p data-ko="최초 시행일: 2026년 11월 9일"
+       data-en="Effective Date: November 9, 2026">
+      Effective Date: 2026-11-09
+    </p>
+    <p data-ko="최종 수정일: 2026년 12월 7일"
+       data-en="Last Updated: December 7, 2026">
+      Last Updated: 2026-12-07
+    </p>
+  </div>
 </header>
 
+<nav class="language-buttons"
+     id="language-nav"
+     aria-label="Language selection / 언어 선택"
+     hidden>
+  <button id="btn-ko"
+          class="language-button"
+          type="button"
+          aria-controls="ko"
+          aria-pressed="false">
+    한국어
+  </button>
+
+  <button id="btn-en"
+          class="language-button"
+          type="button"
+          aria-controls="en"
+          aria-pressed="false">
+    English
+  </button>
+</nav>
+
 <!-- ===================================== -->
-<!-- KOREAN PRIVACY POLICY -->
+<!-- KOREAN PRIVACY POLICY                 -->
 <!-- ===================================== -->
 
-<section id="ko" class="language-section active" lang="ko">
+<section id="ko" class="language-section" lang="ko"
+         aria-label="한국어 개인정보처리방침">
 
-<h2>1. 개인정보처리방침 개요</h2>
-<p>
-  JCraft Studio(이하 "개발자")는
-  <strong>BodyLog - Weight & BMI Tracker</strong>
-  (이하 "앱") 사용자의 개인정보와 데이터를
-  중요하게 생각합니다.
-</p>
-<p>
-  본 개인정보처리방침은 앱에서 처리되는 정보,
-  처리 목적, 저장 위치, 제3자 광고 서비스,
-  데이터 보관 및 삭제 방법을 설명합니다.
-</p>
-<p>
-  관련 법령상 별도의 동의가 필요한 데이터 처리에는
-  적절한 동의 절차가 적용될 수 있습니다.
-</p>
+<article class="card">
+  <h2>개인정보처리방침</h2>
 
-<h2>2. 개발자 및 앱 정보</h2>
-<table class="info-table">
-  <tr>
-    <th>앱 이름</th>
-    <td>BodyLog - Weight & BMI Tracker</td>
-  </tr>
-  <tr>
-    <th>개발자</th>
-    <td>JCraft Studio</td>
-  </tr>
-  <tr>
-    <th>개발자 연락처</th>
-    <td>
-      최신 연락처와 지원 정보는
-      Google Play 스토어의 공식 BodyLog
-      등록정보를 참고해 주세요.
-    </td>
-  </tr>
-</table>
+  <p>JCraft Studio(이하 "개발자")는 BodyLog - Weight &amp; BMI Tracker(이하 "앱")를 독립적으로 개발하고 운영하며 이용자의 개인정보 보호를 중요하게 생각합니다.</p>
 
-<h2>3. 앱에서 사용자가 입력하는 데이터</h2>
-<p>
-  BodyLog는 체중 및 BMI 관리 기능을 제공하기 위해
-  다음 정보를 처리할 수 있습니다.
-</p>
-<ul>
-  <li>체중</li>
-  <li>신장(키)</li>
-  <li>목표 체중</li>
-  <li>체중 측정 날짜 및 시간</li>
-  <li>체중 기록에 작성한 메모</li>
-  <li>BMI 계산에 필요한 정보</li>
-  <li>체중 측정 알림 설정</li>
-  <li>언어, 다크 모드 등 앱 환경설정</li>
-</ul>
-<div class="notice">
-  체중 기록 및 관련 정보는 기본적으로 사용자 기기에
-  저장됩니다. 개발자가 운영하는 별도 서버로
-  해당 기록을 전송하도록 설계하지 않았습니다.
-</div>
+  <div class="notice">
+    <strong>개인정보 처리 핵심 안내</strong>
+    <ul>
+      <li>별도의 회원가입 또는 개발자 운영 사용자 계정을 요구하지 않습니다.</li>
+      <li>체중, 신장, BMI, 목표 체중 및 개인 메모는 기본적으로 기기 내부에서 처리됩니다.</li>
+      <li>건강 기록을 수집하기 위한 별도의 개발자 운영 서버가 없습니다.</li>
+      <li>광고 활성화 배포본은 Unity LevelPlay와 Meta Audience Network를 사용합니다.</li>
+      <li>최신 광고 구성은 배너 및 전면광고를 사용하며 보상형 광고를 포함하지 않습니다.</li>
+      <li>건강정보는 광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</li>
+      <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+      <li>연령 정보를 광고 타기팅, 마케팅, 프로파일링, 분석 또는 광고 수익 최적화에 사용하지 않습니다.</li>
+    </ul>
+  </div>
 
-<h2>4. 건강 관련 정보</h2>
-<p>
-  체중, 신장 및 BMI는 개인의 건강 상태와
-  관련될 수 있는 정보입니다.
-</p>
-<p>
-  앱은 체중 기록, BMI 계산, 체중 변화 확인,
-  목표 체중 관리 등의 기능을 제공하기 위해
-  이러한 정보를 처리합니다.
-</p>
-<p>
-  개발자는 사용자가 입력한 체중 및 BMI 기록을
-  광고 목적으로 판매하거나 자체 서버에 업로드하여
-  광고 프로필을 구축하도록 설계하지 않았습니다.
-</p>
+  <div class="warning">
+    <strong>중요 의료 및 건강 관련 안내</strong>
+    <p>본 앱은 의료기기, 의료서비스 또는 의료 전문가를 대체하는 서비스가 아닙니다.</p>
+    <p>BMI 및 체중 변화는 개인 기록 관리를 위한 참고 자료이며 개인의 건강 상태나 체형에 대한 의학적 평가를 의미하지 않습니다.</p>
+    <p>건강 관련 의사결정은 자격을 갖춘 의료 전문가와 상담하시기 바랍니다.</p>
+  </div>
+</article>
 
-<h2>5. 데이터 저장 방식</h2>
-<p>
-  사용자가 입력한 주요 기록은 기기 내부 저장소에
-  보관됩니다.
-</p>
-<p>
-  앱 삭제 또는 앱 데이터 초기화 시 해당 기록이
-  제거될 수 있습니다. Android 백업 및 복원 설정에
-  따라 일부 정보가 복원될 수도 있습니다.
-</p>
-<p>
-  기기 분실, 운영체제 오류, 저장소 손상 및
-  사용자 조작으로 인한 데이터 손실에 대비하여
-  중요한 기록은 별도로 백업하는 것이 좋습니다.
-</p>
+<article class="card toc-card">
+  <h2>목차</h2>
+  <ol class="toc">
+    <li><a href="#ko-1">개인정보처리방침 개요</a></li>
+    <li><a href="#ko-2">개발자 및 앱 정보</a></li>
+    <li><a href="#ko-3">사용자가 입력하는 데이터</a></li>
+    <li><a href="#ko-4">건강 관련 정보</a></li>
+    <li><a href="#ko-5">데이터 저장 방식</a></li>
+    <li><a href="#ko-6">JSON 백업 및 복원</a></li>
+    <li><a href="#ko-7">알림 기능 및 권한</a></li>
+    <li><a href="#ko-8">광고 서비스</a></li>
+    <li><a href="#ko-9">제3자 서비스</a></li>
+    <li><a href="#ko-10">정보 판매 및 공유</a></li>
+    <li><a href="#ko-11">사용자 계정</a></li>
+    <li><a href="#ko-12">데이터 보관 및 삭제</a></li>
+    <li><a href="#ko-13">데이터 보안</a></li>
+    <li><a href="#ko-14">아동 및 미성년자 보호</a></li>
+    <li><a href="#ko-15">의료 및 건강 관련 고지</a></li>
+    <li><a href="#ko-16">데이터 정확성</a></li>
+    <li><a href="#ko-17">서비스 제공 및 책임</a></li>
+    <li><a href="#ko-18">지식재산권 및 저작권</a></li>
+    <li><a href="#ko-19">외부 링크 및 웹페이지</a></li>
+    <li><a href="#ko-20">개인정보처리방침 변경</a></li>
+    <li><a href="#ko-21">개인정보 관련 문의</a></li>
+  </ol>
+</article>
 
-<h2>6. JSON 백업 및 복원</h2>
-<p>
-  BodyLog는 사용자가 자신의 기록을 보관할 수 있도록
-  JSON 파일 백업 및 복원 기능을 제공할 수 있습니다.
-</p>
-<p>
-  백업 기능을 사용하면 사용자가 선택한 위치에
-  앱 데이터가 포함된 파일이 생성될 수 있습니다.
-</p>
-<p>
-  사용자는 백업 파일의 보관, 복사, 전송,
-  공유 및 삭제를 직접 관리해야 합니다.
-</p>
-<p>
-  클라우드 저장소, 이메일 또는 메신저에
-  파일을 공유하면 해당 서비스의 개인정보처리방침과
-  보안 정책이 적용됩니다.
-</p>
+<!-- 1. INTRODUCTION -->
 
-<h2>7. 알림 기능</h2>
-<p>
-  앱은 사용자가 설정한 시간에 체중 측정을 안내하는
-  로컬 알림 기능을 제공할 수 있습니다.
-</p>
-<p>
-  운영체제에서 알림 권한을 요청할 수 있으며,
-  사용자는 Android 설정에서 해당 권한을
-  변경하거나 해제할 수 있습니다.
-</p>
+<article class="card" id="ko-1">
+  <h2>1. 개인정보처리방침 개요</h2>
 
-<h2>8. 광고 및 Unity LevelPlay / Unity Ads</h2>
-<p>
-  본 앱은 무료 서비스 운영 및 유지 관리를 위해
-  <strong>Unity LevelPlay</strong> 광고 미디에이션
-  플랫폼과 <strong>Unity Ads</strong>를 사용합니다.
-</p>
+  <p>본 개인정보처리방침은 앱에서 처리되는 정보, 처리 목적, 저장 위치, 제3자 서비스, 데이터 보관 및 삭제 방법과 이용자의 개인정보 보호 권리를 설명합니다.</p>
 
-<h3>8.1 광고 서비스</h3>
-<p>
-  Unity LevelPlay는 광고 요청 및 미디에이션을
-  관리하며, Unity Ads는 광고 제공과
-  성과 측정 등을 지원합니다.
-</p>
-<p>
-  실제 앱 버전 및 광고 설정에 따라
-  배너·전면 광고 등 해당 앱에 적용된
-  광고 형식이 제공될 수 있습니다.
-</p>
+  <p>BodyLog는 이용자가 직접 입력한 체중 및 신장 정보를 바탕으로 체중 기록, BMI 계산, 체중 변화 확인, 목표 체중 관리, 알림 및 지원되는 JSON 백업 기능을 제공하는 일반적인 건강 기록 관리 유틸리티입니다.</p>
 
-<h3>8.2 광고 관련 정보 처리</h3>
-<p>
-  Unity 및 연결된 광고 서비스 제공업체는
-  광고 제공, 성과 측정, 보안, 무효 트래픽 탐지 및
-  부정행위 방지를 위해 다음 정보를 처리할 수 있습니다.
-</p>
-<ul>
-  <li>Android 광고 ID 등 광고 관련 식별자</li>
-  <li>IP 주소 및 대략적인 지역 정보</li>
-  <li>기기 모델, 운영체제 및 앱 버전</li>
-  <li>광고 요청, 노출, 클릭 및 상호작용 정보</li>
-  <li>기술적 오류, 성능 및 진단 정보</li>
-  <li>광고 부정행위 방지 관련 정보</li>
-  <li>해당되는 경우 동의 및 개인정보 보호 선택 정보</li>
-</ul>
-<p>
-  실제 데이터 처리 범위는 SDK 구성, 연결된 광고 네트워크,
-  기기 환경, 이용 지역, 사용자의 개인정보 보호 선택 및
-  적용 법률에 따라 달라질 수 있습니다.
-</p>
+  <p>기본적인 체중 기록 및 BMI 계산 기능은 인터넷 연결 없이 이용할 수 있도록 설계되었습니다. 광고 제공, Google Play 관련 기능 및 이용자가 선택한 외부 서비스 이용에는 인터넷 연결이 필요할 수 있습니다.</p>
 
-<div class="notice">
-  <strong>건강정보와 광고 데이터의 구분</strong>
-  <p>
-    개발자는 사용자가 입력한 체중, 신장, BMI,
-    목표 체중 및 개인 메모를 광고 타겟팅 목적으로
-    Unity LevelPlay 또는 Unity Ads에
-    의도적으로 전달하지 않습니다.
-  </p>
-  <p>
-    광고 SDK가 처리할 수 있는 기기 정보와
-    광고 상호작용 정보는 사용자가 입력한
-    건강 관련 기록과 구분됩니다.
-  </p>
-</div>
+  <p>관련 법령상 별도의 동의 또는 법적 근거가 필요한 개인정보 처리에는 해당 요구사항이 적용됩니다.</p>
+</article>
 
-<h3>8.3 광고 개인화 및 사용자 선택</h3>
-<p>
-  사용자 지역, 기기 설정 및 적용 법률에 따라
-  맞춤형 또는 맞춤형이 아닌 광고가 제공될 수 있습니다.
-</p>
-<p>
-  사용자는 Android의 광고 개인정보 보호 설정을 통해
-  광고 ID 관련 선택 사항을 관리할 수 있습니다.
-</p>
-<p>
-  법률상 별도 동의가 필요한 경우 앱이나
-  관련 광고 서비스에서 동의 요청 기능을
-  제공할 수 있습니다.
-</p>
+<!-- 2. DEVELOPER -->
 
-<h3>8.4 Unity 공식 개인정보처리방침</h3>
-<p>
-  <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-     target="_blank" rel="noopener noreferrer">
-    Unity Game Player and App User Privacy Policy
-  </a>
-</p>
+<article class="card" id="ko-2">
+  <h2>2. 개발자 및 앱 정보</h2>
 
-<h2>9. 제3자 서비스</h2>
-<p>
-  앱은 Google Play, Unity LevelPlay, Unity Ads 및
-  운영체제가 제공하는 서비스를 사용할 수 있습니다.
-</p>
-<p>
-  제3자 서비스에서 처리되는 정보에는 해당 업체의
-  개인정보처리방침과 이용약관이 적용됩니다.
-</p>
-<p>
-  개발자는 독립적인 제3자 서비스의 운영 및
-  데이터 처리 방식을 모두 직접 통제하지 않습니다.
-</p>
+  <div class="table-wrapper" role="region" tabindex="0"
+       aria-label="개발자 및 앱 정보">
+    <table class="info-table">
+      <tbody>
+        <tr>
+          <th scope="row">앱 이름</th>
+          <td>BodyLog - Weight &amp; BMI Tracker</td>
+        </tr>
+        <tr>
+          <th scope="row">개발자</th>
+          <td>JCraft Studio</td>
+        </tr>
+        <tr>
+          <th scope="row">서비스 유형</th>
+          <td>체중 기록 및 BMI 관리 유틸리티</td>
+        </tr>
+        <tr>
+          <th scope="row">개발자 연락처</th>
+          <td>Google Play 스토어의 공식 BodyLog 등록정보에 게시된 개발자 연락처 및 앱 지원 정보를 참고하시기 바랍니다.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</article>
 
-<h2>10. 데이터 판매</h2>
-<p>
-  JCraft Studio는 BodyLog 사용자가 입력한
-  체중 기록, BMI 관련 정보, 목표 체중 및 개인 메모를
-  데이터 중개업체에 판매하지 않습니다.
-</p>
-<p>
-  다만 광고 서비스 제공업체는 각자의 정책과
-  적용 법률에 따라 광고 관련 데이터를
-  처리하거나 공유할 수 있습니다.
-</p>
+<!-- 3. USER INFORMATION -->
 
-<h2>11. 계정</h2>
-<p>
-  현재 BodyLog는 별도의 JCraft Studio 회원 계정
-  생성을 요구하지 않습니다.
-</p>
-<p>
-  개발자가 운영하는 별도 계정 서버에
-  체중 기록을 저장하는 구조가 아닙니다.
-</p>
-<p>
-  향후 계정이나 클라우드 동기화 기능이 추가된다면
-  관련 정보 처리 및 삭제 절차를 본 방침에
-  반영할 수 있습니다.
-</p>
+<article class="card" id="ko-3">
+  <h2>3. 앱에서 사용자가 입력하는 데이터</h2>
 
-<h2>12. 데이터 보관 및 삭제</h2>
-<p>
-  체중 기록과 관련 정보는 사용자가 삭제할 때까지
-  기기에 보관될 수 있습니다.
-</p>
-<p>
-  사용자는 앱 내 기록 삭제 기능,
-  Android 앱 데이터 초기화 또는 앱 제거를 통해
-  로컬 데이터를 삭제할 수 있습니다.
-</p>
-<p>
-  별도로 내보낸 JSON 백업 파일은 앱 삭제 후에도
-  남아 있을 수 있으며 직접 삭제해야 합니다.
-</p>
-<p>
-  Unity 및 관련 광고 서비스에서 처리하는 정보의
-  보관 및 삭제는 해당 제공업체의 정책에 따릅니다.
-</p>
+  <h3>3.1 이용자가 직접 입력하는 정보</h3>
+  <p>앱은 실제 지원되는 기능과 이용자의 입력 내용에 따라 다음 정보를 처리할 수 있습니다.</p>
 
-<h2>13. 데이터 보안</h2>
-<p>
-  개발자는 불필요한 개인정보 처리를 최소화하고
-  주요 체중 기록을 기기에서 처리하도록
-  앱을 설계합니다.
-</p>
-<p>
-  다만 전자적 저장 및 데이터 전송 방식의
-  절대적인 보안을 보장할 수는 없습니다.
-</p>
-<p>
-  사용자는 기기와 JSON 백업 파일을
-  적절하게 보호해야 합니다.
-</p>
+  <ul>
+    <li>체중</li>
+    <li>신장(키)</li>
+    <li>목표 체중</li>
+    <li>체중 측정 날짜 및 시간</li>
+    <li>체중 기록에 작성한 개인 메모</li>
+    <li>BMI 계산에 필요한 정보</li>
+    <li>체중 측정 알림 일정 및 설정</li>
+    <li>언어, 다크 모드 및 기타 앱 환경설정</li>
+  </ul>
 
-<h2>14. 아동 및 미성년자</h2>
-<p>
-  BodyLog는 일반적인 체중 기록 및 BMI 관리
-  유틸리티이며 아동을 주요 대상으로
-  제작된 서비스가 아닙니다.
-</p>
-<p>
-  미성년자가 건강 또는 체중 관련 정보를 이용하는 경우
-  필요한 경우 부모, 보호자 또는 의료 전문가와
-  함께 사용하는 것이 좋습니다.
-</p>
+  <p>이러한 정보는 체중 기록 관리, BMI 계산, 통계 및 변화 추이 표시, 목표 체중 관리, 알림 및 지원되는 백업·복원 기능에 사용됩니다.</p>
 
-<h2>15. 의료 및 건강 관련 고지</h2>
-<div class="warning">
-  BodyLog는 의료기기, 의료서비스 또는
-  의료진을 대체하는 서비스가 아닙니다.
-</div>
-<p>
-  BMI, 체중 변화, 참고 체중 범위 및
-  기타 계산 결과는 일반적인 정보 제공과
-  개인 기록 관리를 위한 참고 자료입니다.
-</p>
-<p>
-  BMI는 건강 상태, 체지방률, 근육량,
-  질병, 임신, 연령 등의 의학적 요소를
-  완전하게 반영하지 못할 수 있습니다.
-</p>
-<p>
-  앱의 정보를 질병 진단, 치료,
-  예방 또는 응급 의료 판단에
-  사용해서는 안 됩니다.
-</p>
-<p>
-  건강 관련 우려가 있는 경우 의사나
-  자격을 갖춘 의료 전문가와 상담해야 합니다.
-</p>
+  <div class="notice">
+    <strong>로컬 데이터 처리 원칙</strong>
+    <p>체중 기록 및 관련 정보는 기본적으로 이용자의 기기에 저장됩니다. 개발자는 해당 기록을 수집하거나 보관하기 위한 별도의 외부 서버를 운영하지 않습니다.</p>
+  </div>
 
-<h2>16. 데이터 정확성 및 사용자 입력</h2>
-<p>
-  앱의 계산 결과는 사용자가 입력한
-  체중, 신장, 날짜 등의 값에 기반합니다.
-</p>
-<p>
-  부정확한 정보를 입력하면 계산 결과도
-  부정확할 수 있으므로 필요한 경우
-  사용자가 입력값을 수정해야 합니다.
-</p>
+  <h3>3.2 직접 요구하지 않는 개인정보</h3>
+  <p>기본적인 체중 기록 및 BMI 계산 기능을 제공하기 위해 다음 정보를 필수적으로 요구하지 않습니다.</p>
 
-<h2>17. 서비스 제공 및 책임 제한</h2>
-<p>
-  개발자는 앱의 안정적인 제공을 위해 노력하지만
-  모든 기기 및 운영체제 환경에서
-  오류 없는 동작을 보장하지 않습니다.
-</p>
-<p>
-  기기 오류, 제3자 서비스 장애,
-  사용자 실수, 앱 삭제 및 저장소 손상 등으로
-  발생한 손해에 대한 책임은
-  관련 법률이 허용하는 범위에서 제한될 수 있습니다.
-</p>
-<p>
-  본 조항은 법률상 제한하거나 배제할 수 없는
-  소비자의 권리를 제한하지 않습니다.
-</p>
+  <ul>
+    <li>실제 이름, 이메일 주소 및 전화번호</li>
+    <li>거주지 주소 및 정확한 GPS 위치정보</li>
+    <li>정확한 생년월일 및 주민등록번호</li>
+    <li>신분증 및 신분증 사진</li>
+    <li>외부 의료서비스 계정 및 로그인 인증정보</li>
+    <li>결제 카드 및 금융 계좌 정보</li>
+    <li>연락처, 문자 메시지 및 통화 기록</li>
+    <li>건강보험 가입 정보 및 보험 계약 정보</li>
+  </ul>
 
-<h2>18. 지식재산권 및 저작권</h2>
-<p>
-  BodyLog의 자체 제작 UI, 코드, 디자인,
-  문구 및 콘텐츠에 관한 권리는
-  JCraft Studio 또는 정당한 권리자에게 귀속됩니다.
-</p>
-<p>
-  Flutter, Android, Google Play,
-  Unity, Unity LevelPlay, Unity Ads 및
-  제3자 라이브러리와 상표는 해당 권리자의
-  권리 및 라이선스가 적용됩니다.
-</p>
-<p>
-  본 앱은 별도로 명시하지 않는 한
-  Google 또는 Unity에서 제작하거나
-  공식적으로 후원하는 서비스가 아닙니다.
-</p>
+  <p>개인 메모 항목에는 이용자의 입력 내용에 따라 민감정보가 포함될 수 있으므로 기능 이용에 불필요한 개인정보를 입력하지 않는 것을 권장합니다.</p>
 
-<h2>19. 외부 링크</h2>
-<p>
-  앱에는 Google Play 또는 외부 웹페이지로
-  연결되는 링크가 포함될 수 있습니다.
-</p>
-<p>
-  해당 외부 서비스에는 각 제공업체의
-  개인정보처리방침과 이용약관이 적용됩니다.
-</p>
+  <h3>3.3 광고 및 연령 관련 정보</h3>
+  <p>광고 활성화 배포본에서는 제3자 광고 서비스가 광고 식별자, IP 주소, 기기 정보 및 관련 기술 정보를 처리할 수 있습니다.</p>
 
-<h2>20. 개인정보처리방침의 변경</h2>
-<p>
-  앱 기능, 법률, Google Play 정책,
-  광고 SDK 및 제3자 서비스 변경에 따라
-  본 방침을 수정할 수 있습니다.
-</p>
-<p>
-  이번 개정에서는 광고 플랫폼의 전환에 따라
-  Unity LevelPlay 및 Unity Ads 관련
-  데이터 처리 내용을 반영했습니다.
-</p>
-<p>
-  중요한 변경사항이 있는 경우
-  이 페이지의 최종 수정일을 갱신합니다.
-</p>
+  <p>앱은 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API에서 제공하는 연령대, 연령 관련 상태 및 관련 신호를 처리할 수 있습니다.</p>
 
-<h2>21. 개인정보 관련 문의</h2>
-<p>
-  개인정보 및 앱 관련 문의는
-  Google Play의 BodyLog 공식 스토어 등록정보에
-  표시된 <strong>개발자 연락처</strong>를 통해
-  JCraft Studio에 제출할 수 있습니다.
-</p>
-<p>최종 수정일: 2026년 11월 9일</p>
+  <p>자세한 내용은 제8조 및 제14조를 참고하시기 바랍니다.</p>
+</article>
+
+<!-- 4. HEALTH INFORMATION -->
+
+<article class="card" id="ko-4">
+  <h2>4. 건강 관련 정보</h2>
+
+  <p>체중, 신장, BMI, 목표 체중, 측정 기록 및 개인 메모는 이용자의 건강 상태와 관련된 정보이며 적용 법령에 따라 민감정보 또는 특별한 보호가 필요한 개인정보에 해당할 수 있습니다.</p>
+
+  <h3>4.1 건강정보 처리 목적</h3>
+
+  <ul>
+    <li>체중 기록의 저장 및 표시</li>
+    <li>BMI 계산 및 결과 표시</li>
+    <li>체중 변화 추이 및 관련 통계 제공</li>
+    <li>이용자가 설정한 목표 체중 관리</li>
+    <li>체중 측정 일정 및 알림 관리</li>
+    <li>지원되는 JSON 백업 및 복원</li>
+    <li>앱 환경설정 유지</li>
+  </ul>
+
+  <h3>4.2 건강정보의 목적 외 사용 제한</h3>
+
+  <div class="notice">
+    <strong>건강정보 보호 원칙</strong>
+    <ul>
+      <li>건강정보를 별도의 개발자 운영 서버로 자동 전송하지 않습니다.</li>
+      <li>건강정보를 광고 SDK에 직접 전달하지 않습니다.</li>
+      <li>건강정보를 광고 타기팅 또는 맞춤 광고 선정에 사용하지 않습니다.</li>
+      <li>건강정보를 판매하거나 임대하지 않습니다.</li>
+      <li>건강정보를 이용자의 체형, 비만 여부, 질병 또는 건강 위험에 대한 상업적 프로파일링에 사용하지 않습니다.</li>
+      <li>건강정보를 보험 가입 심사, 보험료 산정, 신용 평가 또는 고용 평가에 사용하지 않습니다.</li>
+      <li>건강정보를 의약품, 건강기능식품, 체중 감량 상품 또는 의료서비스의 구매 가능성 분석에 사용하지 않습니다.</li>
+      <li>건강정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+      <li>건강정보와 Google Play Age Signals 정보를 결합하여 상업적 사용자 프로파일을 생성하지 않습니다.</li>
+    </ul>
+  </div>
+
+  <h3>4.3 다른 사람의 건강정보</h3>
+  <p>이용자가 다른 사람의 체중, 신장 또는 건강 관련 정보를 입력하는 경우 해당 정보를 처리할 적절한 권한 및 관련 법령에서 요구하는 동의 또는 법적 근거를 확보해야 합니다.</p>
+
+  <p>앱에 저장된 기록은 이용자가 직접 입력한 참고용 데이터이며 의료기관의 공식 의료기록을 대체하지 않습니다.</p>
+</article>
+
+<!-- 5. LOCAL STORAGE -->
+
+<article class="card" id="ko-5">
+  <h2>5. 데이터 저장 방식</h2>
+
+  <p>이용자가 입력한 주요 체중 기록, 신장, 목표 체중, 개인 메모 및 환경설정은 기본적으로 기기 내부 저장소에 보관됩니다.</p>
+
+  <p>개발자는 체중 및 BMI 기록을 저장하기 위한 별도의 사용자 계정 서버, 자체 클라우드 서버 또는 원격 건강정보 데이터베이스를 운영하지 않습니다.</p>
+
+  <p>광고 표시 시각, 광고 빈도 관리 및 연령 관련 보호 조치에 필요한 상태값도 실제 앱 구현에 따라 기기 내부에 저장될 수 있습니다.</p>
+
+  <p>앱 삭제 또는 앱 데이터 초기화 시 해당 기록이 제거될 수 있습니다. Android 백업 및 복원 설정에 따라 일부 정보가 재설치 후 복원될 수도 있습니다.</p>
+
+  <p>기기 분실, 운영체제 오류, 저장소 손상 및 이용자 조작으로 인한 데이터 손실에 대비하여 중요한 기록은 별도로 백업하시기 바랍니다.</p>
+
+  <p>개발자가 보유하지 않는 로컬 기록은 개발자 서버에서 원격으로 복구할 수 없습니다.</p>
+</article>
+
+<!-- 6. JSON BACKUP -->
+
+<article class="card" id="ko-6">
+  <h2>6. JSON 백업 및 복원</h2>
+
+  <p>BodyLog는 이용자가 자신의 기록을 보관할 수 있도록 지원되는 버전에서 JSON 파일 백업 및 복원 기능을 제공합니다.</p>
+
+  <p>백업 기능을 사용하면 이용자가 선택한 위치에 다음 정보가 포함된 파일이 생성될 수 있습니다.</p>
+
+  <ul>
+    <li>체중 및 신장 기록</li>
+    <li>목표 체중 및 BMI 관련 정보</li>
+    <li>측정 날짜 및 시간</li>
+    <li>개인 메모</li>
+    <li>지원되는 알림 설정 및 앱 환경설정</li>
+  </ul>
+
+  <div class="warning">
+    <strong>JSON 백업 파일의 개인정보 보호</strong>
+    <ul>
+      <li>백업 파일에는 건강 관련 민감정보가 포함될 수 있습니다.</li>
+      <li>JSON 파일 형식 자체가 암호화 또는 비밀번호 보호를 보장하지 않습니다.</li>
+      <li>백업 파일을 신뢰할 수 있는 저장 위치에 보관하시기 바랍니다.</li>
+      <li>불필요하게 다른 사람에게 백업 파일을 공유하지 마시기 바랍니다.</li>
+      <li>출처가 불분명하거나 변경된 백업 파일을 복원하지 않는 것을 권장합니다.</li>
+    </ul>
+  </div>
+
+  <p>백업 및 복원 작업은 기본적으로 기기 내부에서 처리되며 개발자가 별도의 서버로 백업 파일을 자동 업로드하지 않습니다.</p>
+
+  <p>이용자가 클라우드 저장소, 이메일 또는 메신저를 직접 선택해 파일을 저장하거나 공유하는 경우 해당 서비스의 개인정보처리방침 및 보안 정책이 적용됩니다.</p>
+
+  <p>복원 과정에서 기존 기록이 변경되거나 대체될 수 있으므로 중요한 데이터는 복원 전에 별도로 백업하시기 바랍니다.</p>
+
+  <p>파일 손상, 앱 버전 차이, 저장소 오류 또는 형식 불일치 등으로 인해 모든 백업 파일의 정상적인 복원이 보장되는 것은 아닙니다.</p>
+</article>
+
+<!-- 7. NOTIFICATIONS AND PERMISSIONS -->
+
+<article class="card" id="ko-7">
+  <h2>7. 알림 기능 및 앱 권한</h2>
+
+  <h3>7.1 체중 측정 알림</h3>
+  <p>앱은 이용자가 설정한 시간에 체중 측정을 안내하는 로컬 알림 기능을 제공할 수 있습니다.</p>
+
+  <p>알림 일정과 관련 설정은 기본적으로 기기 내부에서 관리됩니다. Android 버전에 따라 알림 권한이 요청될 수 있으며 이용자는 Android 설정에서 해당 권한을 변경하거나 해제할 수 있습니다.</p>
+
+  <p>알림은 배터리 절전, 운영체제 제한, 권한 상태, 기기 종료 및 기타 기술적 환경에 따라 지연되거나 표시되지 않을 수 있습니다.</p>
+
+  <p>알림 내용이 잠금 화면이나 알림 영역에서 다른 사람에게 노출될 수 있으므로 필요한 개인정보 보호 설정을 적용하시기 바랍니다.</p>
+
+  <p>체중 측정 알림은 편의 기능이며 의료용 감시, 건강 위험 감지 또는 응급 경보 기능을 제공하지 않습니다.</p>
+
+  <h3>7.2 사용될 수 있는 권한 및 기능</h3>
+
+  <div class="table-wrapper" role="region" tabindex="0"
+       aria-label="앱 권한 및 이용 목적">
+    <table class="info-table">
+      <thead>
+        <tr>
+          <th scope="col">권한 또는 기능</th>
+          <th scope="col">이용 목적</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>android.permission.INTERNET</code></td>
+          <td>광고 제공 및 필요한 플랫폼 통신</td>
+        </tr>
+        <tr>
+          <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+          <td>지원되는 네트워크 연결 상태 확인</td>
+        </tr>
+        <tr>
+          <td><code>com.google.android.gms.permission.AD_ID</code></td>
+          <td>관련 법령 및 정책에서 허용하는 광고 식별자 접근</td>
+        </tr>
+        <tr>
+          <td><code>android.permission.POST_NOTIFICATIONS</code></td>
+          <td>이용자가 설정한 체중 측정 알림 표시</td>
+        </tr>
+        <tr>
+          <td>로컬 예약 알림 기능</td>
+          <td>지원되는 측정 알림 일정 관리</td>
+        </tr>
+        <tr>
+          <td>Android 시스템 파일 선택 기능</td>
+          <td>지원되는 JSON 백업 및 복원</td>
+        </tr>
+        <tr>
+          <td>앱 전용 저장소</td>
+          <td>체중 기록, 메모 및 환경설정 저장</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>실제 권한 포함 여부 및 이용 범위는 앱 버전, Android 버전, SDK 구성 및 기기 설정에 따라 달라질 수 있습니다.</p>
+
+  <p>기본적인 수동 체중 기록 기능은 연락처, 통화 기록, 문자 메시지, 금융 계좌 또는 정확한 GPS 위치에 대한 접근을 필수적으로 요구하지 않습니다.</p>
+</article>
+
+<!-- 8. ADVERTISING -->
+
+<article class="card" id="ko-8">
+  <h2>8. 광고 및 Unity LevelPlay / Meta Audience Network</h2>
+
+  <h3>8.1 광고 서비스 구성</h3>
+  <p>광고 활성화 배포본에서는 무료 서비스 운영 및 지속적인 유지 관리를 위해 다음 서비스를 이용합니다.</p>
+
+  <div class="service-box">
+    <strong>Unity LevelPlay</strong>
+    <p>광고 미디에이션 플랫폼으로 사용되며 광고 요청, 광고 네트워크 연결, 광고 관리 및 일반적인 광고 성과 보고를 지원합니다.</p>
+  </div>
+
+  <div class="service-box">
+    <strong>Meta Audience Network</strong>
+    <p>본 개정 방침에서 설명하는 최신 광고 구성의 단독 광고 제공 네트워크입니다. 광고 제공, 성과 측정, 서비스 운영, 보안 및 부정행위 방지 등을 지원합니다.</p>
+  </div>
+
+  <h3>8.2 광고 유형 및 표시 방식</h3>
+
+  <ul>
+    <li>배너 광고</li>
+    <li>전면 광고</li>
+  </ul>
+
+  <p>전면광고는 지원되는 자연스러운 기능 전환 시점에 광고 표시 조건이 충족되는 경우 제공될 수 있습니다.</p>
+
+  <p>과도한 광고 노출을 줄이기 위한 최소 표시 간격 및 빈도 제한이 적용될 수 있습니다. 해당 간격이 경과했다는 사실만으로 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</p>
+
+  <p>실제 광고 표시 여부는 광고 준비 상태, 네트워크 연결, 개인정보 보호 선택, 연령 관련 보호 조치 및 적용되는 요구사항에 따라 달라질 수 있습니다.</p>
+
+  <div class="notice">
+    <strong>광고와 건강 기록 기능의 분리</strong>
+    <p>광고 요청에 실패하거나 광고가 준비되지 않았거나 광고 기능이 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건의 범위에서 다음 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+
+    <ul>
+      <li>체중 및 신장 기록</li>
+      <li>BMI 계산 및 결과 확인</li>
+      <li>체중 변화 추이 확인</li>
+      <li>목표 체중 관리</li>
+      <li>개인 메모 및 기록 관리</li>
+      <li>체중 측정 알림</li>
+      <li>지원되는 JSON 백업 및 복원</li>
+    </ul>
+
+    <p>광고 시청은 기본 건강 기록 기능의 이용을 위한 필수 조건이 아닙니다.</p>
+  </div>
+
+  <h3>8.3 광고 관련 정보 처리</h3>
+
+  <div class="table-wrapper" role="region" tabindex="0"
+       aria-label="광고 관련 정보 처리">
+    <table class="info-table">
+      <thead>
+        <tr>
+          <th scope="col">정보 유형</th>
+          <th scope="col">처리될 수 있는 정보</th>
+          <th scope="col">처리 목적</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>광고 식별자</td>
+          <td>Android 광고 ID 및 허용된 식별자</td>
+          <td>광고 제공 및 성과 측정</td>
+        </tr>
+        <tr>
+          <td>기기 정보</td>
+          <td>모델, 제조사, 운영체제, 언어</td>
+          <td>서비스 운영 및 호환성</td>
+        </tr>
+        <tr>
+          <td>네트워크 정보</td>
+          <td>IP 주소 및 연결 상태</td>
+          <td>광고 제공 및 보안</td>
+        </tr>
+        <tr>
+          <td>대략적인 지역</td>
+          <td>IP 주소 기반 추정 지역</td>
+          <td>광고 및 서비스 운영</td>
+        </tr>
+        <tr>
+          <td>앱 정보</td>
+          <td>앱 식별자, 앱 버전, SDK 정보</td>
+          <td>서비스 운영 및 호환성</td>
+        </tr>
+        <tr>
+          <td>광고 이벤트</td>
+          <td>광고 요청, 노출, 클릭 및 상호작용</td>
+          <td>광고 성과 측정 및 빈도 관리</td>
+        </tr>
+        <tr>
+          <td>진단 정보</td>
+          <td>SDK 오류, 충돌 및 성능 정보</td>
+          <td>오류 해결 및 안정성 유지</td>
+        </tr>
+        <tr>
+          <td>보안 정보</td>
+          <td>비정상 활동 및 무효 트래픽 관련 정보</td>
+          <td>사기 및 부정행위 방지</td>
+        </tr>
+        <tr>
+          <td>개인정보 보호 선택</td>
+          <td>해당되는 경우 동의 및 처리 제한 상태</td>
+          <td>개인정보 보호 선택 반영</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>실제 데이터 처리 범위는 SDK 구성, 기기 환경, 연결된 광고 네트워크, 이용 지역, 개인정보 보호 선택 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+  <p>광고 ID, IP 주소 및 기타 온라인 식별정보는 적용되는 법령에 따라 개인정보에 해당할 수 있습니다.</p>
+
+  <h3>8.4 광고 관련 정보의 처리 목적</h3>
+
+  <ul>
+    <li>광고 요청 및 광고 콘텐츠 제공</li>
+    <li>광고 표시 시점 및 빈도 관리</li>
+    <li>광고 성과 측정 및 보고</li>
+    <li>관련 법령 및 정책에서 허용하는 광고 개인화</li>
+    <li>광고 사기 및 무효 트래픽 방지</li>
+    <li>서비스 보안 및 기술적 오류 진단</li>
+    <li>관련 법적 의무 이행</li>
+  </ul>
+
+  <h3>8.5 건강정보와 광고 데이터의 분리</h3>
+
+  <div class="notice">
+    <strong>건강정보의 광고 목적 사용 금지</strong>
+
+    <p>개발자는 다음 정보를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 서비스에 직접 전달하지 않습니다.</p>
+
+    <ul>
+      <li>이용자가 입력한 체중 및 신장</li>
+      <li>BMI 계산 결과</li>
+      <li>목표 체중 및 참고 체중 범위</li>
+      <li>체중 변화 기록 및 통계</li>
+      <li>체중 측정 날짜 및 시간</li>
+      <li>건강 관련 개인 메모</li>
+      <li>건강 관련 알림 일정의 구체적인 내용</li>
+      <li>JSON 백업 파일 및 관련 건강 기록</li>
+      <li>Google Play Age Signals 연령 관련 정보</li>
+    </ul>
+
+    <p>해당 정보는 광고 타기팅, 맞춤 광고 선정, 마케팅, 사용자 추적, 건강 상태 분석, 체형 관련 프로파일링, AI 모델 학습 또는 광고 수익 최적화에 사용하지 않습니다.</p>
+  </div>
+
+  <p>개발자는 이용자의 체중, BMI 또는 목표 체중을 이용하여 특정 체중 감량 상품, 건강기능식품, 의약품, 보험상품 또는 의료서비스 광고를 선정하도록 광고 서비스에 지시하지 않습니다.</p>
+
+  <p>일반적인 광고 빈도 관리를 위해 최근 광고 표시 시각, 광고 표시 횟수 및 지원되는 기능 전환 상태가 사용될 수 있습니다. 이는 건강정보 자체를 분석하는 것과 구분됩니다.</p>
+
+  <p>개발자는 광고 플랫폼에서 제공하는 일반적인 집계 광고 성과 및 수익 보고서를 확인할 수 있으나 이를 이용자의 건강정보 또는 연령 정보와 결합하여 분석하지 않습니다.</p>
+
+  <p>광고 서비스가 처리하는 앱 식별자와 같은 기술 정보는 건강 관련 앱의 이용 사실을 나타낼 수 있습니다. 이러한 정보에 대해서도 관련 개인정보 보호 요구사항이 적용됩니다.</p>
+
+  <h3>8.6 광고 개인화 및 이용자 선택</h3>
+
+  <p>이용 지역, 기기 설정, 개인정보 보호 선택 및 적용 법령에 따라 맞춤형 또는 비개인화 광고가 제공될 수 있습니다.</p>
+
+  <p>이용자는 Android 설정과 관련 서비스 제공업체에서 지원하는 개인정보 보호 기능을 통해 다음 사항을 관리할 수 있습니다.</p>
+
+  <ul>
+    <li>Android 광고 ID 재설정 또는 삭제</li>
+    <li>지원되는 광고 개인화 설정 관리</li>
+    <li>광고 제공업체의 개인정보 보호 기능 이용</li>
+    <li>관련 법령에 따른 동의 철회</li>
+    <li>관련 법령에 따른 처리 거부 또는 제한</li>
+  </ul>
+
+  <p>맞춤형 광고를 제한하더라도 모든 광고가 중단되는 것은 아닙니다.</p>
+
+  <p>관련 법령 또는 플랫폼 요구사항에서 사전 동의나 별도의 개인정보 보호 선택 절차를 요구하는 경우 해당 요구사항과 이용자의 선택이 존중되어야 합니다.</p>
+
+  <p>앱 설치, 앱 이용, 개인정보처리방침 게시 또는 성인 여부 확인만으로 법적으로 요구되는 별도의 광고 관련 동의가 충족되는 것은 아닙니다.</p>
+
+  <h3>8.7 연령 정보의 광고 목적 사용 제한</h3>
+
+  <p>Google Play Age Signals API에서 제공되는 연령 신호 및 앱에서 확인한 연령 상태는 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</p>
+
+  <p>연령 정보를 광고 타기팅, 맞춤 광고 선정, 마케팅, 사용자 추적, 프로파일링, 분석, 연령별 광고 수익 분석 또는 광고 수익 최적화에 사용하지 않습니다.</p>
+
+  <h3>8.8 이전 버전 및 무광고 구성</h3>
+
+  <p>이전에 배포된 앱 버전에서는 Unity LevelPlay와 Unity Ads를 사용하는 광고 구성이 제공되었습니다.</p>
+
+  <p>본 개정 방침에서 설명하는 최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network의 배너 및 전면광고를 사용합니다.</p>
+
+  <p>Unity Ads, ironSource Ads, Unity AdQuality 및 보상형 광고는 해당 최신 광고 구성에 포함되지 않습니다.</p>
+
+  <p>이전 버전을 이용하는 경우 해당 버전에 포함된 광고 서비스의 정보 처리 방식이 적용될 수 있습니다.</p>
+
+  <p>광고 비활성화 구성에서는 앱에서 직접 수행하는 광고 SDK 초기화 호출, 광고 요청 및 광고 표시가 제한되도록 설계될 수 있습니다. 실제 SDK 포함 여부, SDK 자체 초기화 및 네트워크 통신 범위는 해당 앱 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+</article>
+
+<!-- 9. THIRD-PARTY SERVICES -->
+
+<article class="card" id="ko-9">
+  <h2>9. 제3자 서비스</h2>
+
+  <div class="service-box">
+    <strong>Unity LevelPlay</strong>
+    <p>이용 목적: 광고 미디에이션, 광고 관리 및 광고 성과 측정</p>
+    <ul>
+      <li><a href="https://unity.com/legal/privacy-policy"
+             target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
+      <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+             target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+      <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+             target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></li>
+    </ul>
+  </div>
+
+  <div class="service-box">
+    <strong>Meta Audience Network</strong>
+    <p>이용 목적: 광고 제공, 성과 측정, 보안 및 부정행위 방지</p>
+    <ul>
+      <li><a href="https://www.facebook.com/privacy/policy/"
+             target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+      <li><a href="https://www.facebook.com/audiencenetwork/"
+             target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+    </ul>
+  </div>
+
+  <div class="service-box">
+    <strong>Google Play 및 Android</strong>
+    <p>이용 목적: 앱 배포, 업데이트, 플랫폼 기능 및 연령 관련 보호 조치</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy?hl=ko"
+             target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+      <li><a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+    </ul>
+  </div>
+
+  <p>앱은 지원되는 Android 로컬 알림, 파일 선택, 파일 저장 및 공유 기능을 사용할 수 있습니다.</p>
+
+  <p>제3자 서비스에는 각 제공업체의 개인정보처리방침, 이용약관 및 관련 법령이 적용됩니다.</p>
+
+  <p>개발자가 독립적인 제3자 서비스의 모든 정보 처리 방식을 직접 통제하는 것은 아닙니다. 다만 이는 개발자에게 적용되는 법적 개인정보 보호 의무를 배제하지 않습니다.</p>
+</article>
+
+<!-- 10. SHARING AND TRANSFERS -->
+
+<article class="card" id="ko-10">
+  <h2>10. 정보 판매, 공유 및 국외 처리</h2>
+
+  <h3>10.1 건강정보 판매 및 공유 제한</h3>
+
+  <p>JCraft Studio는 이용자가 입력한 체중, 신장, BMI, 목표 체중, 개인 메모 및 건강 관련 기록을 판매하거나 임대하지 않습니다.</p>
+
+  <p>해당 정보를 광고주, 데이터 중개업체, 보험회사, 제약회사 또는 기타 제3자에게 광고 타기팅, 상업적 프로파일링 및 AI 모델 학습 목적으로 제공하지 않습니다.</p>
+
+  <h3>10.2 광고 서비스의 정보 처리</h3>
+
+  <p>Unity, Meta 및 관련 광고 기술 협력사는 제8조에서 설명한 기기·기술·광고 관련 정보를 각자의 개인정보처리방침 및 적용 법령에 따라 독립적으로 처리하거나 공유할 수 있습니다.</p>
+
+  <p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 관련 법령에 따른 처리 거부 및 제한 권리가 적용될 수 있습니다.</p>
+
+  <h3>10.3 이용자가 직접 공유하는 정보</h3>
+
+  <p>이용자가 JSON 백업 파일 또는 건강 기록이 포함된 스크린샷을 외부 앱, 이메일, 메신저, 클라우드 저장소 또는 다른 사람에게 직접 전달하는 경우 해당 수신자 또는 서비스가 정보를 처리할 수 있습니다.</p>
+
+  <p>이러한 이용자 주도의 정보 공유는 개발자가 건강정보를 자체 서버에 수집하거나 제3자에게 판매하는 것과 구분됩니다.</p>
+
+  <h3>10.4 개인정보 국외 처리</h3>
+
+  <p>Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는 이용자의 거주 국가 외부에서 관련 기술 정보를 처리할 수 있습니다.</p>
+
+  <p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 각 서비스 제공업체의 공식 개인정보 보호 자료를 참고하시기 바랍니다.</p>
+
+  <p>개발자는 체중, 신장, BMI, 목표 체중, 개인 메모, JSON 백업 및 Google Play Age Signals 정보를 별도의 개발자 운영 서버에 저장하기 위해 국외로 전송하지 않습니다.</p>
+
+  <p>이용자가 직접 선택한 외부 클라우드 및 공유 서비스에는 해당 서비스의 국제적 데이터 처리 방식이 적용될 수 있습니다.</p>
+
+  <p>관련 법령에서 국외 이전에 관한 별도의 고지, 동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
+
+  <h3>10.5 개인정보 처리의 법적 근거</h3>
+
+  <p>개인정보의 유형, 처리 목적 및 적용 법령에 따라 이용자가 요청한 기능 제공, 법적 의무 이행, 법령에서 허용하는 정당한 이익 또는 이용자의 동의가 처리의 법적 근거가 될 수 있습니다.</p>
+
+  <p>건강 관련 민감정보 처리에 별도의 동의 또는 특별한 법적 근거가 요구되는 경우 해당 요건을 충족해야 합니다.</p>
+
+  <h3>10.6 적법한 정보 제공 요청</h3>
+
+  <p>관련 법적 의무를 이행하기 위해 필요한 경우 개발자가 실제로 보유한 정보 중 필요한 범위의 정보가 관련 법령에 따라 처리되거나 제공될 수 있습니다.</p>
+</article>
+
+<!-- 11. ACCOUNTS -->
+
+<article class="card" id="ko-11">
+  <h2>11. 사용자 계정</h2>
+
+  <p>현재 BodyLog는 별도의 JCraft Studio 회원 계정 생성이나 로그인을 요구하지 않습니다.</p>
+
+  <p>개발자가 운영하는 별도의 계정 서버에 체중 기록을 저장하는 구조가 아니므로 독립적인 사용자 계정 삭제 절차를 제공하지 않습니다.</p>
+
+  <p>이용자는 제12조에서 설명하는 방법으로 로컬 데이터를 삭제할 수 있습니다.</p>
+
+  <p>향후 계정 생성, 클라우드 동기화 또는 원격 데이터 저장 기능이 추가되는 경우 실제 정보 처리 방식과 계정 및 데이터 삭제 절차를 본 방침에 반영합니다.</p>
+</article>
+
+<!-- 12. RETENTION AND DELETION -->
+
+<article class="card" id="ko-12">
+  <h2>12. 데이터 보관 및 삭제</h2>
+
+  <h3>12.1 데이터 보관 기간</h3>
+
+  <p>체중 기록, 신장, BMI 관련 정보, 개인 메모 및 환경설정은 앱 기능에 필요한 기간 또는 이용자가 삭제할 때까지 기기에 보관될 수 있습니다.</p>
+
+  <p>연령 관련 정보는 법령 준수 및 연령에 적합한 이용 환경 제공에 필요한 범위와 기간으로 처리를 제한합니다.</p>
+
+  <h3>12.2 로컬 데이터 삭제 방법</h3>
+
+  <ul>
+    <li>지원되는 앱 내부 체중 기록 삭제 기능</li>
+    <li>지원되는 개인 메모 및 기록 관리 기능</li>
+    <li>지원되는 앱 환경설정 초기화 기능</li>
+    <li>Android 설정에서 앱 데이터 삭제</li>
+    <li>Android 설정에서 앱 캐시 삭제</li>
+    <li>앱 제거</li>
+    <li>파일 관리자를 통한 외부 JSON 백업 삭제</li>
+  </ul>
+
+  <p>캐시 삭제만으로 저장된 체중 기록이나 환경설정이 모두 삭제되는 것은 아닙니다.</p>
+
+  <p>앱 제거 시 일반적으로 앱 전용 저장소의 데이터가 삭제되지만 Android 백업 및 복원 설정에 따라 일부 데이터가 다시 복원될 수 있습니다.</p>
+
+  <h3>12.3 외부 저장 및 공유 데이터</h3>
+
+  <p>별도로 내보낸 JSON 백업, 스크린샷, 이메일 첨부파일 또는 외부 클라우드에 저장한 기록은 앱을 제거하더라도 남아 있을 수 있습니다.</p>
+
+  <p>이용자는 해당 파일을 저장 위치 또는 외부 서비스에서 별도로 삭제해야 할 수 있습니다.</p>
+
+  <h3>12.4 제3자 서비스의 데이터 보관</h3>
+
+  <p>Unity, Meta, Google 및 관련 서비스 제공업체가 독립적으로 처리하는 정보는 각 제공업체의 개인정보처리방침, 보관 정책 및 적용 법령에 따라 보관되거나 삭제될 수 있습니다.</p>
+
+  <p>앱 데이터 삭제 또는 앱 제거가 제3자 서비스에서 이미 처리하거나 보관한 정보까지 자동으로 삭제하는 것을 의미하지 않습니다.</p>
+
+  <h3>12.5 이용자의 개인정보 보호 권리</h3>
+
+  <p>이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+  <ul>
+    <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+    <li>개인정보 정정 및 삭제 요청</li>
+    <li>개인정보 처리 제한 또는 반대</li>
+    <li>동의에 근거한 처리에 대한 동의 철회</li>
+    <li>해당하는 경우 개인정보 이동 요청</li>
+    <li>해당하는 경우 판매, 공유 및 타기팅 광고에 대한 거부</li>
+    <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+  </ul>
+
+  <p>구체적인 권리와 행사 방법은 이용자의 지역 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+  <p>개발자가 보유하지 않는 기기 내부 건강 기록은 개발자가 원격으로 열람하거나 수정 또는 삭제할 수 없습니다.</p>
+
+  <p>개발자가 실제로 처리하는 개인정보에 관한 권리 행사는 제21조의 개발자 연락처를 이용하시기 바랍니다.</p>
+</article>
+
+<!-- 13. SECURITY -->
+
+<article class="card" id="ko-13">
+  <h2>13. 데이터 보안</h2>
+
+  <p>개발자는 불필요한 개인정보 처리와 권한 요청을 최소화하고 건강정보의 성격에 적합한 합리적인 기술적 및 관리적 보호 조치를 유지하기 위해 노력합니다.</p>
+
+  <p>로컬 데이터는 Android 앱 전용 저장소, 접근 제어 및 기타 지원되는 보안 기능을 이용하여 관리될 수 있습니다.</p>
+
+  <p>다만 어떠한 전자적 저장 방식이나 네트워크 통신 방식도 완전한 보안을 보장할 수 없습니다.</p>
+
+  <div class="warning">
+    <strong>이용자의 건강정보 보호 안내</strong>
+    <ul>
+      <li>기기 화면 잠금 및 접근 제한을 사용하시기 바랍니다.</li>
+      <li>운영체제 및 앱을 최신 상태로 유지하시기 바랍니다.</li>
+      <li>JSON 백업 파일을 신뢰할 수 있는 저장 위치에 보관하시기 바랍니다.</li>
+      <li>외부 공유 전 수신자 및 포함된 개인정보를 확인하시기 바랍니다.</li>
+      <li>공용 기기에서 건강 기록이 무단으로 열람되지 않도록 주의하시기 바랍니다.</li>
+      <li>더 이상 필요하지 않은 기록과 백업 파일은 적절하게 삭제하시기 바랍니다.</li>
+    </ul>
+  </div>
+
+  <p>기기 내부 저장 방식 자체가 모든 건강정보에 별도의 암호화가 적용되거나 모든 보안 위험이 제거되었다는 의미는 아닙니다.</p>
+</article>
+
+<!-- 14. CHILDREN AND AGE SIGNALS -->
+
+<article class="card" id="ko-14">
+  <h2>14. 아동 및 미성년자 개인정보 보호</h2>
+
+  <p>BodyLog는 일반적인 체중 기록 및 BMI 관리 유틸리티이며 아동을 주요 대상으로 제작된 서비스가 아닙니다.</p>
+
+  <p>미성년자가 건강 또는 체중 관련 기능을 이용하는 경우 보호자 또는 의료 전문가의 적절한 관리가 필요할 수 있습니다.</p>
+
+  <p>실제 대상 이용자층, 콘텐츠 등급, 배포 지역, Google Play 정책 및 적용 법령에 따라 추가적인 보호 요건이 적용될 수 있습니다.</p>
+
+  <h3>14.1 Google Play Age Signals API</h3>
+
+  <p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+  <p>Google Play에서 제공하는 연령대, 연령 관련 상태 및 관련 신호는 해당 목적에 필요한 범위에서 이용자의 기기 내부에서 처리됩니다.</p>
+
+  <p>연령 신호의 제공 여부와 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+  <p>개발자는 연령 확인을 위해 정확한 생년월일, 주민등록번호, 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+  <p>체중, 신장, BMI, 목표 체중 또는 개인 메모를 연령 확인이나 신원 검증의 자료로 사용하지 않습니다.</p>
+
+  <h3>14.2 연령 확인 및 보호 조치</h3>
+
+  <p>앱은 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서 미성년자 보호를 위한 연령 관련 보호 조치를 적용하도록 설계되었습니다.</p>
+
+  <p>이용자가 만 18세 미만으로 확인되거나 연령 확인이 필요한 상황에서 확인을 완료하지 못한 경우에는 해당 보호 조치가 적용되는 동안 다음 동작을 제한하도록 설계되었습니다.</p>
+
+  <ul>
+    <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+    <li>배너 및 전면광고 요청</li>
+    <li>배너 및 전면광고 표시</li>
+  </ul>
+
+  <p>연령 확인이 진행 중이거나 연령 신호를 받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도 필요한 보호 조치가 적용되도록 설계되었습니다.</p>
+
+  <p>Google Play를 통한 연령 확인이 불가능한 경우에는 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 이용자에게 성인 여부에 대한 자체 확인을 요청할 수 있습니다.</p>
+
+  <p>자체 확인은 관련 법령에서 요구하는 연령 검증 또는 보호자 승인 절차를 대체하지 않습니다.</p>
+
+  <p>연령 확인이 요구되지 않는 이용 환경에서의 광고 제공 여부는 관련 법령, 플랫폼 요구사항 및 앱의 보호 설정에 따라 결정될 수 있습니다.</p>
+
+  <div class="notice">
+    <strong>광고 제한 시 기본 기능 유지</strong>
+
+    <p>연령 확인이 완료되지 않았거나 광고 기능이 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건의 범위에서 체중 기록, BMI 계산, 기록 관리, 알림 및 지원되는 백업 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+
+    <p>이러한 보호 조치는 앱의 콘텐츠 등급, 법적 이용 가능 연령 또는 플랫폼 이용 자격을 변경하지 않습니다.</p>
+  </div>
+
+  <h3>14.3 연령 관련 정보의 목적 외 사용 금지</h3>
+
+  <div class="notice">
+    <strong>Google Play Age Signals 정보 처리 원칙</strong>
+
+    <p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+
+    <p>연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준 또는 수익화 최적화 자료로 사용하지 않습니다.</p>
+
+    <p>연령 관련 보호 조치는 관련 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+  </div>
+
+  <ul>
+    <li>정확한 생년월일, 주민등록번호 또는 신분증을 연령 확인 목적으로 직접 수집하지 않습니다.</li>
+    <li>연령 신호를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+    <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+    <li>연령 신호 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+    <li>법령에서 요구하는 경우를 제외하고 연령 신호를 다른 제3자에게 제공하지 않습니다.</li>
+    <li>광고 타기팅 또는 맞춤 광고 선정에 사용하지 않습니다.</li>
+    <li>마케팅, 사용자 추적 및 사용자 프로파일링에 사용하지 않습니다.</li>
+    <li>일반적인 서비스 분석, 행동 분석 또는 이용 통계에 사용하지 않습니다.</li>
+    <li>연령별 광고 수익, 광고 클릭률 또는 광고 성과 분석에 사용하지 않습니다.</li>
+    <li>광고 배치, 광고 빈도 또는 광고 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+    <li>연령 정보를 판매하거나 임대하거나 상업적 데이터 상품으로 제공하지 않습니다.</li>
+    <li>연령 정보와 체중, 신장, BMI, 목표 체중 및 개인 메모를 결합하여 상업적 사용자 프로파일을 생성하지 않습니다.</li>
+    <li>연령 정보를 이용하여 건강 위험, 비만 여부, 체형 또는 질병 발생 가능성을 상업적으로 분석하지 않습니다.</li>
+    <li>연령 정보를 이용하여 체중 감량 상품, 의약품, 건강기능식품 또는 보험상품의 구매 가능성을 분석하지 않습니다.</li>
+    <li>연령 정보를 이용하여 BMI 계산 결과, 체중 기록 또는 목표 체중을 상업적인 목적으로 변경하거나 조작하지 않습니다.</li>
+    <li>연령 정보를 이용자의 적정 체중, 의학적 건강 상태, 치료 방법 또는 식이요법을 결정하는 데 사용하지 않습니다.</li>
+    <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+    <li>연령 정보를 법적 신원, 환자 신원, 의료적 자격 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+    <li>법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 처리를 제한합니다.</li>
+  </ul>
+
+  <h3>14.4 연령 확인과 개인정보 처리 동의</h3>
+
+  <p>연령 확인, 건강 관련 민감정보 처리 및 광고 관련 개인정보 처리 동의는 각각의 처리 목적과 법적 요구사항에 따라 구분됩니다.</p>
+
+  <p>이용자가 성인으로 확인되었다는 사실만으로 건강정보 처리에 필요한 동의, 광고 관련 개인정보 처리 동의 또는 다른 사람의 건강정보를 처리할 권한이 충족되는 것은 아닙니다.</p>
+
+  <h3>14.5 미성년자의 체중 및 BMI 관리</h3>
+
+  <p>아동 및 청소년의 건강 상태와 성장 과정은 성인과 다를 수 있습니다. 일반적인 성인 BMI 기준과 참고 체중 범위는 아동 또는 청소년에게 동일하게 적용하기 적합하지 않을 수 있습니다.</p>
+
+  <p>미성년자의 체중 관리 또는 건강 관련 판단은 보호자와 자격을 갖춘 의료 전문가의 적절한 지도를 받는 것이 좋습니다.</p>
+
+  <p>Google Play Age Signals 정보는 미성년자의 성장 상태, 적정 체중 또는 건강 상태를 평가하는 자료로 사용하지 않습니다.</p>
+
+  <h3>14.6 보호자 및 법정대리인</h3>
+
+  <p>부모 또는 법정대리인은 Android 및 Google Play에서 제공하는 보호자 설정과 이용 제한 기능을 이용할 수 있습니다.</p>
+
+  <p>아동 또는 미성년자의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제21조에 안내된 개발자 연락처로 문의할 수 있습니다.</p>
+
+  <p>개발자는 관련 법령 및 적용되는 절차에 따라 필요한 보호 및 삭제 조치를 검토합니다.</p>
+
+  <h3>14.7 관련 공식 안내</h3>
+
+  <ul>
+    <li><a href="https://policies.google.com/privacy?hl=ko"
+           target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+    <li><a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+  </ul>
+</article>
+
+<!-- 15. MEDICAL DISCLAIMER -->
+
+<article class="card" id="ko-15">
+  <h2>15. 의료 및 건강 관련 고지</h2>
+
+  <div class="warning">
+    <strong>본 앱은 의료기기가 아닙니다.</strong>
+
+    <p>BodyLog는 이용자가 직접 입력한 체중 및 신장 기록을 관리하는 참고용 유틸리티입니다.</p>
+
+    <p>본 앱은 의료기기, 의료서비스, 질병 진단 시스템, 체성분 측정기 또는 의료 전문가를 대체하는 서비스가 아닙니다.</p>
+
+    <p>앱은 질병 진단, 치료 권고, 약물 처방, 개인별 식이요법 또는 의료적 응급상황 감지를 제공하지 않습니다.</p>
+  </div>
+
+  <h3>15.1 BMI 계산의 한계</h3>
+
+  <p>BMI는 체중과 신장에 기반한 일반적인 계산 지표이며 개인의 건강 상태를 종합적으로 평가하는 진단 결과가 아닙니다.</p>
+
+  <p>BMI는 다음과 같은 요소를 충분히 반영하지 못할 수 있습니다.</p>
+
+  <ul>
+    <li>체지방률 및 체지방 분포</li>
+    <li>근육량 및 체성분</li>
+    <li>연령 및 성장 상태</li>
+    <li>임신 및 출산 관련 변화</li>
+    <li>질병 및 치료 상황</li>
+    <li>개인별 신체적 특성</li>
+  </ul>
+
+  <p>BMI 결과 또는 참고 체중 범위만으로 개인이 건강하거나 건강하지 않다고 판단해서는 안 됩니다.</p>
+
+  <h3>15.2 목표 체중 및 체중 변화</h3>
+
+  <p>목표 체중 설정 기능은 개인 기록 관리를 지원하기 위한 편의 기능입니다.</p>
+
+  <p>이용자가 설정한 목표 체중이 의학적으로 적절하거나 안전하다는 것을 앱이 검증하는 것은 아닙니다.</p>
+
+  <p>앱은 특정 체형을 이상적인 기준으로 보장하거나 극단적인 체중 감량, 무리한 운동, 식사 제한 또는 기타 건강에 해로운 행동을 권장하기 위한 서비스가 아닙니다.</p>
+
+  <p>개인에게 적절한 체중 관리 목표에 관한 판단은 자격을 갖춘 의료 전문가와 상담하시기 바랍니다.</p>
+
+  <h3>15.3 의료적 판단 및 응급상황</h3>
+
+  <p>앱의 BMI, 체중 기록, 참고 범위 또는 통계 결과를 질병 진단, 치료, 예방, 약물 복용 또는 응급 의료 판단의 근거로 사용하지 마시기 바랍니다.</p>
+
+  <p>건강 관련 우려가 있는 경우 의사 또는 자격을 갖춘 의료 전문가와 상담하시기 바랍니다.</p>
+
+  <p>의료적 응급상황이 의심되는 경우 앱의 계산 결과나 알림을 기다리지 말고 필요한 의료 또는 응급의료서비스에 연락하시기 바랍니다.</p>
+</article>
+
+<!-- 16. ACCURACY -->
+
+<article class="card" id="ko-16">
+  <h2>16. 데이터 정확성 및 사용자 입력</h2>
+
+  <p>앱의 BMI 계산 결과, 체중 변화 추이 및 관련 통계는 이용자가 직접 입력한 체중, 신장, 측정 날짜 및 기타 정보에 기반합니다.</p>
+
+  <p>다음 요인은 계산 및 표시 결과에 영향을 줄 수 있습니다.</p>
+
+  <ul>
+    <li>잘못된 체중 또는 신장 입력</li>
+    <li>측정 장비의 오차</li>
+    <li>측정 단위의 차이 또는 변환 오류</li>
+    <li>잘못된 측정 날짜 및 시간</li>
+    <li>기록 누락 또는 중복 입력</li>
+    <li>소수점 처리 및 반올림 방식</li>
+    <li>기기 및 앱의 기술적 오류</li>
+  </ul>
+
+  <p>이용자는 입력값과 계산 결과를 확인하고 필요한 경우 잘못된 기록을 수정하시기 바랍니다.</p>
+
+  <p>앱의 결과는 의료 전문가가 검증한 측정 결과 또는 공식 의료기록이 아닙니다.</p>
+</article>
+
+<!-- 17. AVAILABILITY AND LIABILITY -->
+
+<article class="card" id="ko-17">
+  <h2>17. 서비스 제공 및 책임 제한</h2>
+
+  <p>개발자는 앱의 안정적인 제공을 위해 노력하지만 모든 기기 및 운영체제 환경에서 오류 없는 동작이나 영구적인 데이터 보존을 보장하지 않습니다.</p>
+
+  <p>앱은 관련 법령에서 허용하는 범위에서 현재 제공되는 상태 및 이용 가능한 상태를 기준으로 제공됩니다.</p>
+
+  <p>다음 사항으로 발생한 손해 또는 분쟁에 관한 책임은 적용 법령 및 구체적인 발생 원인에 따라 판단됩니다.</p>
+
+  <ul>
+    <li>부정확한 체중, 신장 또는 건강정보 입력</li>
+    <li>BMI 및 체중 변화의 잘못된 해석</li>
+    <li>앱 정보에 의존한 의료적 의사결정</li>
+    <li>알림 지연 또는 미표시</li>
+    <li>기기 분실, 저장소 손상 및 데이터 손실</li>
+    <li>JSON 백업 파일의 손상 또는 부적절한 공유</li>
+    <li>운영체제 및 앱 업데이트 과정의 오류</li>
+    <li>제3자 서비스 장애 및 외부 광고 콘텐츠</li>
+  </ul>
+
+  <p>본 개인정보처리방침의 어떠한 내용도 관련 법령상 제한하거나 배제할 수 없는 개발자의 책임, 개인정보 보호 의무 또는 이용자의 강행법규상 권리를 제한하거나 면제하지 않습니다.</p>
+</article>
+
+<!-- 18. INTELLECTUAL PROPERTY -->
+
+<article class="card" id="ko-18">
+  <h2>18. 지식재산권 및 저작권</h2>
+
+  <p>BodyLog의 자체 제작 프로그램 코드, 사용자 인터페이스, 디자인, 문구, 아이콘 및 콘텐츠에 관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+
+  <p>관련 법령 또는 적용 라이선스에서 허용하는 경우를 제외하고 자체 제작 콘텐츠의 무단 복제, 재배포 및 상업적 이용은 지식재산권 침해에 해당할 수 있습니다.</p>
+
+  <p>개발자는 이용자가 입력한 체중 기록, 신장, 목표 체중, 개인 메모 또는 JSON 백업 데이터에 대해 별도의 소유권을 주장하지 않습니다.</p>
+
+  <p>일반적인 BMI 계산 공식, 체중 기록 관리 개념, 의학적 사실 및 일반적인 통계 방식 자체에 대한 독점적인 소유권을 주장하지 않습니다.</p>
+
+  <p>Flutter, Android, Google Play, Unity, Unity LevelPlay, Meta 및 기타 제3자 기술과 상표는 각 정당한 권리자에게 귀속되며 관련 라이선스를 따릅니다.</p>
+
+  <h3>18.1 독립적인 서비스 및 비제휴</h3>
+
+  <p>BodyLog는 JCraft Studio가 독립적으로 개발한 일반적인 건강 기록 관리 유틸리티입니다.</p>
+
+  <p>별도로 명시된 경우를 제외하고 Google, Unity, Meta, 특정 병원, 의료기관, 제약회사, 보험회사 또는 체중 측정 장비 제조업체의 공식 제품이 아니며 이들과 공식적으로 제휴되거나 후원받는 서비스가 아닙니다.</p>
+</article>
+
+<!-- 19. EXTERNAL LINKS -->
+
+<article class="card" id="ko-19">
+  <h2>19. 외부 링크 및 개인정보처리방침 웹페이지</h2>
+
+  <h3>19.1 외부 서비스</h3>
+
+  <p>제3자 광고 또는 이용자가 직접 요청한 외부 파일 공유 및 지원되는 플랫폼 기능을 통해 다른 웹사이트나 앱으로 이동할 수 있습니다.</p>
+
+  <p>해당 외부 서비스에는 각 제공업체의 개인정보처리방침과 이용약관이 적용될 수 있습니다.</p>
+
+  <p>외부 광고 또는 링크는 개발자의 공식적인 추천, 의료적 권고, 품질 보증 또는 제휴 관계를 의미하지 않습니다.</p>
+
+  <p>이용자는 외부 서비스에 체중 기록, 건강정보, 개인정보 또는 결제정보를 제공하기 전에 해당 서비스의 신뢰성과 개인정보 처리 방식을 확인하시기 바랍니다.</p>
+
+  <h3>19.2 개인정보처리방침 웹페이지</h3>
+
+  <p>본 웹페이지는 이용자가 선택한 한국어 또는 영어 표시 언어를 기억하기 위해 브라우저의 Local Storage를 사용합니다.</p>
+
+  <p>저장되는 언어 설정은 표시 언어 유지 목적으로만 사용하며 광고 타기팅, 이용자 추적, 사용자 프로파일링 또는 상업적 분석에 사용하지 않습니다.</p>
+
+  <p>본 HTML 자체에는 별도의 광고 또는 이용자 추적용 분석 스크립트가 포함되어 있지 않습니다.</p>
+
+  <p>이용자는 브라우저의 사이트 데이터 삭제 기능을 통해 저장된 언어 설정을 제거할 수 있습니다.</p>
+
+  <p>웹페이지를 제공하는 호스팅 서비스는 페이지 제공, 서비스 안정성 및 보안을 위해 IP 주소와 접속 관련 기술 정보를 독립적으로 처리할 수 있습니다.</p>
+</article>
+
+<!-- 20. POLICY CHANGES -->
+
+<article class="card" id="ko-20">
+  <h2>20. 개인정보처리방침의 변경</h2>
+
+  <p>본 개인정보처리방침은 다음 변경사항을 반영하기 위해 개정될 수 있습니다.</p>
+
+  <ul>
+    <li>개인정보 보호 및 건강정보 관련 법령 변경</li>
+    <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+    <li>체중 기록 및 BMI 관리 기능 변경</li>
+    <li>JSON 백업 및 데이터 저장 방식 변경</li>
+    <li>알림 및 앱 권한 변경</li>
+    <li>광고 SDK, 광고 네트워크 및 광고 유형 변경</li>
+    <li>연령 관련 정보 처리 및 보호 조치 변경</li>
+    <li>제3자 서비스 구성 변경</li>
+  </ul>
+
+  <p>개정된 개인정보처리방침은 본 페이지에 게시하고 최종 수정일을 갱신합니다. 관련 법령에서 요구하는 경우 중요한 변경사항에 대한 추가 안내 또는 동의 절차를 제공합니다.</p>
+
+  <p>향후 사용자 계정, 클라우드 동기화, 외부 건강관리 서비스 연동 또는 추가적인 개인정보 처리 기능이 도입되는 경우 실제 정보 처리 방식에 맞게 본 방침을 검토하고 갱신합니다.</p>
+
+  <p>실제 데이터 처리 방식, 광고 SDK 구성 및 앱 권한이 변경되는 경우 Google Play 데이터 보안 공개 내용 및 건강 관련 앱 신고 내용도 실제 앱 구성에 맞게 검토하고 갱신합니다.</p>
+
+  <div class="service-box">
+    <strong>개정 이력</strong>
+    <p>최초 시행일: 2026년 11월 9일</p>
+    <p>이전 수정일: 2026년 11월 9일</p>
+    <p><strong>최종 수정일: 2026년 12월 7일</strong></p>
+  </div>
+
+  <p>본 개정에서는 Unity LevelPlay 및 Meta Audience Network 광고 구성, Google Play Age Signals API, 건강정보 보호, JSON 백업 보안, 미성년자 보호 및 이용자의 개인정보 보호 권리에 관한 내용을 반영했습니다.</p>
+</article>
+
+<!-- 21. CONTACT -->
+
+<article class="card" id="ko-21">
+  <h2>21. 개인정보 관련 문의</h2>
+
+  <div class="service-box">
+    <strong>개발자 정보</strong>
+
+    <p>개발자: JCraft Studio</p>
+    <p>앱 이름: BodyLog - Weight &amp; BMI Tracker</p>
+
+    <p>개인정보 관련 문의, 권리 행사 및 삭제 요청은 Google Play 스토어의 공식 BodyLog 등록정보에 게시된 개발자 연락처를 이용하시기 바랍니다.</p>
+
+    <p>Google Play 스토어 → BodyLog 앱 상세 페이지 → 앱 지원 또는 개발자 연락처</p>
+  </div>
+
+  <p>이용자가 문의 과정에서 자발적으로 제공하는 연락처, 문의 내용 및 첨부파일은 해당 문의에 대응하고 관련 법적 의무를 이행하기 위해 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+  <p>문의 과정에서 직접 제공된 정보는 일반적인 앱 내부 로컬 건강 기록 처리와 구분되며 광고 타기팅, 건강 상태 프로파일링, 상업적 분석 또는 AI 모델 학습에 사용하지 않습니다.</p>
+
+  <div class="warning">
+    <strong>문의 시 건강정보 보호 안내</strong>
+
+    <p>실제 체중 기록, 의료기록, 처방전, 주민등록번호, 건강보험 정보 또는 불필요한 건강 관련 민감정보를 개발자에게 전송하지 마시기 바랍니다.</p>
+
+    <p>앱 오류를 설명하는 경우 가상의 체중 기록 및 개인정보가 제거된 스크린샷을 이용하는 것을 권장합니다.</p>
+
+    <p>개발자 연락처는 앱 기능 및 개인정보 보호 관련 문의를 위한 것이며 의료 상담, 진단, 치료 또는 응급의료서비스를 제공하지 않습니다.</p>
+  </div>
+
+  <p class="small">본 개인정보처리방침은 관련 법령에서 보장하는 이용자의 개인정보 보호 권리를 제한하지 않습니다.</p>
+
+  <a href="#top" class="top-link">페이지 위로 이동</a>
+</article>
 
 </section>
 
 <!-- ===================================== -->
-<!-- ENGLISH PRIVACY POLICY -->
+<!-- ENGLISH PRIVACY POLICY                -->
 <!-- ===================================== -->
 
-<section id="en" class="language-section" lang="en">
+<section id="en" class="language-section" lang="en"
+         aria-label="English Privacy Policy">
 
-<h2>1. Introduction</h2>
-<p>
-  JCraft Studio ("Developer") respects the privacy of users of
-  <strong>BodyLog - Weight & BMI Tracker</strong>
-  ("BodyLog" or "the App").
-</p>
-<p>
-  This Policy describes the information processed,
-  its purposes, local data storage, third-party
-  services, data retention, and deletion.
-</p>
-<p>
-  Where legally required, separate consent
-  may be requested for certain processing.
-</p>
+<article class="card">
+  <h2>Privacy Policy</h2>
 
-<h2>2. App and Developer Information</h2>
-<table class="info-table">
-  <tr>
-    <th>Application</th>
-    <td>BodyLog - Weight & BMI Tracker</td>
-  </tr>
-  <tr>
-    <th>Developer</th>
-    <td>JCraft Studio</td>
-  </tr>
-  <tr>
-    <th>Developer Contact</th>
-    <td>
-      Please refer to the Developer Contact
-      section of the App's official
-      Google Play Store listing.
-    </td>
-  </tr>
-</table>
+  <p>JCraft Studio (the "Developer", "we", "us", or "our") independently develops and operates BodyLog - Weight &amp; BMI Tracker (the "App") and respects the privacy of its users.</p>
 
-<h2>3. Information You Enter Into the App</h2>
-<p>
-  BodyLog may process user-entered information
-  required for weight and BMI tracking.
-</p>
-<ul>
-  <li>Weight</li>
-  <li>Height</li>
-  <li>Goal weight</li>
-  <li>Measurement dates and times</li>
-  <li>Notes associated with weight records</li>
-  <li>Information used to calculate BMI</li>
-  <li>Measurement reminder settings</li>
-  <li>Language, dark mode, and other preferences</li>
-</ul>
-<div class="notice">
-  These records are generally stored locally
-  on the user's device and are not designed
-  to be uploaded to a server operated
-  by JCraft Studio.
-</div>
+  <div class="notice">
+    <strong>Privacy Summary</strong>
 
-<h2>4. Health-Related Information</h2>
-<p>
-  Weight, height, and BMI may constitute
-  health-related information.
-</p>
-<p>
-  These records are used for weight tracking,
-  BMI calculation, weight trends,
-  and goal-weight management.
-</p>
-<p>
-  The Developer does not sell these records
-  for advertising or upload them to its own server
-  to build advertising profiles.
-</p>
+    <ul>
+      <li>No separate registration or Developer-operated user account is required.</li>
+      <li>Weight, height, BMI, goal weight, and personal notes are primarily processed locally.</li>
+      <li>The Developer does not operate a separate server to collect health records.</li>
+      <li>Advertising-enabled releases use Unity LevelPlay and Meta Audience Network.</li>
+      <li>The current advertising configuration uses banner and interstitial ads without rewarded ads.</li>
+      <li>Health information is not used for advertising targeting, commercial profiling, or AI model training.</li>
+      <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+      <li>Age information is not used for advertising targeting, marketing, profiling, analytics, or advertising revenue optimization.</li>
+    </ul>
+  </div>
 
-<h2>5. Local Data Storage</h2>
-<p>
-  Primary BodyLog records are stored locally
-  on the user's device.
-</p>
-<p>
-  Data may be removed when App data is cleared
-  or the App is uninstalled.
-  Some information may be restored through
-  Android backup and restoration.
-</p>
-<p>
-  Device loss, operating system failures,
-  storage corruption, or user actions
-  may result in data loss.
-  Users are encouraged to back up important records.
-</p>
+  <div class="warning">
+    <strong>Important Medical and Health Disclaimer</strong>
 
-<h2>6. JSON Backup and Restore</h2>
-<p>
-  The App may provide JSON backup and restore
-  functionality to help users keep copies
-  of their records.
-</p>
-<p>
-  Backup files may be saved to locations
-  selected by the user.
-</p>
-<p>
-  Users are responsible for storing, copying,
-  sharing, and deleting exported files.
-</p>
-<p>
-  External cloud, email, or messaging services
-  operate under their own privacy policies.
-</p>
+    <p>The App is not a medical device, healthcare service, or substitute for professional medical advice.</p>
 
-<h2>7. Notifications</h2>
-<p>
-  The App may provide local reminders
-  at times selected by the user.
-</p>
-<p>
-  Notification permission may be requested.
-  Users can modify or disable it through
-  Android settings.
-</p>
+    <p>BMI and weight trends are reference information for personal record management. They do not constitute medical assessments of an individual's health or body shape.</p>
 
-<h2>8. Advertising and Unity LevelPlay / Unity Ads</h2>
-<p>
-  The App uses <strong>Unity LevelPlay</strong>
-  advertising mediation and
-  <strong>Unity Ads</strong> to support
-  its free operation and maintenance.
-</p>
+    <p>Consult a qualified healthcare professional regarding health-related decisions.</p>
+  </div>
+</article>
 
-<h3>8.1 Advertising Services</h3>
-<p>
-  Unity LevelPlay provides advertising mediation,
-  while Unity Ads supports advertisement delivery
-  and performance measurement.
-</p>
-<p>
-  Depending on the released App version
-  and advertising configuration,
-  applicable formats such as banner
-  or interstitial advertisements may appear.
-</p>
+<article class="card toc-card">
+  <h2>Contents</h2>
 
-<h3>8.2 Advertising Data Processing</h3>
-<p>
-  Unity and connected advertising providers
-  may process information for advertising,
-  measurement, security, and fraud prevention.
-</p>
-<ul>
-  <li>Android Advertising ID and similar identifiers</li>
-  <li>IP address and approximate location</li>
-  <li>Device model, operating system, and App version</li>
-  <li>Ad requests, impressions, clicks, and interactions</li>
-  <li>Technical diagnostics and performance information</li>
-  <li>Advertising fraud prevention information</li>
-  <li>Consent and privacy-choice information, where applicable</li>
-</ul>
-<p>
-  Actual processing depends on SDK configuration,
-  connected ad networks, device environment,
-  region, privacy settings, and applicable laws.
-</p>
+  <ol class="toc">
+    <li><a href="#en-1">Introduction</a></li>
+    <li><a href="#en-2">App and Developer Information</a></li>
+    <li><a href="#en-3">Information Entered by Users</a></li>
+    <li><a href="#en-4">Health-Related Information</a></li>
+    <li><a href="#en-5">Local Data Storage</a></li>
+    <li><a href="#en-6">JSON Backup and Restore</a></li>
+    <li><a href="#en-7">Notifications and Permissions</a></li>
+    <li><a href="#en-8">Advertising Services</a></li>
+    <li><a href="#en-9">Third-Party Services</a></li>
+    <li><a href="#en-10">Sale and Sharing of Information</a></li>
+    <li><a href="#en-11">User Accounts</a></li>
+    <li><a href="#en-12">Data Retention and Deletion</a></li>
+    <li><a href="#en-13">Data Security</a></li>
+    <li><a href="#en-14">Children and Age Signals</a></li>
+    <li><a href="#en-15">Medical and Health Disclaimer</a></li>
+    <li><a href="#en-16">Accuracy of Information</a></li>
+    <li><a href="#en-17">Availability and Liability</a></li>
+    <li><a href="#en-18">Intellectual Property</a></li>
+    <li><a href="#en-19">External Links and Webpage</a></li>
+    <li><a href="#en-20">Policy Changes</a></li>
+    <li><a href="#en-21">Privacy Inquiries</a></li>
+  </ol>
+</article>
 
-<div class="notice">
-  <strong>Health Information and Advertising</strong>
-  <p>
-    The Developer does not intentionally transmit
-    user-entered weight, height, BMI, goal weight,
-    or personal notes to Unity LevelPlay or Unity Ads
-    for advertising targeting.
-  </p>
-  <p>
-    Health-related records are separate from
-    device and advertising-related information
-    that advertising SDKs may process.
-  </p>
-</div>
+<!-- 1. INTRODUCTION -->
 
-<h3>8.3 Advertising Privacy Choices</h3>
-<p>
-  Users may manage available advertising privacy
-  settings through Android settings and
-  relevant advertising privacy controls.
-</p>
-<p>
-  Personalized or non-personalized advertisements
-  may be provided depending on applicable laws,
-  user choices, and configuration.
-</p>
-<p>
-  Where required by law, a consent process
-  may be provided.
-</p>
+<article class="card" id="en-1">
+  <h2>1. Introduction</h2>
 
-<h3>8.4 Unity Privacy Policy</h3>
-<p>
-  <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-     target="_blank" rel="noopener noreferrer">
-    Unity Game Player and App User Privacy Policy
-  </a>
-</p>
+  <p>This Privacy Policy describes the information processed by the App, processing purposes, storage locations, third-party services, retention and deletion practices, and applicable privacy rights.</p>
 
-<h2>9. Third-Party Services</h2>
-<p>
-  BodyLog may use Google Play,
-  Unity LevelPlay, Unity Ads,
-  and operating-system services.
-</p>
-<p>
-  Third-party services operate under
-  their respective terms and privacy policies.
-</p>
-<p>
-  The Developer does not directly control
-  all independent third-party services.
-</p>
+  <p>BodyLog is a general-purpose health record utility that provides weight tracking, BMI calculation, weight trends, goal-weight management, reminders, and supported JSON backup functionality based on information manually entered by users.</p>
 
-<h2>10. Sale of User Data</h2>
-<p>
-  JCraft Studio does not sell user-entered
-  weight records, BMI information, goal weights,
-  or personal notes to data brokers.
-</p>
-<p>
-  Advertising providers may separately process
-  or share advertising-related information
-  under their own policies and applicable law.
-</p>
+  <p>Core weight tracking and BMI calculation features are designed to operate without an internet connection. Internet connectivity may be required for advertising, Google Play functionality, or user-selected external services.</p>
 
-<h2>11. User Accounts</h2>
-<p>
-  BodyLog does not currently require
-  a JCraft Studio account.
-</p>
-<p>
-  The App is not designed to store weight
-  records in a developer-operated account server.
-</p>
-<p>
-  If accounts or cloud synchronization are added,
-  this Policy may be updated to explain
-  the processing and deletion procedures.
-</p>
+  <p>Where separate consent or a specific lawful basis is required, applicable legal requirements must be satisfied.</p>
+</article>
 
-<h2>12. Data Retention and Deletion</h2>
-<p>
-  Locally stored weight records may remain
-  until removed by the user.
-</p>
-<p>
-  Users may delete records within the App,
-  clear App data, or uninstall the App.
-</p>
-<p>
-  Exported JSON backup files may remain
-  in separate locations after App removal.
-  These must be deleted separately.
-</p>
-<p>
-  Data processed by Unity and related providers
-  is retained or deleted under their policies.
-</p>
+<!-- 2. DEVELOPER -->
 
-<h2>13. Data Security</h2>
-<p>
-  The Developer seeks to minimize unnecessary
-  personal information processing and keep
-  primary weight records locally.
-</p>
-<p>
-  However, no electronic storage or transmission
-  system can guarantee absolute security.
-</p>
-<p>
-  Users should safeguard their devices
-  and any exported backup files.
-</p>
+<article class="card" id="en-2">
+  <h2>2. App and Developer Information</h2>
 
-<h2>14. Children and Minors</h2>
-<p>
-  BodyLog is a general-purpose weight and BMI
-  tracking utility and is not primarily
-  directed toward children.
-</p>
-<p>
-  Where appropriate, minors should use
-  health-related information with guidance
-  from a parent, guardian, or healthcare professional.
-</p>
+  <div class="table-wrapper" role="region" tabindex="0"
+       aria-label="App and Developer Information">
 
-<h2>15. Medical and Health Disclaimer</h2>
-<div class="warning">
-  BodyLog is not a medical device,
-  healthcare provider, or substitute for
-  professional medical advice.
-</div>
-<p>
-  BMI results, weight trends, and reference
-  ranges are for general information
-  and personal tracking only.
-</p>
-<p>
-  BMI may not fully reflect health,
-  body fat, muscle mass, pregnancy,
-  medical conditions, age, or other factors.
-</p>
-<p>
-  The App should not be used for diagnosis,
-  treatment, disease prevention, or
-  urgent medical decisions.
-</p>
-<p>
-  Consult a qualified healthcare professional
-  for medical concerns.
-</p>
+    <table class="info-table">
+      <tbody>
+        <tr>
+          <th scope="row">Application</th>
+          <td>BodyLog - Weight &amp; BMI Tracker</td>
+        </tr>
+        <tr>
+          <th scope="row">Developer</th>
+          <td>JCraft Studio</td>
+        </tr>
+        <tr>
+          <th scope="row">Service Type</th>
+          <td>Weight tracking and BMI management utility</td>
+        </tr>
+        <tr>
+          <th scope="row">Developer Contact</th>
+          <td>Please refer to the Developer Contact or App Support information published on BodyLog's official Google Play Store listing.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</article>
 
-<h2>16. Accuracy of Information</h2>
-<p>
-  Results depend on the information
-  entered by the user.
-</p>
-<p>
-  Incorrect weight, height, dates,
-  or other entries may produce inaccurate results.
-  Users should review and correct their inputs.
-</p>
+<!-- 3. USER INFORMATION -->
 
-<h2>17. Availability and Limitation of Liability</h2>
-<p>
-  The Developer seeks to provide a stable App
-  but does not guarantee uninterrupted
-  or error-free operation on every device.
-</p>
-<p>
-  Liability for problems arising from
-  device failure, operating system issues,
-  third-party failures, user actions,
-  data loss, or backup failures may be limited
-  to the extent permitted by applicable law.
-</p>
-<p>
-  Nothing in this Policy excludes mandatory
-  consumer rights or liabilities that
-  cannot lawfully be excluded.
-</p>
+<article class="card" id="en-3">
+  <h2>3. Information You Enter Into the App</h2>
 
-<h2>18. Intellectual Property and Copyright</h2>
-<p>
-  Rights in BodyLog's original interface,
-  source code, text, graphics, and
-  other Developer-created content belong
-  to JCraft Studio or lawful rights holders.
-</p>
-<p>
-  Flutter, Android, Google Play,
-  Unity, Unity LevelPlay, Unity Ads,
-  and other third-party trademarks
-  and libraries remain subject to
-  their respective ownership and licenses.
-</p>
-<p>
-  BodyLog is not officially produced,
-  sponsored, or endorsed by Google or Unity
-  unless explicitly stated otherwise.
-</p>
+  <h3>3.1 User-Entered Information</h3>
 
-<h2>19. External Links</h2>
-<p>
-  The App may contain links to Google Play
-  and other external websites or services.
-</p>
-<p>
-  Those services operate under their own
-  privacy policies and terms.
-</p>
+  <p>Depending on supported functionality and user inputs, the App may process:</p>
 
-<h2>20. Changes to This Privacy Policy</h2>
-<p>
-  This Policy may change when App features,
-  relevant laws, Google Play policies,
-  advertising SDKs, or third-party services change.
-</p>
-<p>
-  This revision reflects the transition
-  to Unity LevelPlay and Unity Ads.
-</p>
-<p>
-  Material changes may be reflected
-  by updating the Last Updated date
-  and providing appropriate notices.
-</p>
+  <ul>
+    <li>Weight.</li>
+    <li>Height.</li>
+    <li>Goal weight.</li>
+    <li>Measurement dates and times.</li>
+    <li>Personal notes associated with weight records.</li>
+    <li>Information used to calculate BMI.</li>
+    <li>Weight measurement reminder schedules and preferences.</li>
+    <li>Language, dark mode, and other App preferences.</li>
+  </ul>
 
-<h2>21. Privacy Inquiries</h2>
-<p>
-  Users may contact <strong>JCraft Studio</strong>
-  regarding privacy and data processing
-  through the Developer Contact information
-  shown on BodyLog's official Google Play listing.
-</p>
-<p>Last Updated: November 9, 2026</p>
+  <p>Such information supports weight record management, BMI calculation, statistics, weight trends, goal-weight management, reminders, and supported backup and restoration functionality.</p>
+
+  <div class="notice">
+    <strong>Local Data Processing</strong>
+
+    <p>Weight records and related information are primarily stored on users' devices. The Developer does not operate a separate external server to collect or store such records.</p>
+  </div>
+
+  <h3>3.2 Information Not Directly Required</h3>
+
+  <p>The following information is not required to provide core weight tracking and BMI calculation functionality:</p>
+
+  <ul>
+    <li>Real names, email addresses, and telephone numbers.</li>
+    <li>Residential addresses and precise GPS locations.</li>
+    <li>Exact dates of birth and government identification numbers.</li>
+    <li>Identity documents or photographs of identity documents.</li>
+    <li>External healthcare service account credentials.</li>
+    <li>Payment card and financial account information.</li>
+    <li>Contacts, text messages, and call history.</li>
+    <li>Health insurance enrollment and insurance contract information.</li>
+  </ul>
+
+  <p>Personal notes may contain sensitive information depending on user inputs. Users should avoid entering personal information unnecessary for requested functionality.</p>
+
+  <h3>3.3 Advertising and Age-Related Information</h3>
+
+  <p>Third-party advertising services in advertising-enabled releases may process advertising identifiers, IP addresses, device information, and related technical information.</p>
+
+  <p>The App may process age ranges, age-related status, and related signals supplied through the Google Play Age Signals API for legal compliance and age-appropriate App experiences.</p>
+
+  <p>See Sections 8 and 14 for further details.</p>
+</article>
+
+<!-- 4. HEALTH INFORMATION -->
+
+<article class="card" id="en-4">
+  <h2>4. Health-Related Information</h2>
+
+  <p>Weight, height, BMI, goal weight, measurement records, and personal notes may constitute health-related information or sensitive personal information requiring special protection under applicable laws.</p>
+
+  <h3>4.1 Health Information Processing Purposes</h3>
+
+  <ul>
+    <li>Storing and displaying weight records.</li>
+    <li>Calculating and displaying BMI results.</li>
+    <li>Providing weight trends and related statistics.</li>
+    <li>Managing user-configured goal weights.</li>
+    <li>Managing measurement schedules and reminders.</li>
+    <li>Providing supported JSON backup and restoration.</li>
+    <li>Maintaining App preferences.</li>
+  </ul>
+
+  <h3>4.2 Purpose Limitations for Health Information</h3>
+
+  <div class="notice">
+    <strong>Health Information Protection Principles</strong>
+
+    <ul>
+      <li>No automatic transmission of health information to a separate Developer-operated server.</li>
+      <li>No direct provision of health information to advertising SDKs.</li>
+      <li>No use of health information for advertising targeting or personalized advertisement selection.</li>
+      <li>No sale or rental of health information.</li>
+      <li>No commercial profiling of users' body shapes, obesity status, diseases, or health risks.</li>
+      <li>No use for insurance underwriting, premium determination, credit assessment, or employment evaluation.</li>
+      <li>No analysis of purchase likelihood for medications, supplements, weight-loss products, or healthcare services.</li>
+      <li>No AI model training or commercial data product development.</li>
+      <li>No combination of health information and Google Play Age Signals information to create commercial user profiles.</li>
+    </ul>
+  </div>
+
+  <h3>4.3 Health Information Concerning Other People</h3>
+
+  <p>Users entering another person's weight, height, or other health-related information must have appropriate authority and any consent or lawful basis required by applicable laws.</p>
+
+  <p>App records are reference data manually entered by users and do not replace official medical records.</p>
+</article>
+
+<!-- 5. LOCAL STORAGE -->
+
+<article class="card" id="en-5">
+  <h2>5. Local Data Storage</h2>
+
+  <p>Primary weight records, height, goal weight, personal notes, and preferences are primarily stored locally on users' devices.</p>
+
+  <p>The Developer does not operate a separate user account server, cloud server, or remote health information database for storing weight and BMI records.</p>
+
+  <p>Advertising display times, frequency-control state, and status information necessary for age-related safeguards may also be maintained locally depending on actual implementation.</p>
+
+  <p>Data may be removed when App data is cleared or the App is uninstalled. Some information may be restored through Android backup and restoration settings.</p>
+
+  <p>Device loss, operating system failures, storage corruption, or user actions may result in data loss. Users should independently back up important records.</p>
+
+  <p>The Developer cannot remotely recover local records that it does not possess from a Developer-operated server.</p>
+</article>
+
+<!-- 6. JSON BACKUP -->
+
+<article class="card" id="en-6">
+  <h2>6. JSON Backup and Restore</h2>
+
+  <p>Supported App versions provide JSON backup and restoration functionality to help users maintain copies of their records.</p>
+
+  <p>Backup files may be generated in locations selected by the user and may include:</p>
+
+  <ul>
+    <li>Weight and height records.</li>
+    <li>Goal weight and BMI-related information.</li>
+    <li>Measurement dates and times.</li>
+    <li>Personal notes.</li>
+    <li>Supported reminder settings and App preferences.</li>
+  </ul>
+
+  <div class="warning">
+    <strong>Privacy Protection for JSON Backups</strong>
+
+    <ul>
+      <li>Backup files may contain sensitive health information.</li>
+      <li>The JSON file format does not itself guarantee encryption or password protection.</li>
+      <li>Store backup files in trusted and secure locations.</li>
+      <li>Avoid unnecessarily sharing backup files with other people.</li>
+      <li>Avoid restoring files from unknown or untrusted sources.</li>
+    </ul>
+  </div>
+
+  <p>Backup and restoration are primarily processed locally. The Developer does not automatically upload backup files to a separate Developer-operated server.</p>
+
+  <p>If users independently select cloud storage, email, or messaging services to store or share files, those services operate under their respective privacy and security policies.</p>
+
+  <p>Restoration may modify or replace existing records. Users should independently back up important data before restoration.</p>
+
+  <p>Successful restoration of every backup is not guaranteed due to file corruption, App version differences, storage errors, or incompatible formats.</p>
+</article>
+
+<!-- 7. NOTIFICATIONS -->
+
+<article class="card" id="en-7">
+  <h2>7. Notifications and App Permissions</h2>
+
+  <h3>7.1 Weight Measurement Reminders</h3>
+
+  <p>The App may provide local weight measurement reminders at times selected by users.</p>
+
+  <p>Reminder schedules and related settings are primarily managed locally. Notification permission may be requested depending on the Android version, and users can modify or disable it through Android settings.</p>
+
+  <p>Notifications may be delayed or omitted due to battery optimization, operating system restrictions, permission status, device shutdown, or other technical conditions.</p>
+
+  <p>Notification contents may be visible to other people through lock screens or notification panels. Users should review relevant privacy settings.</p>
+
+  <p>Weight measurement reminders are convenience features and do not provide medical monitoring, health risk detection, or emergency alarms.</p>
+
+  <h3>7.2 Permissions and Features That May Be Used</h3>
+
+  <div class="table-wrapper" role="region" tabindex="0"
+       aria-label="App permissions and purposes">
+
+    <table class="info-table">
+      <thead>
+        <tr>
+          <th scope="col">Permission or Feature</th>
+          <th scope="col">Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>android.permission.INTERNET</code></td>
+          <td>Advertising and necessary platform communications.</td>
+        </tr>
+        <tr>
+          <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+          <td>Supported network connectivity checks.</td>
+        </tr>
+        <tr>
+          <td><code>com.google.android.gms.permission.AD_ID</code></td>
+          <td>Advertising identifier access where permitted.</td>
+        </tr>
+        <tr>
+          <td><code>android.permission.POST_NOTIFICATIONS</code></td>
+          <td>Displaying user-configured weight measurement reminders.</td>
+        </tr>
+        <tr>
+          <td>Local reminder scheduling</td>
+          <td>Managing supported measurement reminder schedules.</td>
+        </tr>
+        <tr>
+          <td>Android system file selection</td>
+          <td>Supported JSON backup and restoration.</td>
+        </tr>
+        <tr>
+          <td>App-specific storage</td>
+          <td>Storing weight records, notes, and preferences.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Actual permission inclusion and usage may vary according to App versions, Android versions, SDK configurations, and device settings.</p>
+
+  <p>Core manual weight recording functionality does not require access to contacts, call history, text messages, financial accounts, or precise GPS location.</p>
+</article>
+
+<!-- 8. ADVERTISING -->
+
+<article class="card" id="en-8">
+  <h2>8. Advertising and Unity LevelPlay / Meta Audience Network</h2>
+
+  <h3>8.1 Advertising Configuration</h3>
+
+  <p>Advertising-enabled releases use the following services to support free App operation and ongoing maintenance.</p>
+
+  <div class="service-box">
+    <strong>Unity LevelPlay</strong>
+
+    <p>Used as the advertising mediation platform to support ad requests, network integration, advertising management, and ordinary performance reporting.</p>
+  </div>
+
+  <div class="service-box">
+    <strong>Meta Audience Network</strong>
+
+    <p>The sole configured advertising delivery network described in this revised Privacy Policy. It supports ad delivery, performance measurement, operations, security, and fraud prevention.</p>
+  </div>
+
+  <h3>8.2 Advertising Formats and Display</h3>
+
+  <ul>
+    <li>Banner advertisements.</li>
+    <li>Interstitial advertisements.</li>
+  </ul>
+
+  <p>Interstitial advertisements may appear at supported natural functional transitions when relevant display conditions are satisfied.</p>
+
+  <p>Minimum display intervals and frequency restrictions may be applied to reduce excessive advertising. Expiration of an interval does not automatically trigger or guarantee an advertisement.</p>
+
+  <p>Actual advertisement availability may depend on ad readiness, connectivity, privacy choices, age-related safeguards, and applicable requirements.</p>
+
+  <div class="notice">
+    <strong>Separation of Advertising and Health Recording Features</strong>
+
+    <p>If advertising requests fail, advertisements are unavailable, or advertising is restricted, the following functionality is designed to remain available, subject to applicable laws and platform eligibility requirements:</p>
+
+    <ul>
+      <li>Weight and height recording.</li>
+      <li>BMI calculation and result viewing.</li>
+      <li>Viewing weight trends.</li>
+      <li>Goal-weight management.</li>
+      <li>Personal notes and record management.</li>
+      <li>Weight measurement reminders.</li>
+      <li>Supported JSON backup and restoration.</li>
+    </ul>
+
+    <p>Viewing advertisements is not a prerequisite for using core health recording functionality.</p>
+  </div>
+
+  <h3>8.3 Advertising Data Processing</h3>
+
+  <div class="table-wrapper" role="region" tabindex="0"
+       aria-label="Advertising data categories">
+
+    <table class="info-table">
+      <thead>
+        <tr>
+          <th scope="col">Category</th>
+          <th scope="col">Examples</th>
+          <th scope="col">Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Advertising identifiers</td>
+          <td>Android Advertising ID and permitted identifiers</td>
+          <td>Ad delivery and measurement</td>
+        </tr>
+        <tr>
+          <td>Device information</td>
+          <td>Model, manufacturer, operating system, language</td>
+          <td>Operations and compatibility</td>
+        </tr>
+        <tr>
+          <td>Network information</td>
+          <td>IP addresses and connectivity</td>
+          <td>Ad delivery and security</td>
+        </tr>
+        <tr>
+          <td>Approximate location</td>
+          <td>Region inferred from IP addresses</td>
+          <td>Advertising and operations</td>
+        </tr>
+        <tr>
+          <td>Application information</td>
+          <td>App identifiers, versions, SDK information</td>
+          <td>Operations and compatibility</td>
+        </tr>
+        <tr>
+          <td>Advertising events</td>
+          <td>Requests, impressions, clicks, interactions</td>
+          <td>Measurement and frequency management</td>
+        </tr>
+        <tr>
+          <td>Diagnostics</td>
+          <td>SDK errors, crashes, performance information</td>
+          <td>Troubleshooting and stability</td>
+        </tr>
+        <tr>
+          <td>Security information</td>
+          <td>Suspicious activity and invalid traffic information</td>
+          <td>Fraud and abuse prevention</td>
+        </tr>
+        <tr>
+          <td>Privacy choices</td>
+          <td>Consent and processing restriction status, where applicable</td>
+          <td>Respecting privacy choices</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Actual processing may vary according to SDK configurations, device environments, connected ad networks, geographic regions, privacy choices, and applicable laws.</p>
+
+  <p>Advertising IDs, IP addresses, and other online identifiers may constitute personal information under applicable laws.</p>
+
+  <h3>8.4 Advertising Data Processing Purposes</h3>
+
+  <ul>
+    <li>Requesting and delivering advertisements.</li>
+    <li>Managing advertising timing and frequency.</li>
+    <li>Measuring and reporting advertising performance.</li>
+    <li>Advertising personalization where permitted by applicable laws and policies.</li>
+    <li>Preventing advertising fraud and invalid traffic.</li>
+    <li>Service security and technical diagnostics.</li>
+    <li>Compliance with applicable legal obligations.</li>
+  </ul>
+
+  <h3>8.5 Separation of Health and Advertising Information</h3>
+
+  <div class="notice">
+    <strong>Restrictions on Advertising Use of Health Information</strong>
+
+    <p>The Developer does not directly provide the following information to Unity LevelPlay, Meta Audience Network, or other advertising services:</p>
+
+    <ul>
+      <li>User-entered weight and height.</li>
+      <li>BMI calculation results.</li>
+      <li>Goal weights and reference weight ranges.</li>
+      <li>Weight change records and statistics.</li>
+      <li>Measurement dates and times.</li>
+      <li>Health-related personal notes.</li>
+      <li>Specific contents of health-related reminder schedules.</li>
+      <li>JSON backup files and related health records.</li>
+      <li>Age-related information supplied through Google Play Age Signals.</li>
+    </ul>
+
+    <p>Such information is not used for advertising targeting, personalized advertisement selection, marketing, tracking, health condition analysis, body-related profiling, AI model training, or advertising revenue optimization.</p>
+  </div>
+
+  <p>The Developer does not instruct advertising services to select advertisements for weight-loss products, supplements, medications, insurance products, or healthcare services based on users' weight, BMI, or goal weights.</p>
+
+  <p>Ordinary advertising frequency management may use recent advertisement display times, display counts, and supported functional transition states. This is distinct from analyzing health information.</p>
+
+  <p>The Developer may access ordinary aggregated advertising performance and revenue reports but does not combine such reports with individual health or age-related information for analysis.</p>
+
+  <p>Ordinary technical information processed by advertising services, including App identifiers, may reveal use of a health-related App. Applicable privacy requirements also apply to such information.</p>
+
+  <h3>8.6 Advertising Personalization and User Choices</h3>
+
+  <p>Personalized or non-personalized advertisements may be provided depending on geographic regions, device settings, privacy choices, and applicable laws.</p>
+
+  <p>Users may manage supported privacy choices through Android settings and relevant provider controls, including:</p>
+
+  <ul>
+    <li>Resetting or deleting the Android Advertising ID.</li>
+    <li>Managing supported advertising personalization settings.</li>
+    <li>Using advertising provider privacy controls.</li>
+    <li>Withdrawing consent where applicable.</li>
+    <li>Exercising applicable opt-out or restriction rights.</li>
+  </ul>
+
+  <p>Restricting personalized advertising does not necessarily prevent all advertisements.</p>
+
+  <p>Where prior consent or separate privacy choices are required by applicable laws or platform requirements, those requirements and user choices must be respected.</p>
+
+  <p>Installation or use of the App, publication of this Privacy Policy, or confirmation of adult status does not satisfy separate legally required advertising consent procedures.</p>
+
+  <h3>8.7 Restrictions on Advertising Use of Age Information</h3>
+
+  <p>Age signals supplied through the Google Play Age Signals API and age-related status confirmed within the App are not directly provided to Unity LevelPlay, Meta Audience Network, or other advertising networks.</p>
+
+  <p>Age information is not used for advertising targeting, personalized advertisement selection, marketing, tracking, profiling, analytics, age-based advertising revenue analysis, or advertising revenue optimization.</p>
+
+  <h3>8.8 Previous Versions and Advertising-Disabled Releases</h3>
+
+  <p>Previously distributed versions used advertising configurations involving Unity LevelPlay and Unity Ads.</p>
+
+  <p>The current advertising configuration described in this revised Privacy Policy uses Meta Audience Network through Unity LevelPlay for banner and interstitial advertising.</p>
+
+  <p>Unity Ads, ironSource Ads, Unity AdQuality, and rewarded advertisements are not included in this current advertising configuration.</p>
+
+  <p>Users continuing to use previous versions may remain subject to the information processing practices of advertising services included in those versions.</p>
+
+  <p>Advertising-disabled configurations may be designed to restrict application-initiated advertising SDK initialization calls, advertisement requests, and displays. Actual SDK inclusion, independent SDK initialization, and network communications depend on the technical configuration of the relevant App version.</p>
+</article>
+
+<!-- 9. THIRD-PARTY SERVICES -->
+
+<article class="card" id="en-9">
+  <h2>9. Third-Party Services</h2>
+
+  <div class="service-box">
+    <strong>Unity LevelPlay</strong>
+
+    <p>Purpose: Advertising mediation, management, and performance measurement.</p>
+
+    <ul>
+      <li><a href="https://unity.com/legal/privacy-policy"
+             target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+      <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+             target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+      <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+             target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></li>
+    </ul>
+  </div>
+
+  <div class="service-box">
+    <strong>Meta Audience Network</strong>
+
+    <p>Purpose: Ad delivery, measurement, security, and fraud prevention.</p>
+
+    <ul>
+      <li><a href="https://www.facebook.com/privacy/policy/"
+             target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+      <li><a href="https://www.facebook.com/audiencenetwork/"
+             target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+    </ul>
+  </div>
+
+  <div class="service-box">
+    <strong>Google Play and Android</strong>
+
+    <p>Purpose: App distribution, updates, platform functionality, and age-related safeguards.</p>
+
+    <ul>
+      <li><a href="https://policies.google.com/privacy"
+             target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://developer.android.com/google/play/age-signals/overview"
+             target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+    </ul>
+  </div>
+
+  <p>The App may use supported Android local notifications, file selection, file storage, and sharing functionality.</p>
+
+  <p>Third-party services operate under their respective privacy policies, terms, and applicable laws.</p>
+
+  <p>The Developer does not directly control every information processing practice of independent third-party services. This does not exclude applicable privacy obligations imposed on the Developer.</p>
+</article>
+
+<!-- 10. SHARING -->
+
+<article class="card" id="en-10">
+  <h2>10. Sale, Sharing, and International Data Processing</h2>
+
+  <h3>10.1 Restrictions on Sale and Sharing of Health Information</h3>
+
+  <p>JCraft Studio does not sell or rent user-entered weight, height, BMI, goal weights, personal notes, or related health records.</p>
+
+  <p>Such information is not provided to advertisers, data brokers, insurers, pharmaceutical companies, or other third parties for advertising targeting, commercial profiling, or AI model training.</p>
+
+  <h3>10.2 Advertising Provider Processing</h3>
+
+  <p>Unity, Meta, and related advertising technology partners may independently process or share device, technical, and advertising-related information described in Section 8 according to their respective privacy policies and applicable laws.</p>
+
+  <p>In certain jurisdictions, disclosure of advertising identifiers or similar information may constitute a sale, sharing, or targeted advertising under applicable law. Relevant opt-out and restriction rights may apply.</p>
+
+  <h3>10.3 User-Initiated Sharing</h3>
+
+  <p>If users independently share JSON backup files or screenshots containing health records with external apps, email, messaging services, cloud storage, or other people, those recipients or services may process the information.</p>
+
+  <p>Such user-initiated disclosure is distinct from the Developer collecting health information on its own server or selling health information to third parties.</p>
+
+  <h3>10.4 International Data Processing</h3>
+
+  <p>Unity, Meta, Google, and related global service providers may process relevant technical information outside users' countries of residence.</p>
+
+  <p>Details concerning processing locations, transfer arrangements, retention periods, and safeguards may be available through the respective providers' official privacy resources.</p>
+
+  <p>The Developer does not internationally transmit weight, height, BMI, goal weights, personal notes, JSON backups, or Google Play Age Signals information for storage on a separate Developer-operated server.</p>
+
+  <p>User-selected external cloud and sharing services may be subject to their own international data processing practices.</p>
+
+  <p>Where applicable laws require separate international transfer notices, consent, or safeguards, those requirements apply.</p>
+
+  <h3>10.5 Legal Bases for Processing</h3>
+
+  <p>Depending on information types, processing purposes, and applicable laws, legal bases may include providing requested functionality, compliance with legal obligations, legally permitted legitimate interests, or user consent.</p>
+
+  <p>Where separate consent or a special lawful basis is required for sensitive health information, those requirements must be satisfied.</p>
+
+  <h3>10.6 Lawful Information Requests</h3>
+
+  <p>Where necessary to comply with legal obligations, information actually possessed by the Developer may be processed or disclosed to the necessary extent under applicable law.</p>
+</article>
+
+<!-- 11. ACCOUNTS -->
+
+<article class="card" id="en-11">
+  <h2>11. User Accounts</h2>
+
+  <p>BodyLog does not currently require a separate JCraft Studio account or login.</p>
+
+  <p>Because the App is not designed to store weight records on a separate Developer-operated account server, it does not provide a separate account deletion procedure.</p>
+
+  <p>Users may delete local data using the methods described in Section 12.</p>
+
+  <p>If account creation, cloud synchronization, or remote storage functionality is introduced, this Policy will be updated to explain actual data processing, account deletion, and data deletion procedures.</p>
+</article>
+
+<!-- 12. RETENTION AND DELETION -->
+
+<article class="card" id="en-12">
+  <h2>12. Data Retention and Deletion</h2>
+
+  <h3>12.1 Retention Periods</h3>
+
+  <p>Weight records, height, BMI-related information, personal notes, and preferences may remain on users' devices for as long as necessary for App functionality or until deleted by users.</p>
+
+  <p>Age information processing is limited to the scope and duration necessary for legal compliance and age-appropriate App experiences.</p>
+
+  <h3>12.2 Local Data Deletion</h3>
+
+  <ul>
+    <li>Supported in-app weight record deletion functionality.</li>
+    <li>Supported personal note and record management functionality.</li>
+    <li>Supported App preference reset functionality.</li>
+    <li>Clearing App data through Android settings.</li>
+    <li>Clearing App cache through Android settings.</li>
+    <li>Uninstalling the App.</li>
+    <li>Deleting external JSON backup files through a file manager.</li>
+  </ul>
+
+  <p>Clearing cache alone may not remove all saved weight records and preferences.</p>
+
+  <p>Uninstalling the App generally removes private App storage, although Android backup and restoration settings may restore some information after reinstallation.</p>
+
+  <h3>12.3 Externally Stored and Shared Information</h3>
+
+  <p>Exported JSON backups, screenshots, email attachments, or records stored in external cloud services may remain after the App is uninstalled.</p>
+
+  <p>Users may need to delete such information separately from the relevant storage location or external service.</p>
+
+  <h3>12.4 Third-Party Data Retention</h3>
+
+  <p>Information independently processed by Unity, Meta, Google, and related service providers is retained and deleted according to their respective privacy policies, retention practices, and applicable laws.</p>
+
+  <p>Clearing App data or uninstalling the App does not automatically delete information already processed or retained by third-party services.</p>
+
+  <h3>12.5 User Privacy Rights</h3>
+
+  <p>Depending on applicable privacy laws, users may have rights to:</p>
+
+  <ul>
+    <li>Request information about and access to personal data processing.</li>
+    <li>Request correction or deletion of personal information.</li>
+    <li>Restrict or object to processing.</li>
+    <li>Withdraw consent where processing relies on consent.</li>
+    <li>Request data portability where applicable.</li>
+    <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+    <li>Submit complaints to competent privacy authorities.</li>
+  </ul>
+
+  <p>Specific rights and procedures may depend on users' regions and applicable laws.</p>
+
+  <p>The Developer cannot remotely access, modify, or delete locally stored health records that it does not possess.</p>
+
+  <p>Requests concerning personal information actually processed by the Developer may be submitted using the contact information in Section 21.</p>
+</article>
+
+<!-- 13. SECURITY -->
+
+<article class="card" id="en-13">
+  <h2>13. Data Security</h2>
+
+  <p>The Developer makes reasonable efforts to minimize unnecessary information processing and permissions and maintain technical and administrative safeguards appropriate to the nature of health information.</p>
+
+  <p>Local data may be managed using Android app-specific storage, access controls, and other supported security mechanisms.</p>
+
+  <p>However, no electronic storage or network communication method can guarantee complete security.</p>
+
+  <div class="warning">
+    <strong>User Protection of Health Information</strong>
+
+    <ul>
+      <li>Use device screen locks and access restrictions.</li>
+      <li>Maintain current operating system and App updates.</li>
+      <li>Store JSON backups in trusted locations.</li>
+      <li>Review recipients and personal information before external sharing.</li>
+      <li>Prevent unauthorized access to health records on shared devices.</li>
+      <li>Appropriately delete records and backups that are no longer needed.</li>
+    </ul>
+  </div>
+
+  <p>Local storage alone does not mean that every health record is separately encrypted or that all security risks have been eliminated.</p>
+</article>
+
+<!-- 14. CHILDREN AND AGE SIGNALS -->
+
+<article class="card" id="en-14">
+  <h2>14. Children's Privacy and Age-Related Safeguards</h2>
+
+  <p>BodyLog is a general-purpose weight and BMI tracking utility and is not primarily directed toward children.</p>
+
+  <p>Appropriate guidance from parents, guardians, or qualified healthcare professionals may be necessary when minors use health or weight-related functionality.</p>
+
+  <p>Additional safeguards may apply according to the actual target audience, content rating, distribution regions, Google Play policies, and applicable laws.</p>
+
+  <h3>14.1 Google Play Age Signals API</h3>
+
+  <p>The App may use the Google Play Age Signals API to support legal compliance and age-appropriate App experiences.</p>
+
+  <p>Age ranges, age-related status, and related signals supplied by Google Play are processed locally to the extent necessary for these purposes.</p>
+
+  <p>Signal availability and contents may depend on geographic regions, Google Play account status, platform settings, and applicable laws.</p>
+
+  <p>The Developer does not directly request exact dates of birth, government identification numbers, identity documents, or photographs of identity documents for age confirmation.</p>
+
+  <p>Weight, height, BMI, goal weights, and personal notes are not used as age confirmation or identity verification materials.</p>
+
+  <h3>14.2 Age Confirmation and Protective Measures</h3>
+
+  <p>The App is designed to apply age-related safeguards for underage users to the extent permitted by applicable laws and platform requirements.</p>
+
+  <p>When a user is identified as under 18, or required age confirmation cannot be completed, the App is designed to restrict the following while applicable safeguards remain in effect:</p>
+
+  <ul>
+    <li>Application-initiated advertising SDK initialization calls.</li>
+    <li>Banner and interstitial advertisement requests.</li>
+    <li>Banner and interstitial advertisement displays.</li>
+  </ul>
+
+  <p>Necessary safeguards are also designed to apply while age confirmation is pending, when age signals are unavailable, or when an age confirmation error occurs.</p>
+
+  <p>Where Google Play age confirmation is unavailable, self-reported adult confirmation may be requested only where permitted by applicable laws and platform requirements.</p>
+
+  <p>Self-reported confirmation does not replace legally required age verification or parental approval procedures.</p>
+
+  <p>Advertising availability where age confirmation is not required may depend on applicable laws, platform requirements, and the App's protective settings.</p>
+
+  <div class="notice">
+    <strong>Core Functionality During Advertising Restrictions</strong>
+
+    <p>When age confirmation is incomplete or advertising is restricted, weight recording, BMI calculation, record management, reminders, and supported backup functionality are designed to remain available, subject to applicable laws and platform eligibility requirements.</p>
+
+    <p>These safeguards do not change the App's content rating, legal minimum age, or platform eligibility requirements.</p>
+  </div>
+
+  <h3>14.3 Purpose Limitation of Age Information</h3>
+
+  <div class="notice">
+    <strong>Google Play Age Signals Processing Principles</strong>
+
+    <p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+
+    <p>Age signals are not used as advertising service inputs, advertising targeting criteria, or monetization optimization data.</p>
+
+    <p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+  </div>
+
+  <ul>
+    <li>No direct collection of exact dates of birth, government identification numbers, or identity documents for age confirmation.</li>
+    <li>No transmission of age signals to a separate Developer-operated server.</li>
+    <li>No separate user age database.</li>
+    <li>No direct provision of age signals or age-related status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+    <li>No disclosure of age signals to other third parties except where required by applicable law.</li>
+    <li>No use for advertising targeting or personalized advertisement selection.</li>
+    <li>No use for marketing, tracking, or user profiling.</li>
+    <li>No use for general service analytics, behavioral analytics, or usage statistics.</li>
+    <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+    <li>No commercial optimization of advertisement placement, frequency, or profitability.</li>
+    <li>No sale, rental, or distribution of age information as commercial data products.</li>
+    <li>No combination of age information with weight, height, BMI, goal weights, or personal notes to create commercial user profiles.</li>
+    <li>No commercial analysis of health risks, obesity status, body shape, or disease likelihood.</li>
+    <li>No analysis of purchase likelihood for weight-loss products, medications, supplements, or insurance products.</li>
+    <li>No commercial modification or manipulation of BMI results, weight records, or goal weights.</li>
+    <li>No use to determine appropriate body weight, medical health status, treatment methods, or dietary plans.</li>
+    <li>No AI model training or commercial data product development.</li>
+    <li>No use as proof of legal identity, patient identity, medical qualifications, or parental consent.</li>
+    <li>Processing limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</li>
+  </ul>
+
+  <h3>14.4 Age Confirmation and Privacy Consent</h3>
+
+  <p>Age confirmation, sensitive health information processing, and advertising-related privacy consent are distinct matters subject to their respective purposes and legal requirements.</p>
+
+  <p>Confirmation of adult status does not satisfy separate consent requirements for health information, advertising-related data processing, or authority to process another person's health information.</p>
+
+  <h3>14.5 Weight and BMI Management for Minors</h3>
+
+  <p>Children's and adolescents' health and growth patterns may differ from those of adults. General adult BMI criteria and reference weight ranges may not be appropriate for children or adolescents.</p>
+
+  <p>Minors should receive appropriate guidance from parents, guardians, and qualified healthcare professionals concerning weight management and health-related decisions.</p>
+
+  <p>Google Play Age Signals information is not used to assess minors' growth, appropriate weight, or health status.</p>
+
+  <h3>14.6 Parents and Legal Guardians</h3>
+
+  <p>Parents and legal guardians may use supported Android and Google Play parental controls and access restrictions.</p>
+
+  <p>Concerns regarding improper processing of children's or minors' personal information may be submitted using the Developer contact information in Section 21.</p>
+
+  <p>The Developer will review appropriate protective and deletion measures in accordance with applicable laws and procedures.</p>
+
+  <h3>14.7 Official Privacy Resources</h3>
+
+  <ul>
+    <li><a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+    <li><a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+  </ul>
+</article>
+
+<!-- 15. MEDICAL DISCLAIMER -->
+
+<article class="card" id="en-15">
+  <h2>15. Medical and Health Disclaimer</h2>
+
+  <div class="warning">
+    <strong>The App Is Not a Medical Device</strong>
+
+    <p>BodyLog is a reference utility for managing manually entered weight and height records.</p>
+
+    <p>The App is not a medical device, healthcare service, diagnostic system, body composition measurement device, or substitute for professional medical advice.</p>
+
+    <p>The App does not provide diagnosis, treatment recommendations, prescriptions, individualized dietary plans, or medical emergency detection.</p>
+  </div>
+
+  <h3>15.1 Limitations of BMI</h3>
+
+  <p>BMI is a general calculation based on weight and height. It is not a comprehensive medical assessment of an individual's health.</p>
+
+  <p>BMI may not fully reflect factors such as:</p>
+
+  <ul>
+    <li>Body fat percentage and distribution.</li>
+    <li>Muscle mass and body composition.</li>
+    <li>Age and growth status.</li>
+    <li>Pregnancy and postpartum changes.</li>
+    <li>Medical conditions and treatment circumstances.</li>
+    <li>Individual physical characteristics.</li>
+  </ul>
+
+  <p>BMI results or reference weight ranges alone should not be used to determine whether an individual is healthy or unhealthy.</p>
+
+  <h3>15.2 Goal Weight and Weight Changes</h3>
+
+  <p>Goal-weight functionality is provided for personal record management convenience.</p>
+
+  <p>The App does not verify that a user-configured goal weight is medically appropriate or safe.</p>
+
+  <p>The App does not guarantee that any particular body shape is ideal and is not intended to encourage extreme weight loss, excessive exercise, restrictive eating, or other harmful health-related behaviors.</p>
+
+  <p>Consult a qualified healthcare professional regarding appropriate individual weight management goals.</p>
+
+  <h3>15.3 Medical Decisions and Emergencies</h3>
+
+  <p>Do not use BMI, weight records, reference ranges, or statistical results from the App as a basis for diagnosis, treatment, disease prevention, medication use, or emergency medical decisions.</p>
+
+  <p>Consult a physician or qualified healthcare professional regarding health concerns.</p>
+
+  <p>If a medical emergency is suspected, seek appropriate medical or emergency assistance without waiting for App calculations or reminders.</p>
+</article>
+
+<!-- 16. ACCURACY -->
+
+<article class="card" id="en-16">
+  <h2>16. Accuracy of Information</h2>
+
+  <p>BMI results, weight trends, and related statistics are generated from weight, height, measurement dates, and other information manually entered by users.</p>
+
+  <p>The following factors may affect calculation and display results:</p>
+
+  <ul>
+    <li>Incorrect weight or height entries.</li>
+    <li>Measurement equipment inaccuracies.</li>
+    <li>Unit differences or conversion errors.</li>
+    <li>Incorrect measurement dates or times.</li>
+    <li>Missing or duplicate records.</li>
+    <li>Decimal handling and rounding methods.</li>
+    <li>Technical device or App errors.</li>
+  </ul>
+
+  <p>Users should review inputs and calculation results and correct inaccurate records when necessary.</p>
+
+  <p>App results are not professionally verified measurements or official medical records.</p>
+</article>
+
+<!-- 17. AVAILABILITY AND LIABILITY -->
+
+<article class="card" id="en-17">
+  <h2>17. Availability and Limitation of Liability</h2>
+
+  <p>The Developer seeks to provide stable App functionality but does not guarantee error-free operation on every device or operating system, or permanent data retention.</p>
+
+  <p>To the extent permitted by applicable law, the App is provided on an "as is" and "as available" basis.</p>
+
+  <p>Responsibility for losses or disputes arising from the following circumstances is determined by applicable law and the specific circumstances involved:</p>
+
+  <ul>
+    <li>Incorrect weight, height, or health information entries.</li>
+    <li>Incorrect interpretation of BMI or weight trends.</li>
+    <li>Medical decisions relying on App information.</li>
+    <li>Delayed or missing reminders.</li>
+    <li>Device loss, storage corruption, or data loss.</li>
+    <li>Corrupted or inappropriately shared JSON backups.</li>
+    <li>Operating system or App update errors.</li>
+    <li>Third-party service interruptions or external advertisement content.</li>
+  </ul>
+
+  <p>Nothing in this Privacy Policy excludes or restricts Developer liability, privacy obligations, or mandatory user rights that cannot lawfully be restricted or excluded.</p>
+</article>
+
+<!-- 18. INTELLECTUAL PROPERTY -->
+
+<article class="card" id="en-18">
+  <h2>18. Intellectual Property and Copyright</h2>
+
+  <p>Rights in BodyLog's independently created software code, user interfaces, designs, text, icons, and other original content belong to JCraft Studio or their respective lawful rights holders.</p>
+
+  <p>Unauthorized reproduction, redistribution, or commercial use of original materials may infringe intellectual property rights unless permitted by applicable laws or relevant licenses.</p>
+
+  <p>The Developer does not claim separate ownership of user-entered weight records, height, goal weights, personal notes, or JSON backup data.</p>
+
+  <p>The Developer does not claim exclusive ownership of general BMI formulas, weight tracking concepts, medical facts, or general statistical methods.</p>
+
+  <p>Flutter, Android, Google Play, Unity, Unity LevelPlay, Meta, and other third-party technologies and trademarks remain the property of their respective lawful rights holders and are subject to applicable licenses.</p>
+
+  <h3>18.1 Independent Service and Non-Affiliation</h3>
+
+  <p>BodyLog is an independently developed general-purpose health recording utility provided by JCraft Studio.</p>
+
+  <p>Unless expressly stated, the App is not an official product of Google, Unity, Meta, any hospital, healthcare institution, pharmaceutical company, insurer, or weight measurement equipment manufacturer and is not officially affiliated with or sponsored by such entities.</p>
+</article>
+
+<!-- 19. EXTERNAL LINKS -->
+
+<article class="card" id="en-19">
+  <h2>19. External Links and Privacy Policy Webpage</h2>
+
+  <h3>19.1 External Services</h3>
+
+  <p>Third-party advertisements, user-requested external file sharing, or supported platform functionality may open other websites or applications.</p>
+
+  <p>External services may be governed by their respective privacy policies and terms of service.</p>
+
+  <p>External advertisements or links do not necessarily represent official recommendations, medical advice, quality guarantees, or affiliations by the Developer.</p>
+
+  <p>Users should verify external services and their privacy practices before providing weight records, health information, personal information, or payment information.</p>
+
+  <h3>19.2 Privacy Policy Webpage</h3>
+
+  <p>This webpage uses browser Local Storage to remember the selected Korean or English display language.</p>
+
+  <p>The stored language preference is used solely to maintain the selected language and is not used for advertising targeting, visitor tracking, profiling, or commercial analytics.</p>
+
+  <p>This HTML document itself does not contain separate advertising or visitor-tracking analytics scripts.</p>
+
+  <p>Users may remove the stored language preference by clearing browser site data.</p>
+
+  <p>The hosting provider may independently process IP addresses and technical access information for webpage delivery, stability, and security.</p>
+</article>
+
+<!-- 20. POLICY CHANGES -->
+
+<article class="card" id="en-20">
+  <h2>20. Changes to This Privacy Policy</h2>
+
+  <p>This Privacy Policy may be updated to reflect changes including:</p>
+
+  <ul>
+    <li>Applicable privacy and health information laws.</li>
+    <li>Google Play policies and platform requirements.</li>
+    <li>Weight tracking and BMI management features.</li>
+    <li>JSON backup and data storage practices.</li>
+    <li>Notification functionality and App permissions.</li>
+    <li>Advertising SDKs, networks, and formats.</li>
+    <li>Age-related information processing and safeguards.</li>
+    <li>Third-party service configurations.</li>
+  </ul>
+
+  <p>Updated versions will be published on this webpage with a revised last-updated date. Material changes will involve appropriate additional notices or consent procedures where required by applicable law.</p>
+
+  <p>If future versions introduce user accounts, cloud synchronization, external health service integration, or additional information processing, this Privacy Policy will be reviewed and updated to reflect actual practices.</p>
+
+  <p>Google Play Data safety disclosures and health-related App declarations will also be reviewed and updated when actual data processing, advertising SDK configurations, or App permissions change.</p>
+
+  <div class="service-box">
+    <strong>Revision History</strong>
+
+    <p>Original Effective Date: November 9, 2026</p>
+    <p>Previous Update: November 9, 2026</p>
+    <p><strong>Last Updated: December 7, 2026</strong></p>
+  </div>
+
+  <p>This revision reflects the Unity LevelPlay and Meta Audience Network advertising configuration, Google Play Age Signals API, health information protection, JSON backup security, safeguards for minors, and applicable privacy rights.</p>
+</article>
+
+<!-- 21. CONTACT -->
+
+<article class="card" id="en-21">
+  <h2>21. Privacy Inquiries</h2>
+
+  <div class="service-box">
+    <strong>Developer Information</strong>
+
+    <p>Developer: JCraft Studio</p>
+    <p>Application: BodyLog - Weight &amp; BMI Tracker</p>
+
+    <p>For privacy inquiries, exercise of privacy rights, or deletion requests, please use the Developer contact information published on BodyLog's official Google Play Store listing.</p>
+
+    <p>Google Play Store → BodyLog App Listing → App Support or Developer Contact</p>
+  </div>
+
+  <p>Contact information, inquiry contents, and attachments voluntarily provided by users may be processed for the scope and duration necessary to respond to inquiries and comply with applicable legal obligations.</p>
+
+  <p>Information voluntarily provided through contact channels is distinct from ordinary local health record processing within the App and is not used for advertising targeting, health condition profiling, commercial analysis, or AI model training.</p>
+
+  <div class="warning">
+    <strong>Health Privacy Precautions When Contacting the Developer</strong>
+
+    <p>Users should avoid unnecessarily sending actual weight records, medical records, prescriptions, government identification numbers, health insurance information, or other sensitive health information.</p>
+
+    <p>When reporting technical issues, users are encouraged to use fictional weight records and screenshots with personal information removed.</p>
+
+    <p>The Developer contact channel is intended for App functionality and privacy-related inquiries. It does not provide medical consultation, diagnosis, treatment, or emergency medical services.</p>
+  </div>
+
+  <p class="small">This Privacy Policy does not restrict users' privacy rights guaranteed by applicable laws.</p>
+
+  <a href="#top" class="top-link">Back to top</a>
+</article>
 
 </section>
+
+<!-- FOOTER -->
 
 <footer class="footer">
-  <p>© 2026 JCraft Studio. All rights reserved.</p>
-  <p>BodyLog - Weight & BMI Tracker</p>
+  <p><strong>JCraft Studio</strong></p>
+  <p>BodyLog - Weight &amp; BMI Tracker</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Effective Date / 최초 시행일: 2026-11-09</p>
+  <p>Last Updated / 최종 수정일: 2026-12-07</p>
+  <p>
+    &copy; <span id="current-year">2026</span>
+    JCraft Studio. All rights reserved.
+  </p>
+
+  <a href="#top" class="top-link"
+     data-ko="맨 위로 이동"
+     data-en="Back to top">
+    맨 위로 이동
+  </a>
 </footer>
 
 </main>
-</div>
+
+<!-- LANGUAGE SWITCHING -->
 
 <script>
-(function() {
-  function showLanguage(language) {
-    const selected = language === "en" ? "en" : "ko";
+(function () {
+  "use strict";
 
-    document.querySelectorAll(".language-section")
-      .forEach(function(section) {
-        section.classList.toggle(
-          "active",
-          section.id === selected
-        );
-      });
+  const storageKey = "bodylog-privacy-language";
+  const languages = ["ko", "en"];
 
-    document.querySelectorAll(".language-button")
-      .forEach(function(button) {
-        const active = button.id === "btn-" + selected;
-        button.classList.toggle("active", active);
-        button.setAttribute("aria-pressed", String(active));
-      });
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
 
-    document.documentElement.lang = selected;
+  const buttons = {
+    ko: document.getElementById("btn-ko"),
+    en: document.getElementById("btn-en")
+  };
+
+  const languageNav =
+    document.getElementById("language-nav");
+
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function resolveInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
 
     try {
-      localStorage.setItem("bodylog-privacy-language", selected);
+      const savedLanguage =
+        localStorage.getItem(storageKey);
+
+      if (languages.includes(savedLanguage)) {
+        return savedLanguage;
+      }
     } catch (error) {
-      // Language switching remains available.
+      // Browser storage may be unavailable.
+    }
+
+    const browserLanguage =
+      (navigator.language || "en").toLowerCase();
+
+    return browserLanguage.startsWith("ko")
+      ? "ko"
+      : "en";
+  }
+
+  function showLanguage(language, savePreference) {
+    const selectedLanguage =
+      languages.includes(language)
+        ? language
+        : "ko";
+
+    document.documentElement.lang =
+      selectedLanguage;
+
+    languages.forEach(function (key) {
+      const active = key === selectedLanguage;
+
+      sections[key].hidden = !active;
+
+      buttons[key].classList.toggle(
+        "active",
+        active
+      );
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.querySelectorAll("[data-ko][data-en]")
+      .forEach(function (element) {
+        const translation =
+          element.dataset[selectedLanguage];
+
+        if (translation) {
+          element.textContent = translation;
+        }
+      });
+
+    document.title = selectedLanguage === "ko"
+      ? "BodyLog | 개인정보처리방침"
+      : "BodyLog | Privacy Policy";
+
+    if (savePreference) {
+      try {
+        localStorage.setItem(
+          storageKey,
+          selectedLanguage
+        );
+      } catch (error) {
+        // Language switching remains available.
+      }
     }
   }
 
-  window.showLanguage = showLanguage;
+  function changeLanguage(language) {
+    showLanguage(language, true);
 
-  let saved = null;
-  try {
-    saved = localStorage.getItem("bodylog-privacy-language");
-  } catch (error) {
-    saved = null;
+    try {
+      history.replaceState(
+        null,
+        "",
+        "#" + language
+      );
+    } catch (error) {
+      window.location.hash = language;
+    }
   }
 
-  const browser = (navigator.language || "en").toLowerCase();
-  showLanguage(
-    saved === "ko" || saved === "en"
-      ? saved
-      : browser.startsWith("ko") ? "ko" : "en"
+  buttons.ko.addEventListener(
+    "click",
+    function () {
+      changeLanguage("ko");
+    }
   );
+
+  buttons.en.addEventListener(
+    "click",
+    function () {
+      changeLanguage("en");
+    }
+  );
+
+  function scrollToHashTarget() {
+    const hash = window.location.hash
+      .replace(/^#/, "");
+
+    let targetId = hash;
+
+    if (hash === "korean") {
+      targetId = "ko";
+    }
+
+    if (hash === "english") {
+      targetId = "en";
+    }
+
+    const target =
+      document.getElementById(targetId);
+
+    if (target && languageFromHash()) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  window.addEventListener(
+    "hashchange",
+    function () {
+      const language = languageFromHash();
+
+      if (language) {
+        showLanguage(language, false);
+        scrollToHashTarget();
+      }
+    }
+  );
+
+  const yearElement =
+    document.getElementById("current-year");
+
+  if (yearElement) {
+    yearElement.textContent =
+      new Date().getFullYear();
+  }
+
+  showLanguage(
+    resolveInitialLanguage(),
+    false
+  );
+
+  languageNav.hidden = false;
+
+  scrollToHashTarget();
 })();
 </script>
+
 </body>
 </html>
