@@ -2,665 +2,3331 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Privacy Policy for Random Student Picker, a classroom management, random student selection and seating arrangement utility by JCraft Studio.">
 
   <title>Privacy Policy | Random Student Picker</title>
 
-  <meta
-    name="description"
-    content="Privacy Policy for Random Student Picker by JCraft Studio."
-  >
-
   <style>
-    * {
-      box-sizing: border-box;
+    :root {
+      color-scheme: light;
+      --primary: #2f6f55;
+      --primary-dark: #23543f;
+      --background: #f6f7f8;
+      --surface: #ffffff;
+      --surface-soft: #f8faf9;
+      --text: #202124;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --notice: #f0f6f2;
+      --notice-border: #c9dfd1;
+      --warning: #fff8eb;
+      --warning-border: #e7d1a5;
+      --warning-text: #79551d;
+      --shadow: 0 4px 24px rgba(0,0,0,.06);
     }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
-      background: #f6f7f8;
-      color: #202124;
-      font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Roboto,
-        "Noto Sans",
-        "Noto Sans KR",
-        Arial,
-        sans-serif;
-      line-height: 1.7;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, "Noto Sans", "Noto Sans KR",
+        Arial, sans-serif;
+      line-height: 1.75;
+      overflow-wrap: anywhere;
+      word-break: keep-all;
     }
 
     .container {
       width: min(920px, calc(100% - 32px));
-      margin: 40px auto;
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 40px;
-      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+      margin: 32px auto;
+      padding-bottom: 32px;
+    }
+
+    .header {
+      padding: 30px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #23543f, #2f6f55, #438467);
+      color: #ffffff;
+      box-shadow: var(--shadow);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .brand-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 54px;
+      height: 54px;
+      flex-shrink: 0;
+      border-radius: 15px;
+      border: 1px solid rgba(255,255,255,.25);
+      background: rgba(255,255,255,.15);
+      font-size: 26px;
+    }
+
+    .brand-name {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .brand-developer {
+      font-size: 13px;
+      color: rgba(255,255,255,.9);
     }
 
     h1 {
-      margin-top: 0;
-      margin-bottom: 8px;
-      font-size: 32px;
-      line-height: 1.3;
+      margin: 0 0 12px;
+      font-size: clamp(26px, 5vw, 36px);
+      line-height: 1.35;
     }
 
     h2 {
-      margin-top: 36px;
-      margin-bottom: 12px;
+      margin: 0 0 14px;
       font-size: 22px;
-      border-bottom: 1px solid #e5e7eb;
-      padding-bottom: 8px;
+      line-height: 1.4;
+      color: var(--primary);
     }
 
-    p,
-    li {
-      font-size: 16px;
+    h3 {
+      margin: 24px 0 10px;
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--primary-dark);
     }
 
-    ul {
-      padding-left: 24px;
-    }
+    p, li { font-size: 15px; }
+    p { margin: 12px 0; }
+    ul, ol { padding-left: 23px; margin: 12px 0; }
+    li { margin-bottom: 8px; }
 
-    .updated {
-      color: #6b7280;
-      margin-bottom: 28px;
+    .meta p {
+      margin: 5px 0;
+      font-size: 13px;
+      color: rgba(255,255,255,.95);
     }
 
     .language-switch {
       display: flex;
       gap: 8px;
-      margin-bottom: 32px;
+      margin: 18px 0;
+      padding: 7px;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: var(--surface);
     }
 
-    .language-switch button {
-      border: 1px solid #d1d5db;
-      background: #ffffff;
-      padding: 9px 16px;
-      border-radius: 8px;
-      cursor: pointer;
+    .language-switch a {
+      flex: 1;
+      display: block;
+      min-height: 44px;
+      padding: 11px 14px;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--primary-dark);
       font-size: 14px;
-      font-weight: 600;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
     }
 
-    .language-switch button.active {
-      background: #2f6f55;
+    .language-switch a:hover {
+      background: var(--notice);
+    }
+
+    .language-switch a.active {
+      background: var(--primary);
       color: #ffffff;
-      border-color: #2f6f55;
+      border-color: var(--primary);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 25px;
+      margin: 16px 0;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 20px;
+    }
+
+    .notice, .service-box, .warning {
+      padding: 16px 18px;
+      margin: 18px 0;
+      border-radius: 12px;
     }
 
     .notice {
-      margin: 20px 0;
-      padding: 16px 18px;
-      border-radius: 10px;
-      background: #f3f6f4;
+      background: var(--notice);
+      border: 1px solid var(--notice-border);
+      border-left: 4px solid var(--primary);
     }
 
-    .footer {
-      margin-top: 48px;
-      padding-top: 20px;
-      border-top: 1px solid #e5e7eb;
-      color: #6b7280;
-      font-size: 14px;
-      text-align: center;
+    .service-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+
+    .warning {
+      background: var(--warning);
+      border: 1px solid var(--warning-border);
+      color: var(--warning-text);
+    }
+
+    .notice > strong,
+    .service-box > strong,
+    .warning > strong {
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .notice > :last-child,
+    .service-box > :last-child,
+    .warning > :last-child {
+      margin-bottom: 0;
     }
 
     a {
-      color: #2563eb;
-      word-break: break-word;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
     }
 
-    .hidden {
-      display: none;
+    a:focus-visible {
+      outline: 3px solid var(--primary);
+      outline-offset: 4px;
+    }
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      margin: 18px 0;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      min-width: 460px;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    th {
+      background: var(--notice);
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    code {
+      padding: 3px 5px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--primary-dark);
+      font-family: Consolas, Monaco, monospace;
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .toc {
+      columns: 2;
+      column-gap: 28px;
+    }
+
+    .toc li { break-inside: avoid; }
+
+    .small, .updated {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    [hidden] { display: none !important; }
+
+    .top-link {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 13px;
+    }
+
+    .footer {
+      margin-top: 30px;
+      padding: 22px 10px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .footer p {
+      margin: 6px 0;
+      font-size: 13px;
     }
 
     @media (max-width: 600px) {
       .container {
-        width: 100%;
-        margin: 0;
-        padding: 24px 20px;
-        border-radius: 0;
-        box-shadow: none;
+        width: calc(100% - 20px);
+        margin: 12px auto;
       }
 
-      h1 {
-        font-size: 27px;
+      .header { padding: 24px 19px; border-radius: 18px; }
+      .card { padding: 20px 17px; border-radius: 15px; }
+      .brand-icon { width: 46px; height: 46px; }
+      h2 { font-size: 20px; }
+      h3 { font-size: 16px; }
+      p, li { font-size: 14px; }
+      .toc { columns: 1; }
+      body { word-break: normal; }
+      .notice, .service-box, .warning { padding: 13px 14px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    @media print {
+      :root {
+        --primary: #222;
+        --primary-dark: #333;
+        --background: #fff;
+        --surface: #fff;
+        --surface-soft: #f5f5f5;
+        --notice: #f5f5f5;
+        --notice-border: #ddd;
+        --warning: #fff;
+        --warning-border: #ddd;
+        --warning-text: #222;
+        --shadow: none;
       }
 
-      h2 {
-        font-size: 20px;
+      .container { width: 100%; margin: 0; padding: 0; }
+      .header { background: #fff; color: #222; padding: 0; }
+      .meta p, .brand-developer { color: #333; }
+      .card { border: 0; padding: 0; box-shadow: none; }
+      .language-switch, .brand-icon, .toc-card, .top-link {
+        display: none;
       }
+
+      h1, h2, h3 { break-after: avoid; }
+      table { min-width: 0; }
+      th, td { padding: 8px; font-size: 11px; }
     }
   </style>
 </head>
 
 <body>
+<main class="container" id="top">
 
-<div class="container">
+  <!-- HEADER -->
 
-  <div class="language-switch">
-    <button id="btn-en" class="active" onclick="showLanguage('en')">
+  <header class="header">
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true">🎓</div>
+      <div>
+        <div class="brand-name">Random Student Picker</div>
+        <div class="brand-developer">JCraft Studio</div>
+      </div>
+    </div>
+
+    <h1 data-ko="개인정보처리방침"
+        data-en="Privacy Policy">
+      Privacy Policy / 개인정보처리방침
+    </h1>
+
+    <div class="meta">
+      <p data-ko="앱 이름: 학생 랜덤 지목기"
+         data-en="App: Random Student Picker">
+        Random Student Picker / 학생 랜덤 지목기
+      </p>
+
+      <p>Developer / 개발자: JCraft Studio</p>
+
+      <p data-ko="이전 수정일: 2026년 9월 17일"
+         data-en="Previous Update: September 17, 2026">
+        Previous Update: 2026-09-17
+      </p>
+
+      <p data-ko="최종 수정일: 2026년 12월 7일"
+         data-en="Last Updated: December 7, 2026">
+        Last Updated: 2026-12-07
+      </p>
+    </div>
+  </header>
+
+  <nav class="language-switch"
+       aria-label="Language selection / 언어 선택">
+    <a id="btn-en" href="#en" hreflang="en"
+       aria-controls="content-en">
       English
-    </button>
+    </a>
 
-    <button id="btn-ko" onclick="showLanguage('ko')">
+    <a id="btn-ko" href="#ko" hreflang="ko"
+       aria-controls="content-ko">
       한국어
-    </button>
-  </div>
-
-
-  <!-- =========================================================
-       ENGLISH
-       ========================================================= -->
-  <main id="content-en">
-
-    <h1>Privacy Policy</h1>
-
-    <p class="updated">
-      Random Student Picker<br>
-      Last updated: September 17, 2026
-    </p>
-
-    <p>
-      JCraft Studio ("Developer", "we", "us", or "our") provides
-      Random Student Picker (the "App").
-    </p>
-
-    <p>
-      This Privacy Policy explains how information is handled when
-      you use the App, including information that may be processed
-      by third-party services integrated into the App.
-    </p>
-
-
-    <h2>1. Information Used by the App</h2>
-
-    <p>
-      The App provides features such as student management,
-      random student selection, classroom seating arrangements,
-      saved layouts, and selection history.
-    </p>
-
-    <p>
-      Information that you enter into these features, such as
-      student names, classroom layouts, seat assignments, and
-      selection records, is used to provide the requested App
-      functionality.
-    </p>
-
-    <p>
-      The App does not require users to create an account or sign in.
-    </p>
-
-
-    <h2>2. Local App Data</h2>
-
-    <p>
-      Data created for the App's classroom and student-management
-      features is intended to be used within the App and on the
-      user's device unless otherwise stated by a specific feature.
-    </p>
-
-    <p>
-      Users should avoid entering unnecessary sensitive or
-      confidential information into student names or other
-      free-form fields.
-    </p>
-
-
-    <h2>3. Advertising and Third-Party Services</h2>
-
-    <p>
-      The App uses Google AdMob, provided by Google, to display
-      advertisements.
-    </p>
-
-    <p>
-      Google and its advertising technologies may automatically
-      collect or process certain information for purposes such as
-      delivering ads, measuring ad performance, preventing fraud
-      and abuse, and maintaining the security and integrity of
-      advertising services.
-    </p>
-
-    <p>
-      Depending on the user's device, settings, region, consent
-      choices, and applicable law, such information may include
-      device and app information, advertising identifiers,
-      IP address, diagnostic information, interactions with
-      advertisements, and related technical information.
-    </p>
-
-    <p>
-      The Developer does not control Google's independent data
-      processing practices. For additional information about how
-      Google handles information, please review Google's policies:
-    </p>
-
-    <ul>
-      <li>
-        <a
-          href="https://policies.google.com/privacy"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Google Privacy Policy
-        </a>
-      </li>
-
-      <li>
-        <a
-          href="https://policies.google.com/technologies/partner-sites"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          How Google uses information from sites or apps that use its services
-        </a>
-      </li>
-    </ul>
-
-
-    <h2>4. Advertising Choices and Consent</h2>
-
-    <p>
-      Where required by applicable law or platform requirements,
-      advertising consent or privacy choices may be presented to
-      users.
-    </p>
-
-    <p>
-      The availability and behavior of personalized or
-      non-personalized advertising may depend on the user's region,
-      consent choices, device settings, and Google advertising
-      settings.
-    </p>
-
-
-    <h2>5. Sharing of Information</h2>
-
-    <p>
-      The Developer does not sell student names, classroom seating
-      information, or selection history.
-    </p>
-
-    <p>
-      Third-party service providers integrated into the App, such
-      as Google AdMob, may process information according to their
-      own terms and privacy policies as necessary to provide their
-      services.
-    </p>
-
-
-    <h2>6. Data Retention and Deletion</h2>
-
-    <p>
-      The App does not require a user account.
-    </p>
-
-    <p>
-      App data stored locally on the device may be removed through
-      the relevant features in the App, by clearing the App's data
-      through the device settings, or by uninstalling the App,
-      depending on the type of data and the device environment.
-    </p>
-
-    <p>
-      Information processed independently by third-party services
-      may be retained according to those providers' respective
-      privacy policies and retention practices.
-    </p>
-
-
-    <h2>7. Data Security</h2>
-
-    <p>
-      We take reasonable measures appropriate to the nature of the
-      App to protect information handled by the App.
-    </p>
-
-    <p>
-      However, no electronic storage, device, software, or network
-      environment can be guaranteed to be completely secure.
-    </p>
-
-
-    <h2>8. Children's Privacy</h2>
-
-    <p>
-      The App is a general classroom utility and may be used by
-      teachers or other users in educational environments.
-    </p>
-
-    <p>
-      Users responsible for entering information about students
-      should only enter information they are authorized to use and
-      should comply with applicable privacy, educational, and data
-      protection requirements.
-    </p>
-
-    <p>
-      The App should not be used to enter unnecessary sensitive
-      personal information about children or other individuals.
-    </p>
-
-
-    <h2>9. External Links</h2>
-
-    <p>
-      The App may provide links to external websites, services,
-      or application store pages.
-    </p>
-
-    <p>
-      The privacy practices and content of external services are
-      governed by their respective operators and policies.
-    </p>
-
-
-    <h2>10. Changes to This Privacy Policy</h2>
-
-    <p>
-      This Privacy Policy may be updated when the App's features,
-      third-party services, legal requirements, or privacy
-      practices change.
-    </p>
-
-    <p>
-      When this Privacy Policy is updated, the "Last updated" date
-      on this page will also be revised.
-    </p>
-
-
-    <h2>11. Developer and Contact Information</h2>
-
-    <p>
-      Developer: JCraft Studio
-    </p>
-
-    <p>
-      For current developer contact information and privacy
-      inquiries, please refer to the Developer Contact section of
-      the App's official Google Play Store listing.
-    </p>
-
-  </main>
-
-
-  <!-- =========================================================
-       KOREAN
-       ========================================================= -->
-  <main id="content-ko" class="hidden">
-
-    <h1>개인정보처리방침</h1>
-
-    <p class="updated">
-      학생 랜덤 지목기<br>
-      최종 업데이트: 2026년 9월 17일
-    </p>
-
-    <p>
-      JCraft Studio(이하 "개발자")는 학생 랜덤 지목기
-      (이하 "앱")를 제공합니다.
-    </p>
-
-    <p>
-      본 개인정보처리방침은 앱 이용 과정에서 정보가 어떻게
-      처리되는지와 앱에 포함된 제3자 서비스에 의해 처리될 수
-      있는 정보에 대해 설명합니다.
-    </p>
-
-
-    <h2>1. 앱에서 사용하는 정보</h2>
-
-    <p>
-      앱은 학생 관리, 랜덤 학생 지목, 교실 좌석 배치,
-      배치 저장 및 지목 기록 등의 기능을 제공합니다.
-    </p>
-
-    <p>
-      사용자가 이러한 기능을 이용하면서 입력하는 학생 이름,
-      교실 배치, 좌석 정보 및 지목 기록 등의 정보는 해당
-      앱 기능을 제공하기 위해 사용됩니다.
-    </p>
-
-    <p>
-      앱은 사용자 계정 생성이나 로그인을 요구하지 않습니다.
-    </p>
-
-
-    <h2>2. 앱 내 데이터</h2>
-
-    <p>
-      교실 및 학생 관리 기능을 위해 생성되는 데이터는
-      특정 기능에서 별도로 안내하지 않는 한 앱 기능 제공을
-      위해 사용자의 기기에서 사용되는 것을 기본으로 합니다.
-    </p>
-
-    <p>
-      학생 이름이나 사용자가 직접 입력할 수 있는 항목에는
-      불필요한 민감정보 또는 기밀정보를 입력하지 않는 것을
-      권장합니다.
-    </p>
-
-
-    <h2>3. 광고 및 제3자 서비스</h2>
-
-    <p>
-      앱은 광고를 제공하기 위해 Google에서 제공하는
-      Google AdMob을 사용합니다.
-    </p>
-
-    <p>
-      Google 및 Google의 광고 기술은 광고 제공, 광고 성과
-      측정, 사기 및 악용 방지, 광고 서비스의 보안과 안정성
-      유지 등의 목적으로 특정 정보를 자동으로 수집하거나
-      처리할 수 있습니다.
-    </p>
-
-    <p>
-      사용자의 기기, 설정, 지역, 동의 선택 및 관련 법률에
-      따라 이러한 정보에는 기기 및 앱 정보, 광고 식별자,
-      IP 주소, 진단 정보, 광고와의 상호작용 및 관련 기술
-      정보 등이 포함될 수 있습니다.
-    </p>
-
-    <p>
-      Google의 독립적인 데이터 처리 방식은 개발자가 직접
-      관리하지 않습니다. Google의 정보 처리 방식에 관한
-      자세한 내용은 다음 정책을 확인하시기 바랍니다.
-    </p>
-
-    <ul>
-      <li>
-        <a
-          href="https://policies.google.com/privacy?hl=ko"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+    </a>
+  </nav>
+
+  <!-- ========================================= -->
+  <!-- KOREAN PRIVACY POLICY                     -->
+  <!-- ========================================= -->
+
+  <section id="content-ko" lang="ko"
+           aria-label="한국어 개인정보처리방침">
+
+    <article class="card">
+      <h2>개인정보처리방침</h2>
+
+      <p>
+        JCraft Studio(이하 "개발자")는 학생 랜덤 지목기
+        (Random Student Picker, 이하 "앱")를 독립적으로
+        개발하고 운영하며 이용자의 개인정보 보호를
+        중요하게 생각합니다.
+      </p>
+
+      <p>
+        본 앱은 학생 명단 관리, 랜덤 학생 지목,
+        교실 좌석 배치, 배치 저장 및 지목 기록 관리 등을
+        지원하는 일반적인 교실 운영 및 교육 보조 유틸리티입니다.
+      </p>
+
+      <div class="notice">
+        <strong>개인정보 처리 핵심 안내</strong>
+        <ul>
+          <li>별도의 회원가입이나 개발자 운영 사용자 계정을 요구하지 않습니다.</li>
+          <li>학생 이름, 학생 명단, 교실 좌석 배치 및 지목 기록은 기본적으로 기기 내부에서 처리됩니다.</li>
+          <li>개발자는 학생 정보를 수집하기 위한 별도의 외부 서버를 운영하지 않습니다.</li>
+          <li>광고 활성화 배포본은 Unity LevelPlay와 Meta Audience Network를 사용합니다.</li>
+          <li>최신 광고 구성은 배너 및 전면광고를 사용하며 보상형 광고를 포함하지 않습니다.</li>
+          <li>학생 이름 및 지목 기록은 광고 타기팅, 상업적 분석 또는 AI 모델 학습에 사용하지 않습니다.</li>
+          <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+          <li>연령 정보는 광고 타기팅, 마케팅, 프로파일링, 분석 또는 광고 수익 최적화에 사용하지 않습니다.</li>
+        </ul>
+      </div>
+
+      <div class="warning">
+        <strong>학생 개인정보 보호 안내</strong>
+        <p>
+          학생 명단에는 필요한 최소한의 정보만 입력하시기 바랍니다.
+          가능한 경우 학생의 실제 이름 대신 별명, 번호 또는
+          이용자가 관리하는 식별 명칭을 사용하는 것을 권장합니다.
+        </p>
+        <p>
+          주민등록번호, 주소, 연락처, 건강정보, 상담 기록,
+          성적 및 기타 불필요한 민감정보를 입력하지 마시기 바랍니다.
+        </p>
+      </div>
+    </article>
+
+    <article class="card toc-card">
+      <h2>목차</h2>
+      <ol class="toc">
+        <li><a href="#ko-1">앱에서 사용하는 정보</a></li>
+        <li><a href="#ko-2">앱 내 데이터</a></li>
+        <li><a href="#ko-3">광고 및 제3자 서비스</a></li>
+        <li><a href="#ko-4">광고 선택 및 동의</a></li>
+        <li><a href="#ko-5">정보의 공유 및 국외 처리</a></li>
+        <li><a href="#ko-6">데이터 보관 및 삭제</a></li>
+        <li><a href="#ko-7">데이터 보안 및 책임</a></li>
+        <li><a href="#ko-8">아동 및 학생 관련 개인정보</a></li>
+        <li><a href="#ko-9">외부 링크 및 웹페이지</a></li>
+        <li><a href="#ko-10">개인정보처리방침 변경</a></li>
+        <li><a href="#ko-11">개발자 및 문의 정보</a></li>
+      </ol>
+    </article>
+
+    <!-- 1. INFORMATION -->
+
+    <article class="card" id="ko-1">
+      <h2>1. 앱에서 사용하는 정보</h2>
+
+      <h3>1.1 직접 요구하지 않는 개인정보</h3>
+      <p>
+        앱은 별도의 회원가입, 로그인 또는 개발자 운영 사용자
+        계정 없이 기본 기능을 이용할 수 있도록 설계되었습니다.
+      </p>
+      <p>
+        개발자는 기본적인 학생 관리 및 랜덤 지목 기능을
+        제공하기 위해 다음 정보를 필수적으로 요구하지 않습니다.
+      </p>
+      <ul>
+        <li>이용자의 실제 이름, 이메일 주소 및 전화번호</li>
+        <li>거주지 주소 및 정확한 GPS 위치정보</li>
+        <li>정확한 생년월일 및 주민등록번호</li>
+        <li>신분증 및 신분증 사진</li>
+        <li>계정 비밀번호 및 로그인 인증정보</li>
+        <li>결제 카드 및 금융 계좌 정보</li>
+        <li>연락처, 문자 메시지 및 통화 기록</li>
+        <li>학생의 성적, 상담 기록 및 건강정보</li>
+        <li>학교의 공식 학적 정보 및 학생 인증정보</li>
+      </ul>
+
+      <h3>1.2 이용자가 직접 입력하는 학생 관련 정보</h3>
+      <p>
+        실제 지원되는 기능 및 이용자의 입력 내용에 따라
+        다음 정보가 기기 내부에서 처리되거나 저장될 수 있습니다.
+      </p>
+      <ul>
+        <li>학생 이름, 별명 또는 학생을 구분하기 위한 명칭</li>
+        <li>학생 명단 및 학생 관리 정보</li>
+        <li>교실 좌석 배치 및 좌석 위치 정보</li>
+        <li>학생별 좌석 배정 정보</li>
+        <li>저장된 교실 배치 정보</li>
+        <li>랜덤 학생 지목 결과</li>
+        <li>지원되는 지목 기록 및 관련 상태값</li>
+        <li>언어, 화면 및 기타 앱 환경설정</li>
+      </ul>
+
+      <p>
+        이러한 정보는 이용자가 요청한 학생 명단 관리,
+        무작위 학생 선택, 좌석 배치 및 기록 관리 기능을
+        수행하기 위해 사용됩니다.
+      </p>
+
+      <div class="notice">
+        <strong>학생 정보의 로컬 처리 원칙</strong>
+        <p>
+          학생 명단, 좌석 배치 및 지목 기록은 앱 기능을
+          제공하기 위해 기본적으로 이용자의 기기 내부에서
+          처리됩니다.
+        </p>
+        <p>
+          개발자는 이러한 학생 정보를 별도로 수집하거나
+          보관하기 위한 개발자 운영 서버를 운영하지 않으며,
+          학생 관련 데이터를 자체 서버로 자동 전송하지 않습니다.
+        </p>
+      </div>
+
+      <h3>1.3 학생 정보의 이용 목적 제한</h3>
+      <p>개발자는 학생 관련 정보를 다음 목적으로 사용하지 않습니다.</p>
+      <ul>
+        <li>광고 타기팅 및 맞춤 광고 선정</li>
+        <li>학생의 학업 성취도 또는 학습 능력에 대한 상업적 평가</li>
+        <li>학생의 성격, 행동 및 심리적 특성에 대한 상업적 분석</li>
+        <li>학생의 가정환경 및 경제적 상황에 대한 추론</li>
+        <li>학생의 관심사 및 소비 성향에 대한 분석</li>
+        <li>학생 또는 교사의 상업적 프로파일링</li>
+        <li>광고 수익 최적화</li>
+        <li>AI 모델 학습 또는 상업적인 데이터 상품 제작</li>
+      </ul>
+
+      <h3>1.4 광고 관련 정보</h3>
+      <p>
+        광고 활성화 배포본에서는 제3자 광고 서비스가
+        광고 제공, 성과 측정, 보안 및 부정행위 방지 등을 위해
+        광고 식별자, IP 주소, 기기 정보 및 관련 기술 정보를
+        처리할 수 있습니다.
+      </p>
+      <p>
+        이러한 정보는 적용 법령에 따라 개인정보에 해당할 수
+        있습니다. 자세한 처리 방식은 제3조에서 설명합니다.
+      </p>
+
+      <h3>1.5 연령 관련 정보</h3>
+      <p>
+        앱은 Google Play Age Signals API를 통해 제공되는
+        연령대, 연령 관련 상태 및 관련 신호를 법령 준수와
+        연령에 적합한 앱 이용 환경 제공에 필요한 범위에서
+        처리할 수 있습니다.
+      </p>
+      <p>
+        Google Play를 통한 연령 확인이 불가능한 경우에는
+        관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만
+        이용자에게 성인 여부에 대한 자체 확인을 요청할 수 있습니다.
+      </p>
+      <p>
+        개발자는 연령 확인을 위해 정확한 생년월일,
+        주민등록번호 또는 신분증을 직접 요구하지 않습니다.
+      </p>
+      <p>
+        이용자가 입력하는 학생 이름이나 학생 명단은 Google Play
+        Age Signals에서 제공하는 앱 이용자의 연령 관련 정보와
+        구분되며, 학생의 연령을 검증하기 위한 자료로 사용하지 않습니다.
+      </p>
+    </article>
+
+    <!-- 2. LOCAL APP DATA -->
+
+    <article class="card" id="ko-2">
+      <h2>2. 앱 내 데이터</h2>
+
+      <h3>2.1 기기 내부 저장 정보</h3>
+      <p>
+        앱은 지원되는 기능과 이용자의 설정에 따라 다음 정보를
+        기기 내부에 저장할 수 있습니다.
+      </p>
+      <ul>
+        <li>학생 명단 및 학생 관리 정보</li>
+        <li>교실 좌석 배치 및 저장된 배치 기록</li>
+        <li>학생 지목 결과 및 지목 기록</li>
+        <li>언어, 화면 및 기타 앱 환경설정</li>
+        <li>광고 표시 시각 및 빈도 관리에 필요한 상태값</li>
+        <li>연령 관련 보호 조치에 필요한 상태값</li>
+      </ul>
+      <p>
+        해당 정보는 앱 기능 제공, 기록 관리, 환경설정 유지 및
+        필요한 보호 조치에 사용됩니다.
+      </p>
+
+      <h3>2.2 오프라인 이용</h3>
+      <p>
+        기본적인 학생 명단 관리, 랜덤 지목 및 좌석 배치 기능은
+        인터넷 연결 없이도 이용할 수 있도록 설계되었습니다.
+      </p>
+      <p>
+        광고 제공, Google Play 관련 기능, 연령 확인 또는
+        외부 서비스 이용을 위해 인터넷 연결이 필요할 수 있습니다.
+      </p>
+
+      <h3>2.3 앱 권한 및 플랫폼 기능</h3>
+      <div class="table-wrapper" role="region" tabindex="0"
+           aria-label="앱 권한 및 이용 목적">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">권한 또는 기능</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>android.permission.INTERNET</code></td>
+              <td>광고 제공 및 필요한 플랫폼 통신</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+              <td>지원되는 네트워크 연결 상태 확인</td>
+            </tr>
+            <tr>
+              <td><code>com.google.android.gms.permission.AD_ID</code></td>
+              <td>관련 법령 및 정책에서 허용하는 광고 식별자 접근</td>
+            </tr>
+            <tr>
+              <td>앱 전용 저장소</td>
+              <td>학생 명단, 좌석 배치, 지목 기록 및 환경설정 관리</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        실제 권한 포함 여부와 이용 범위는 앱 버전,
+        Android 버전, SDK 구성 및 기기 설정에 따라 달라질 수 있습니다.
+      </p>
+      <p>
+        기본적인 학생 지목 및 좌석 배치 기능은 기기의 연락처,
+        통화 기록, 문자 메시지, 금융 계좌 또는 정확한 GPS 위치에
+        대한 접근을 필수적으로 요구하지 않습니다.
+      </p>
+
+      <h3>2.4 학생 정보 입력 시 주의사항</h3>
+      <p>
+        학생의 실제 이름은 다른 정보와 결합되어 개인을
+        식별할 수 있는 개인정보에 해당할 수 있습니다.
+      </p>
+      <p>
+        학생 이름이나 자유롭게 입력할 수 있는 항목에는
+        기능 제공과 관계없는 민감정보, 기밀정보 또는
+        다른 사람의 불필요한 개인정보를 입력하지 마시기 바랍니다.
+      </p>
+      <p>
+        학생 정보가 표시된 화면을 교실 프로젝터,
+        화면 공유 기능 또는 스크린샷을 통해 공개하는 경우
+        이용자는 공개 범위 및 열람 대상을 적절하게 관리해야 합니다.
+      </p>
+    </article>
+
+    <!-- 3. ADVERTISING -->
+
+    <article class="card" id="ko-3">
+      <h2>3. 광고 및 제3자 서비스</h2>
+
+      <h3>3.1 광고 서비스 구성</h3>
+      <p>
+        광고가 활성화된 배포본에서는 무료 서비스 운영과
+        지속적인 앱 관리를 위해 다음 서비스를 사용합니다.
+      </p>
+
+      <div class="service-box">
+        <strong>Unity LevelPlay</strong>
+        <p>
+          광고 미디에이션 플랫폼으로 사용되며 광고 요청,
+          광고 네트워크 연결, 광고 표시, 관리 및
+          광고 성과 보고 등을 지원합니다.
+        </p>
+      </div>
+
+      <div class="service-box">
+        <strong>Meta Audience Network</strong>
+        <p>
+          본 개정 방침에서 설명하는 최신 광고 구성의
+          단독 광고 제공 네트워크입니다.
+          배너 및 전면광고 제공, 광고 성과 측정,
+          보안 및 부정행위 방지 등을 지원합니다.
+        </p>
+      </div>
+
+      <h3>3.2 광고 유형 및 표시 방식</h3>
+      <ul>
+        <li>배너 광고</li>
+        <li>전면 광고</li>
+      </ul>
+      <p>
+        배너 광고는 앱에서 지원하는 광고 표시 영역에
+        제공될 수 있습니다.
+        전면광고는 지원되는 자연스러운 기능 전환 시점에
+        광고 표시 조건이 충족되는 경우 제공될 수 있습니다.
+      </p>
+      <p>
+        과도한 광고 노출을 줄이기 위한 최소 광고 표시 간격
+        및 빈도 제한이 적용될 수 있습니다.
+        해당 간격이 경과했다는 사실만으로 광고가
+        자동으로 표시되거나 반드시 표시되는 것은 아닙니다.
+      </p>
+      <p>
+        실제 광고 표시 여부는 광고 준비 상태, 네트워크 연결,
+        지원되는 표시 시점, 개인정보 보호 선택,
+        연령 관련 보호 조치 및 적용되는 요구사항에 따라
+        달라질 수 있습니다.
+      </p>
+
+      <div class="notice">
+        <strong>광고와 기본 기능의 분리</strong>
+        <p>
+          광고 요청이 실패하거나 광고가 준비되지 않거나
+          광고 기능이 제한되는 경우에도 관련 법령 및
+          플랫폼 이용 요건의 범위에서 다음 기능을
+          계속 이용할 수 있도록 설계되었습니다.
+        </p>
+        <ul>
+          <li>학생 명단 관리</li>
+          <li>랜덤 학생 지목</li>
+          <li>교실 좌석 배치</li>
+          <li>지원되는 배치 저장 및 관리</li>
+          <li>지원되는 지목 기록 확인 및 관리</li>
+          <li>앱 환경설정 변경</li>
+        </ul>
+        <p>
+          광고 시청은 기본적인 교실 관리 및 학생 지목 기능의
+          이용을 위한 필수 조건이 아닙니다.
+        </p>
+      </div>
+
+      <h3>3.3 광고 서비스에서 처리할 수 있는 정보</h3>
+      <div class="table-wrapper" role="region" tabindex="0"
+           aria-label="광고 관련 정보 유형">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">정보 유형</th>
+              <th scope="col">정보 예시</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>광고 식별자</td>
+              <td>Android 광고 ID 및 허용된 식별자</td>
+              <td>광고 제공, 성과 측정 및 빈도 관리</td>
+            </tr>
+            <tr>
+              <td>기기 정보</td>
+              <td>모델, 제조사, 운영체제 및 언어</td>
+              <td>서비스 운영 및 호환성</td>
+            </tr>
+            <tr>
+              <td>네트워크 정보</td>
+              <td>IP 주소 및 네트워크 연결 정보</td>
+              <td>광고 제공 및 보안</td>
+            </tr>
+            <tr>
+              <td>대략적인 지역</td>
+              <td>IP 주소 등을 통해 추정되는 지역</td>
+              <td>광고 및 서비스 운영</td>
+            </tr>
+            <tr>
+              <td>앱 정보</td>
+              <td>앱 식별자, 버전 및 SDK 정보</td>
+              <td>서비스 운영 및 호환성</td>
+            </tr>
+            <tr>
+              <td>광고 이벤트</td>
+              <td>광고 요청, 노출, 클릭 및 상호작용</td>
+              <td>광고 성과 측정</td>
+            </tr>
+            <tr>
+              <td>진단 정보</td>
+              <td>SDK 오류, 충돌 및 성능 정보</td>
+              <td>오류 해결 및 안정성 유지</td>
+            </tr>
+            <tr>
+              <td>보안 정보</td>
+              <td>비정상 활동 및 무효 트래픽</td>
+              <td>사기 및 부정행위 방지</td>
+            </tr>
+            <tr>
+              <td>개인정보 보호 선택</td>
+              <td>해당하는 경우 동의 및 처리 제한 상태</td>
+              <td>개인정보 보호 선택 반영</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        위 정보는 광고 서비스가 처리할 수 있는 정보의 예시입니다.
+        실제 정보 처리 범위는 SDK 버전, SDK 설정, 기기 환경,
+        이용 지역, 개인정보 보호 선택 및 적용 법령에 따라
+        달라질 수 있습니다.
+      </p>
+      <p>
+        IP 주소를 통해 추정되는 대략적인 지역 정보는
+        기기의 정확한 GPS 위치 또는 교실의 실제 물리적
+        위치에 직접 접근하는 것과 구분됩니다.
+      </p>
+
+      <h3>3.4 광고 정보의 이용 목적</h3>
+      <ul>
+        <li>광고 요청 및 광고 콘텐츠 제공</li>
+        <li>광고 표시 시점 및 빈도 관리</li>
+        <li>광고 성과 측정 및 보고</li>
+        <li>관련 법령에서 허용하는 광고 개인화</li>
+        <li>광고 사기 및 무효 트래픽 방지</li>
+        <li>서비스 보안 및 기술적 오류 진단</li>
+        <li>관련 법적 의무 이행</li>
+      </ul>
+
+      <p>
+        개발자는 광고 플랫폼에서 제공하는 일반적인 집계 광고
+        성과 및 수익 보고서를 확인할 수 있습니다.
+        해당 보고서를 학생 명단, 좌석 배치, 학생 지목 기록
+        또는 연령 정보와 결합하여 분석하지 않습니다.
+      </p>
+
+      <h3>3.5 학생 관련 정보의 광고 목적 사용 제한</h3>
+      <div class="notice">
+        <strong>학생 개인정보 보호 원칙</strong>
+        <p>개발자는 다음 정보를 광고 SDK에 직접 제공하지 않습니다.</p>
+        <ul>
+          <li>학생 이름, 별명 및 학생 명단</li>
+          <li>학생별 식별 명칭 및 학생 관리 기록</li>
+          <li>교실 좌석 배치 및 학생별 좌석 위치</li>
+          <li>랜덤 학생 지목 결과 및 지목 기록</li>
+          <li>학생별 지목 횟수 및 관련 기록의 구체적인 내용</li>
+          <li>이용자가 입력한 기타 학생 관련 정보</li>
+        </ul>
+        <p>
+          해당 정보는 광고 타기팅, 맞춤 광고 선정,
+          마케팅, 사용자 추적, 상업적인 학생 프로파일링,
+          학업 성취도 분석, 행동 분석 및 AI 모델 학습에
+          사용하지 않습니다.
+        </p>
+      </div>
+
+      <p>
+        일반적인 광고 빈도 관리를 위해 최근 광고 표시 시각,
+        광고 표시 횟수 및 지원되는 기능 전환 상태가
+        사용될 수 있습니다.
+      </p>
+      <p>
+        이러한 광고 관리는 특정 학생의 이름, 지목 여부,
+        지목 횟수 또는 학생의 학업 및 행동 특성을 분석하는
+        것과 구분됩니다.
+      </p>
+
+      <h3>3.6 연령 정보의 광고 목적 사용 제한</h3>
+      <p>
+        개발자는 Google Play Age Signals API에서 제공받은
+        연령 신호 및 앱에서 확인한 연령 상태를 Unity LevelPlay,
+        Meta Audience Network 또는 기타 광고 네트워크에
+        직접 전달하지 않습니다.
+      </p>
+      <p>
+        해당 연령 정보는 광고 타기팅, 맞춤 광고 선정,
+        마케팅, 사용자 추적, 프로파일링, 일반적인 이용 분석,
+        연령별 광고 수익 분석 또는 광고 수익 최적화에
+        사용하지 않습니다.
+      </p>
+
+      <h3>3.7 제3자 서비스 공식 개인정보처리방침</h3>
+
+      <div class="service-box">
+        <strong>Unity LevelPlay</strong>
+        <p>광고 미디에이션, 광고 관리 및 광고 성과 측정</p>
+        <ul>
+          <li><a href="https://unity.com/legal/privacy-policy"
+                 target="_blank" rel="noopener noreferrer">
+            Unity 개인정보처리방침
+          </a></li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+                 target="_blank" rel="noopener noreferrer">
+            Unity 게임 플레이어 및 앱 이용자 개인정보처리방침
+          </a></li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+                 target="_blank" rel="noopener noreferrer">
+            Unity 개인정보 보호 FAQ
+          </a></li>
+        </ul>
+      </div>
+
+      <div class="service-box">
+        <strong>Meta Audience Network</strong>
+        <p>광고 제공, 성과 측정, 보안 및 부정행위 방지</p>
+        <ul>
+          <li><a href="https://www.facebook.com/privacy/policy/"
+                 target="_blank" rel="noopener noreferrer">
+            Meta 개인정보처리방침
+          </a></li>
+          <li><a href="https://www.facebook.com/audiencenetwork/"
+                 target="_blank" rel="noopener noreferrer">
+            Meta Audience Network
+          </a></li>
+        </ul>
+      </div>
+
+      <div class="service-box">
+        <strong>Google Play 및 Android</strong>
+        <p>앱 배포, 업데이트, 플랫폼 기능 및 연령 관련 보호 조치</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy?hl=ko"
+                 target="_blank" rel="noopener noreferrer">
+            Google 개인정보처리방침
+          </a></li>
+          <li><a href="https://developer.android.com/google/play/age-signals/overview"
+                 target="_blank" rel="noopener noreferrer">
+            Google Play Age Signals API 공식 문서
+          </a></li>
+        </ul>
+      </div>
+
+      <h3>3.8 이전 버전 및 무광고 구성</h3>
+      <p>
+        이전에 배포된 앱 버전에서는 Google AdMob이
+        광고 제공을 위해 사용되었습니다.
+      </p>
+      <p>
+        본 개정 방침에서 설명하는 최신 광고 구성은
+        Unity LevelPlay를 통한 Meta Audience Network의
+        배너 및 전면광고를 사용합니다.
+        Google AdMob, Unity Ads, ironSource Ads,
+        Unity AdQuality 및 보상형 광고는 해당 최신
+        광고 구성에 포함되지 않습니다.
+      </p>
+      <p>
+        이전 버전을 계속 이용하는 경우 해당 버전에 포함된
+        서비스의 개인정보 처리 방식이 적용될 수 있습니다.
+      </p>
+      <p>
+        광고가 비활성화된 구성에서는 앱에서 직접 수행하는
+        광고 SDK 초기화 호출, 광고 요청 및 광고 표시를
+        제한하도록 설계될 수 있습니다.
+        실제 SDK 포함 여부, SDK 자체 초기화 및 네트워크
+        통신 범위는 해당 앱 버전의 기술적 구성에 따라
+        달라질 수 있습니다.
+      </p>
+    </article>
+
+    <!-- 4. PRIVACY CHOICES -->
+
+    <article class="card" id="ko-4">
+      <h2>4. 광고 선택 및 동의</h2>
+
+      <h3>4.1 광고 관련 개인정보 보호 선택</h3>
+      <p>
+        이용자는 Android 설정 및 광고 제공업체에서 제공하는
+        지원되는 개인정보 보호 기능을 이용할 수 있습니다.
+      </p>
+      <ul>
+        <li>Android 광고 ID 재설정 또는 삭제</li>
+        <li>지원되는 광고 개인화 설정 관리</li>
+        <li>광고 서비스 제공업체의 개인정보 보호 기능 이용</li>
+        <li>관련 법령에 따른 개인정보 처리 동의 철회</li>
+        <li>관련 법령에 따른 처리 거부 또는 제한</li>
+      </ul>
+      <p>
+        이용 가능한 설정은 Android 버전, 기기 환경,
+        이용 지역, SDK 구성 및 관련 법령에 따라 달라질 수 있습니다.
+      </p>
+      <p>
+        맞춤형 광고를 제한하더라도 모든 광고가 중단되는 것은
+        아닙니다. 관련 법령과 이용자의 개인정보 보호 선택에
+        따라 비개인화 광고 또는 제한된 광고가 제공될 수 있습니다.
+      </p>
+
+      <h3>4.2 개인정보 처리 동의</h3>
+      <p>
+        관련 법령 또는 플랫폼 요구사항에서 사전 동의,
+        개인정보 처리 거부 또는 별도의 보호 선택 절차를
+        요구하는 경우 해당 요구사항과 이용자의 선택이
+        존중되어야 합니다.
+      </p>
+      <p>
+        앱 설치, 앱 이용 또는 개인정보처리방침 게시만으로
+        관련 법령에서 요구하는 별도의 광고 관련 개인정보
+        처리 동의가 충족되는 것은 아닙니다.
+      </p>
+
+      <h3>4.3 연령 확인과 광고 동의의 구분</h3>
+      <p>
+        Google Play Age Signals API를 통한 연령 확인 또는
+        앱에서 수행하는 성인 여부 확인은 광고 관련 개인정보
+        처리 동의와 서로 구분되는 절차입니다.
+      </p>
+      <p>
+        앱 이용자가 성인으로 확인되었다는 사실만으로
+        광고 개인정보 처리에 필요한 법적 동의가 충족되거나,
+        입력된 학생 정보에 대한 처리 권한이 증명되는 것은 아닙니다.
+      </p>
+    </article>
+
+    <!-- 5. DATA SHARING -->
+
+    <article class="card" id="ko-5">
+      <h2>5. 정보의 공유 및 국외 처리</h2>
+
+      <h3>5.1 학생 관련 정보의 공유 제한</h3>
+      <p>
+        개발자는 학생 이름, 학생 명단, 교실 좌석 배치,
+        학생 지목 기록 및 직접 처리하는 개인정보를
+        판매하거나 임대하지 않습니다.
+      </p>
+      <p>
+        해당 정보를 광고주, 데이터 중개업체, 교육 관련
+        상업 서비스 또는 기타 제3자에게 광고 타기팅,
+        학생 평가, 상업적 프로파일링, AI 모델 학습 및
+        상업적인 데이터 상품 제작을 위해 제공하지 않습니다.
+      </p>
+
+      <h3>5.2 광고 서비스의 정보 처리 및 공유</h3>
+      <p>
+        Unity, Meta 및 관련 광고 기술 협력사는 광고 제공,
+        성과 측정, 서비스 운영, 보안 및 부정행위 방지 등을 위해
+        관련 기술 정보를 독립적으로 처리하거나 공유할 수 있습니다.
+      </p>
+      <p>
+        해당 정보 처리에는 각 제공업체의 개인정보처리방침,
+        이용약관 및 적용되는 법령이 적용됩니다.
+      </p>
+      <p>
+        일부 관할 지역에서는 광고 식별자 등의 제공이
+        법률상 개인정보의 판매, 공유 또는 타기팅 광고에
+        해당할 수 있으며, 관련 법령에 따른 처리 거부 및
+        제한 권리가 적용될 수 있습니다.
+      </p>
+
+      <h3>5.3 연령 정보의 제공 제한</h3>
+      <p>
+        개발자는 Google Play Age Signals 정보와 앱에서 확인한
+        연령 상태를 별도의 개발자 운영 서버로 전송하거나
+        광고 네트워크에 직접 제공하지 않습니다.
+      </p>
+      <p>
+        관련 법령에서 제공을 요구하는 경우를 제외하고
+        연령 신호를 다른 제3자에게 제공하지 않습니다.
+      </p>
+
+      <h3>5.4 이용자가 직접 공개하거나 공유한 정보</h3>
+      <p>
+        이용자가 학생 명단, 좌석 배치 또는 지목 기록이 표시된
+        화면을 캡처하거나 외부 앱에 직접 공유하는 경우
+        해당 정보가 기기의 다른 저장 위치 또는 외부 서비스에
+        저장될 수 있습니다.
+      </p>
+      <p>
+        이러한 이용자 주도의 정보 공개 또는 공유는
+        개발자가 학생 정보를 자체 서버에 수집하는 것과 구분됩니다.
+        외부 서비스의 정보 처리에는 해당 서비스의
+        개인정보처리방침 및 이용약관이 적용될 수 있습니다.
+      </p>
+
+      <h3>5.5 개인정보 국외 처리</h3>
+      <p>
+        Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는
+        이용자의 거주 국가 외부에서 관련 기술 정보를
+        처리할 수 있습니다.
+      </p>
+      <p>
+        구체적인 처리 국가, 국외 이전 방식, 보관 기간 및
+        보호 조치는 각 서비스 제공업체의 공식 개인정보 보호
+        자료를 참고하시기 바랍니다.
+      </p>
+      <p>
+        개발자는 학생 명단, 좌석 배치, 지목 기록 및
+        Google Play Age Signals 정보를 별도의 개발자 운영
+        서버에 저장하기 위해 국외로 전송하지 않습니다.
+      </p>
+      <p>
+        관련 법령에서 국외 이전에 대한 별도 고지,
+        동의 또는 기타 보호 조치를 요구하는 경우
+        해당 요구사항이 적용됩니다.
+      </p>
+
+      <h3>5.6 개인정보 처리의 법적 근거</h3>
+      <p>
+        개인정보의 처리 항목, 목적 및 적용 법령에 따라
+        이용자가 요청한 기능 제공, 법적 의무 이행,
+        법령에서 허용하는 정당한 이익 또는 이용자 동의가
+        처리의 법적 근거가 될 수 있습니다.
+      </p>
+      <p>
+        이용자가 학생 정보를 입력하고 관리하는 경우에는
+        해당 정보의 처리에 필요한 적절한 권한과 법적 근거를
+        확보해야 합니다.
+      </p>
+
+      <h3>5.7 적법한 정보 제공 요청</h3>
+      <p>
+        관련 법적 의무를 이행하기 위해 필요한 경우
+        개발자가 실제로 보유한 정보 중 필요한 범위의 정보를
+        관련 법령에 따라 처리하거나 제공할 수 있습니다.
+      </p>
+    </article>
+
+    <!-- 6. RETENTION AND DELETION -->
+
+    <article class="card" id="ko-6">
+      <h2>6. 데이터 보관 및 삭제</h2>
+
+      <h3>6.1 로컬 데이터 보관</h3>
+      <p>
+        학생 명단, 좌석 배치, 지목 기록 및 앱 환경설정은
+        앱 기능에 필요한 기간 또는 이용자가 삭제할 때까지
+        기기 내부에 저장될 수 있습니다.
+      </p>
+      <p>
+        이용자는 더 이상 필요하지 않은 학생 명단과 학급 관련
+        기록을 적절한 시점에 삭제하는 것을 권장합니다.
+      </p>
+
+      <h3>6.2 로컬 데이터 삭제 방법</h3>
+      <ul>
+        <li>지원되는 앱 내부 학생 명단 삭제 기능</li>
+        <li>지원되는 좌석 배치 삭제 또는 초기화 기능</li>
+        <li>지원되는 지목 기록 삭제 기능</li>
+        <li>지원되는 앱 환경설정 초기화 기능</li>
+        <li>Android 설정에서 앱 데이터 삭제</li>
+        <li>Android 설정에서 앱 캐시 삭제</li>
+        <li>앱 제거</li>
+      </ul>
+      <p>
+        실제 이용 가능한 삭제 기능은 앱 버전과 구현에 따라
+        달라질 수 있습니다.
+        캐시 삭제만으로 저장된 학생 명단, 지목 기록 및
+        환경설정이 모두 삭제되는 것은 아닙니다.
+      </p>
+      <p>
+        앱을 제거하면 일반적으로 앱 전용 저장소의 데이터가
+        삭제되지만 Android 백업 및 복원 설정에 따라
+        일부 데이터가 재설치 후 복원될 수 있습니다.
+      </p>
+
+      <h3>6.3 외부에 저장되거나 공개된 정보</h3>
+      <p>
+        이용자가 별도로 저장하거나 화면을 캡처하거나
+        외부 서비스에 공유한 학생 정보는 앱 데이터를
+        삭제하거나 앱을 제거하더라도 남아 있을 수 있습니다.
+      </p>
+      <p>
+        이러한 정보는 해당 저장 위치 또는 외부 서비스에서
+        별도로 삭제해야 할 수 있습니다.
+      </p>
+
+      <h3>6.4 연령 관련 정보 보관</h3>
+      <p>
+        연령 관련 정보의 처리는 법령 준수 및 연령에 적합한
+        이용 환경 제공에 필요한 범위와 기간으로 제한합니다.
+      </p>
+      <p>
+        연령 관련 보호 조치에 필요한 상태값은 기기 내부에
+        유지될 수 있으나 개발자는 별도의 외부 사용자 연령
+        데이터베이스를 운영하지 않습니다.
+      </p>
+
+      <h3>6.5 제3자 서비스의 정보 보관</h3>
+      <p>
+        Unity, Meta, Google 및 관련 서비스 제공업체가
+        독립적으로 처리하는 정보는 각 제공업체의
+        개인정보처리방침, 보관 정책 및 적용 법령에 따라
+        보관되거나 삭제될 수 있습니다.
+      </p>
+      <p>
+        앱 데이터를 삭제하거나 앱을 제거하더라도
+        제3자 서비스가 이미 보유한 정보까지 자동으로
+        삭제되는 것은 아닙니다.
+      </p>
+
+      <h3>6.6 사용자 계정 및 데이터 복구</h3>
+      <p>
+        앱은 별도의 개발자 운영 사용자 계정을 생성하지
+        않으므로 독립적인 계정 삭제 절차를 제공하지 않습니다.
+      </p>
+      <p>
+        개발자는 학생 명단이나 좌석 배치 기록을 저장하는
+        별도의 서버를 운영하지 않으므로 삭제되거나 손실된
+        로컬 데이터를 개발자 서버에서 직접 복구할 수 없습니다.
+      </p>
+
+      <h3>6.7 이용자의 개인정보 보호 권리</h3>
+      <p>
+        이용자 및 해당 개인정보의 정보주체는 적용되는
+        개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.
+      </p>
+      <ul>
+        <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+        <li>개인정보 정정 및 삭제 요청</li>
+        <li>개인정보 처리 제한 또는 반대</li>
+        <li>동의에 근거한 개인정보 처리 동의 철회</li>
+        <li>해당하는 경우 개인정보 이동 요청</li>
+        <li>해당하는 경우 판매, 공유 및 타기팅 광고에 대한 거부</li>
+        <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+      </ul>
+      <p>
+        구체적인 권리 및 행사 방법은 정보주체의 지역,
+        연령 및 적용 법령에 따라 달라질 수 있습니다.
+      </p>
+      <p>
+        개발자가 보유하지 않는 기기 내부 학생 명단은
+        개발자가 원격으로 열람하거나 삭제할 수 없습니다.
+        해당 정보를 입력하고 관리하는 이용자 또는 교육기관을
+        통해 로컬 데이터의 정정이나 삭제가 필요할 수 있습니다.
+      </p>
+      <p>
+        개발자가 실제로 처리하는 개인정보에 관한 권리 행사는
+        제11조의 개발자 연락처를 이용하시기 바랍니다.
+        제3자 서비스가 독립적으로 처리하는 정보는 각 제공업체의
+        공식 개인정보 보호 절차를 참고할 수 있습니다.
+      </p>
+      <p>
+        이러한 안내는 관련 법령에 따른 개발자의 개인정보
+        보호 의무를 배제하지 않습니다.
+      </p>
+    </article>
+
+    <!-- 7. SECURITY AND RESPONSIBILITY -->
+
+    <article class="card" id="ko-7">
+      <h2>7. 데이터 보안 및 서비스 이용 안내</h2>
+
+      <h3>7.1 개인정보 보호 및 보안 조치</h3>
+      <p>
+        개발자는 불필요한 개인정보 처리와 권한 요청을
+        최소화하고 앱에서 처리되는 정보의 성격에 적합한
+        합리적인 기술적 및 관리적 보호 조치를
+        유지하기 위해 노력합니다.
+      </p>
+      <p>
+        로컬 데이터는 Android 앱 전용 저장소,
+        접근 제어 기능 및 기타 지원되는 보안 기능을
+        이용하여 관리될 수 있습니다.
+      </p>
+      <p>
+        어떠한 전자 저장 방식, 기기, 소프트웨어 또는
+        네트워크 환경도 완전한 보안을 보장할 수 없습니다.
+      </p>
+
+      <h3>7.2 교실 환경에서의 개인정보 보호</h3>
+      <div class="warning">
+        <strong>학생 정보 관리 시 주의사항</strong>
+        <ul>
+          <li>필요한 최소한의 학생 정보만 입력하시기 바랍니다.</li>
+          <li>가능한 경우 실제 이름 대신 별명 또는 번호를 사용하시기 바랍니다.</li>
+          <li>공용 기기에서 학생 명단이 무단으로 열람되지 않도록 관리하시기 바랍니다.</li>
+          <li>프로젝터 또는 화면 공유 시 학생 개인정보의 공개 범위를 확인하시기 바랍니다.</li>
+          <li>사용 목적이 종료된 학생 명단과 지목 기록은 적절하게 삭제하시기 바랍니다.</li>
+          <li>기기 잠금 및 운영체제 보안 업데이트를 유지하시기 바랍니다.</li>
+        </ul>
+      </div>
+
+      <h3>7.3 랜덤 지목 및 좌석 배치의 기술적 한계</h3>
+      <p>
+        본 앱은 일반적인 무작위 선택 로직과 지원되는
+        좌석 배치 기능을 제공하는 교육 보조 유틸리티입니다.
+      </p>
+      <p>
+        결과는 이용자가 입력한 학생 명단, 선택 조건,
+        앱 설정, 지원되는 알고리즘 및 기기 환경에 따라
+        달라질 수 있습니다.
+      </p>
+      <p>
+        개발자는 모든 상황에서 학생별 지목 횟수가
+        완전히 동일하거나 모든 좌석 배치 결과가
+        특정 교육적 목적에 적합하다는 점을 보장하지 않습니다.
+      </p>
+      <p>
+        앱은 전문적인 통계 검증, 공식적인 학생 평가,
+        교육적 적합성 평가 또는 공정성 인증 서비스를
+        제공하지 않습니다.
+      </p>
+
+      <h3>7.4 학생 평가 및 의사결정</h3>
+      <p>
+        랜덤 지목 결과와 좌석 배치 결과는 교실 운영을
+        지원하기 위한 참고 정보입니다.
+      </p>
+      <p>
+        앱의 결과를 학생의 학업 능력, 성격, 행동 특성,
+        교육적 가치 또는 심리적 상태에 대한
+        공식적인 평가로 해석하지 마시기 바랍니다.
+      </p>
+      <p>
+        학생의 성적, 징계, 진학, 교육 기회 또는 기타
+        중요한 권리에 영향을 미치는 결정을 본 앱의
+        무작위 선택 결과만으로 수행하지 않는 것을 권장합니다.
+      </p>
+
+      <h3>7.5 독립적인 서비스 및 비제휴</h3>
+      <p>
+        Random Student Picker는 JCraft Studio가 독립적으로
+        개발한 일반적인 교실 운영 보조 유틸리티입니다.
+      </p>
+      <p>
+        별도로 명시된 경우를 제외하고 특정 학교,
+        교육청, 교육부, 정부기관 또는 교육 서비스 제공업체를
+        대표하거나 이들과 공식적으로 제휴된 서비스가 아닙니다.
+      </p>
+      <p>
+        본 앱은 공식 학적 관리 시스템, 학교 행정 시스템,
+        학생 평가 시스템 또는 교육기관의 공식 인증 서비스를
+        대체하지 않습니다.
+      </p>
+
+      <h3>7.6 저작권 및 지식재산권</h3>
+      <p>
+        개발자가 독자적으로 제작한 프로그램 코드,
+        사용자 인터페이스, 디자인, 아이콘, 그래픽 및
+        설명 콘텐츠에 관한 권리는 JCraft Studio 또는
+        정당한 권리자에게 귀속됩니다.
+      </p>
+      <p>
+        관련 법령 또는 적용 라이선스에서 허용하는 경우를
+        제외하고 자체 제작 콘텐츠의 무단 복제, 재배포 및
+        상업적 이용은 지식재산권 침해에 해당할 수 있습니다.
+      </p>
+      <p>
+        개발자는 이용자가 입력한 학생 명단, 좌석 배치,
+        지목 기록 및 기타 이용자 생성 데이터에 대해
+        별도의 소유권을 주장하지 않습니다.
+      </p>
+      <p>
+        일반적인 무작위 선택 방식, 교실 좌석 배치 개념 및
+        학생 관리 방식 자체에 대한 독점권을 주장하지 않습니다.
+      </p>
+      <p>
+        Flutter, Android, Google Play, Unity,
+        Unity LevelPlay, Meta 및 기타 제3자 기술과 상표는
+        각 정당한 권리자에게 귀속되며 적용되는 라이선스를 따릅니다.
+      </p>
+
+      <h3>7.7 개발자의 책임 범위</h3>
+      <p>
+        본 앱은 관련 법령에서 허용하는 범위에서 현재 제공되는
+        상태 및 이용 가능한 상태를 기준으로 제공됩니다.
+      </p>
+      <p>
+        개발자는 모든 기기에서 앱이 오류 없이 작동하거나
+        모든 지목 결과와 좌석 배치가 특정 교육적 목적에
+        적합하다는 점을 보장하지 않습니다.
+      </p>
+      <p>
+        잘못된 학생 정보 입력, 선택 조건 설정 오류,
+        데이터 손실, 결과에 대한 잘못된 해석,
+        이용자의 부적절한 정보 공개 또는 기술적 오류로
+        발생한 손해에 관한 책임은 적용 법령 및
+        구체적인 발생 원인에 따라 판단됩니다.
+      </p>
+      <p>
+        본 개인정보처리방침의 어떠한 내용도 관련 법령상
+        제한하거나 배제할 수 없는 개발자의 책임,
+        개인정보 보호 의무 또는 정보주체의 강행법규상
+        권리를 제한하거나 면제하지 않습니다.
+      </p>
+    </article>
+
+    <!-- 8. CHILDREN AND STUDENT PRIVACY -->
+
+    <article class="card" id="ko-8">
+      <h2>8. 아동 및 학생 관련 개인정보</h2>
+
+      <h3>8.1 앱의 이용 대상 및 서비스 성격</h3>
+      <p>
+        본 앱은 교사, 교육 관계자 및 기타 이용자가
+        교실이나 교육 환경에서 사용할 수 있는 일반적인
+        교실 운영 보조 도구입니다.
+      </p>
+      <p>
+        앱에서 관리되는 학생에는 아동 또는 미성년자가
+        포함될 수 있습니다.
+        앱을 실제로 사용하는 이용자와 명단에 등록되는
+        학생은 서로 다른 정보주체일 수 있습니다.
+      </p>
+      <p>
+        실제 대상 이용자층, 콘텐츠 등급, 배포 지역,
+        Google Play 가족 정책 및 관련 법령에 따라
+        추가적인 보호 요건이 적용될 수 있습니다.
+      </p>
+
+      <h3>8.2 학생 개인정보 입력 및 관리</h3>
+      <p>
+        학생 관련 정보를 입력하는 이용자는 해당 정보를
+        사용할 적절한 권한을 보유해야 하며,
+        적용되는 개인정보 보호, 교육 및 데이터 보호 관련
+        법령과 소속 기관의 규정을 준수해야 합니다.
+      </p>
+      <p>
+        필요한 경우 학생 본인, 보호자 또는 교육기관의
+        적절한 동의나 승인을 받아야 합니다.
+      </p>
+      <p>
+        개발자는 이용자가 실제로 학생 정보를 입력할
+        권한을 보유하고 있는지 독립적으로 인증하거나
+        학교의 공식 학생 정보를 검증하는 서비스를
+        제공하지 않습니다.
+      </p>
+
+      <div class="notice">
+        <strong>학생과 앱 이용자의 연령 정보 구분</strong>
+        <p>
+          Google Play Age Signals API에서 제공하는 정보는
+          앱을 이용하는 Google Play 사용자와 관련된
+          연령 신호이며, 학생 명단에 등록된 개별 학생의
+          연령 정보가 아닙니다.
+        </p>
+        <p>
+          앱 이용자의 성인 여부 확인은 등록된 학생의 연령,
+          학생 정보 처리 권한 또는 보호자 동의를
+          확인하는 수단으로 사용되지 않습니다.
+        </p>
+      </div>
+
+      <h3>8.3 Google Play Age Signals API</h3>
+      <p>
+        앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경
+        제공을 위해 Google Play Age Signals API를
+        이용할 수 있습니다.
+      </p>
+      <p>
+        Google Play에서 제공하는 연령대, 연령 관련 상태
+        및 관련 신호는 해당 목적에 필요한 범위에서
+        이용자의 기기 내부에서 처리됩니다.
+      </p>
+      <p>
+        연령 신호의 제공 여부 및 내용은 이용 지역,
+        Google Play 계정 상태, 플랫폼 설정 및
+        적용 법령에 따라 달라질 수 있습니다.
+      </p>
+
+      <h3>8.4 연령 확인 및 보호 조치</h3>
+      <p>
+        앱은 관련 법령과 플랫폼 요구사항에서 허용하는
+        범위에서 미성년자 보호를 위한 연령 관련 보호 조치를
+        적용하도록 설계되었습니다.
+      </p>
+      <p>
+        앱 이용자가 만 18세 미만으로 확인되거나
+        연령 확인이 필요한 상황에서 확인을 완료하지 못한
+        경우에는 해당 보호 조치가 적용되는 동안
+        다음 동작을 제한하도록 설계되었습니다.
+      </p>
+      <ul>
+        <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+        <li>배너 및 전면광고 요청</li>
+        <li>배너 및 전면광고 표시</li>
+      </ul>
+      <p>
+        연령 확인이 진행 중이거나, 연령 신호를 받을 수 없거나,
+        확인 과정에서 오류가 발생하는 경우에도 필요한
+        보호 조치가 적용되도록 설계되었습니다.
+      </p>
+      <p>
+        Google Play를 통한 연령 확인이 불가능한 경우에는
+        관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만
+        이용자에게 성인 여부에 대한 자체 확인을 요청할 수 있습니다.
+      </p>
+      <p>
+        자체 확인은 관련 법령에서 별도로 요구하는
+        연령 검증이나 보호자 승인 절차를 대체하지 않습니다.
+      </p>
+      <p>
+        연령 확인이 요구되지 않는 이용 환경에서의 광고 제공
+        여부는 관련 법령, 플랫폼 요구사항 및 앱의
+        보호 설정에 따라 결정될 수 있습니다.
+      </p>
+
+      <div class="notice">
+        <strong>광고 제한 시 기본 기능 유지</strong>
+        <p>
+          연령 확인이 완료되지 않았거나 광고 기능이 제한되는
+          경우에도 관련 법령 및 플랫폼 이용 요건의 범위에서
+          학생 명단 관리, 랜덤 지목, 교실 좌석 배치 및
+          지원되는 기록 관리 기능을 계속 이용할 수 있도록
+          설계되었습니다.
+        </p>
+        <p>
+          이러한 보호 조치는 앱의 콘텐츠 등급,
+          법적 이용 가능 연령 또는 플랫폼 이용 자격을
+          변경하지 않습니다.
+        </p>
+      </div>
+
+      <h3>8.5 연령 관련 정보의 목적 외 사용 금지</h3>
+
+      <div class="notice">
+        <strong>Google Play Age Signals 정보 처리 원칙</strong>
+        <p>
+          개발자는 Google Play Age Signals API를 통해 제공받은
+          연령 관련 정보를 관련 법령 준수 및 연령에 적합한
+          앱 이용 환경 제공을 위한 목적으로만 처리하며,
+          그 밖의 목적으로 사용하지 않습니다.
+        </p>
+        <p>
+          연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준
+          또는 수익화 최적화 자료로 사용하지 않습니다.
+        </p>
+        <p>
+          연령 관련 보호 조치는 관련 법령 및 Google Play의
+          적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.
+        </p>
+      </div>
+
+      <ul>
+        <li>정확한 생년월일, 주민등록번호 또는 신분증을 연령 확인 목적으로 직접 수집하지 않습니다.</li>
+        <li>연령 신호를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+        <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+        <li>연령 신호 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+        <li>법령에서 요구하는 경우를 제외하고 연령 신호를 다른 제3자에게 제공하지 않습니다.</li>
+        <li>광고 타기팅 또는 맞춤 광고 선정에 사용하지 않습니다.</li>
+        <li>마케팅, 사용자 추적 또는 사용자 프로파일링에 사용하지 않습니다.</li>
+        <li>일반적인 서비스 분석, 행동 분석 또는 이용 통계에 사용하지 않습니다.</li>
+        <li>연령별 광고 수익, 광고 클릭률 또는 광고 성과 분석에 사용하지 않습니다.</li>
+        <li>광고 배치, 광고 빈도 또는 광고 수익성의 상업적인 최적화에 사용하지 않습니다.</li>
+        <li>연령 정보를 판매, 임대하거나 상업적인 데이터 상품으로 제공하지 않습니다.</li>
+        <li>연령 정보와 학생 이름, 학생 명단, 교실 좌석 배치 또는 지목 기록을 결합하여 상업적인 프로파일을 생성하지 않습니다.</li>
+        <li>연령 정보를 이용하여 학생의 학업 성취도, 성격, 행동, 심리적 특성 또는 경제적 상황을 상업적으로 분석하지 않습니다.</li>
+        <li>연령 정보를 이용하여 교사 또는 학생의 소비 성향과 광고 반응 가능성을 분석하지 않습니다.</li>
+        <li>연령 정보를 이용하여 학생별 지목 확률, 좌석 배치 결과 또는 지목 기록을 상업적인 목적으로 변경하거나 조작하지 않습니다.</li>
+        <li>연령 정보를 이용하여 학생의 실제 연령이나 신원을 추론하는 별도의 데이터베이스를 생성하지 않습니다.</li>
+        <li>연령 정보를 AI 모델 학습 또는 상업적인 데이터 상품 제작에 사용하지 않습니다.</li>
+        <li>연령 정보를 이용자의 법적 신원, 교사 자격, 학생 정보 관리 권한 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+        <li>법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 처리를 제한합니다.</li>
+      </ul>
+
+      <h3>8.6 보호자 및 법정대리인</h3>
+      <p>
+        부모 또는 법정대리인은 Android 및 Google Play에서
+        제공하는 보호자 설정과 이용 제한 기능을 이용할 수 있습니다.
+      </p>
+      <p>
+        아동 또는 미성년자의 개인정보가 부적절하게 처리되었다고
+        판단하는 경우 제11조의 개발자 연락처를 통해 문의할 수 있습니다.
+      </p>
+      <p>
+        학생 정보가 교사 또는 다른 이용자의 기기에 저장되어
+        있는 경우 해당 정보의 입력 및 관리 권한을 가진
+        이용자 또는 교육기관을 통해 정정이나 삭제를
+        요청해야 할 수 있습니다.
+      </p>
+      <p>
+        개발자는 관련 법령 및 적용되는 절차에 따라
+        필요한 보호 및 삭제 조치를 검토합니다.
+      </p>
+
+      <h3>8.7 교육기관의 개인정보 보호 요구사항</h3>
+      <p>
+        학교 및 교육기관은 학생 관련 개인정보의 처리에
+        적용되는 현지 법령, 내부 보안 규정, 교육기관의
+        승인 절차 및 정보보호 요구사항을 고려해야 합니다.
+      </p>
+      <p>
+        본 앱은 학생 정보를 기기 내부에서 처리하는 일반적인
+        교육 보조 도구이며 특정 교육기관의 보안 인증이나
+        특정 국가의 교육 개인정보 보호 법령에 대한
+        공식 준수 인증을 제공하는 서비스가 아닙니다.
+      </p>
+
+      <h3>8.8 관련 공식 안내</h3>
+      <ul>
+        <li><a href="https://policies.google.com/privacy?hl=ko"
+               target="_blank" rel="noopener noreferrer">
           Google 개인정보처리방침
-        </a>
-      </li>
+        </a></li>
+        <li><a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank" rel="noopener noreferrer">
+          Google Play Age Signals API 공식 문서
+        </a></li>
+      </ul>
+    </article>
 
-      <li>
-        <a
-          href="https://policies.google.com/technologies/partner-sites?hl=ko"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Google 서비스를 사용하는 앱에서 Google이 정보를 사용하는 방법
-        </a>
-      </li>
-    </ul>
+    <!-- 9. EXTERNAL LINKS -->
 
+    <article class="card" id="ko-9">
+      <h2>9. 외부 링크 및 개인정보처리방침 웹페이지</h2>
 
-    <h2>4. 광고 선택 및 동의</h2>
+      <h3>9.1 외부 광고 및 플랫폼 서비스</h3>
+      <p>
+        제3자 광고 또는 지원되는 Google Play 관련 기능을 통해
+        외부 웹사이트나 앱으로 이동할 수 있습니다.
+      </p>
+      <p>
+        외부 서비스의 콘텐츠 및 개인정보 처리 방식에는
+        해당 서비스 운영자의 개인정보처리방침,
+        이용약관 및 관련 법령이 적용될 수 있습니다.
+      </p>
+      <p>
+        외부 광고 또는 링크는 개발자의 공식적인 추천,
+        인증, 품질 보증 또는 제휴 관계를 의미하지 않습니다.
+      </p>
+      <p>
+        이용자는 외부 서비스에 학생 명단, 학생의 개인정보,
+        연락처 또는 결제정보 등을 제공하기 전에 해당 서비스의
+        신뢰성과 개인정보 처리 방식을 확인하시기 바랍니다.
+      </p>
 
+      <h3>9.2 개인정보처리방침 웹페이지</h3>
+      <p>
+        본 웹페이지는 이용자가 선택한 한국어 또는 영어
+        표시 언어를 기억하기 위해 브라우저의 Local Storage를
+        사용할 수 있습니다.
+      </p>
+      <p>
+        저장되는 언어 설정은 표시 언어 유지 목적으로만 사용하며
+        광고 타기팅, 이용자 추적, 사용자 프로파일링 또는
+        상업적 분석에 사용하지 않습니다.
+      </p>
+      <p>
+        본 HTML 자체에는 별도의 광고 또는 이용자 추적용
+        분석 스크립트가 포함되어 있지 않습니다.
+        이용자는 브라우저의 사이트 데이터 삭제 기능을 이용하여
+        저장된 언어 설정을 제거할 수 있습니다.
+      </p>
+      <p>
+        다만 웹페이지를 제공하는 호스팅 서비스는 페이지 제공,
+        서비스 안정성 및 보안을 위해 IP 주소와
+        접속 관련 기술 정보를 독립적으로 처리할 수 있습니다.
+      </p>
+    </article>
+
+    <!-- 10. POLICY CHANGES -->
+
+    <article class="card" id="ko-10">
+      <h2>10. 개인정보처리방침의 변경</h2>
+
+      <p>
+        본 개인정보처리방침은 다음 변경사항을 반영하기 위해
+        개정될 수 있습니다.
+      </p>
+      <ul>
+        <li>개인정보 보호 및 교육 관련 법령 변경</li>
+        <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+        <li>학생 명단 관리 및 랜덤 지목 기능 변경</li>
+        <li>교실 좌석 배치 및 기록 저장 방식 변경</li>
+        <li>광고 SDK, 광고 네트워크 및 광고 유형 변경</li>
+        <li>연령 관련 정보 처리 및 보호 조치 변경</li>
+        <li>앱 권한 및 외부 서비스 구성 변경</li>
+      </ul>
+      <p>
+        개정된 개인정보처리방침은 본 페이지에 게시하고
+        최종 수정일을 갱신합니다.
+        관련 법령에서 요구하는 경우 중요한 변경사항에 대한
+        추가 안내 또는 동의 절차가 제공됩니다.
+      </p>
+      <p>
+        향후 사용자 계정, 클라우드 동기화,
+        학생 명단의 외부 저장, 원격 교실 관리,
+        AI 기반 학생 분석 또는 추가적인 개인정보 처리
+        기능이 도입되는 경우 실제 처리 방식에 맞게
+        본 방침을 검토하고 갱신합니다.
+      </p>
+      <p>
+        실제 개인정보 처리 방식, 광고 SDK 구성,
+        연령 관련 보호 조치 또는 앱 권한이 변경되는 경우
+        Google Play 데이터 보안 공개 내용도
+        실제 앱 구성에 맞게 검토하고 갱신합니다.
+      </p>
+
+      <div class="service-box">
+        <strong>개정 이력</strong>
+        <p>이전 수정일: 2026년 9월 17일</p>
+        <p><strong>최종 수정일: 2026년 12월 7일</strong></p>
+      </div>
+
+      <p>
+        본 개정은 Unity LevelPlay 및 Meta Audience Network
+        광고 구성, Google Play Age Signals API,
+        학생 개인정보 보호, 아동 및 미성년자 보호,
+        데이터 삭제 및 이용자의 개인정보 보호 권리에 관한
+        내용을 반영합니다.
+      </p>
+    </article>
+
+    <!-- 11. DEVELOPER CONTACT -->
+
+    <article class="card" id="ko-11">
+      <h2>11. 개발자 및 문의 정보</h2>
+
+      <div class="service-box">
+        <strong>개발자 정보</strong>
+        <p>개발자: JCraft Studio</p>
+        <p>앱 이름: Random Student Picker (학생 랜덤 지목기)</p>
+        <p>
+          개인정보 관련 문의, 권리 행사 및 삭제 요청은
+          본 앱의 Google Play 스토어 등록정보에 게시된
+          개발자 연락처를 이용하시기 바랍니다.
+        </p>
+        <p>
+          Google Play 스토어 → 해당 앱 상세 페이지 →
+          앱 지원 또는 개발자 연락처
+        </p>
+      </div>
+
+      <p>다음 사항에 관한 문의를 제출할 수 있습니다.</p>
+      <ul>
+        <li>개인정보처리방침 관련 문의</li>
+        <li>개인정보 처리 및 삭제 요청</li>
+        <li>학생 및 아동 관련 개인정보 보호</li>
+        <li>학생 명단 및 좌석 배치 관리</li>
+        <li>랜덤 지목 및 기록 관리 관련 오류</li>
+        <li>광고 관련 개인정보 보호</li>
+        <li>연령 관련 정보 및 보호 조치</li>
+        <li>개인정보 보호 권리 행사</li>
+        <li>저작권 및 지식재산권 관련 문의</li>
+      </ul>
+
+      <p>
+        이용자가 문의 과정에서 자발적으로 제공하는 연락처,
+        문의 내용 및 첨부파일은 문의 대응과 관련 법적 의무
+        이행에 필요한 범위와 기간 동안 처리될 수 있습니다.
+      </p>
+      <p>
+        문의 과정에서 직접 제공된 정보는 일반적인 앱 내부
+        로컬 데이터 처리와 구분되며 광고 타기팅,
+        상업적 프로파일링, 학생 평가 또는 AI 모델 학습에
+        사용하지 않습니다.
+      </p>
+
+      <div class="warning">
+        <strong>문의 시 학생 개인정보 보호</strong>
+        <p>
+          실제 학생 명단, 학생의 연락처, 주민등록번호,
+          건강정보, 성적, 상담 기록 및 기타 불필요한
+          학생 개인정보를 개발자에게 전송하지 마시기 바랍니다.
+        </p>
+        <p>
+          앱 오류를 설명하기 위해 스크린샷을 전달하는 경우
+          학생 이름을 가리거나 가상의 학생 명단을 사용하는
+          것을 권장합니다.
+        </p>
+      </div>
+
+      <p class="small">
+        본 개인정보처리방침은 앱의 정보 처리 방식에 관한
+        투명성을 제공하기 위한 문서이며 관련 법령에서
+        보장하는 정보주체의 권리를 제한하지 않습니다.
+      </p>
+
+      <a href="#top" class="top-link">페이지 위로 이동</a>
+    </article>
+  </section>
+
+  <!-- ========================================= -->
+  <!-- ENGLISH PRIVACY POLICY                    -->
+  <!-- ========================================= -->
+
+  <section id="content-en" lang="en"
+           aria-label="English Privacy Policy">
+
+    <article class="card">
+      <h2>Privacy Policy</h2>
+
+      <p>
+        JCraft Studio (the "Developer", "we", "us", or "our")
+        independently develops and operates Random Student Picker
+        (the "App") and respects the privacy of its users.
+      </p>
+      <p>
+        The App is a general-purpose classroom management and
+        educational support utility providing student management,
+        random student selection, classroom seating arrangements,
+        saved layouts, and selection history.
+      </p>
+
+      <div class="notice">
+        <strong>Privacy Summary</strong>
+        <ul>
+          <li>No separate registration or Developer-operated user account is required.</li>
+          <li>Student names, student lists, seating arrangements, and selection records are primarily processed locally.</li>
+          <li>The Developer does not operate a separate external server to collect student information.</li>
+          <li>Advertising-enabled releases use Unity LevelPlay and Meta Audience Network.</li>
+          <li>The current advertising configuration uses banner and interstitial ads without rewarded ads.</li>
+          <li>Student names and selection records are not used for advertising targeting, commercial analysis, or AI model training.</li>
+          <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+          <li>Age information is not used for advertising targeting, marketing, profiling, analytics, or advertising revenue optimization.</li>
+        </ul>
+      </div>
+
+      <div class="warning">
+        <strong>Student Privacy Notice</strong>
+        <p>
+          Users should enter only the minimum student information
+          necessary for the requested functionality.
+          Where possible, use nicknames, numbers, or locally
+          managed identifiers instead of actual student names.
+        </p>
+        <p>
+          Avoid entering government identification numbers,
+          addresses, contact details, health information,
+          counseling records, grades, or other unnecessary
+          sensitive information.
+        </p>
+      </div>
+    </article>
+
+    <article class="card toc-card">
+      <h2>Contents</h2>
+      <ol class="toc">
+        <li><a href="#en-1">Information Used by the App</a></li>
+        <li><a href="#en-2">Local App Data</a></li>
+        <li><a href="#en-3">Advertising and Third-Party Services</a></li>
+        <li><a href="#en-4">Advertising Choices and Consent</a></li>
+        <li><a href="#en-5">Sharing and International Processing</a></li>
+        <li><a href="#en-6">Data Retention and Deletion</a></li>
+        <li><a href="#en-7">Data Security and Responsibility</a></li>
+        <li><a href="#en-8">Children's and Student Privacy</a></li>
+        <li><a href="#en-9">External Links and Webpage</a></li>
+        <li><a href="#en-10">Policy Changes</a></li>
+        <li><a href="#en-11">Developer and Contact Information</a></li>
+      </ol>
+    </article>
+
+    <!-- 1. INFORMATION -->
+
+    <article class="card" id="en-1">
+      <h2>1. Information Used by the App</h2>
+
+      <h3>1.1 Information Not Directly Required</h3>
+      <p>
+        The App is designed to provide core functionality without
+        separate registration, login, or Developer-operated accounts.
+      </p>
+      <p>
+        The Developer does not require the following information
+        to provide core student management and random selection features:
+      </p>
+      <ul>
+        <li>Users' real names, email addresses, and telephone numbers.</li>
+        <li>Residential addresses and precise GPS locations.</li>
+        <li>Exact dates of birth and government identification numbers.</li>
+        <li>Identity documents or photographs of identity documents.</li>
+        <li>Account passwords and authentication credentials.</li>
+        <li>Payment card and financial account information.</li>
+        <li>Contacts, text messages, and call history.</li>
+        <li>Student grades, counseling records, and health information.</li>
+        <li>Official school enrollment and student authentication records.</li>
+      </ul>
+
+      <h3>1.2 Student Information Entered by Users</h3>
+      <p>
+        Depending on supported functionality and user inputs,
+        the following information may be processed or stored locally:
+      </p>
+      <ul>
+        <li>Student names, nicknames, or identifiers used to distinguish students.</li>
+        <li>Student lists and student management information.</li>
+        <li>Classroom seating arrangements and seat positions.</li>
+        <li>Individual student seat assignments.</li>
+        <li>Saved classroom layouts.</li>
+        <li>Random student selection results.</li>
+        <li>Supported selection histories and related state information.</li>
+        <li>Language, display, and other App preferences.</li>
+      </ul>
+      <p>
+        Such information is used to perform requested student
+        management, random selection, seating arrangement,
+        and record management functionality.
+      </p>
+
+      <div class="notice">
+        <strong>Local Processing of Student Information</strong>
+        <p>
+          Student lists, seating arrangements, and selection records
+          are primarily processed on the user's device to provide
+          requested App functionality.
+        </p>
+        <p>
+          The Developer does not operate a separate server to
+          collect or store such student information and does not
+          automatically transmit these records to its own server.
+        </p>
+      </div>
+
+      <h3>1.3 Restrictions on Use of Student Information</h3>
+      <p>The Developer does not use student information for:</p>
+      <ul>
+        <li>Advertising targeting or personalized advertisement selection.</li>
+        <li>Commercial assessment of academic achievement or learning ability.</li>
+        <li>Commercial analysis of personality, behavior, or psychological characteristics.</li>
+        <li>Inference of family circumstances or economic conditions.</li>
+        <li>Analysis of student interests or consumer preferences.</li>
+        <li>Commercial profiling of students or teachers.</li>
+        <li>Advertising revenue optimization.</li>
+        <li>AI model training or commercial data product development.</li>
+      </ul>
+
+      <h3>1.4 Advertising-Related Information</h3>
+      <p>
+        Third-party advertising services in advertising-enabled
+        releases may process advertising identifiers, IP addresses,
+        device information, and related technical information
+        for ad delivery, measurement, security, and fraud prevention.
+      </p>
+      <p>
+        Such information may constitute personal information
+        under applicable laws. See Section 3 for further details.
+      </p>
+
+      <h3>1.5 Age-Related Information</h3>
+      <p>
+        The App may process age ranges, age-related status,
+        and related signals supplied through the Google Play
+        Age Signals API to the extent necessary for legal
+        compliance and age-appropriate App experiences.
+      </p>
+      <p>
+        Where Google Play age confirmation is unavailable,
+        self-reported adult confirmation may be requested only
+        where permitted by applicable laws and platform requirements.
+      </p>
+      <p>
+        The Developer does not directly request exact dates of birth,
+        government identification numbers, or identity documents
+        for age confirmation.
+      </p>
+      <p>
+        Student names and lists entered by users are distinct
+        from age-related information concerning the App user
+        supplied through Google Play Age Signals.
+        Student records are not used to verify students' ages.
+      </p>
+    </article>
+
+    <!-- 2. LOCAL DATA -->
+
+    <article class="card" id="en-2">
+      <h2>2. Local App Data</h2>
+
+      <h3>2.1 Locally Stored Information</h3>
+      <p>
+        Depending on supported functionality and user preferences,
+        the following information may be stored locally:
+      </p>
+      <ul>
+        <li>Student lists and student management information.</li>
+        <li>Classroom seating arrangements and saved layouts.</li>
+        <li>Student selection results and selection histories.</li>
+        <li>Language, display, and other App preferences.</li>
+        <li>Advertising display times and frequency-control state.</li>
+        <li>Status information necessary for age-related safeguards.</li>
+      </ul>
+      <p>
+        Such information is used for App functionality,
+        record management, preference maintenance,
+        and necessary protective measures.
+      </p>
+
+      <h3>2.2 Offline Use</h3>
+      <p>
+        Core student management, random selection,
+        and classroom seating features are designed
+        to operate without an internet connection.
+      </p>
+      <p>
+        Internet connectivity may be required for advertising,
+        Google Play features, age confirmation,
+        or access to external services.
+      </p>
+
+      <h3>2.3 App Permissions and Platform Features</h3>
+      <div class="table-wrapper" role="region" tabindex="0"
+           aria-label="App permissions and purposes">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Permission or Feature</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>android.permission.INTERNET</code></td>
+              <td>Advertising and necessary platform communications.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+              <td>Supported network connectivity checks.</td>
+            </tr>
+            <tr>
+              <td><code>com.google.android.gms.permission.AD_ID</code></td>
+              <td>Advertising identifier access where permitted.</td>
+            </tr>
+            <tr>
+              <td>App-specific storage</td>
+              <td>Managing student lists, seating arrangements, selection histories, and preferences.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Actual permission inclusion and usage may vary according
+        to App versions, Android versions, SDK configurations,
+        and device settings.
+      </p>
+      <p>
+        Core selection and seating functionality does not require
+        access to contacts, call history, text messages,
+        financial accounts, or precise GPS locations.
+      </p>
+
+      <h3>2.4 Precautions When Entering Student Information</h3>
+      <p>
+        Actual student names may constitute personal information
+        capable of identifying individuals when combined
+        with other information.
+      </p>
+      <p>
+        Users should avoid entering unnecessary sensitive,
+        confidential, or third-party personal information into
+        student names or other free-form fields.
+      </p>
+      <p>
+        When displaying student information through classroom
+        projectors, screen sharing, or screenshots,
+        users should appropriately manage the scope of disclosure
+        and the intended audience.
+      </p>
+    </article>
+
+    <!-- 3. ADVERTISING -->
+
+    <article class="card" id="en-3">
+      <h2>3. Advertising and Third-Party Services</h2>
+
+      <h3>3.1 Advertising Configuration</h3>
+      <p>
+        Advertising-enabled releases use the following services
+        to support free App operation and ongoing maintenance.
+      </p>
+
+      <div class="service-box">
+        <strong>Unity LevelPlay</strong>
+        <p>
+          Unity LevelPlay is used as the advertising mediation
+          platform and supports ad requests, network integration,
+          advertisement display, management, and reporting.
+        </p>
+      </div>
+
+      <div class="service-box">
+        <strong>Meta Audience Network</strong>
+        <p>
+          Meta Audience Network is the sole configured advertising
+          delivery network described in this revised Privacy Policy.
+          It supports banner and interstitial advertising,
+          performance measurement, security, and fraud prevention.
+        </p>
+      </div>
+
+      <h3>3.2 Advertising Formats and Display</h3>
+      <ul>
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
+      </ul>
+      <p>
+        Banner advertisements may appear in supported advertising
+        areas. Interstitial advertisements may appear at supported
+        natural functional transitions when relevant display
+        conditions are satisfied.
+      </p>
+      <p>
+        Minimum advertising intervals and frequency restrictions
+        may be applied to reduce excessive advertising.
+        Expiration of an interval does not automatically trigger
+        or guarantee an advertisement.
+      </p>
+      <p>
+        Actual advertisement availability may depend on ad readiness,
+        network connectivity, supported display opportunities,
+        privacy choices, age-related safeguards,
+        and applicable requirements.
+      </p>
+
+      <div class="notice">
+        <strong>Separation of Advertising and Core Features</strong>
+        <p>
+          If advertising requests fail, advertisements are unavailable,
+          or advertising is restricted, the following functionality
+          is designed to remain available, subject to applicable
+          laws and platform eligibility requirements:
+        </p>
+        <ul>
+          <li>Student list management.</li>
+          <li>Random student selection.</li>
+          <li>Classroom seating arrangements.</li>
+          <li>Supported layout saving and management.</li>
+          <li>Supported selection history management.</li>
+          <li>App preference management.</li>
+        </ul>
+        <p>
+          Viewing advertisements is not a prerequisite
+          for using core classroom management and student
+          selection functionality.
+        </p>
+      </div>
+
+      <h3>3.3 Information Processed by Advertising Services</h3>
+      <div class="table-wrapper" role="region" tabindex="0"
+           aria-label="Advertising data categories">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Examples</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Advertising identifiers</td>
+              <td>Android Advertising ID and permitted identifiers</td>
+              <td>Ad delivery, measurement, and frequency management</td>
+            </tr>
+            <tr>
+              <td>Device information</td>
+              <td>Model, manufacturer, operating system, and language</td>
+              <td>Operations and compatibility</td>
+            </tr>
+            <tr>
+              <td>Network information</td>
+              <td>IP addresses and connectivity information</td>
+              <td>Ad delivery and security</td>
+            </tr>
+            <tr>
+              <td>Approximate location</td>
+              <td>Region inferred from IP information</td>
+              <td>Advertising and service operations</td>
+            </tr>
+            <tr>
+              <td>Application information</td>
+              <td>App identifiers, versions, and SDK information</td>
+              <td>Operations and compatibility</td>
+            </tr>
+            <tr>
+              <td>Advertising events</td>
+              <td>Requests, impressions, clicks, and interactions</td>
+              <td>Advertising measurement</td>
+            </tr>
+            <tr>
+              <td>Diagnostics</td>
+              <td>SDK errors, crashes, and performance information</td>
+              <td>Troubleshooting and stability</td>
+            </tr>
+            <tr>
+              <td>Security information</td>
+              <td>Suspicious activity and invalid traffic</td>
+              <td>Fraud and abuse prevention</td>
+            </tr>
+            <tr>
+              <td>Privacy choices</td>
+              <td>Consent and processing restriction status, where applicable</td>
+              <td>Respecting privacy choices</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        These are examples of information that advertising services
+        may process. Actual processing may vary according to SDK
+        versions, configurations, device environments, geographic
+        regions, privacy choices, and applicable laws.
+      </p>
+      <p>
+        Approximate location inferred from IP addresses is distinct
+        from direct access to precise GPS location or the actual
+        physical location of a classroom.
+      </p>
+
+      <h3>3.4 Advertising Processing Purposes</h3>
+      <ul>
+        <li>Requesting and delivering advertisements.</li>
+        <li>Managing advertising timing and frequency.</li>
+        <li>Measuring and reporting advertising performance.</li>
+        <li>Advertising personalization where legally permitted.</li>
+        <li>Preventing advertising fraud and invalid traffic.</li>
+        <li>Service security and technical diagnostics.</li>
+        <li>Compliance with applicable legal obligations.</li>
+      </ul>
+      <p>
+        The Developer may access ordinary aggregated advertising
+        performance and revenue reports.
+        Such reports are not combined with student lists,
+        seating arrangements, selection records,
+        or age-related information for analysis.
+      </p>
+
+      <h3>3.5 Restrictions on Advertising Use of Student Information</h3>
+      <div class="notice">
+        <strong>Protection of Student Personal Information</strong>
+        <p>The Developer does not directly provide the following information to advertising SDKs:</p>
+        <ul>
+          <li>Student names, nicknames, and student lists.</li>
+          <li>Individual student identifiers and management records.</li>
+          <li>Classroom seating arrangements and individual seat positions.</li>
+          <li>Random student selection results and histories.</li>
+          <li>Specific contents of individual selection counts and related records.</li>
+          <li>Other student-related information entered by users.</li>
+        </ul>
+        <p>
+          Such information is not used for advertising targeting,
+          personalized advertisement selection, marketing, tracking,
+          commercial student profiling, academic performance analysis,
+          behavioral analysis, or AI model training.
+        </p>
+      </div>
+      <p>
+        Ordinary advertising state information, including recent
+        ad display times, display counts, and supported functional
+        transition states, may be used for frequency management.
+      </p>
+      <p>
+        Such advertising management is distinct from analyzing
+        specific student names, selection results, individual
+        selection counts, academic characteristics, or behavior.
+      </p>
+
+      <h3>3.6 Restrictions on Advertising Use of Age Information</h3>
+      <p>
+        Google Play Age Signals information and age-related status
+        confirmed within the App are not directly provided to
+        Unity LevelPlay, Meta Audience Network, or other ad networks.
+      </p>
+      <p>
+        Such information is not used for advertising targeting,
+        personalized advertisement selection, marketing, tracking,
+        profiling, general analytics, age-based advertising
+        revenue analysis, or advertising revenue optimization.
+      </p>
+
+      <h3>3.7 Official Third-Party Privacy Resources</h3>
+
+      <div class="service-box">
+        <strong>Unity LevelPlay</strong>
+        <p>Advertising mediation, management, and performance measurement.</p>
+        <ul>
+          <li><a href="https://unity.com/legal/privacy-policy"
+                 target="_blank" rel="noopener noreferrer">
+            Unity Privacy Policy
+          </a></li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+                 target="_blank" rel="noopener noreferrer">
+            Unity Game Player and App User Privacy Policy
+          </a></li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+                 target="_blank" rel="noopener noreferrer">
+            Unity Privacy FAQ
+          </a></li>
+        </ul>
+      </div>
+
+      <div class="service-box">
+        <strong>Meta Audience Network</strong>
+        <p>Ad delivery, measurement, security, and fraud prevention.</p>
+        <ul>
+          <li><a href="https://www.facebook.com/privacy/policy/"
+                 target="_blank" rel="noopener noreferrer">
+            Meta Privacy Policy
+          </a></li>
+          <li><a href="https://www.facebook.com/audiencenetwork/"
+                 target="_blank" rel="noopener noreferrer">
+            Meta Audience Network
+          </a></li>
+        </ul>
+      </div>
+
+      <div class="service-box">
+        <strong>Google Play and Android</strong>
+        <p>App distribution, updates, platform functionality, and age-related safeguards.</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy"
+                 target="_blank" rel="noopener noreferrer">
+            Google Privacy Policy
+          </a></li>
+          <li><a href="https://developer.android.com/google/play/age-signals/overview"
+                 target="_blank" rel="noopener noreferrer">
+            Google Play Age Signals API Documentation
+          </a></li>
+        </ul>
+      </div>
+
+      <h3>3.8 Previous Versions and Advertising-Disabled Releases</h3>
+      <p>
+        Previously distributed App versions used Google AdMob
+        for advertising delivery.
+      </p>
+      <p>
+        The current advertising configuration described in this
+        revised Privacy Policy uses Meta Audience Network
+        through Unity LevelPlay for banner and interstitial ads.
+        Google AdMob, Unity Ads, ironSource Ads,
+        Unity AdQuality, and rewarded advertisements
+        are not included in this current advertising configuration.
+      </p>
+      <p>
+        Users continuing to use previous versions may remain
+        subject to the information processing practices
+        of services included in those versions.
+      </p>
+      <p>
+        Advertising-disabled configurations may be designed to
+        restrict application-initiated advertising SDK initialization,
+        ad requests, and ad displays.
+        Actual SDK inclusion, independent SDK initialization,
+        and network communications depend on the technical
+        configuration of the relevant App version.
+      </p>
+    </article>
+
+    <!-- 4. PRIVACY CHOICES -->
+
+    <article class="card" id="en-4">
+      <h2>4. Advertising Choices and Consent</h2>
+
+      <h3>4.1 Advertising Privacy Choices</h3>
+      <p>
+        Users may manage supported privacy choices through
+        Android settings and available advertising provider controls.
+      </p>
+      <ul>
+        <li>Resetting or deleting the Android Advertising ID.</li>
+        <li>Managing supported advertising personalization settings.</li>
+        <li>Using advertising provider privacy controls.</li>
+        <li>Withdrawing consent where applicable.</li>
+        <li>Exercising applicable opt-out or restriction rights.</li>
+      </ul>
+      <p>
+        Available controls may depend on Android versions,
+        device environments, geographic regions,
+        SDK configurations, and applicable laws.
+      </p>
+      <p>
+        Restricting personalized advertisements does not necessarily
+        disable all advertising. Non-personalized or limited
+        advertisements may continue where permitted by
+        applicable laws and user choices.
+      </p>
+
+      <h3>4.2 Privacy Consent</h3>
+      <p>
+        Where prior consent, opt-out mechanisms, or separate
+        privacy choices are required by applicable laws
+        or platform requirements, those requirements
+        and user choices must be respected.
+      </p>
+      <p>
+        Installation or use of the App, or publication of this
+        Privacy Policy, does not itself satisfy separate
+        legally required advertising consent procedures.
+      </p>
+
+      <h3>4.3 Age Confirmation and Advertising Consent</h3>
+      <p>
+        Age confirmation through Google Play Age Signals or
+        self-reported adult confirmation within the App
+        is separate from advertising-related privacy consent.
+      </p>
+      <p>
+        Confirmation that an App user is an adult does not
+        satisfy separate legally required advertising consent
+        or establish authority to process student information.
+      </p>
+    </article>
+
+    <!-- 5. SHARING -->
+
+    <article class="card" id="en-5">
+      <h2>5. Sharing and International Data Processing</h2>
+
+      <h3>5.1 Restrictions on Sharing Student Information</h3>
+      <p>
+        The Developer does not sell or rent student names,
+        student lists, classroom seating arrangements,
+        selection histories, or personal information
+        directly processed by the Developer.
+      </p>
+      <p>
+        Such information is not provided to advertisers,
+        data brokers, commercial educational services,
+        or other third parties for advertising targeting,
+        student assessment, commercial profiling,
+        AI model training, or commercial data product development.
+      </p>
+
+      <h3>5.2 Advertising Provider Processing and Sharing</h3>
+      <p>
+        Unity, Meta, and related advertising technology partners
+        may independently process or share relevant technical
+        information for ad delivery, measurement, operations,
+        security, and fraud prevention.
+      </p>
+      <p>
+        Such processing is subject to their respective
+        privacy policies, terms, and applicable laws.
+      </p>
+      <p>
+        In certain jurisdictions, disclosure of advertising
+        identifiers or similar information may constitute
+        a sale, sharing, or targeted advertising under applicable law.
+        Relevant opt-out and processing restriction rights may apply.
+      </p>
+
+      <h3>5.3 Age Information Disclosure Restrictions</h3>
+      <p>
+        The Developer does not transmit Google Play Age Signals
+        information or age-related status confirmed within the App
+        to a separate Developer-operated server or directly
+        provide it to advertising networks.
+      </p>
+      <p>
+        Age signals are not disclosed to other third parties
+        except where required by applicable law.
+      </p>
+
+      <h3>5.4 User-Initiated Disclosure or Sharing</h3>
+      <p>
+        If users capture screenshots or independently share
+        screens displaying student lists, seating arrangements,
+        or selection records, such information may be stored
+        elsewhere on the device or in external services.
+      </p>
+      <p>
+        Such user-initiated disclosure is distinct from the
+        Developer collecting student information on its own server.
+        External services may be governed by their respective
+        privacy policies and terms of service.
+      </p>
+
+      <h3>5.5 International Data Processing</h3>
+      <p>
+        Unity, Meta, Google, and related global service providers
+        may process relevant technical information outside
+        users' countries of residence.
+      </p>
+      <p>
+        Information regarding processing locations,
+        international transfer arrangements, retention periods,
+        and safeguards may be available through the respective
+        providers' official privacy resources.
+      </p>
+      <p>
+        The Developer does not internationally transmit student
+        lists, seating arrangements, selection histories,
+        or Google Play Age Signals information for storage
+        on a separate Developer-operated server.
+      </p>
+      <p>
+        Where applicable laws require separate international
+        transfer notices, consent, or other safeguards,
+        those requirements apply.
+      </p>
+
+      <h3>5.6 Legal Bases for Processing</h3>
+      <p>
+        Depending on the information, processing purposes,
+        and applicable laws, legal bases may include providing
+        requested functionality, compliance with legal obligations,
+        legally permitted legitimate interests, or user consent.
+      </p>
+      <p>
+        Users entering and managing student information must have
+        appropriate authority and a lawful basis for processing
+        that information.
+      </p>
+
+      <h3>5.7 Lawful Information Requests</h3>
+      <p>
+        Where necessary to comply with legal obligations,
+        information actually possessed by the Developer may be
+        processed or disclosed to the necessary extent
+        under applicable law.
+      </p>
+    </article>
+
+    <!-- 6. RETENTION AND DELETION -->
+
+    <article class="card" id="en-6">
+      <h2>6. Data Retention and Deletion</h2>
+
+      <h3>6.1 Local Data Retention</h3>
+      <p>
+        Student lists, seating arrangements, selection histories,
+        and App preferences may remain on the user's device
+        for as long as necessary for App functionality
+        or until deleted by the user.
+      </p>
+      <p>
+        Users are encouraged to delete student lists and classroom
+        records when they are no longer necessary.
+      </p>
+
+      <h3>6.2 Local Data Deletion Methods</h3>
+      <ul>
+        <li>Supported in-app student list deletion features.</li>
+        <li>Supported seating arrangement deletion or reset features.</li>
+        <li>Supported selection history deletion features.</li>
+        <li>Supported App preference reset functionality.</li>
+        <li>Clearing App data through Android settings.</li>
+        <li>Clearing App cache through Android settings.</li>
+        <li>Uninstalling the App.</li>
+      </ul>
+      <p>
+        Actual deletion features may depend on the App version
+        and implementation.
+        Clearing cache alone may not remove all student lists,
+        selection records, or preferences.
+      </p>
+      <p>
+        Uninstalling the App generally removes private App storage,
+        although some information may be restored through
+        Android backup and restoration settings.
+      </p>
+
+      <h3>6.3 Externally Stored or Disclosed Information</h3>
+      <p>
+        Student information independently saved, captured
+        in screenshots, or shared through external services
+        may remain after App data is cleared or the App is uninstalled.
+      </p>
+      <p>
+        Such information may need to be deleted separately
+        from its respective storage location or external service.
+      </p>
+
+      <h3>6.4 Age Information Retention</h3>
+      <p>
+        Processing of age-related information is limited to
+        the scope and duration necessary for legal compliance
+        and age-appropriate App experiences.
+      </p>
+      <p>
+        Status information necessary for age-related safeguards
+        may be maintained locally.
+        The Developer does not operate a separate external
+        user age database.
+      </p>
+
+      <h3>6.5 Third-Party Data Retention</h3>
+      <p>
+        Information independently processed by Unity, Meta,
+        Google, and related providers is retained and deleted
+        according to their respective privacy policies,
+        retention practices, and applicable laws.
+      </p>
+      <p>
+        Clearing App data or uninstalling the App does not
+        necessarily delete information already retained
+        by third-party services.
+      </p>
+
+      <h3>6.6 User Accounts and Data Recovery</h3>
+      <p>
+        Because the App does not create Developer-operated
+        user accounts, no separate account deletion procedure
+        is provided.
+      </p>
+      <p>
+        Because the Developer does not operate a separate
+        server for storing student lists or seating records,
+        deleted or lost local data cannot be directly recovered
+        from a Developer-operated server.
+      </p>
+
+      <h3>6.7 Privacy Rights</h3>
+      <p>
+        Depending on applicable privacy laws,
+        users and relevant data subjects may have rights to:
+      </p>
+      <ul>
+        <li>Request information about and access to personal data processing.</li>
+        <li>Request correction or deletion of personal information.</li>
+        <li>Restrict or object to processing.</li>
+        <li>Withdraw consent where processing relies on consent.</li>
+        <li>Request data portability where applicable.</li>
+        <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+        <li>Submit complaints to competent privacy authorities.</li>
+      </ul>
+      <p>
+        Specific rights and procedures may depend on the
+        data subject's region, age, and applicable laws.
+      </p>
+      <p>
+        The Developer cannot remotely access or delete student
+        lists stored on devices that it does not possess.
+        Correction or deletion of such local data may require
+        contacting the user or educational institution
+        responsible for entering and managing the information.
+      </p>
+      <p>
+        Requests concerning personal information actually processed
+        by the Developer may be submitted using the contact
+        information in Section 11.
+        Users may consult providers' official privacy procedures
+        regarding information independently processed by those providers.
+      </p>
+      <p>
+        This does not exclude privacy protection obligations
+        imposed on the Developer by applicable laws.
+      </p>
+    </article>
+
+    <!-- 7. SECURITY AND RESPONSIBILITY -->
+
+    <article class="card" id="en-7">
+      <h2>7. Data Security and Service Notices</h2>
+
+      <h3>7.1 Privacy Protection and Security</h3>
+      <p>
+        The Developer makes reasonable efforts to minimize
+        unnecessary personal information processing and permissions
+        and maintain technical and administrative safeguards
+        appropriate to the nature of information handled by the App.
+      </p>
+      <p>
+        Local data may be managed using Android app-specific storage,
+        access controls, and other supported security mechanisms.
+      </p>
+      <p>
+        No electronic storage method, device, software,
+        or network environment can guarantee complete security.
+      </p>
+
+      <h3>7.2 Privacy Protection in Classroom Environments</h3>
+      <div class="warning">
+        <strong>Student Information Management Precautions</strong>
+        <ul>
+          <li>Enter only the minimum student information necessary.</li>
+          <li>Use nicknames or numbers instead of actual names where possible.</li>
+          <li>Prevent unauthorized access to student lists on shared devices.</li>
+          <li>Review information exposure when using projectors or screen sharing.</li>
+          <li>Delete student lists and selection records when no longer needed.</li>
+          <li>Maintain device locks and operating system security updates.</li>
+        </ul>
+      </div>
+
+      <h3>7.3 Technical Limitations of Random Selection and Seating</h3>
+      <p>
+        The App is an educational support utility providing
+        general randomized selection logic and supported
+        seating arrangement functionality.
+      </p>
+      <p>
+        Results may depend on entered student lists,
+        selection conditions, App preferences,
+        supported algorithms, and device environments.
+      </p>
+      <p>
+        The Developer does not guarantee that every student
+        will be selected an identical number of times under
+        all circumstances or that every seating result is
+        suitable for a particular educational purpose.
+      </p>
+      <p>
+        The App does not provide professional statistical
+        verification, official student assessment,
+        educational suitability evaluation, or fairness certification.
+      </p>
+
+      <h3>7.4 Student Assessment and Decision-Making</h3>
+      <p>
+        Random selection and seating results are reference
+        information intended to assist classroom operations.
+      </p>
+      <p>
+        App results should not be interpreted as official
+        assessments of students' academic ability, personality,
+        behavior, educational value, or psychological characteristics.
+      </p>
+      <p>
+        Decisions affecting grades, disciplinary measures,
+        admissions, educational opportunities, or other
+        important student rights should not be based solely
+        on the App's randomized selection results.
+      </p>
+
+      <h3>7.5 Independent Service and Non-Affiliation</h3>
+      <p>
+        Random Student Picker is an independently developed
+        classroom support utility provided by JCraft Studio.
+      </p>
+      <p>
+        Unless expressly stated, the App does not represent
+        and is not officially affiliated with any school,
+        education authority, ministry of education,
+        government organization, or educational service provider.
+      </p>
+      <p>
+        The App does not replace official student information
+        systems, school administration systems,
+        student assessment systems, or institutional certification services.
+      </p>
+
+      <h3>7.6 Copyright and Intellectual Property</h3>
+      <p>
+        Rights in independently created software code,
+        user interfaces, designs, icons, graphics,
+        and explanatory materials belong to JCraft Studio
+        or their respective lawful rights holders.
+      </p>
+      <p>
+        Unauthorized reproduction, redistribution,
+        or commercial use of original materials may infringe
+        intellectual property rights unless permitted by
+        applicable laws or relevant licenses.
+      </p>
+      <p>
+        The Developer does not claim separate ownership of
+        student lists, seating arrangements, selection histories,
+        or other user-generated data.
+      </p>
+      <p>
+        The Developer does not claim exclusive ownership of
+        general random selection methods, classroom seating concepts,
+        or general student management methods themselves.
+      </p>
+      <p>
+        Flutter, Android, Google Play, Unity, Unity LevelPlay,
+        Meta, and other third-party technologies and trademarks
+        remain the property of their respective lawful rights holders
+        and are subject to applicable licenses.
+      </p>
+
+      <h3>7.7 Developer Liability</h3>
+      <p>
+        To the extent permitted by applicable law, the App is
+        provided on an "as is" and "as available" basis.
+      </p>
+      <p>
+        The Developer does not guarantee error-free operation
+        on every device or suitability of all selection and
+        seating results for every educational purpose.
+      </p>
+      <p>
+        Responsibility for losses arising from incorrect student
+        information, selection settings, data loss,
+        incorrect interpretation of results, inappropriate
+        information disclosure, or technical errors
+        is determined by applicable law and the circumstances involved.
+      </p>
+      <p>
+        Nothing in this Privacy Policy excludes or restricts
+        Developer liability, privacy protection obligations,
+        or mandatory data subject rights that cannot lawfully
+        be restricted or excluded.
+      </p>
+    </article>
+
+    <!-- 8. CHILDREN AND STUDENT PRIVACY -->
+
+    <article class="card" id="en-8">
+      <h2>8. Children's and Student Privacy</h2>
+
+      <h3>8.1 Intended Use and Nature of the App</h3>
+      <p>
+        The App is a general classroom support utility that
+        may be used by teachers, education personnel,
+        and other users in classroom or educational environments.
+      </p>
+      <p>
+        Students managed within the App may include children
+        or minors. The actual App user and students entered
+        into a student list may be different data subjects.
+      </p>
+      <p>
+        Additional safeguards may apply according to the
+        actual target audience, content rating, distribution
+        regions, Google Play Families policies,
+        and applicable laws.
+      </p>
+
+      <h3>8.2 Entry and Management of Student Information</h3>
+      <p>
+        Users entering student information must have appropriate
+        authority to use that information and comply with
+        applicable privacy, educational, and data protection
+        requirements and relevant institutional rules.
+      </p>
+      <p>
+        Appropriate consent or authorization from students,
+        parents, guardians, or educational institutions
+        must be obtained where required.
+      </p>
+      <p>
+        The Developer does not independently certify users'
+        authority to enter student information or verify
+        official school student records.
+      </p>
+
+      <div class="notice">
+        <strong>Distinction Between Student Information and App User Age</strong>
+        <p>
+          Information supplied through the Google Play Age Signals
+          API concerns the Google Play user accessing the App.
+          It does not provide the ages of individual students
+          entered into student lists.
+        </p>
+        <p>
+          Confirmation of an App user's adult status does not
+          establish the ages of registered students,
+          authority to process student information,
+          or parental consent.
+        </p>
+      </div>
+
+      <h3>8.3 Google Play Age Signals API</h3>
+      <p>
+        The App may use the Google Play Age Signals API
+        to support legal compliance and age-appropriate
+        App experiences.
+      </p>
+      <p>
+        Age ranges, age-related status, and related signals
+        supplied by Google Play are processed locally
+        to the extent necessary for these purposes.
+      </p>
+      <p>
+        Signal availability and contents may depend on geographic
+        regions, Google Play account status, platform settings,
+        and applicable laws.
+      </p>
+
+      <h3>8.4 Age Confirmation and Protective Measures</h3>
+      <p>
+        The App is designed to apply age-related safeguards
+        for underage users to the extent permitted by
+        applicable laws and platform requirements.
+      </p>
+      <p>
+        When an App user is identified as under 18,
+        or required age confirmation cannot be completed,
+        the App is designed to restrict the following
+        while applicable safeguards remain in effect:
+      </p>
+      <ul>
+        <li>Application-initiated advertising SDK initialization calls.</li>
+        <li>Banner and interstitial advertisement requests.</li>
+        <li>Banner and interstitial advertisement displays.</li>
+      </ul>
+      <p>
+        Necessary safeguards are also designed to apply
+        while age confirmation is pending, when age signals
+        are unavailable, or when an age confirmation error occurs.
+      </p>
+      <p>
+        Where Google Play age confirmation is unavailable,
+        self-reported adult confirmation may be requested
+        only where permitted by applicable laws
+        and platform requirements.
+      </p>
+      <p>
+        Self-reported confirmation does not replace legally
+        required age verification or parental approval procedures.
+      </p>
+      <p>
+        Advertising availability in environments where age
+        confirmation is not required may depend on applicable laws,
+        platform requirements, and the App's protective settings.
+      </p>
+
+      <div class="notice">
+        <strong>Core Functionality During Advertising Restrictions</strong>
+        <p>
+          When age confirmation is incomplete or advertising
+          is restricted, supported student list management,
+          random selection, seating arrangements, and record
+          management features are designed to remain available,
+          subject to applicable laws and platform eligibility requirements.
+        </p>
+        <p>
+          These safeguards do not change the App's content rating,
+          legal minimum age, or platform eligibility requirements.
+        </p>
+      </div>
+
+      <h3>8.5 Purpose Limitation of Age Information</h3>
+
+      <div class="notice">
+        <strong>Google Play Age Signals Processing Principles</strong>
+        <p>
+          The Developer processes age-related information received
+          through the Google Play Age Signals API solely for
+          compliance with applicable laws and the provision of
+          age-appropriate App experiences, and does not use
+          such information for any other purpose.
+        </p>
+        <p>
+          Age signals are not used as advertising service inputs,
+          advertising targeting criteria,
+          or monetization optimization data.
+        </p>
+        <p>
+          Age-related safeguards are applied only within
+          the scope permitted by applicable laws
+          and relevant Google Play requirements.
+        </p>
+      </div>
+
+      <ul>
+        <li>No direct collection of exact dates of birth, government identification numbers, or identity documents for age confirmation.</li>
+        <li>No transmission of age signals to a separate Developer-operated server.</li>
+        <li>No separate user age database.</li>
+        <li>No direct provision of age signals or age-related status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+        <li>No disclosure of age signals to other third parties except where required by applicable law.</li>
+        <li>No use for advertising targeting or personalized advertisement selection.</li>
+        <li>No use for marketing, tracking, or user profiling.</li>
+        <li>No use for general service analytics, behavioral analytics, or usage statistics.</li>
+        <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+        <li>No commercial optimization of advertisement placement, frequency, or profitability.</li>
+        <li>No sale, rental, or distribution as commercial data products.</li>
+        <li>No combination of age information with student names, student lists, classroom seating arrangements, or selection histories to create commercial profiles.</li>
+        <li>No commercial analysis of students' academic achievement, personality, behavior, psychological characteristics, or financial circumstances.</li>
+        <li>No analysis of teachers' or students' purchasing preferences or advertising responsiveness.</li>
+        <li>No commercial modification or manipulation of individual student selection probabilities, seating results, or selection histories.</li>
+        <li>No separate database inferring students' actual ages or identities from age information.</li>
+        <li>No AI model training or commercial data product development.</li>
+        <li>No use as proof of legal identity, teaching qualifications, authority to manage student information, or parental consent.</li>
+        <li>Processing limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</li>
+      </ul>
+
+      <h3>8.6 Parents and Legal Guardians</h3>
+      <p>
+        Parents and legal guardians may use supported Android
+        and Google Play parental controls and access restrictions.
+      </p>
+      <p>
+        Concerns regarding improper processing of children's
+        or minors' personal information may be submitted
+        using the Developer contact information in Section 11.
+      </p>
+      <p>
+        If student information is stored on a teacher's or
+        another user's device, correction or deletion may need
+        to be requested from the authorized user or educational
+        institution responsible for managing that information.
+      </p>
+      <p>
+        The Developer will review appropriate protective and
+        deletion measures in accordance with applicable laws
+        and procedures.
+      </p>
+
+      <h3>8.7 Educational Institution Privacy Requirements</h3>
+      <p>
+        Schools and educational institutions should consider
+        applicable local laws, internal security policies,
+        institutional approval processes, and data protection
+        requirements concerning student information.
+      </p>
+      <p>
+        The App is a general educational support utility
+        designed to process student information locally.
+        It does not provide institutional security certification
+        or official certification of compliance with specific
+        national educational privacy laws.
+      </p>
+
+      <h3>8.8 Official Google Privacy Resources</h3>
+      <ul>
+        <li><a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+          Google Privacy Policy
+        </a></li>
+        <li><a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank" rel="noopener noreferrer">
+          Google Play Age Signals API Documentation
+        </a></li>
+      </ul>
+    </article>
+
+    <!-- 9. EXTERNAL LINKS -->
+
+    <article class="card" id="en-9">
+      <h2>9. External Links and Privacy Policy Webpage</h2>
+
+      <h3>9.1 External Advertising and Platform Services</h3>
+      <p>
+        Third-party advertisements or supported Google Play
+        functionality may open external websites or applications.
+      </p>
+      <p>
+        External content and privacy practices may be governed
+        by the respective operators' privacy policies,
+        terms of service, and applicable laws.
+      </p>
+      <p>
+        External advertisements or links do not necessarily
+        represent official recommendations, certifications,
+        quality guarantees, or affiliations by the Developer.
+      </p>
+      <p>
+        Users should verify external services and their privacy
+        practices before providing student lists, student personal
+        information, contact details, or payment information.
+      </p>
+
+      <h3>9.2 Privacy Policy Webpage</h3>
+      <p>
+        This webpage may use browser Local Storage to remember
+        the selected Korean or English display language.
+      </p>
+      <p>
+        The stored language preference is used solely to
+        maintain the selected language and is not used for
+        advertising targeting, tracking, profiling,
+        or commercial analytics.
+      </p>
+      <p>
+        This HTML document itself does not include separate
+        advertising or visitor-tracking analytics scripts.
+        Users may remove the stored preference by clearing
+        browser site data.
+      </p>
+      <p>
+        The hosting provider may independently process
+        IP addresses and technical access information
+        for webpage delivery, service stability, and security.
+      </p>
+    </article>
+
+    <!-- 10. POLICY CHANGES -->
+
+    <article class="card" id="en-10">
+      <h2>10. Changes to This Privacy Policy</h2>
+
+      <p>
+        This Privacy Policy may be updated to reflect changes including:
+      </p>
+      <ul>
+        <li>Applicable privacy and educational laws.</li>
+        <li>Google Play policies and platform requirements.</li>
+        <li>Student management and random selection functionality.</li>
+        <li>Classroom seating and record storage practices.</li>
+        <li>Advertising SDKs, networks, and formats.</li>
+        <li>Age-related information processing and safeguards.</li>
+        <li>App permissions and external service configurations.</li>
+      </ul>
+      <p>
+        Updated versions will be published on this webpage
+        with a revised last-updated date.
+        Where required by applicable law, material changes
+        will involve appropriate additional notice
+        or consent procedures.
+      </p>
+      <p>
+        If future versions introduce user accounts,
+        cloud synchronization, external student list storage,
+        remote classroom management, AI-based student analysis,
+        or additional personal information processing,
+        this Privacy Policy will be reviewed and updated
+        to reflect actual practices.
+      </p>
+      <p>
+        Google Play Data safety disclosures will also be reviewed
+        and updated when actual data processing,
+        advertising SDK configurations, age-related safeguards,
+        or App permissions change.
+      </p>
+
+      <div class="service-box">
+        <strong>Revision History</strong>
+        <p>Previous Update: September 17, 2026</p>
+        <p><strong>Last Updated: December 7, 2026</strong></p>
+      </div>
+
+      <p>
+        This revision reflects the Unity LevelPlay and
+        Meta Audience Network advertising configuration,
+        Google Play Age Signals API, student privacy,
+        children's and minors' privacy safeguards,
+        data deletion, and applicable privacy rights.
+      </p>
+    </article>
+
+    <!-- 11. CONTACT -->
+
+    <article class="card" id="en-11">
+      <h2>11. Developer and Contact Information</h2>
+
+      <div class="service-box">
+        <strong>Developer Information</strong>
+        <p>Developer: JCraft Studio</p>
+        <p>Application: Random Student Picker</p>
+        <p>
+          For privacy inquiries, exercise of privacy rights,
+          or deletion requests, please use the Developer
+          contact information published on the App's
+          official Google Play Store listing.
+        </p>
+        <p>
+          Google Play Store → Relevant App Listing →
+          App Support or Developer Contact
+        </p>
+      </div>
+
+      <p>Users may submit inquiries regarding:</p>
+      <ul>
+        <li>This Privacy Policy.</li>
+        <li>Personal information processing and deletion.</li>
+        <li>Children's and student privacy.</li>
+        <li>Student list and seating arrangement management.</li>
+        <li>Random selection and history management issues.</li>
+        <li>Advertising-related privacy concerns.</li>
+        <li>Age-related information and safeguards.</li>
+        <li>Exercise of applicable privacy rights.</li>
+        <li>Copyright and intellectual property concerns.</li>
+      </ul>
+
+      <p>
+        Contact information, inquiry contents, and attachments
+        voluntarily provided by users may be processed for
+        the scope and period necessary to respond to inquiries
+        and comply with applicable legal obligations.
+      </p>
+      <p>
+        Information voluntarily provided through contact channels
+        is distinct from ordinary local data processing within
+        the App and is not used for advertising targeting,
+        commercial profiling, student assessment, or AI model training.
+      </p>
+
+      <div class="warning">
+        <strong>Student Privacy Precautions When Contacting the Developer</strong>
+        <p>
+          Users should avoid sending actual student lists,
+          student contact details, government identification numbers,
+          health information, grades, counseling records,
+          or other unnecessary student personal information.
+        </p>
+        <p>
+          When submitting screenshots to demonstrate technical
+          issues, users are encouraged to conceal student names
+          or use fictional student lists.
+        </p>
+      </div>
+
+      <p class="small">
+        This Privacy Policy is provided to explain the App's
+        information processing practices and does not restrict
+        data subject rights guaranteed by applicable laws.
+      </p>
+
+      <a href="#top" class="top-link">Back to top</a>
+    </article>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+    <p><strong>JCraft Studio</strong></p>
+    <p>Random Student Picker</p>
+    <p>Privacy Policy / 개인정보처리방침</p>
+    <p>Previous Update / 이전 수정일: 2026-09-17</p>
+    <p>Last Updated / 최종 수정일: 2026-12-07</p>
     <p>
-      관련 법률 또는 플랫폼 정책에서 요구하는 경우 사용자에게
-      광고 관련 동의 또는 개인정보 보호 선택사항이 제공될 수
-      있습니다.
+      &copy; <span id="current-year">2026</span>
+      JCraft Studio. All rights reserved.
     </p>
+    <a href="#top" class="top-link"
+       data-ko="맨 위로 이동"
+       data-en="Back to top">
+      Back to top
+    </a>
+  </footer>
 
-    <p>
-      맞춤형 또는 비맞춤형 광고의 제공 여부와 방식은 사용자의
-      지역, 동의 선택, 기기 설정 및 Google 광고 설정 등에
-      따라 달라질 수 있습니다.
-    </p>
+</main>
 
-
-    <h2>5. 정보의 공유</h2>
-
-    <p>
-      개발자는 학생 이름, 교실 좌석 정보 또는 지목 기록을
-      판매하지 않습니다.
-    </p>
-
-    <p>
-      Google AdMob과 같이 앱에 포함된 제3자 서비스 제공자는
-      해당 서비스를 제공하기 위해 각자의 이용약관 및
-      개인정보처리방침에 따라 정보를 처리할 수 있습니다.
-    </p>
-
-
-    <h2>6. 데이터 보관 및 삭제</h2>
-
-    <p>
-      앱은 사용자 계정을 요구하지 않습니다.
-    </p>
-
-    <p>
-      기기에 로컬로 저장되는 앱 데이터는 데이터의 종류와
-      기기 환경에 따라 앱에서 제공되는 관련 기능을 이용하거나,
-      기기 설정에서 앱 데이터를 삭제하거나, 앱을 제거하는
-      방법으로 삭제할 수 있습니다.
-    </p>
-
-    <p>
-      제3자 서비스가 독립적으로 처리하는 정보의 보관 및
-      삭제는 해당 서비스 제공자의 개인정보처리방침 및
-      데이터 보관 정책에 따라 처리될 수 있습니다.
-    </p>
-
-
-    <h2>7. 데이터 보안</h2>
-
-    <p>
-      개발자는 앱이 처리하는 정보의 성격을 고려하여 합리적인
-      수준의 보호 조치를 취하기 위해 노력합니다.
-    </p>
-
-    <p>
-      다만 어떠한 전자 저장 방식, 기기, 소프트웨어 또는
-      네트워크 환경도 완전한 보안을 보장할 수는 없습니다.
-    </p>
-
-
-    <h2>8. 아동 및 학생 관련 개인정보</h2>
-
-    <p>
-      본 앱은 교사 또는 기타 사용자가 교육 환경에서 사용할
-      수 있는 일반적인 교실 도구입니다.
-    </p>
-
-    <p>
-      학생에 관한 정보를 입력하는 사용자는 해당 정보를
-      사용할 적절한 권한이 있는 경우에만 입력해야 하며,
-      관련 개인정보 보호, 교육 및 데이터 보호 관련 법령과
-      규정을 준수해야 합니다.
-    </p>
-
-    <p>
-      아동 또는 다른 개인에 관한 불필요한 민감한 개인정보를
-      앱에 입력하지 않는 것을 권장합니다.
-    </p>
-
-
-    <h2>9. 외부 링크</h2>
-
-    <p>
-      앱은 외부 웹사이트, 서비스 또는 앱 스토어 페이지로
-      연결되는 링크를 제공할 수 있습니다.
-    </p>
-
-    <p>
-      외부 서비스의 콘텐츠와 개인정보 처리 방식에는 해당
-      서비스 운영자의 정책이 적용됩니다.
-    </p>
-
-
-    <h2>10. 개인정보처리방침의 변경</h2>
-
-    <p>
-      앱 기능, 제3자 서비스, 관련 법률 또는 개인정보 처리
-      방식이 변경되는 경우 본 개인정보처리방침이 변경될 수
-      있습니다.
-    </p>
-
-    <p>
-      개인정보처리방침이 변경되는 경우 이 페이지의
-      "최종 업데이트" 날짜도 함께 변경됩니다.
-    </p>
-
-
-    <h2>11. 개발자 및 문의 정보</h2>
-
-    <p>
-      개발자: JCraft Studio
-    </p>
-
-    <p>
-      최신 개발자 연락처 및 개인정보 관련 문의 방법은
-      Google Play Store의 본 앱 공식 등록정보에 표시된
-      '개발자 연락처' 항목을 참고해 주세요.
-    </p>
-
-  </main>
-
-
-  <div class="footer">
-    © 2026 JCraft Studio. All rights reserved.
-  </div>
-
-</div>
-
+<!-- LANGUAGE SWITCHING -->
 
 <script>
-  function showLanguage(language) {
-    const english = document.getElementById('content-en');
-    const korean = document.getElementById('content-ko');
+(function () {
+  "use strict";
 
-    const englishButton = document.getElementById('btn-en');
-    const koreanButton = document.getElementById('btn-ko');
+  const storageKey = "random-student-picker-privacy-language";
+  const languages = ["ko", "en"];
 
-    if (language === 'ko') {
-      english.classList.add('hidden');
-      korean.classList.remove('hidden');
+  const sections = {
+    ko: document.getElementById("content-ko"),
+    en: document.getElementById("content-en")
+  };
 
-      englishButton.classList.remove('active');
-      koreanButton.classList.add('active');
+  const buttons = {
+    ko: document.getElementById("btn-ko"),
+    en: document.getElementById("btn-en")
+  };
 
-      document.documentElement.lang = 'ko';
-    } else {
-      korean.classList.add('hidden');
-      english.classList.remove('hidden');
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
 
-      koreanButton.classList.remove('active');
-      englishButton.classList.add('active');
+    if (hash === "ko" || hash === "content-ko" ||
+        hash.startsWith("ko-")) {
+      return "ko";
+    }
 
-      document.documentElement.lang = 'en';
+    if (hash === "en" || hash === "content-en" ||
+        hash.startsWith("en-")) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function resolveInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    try {
+      const savedLanguage = localStorage.getItem(storageKey);
+
+      if (languages.includes(savedLanguage)) {
+        return savedLanguage;
+      }
+    } catch (error) {
+      // Browser storage may be unavailable.
+    }
+
+    const browserLanguage =
+      (navigator.language || "en").toLowerCase();
+
+    return browserLanguage.startsWith("ko") ? "ko" : "en";
+  }
+
+  function showLanguage(language, savePreference) {
+    const selectedLanguage = languages.includes(language)
+      ? language
+      : "en";
+
+    document.documentElement.lang = selectedLanguage;
+
+    languages.forEach(function (key) {
+      const active = key === selectedLanguage;
+
+      sections[key].hidden = !active;
+      buttons[key].classList.toggle("active", active);
+
+      if (active) {
+        buttons[key].setAttribute("aria-current", "true");
+      } else {
+        buttons[key].removeAttribute("aria-current");
+      }
+    });
+
+    document.querySelectorAll("[data-ko][data-en]")
+      .forEach(function (element) {
+        const translation = element.dataset[selectedLanguage];
+
+        if (translation) {
+          element.textContent = translation;
+        }
+      });
+
+    document.title = selectedLanguage === "ko"
+      ? "개인정보처리방침 | 학생 랜덤 지목기"
+      : "Privacy Policy | Random Student Picker";
+
+    if (savePreference) {
+      try {
+        localStorage.setItem(storageKey, selectedLanguage);
+      } catch (error) {
+        // Language switching remains available.
+      }
     }
   }
 
-  // Korean devices open the Korean policy by default.
-  const browserLanguage =
-    (navigator.language || navigator.userLanguage || '').toLowerCase();
+  function changeLanguage(event, language) {
+    event.preventDefault();
 
-  if (browserLanguage.startsWith('ko')) {
-    showLanguage('ko');
+    showLanguage(language, true);
+
+    try {
+      history.replaceState(null, "", "#" + language);
+    } catch (error) {
+      window.location.hash = "content-" + language;
+    }
   }
+
+  buttons.en.addEventListener("click", function (event) {
+    changeLanguage(event, "en");
+  });
+
+  buttons.ko.addEventListener("click", function (event) {
+    changeLanguage(event, "ko");
+  });
+
+  function scrollToHashTarget() {
+    const hash = window.location.hash.replace(/^#/, "");
+
+    const targetId =
+      hash === "ko" || hash === "en"
+        ? "content-" + hash
+        : hash;
+
+    const target = document.getElementById(targetId);
+
+    if (target && languageFromHash()) {
+      target.scrollIntoView({ block: "start" });
+    }
+  }
+
+  window.addEventListener("hashchange", function () {
+    const language = languageFromHash();
+
+    if (language) {
+      showLanguage(language, false);
+      scrollToHashTarget();
+    }
+  });
+
+  const yearElement = document.getElementById("current-year");
+
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
+
+  showLanguage(resolveInitialLanguage(), false);
+  scrollToHashTarget();
+})();
 </script>
 
 </body>
