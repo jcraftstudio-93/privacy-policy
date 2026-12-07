@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="index, follow">
 <meta name="description" content="Medication Reminder Privacy Policy / 복약 알림 개인정보처리방침">
-<title>Privacy Policy - Medication Reminder</title>
+<title>Privacy Policy | Medication Reminder</title>
 
 <style>
 :root {
@@ -20,12 +20,16 @@
   --border: #e3dff0;
   --notice: #fff8e5;
   --notice-border: #ead49b;
+  --danger: #fff0f0;
+  --danger-border: #e8b9bd;
+  --danger-text: #8a3038;
   --link: #584bc4;
   --shadow: 0 12px 36px rgba(53,45,97,.08);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
+    --primary-dark: #c2baff;
     --background: #121118;
     --surface: #1e1c27;
     --surface-soft: #292633;
@@ -34,14 +38,15 @@
     --border: #3a3647;
     --notice: #332d1d;
     --notice-border: #675a31;
+    --danger: #382329;
+    --danger-border: #75454e;
+    --danger-text: #ffbdc5;
     --link: #b8afff;
     --shadow: none;
   }
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html {
   scroll-behavior: smooth;
@@ -57,82 +62,113 @@ body {
     Arial, sans-serif;
   line-height: 1.75;
   word-break: keep-all;
-  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
 }
 
 a {
   color: var(--link);
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
   overflow-wrap: anywhere;
 }
 
-a:hover,
-a:focus {
-  text-decoration: underline;
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 4px;
 }
 
 .container {
   width: min(920px, calc(100% - 32px));
   margin: 0 auto;
-  padding: 40px 0 72px;
+  padding: 36px 0 64px;
 }
 
 .header {
-  padding: 36px;
+  padding: 34px;
   border: 1px solid var(--border);
   border-radius: 28px;
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(117,103,232,.16),
-      rgba(117,103,232,.03)
-    ),
+      rgba(117,103,232,.03)),
     var(--surface);
   box-shadow: var(--shadow);
 }
 
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  background: #7567e8;
+  color: #fff;
+  font-size: 25px;
+}
+
+.brand-name {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.brand-developer {
+  color: var(--muted);
+  font-size: 13px;
+}
+
 .header h1 {
-  margin: 0 0 10px;
-  font-size: clamp(28px, 5vw, 42px);
+  margin: 0 0 12px;
+  font-size: clamp(28px, 5vw, 40px);
   line-height: 1.25;
-  letter-spacing: -.04em;
+  letter-spacing: -.035em;
 }
 
 .header p {
   margin: 6px 0;
   color: var(--muted);
+  font-size: 14px;
 }
 
 .language-nav {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 22px 0 0;
+  gap: 8px;
+  margin-top: 22px;
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
 }
 
 .language-nav a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 42px;
-  padding: 8px 18px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--surface);
+  flex: 1;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 11px;
+  background: var(--surface-soft);
   color: var(--text);
+  font-size: 14px;
   font-weight: 700;
+  text-decoration: none;
+  text-align: center;
 }
 
-.language-nav a:hover,
-.language-nav a:focus {
-  border-color: var(--primary);
-  color: var(--primary);
-  text-decoration: none;
+.language-nav a.active {
+  background: #6557d6;
+  color: #fff;
 }
 
 .policy {
   margin-top: 24px;
-  padding: 36px;
+  padding: 34px;
   border: 1px solid var(--border);
   border-radius: 28px;
   background: var(--surface);
@@ -140,154 +176,208 @@ a:focus {
 }
 
 .policy h2 {
-  margin: 0 0 8px;
+  margin: 0 0 10px;
   font-size: clamp(25px, 4vw, 34px);
-  letter-spacing: -.035em;
+  letter-spacing: -.03em;
 }
 
 .policy h3 {
   margin: 34px 0 12px;
-  padding-bottom: 8px;
+  padding-bottom: 10px;
   border-bottom: 1px solid var(--border);
-  font-size: 20px;
-  letter-spacing: -.02em;
+  color: var(--primary-dark);
+  font-size: 21px;
+  line-height: 1.4;
 }
 
 .policy h4 {
-  margin: 24px 0 8px;
+  margin: 25px 0 10px;
+  color: var(--primary-dark);
   font-size: 17px;
 }
 
-.policy p {
-  margin: 10px 0;
+.policy p, .policy li {
+  font-size: 15px;
 }
 
-.policy ul {
-  margin: 10px 0;
-  padding-left: 23px;
+.policy p { margin: 12px 0; }
+
+.policy ul, .policy ol {
+  margin: 12px 0;
+  padding-left: 24px;
 }
 
-.policy li {
-  margin: 7px 0;
-}
+.policy li { margin: 7px 0; }
 
-.subtitle,
-.updated {
+.subtitle, .updated, .small {
   color: var(--muted);
 }
 
-.notice {
-  margin: 22px 0;
+.small { font-size: 13px !important; }
+
+.notice, .info-box, .medical-warning {
+  margin: 20px 0;
   padding: 18px 20px;
+  border-radius: 16px;
+}
+
+.notice {
   border: 1px solid var(--notice-border);
-  border-radius: 18px;
   background: var(--notice);
 }
 
 .info-box {
-  margin: 18px 0;
-  padding: 18px 20px;
   border: 1px solid var(--border);
-  border-radius: 16px;
   background: var(--surface-soft);
 }
 
+.medical-warning {
+  border: 1px solid var(--danger-border);
+  border-left: 4px solid var(--danger-border);
+  background: var(--danger);
+  color: var(--danger-text);
+}
+
+.notice > strong,
+.info-box > strong,
+.medical-warning > strong {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.notice > :last-child,
+.info-box > :last-child,
+.medical-warning > :last-child {
+  margin-bottom: 0;
+}
+
 .table-wrapper {
-  margin: 16px 0;
+  margin: 18px 0;
   overflow-x: auto;
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: 14px;
 }
 
 table {
   width: 100%;
-  min-width: 680px;
+  min-width: 460px;
   border-collapse: collapse;
   background: var(--surface);
 }
 
-th,
-td {
-  padding: 14px 16px;
+th, td {
+  padding: 12px 14px;
   border-bottom: 1px solid var(--border);
-  border-right: 1px solid var(--border);
   text-align: left;
   vertical-align: top;
-}
-
-th:last-child,
-td:last-child {
-  border-right: 0;
-}
-
-tr:last-child td {
-  border-bottom: 0;
+  font-size: 14px;
 }
 
 th {
   background: var(--surface-soft);
-  font-weight: 800;
+  font-weight: 700;
 }
 
-.footer {
-  margin-top: 24px;
-  padding: 24px;
-  color: var(--muted);
-  text-align: center;
-  font-size: 14px;
+tr:last-child td { border-bottom: 0; }
+
+code {
+  padding: 2px 5px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface-soft);
+  font-family: Consolas, monospace;
+  font-size: 13px;
 }
+
+.toc {
+  columns: 2;
+  column-gap: 28px;
+}
+
+.toc li { break-inside: avoid; }
+
+[hidden] { display: none !important; }
 
 .back-to-top {
   display: inline-block;
   margin-top: 22px;
+  font-size: 13px;
   font-weight: 700;
 }
 
-code {
-  padding: 2px 6px;
-  border-radius: 6px;
-  background: var(--surface-soft);
-  font-family: Consolas, monospace;
-  font-size: .92em;
+.footer {
+  margin-top: 24px;
+  padding: 24px 12px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  text-align: center;
+  font-size: 13px;
 }
+
+.footer p { margin: 6px 0; }
 
 @media (max-width: 640px) {
   .container {
     width: calc(100% - 20px);
-    padding-top: 18px;
+    padding: 12px 0 32px;
   }
 
-  .header,
-  .policy {
-    padding: 24px 20px;
-    border-radius: 22px;
+  .header, .policy {
+    padding: 24px 18px;
+    border-radius: 20px;
   }
 
-  .policy h3 {
-    margin-top: 30px;
+  .policy h3 { font-size: 19px; }
+  .policy h4 { font-size: 16px; }
+  .policy p, .policy li { font-size: 14px; }
+
+  .notice, .info-box, .medical-warning {
+    padding: 14px;
   }
+
+  .toc { columns: 1; }
+  body { word-break: normal; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
 
 @media print {
-  body {
-    background: #fff;
-    color: #000;
+  :root {
+    color-scheme: light;
+    --background: #fff;
+    --surface: #fff;
+    --surface-soft: #f5f5f5;
+    --text: #111;
+    --muted: #555;
+    --border: #ccc;
+    --primary-dark: #333;
+    --notice: #fff;
+    --notice-border: #ccc;
+    --danger: #fff;
+    --danger-border: #ccc;
+    --danger-text: #222;
+    --link: #333;
+    --shadow: none;
   }
 
-  .container {
-    width: 100%;
+  .container { width: 100%; padding: 0; }
+  .header, .policy {
     padding: 0;
-  }
-
-  .header,
-  .policy {
+    border: 0;
+    background: #fff;
     box-shadow: none;
-    border-color: #ccc;
   }
 
-  .language-nav {
+  .language-nav, .brand-icon,
+  .toc-container, .back-to-top {
     display: none;
   }
+
+  h2, h3, h4 { break-after: avoid; }
+  table { min-width: 0; }
+  th, td { font-size: 11px; padding: 8px; }
 }
 </style>
 </head>
@@ -296,1576 +386,2242 @@ code {
 <main class="container">
 
 <header class="header">
-  <h1>Privacy Policy</h1>
-  <p>Medication Reminder / 복약 알림</p>
-  <p>Developer: JCraft Studio</p>
-  <p>Effective Date: November 9, 2026</p>
-  <p>This page is available in English and Korean.</p>
+  <div class="brand">
+    <div class="brand-icon" aria-hidden="true">💊</div>
+    <div>
+      <div class="brand-name">Medication Reminder</div>
+      <div class="brand-developer">JCraft Studio</div>
+    </div>
+  </div>
 
-  <nav class="language-nav" aria-label="Language navigation">
-    <a href="#english" lang="en">English</a>
-    <a href="#korean" lang="ko">한국어</a>
+  <h1 data-ko="개인정보처리방침"
+      data-en="Privacy Policy">
+    Privacy Policy / 개인정보처리방침
+  </h1>
+
+  <p>Medication Reminder / 복약 알림</p>
+  <p>Developer / 개발자: JCraft Studio</p>
+
+  <p data-ko="최초 시행일: 2026년 11월 9일"
+     data-en="Effective Date: November 9, 2026">
+    Effective Date: 2026-11-09
+  </p>
+
+  <p data-ko="최종 수정일: 2026년 12월 7일"
+     data-en="Last Updated: December 7, 2026">
+    Last Updated: 2026-12-07
+  </p>
+
+  <nav class="language-nav"
+       aria-label="Language selection / 언어 선택">
+    <a id="btn-ko" href="#korean"
+       hreflang="ko" aria-controls="korean">
+      한국어
+    </a>
+    <a id="btn-en" href="#english"
+       hreflang="en" aria-controls="english">
+      English
+    </a>
   </nav>
 </header>
 
-<!-- ========================================== -->
-<!-- ENGLISH PRIVACY POLICY -->
-<!-- ========================================== -->
-
-<section id="english" class="policy" lang="en">
-
-<h2>Privacy Policy</h2>
-<p class="subtitle">For Medication Reminder</p>
-
-<p class="updated">
-  Effective date: November 9, 2026<br>
-  Last updated: November 9, 2026
-</p>
-
-<div class="notice">
-  This Privacy Policy explains how Medication Reminder
-  ("the App"), provided by JCraft Studio, accesses,
-  uses, stores, backs up, and otherwise processes
-  information when you use the App.
-</div>
-
-<h3>1. Scope of this Policy</h3>
-
-<p>
-  This Privacy Policy applies to Medication Reminder
-  and its features, including medication schedules,
-  completion records, prescription records,
-  notifications, home-screen widgets, local backup,
-  Google Drive backup, image attachments,
-  and advertising services.
-</p>
-
-<p>
-  Where consent is required by applicable law,
-  the App or the relevant third-party service
-  may request consent separately.
-</p>
-
-<h3>2. Information Entered or Generated by Users</h3>
-
-<p>
-  Depending on the features used, the App may
-  process the following information:
-</p>
-
-<ul>
-  <li>
-    Medication names, dosage information,
-    medication times, start and end dates,
-    repeat schedules, selected weekdays,
-    and personal notes.
-  </li>
-
-  <li>
-    Medication completion status
-    and medication history.
-  </li>
-
-  <li>
-    Hospital or clinic name, doctor name,
-    telephone number, visit date,
-    treatment cost, medicine cost,
-    prescription details, and related notes.
-  </li>
-
-  <li>
-    Prescription images, receipt images,
-    medicine images, or other images
-    selected by the user.
-  </li>
-
-  <li>
-    Language, theme, notification,
-    vibration, sound, advance reminder,
-    repeat reminder, and automatic
-    backup preferences.
-  </li>
-
-  <li>
-    Backup metadata, including backup date,
-    application version, and backup format version.
-  </li>
-</ul>
-
-<p>
-  This information is provided directly by users
-  or generated as a result of their use of the App.
-</p>
-
-<p>
-  Medication and prescription records may contain
-  sensitive health-related personal information.
-  Users should take appropriate care when
-  storing, exporting, or backing up these records.
-</p>
-
-<h3>3. Local Storage</h3>
-
-<p>
-  Medication schedules, completion history,
-  prescription records, App settings,
-  and related data are primarily stored
-  locally on the user's device.
-</p>
-
-<p>
-  Images selected by the user may be copied
-  into the App's private storage directory
-  so that records can remain available
-  if the original image is moved or deleted.
-</p>
-
-<p>
-  The Developer does not operate a separate
-  server for centrally collecting or storing
-  medication or prescription records.
-</p>
-
-<p>
-  This does not prevent users from voluntarily
-  storing backup copies in Google Drive
-  through the optional backup functions
-  described below.
-</p>
-
-<h3>4. Notifications and Home-Screen Widgets</h3>
-
-<p>
-  If notifications are enabled, the App
-  uses medication schedule information
-  to create reminders at selected times.
-</p>
-
-<p>
-  Notification content may include medication
-  names, dosage, and scheduled times.
-</p>
-
-<p>
-  Home-screen widgets may display
-  the next medication, remaining time,
-  completion status, or today's schedule.
-</p>
-
-<p>
-  Notifications and widgets are generated
-  from locally stored App information.
-</p>
-
-<p>
-  Their contents may be visible on
-  the device's lock screen or home screen,
-  depending on Android privacy settings.
-</p>
-
-<p>
-  Medication notifications may also appear
-  on a connected smartwatch when permitted
-  by the phone, watch, and notification settings.
-</p>
-
-<p>
-  The App does not provide a separate Wear OS
-  application unless explicitly stated
-  in its store listing.
-</p>
-
-<h3>5. Device Permissions</h3>
-
-<p>
-  The App may use the following permissions
-  or system capabilities when required
-  by enabled features.
-</p>
-
-<div class="table-wrapper">
-<table>
-<thead>
-<tr>
-  <th>Permission or capability</th>
-  <th>Purpose</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-  <td>Notifications</td>
-  <td>
-    Medication reminders, advance reminders,
-    and repeat reminders.
-  </td>
-</tr>
-
-<tr>
-  <td>Exact or scheduled alarms</td>
-  <td>
-    Delivering reminders at or near
-    user-selected times, subject
-    to Android system controls.
-  </td>
-</tr>
-
-<tr>
-  <td>Vibration</td>
-  <td>
-    Vibrating the device when
-    enabled by the user.
-  </td>
-</tr>
-
-<tr>
-  <td>Photo or media selection</td>
-  <td>
-    Selecting prescription, receipt,
-    or medication-related images.
-  </td>
-</tr>
-
-<tr>
-  <td>Internet</td>
-  <td>
-    Loading advertisements and using
-    optional Google Sign-In and
-    Google Drive backup functions.
-  </td>
-</tr>
-
-<tr>
-  <td>Device boot events</td>
-  <td>
-    Restoring medication reminders
-    and updating widgets after restart.
-  </td>
-</tr>
-
-</tbody>
-</table>
-</div>
-
-<p>
-  Users may deny or revoke permissions
-  through Android settings.
-  Some features may not function correctly
-  without their required permissions.
-</p>
-
-<h3>6. Local JSON Backup and Restore</h3>
-
-<p>
-  The App may allow users to export
-  medication records, prescription records,
-  App settings, and related metadata
-  as a local JSON backup file.
-</p>
-
-<p>
-  Exported files may be accessible to
-  the user, operating system,
-  file-management applications,
-  cloud-storage providers, or
-  applications selected by the user.
-</p>
-
-<p>
-  Users are responsible for protecting
-  exported backup files containing
-  sensitive medication or prescription information.
-</p>
-
-<h3>7. Google Sign-In and Google Drive Backup</h3>
-
-<p>
-  The App may provide optional
-  Google Sign-In and Google Drive
-  backup and restore functions.
-</p>
-
-<p>
-  These functions are not required
-  to use the App's core local features.
-</p>
-
-<p>
-  When signing in, the App may receive
-  limited Google account information
-  required for authentication, such as
-  an account identifier, display name,
-  or email address, depending on
-  the permissions granted.
-</p>
-
-<p>
-  When Google Drive backup is enabled,
-  backup information may be uploaded
-  to the user's selected Google Drive account.
-</p>
-
-<p>
-  Depending on the implemented options,
-  backups may contain:
-</p>
-
-<ul>
-  <li>Medication schedules and completion history</li>
-  <li>Prescription and hospital records</li>
-  <li>App settings</li>
-  <li>Backup metadata</li>
-  <li>
-    Prescription, receipt, or medication images
-    where image backup is supported and selected.
-  </li>
-</ul>
-
-<p>
-  Google Drive access is intended to be limited
-  to files created or selected for use by the App,
-  consistent with the permissions requested.
-</p>
-
-<p>
-  Manual backups occur when initiated by the user.
-  Automatic backups may occur when explicitly
-  enabled by the user while signed in.
-</p>
-
-<p>
-  The Developer does not receive
-  or store the user's Google password.
-</p>
-
-<p>
-  Google authentication and Drive services
-  are operated by Google.
-</p>
-
-<p>
-  Google Privacy Policy:
-  <a href="https://policies.google.com/privacy"
-     target="_blank"
-     rel="noopener noreferrer">
-    https://policies.google.com/privacy
-  </a>
-</p>
-
-<p>
-  Users may revoke the App's Google account
-  access through their Google Account settings.
-</p>
-
-<p>
-  Revoking access may disable Drive backup
-  and restore but does not automatically
-  delete data stored locally on the device
-  or backup files already stored in Drive.
-</p>
-
-<h3>8. Advertising - Unity LevelPlay and Unity Ads</h3>
-
-<p>
-  The App uses <strong>Unity LevelPlay</strong>
-  advertising mediation and
-  <strong>Unity Ads</strong> to display
-  advertisements and support
-  the App's free operation.
-</p>
-
-<h4>8.1 Advertising Formats</h4>
-
-<p>
-  Depending on the App version and
-  advertising configuration, banner and
-  interstitial advertisements may be displayed.
-</p>
-
-<p>
-  Advertisements are provided through
-  configured advertising networks
-  managed using Unity LevelPlay.
-</p>
-
-<h4>8.2 Advertising Data Processing</h4>
-
-<p>
-  Unity and related advertising providers
-  may process certain information for
-  advertisement delivery, measurement,
-  frequency management, security,
-  and fraud prevention.
-</p>
-
-<p>
-  Such information may include:
-</p>
-
-<ul>
-  <li>
-    Android Advertising ID and other
-    advertising-related identifiers.
-  </li>
-
-  <li>
-    IP address and approximate location
-    inferred from IP information.
-  </li>
-
-  <li>
-    Device model, operating system,
-    App identifier, and App version.
-  </li>
-
-  <li>
-    Advertising requests, impressions,
-    clicks, views, and interactions.
-  </li>
-
-  <li>
-    Technical diagnostics, performance
-    information, and advertising errors.
-  </li>
-
-  <li>
-    Consent or privacy-choice information,
-    where applicable.
-  </li>
-</ul>
-
-<p>
-  Actual data processing may vary
-  depending on SDK configuration,
-  connected advertising networks,
-  device settings, location,
-  privacy choices, and applicable laws.
-</p>
-
-<div class="notice">
-  <strong>Health information and advertising</strong>
-
-  <p>
-    The App is not designed to transmit
-    medication names, dosage information,
-    prescription images, medication history,
-    or hospital records to Unity LevelPlay
-    or Unity Ads for advertising targeting.
-  </p>
-
-  <p>
-    These health-related records are separate
-    from the device and advertising information
-    that advertising SDKs may process.
-  </p>
-</div>
-
-<h4>8.3 Advertising Privacy Choices</h4>
-
-<p>
-  Users may manage available advertising
-  privacy settings through Android
-  device settings and any privacy controls
-  provided by Unity or its advertising partners.
-</p>
-
-<p>
-  Depending on the Android version,
-  users may reset or delete
-  their Advertising ID.
-</p>
-
-<p>
-  Restricting personalized advertisements
-  does not necessarily prevent
-  non-personalized ads from appearing.
-</p>
-
-<h4>8.4 Official Privacy Policy</h4>
-
-<div class="info-box">
-  <p><strong>Unity LevelPlay</strong></p>
-  <p>Advertising mediation and management.</p>
-
-  <p><strong>Unity Ads</strong></p>
-  <p>Advertisement delivery and measurement.</p>
-
-  <p><strong>Unity Privacy Policy</strong></p>
-
-  <p>
-    <a
-      href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-      target="_blank"
-      rel="noopener noreferrer">
-      Unity Game Player and App User Privacy Policy
-    </a>
-  </p>
-</div>
-
-<h3>9. Data Sharing</h3>
-
-<p>
-  The Developer does not sell medication records,
-  prescription records, or attached medical images.
-</p>
-
-<p>
-  Information may be processed or transmitted
-  in the following situations:
-</p>
-
-<ul>
-  <li>
-    To Google when the user enables
-    Google Sign-In or Google Drive backup.
-  </li>
-
-  <li>
-    To Unity LevelPlay, Unity Ads,
-    and connected advertising partners
-    for advertising delivery and measurement.
-  </li>
-
-  <li>
-    To an application or service selected
-    by the user when exporting, sharing,
-    opening, or uploading a backup or image.
-  </li>
-
-  <li>
-    Where required by applicable law,
-    valid legal process, or lawful
-    government requests.
-  </li>
-</ul>
-
-<p>
-  The Developer does not intentionally
-  provide user-entered health records
-  to advertising SDKs for targeted advertising.
-</p>
-
-<h3>10. Data Retention and Deletion</h3>
-
-<p>
-  Locally stored information generally remains
-  on the device until the user:
-</p>
-
-<ul>
-  <li>Deletes individual medication or prescription records.</li>
-  <li>Clears App data in Android settings.</li>
-  <li>Uninstalls the App.</li>
-  <li>Replaces existing data through backup restoration.</li>
-</ul>
-
-<p>
-  Exported files, Google Drive backups,
-  and files shared with other services
-  may remain after uninstalling the App.
-</p>
-
-<p>
-  Users must manage or delete these files
-  through the relevant file manager,
-  Google Drive account, or external service.
-</p>
-
-<p>
-  Advertising data processed by Unity
-  or connected providers is retained
-  and deleted under their respective policies.
-</p>
-
-<p>
-  The App does not require
-  an independent developer-managed account.
-</p>
-
-<h3>11. Data Security</h3>
-
-<p>
-  The Developer uses reasonable technical
-  and organizational safeguards appropriate
-  to the nature of the information processed.
-</p>
-
-<p>
-  However, no device, storage method,
-  internet transmission, or backup service
-  can guarantee complete security.
-</p>
-
-<p>
-  Users should protect their devices,
-  Google accounts, exported backups,
-  and screen-lock credentials.
-</p>
-
-<h3>12. Children's Privacy</h3>
-
-<p>
-  The App is a general medication-management
-  utility and is not specifically
-  directed to children.
-</p>
-
-<p>
-  Parents or legal guardians should
-  supervise use by children and manage
-  medication information entered into the App.
-</p>
-
-<p>
-  The Developer does not intentionally request
-  children's personal information for
-  independent marketing or profiling.
-</p>
-
-<h3>13. Medical Disclaimer</h3>
-
-<div class="notice">
-  <strong>Important Medical Notice</strong>
-
-  <p>
-    The App is provided only as a medication
-    schedule and record-management tool.
-    It does not provide medical advice,
-    diagnosis, treatment, prescriptions,
-    dosage recommendations,
-    or emergency medical services.
-  </p>
-</div>
-
-<p>
-  Users must follow the instructions
-  of qualified doctors, pharmacists,
-  or other healthcare professionals.
-</p>
-
-<p>
-  Users should not start, stop,
-  change, or delay medication
-  based solely on information
-  displayed by the App.
-</p>
-
-<p>
-  Reminder delivery may be delayed
-  or prevented by Android restrictions,
-  battery optimization, permissions,
-  device settings, smartwatch settings,
-  or technical failures.
-</p>
-
-<p>
-  The App must not be used as
-  the only means of managing
-  critical or life-sustaining medication.
-</p>
-
-<p>
-  In a medical emergency,
-  contact local emergency services
-  or a qualified healthcare professional.
-</p>
-
-<h3>14. Third-Party Services and Intellectual Property</h3>
-
-<p>
-  The App may use third-party services,
-  SDKs, libraries, and platforms,
-  including Google Play,
-  Google Sign-In, Google Drive,
-  Unity LevelPlay, and Unity Ads.
-</p>
-
-<p>
-  Third-party trademarks, product names,
-  logos, and service marks belong
-  to their respective owners.
-</p>
-
-<p>
-  The App is independently developed
-  and is not affiliated with,
-  endorsed by, or sponsored by Google,
-  Unity, pharmaceutical companies,
-  hospitals, medical institutions,
-  government agencies, or healthcare providers
-  unless explicitly stated otherwise.
-</p>
-
-<h3>15. International Processing</h3>
-
-<p>
-  Third-party providers, including Google,
-  Unity, and connected advertising networks,
-  may process information in countries
-  other than the user's country of residence.
-</p>
-
-<p>
-  Such processing is governed by
-  their privacy policies,
-  applicable safeguards,
-  and relevant laws.
-</p>
-
-<h3>16. Changes to This Privacy Policy</h3>
-
-<p>
-  This Privacy Policy may be updated
-  to reflect changes in App features,
-  third-party services,
-  legal requirements,
-  or data-processing practices.
-</p>
-
-<p>
-  Updated versions will be published
-  on this page with a revised
-  Last Updated date.
-</p>
-
-<p>
-  This revision reflects the transition
-  from Google AdMob to Unity LevelPlay
-  and Unity Ads.
-</p>
-
-<h3>17. Developer and Contact Information</h3>
-
-<p>
-  <strong>Developer: JCraft Studio</strong>
-</p>
-
-<p>
-  For current developer contact information,
-  please refer to the official
-  Google Play Store listing.
-</p>
-
-<p>
-  Privacy-related questions and requests
-  may be submitted through the contact
-  details shown on Google Play.
-</p>
-
-<p>
-  Please do not include medication records,
-  prescription images, identification numbers,
-  passwords, or unnecessary sensitive
-  health information in email inquiries.
-</p>
-
-<a class="back-to-top" href="#top">Back to top</a>
-
-</section>
-
-<!-- ========================================== -->
-<!-- KOREAN PRIVACY POLICY -->
-<!-- ========================================== -->
-
-<section id="korean" class="policy" lang="ko">
+<!-- ======================================= -->
+<!-- KOREAN PRIVACY POLICY                   -->
+<!-- ======================================= -->
+
+<section id="korean" class="policy" lang="ko"
+         aria-label="한국어 개인정보처리방침">
 
 <h2>개인정보처리방침</h2>
-<p class="subtitle">복약 알림 앱</p>
-
+<p class="subtitle">Medication Reminder / 복약 알림</p>
 <p class="updated">
-  시행일: 2026년 11월 9일<br>
-  최종 수정일: 2026년 11월 9일
+  최초 시행일: 2026년 11월 9일<br>
+  최종 수정일: 2026년 12월 7일
 </p>
 
-<div class="notice">
-  본 개인정보처리방침은 JCraft Studio가 제공하는
-  복약 알림 앱(이하 "앱")에서 사용자의 정보를
-  어떠한 방식으로 접근·이용·저장·백업 및
-  처리하는지 설명합니다.
+<p>JCraft Studio(이하 "개발자")는 복약 알림(Medication Reminder, 이하 "앱")을 독립적으로 개발하고 운영하며 이용자의 개인정보와 건강 관련 정보의 보호를 중요하게 생각합니다.</p>
+
+<div class="info-box">
+  <strong>개인정보 처리 핵심 안내</strong>
+  <ul>
+    <li>기본적인 복약 관리 기능에는 별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+    <li>복약 일정, 복용 이력, 처방 기록 및 첨부 이미지는 기본적으로 기기 내부에서 처리됩니다.</li>
+    <li>개발자는 건강정보를 중앙에서 수집하거나 저장하기 위한 별도의 서버를 운영하지 않습니다.</li>
+    <li>Google 로그인 및 Google Drive 백업은 선택 기능입니다.</li>
+    <li>Google Drive 백업을 활성화하면 건강 관련 기록이 이용자의 Google Drive 계정으로 전송될 수 있습니다.</li>
+    <li>최신 광고 활성화 구성은 Unity LevelPlay를 통한 Meta Audience Network의 배너 및 전면광고를 사용합니다.</li>
+    <li>보상형 광고는 최신 광고 구성에 포함되지 않습니다.</li>
+    <li>건강정보와 Google 계정 및 Drive 백업 데이터는 광고 타기팅이나 상업적 프로파일링에 사용하지 않습니다.</li>
+    <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리합니다.</li>
+    <li>연령 정보는 광고 타기팅, 마케팅, 프로파일링, 분석 또는 광고 수익 최적화에 사용하지 않습니다.</li>
+  </ul>
 </div>
 
-<h3>1. 적용 범위</h3>
+<div class="medical-warning">
+  <strong>중요 의료 및 안전 안내</strong>
+  <p>본 앱은 복약 일정 및 기록 관리 보조 도구이며 의료기기, 의료 상담, 진단, 치료, 처방 또는 응급의료서비스를 제공하지 않습니다.</p>
+  <p>의사 및 약사의 지시를 우선적으로 따르시기 바랍니다. 생명 유지에 필요한 약이나 중요한 약의 복용을 관리하는 유일한 수단으로 본 앱을 사용하지 마시기 바랍니다.</p>
+</div>
 
-<p>
-  본 개인정보처리방침은 복약 일정,
-  복용 완료 기록, 처방 기록, 알림,
-  홈 화면 위젯, 로컬 백업,
-  Google Drive 백업, 이미지 첨부 및
-  광고를 포함한 앱의 관련 기능에 적용됩니다.
-</p>
+<nav class="toc-container" aria-label="목차">
+<h3>목차</h3>
+<ol class="toc">
+  <li><a href="#ko-1">적용 범위</a></li>
+  <li><a href="#ko-2">처리하는 정보</a></li>
+  <li><a href="#ko-3">기기 내부 저장</a></li>
+  <li><a href="#ko-4">알림 및 홈 화면 위젯</a></li>
+  <li><a href="#ko-5">기기 권한 및 시스템 기능</a></li>
+  <li><a href="#ko-6">로컬 JSON 백업 및 복원</a></li>
+  <li><a href="#ko-7">Google 로그인 및 Drive 백업</a></li>
+  <li><a href="#ko-8">광고 서비스</a></li>
+  <li><a href="#ko-9">정보 공유 및 제공</a></li>
+  <li><a href="#ko-10">정보 보유 및 삭제</a></li>
+  <li><a href="#ko-11">정보 보호</a></li>
+  <li><a href="#ko-12">아동 및 미성년자 보호</a></li>
+  <li><a href="#ko-13">의료 관련 면책 고지</a></li>
+  <li><a href="#ko-14">제3자 서비스 및 지식재산권</a></li>
+  <li><a href="#ko-15">국외 처리 및 이용자 권리</a></li>
+  <li><a href="#ko-16">개인정보처리방침 변경</a></li>
+  <li><a href="#ko-17">개발자 및 문의처</a></li>
+</ol>
+</nav>
 
-<p>
-  관련 법률상 별도의 동의가 필요한 경우
-  앱 또는 해당 제3자 서비스가
-  별도의 동의를 요청할 수 있습니다.
-</p>
+<!-- 1. SCOPE -->
 
-<h3>2. 사용자가 입력하거나 생성하는 정보</h3>
+<h3 id="ko-1">1. 적용 범위</h3>
 
-<p>
-  사용자가 선택한 기능에 따라
-  앱은 다음 정보를 처리할 수 있습니다.
-</p>
+<p>본 개인정보처리방침은 복약 일정, 복용 완료 기록, 처방 기록, 알림, 홈 화면 위젯, 로컬 백업, Google 로그인, Google Drive 백업 및 복원, 이미지 첨부, 광고 서비스와 연령 관련 보호 조치를 포함한 앱의 관련 기능에 적용됩니다.</p>
 
-<ul>
-  <li>
-    약 이름, 복용량, 복용시간,
-    시작일과 종료일, 반복 일정,
-    반복 요일 및 사용자 메모
-  </li>
+<p>기본적인 복약 일정 및 기록 관리 기능은 인터넷 연결 없이 사용할 수 있도록 설계되었습니다. 광고, Google 인증, Google Drive 백업 및 필요한 플랫폼 통신에는 인터넷 연결이 필요할 수 있습니다.</p>
 
-  <li>
-    복용 완료 상태 및 복용 이력
-  </li>
+<p>관련 법령에서 개인정보 또는 건강 관련 민감정보의 처리에 별도의 동의나 적법한 처리 근거를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
 
-  <li>
-    병원 또는 의료기관명,
-    의사 이름, 전화번호, 방문일,
-    진료비, 약제비, 처방 내역 및 관련 메모
-  </li>
+<p>앱 설치 또는 본 개인정보처리방침의 열람만으로 법적으로 요구되는 별도의 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
 
-  <li>
-    처방전 사진, 영수증 사진,
-    약 사진 및 사용자가 선택한 이미지
-  </li>
+<!-- 2. INFORMATION -->
 
-  <li>
-    언어, 테마, 알림, 진동, 소리,
-    미리 알림, 재알림,
-    자동 백업 등의 앱 설정
-  </li>
+<h3 id="ko-2">2. 사용자가 입력하거나 생성하는 정보</h3>
 
-  <li>
-    백업 일시, 앱 버전,
-    백업 파일 형식 버전 등의 메타데이터
-  </li>
-</ul>
+<h4>2.1 처리할 수 있는 정보</h4>
 
-<p>
-  해당 정보는 사용자가 직접 입력하거나
-  앱 사용 과정에서 생성됩니다.
-</p>
+<p>이용자가 선택한 기능과 실제 앱 구성에 따라 다음 정보가 처리될 수 있습니다.</p>
 
-<p>
-  복약 기록과 처방전 등에는
-  건강 관련 민감한 개인정보가
-  포함될 수 있으므로
-  사용자는 저장 및 백업 시
-  적절한 보호 조치를 취해야 합니다.
-</p>
-
-<h3>3. 기기 내부 저장</h3>
-
-<p>
-  복약 일정, 복용 이력,
-  처방 기록, 앱 설정 및
-  관련 데이터는 기본적으로
-  사용자 기기 내부에 저장됩니다.
-</p>
-
-<p>
-  사용자가 선택한 이미지는
-  원본 이미지가 이동되거나 삭제되어도
-  기록을 유지할 수 있도록
-  앱 전용 내부 저장공간에
-  복사될 수 있습니다.
-</p>
-
-<p>
-  개발자는 복약 기록이나 처방 기록을
-  수집하여 중앙에서 저장하기 위한
-  별도의 자체 서버를 운영하지 않습니다.
-</p>
-
-<p>
-  다만 사용자가 Google Drive 백업을
-  선택한 경우 관련 데이터가
-  Google Drive로 전송될 수 있습니다.
-</p>
-
-<h3>4. 알림 및 홈 화면 위젯</h3>
-
-<p>
-  사용자가 알림을 활성화하면
-  앱은 등록된 복약 일정에 따라
-  지정된 시간에 알림을 생성합니다.
-</p>
-
-<p>
-  알림에는 약 이름, 복용량 및
-  예정시간 등이 표시될 수 있습니다.
-</p>
-
-<p>
-  홈 화면 위젯에는 다음 복약 일정,
-  남은 시간, 복용 상태 또는
-  오늘의 복약 일정이 표시될 수 있습니다.
-</p>
-
-<p>
-  알림 및 위젯 정보는 기본적으로
-  기기에 저장된 데이터를 바탕으로
-  생성됩니다.
-</p>
-
-<p>
-  시스템 설정에 따라 이러한 정보가
-  잠금 화면이나 홈 화면에서
-  다른 사람에게 보일 수 있습니다.
-</p>
-
-<p>
-  추가적인 보호가 필요한 사용자는
-  Android 알림 및 잠금 화면의
-  개인정보 보호 설정을 조정해야 합니다.
-</p>
-
-<p>
-  휴대전화와 스마트워치의 연결 상태 및
-  알림 설정에 따라 복약 알림이
-  연결된 스마트워치에도
-  표시될 수 있습니다.
-</p>
-
-<p>
-  스토어 등록정보에 별도로 명시하지 않는 한
-  본 앱은 독립적인 Wear OS 전용
-  애플리케이션을 제공하지 않습니다.
-</p>
-
-<h3>5. 기기 권한 및 시스템 기능</h3>
-
-<p>
-  앱은 필요한 기능 제공을 위해
-  다음 권한 또는 시스템 기능을
-  이용할 수 있습니다.
-</p>
-
-<div class="table-wrapper">
+<div class="table-wrapper" role="region" tabindex="0"
+     aria-label="개인정보 처리 항목">
 <table>
 <thead>
-<tr>
-  <th>권한 또는 기능</th>
-  <th>이용 목적</th>
-</tr>
+<tr><th scope="col">정보 유형</th><th scope="col">세부 항목</th><th scope="col">이용 목적</th></tr>
 </thead>
 <tbody>
-
 <tr>
-  <td>알림 권한</td>
-  <td>
-    복약 알림, 미리 알림 및
-    재알림 제공
-  </td>
+  <td>복약 일정</td>
+  <td>약 이름, 복용량, 복용시간, 시작일, 종료일, 반복 일정 및 요일</td>
+  <td>복약 일정 관리 및 알림</td>
 </tr>
-
 <tr>
-  <td>정확한 알람 또는 예약 알람</td>
-  <td>
-    Android 시스템 제한 범위 내에서
-    사용자가 지정한 시간에
-    복약 알림 제공
-  </td>
+  <td>복용 기록</td>
+  <td>복용 완료 상태, 복용 이력 및 관련 메모</td>
+  <td>복용 기록 관리</td>
 </tr>
-
 <tr>
-  <td>진동</td>
-  <td>
-    진동 설정이 활성화된 경우
-    복약 알림 시 기기 진동
-  </td>
+  <td>의료기관 기록</td>
+  <td>병원명, 의사 이름, 전화번호, 방문일</td>
+  <td>병원 및 진료 관련 기록 관리</td>
 </tr>
-
 <tr>
-  <td>사진 또는 미디어 선택</td>
-  <td>
-    처방전, 영수증 또는
-    약 관련 이미지 선택
-  </td>
+  <td>처방 및 비용 기록</td>
+  <td>진료비, 약제비, 처방 내역 및 메모</td>
+  <td>개인 처방 및 비용 기록 관리</td>
 </tr>
-
 <tr>
-  <td>인터넷</td>
-  <td>
-    광고 요청 및 표시,
-    선택적인 Google 로그인과
-    Google Drive 백업 기능
-  </td>
+  <td>첨부 이미지</td>
+  <td>처방전, 영수증, 약 사진 및 이용자가 선택한 이미지</td>
+  <td>관련 기록의 저장 및 열람</td>
 </tr>
-
 <tr>
-  <td>기기 부팅 완료 수신</td>
-  <td>
-    기기 재시작 후 복약 알림
-    재등록 및 위젯 갱신
-  </td>
+  <td>앱 설정</td>
+  <td>언어, 테마, 알림, 진동, 소리, 미리 알림, 재알림 및 자동 백업 설정</td>
+  <td>앱 환경설정 유지</td>
 </tr>
-
+<tr>
+  <td>백업 메타데이터</td>
+  <td>백업 일시, 앱 버전 및 백업 형식 버전</td>
+  <td>백업 및 복원 관리</td>
+</tr>
+<tr>
+  <td>Google 계정 정보</td>
+  <td>허용된 계정 식별자, 표시 이름, 이메일 주소 및 인증에 필요한 정보</td>
+  <td>선택적인 Google 인증 및 Drive 백업</td>
+</tr>
+<tr>
+  <td>광고 관리 상태</td>
+  <td>지원되는 광고 표시 시각 및 빈도 관리 상태값</td>
+  <td>광고 표시 빈도 관리</td>
+</tr>
+<tr>
+  <td>연령 관련 정보</td>
+  <td>Google Play에서 제공하는 연령대, 관련 상태 및 보호 조치에 필요한 신호</td>
+  <td>법령 준수 및 연령에 적합한 앱 이용 환경 제공</td>
+</tr>
 </tbody>
 </table>
 </div>
 
-<p>
-  사용자는 Android 설정에서
-  권한을 거부하거나 철회할 수 있습니다.
-</p>
+<h4>2.2 건강 관련 민감정보</h4>
 
-<p>
-  다만 필요한 권한이 거부되면
-  관련 기능이 정상적으로
-  동작하지 않을 수 있습니다.
-</p>
+<p>복약 일정, 약 이름, 복용량, 처방 내역, 의료기관 방문 이력 및 처방전 이미지에는 건강 관련 민감정보가 포함될 수 있습니다.</p>
 
-<h3>6. 로컬 JSON 백업 및 복원</h3>
+<p>처방전이나 영수증 이미지에는 이용자 또는 다른 사람의 이름, 생년월일, 환자 식별정보, 의료기관 정보 및 결제 관련 정보가 포함될 수 있으므로 필요한 범위에서만 저장하시기 바랍니다.</p>
 
-<p>
-  앱은 복약 기록, 처방 기록,
-  앱 설정 및 관련 메타데이터를
-  로컬 JSON 백업 파일로
-  내보내는 기능을 제공할 수 있습니다.
-</p>
+<p>기본적인 복약 일정 관리 기능은 주민등록번호, 신분증 사진, 금융 계좌 인증정보, 정확한 GPS 위치 또는 생체인식 정보의 제공을 요구하지 않습니다.</p>
 
-<p>
-  사용자가 앱 외부로 내보낸 백업 파일은
-  운영체제, 파일 관리자,
-  클라우드 저장소 및 사용자가 선택한
-  다른 앱에서 접근하거나
-  복사·공유·삭제할 수 있습니다.
-</p>
+<h4>2.3 건강정보 처리 원칙</h4>
 
-<p>
-  사용자는 복약 또는 처방 관련
-  민감정보가 포함된 백업 파일을
-  안전하게 관리해야 합니다.
-</p>
+<div class="info-box">
+  <strong>건강정보의 목적 외 사용 제한</strong>
+  <ul>
+    <li>건강정보는 이용자가 요청한 복약 기록, 알림, 처방 기록 및 지원되는 백업 기능을 제공하기 위해 처리합니다.</li>
+    <li>건강정보를 별도의 개발자 운영 서버로 자동 전송하지 않습니다.</li>
+    <li>건강정보를 광고 SDK에 직접 전달하지 않습니다.</li>
+    <li>건강정보를 맞춤 광고 선정이나 광고 타기팅에 사용하지 않습니다.</li>
+    <li>건강정보를 판매하거나 임대하지 않습니다.</li>
+    <li>약물 복용 내역을 이용한 질병, 건강 상태 또는 치료 상황의 상업적 프로파일링을 수행하지 않습니다.</li>
+    <li>건강정보를 보험 심사, 보험료 산정, 신용 평가 또는 고용 평가에 사용하지 않습니다.</li>
+    <li>건강정보를 의약품이나 의료서비스의 구매 가능성 분석에 사용하지 않습니다.</li>
+    <li>건강정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+    <li>연령 정보, Google 계정 정보 및 건강정보를 결합하여 상업적 사용자 프로파일을 생성하지 않습니다.</li>
+  </ul>
+</div>
 
-<h3>7. Google 로그인 및 Google Drive 백업</h3>
+<h4>2.4 다른 사람의 건강정보</h4>
 
-<p>
-  본 앱은 선택 기능으로
-  Google 로그인 및
-  Google Drive 백업·복원을
-  제공할 수 있습니다.
-</p>
+<p>이용자가 가족, 자녀 또는 다른 사람의 복약 및 처방 정보를 입력하는 경우 해당 정보를 처리할 적절한 권한과 관련 법령에서 요구하는 동의 또는 적법한 처리 근거를 확보해야 합니다.</p>
 
-<p>
-  이러한 기능은 기본적인
-  로컬 복약 관리 기능을
-  사용하는 데 필수적이지 않습니다.
-</p>
+<p>앱에 기록된 정보는 의료기관이 발행하거나 검증한 공식 의료기록을 대체하지 않습니다.</p>
 
-<p>
-  사용자가 Google 로그인을 이용하면
-  앱은 사용자 인증에 필요한
-  제한적인 계정 정보에
-  접근할 수 있습니다.
-</p>
+<!-- 3. LOCAL STORAGE -->
 
-<p>
-  제공되는 정보에는
-  Google 계정 식별자,
-  표시 이름 및 이메일 주소 등이
-  포함될 수 있습니다.
-</p>
+<h3 id="ko-3">3. 기기 내부 저장</h3>
 
-<p>
-  Google Drive 백업이 활성화되면
-  다음과 같은 정보가 사용자가 선택한
-  Google Drive 계정으로
-  업로드될 수 있습니다.
-</p>
+<p>복약 일정, 복용 완료 이력, 처방 기록, 첨부 이미지 및 앱 설정은 기본적으로 이용자의 기기 내부에 저장됩니다.</p>
+
+<p>이용자가 선택한 이미지는 원본 이미지가 이동되거나 삭제되더라도 앱의 관련 기록을 유지할 수 있도록 앱 전용 내부 저장공간에 복사될 수 있습니다.</p>
+
+<p>따라서 원본 이미지를 삭제하는 것만으로 앱에 복사된 이미지가 자동으로 삭제되는 것은 아닙니다. 앱 내부 기록 및 첨부 이미지도 별도로 관리해야 할 수 있습니다.</p>
+
+<p>개발자는 복약 또는 처방 기록을 중앙에서 수집하거나 저장하기 위한 별도의 자체 서버를 운영하지 않습니다.</p>
+
+<p>다만 이용자가 Google Drive 백업을 직접 실행하거나 자동 백업을 활성화하면 지원되는 기록 및 이미지가 이용자의 Google Drive 계정으로 전송될 수 있습니다.</p>
+
+<p>기기 내부 저장 방식 자체가 모든 정보에 별도의 암호화가 적용되었다는 의미는 아닙니다.</p>
+
+<p>기기 분실, 손상, 앱 데이터 삭제 및 운영체제 오류로 인한 데이터 손실에 대비하여 필요한 기록을 안전하게 백업하시기 바랍니다.</p>
+
+<!-- 4. NOTIFICATIONS -->
+
+<h3 id="ko-4">4. 알림 및 홈 화면 위젯</h3>
+
+<h4>4.1 복약 알림</h4>
+
+<p>이용자가 알림을 활성화하면 앱은 기기에 저장된 복약 일정을 바탕으로 지정된 시간에 알림을 생성할 수 있습니다.</p>
+
+<p>알림에는 약 이름, 복용량, 예정시간, 미리 알림 및 재알림 관련 정보가 표시될 수 있습니다.</p>
+
+<h4>4.2 홈 화면 위젯</h4>
+
+<p>홈 화면 위젯에는 다음 복약 일정, 남은 시간, 복용 완료 상태 또는 오늘의 복약 일정이 표시될 수 있습니다.</p>
+
+<p>알림 및 위젯은 기본적으로 기기에 저장된 앱 정보를 바탕으로 생성됩니다.</p>
+
+<h4>4.3 잠금 화면 및 스마트워치</h4>
+
+<p>Android 설정에 따라 약 이름과 복용량 등의 정보가 잠금 화면, 알림 영역 또는 홈 화면에 표시되어 다른 사람에게 노출될 수 있습니다.</p>
+
+<p>휴대전화와 스마트워치의 연결 상태 및 관련 설정에 따라 복약 알림이 연결된 스마트워치에도 표시될 수 있습니다.</p>
+
+<p>스토어 등록정보에 별도로 명시하지 않는 한 본 앱은 독립적인 Wear OS 전용 애플리케이션을 제공하지 않습니다.</p>
+
+<div class="notice">
+  <strong>알림 및 위젯 개인정보 보호</strong>
+  <p>건강정보의 외부 노출을 제한하려는 이용자는 Android 잠금 화면 알림 설정, 스마트워치 알림 설정 및 홈 화면 위젯의 표시 여부를 적절하게 관리하시기 바랍니다.</p>
+</div>
+
+<h4>4.4 알림 전달의 기술적 한계</h4>
+
+<p>기기 종료, 운영체제 제한, 배터리 최적화, 알림 권한, 정확한 알람 권한, 시간대 변경, 기기 시각 설정, 스마트워치 연결 상태 또는 기술적 오류로 인해 알림이 지연되거나 표시되지 않을 수 있습니다.</p>
+
+<p>알림이 표시되었다는 사실은 실제 약을 복용했다는 의미가 아니며 복용 완료 상태는 실제 복용 여부를 의학적으로 검증하지 않습니다.</p>
+
+<!-- 5. PERMISSIONS -->
+
+<h3 id="ko-5">5. 기기 권한 및 시스템 기능</h3>
+
+<p>앱은 Android 버전, 지원 기능 및 SDK 구성에 따라 다음 권한 또는 시스템 기능을 사용할 수 있습니다.</p>
+
+<div class="table-wrapper" role="region" tabindex="0"
+     aria-label="앱 권한 및 이용 목적">
+<table>
+<thead>
+<tr><th scope="col">권한 또는 기능</th><th scope="col">이용 목적</th></tr>
+</thead>
+<tbody>
+<tr><td>알림 권한</td><td>복약 알림, 미리 알림 및 재알림 표시</td></tr>
+<tr><td>정확한 알람 또는 예약 알람</td><td>Android 시스템 제한 범위 내에서 복약 알림 예약</td></tr>
+<tr><td>진동</td><td>이용자가 활성화한 진동 알림 제공</td></tr>
+<tr><td>사진 및 미디어 선택</td><td>처방전, 영수증 및 약 관련 이미지 첨부</td></tr>
+<tr><td>앱 전용 저장소</td><td>복약 기록, 처방 기록, 이미지 및 설정 저장</td></tr>
+<tr><td>시스템 파일 선택 기능</td><td>지원되는 백업 파일의 저장 및 복원</td></tr>
+<tr><td><code>android.permission.INTERNET</code></td><td>광고, Google 인증, Drive 백업 및 필요한 플랫폼 통신</td></tr>
+<tr><td><code>android.permission.ACCESS_NETWORK_STATE</code></td><td>지원되는 네트워크 연결 상태 확인</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>법령 및 정책에서 허용하는 광고 식별자 접근</td></tr>
+<tr><td>기기 부팅 완료 수신</td><td>기기 재시작 후 지원되는 알림 재등록 및 위젯 갱신</td></tr>
+<tr><td>Google 계정 및 Drive 접근 권한</td><td>이용자가 선택한 인증, 백업 및 복원 기능</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>위 항목은 사용될 수 있는 권한 및 시스템 기능의 예시이며 실제 포함 여부와 접근 범위는 앱 버전 및 Android 환경에 따라 달라질 수 있습니다.</p>
+
+<p>사진 또는 미디어 접근은 이용자가 선택한 첨부 파일을 처리하기 위한 목적으로 사용됩니다. 이용자의 전체 사진이나 의료 이미지를 광고 목적으로 수집하지 않습니다.</p>
+
+<p>이용자는 Android 설정에서 지원되는 권한을 거부하거나 철회할 수 있습니다. 필요한 권한이 거부되면 관련 알림, 이미지 첨부 또는 백업 기능이 정상적으로 동작하지 않을 수 있습니다.</p>
+
+<!-- 6. LOCAL BACKUP -->
+
+<h3 id="ko-6">6. 로컬 JSON 백업 및 복원</h3>
+
+<p>앱은 지원되는 버전에서 복약 기록, 처방 기록, 앱 설정 및 관련 메타데이터를 로컬 JSON 백업 파일로 내보내거나 복원하는 기능을 제공할 수 있습니다.</p>
+
+<p>백업에 포함되는 실제 데이터와 이미지의 범위는 해당 앱 버전 및 이용자가 선택한 백업 옵션에 따라 달라질 수 있습니다.</p>
+
+<p>외부로 내보낸 백업 파일은 운영체제, 파일 관리자, 클라우드 저장소 또는 이용자가 직접 선택한 다른 앱에서 접근하거나 복사·공유·삭제할 수 있습니다.</p>
+
+<div class="notice">
+  <strong>백업 파일의 건강정보 보호</strong>
+  <ul>
+    <li>백업 파일에는 복약 및 처방 관련 민감정보가 포함될 수 있습니다.</li>
+    <li>JSON 파일 형식 자체는 암호화 또는 비밀번호 보호를 보장하지 않습니다.</li>
+    <li>신뢰할 수 있는 저장 위치에 백업 파일을 보관하시기 바랍니다.</li>
+    <li>불필요하게 백업 파일을 다른 사람에게 공유하지 마시기 바랍니다.</li>
+    <li>출처가 불분명하거나 변조된 백업 파일을 복원하지 않도록 주의하시기 바랍니다.</li>
+  </ul>
+</div>
+
+<p>백업 복원 과정에서 기존 기록이 변경되거나 대체될 수 있습니다. 중요한 기록은 복원 전에 안전하게 별도 보관하시기 바랍니다.</p>
+
+<p>복원 이후에는 복약 일정, 복용 상태, 시간대, 알림 권한 및 예정된 알림이 올바르게 설정되어 있는지 확인해야 합니다.</p>
+
+<p>파일 손상, 앱 버전 차이, 저장소 오류 및 형식 불일치 등으로 인해 모든 백업의 정상적인 복원이 보장되지는 않습니다.</p>
+
+<!-- 7. GOOGLE SIGN-IN AND DRIVE -->
+
+<h3 id="ko-7">7. Google 로그인 및 Google Drive 백업</h3>
+
+<h4>7.1 선택적인 Google 로그인</h4>
+
+<p>본 앱은 선택 기능으로 Google 로그인 및 Google Drive 백업·복원을 제공할 수 있습니다.</p>
+
+<p>Google 로그인은 기본적인 로컬 복약 관리 기능을 사용하기 위한 필수 조건이 아닙니다.</p>
+
+<p>이용자가 Google 로그인 기능을 사용하면 앱은 이용자가 허용한 권한 범위 내에서 계정 식별자, 표시 이름, 이메일 주소 및 인증에 필요한 관련 정보를 처리할 수 있습니다.</p>
+
+<p>해당 정보는 Google 인증, 이용자가 선택한 계정 확인 및 지원되는 Google Drive 백업·복원 기능을 제공하기 위해 처리됩니다.</p>
+
+<p>개발자는 이용자의 Google 비밀번호를 직접 전달받거나 저장하지 않습니다.</p>
+
+<h4>7.2 Google Drive에 저장될 수 있는 정보</h4>
+
+<p>이용자가 Google Drive 백업을 실행하거나 활성화하면 다음 정보가 이용자가 선택한 Google Drive 계정으로 업로드될 수 있습니다.</p>
 
 <ul>
   <li>복약 일정 및 복용 완료 이력</li>
-  <li>처방 및 병원 기록</li>
-  <li>앱 설정</li>
-  <li>백업 메타데이터</li>
-  <li>
-    이미지 백업을 지원하고
-    사용자가 선택한 경우
-    처방전·영수증·약 관련 이미지
-  </li>
+  <li>처방 내역 및 병원 방문 기록</li>
+  <li>진료비 및 약제비 관련 기록</li>
+  <li>개인 메모 및 지원되는 앱 환경설정</li>
+  <li>백업 일시, 앱 버전 및 백업 형식 정보</li>
+  <li>이미지 백업이 지원되고 선택된 경우 처방전, 영수증 및 약 관련 이미지</li>
 </ul>
 
-<p>
-  Google Drive 접근은 앱에서 요청한
-  권한 범위 내에서 앱이 생성하거나
-  사용자가 선택한 파일을 처리하는
-  목적으로 사용됩니다.
-</p>
+<p>Google Drive 백업 데이터는 개발자가 운영하는 별도의 건강정보 서버가 아닌 이용자의 Google Drive 계정에 저장되도록 설계되었습니다.</p>
 
-<p>
-  수동 백업은 사용자가 실행하는 경우
-  수행되며, 자동 백업은 사용자가
-  명시적으로 기능을 활성화하고
-  로그인 상태를 유지하는 경우
-  수행될 수 있습니다.
-</p>
+<h4>7.3 Drive 접근 범위 및 백업 실행</h4>
 
-<p>
-  개발자는 사용자의 Google 비밀번호를
-  전달받거나 저장하지 않습니다.
-</p>
+<p>Google Drive 접근은 이용자가 승인한 OAuth 권한 범위 내에서 앱이 생성하거나 이용자가 선택한 백업 파일을 처리하기 위한 목적으로 사용됩니다.</p>
 
-<p>
-  Google 인증 및 Drive 서비스는
-  Google에서 운영합니다.
-</p>
-
-<p>
-  Google 개인정보처리방침:
-  <a
-    href="https://policies.google.com/privacy?hl=ko"
-    target="_blank"
-    rel="noopener noreferrer">
-    https://policies.google.com/privacy?hl=ko
-  </a>
-</p>
-
-<p>
-  사용자는 Google 계정의 보안 및
-  권한 설정에서 앱 연결을 해제하거나
-  접근 권한을 철회할 수 있습니다.
-</p>
-
-<p>
-  권한 철회는 Drive 백업 기능을
-  중단시킬 수 있지만,
-  이미 저장된 로컬 데이터나
-  Drive 백업 파일을 자동으로
-  삭제하는 것은 아닙니다.
-</p>
-
-<h3>8. 광고 - Unity LevelPlay 및 Unity Ads</h3>
-
-<p>
-  본 앱은 무료 서비스 운영을 위해
-  <strong>Unity LevelPlay</strong>
-  광고 미디에이션 플랫폼과
-  <strong>Unity Ads</strong>
-  광고 서비스를 사용합니다.
-</p>
-
-<h4>8.1 광고 유형</h4>
-
-<p>
-  앱의 배포 버전 및 광고 설정에 따라
-  배너 광고와 전면 광고가
-  제공될 수 있습니다.
-</p>
-
-<p>
-  광고는 Unity LevelPlay를 통해
-  설정된 광고 네트워크에서
-  제공될 수 있습니다.
-</p>
-
-<h4>8.2 광고 SDK가 처리할 수 있는 정보</h4>
-
-<p>
-  Unity 및 관련 광고 서비스 제공업체는
-  광고 제공, 성과 측정,
-  노출 빈도 관리, 보안,
-  부정 트래픽 방지 및 서비스 안정성
-  유지 등의 목적으로
-  정보를 처리할 수 있습니다.
-</p>
+<p>앱 기능에 필요한 최소한의 접근 권한을 사용하도록 설계하며 이용자의 Drive 전체 파일을 광고, 마케팅 또는 기타 목적을 위해 검색하거나 분석하지 않습니다.</p>
 
 <ul>
-  <li>
-    Android 광고 ID 등
-    광고 관련 식별자
-  </li>
-
-  <li>
-    IP 주소 및 이를 통해 추정되는
-    대략적인 지역 정보
-  </li>
-
-  <li>
-    기기 모델, 운영체제 정보,
-    앱 식별 정보 및 앱 버전
-  </li>
-
-  <li>
-    광고 요청, 노출, 클릭,
-    시청 및 상호작용 정보
-  </li>
-
-  <li>
-    광고 오류, 성능 및
-    기술적 진단 정보
-  </li>
-
-  <li>
-    해당되는 경우 동의 및
-    개인정보 보호 선택 정보
-  </li>
+  <li><strong>수동 백업:</strong> 이용자가 직접 백업을 실행할 때 수행됩니다.</li>
+  <li><strong>자동 백업:</strong> 이용자가 명시적으로 활성화하고 필요한 로그인 및 접근 권한을 유지하는 경우 수행될 수 있습니다.</li>
+  <li><strong>복원:</strong> 이용자가 지원되는 백업 복원 기능을 실행할 때 수행될 수 있습니다.</li>
 </ul>
 
-<p>
-  실제 처리되는 데이터 항목은
-  광고 SDK 설정, 연결된 광고 네트워크,
-  사용자의 기기 환경, 이용 지역,
-  개인정보 보호 선택 및
-  적용 법률에 따라 달라질 수 있습니다.
-</p>
+<p>자동 백업은 운영체제의 백그라운드 실행 제한, 네트워크 상태, Google 인증 상태, 저장 용량 및 기기 환경에 따라 지연되거나 실패할 수 있습니다.</p>
 
-<div class="notice">
-  <strong>건강정보 및 광고 관련 중요 안내</strong>
-
-  <p>
-    본 앱은 사용자가 입력한
-    약 이름, 복용량, 복용 이력,
-    처방전 이미지 및 병원 기록 등을
-    광고 타겟팅 목적으로
-    Unity LevelPlay 또는 Unity Ads에
-    전달하도록 설계되지 않았습니다.
-  </p>
-
-  <p>
-    이러한 건강 관련 기록은
-    광고 SDK가 별도로 처리할 수 있는
-    기기 정보 및 광고 관련 정보와
-    구분됩니다.
-  </p>
-</div>
-
-<h4>8.3 광고 개인화 및 개인정보 보호 선택</h4>
-
-<p>
-  사용자는 Android의 광고 및
-  개인정보 보호 설정을 통해
-  관련 선택 사항을 관리할 수 있습니다.
-</p>
-
-<p>
-  Android 버전에 따라
-  광고 ID 재설정 또는 삭제 기능이
-  제공될 수 있습니다.
-</p>
-
-<p>
-  Unity 또는 관련 광고 제공업체가
-  개인정보 보호 선택 기능을
-  제공하는 경우 해당 기능을 통해
-  관련 설정을 변경할 수 있습니다.
-</p>
-
-<p>
-  맞춤형 광고를 제한하더라도
-  맞춤형이 아닌 광고가
-  계속 표시될 수 있습니다.
-</p>
-
-<h4>8.4 Unity 공식 개인정보처리방침</h4>
+<h4>7.4 Google 사용자 데이터 이용 제한</h4>
 
 <div class="info-box">
+  <strong>Google API Services User Data Policy 및 Limited Use</strong>
 
-  <p><strong>Unity LevelPlay</strong></p>
-  <p>광고 미디에이션 및 광고 관리</p>
+  <p>Google API를 통해 제공받은 사용자 데이터의 이용 및 다른 앱으로의 이전은 Google API Services User Data Policy의 적용 가능한 요구사항과 Limited Use 요구사항을 준수하도록 제한합니다.</p>
 
-  <p><strong>Unity Ads</strong></p>
-  <p>광고 제공 및 성과 측정</p>
+  <p>Google 사용자 데이터는 이용자가 요청한 인증, 백업 및 복원 등 앱에서 명확하게 제공하는 기능을 지원하기 위한 목적으로만 사용합니다.</p>
 
-  <p><strong>Unity 개인정보처리방침</strong></p>
+  <ul>
+    <li>Google 계정 정보를 광고 네트워크에 직접 전달하지 않습니다.</li>
+    <li>Google Drive 백업 파일 및 파일 내용을 광고 SDK에 전달하지 않습니다.</li>
+    <li>Google 사용자 데이터를 광고 타기팅, 맞춤 광고 선정, 마케팅 또는 리타기팅에 사용하지 않습니다.</li>
+    <li>Google 사용자 데이터를 판매하거나 데이터 중개업체에 제공하지 않습니다.</li>
+    <li>Google 사용자 데이터를 신용 평가, 대출 심사, 보험 심사 또는 상업적 사용자 프로파일링에 사용하지 않습니다.</li>
+    <li>Google 사용자 데이터를 범용 AI 또는 머신러닝 모델의 개발, 개선 또는 학습에 사용하지 않습니다.</li>
+    <li>Google 사용자 데이터에 대한 사람의 접근은 이용자의 명시적인 동의, 허용되는 보안상 필요 또는 관련 법령 등 적용 가능한 정책에서 허용하는 경우로 제한합니다.</li>
+    <li>Google 사용자 데이터를 연령 정보 및 광고 성과 데이터와 결합하여 분석하지 않습니다.</li>
+  </ul>
 
-  <p>
-    <a
-      href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-      target="_blank"
-      rel="noopener noreferrer">
-      Unity Game Player and App User Privacy Policy
+  <p>관련 정책:
+    <a href="https://developers.google.com/terms/api-services-user-data-policy"
+       target="_blank" rel="noopener noreferrer">
+      Google API Services User Data Policy
     </a>
   </p>
-
 </div>
 
-<h3>9. 정보의 공유 및 제공</h3>
+<h4>7.5 연결 해제 및 권한 철회</h4>
 
-<p>
-  개발자는 사용자의 복약 기록,
-  처방 기록 또는 첨부된
-  의료 관련 이미지를 판매하지 않습니다.
-</p>
+<p>이용자는 지원되는 앱 내 로그아웃 기능 또는 Google 계정의 연결된 앱 및 서비스 설정을 통해 Google 계정 접근 권한을 철회할 수 있습니다.</p>
 
-<p>
-  다음과 같은 경우 정보가
-  처리되거나 외부로 전송될 수 있습니다.
-</p>
+<p>권한 철회 또는 로그아웃은 이후 Google Drive 백업 및 복원 기능을 제한할 수 있습니다.</p>
 
-<ul>
-  <li>
-    사용자가 Google 로그인 또는
-    Google Drive 백업·복원 기능을
-    이용하는 경우 Google로 전송
-  </li>
+<p>다만 로그아웃, 자동 백업 중지 또는 접근 권한 철회만으로 기존 로컬 기록이나 Google Drive에 이미 저장된 백업 파일이 자동으로 삭제되는 것은 아닙니다.</p>
 
-  <li>
-    광고가 요청되거나 표시되는 경우
-    Unity LevelPlay, Unity Ads 및
-    연결된 광고 파트너에서
-    광고 관련 정보 처리
-  </li>
+<p>Google Drive 백업 파일을 삭제하려면 해당 계정에서 실제 저장된 파일 또는 관련 앱 데이터를 별도로 관리해야 할 수 있습니다.</p>
 
-  <li>
-    사용자가 백업 파일이나 이미지를
-    내보내기·공유·열기·업로드할 때
-    선택한 앱이나 서비스에 전달
-  </li>
-
-  <li>
-    관련 법률 또는 적법한
-    법적 요청을 준수하기 위해
-    필요한 경우
-  </li>
-</ul>
-
-<p>
-  개발자는 복약 기록이나
-  처방 관련 건강정보를
-  광고 타겟팅 목적으로
-  광고 SDK에 의도적으로
-  전달하지 않습니다.
-</p>
-
-<h3>10. 정보 보유 및 삭제</h3>
-
-<p>
-  기기 내부에 저장된 정보는
-  일반적으로 사용자가 다음 조치를
-  수행할 때까지 유지될 수 있습니다.
-</p>
+<h4>7.6 Google 관련 공식 안내</h4>
 
 <ul>
-  <li>개별 복약 일정 또는 처방 기록 삭제</li>
-  <li>Android 설정에서 앱 데이터 삭제</li>
-  <li>앱 제거</li>
-  <li>백업 복원을 통한 기존 데이터 교체</li>
+  <li><a href="https://policies.google.com/privacy?hl=ko"
+         target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://myaccount.google.com/connections"
+         target="_blank" rel="noopener noreferrer">Google 계정 연결 관리</a></li>
+  <li><a href="https://support.google.com/drive/"
+         target="_blank" rel="noopener noreferrer">Google Drive 고객센터</a></li>
+  <li><a href="https://developers.google.com/terms/api-services-user-data-policy"
+         target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a></li>
 </ul>
 
-<p>
-  사용자가 외부로 내보낸 파일,
-  Google Drive 백업 파일 또는
-  다른 서비스와 공유한 파일은
-  앱을 제거하더라도 자동으로
-  삭제되지 않을 수 있습니다.
-</p>
+<!-- 8. ADVERTISING -->
 
-<p>
-  해당 파일은 파일 관리자,
-  Google Drive 또는 관련 서비스에서
-  사용자가 직접 관리해야 합니다.
-</p>
+<h3 id="ko-8">8. 광고 - Unity LevelPlay 및 Meta Audience Network</h3>
 
-<p>
-  Unity 및 광고 파트너가 처리하는
-  광고 관련 정보의 보관과 삭제는
-  해당 제공업체의 정책에 따릅니다.
-</p>
+<h4>8.1 광고 서비스 구성</h4>
 
-<p>
-  본 앱은 개발자가 관리하는
-  별도의 회원계정 생성을
-  요구하지 않습니다.
-</p>
+<p>광고 활성화 배포본에서는 무료 서비스 운영 및 유지 관리를 위해 다음 서비스를 사용합니다.</p>
 
-<h3>11. 정보 보호</h3>
+<div class="info-box">
+  <strong>Unity LevelPlay</strong>
+  <p>광고 요청, 광고 네트워크 연결, 광고 관리 및 일반적인 광고 성과 측정을 지원하는 광고 미디에이션 플랫폼입니다.</p>
+</div>
 
-<p>
-  개발자는 앱에서 처리하는
-  정보의 성격을 고려하여
-  합리적인 기술적·관리적 보호 조치를
-  적용하도록 노력합니다.
-</p>
+<div class="info-box">
+  <strong>Meta Audience Network</strong>
+  <p>본 개정 방침에서 설명하는 최신 광고 구성의 단독 광고 제공 네트워크입니다. 광고 제공, 성과 측정, 보안 및 부정행위 방지 등을 지원합니다.</p>
+</div>
 
-<p>
-  다만 기기, 저장소, 인터넷 전송,
-  백업 서비스 및 보안 조치가
-  완전한 안전을 보장하지는 않습니다.
-</p>
+<h4>8.2 광고 유형 및 표시 방식</h4>
 
-<p>
-  사용자는 기기 잠금,
-  Google 계정 보안 및
-  백업 파일 보관 상태를
-  적절하게 관리해야 합니다.
-</p>
+<ul>
+  <li>배너 광고</li>
+  <li>전면 광고</li>
+</ul>
 
-<h3>12. 아동의 개인정보</h3>
+<p>전면광고는 지원되는 자연스러운 기능 전환 시점에 광고 표시 조건이 충족되는 경우 제공될 수 있습니다.</p>
 
-<p>
-  본 앱은 일반적인 복약 관리 도구이며
-  아동을 주요 대상으로
-  설계된 서비스가 아닙니다.
-</p>
+<p>과도한 광고 노출을 줄이기 위해 최소 광고 표시 간격 및 빈도 관리 규칙이 적용될 수 있습니다. 해당 간격이 경과했다는 사실만으로 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</p>
 
-<p>
-  아동이 앱을 사용하는 경우
-  부모 또는 법정대리인이
-  사용을 감독하고 입력되는
-  복약 정보를 관리해야 합니다.
-</p>
+<p>실제 광고 제공 여부는 광고 준비 상태, 네트워크 연결, 개인정보 보호 선택, 연령 관련 보호 조치 및 적용되는 요구사항에 따라 달라질 수 있습니다.</p>
 
-<p>
-  개발자는 독립적인 마케팅이나
-  프로파일링을 위해
-  아동에게 개인정보를 직접
-  요청하도록 설계하지 않았습니다.
-</p>
+<div class="info-box">
+  <strong>광고와 복약 관리 기능의 분리</strong>
+  <p>광고가 준비되지 않았거나 광고 요청에 실패하거나 광고 기능이 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건의 범위에서 다음 기능을 계속 사용할 수 있도록 설계되었습니다.</p>
+  <ul>
+    <li>복약 일정 등록 및 관리</li>
+    <li>복용 완료 상태 및 복용 이력 관리</li>
+    <li>처방 기록 및 이미지 관리</li>
+    <li>지원되는 복약 알림 및 홈 화면 위젯</li>
+    <li>지원되는 로컬 백업 및 복원</li>
+    <li>필요한 인증과 네트워크 조건을 충족한 Google Drive 백업 및 복원</li>
+  </ul>
+  <p>광고 시청은 기본적인 복약 관리 기능 이용을 위한 필수 조건이 아닙니다.</p>
+</div>
 
-<h3>13. 의료 관련 면책 고지</h3>
+<h4>8.3 광고 SDK가 처리할 수 있는 정보</h4>
+
+<div class="table-wrapper" role="region" tabindex="0"
+     aria-label="광고 관련 정보">
+<table>
+<thead>
+<tr><th scope="col">정보 유형</th><th scope="col">처리될 수 있는 정보</th><th scope="col">이용 목적</th></tr>
+</thead>
+<tbody>
+<tr><td>광고 식별자</td><td>Android 광고 ID 및 허용된 식별자</td><td>광고 제공 및 측정</td></tr>
+<tr><td>기기 정보</td><td>기기 모델, 제조사, 운영체제, 언어</td><td>서비스 운영 및 호환성</td></tr>
+<tr><td>네트워크 정보</td><td>IP 주소 및 연결 상태</td><td>광고 제공 및 보안</td></tr>
+<tr><td>대략적인 지역</td><td>IP 기반 추정 지역</td><td>광고 및 서비스 운영</td></tr>
+<tr><td>앱 정보</td><td>앱 식별자, 앱 버전 및 SDK 정보</td><td>서비스 운영 및 호환성</td></tr>
+<tr><td>광고 이벤트</td><td>광고 요청, 노출, 클릭 및 상호작용</td><td>광고 성과 측정 및 빈도 관리</td></tr>
+<tr><td>진단 정보</td><td>오류, 충돌 및 기술적 성능 정보</td><td>오류 해결 및 안정성 유지</td></tr>
+<tr><td>보안 정보</td><td>무효 트래픽 및 비정상 광고 활동</td><td>사기 및 부정행위 방지</td></tr>
+<tr><td>개인정보 보호 선택</td><td>해당되는 경우 동의 및 처리 제한 상태</td><td>개인정보 보호 선택 반영</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>실제 처리되는 데이터는 SDK 구성, 기기 환경, 연결된 광고 네트워크, 개인정보 보호 선택, 이용 지역 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>광고 식별자, IP 주소 및 기타 온라인 식별정보는 적용되는 법령에 따라 개인정보에 해당할 수 있습니다.</p>
+
+<h4>8.4 건강정보 및 Google 데이터와 광고의 분리</h4>
 
 <div class="notice">
-  <strong>중요 의료 안내</strong>
+  <strong>민감정보의 광고 목적 사용 금지</strong>
 
-  <p>
-    본 앱은 복약 일정과 기록을
-    관리하기 위한 보조 도구이며,
-    의료 상담, 진단, 치료,
-    처방, 복용량 결정 또는
-    응급의료 서비스를 제공하지 않습니다.
+  <p>개발자는 다음 정보를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 서비스에 직접 전달하지 않습니다.</p>
+
+  <ul>
+    <li>약 이름 및 복용량</li>
+    <li>복약 일정 및 복용 완료 이력</li>
+    <li>처방 기록 및 병원 방문 이력</li>
+    <li>의사 이름 및 의료기관 관련 개인 기록</li>
+    <li>진료비, 약제비 및 건강 관련 메모</li>
+    <li>처방전, 영수증 및 약 관련 이미지</li>
+    <li>알림 또는 홈 화면 위젯의 구체적인 건강정보</li>
+    <li>Google 로그인 계정 식별자, 이메일 주소 및 인증정보</li>
+    <li>Google Drive 백업 파일 및 관련 건강정보</li>
+    <li>Google Play Age Signals 연령 신호 및 연령 확인 상태</li>
+  </ul>
+
+  <p>이러한 정보는 광고 타기팅, 맞춤 광고 선정, 마케팅, 사용자 추적, 질병 및 건강 상태 분석, 상업적 프로파일링, AI 모델 학습 또는 광고 수익 최적화에 사용하지 않습니다.</p>
+</div>
+
+<p>개발자는 이용자의 복약 기록이나 처방 정보를 바탕으로 특정 의약품, 의료서비스, 건강기능식품 또는 보험상품 광고를 선정하도록 광고 서비스에 지시하지 않습니다.</p>
+
+<p>일반적인 광고 빈도 관리를 위해 최근 광고 표시 시각, 광고 표시 횟수 및 지원되는 기능 전환 상태가 사용될 수 있습니다. 이는 복약 기록이나 건강정보 자체를 분석하는 것과 구분됩니다.</p>
+
+<p>개발자는 일반적인 집계 광고 성과 및 수익 보고서를 확인할 수 있으나 이를 이용자의 건강정보, Google 계정 정보 또는 연령 정보와 결합하여 분석하지 않습니다.</p>
+
+<p>광고 SDK가 처리하는 앱 식별자 등의 기술 정보는 건강 관련 앱의 이용 사실을 나타낼 수 있습니다. 해당 정보에도 관련 개인정보 보호 요구사항이 적용됩니다.</p>
+
+<h4>8.5 광고 개인화 및 개인정보 보호 선택</h4>
+
+<p>관련 법령, 이용자의 개인정보 보호 선택 및 서비스 구성에 따라 맞춤형 또는 비개인화 광고가 표시될 수 있습니다.</p>
+
+<p>이용자는 Android 설정 및 광고 제공업체에서 지원하는 개인정보 보호 기능을 통해 다음 사항을 관리할 수 있습니다.</p>
+
+<ul>
+  <li>Android 광고 ID 재설정 또는 삭제</li>
+  <li>지원되는 광고 개인화 설정 관리</li>
+  <li>광고 관련 개인정보 보호 선택 관리</li>
+  <li>관련 법령에 따른 동의 철회 및 처리 제한</li>
+</ul>
+
+<p>맞춤형 광고를 제한하더라도 모든 광고가 중단되는 것은 아닙니다.</p>
+
+<p>관련 법령 또는 플랫폼 요구사항에서 사전 동의나 별도의 개인정보 보호 선택을 요구하는 경우 해당 요구사항 및 이용자의 선택이 존중되어야 합니다.</p>
+
+<p>Google 로그인, 앱 설치 또는 성인 여부 확인만으로 별도의 광고 관련 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+
+<h4>8.6 연령 정보의 광고 목적 사용 제한</h4>
+
+<p>Google Play Age Signals API에서 제공되는 연령 정보 및 앱에서 확인한 연령 상태는 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</p>
+
+<p>연령 정보는 광고 타기팅, 맞춤 광고 선정, 마케팅, 추적, 프로파일링, 일반 서비스 분석, 연령별 광고 수익 분석 및 광고 수익 최적화에 사용하지 않습니다.</p>
+
+<h4>8.7 제3자 광고 서비스 공식 안내</h4>
+
+<div class="info-box">
+  <strong>Unity LevelPlay</strong>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy"
+           target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+           target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></li>
+  </ul>
+</div>
+
+<div class="info-box">
+  <strong>Meta Audience Network</strong>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/"
+           target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/"
+           target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+  </ul>
+</div>
+
+<h4>8.8 이전 버전 및 무광고 구성</h4>
+
+<p>이전에 배포된 앱 버전에서는 Google AdMob 또는 Unity LevelPlay와 Unity Ads를 사용하는 광고 구성이 제공되었습니다.</p>
+
+<p>본 개정 방침에서 설명하는 최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network의 배너 및 전면광고를 사용합니다.</p>
+
+<p>Google AdMob, Unity Ads, ironSource Ads, Unity AdQuality 및 보상형 광고는 해당 최신 광고 구성에 포함되지 않습니다.</p>
+
+<p>이전 버전을 이용하는 경우 해당 버전에 포함된 광고 서비스의 정보 처리 방식이 적용될 수 있습니다.</p>
+
+<p>광고 비활성화 구성에서는 앱 코드에서 직접 수행하는 광고 SDK 초기화 호출, 광고 요청 및 광고 표시를 제한하도록 설계될 수 있습니다. 실제 SDK 포함 여부, 자체 초기화 및 네트워크 통신 범위는 해당 앱 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+
+<!-- 9. DATA SHARING -->
+
+<h3 id="ko-9">9. 정보의 공유 및 제공</h3>
+
+<p>개발자는 이용자가 입력한 복약 기록, 처방 기록, 의료기관 방문 기록, 건강 관련 메모 및 첨부 이미지를 판매하거나 임대하지 않습니다.</p>
+
+<p>다음과 같은 경우 정보가 처리되거나 외부로 전송될 수 있습니다.</p>
+
+<div class="table-wrapper" role="region" tabindex="0"
+     aria-label="정보 제공 대상 및 목적">
+<table>
+<thead>
+<tr><th scope="col">제공 또는 처리 대상</th><th scope="col">정보 및 이용 목적</th></tr>
+</thead>
+<tbody>
+<tr><td>Google 인증 서비스</td><td>이용자가 승인한 계정 및 인증 관련 정보 처리</td></tr>
+<tr><td>Google Drive</td><td>이용자가 선택한 복약 및 처방 기록의 백업·복원</td></tr>
+<tr><td>Unity LevelPlay 및 Meta Audience Network</td><td>광고 및 관련 기술 정보 처리. 건강정보, Google 사용자 데이터 및 연령 신호는 직접 제공하지 않음</td></tr>
+<tr><td>이용자가 직접 선택한 외부 서비스</td><td>백업 파일 또는 이미지의 내보내기·공유·저장</td></tr>
+<tr><td>법령상 권한 있는 기관</td><td>적법한 요청을 준수하기 위해 개발자가 실제 보유한 정보 중 필요한 범위</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>이용자가 직접 외부 서비스에 파일이나 이미지를 공유하는 경우 해당 서비스의 개인정보처리방침과 보안 정책이 적용됩니다.</p>
+
+<p>광고 서비스는 각 제공업체의 개인정보처리방침 및 적용 법령에 따라 광고 관련 정보를 독립적으로 처리하거나 공유할 수 있습니다.</p>
+
+<p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 관련 법령에 따른 거부 또는 제한 권리가 적용될 수 있습니다.</p>
+
+<p>개발자는 독립적인 제3자 서비스의 모든 데이터 처리 활동을 직접 통제하지 않습니다. 이는 개발자에게 적용되는 개인정보 보호 의무를 배제하지 않습니다.</p>
+
+<!-- 10. RETENTION AND DELETION -->
+
+<h3 id="ko-10">10. 정보 보유 및 삭제</h3>
+
+<h4>10.1 로컬 데이터 보유 기간</h4>
+
+<p>기기 내부의 복약 일정, 처방 기록, 첨부 이미지, 복용 이력 및 환경설정은 앱 기능에 필요한 기간 또는 이용자가 삭제할 때까지 보관될 수 있습니다.</p>
+
+<p>Google 계정 및 인증 관련 정보는 지원되는 인증과 백업 기능을 제공하는 데 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+<p>연령 관련 정보는 법령 준수 및 연령에 적합한 이용 환경 제공에 필요한 범위와 기간으로 처리를 제한합니다.</p>
+
+<h4>10.2 로컬 데이터 삭제</h4>
+
+<p>이용자는 지원되는 다음 방법으로 로컬 정보를 관리하거나 삭제할 수 있습니다.</p>
+
+<ul>
+  <li>앱 내부 개별 복약 일정 및 복용 이력 삭제</li>
+  <li>처방 기록 및 지원되는 첨부 이미지 삭제</li>
+  <li>지원되는 앱 환경설정 초기화</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+  <li>지원되는 백업 복원을 통한 기존 데이터 교체</li>
+</ul>
+
+<p>캐시 삭제만으로 복약 기록이나 첨부 이미지가 모두 삭제되는 것은 아닙니다.</p>
+
+<p>앱을 제거하면 일반적으로 앱 전용 저장소의 데이터가 삭제되지만 Android 백업 및 복원 설정에 따라 일부 정보가 다시 복원될 수 있습니다.</p>
+
+<h4>10.3 Google Drive 백업 삭제</h4>
+
+<p>Google Drive에 저장된 백업 파일은 로컬 데이터와 별도로 관리됩니다.</p>
+
+<p>이용자는 필요한 경우 다음 조치를 수행할 수 있습니다.</p>
+
+<ol>
+  <li>앱의 자동 백업 기능을 비활성화합니다.</li>
+  <li>필요한 경우 Google 계정 연결을 해제하거나 접근 권한을 철회합니다.</li>
+  <li>Google Drive 계정에서 해당 백업 파일 또는 관련 앱 데이터를 확인하여 삭제합니다.</li>
+  <li>필요한 경우 Google Drive의 휴지통에 남은 파일도 관리합니다.</li>
+</ol>
+
+<p>백업 파일의 저장 위치와 삭제 방법은 실제 Drive 접근 방식, 저장 구조 및 Google 서비스 설정에 따라 달라질 수 있습니다.</p>
+
+<h4>10.4 외부에 저장된 데이터</h4>
+
+<p>로컬 JSON 백업, 원본 이미지, 스크린샷, 이메일 첨부파일 또는 외부 서비스에 공유된 기록은 앱을 제거하더라도 남아 있을 수 있습니다.</p>
+
+<p>해당 정보는 파일 관리자, Google Drive 또는 관련 외부 서비스에서 별도로 삭제해야 할 수 있습니다.</p>
+
+<h4>10.5 사용자 계정</h4>
+
+<p>본 앱은 개발자가 운영하는 별도의 회원 계정 생성을 요구하지 않습니다.</p>
+
+<p>선택적인 Google 로그인은 이용자의 기존 Google 계정을 사용하며 개발자가 운영하는 독립적인 회원 계정과 구분됩니다.</p>
+
+<p>Google 계정 연결 해제, 앱 데이터 삭제 및 Drive 백업 삭제는 각각 별도의 절차입니다.</p>
+
+<h4>10.6 제3자 서비스 데이터</h4>
+
+<p>Unity, Meta, Google 및 관련 서비스 제공업체가 독립적으로 처리하는 정보는 각 제공업체의 개인정보처리방침, 보관 정책 및 적용 법령에 따라 보관되거나 삭제될 수 있습니다.</p>
+
+<p>앱 제거 또는 앱 데이터 삭제만으로 제3자 서비스에서 이미 처리하거나 보관한 정보까지 자동으로 삭제되는 것은 아닙니다.</p>
+
+<!-- 11. SECURITY -->
+
+<h3 id="ko-11">11. 정보 보호</h3>
+
+<p>개발자는 처리되는 건강정보의 성격을 고려하여 불필요한 개인정보 처리와 권한 요청을 최소화하고 합리적인 기술적·관리적 보호 조치를 유지하기 위해 노력합니다.</p>
+
+<p>로컬 정보는 Android 앱 전용 저장소와 지원되는 접근 제어 및 보안 기능을 이용하여 관리될 수 있습니다.</p>
+
+<p>Google 인증 및 Drive 통신에는 해당 서비스의 인증 및 보안 체계가 적용됩니다.</p>
+
+<p>다만 기기, 운영체제, 저장 방식, 인터넷 통신, 광고 SDK 및 외부 백업 서비스의 완전한 보안을 보장할 수 없습니다.</p>
+
+<div class="notice">
+  <strong>이용자의 건강정보 보호 안내</strong>
+  <ul>
+    <li>기기 화면 잠금 및 접근 제한 기능을 사용하시기 바랍니다.</li>
+    <li>Google 계정의 강력한 비밀번호 및 지원되는 2단계 인증을 이용하시기 바랍니다.</li>
+    <li>처방전 이미지 및 건강 관련 백업 파일을 안전하게 보관하시기 바랍니다.</li>
+    <li>공용 기기나 공유 계정에 민감정보를 저장하는 경우 주의하시기 바랍니다.</li>
+    <li>알림, 잠금 화면 및 위젯의 개인정보 표시 설정을 확인하시기 바랍니다.</li>
+    <li>불필요한 백업 파일 및 오래된 건강 기록을 적절하게 관리하시기 바랍니다.</li>
+    <li>운영체제와 앱을 최신 상태로 유지하시기 바랍니다.</li>
+  </ul>
+</div>
+
+<!-- 12. CHILDREN AND AGE SIGNALS -->
+
+<h3 id="ko-12">12. 아동 및 미성년자 개인정보 보호</h3>
+
+<p>본 앱은 일반적인 복약 일정 및 건강 기록 관리 보조 도구이며 아동을 특별히 대상으로 하는 서비스가 아닙니다.</p>
+
+<p>아동 또는 미성년자가 앱을 이용하는 경우 보호자 또는 법정대리인의 적절한 감독이 필요할 수 있습니다.</p>
+
+<p>실제 대상 이용자층, 콘텐츠 등급, 배포 지역, Google Play 정책 및 적용 법령에 따라 추가적인 보호 요건이 적용될 수 있습니다.</p>
+
+<h4>12.1 Google Play Age Signals API</h4>
+
+<p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+<p>Google Play에서 제공하는 연령대, 연령 관련 상태 및 관련 신호는 해당 목적에 필요한 범위에서 기기 내부에서 처리됩니다.</p>
+
+<p>연령 신호의 제공 여부 및 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 연령 확인을 위해 정확한 생년월일, 주민등록번호, 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+<p>복약 기록, 약 이름, 처방전 이미지, 병원 방문 기록 또는 Google Drive 백업 내용을 이용하여 이용자의 실제 연령이나 신원을 추론하지 않습니다.</p>
+
+<h4>12.2 연령 확인 및 보호 조치</h4>
+
+<p>앱은 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서 미성년자 보호를 위한 연령 관련 보호 조치를 적용하도록 설계되었습니다.</p>
+
+<p>이용자가 만 18세 미만으로 확인되거나 연령 확인이 필요한 상황에서 확인이 완료되지 않은 경우 해당 보호 조치가 적용되는 동안 다음 동작을 제한하도록 설계되었습니다.</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너 및 전면광고 요청</li>
+  <li>배너 및 전면광고 표시</li>
+</ul>
+
+<p>연령 확인이 진행 중이거나 연령 신호를 받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도 필요한 보호 조치가 적용되도록 설계되었습니다.</p>
+
+<p>Google Play를 통한 연령 확인이 불가능한 경우에는 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 이용자에게 성인 여부에 대한 자체 확인을 요청할 수 있습니다.</p>
+
+<p>자체 확인은 법적으로 요구되는 연령 검증 또는 보호자 승인 절차를 대체하지 않습니다.</p>
+
+<p>연령 확인이 요구되지 않는 이용 환경에서는 관련 법령, 플랫폼 요구사항 및 앱의 보호 설정에 따라 보호 조치를 적용합니다.</p>
+
+<div class="info-box">
+  <strong>광고 제한 시 기본 복약 관리 기능 유지</strong>
+  <p>연령 확인이 완료되지 않았거나 광고가 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건의 범위에서 기본 복약 일정, 복용 이력, 처방 기록 및 지원되는 알림 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+  <p>광고 관련 보호 조치는 복약 알림 및 건강 기록 관리 기능을 불필요하게 차단하거나 복용량을 변경하기 위한 목적으로 사용하지 않습니다.</p>
+</div>
+
+<h4>12.3 연령 관련 정보의 목적 외 사용 금지</h4>
+
+<div class="info-box">
+  <strong>Google Play Age Signals 정보 처리 원칙</strong>
+
+  <p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+
+  <p>연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준 또는 수익화 최적화 자료로 사용하지 않습니다.</p>
+
+  <p>연령 관련 보호 조치는 관련 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+</div>
+
+<ul>
+  <li>연령 신호를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 신호 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>연령 신호를 Google Drive 백업 파일 또는 사용자 건강 기록에 포함하여 별도로 보관하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 신호를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 또는 맞춤 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 사용자 추적 및 사용자 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 또는 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 광고 클릭률 또는 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 배치, 광고 빈도 및 광고 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하거나 상업적 데이터 상품으로 제공하지 않습니다.</li>
+  <li>연령 정보와 복약 일정, 처방 기록, Google 계정 또는 건강정보를 결합하여 상업적인 사용자 프로파일을 생성하지 않습니다.</li>
+  <li>연령 정보를 이용하여 질병, 건강 위험, 복약 성향 또는 의약품 구매 가능성을 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 이용하여 약 이름, 복용량, 복약 일정 또는 처방 기록을 변경하거나 조작하지 않습니다.</li>
+  <li>연령 정보를 의약품 적합성, 용량, 치료 방법 또는 의학적 판단을 결정하는 데 사용하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원, 환자 신원, 의료적 자격 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+  <li>연령 정보의 처리는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한합니다.</li>
+</ul>
+
+<h4>12.4 앱 이용자와 복약 대상자의 구분</h4>
+
+<p>Google Play Age Signals 정보는 해당 플랫폼 이용 환경과 관련된 앱 이용자에 관한 정보이며, 앱에 기록된 모든 복약 대상자의 실제 연령을 검증하는 정보가 아닙니다.</p>
+
+<p>예를 들어 성인 보호자가 자녀의 복약 기록을 관리하는 경우 보호자의 연령 신호를 자녀의 연령 또는 약물 복용 가능 여부를 판단하는 자료로 사용하지 않습니다.</p>
+
+<p>아동의 복약 관리 및 용량 결정은 보호자와 자격을 갖춘 의료 전문가의 지시에 따라 이루어져야 합니다.</p>
+
+<h4>12.5 연령 확인과 개인정보 처리 동의</h4>
+
+<p>연령 확인, 건강 관련 민감정보 처리, Google Drive 접근 권한 및 광고 관련 개인정보 처리 동의는 서로 구분됩니다.</p>
+
+<p>성인으로 확인되었다는 사실만으로 다른 사람의 건강정보를 처리할 권한이나 별도의 광고 관련 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+
+<h4>12.6 보호자 및 법정대리인</h4>
+
+<p>보호자 또는 법정대리인은 Android 및 Google Play의 지원되는 보호자 설정을 이용할 수 있습니다.</p>
+
+<p>아동의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제17조의 개발자 연락처로 문의할 수 있습니다.</p>
+
+<p>개발자는 관련 법령 및 적용되는 절차에 따라 필요한 보호 및 삭제 조치를 검토합니다.</p>
+
+<p>Google Play 가족 정책이 적용되는 경우 해당 광고 SDK, 광고 콘텐츠, 데이터 처리 및 보호자 관련 요구사항을 별도로 준수해야 합니다. 연령 관련 보호 조치만으로 모든 가족 정책 요구사항이 충족되는 것은 아닙니다.</p>
+
+<h4>12.7 관련 공식 안내</h4>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko"
+         target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview"
+         target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+</ul>
+
+<!-- 13. MEDICAL DISCLAIMER -->
+
+<h3 id="ko-13">13. 의료 관련 면책 고지 및 책임 범위</h3>
+
+<div class="medical-warning">
+  <strong>본 앱은 의료기기가 아닙니다.</strong>
+  <p>본 앱은 복약 일정 및 건강 관련 기록을 관리하기 위한 보조 도구입니다.</p>
+  <p>의료 상담, 질병 진단, 치료, 처방, 복용량 결정, 약물 상호작용 검사 또는 응급의료서비스를 제공하기 위한 앱이 아닙니다.</p>
+</div>
+
+<h4>13.1 의약품 복용 관련 안내</h4>
+
+<p>이용자는 의사, 약사 또는 자격을 갖춘 의료 전문가의 지시와 실제 처방 내용을 따라야 합니다.</p>
+
+<p>앱에 표시된 정보만을 근거로 약 복용을 시작하거나 중단하거나 변경하거나 복용을 지연해서는 안 됩니다.</p>
+
+<p>복약 기록이 누락되었거나 알림이 표시되지 않았다는 이유만으로 추가 복용 또는 중복 복용 여부를 결정해서는 안 됩니다.</p>
+
+<p>복용량, 복용 시간, 복용 누락 또는 약물 상호작용에 관한 의문은 의사나 약사에게 확인하시기 바랍니다.</p>
+
+<h4>13.2 알림 및 복용 기록의 한계</h4>
+
+<p>복약 알림은 기기 설정, 배터리 절전, Android 제한, 권한 상태, 스마트워치 설정, 시간대 변경 또는 기술적 오류에 의해 지연되거나 누락될 수 있습니다.</p>
+
+<p>앱은 실제 의약품 복용 여부를 자동으로 의학적으로 확인하거나 건강 상태를 지속적으로 감시하는 서비스가 아닙니다.</p>
+
+<p>생명 유지에 필요한 약이나 매우 중요한 약의 복용을 관리하는 유일한 수단으로 본 앱을 사용해서는 안 됩니다.</p>
+
+<h4>13.3 처방전 이미지 및 백업 기록</h4>
+
+<p>첨부된 처방전 이미지와 이용자가 작성한 기록은 참고용 자료이며 의사나 약사가 발행한 유효한 처방전을 대체하거나 인증하지 않습니다.</p>
+
+<p>백업 복원 이후에는 실제 처방 내용, 복약 일정, 복용 완료 상태 및 알림 설정이 올바르게 유지되는지 별도로 확인하시기 바랍니다.</p>
+
+<h4>13.4 응급상황</h4>
+
+<p>의료적 응급상황이 의심되는 경우 앱의 알림이나 기록 확인을 기다리지 말고 즉시 해당 지역의 응급의료서비스 또는 자격을 갖춘 의료 전문가에게 연락하시기 바랍니다.</p>
+
+<h4>13.5 서비스 제공 및 책임 범위</h4>
+
+<p>개발자는 앱의 안정적인 제공을 위해 노력하지만 모든 기기에서 오류 없는 작동, 정확한 알림 전달 또는 영구적인 데이터 보존을 보장하지 않습니다.</p>
+
+<p>다음 사항으로 발생하는 손해 또는 분쟁에 관한 책임은 적용 법령 및 구체적인 발생 원인에 따라 판단됩니다.</p>
+
+<ul>
+  <li>부정확한 약 이름, 복용량 또는 복약 일정 입력</li>
+  <li>복약 알림의 지연 또는 누락</li>
+  <li>복용 완료 기록의 잘못된 해석</li>
+  <li>기기 분실, 손상 및 데이터 손실</li>
+  <li>백업 및 복원 과정의 오류</li>
+  <li>제3자 서비스 장애 또는 외부 광고 콘텐츠</li>
+  <li>앱 기록에만 의존한 의료 관련 의사결정</li>
+</ul>
+
+<p>본 개인정보처리방침은 관련 법령상 제한하거나 배제할 수 없는 개발자의 책임, 개인정보 보호 의무 또는 이용자의 강행법규상 권리를 제한하거나 면제하지 않습니다.</p>
+
+<!-- 14. THIRD PARTY AND COPYRIGHT -->
+
+<h3 id="ko-14">14. 제3자 서비스 및 지식재산권</h3>
+
+<h4>14.1 제3자 서비스</h4>
+
+<p>앱은 Google Play, Google 로그인, Google Drive, Google Play Age Signals API, Unity LevelPlay, Meta Audience Network 및 관련 SDK와 라이브러리를 사용할 수 있습니다.</p>
+
+<p>각 제3자 서비스에는 해당 제공업체의 개인정보처리방침, 이용약관 및 적용 법령이 적용됩니다.</p>
+
+<h4>14.2 외부 링크</h4>
+
+<p>제3자 광고 또는 이용자가 직접 선택한 외부 서비스 기능을 통해 다른 웹사이트나 앱으로 이동할 수 있습니다.</p>
+
+<p>외부 광고 또는 링크는 개발자의 공식적인 의료적 권고, 제품 추천, 품질 보증 또는 제휴 관계를 의미하지 않습니다.</p>
+
+<p>이용자는 외부 서비스에 건강정보 또는 결제정보를 제공하기 전에 해당 서비스의 신뢰성과 개인정보 처리 방식을 확인하시기 바랍니다.</p>
+
+<h4>14.3 지식재산권</h4>
+
+<p>개발자가 독자적으로 제작한 프로그램 코드, 사용자 인터페이스, 디자인, 문구, 아이콘 및 기타 자체 제작 콘텐츠에 관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+
+<p>관련 법령 및 적용 라이선스에서 허용하는 경우를 제외하고 자체 제작 콘텐츠의 무단 복제, 재배포 및 상업적 이용은 지식재산권 침해에 해당할 수 있습니다.</p>
+
+<p>개발자는 이용자가 입력한 복약 기록, 처방 기록, 첨부 이미지 및 백업 데이터에 대해 별도의 소유권을 주장하지 않습니다.</p>
+
+<p>Flutter, Android, Google, Google Play, Google Drive, Wear OS, Unity, Unity LevelPlay, Meta 및 기타 제3자 기술과 상표는 각 정당한 권리자에게 귀속됩니다.</p>
+
+<h4>14.4 독립적인 서비스 및 비제휴</h4>
+
+<p>본 앱은 JCraft Studio가 독립적으로 개발한 복약 관리 보조 도구입니다.</p>
+
+<p>별도로 명시하지 않는 한 Google, Unity, Meta, 제약회사, 병원, 약국, 의료기관, 정부기관 또는 의료서비스 제공자의 공식 제품이 아니며 이들과 공식적으로 제휴하거나 후원받는 서비스가 아닙니다.</p>
+
+<h4>14.5 개인정보처리방침 웹페이지</h4>
+
+<p>본 웹페이지는 이용자가 선택한 한국어 또는 영어 표시 언어를 기억하기 위해 지원되는 경우 브라우저의 Local Storage를 사용합니다.</p>
+
+<p>언어 설정은 표시 언어 유지 목적으로만 사용하며 광고, 추적, 프로파일링 또는 상업적 분석에 사용하지 않습니다.</p>
+
+<p>본 HTML 자체에는 별도의 광고 또는 방문자 추적용 분석 스크립트가 포함되어 있지 않습니다.</p>
+
+<p>이용자는 브라우저의 사이트 데이터 삭제 기능을 통해 저장된 언어 설정을 제거할 수 있습니다.</p>
+
+<p>호스팅 서비스는 웹페이지 제공 및 보안을 위해 IP 주소와 접속 관련 기술 정보를 독립적으로 처리할 수 있습니다.</p>
+
+<!-- 15. INTERNATIONAL PROCESSING AND RIGHTS -->
+
+<h3 id="ko-15">15. 국외 처리 및 이용자의 개인정보 보호 권리</h3>
+
+<h4>15.1 개인정보 국외 처리</h4>
+
+<p>Google, Unity, Meta 및 관련 글로벌 서비스 제공업체는 이용자의 거주 국가 외부에서 관련 정보를 처리할 수 있습니다.</p>
+
+<p>Google Drive 백업을 이용하는 경우 이용자가 선택한 복약 기록, 처방 기록 및 지원되는 이미지가 Google의 서비스 인프라에서 저장되거나 처리될 수 있습니다.</p>
+
+<p>광고 활성화 구성에서는 광고 식별자, IP 주소, 기기 정보 및 관련 광고 정보가 글로벌 광고 서비스 제공업체에서 처리될 수 있습니다.</p>
+
+<p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 각 서비스 제공업체의 공식 개인정보 보호 자료를 참고하시기 바랍니다.</p>
+
+<p>개발자는 건강 기록 또는 Google Play Age Signals 정보를 별도의 개발자 운영 서버에 저장하기 위해 국외로 전송하지 않습니다.</p>
+
+<p>관련 법령에서 국외 이전에 관한 별도의 고지, 동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
+
+<h4>15.2 개인정보 처리의 법적 근거</h4>
+
+<p>정보 유형, 처리 목적 및 적용 법령에 따라 이용자가 요청한 기능 제공, 법적 의무 이행, 법령에서 허용하는 정당한 이익 또는 이용자의 동의가 처리의 법적 근거가 될 수 있습니다.</p>
+
+<p>건강 관련 민감정보 처리에 별도의 동의 또는 특별한 법적 근거가 요구되는 경우 해당 요건을 충족해야 합니다.</p>
+
+<h4>15.3 이용자의 개인정보 보호 권리</h4>
+
+<p>이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 판매, 공유 및 타기팅 광고에 대한 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>구체적인 권리 및 행사 절차는 이용 지역과 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>개발자가 보유하지 않는 기기 내부 기록이나 이용자의 Google Drive에 저장된 기록을 개발자가 원격으로 열람, 수정 또는 삭제할 수 있는 것은 아닙니다.</p>
+
+<p>개발자가 실제로 처리하는 개인정보에 관한 권리 행사는 제17조의 연락처를 이용하시기 바랍니다.</p>
+
+<!-- 16. POLICY CHANGES -->
+
+<h3 id="ko-16">16. 개인정보처리방침 변경</h3>
+
+<p>본 개인정보처리방침은 다음 사항의 변경에 따라 개정될 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 보호 및 건강정보 관련 법령</li>
+  <li>Google Play 정책 및 플랫폼 요구사항</li>
+  <li>Google API 사용자 데이터 관련 요구사항</li>
+  <li>복약 기록, 처방 기록, 알림 및 위젯 기능</li>
+  <li>Google 로그인 및 Google Drive 백업 기능</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>앱 권한 및 제3자 서비스 구성</li>
+</ul>
+
+<p>수정된 개인정보처리방침은 새로운 최종 수정일과 함께 본 페이지에 게시됩니다. 관련 법령에서 요구하는 경우 중요한 변경사항에 대한 추가 안내 또는 동의 절차를 제공합니다.</p>
+
+<p>실제 데이터 처리 방식, 권한 및 SDK 구성이 변경되는 경우 Google Play 데이터 보안 공개 내용, 건강 관련 앱 신고 내용 및 필요한 Google API 권한 관련 공개 내용도 실제 앱 구성에 맞게 검토하고 갱신합니다.</p>
+
+<div class="info-box">
+  <strong>개정 이력</strong>
+  <p>최초 시행일: 2026년 11월 9일</p>
+  <p>이전 수정일: 2026년 11월 9일</p>
+  <p><strong>최종 수정일: 2026년 12월 7일</strong></p>
+</div>
+
+<p>본 개정에서는 Unity LevelPlay 및 Meta Audience Network 광고 구성, Google Play Age Signals API, 건강정보 보호, Google 사용자 데이터의 이용 제한, 백업 보안 및 이용자의 개인정보 보호 권리에 관한 내용을 반영했습니다.</p>
+
+<!-- 17. CONTACT -->
+
+<h3 id="ko-17">17. 개발자 및 문의처</h3>
+
+<div class="info-box">
+  <strong>개발자 정보</strong>
+  <p>개발자: JCraft Studio</p>
+  <p>앱 이름: Medication Reminder / 복약 알림</p>
+  <p>개인정보 관련 문의, 데이터 삭제 요청 및 개인정보 보호 권리 행사는 Google Play 스토어의 공식 앱 등록정보에 게시된 개발자 연락처를 이용하시기 바랍니다.</p>
+  <p>Google Play 스토어 → 해당 앱 상세 페이지 → 앱 지원 또는 개발자 연락처</p>
+</div>
+
+<p>이용자가 문의 과정에서 자발적으로 제공하는 연락처, 문의 내용 및 첨부파일은 문의 대응과 관련 법적 의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+<p>문의 과정에서 제공된 정보는 일반적인 로컬 복약 기록 처리와 구분되며 광고 타기팅, 건강 상태 프로파일링, 상업적 분석 또는 AI 모델 학습에 사용하지 않습니다.</p>
+
+<div class="notice">
+  <strong>문의 시 민감정보 보호 안내</strong>
+  <p>실제 복약 기록, 처방전 이미지, 주민등록번호, Google 비밀번호, 인증 토큰, 의료기록 또는 불필요한 건강 관련 민감정보를 이메일로 보내지 마시기 바랍니다.</p>
+  <p>앱 오류를 설명할 때는 가상의 복약 기록이나 개인정보가 제거된 스크린샷을 이용하는 것을 권장합니다.</p>
+  <p>개발자 연락처는 앱 기능 및 개인정보 보호 관련 문의를 위한 것이며 의료 상담이나 응급의료서비스를 제공하지 않습니다.</p>
+</div>
+
+<p class="small">본 개인정보처리방침은 관련 법령에서 보장하는 이용자의 개인정보 보호 권리를 제한하지 않습니다.</p>
+
+<a class="back-to-top" href="#top">맨 위로 이동</a>
+</section>
+
+<!-- ======================================= -->
+<!-- ENGLISH PRIVACY POLICY                  -->
+<!-- ======================================= -->
+
+<section id="english" class="policy" lang="en"
+         aria-label="English Privacy Policy">
+
+<h2>Privacy Policy</h2>
+<p class="subtitle">For Medication Reminder</p>
+<p class="updated">
+  Effective Date: November 9, 2026<br>
+  Last Updated: December 7, 2026
+</p>
+
+<p>JCraft Studio (the "Developer", "we", "us", or "our") independently develops and operates Medication Reminder (the "App") and respects the privacy and health-related information of its users.</p>
+
+<div class="info-box">
+  <strong>Privacy Summary</strong>
+  <ul>
+    <li>No separate registration or login is required for core medication management features.</li>
+    <li>Medication schedules, completion history, prescription records, and attached images are primarily processed locally.</li>
+    <li>The Developer does not operate a separate server for centralized collection or storage of health records.</li>
+    <li>Google Sign-In and Google Drive backup are optional.</li>
+    <li>Health-related records may be transmitted to the user's Google Drive account when Drive backup is enabled.</li>
+    <li>The current advertising-enabled configuration uses Meta Audience Network through Unity LevelPlay for banner and interstitial advertisements.</li>
+    <li>Rewarded advertisements are not included in the current configuration.</li>
+    <li>Health information, Google account information, and Drive backup data are not used for advertising targeting or commercial profiling.</li>
+    <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+    <li>Age information is not used for advertising targeting, marketing, profiling, analytics, or advertising revenue optimization.</li>
+  </ul>
+</div>
+
+<div class="medical-warning">
+  <strong>Important Medical and Safety Notice</strong>
+  <p>The App is a medication scheduling and record-management aid. It is not a medical device and does not provide medical advice, diagnosis, treatment, prescriptions, or emergency medical services.</p>
+  <p>Always follow instructions from qualified doctors and pharmacists. Do not use the App as the sole means of managing critical or life-sustaining medication.</p>
+</div>
+
+<nav class="toc-container" aria-label="Contents">
+<h3>Contents</h3>
+<ol class="toc">
+  <li><a href="#en-1">Scope of this Policy</a></li>
+  <li><a href="#en-2">Information Processed</a></li>
+  <li><a href="#en-3">Local Storage</a></li>
+  <li><a href="#en-4">Notifications and Widgets</a></li>
+  <li><a href="#en-5">Device Permissions</a></li>
+  <li><a href="#en-6">Local JSON Backup and Restore</a></li>
+  <li><a href="#en-7">Google Sign-In and Drive Backup</a></li>
+  <li><a href="#en-8">Advertising Services</a></li>
+  <li><a href="#en-9">Data Sharing</a></li>
+  <li><a href="#en-10">Retention and Deletion</a></li>
+  <li><a href="#en-11">Data Security</a></li>
+  <li><a href="#en-12">Children and Age Signals</a></li>
+  <li><a href="#en-13">Medical Disclaimer</a></li>
+  <li><a href="#en-14">Third-Party Services and Intellectual Property</a></li>
+  <li><a href="#en-15">International Processing and User Rights</a></li>
+  <li><a href="#en-16">Policy Changes</a></li>
+  <li><a href="#en-17">Developer and Contact Information</a></li>
+</ol>
+</nav>
+
+<!-- 1. SCOPE -->
+
+<h3 id="en-1">1. Scope of this Policy</h3>
+
+<p>This Privacy Policy applies to Medication Reminder and its relevant features, including medication schedules, completion records, prescription records, notifications, home-screen widgets, local backups, Google Sign-In, Google Drive backup and restoration, image attachments, advertising services, and age-related safeguards.</p>
+
+<p>Core medication scheduling and record-management functionality is designed to operate without an internet connection. Internet connectivity may be required for advertising, Google authentication, Google Drive backups, and necessary platform communications.</p>
+
+<p>Where applicable laws require separate consent or a specific lawful basis for processing personal information or sensitive health information, those requirements apply.</p>
+
+<p>Installation of the App or reading this Privacy Policy does not itself satisfy separate legally required consent procedures.</p>
+
+<!-- 2. INFORMATION -->
+
+<h3 id="en-2">2. Information Entered or Generated by Users</h3>
+
+<h4>2.1 Information That May Be Processed</h4>
+
+<p>Depending on supported functionality, actual configuration, and user-selected features, the App may process the following information.</p>
+
+<div class="table-wrapper" role="region" tabindex="0"
+     aria-label="Information processed by the App">
+<table>
+<thead>
+<tr><th scope="col">Category</th><th scope="col">Examples</th><th scope="col">Purpose</th></tr>
+</thead>
+<tbody>
+<tr>
+  <td>Medication schedules</td>
+  <td>Medication names, dosage, times, start and end dates, repeat schedules, and weekdays</td>
+  <td>Medication scheduling and reminders</td>
+</tr>
+<tr>
+  <td>Completion records</td>
+  <td>Medication completion status, history, and related notes</td>
+  <td>Medication record management</td>
+</tr>
+<tr>
+  <td>Healthcare provider records</td>
+  <td>Hospital or clinic names, doctor names, telephone numbers, and visit dates</td>
+  <td>Personal healthcare visit records</td>
+</tr>
+<tr>
+  <td>Prescription and expense records</td>
+  <td>Treatment costs, medication costs, prescription details, and notes</td>
+  <td>Personal prescription and expense management</td>
+</tr>
+<tr>
+  <td>Attached images</td>
+  <td>Prescription, receipt, medication, and other user-selected images</td>
+  <td>Storage and viewing of related records</td>
+</tr>
+<tr>
+  <td>App preferences</td>
+  <td>Language, theme, notifications, vibration, sound, advance reminders, repeat reminders, and automatic backups</td>
+  <td>Maintaining App preferences</td>
+</tr>
+<tr>
+  <td>Backup metadata</td>
+  <td>Backup dates, App versions, and backup format versions</td>
+  <td>Backup and restoration management</td>
+</tr>
+<tr>
+  <td>Google account information</td>
+  <td>Permitted account identifiers, display names, email addresses, and necessary authentication information</td>
+  <td>Optional authentication and Drive backup</td>
+</tr>
+<tr>
+  <td>Advertising management state</td>
+  <td>Supported advertisement display times and frequency-control state</td>
+  <td>Advertising frequency management</td>
+</tr>
+<tr>
+  <td>Age-related information</td>
+  <td>Age ranges, related status, and signals supplied through Google Play</td>
+  <td>Legal compliance and age-appropriate App experiences</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h4>2.2 Sensitive Health Information</h4>
+
+<p>Medication schedules, medication names, dosage information, prescription details, medical visit histories, and prescription images may contain sensitive health-related personal information.</p>
+
+<p>Prescription and receipt images may contain names, dates of birth, patient identifiers, healthcare provider information, or payment-related information concerning users or other individuals. Users should retain only necessary information.</p>
+
+<p>Core medication scheduling functionality does not require government identification numbers, identity document photographs, financial account credentials, precise GPS locations, or biometric information.</p>
+
+<h4>2.3 Health Information Processing Principles</h4>
+
+<div class="info-box">
+  <strong>Restrictions on Other Uses of Health Information</strong>
+  <ul>
+    <li>Health information supports user-requested medication records, reminders, prescription records, and supported backup functionality.</li>
+    <li>No automatic transmission of health information to a separate Developer-operated server.</li>
+    <li>No direct provision of health information to advertising SDKs.</li>
+    <li>No use for personalized advertisement selection or advertising targeting.</li>
+    <li>No sale or rental of health information.</li>
+    <li>No commercial profiling of diseases, health conditions, or treatment circumstances based on medication records.</li>
+    <li>No use for insurance underwriting, premium determination, credit assessment, or employment evaluation.</li>
+    <li>No analysis of purchase likelihood for medication or healthcare services.</li>
+    <li>No AI model training or commercial data product development.</li>
+    <li>No combination of age information, Google account information, and health information to create commercial user profiles.</li>
+  </ul>
+</div>
+
+<h4>2.4 Health Information Concerning Other People</h4>
+
+<p>Users entering medication or prescription information concerning family members, children, or other individuals must have appropriate authority and any consent or lawful basis required by applicable laws.</p>
+
+<p>Records maintained in the App do not replace official medical records issued or verified by healthcare institutions.</p>
+
+<!-- 3. LOCAL STORAGE -->
+
+<h3 id="en-3">3. Local Storage</h3>
+
+<p>Medication schedules, completion history, prescription records, attached images, and App preferences are primarily stored locally on users' devices.</p>
+
+<p>Images selected by users may be copied into the App's private storage directory so related records can remain available when the original images are moved or deleted.</p>
+
+<p>Deleting an original image does not necessarily remove the copy stored by the App. Associated records and attached images may need to be managed separately within the App.</p>
+
+<p>The Developer does not operate a separate server for centralized collection or storage of medication or prescription records.</p>
+
+<p>However, supported records and images may be transmitted to the user's Google Drive account when the user initiates a Drive backup or enables automatic backups.</p>
+
+<p>Local storage alone does not guarantee that all information is separately encrypted.</p>
+
+<p>Users should securely back up important records to protect against device loss, damage, App data deletion, and operating system failures.</p>
+
+<!-- 4. NOTIFICATIONS -->
+
+<h3 id="en-4">4. Notifications and Home-Screen Widgets</h3>
+
+<h4>4.1 Medication Notifications</h4>
+
+<p>When notifications are enabled, the App may generate reminders at user-selected times based on locally stored medication schedules.</p>
+
+<p>Notification contents may include medication names, dosage information, scheduled times, advance reminders, and repeat reminders.</p>
+
+<h4>4.2 Home-Screen Widgets</h4>
+
+<p>Home-screen widgets may display upcoming medication schedules, remaining time, completion status, or today's medication schedule.</p>
+
+<p>Notifications and widgets are primarily generated from locally stored App information.</p>
+
+<h4>4.3 Lock Screens and Smartwatches</h4>
+
+<p>Depending on Android settings, medication names, dosage information, and related details may be visible to other people on lock screens, notification panels, or home screens.</p>
+
+<p>Medication notifications may also appear on connected smartwatches according to phone, watch, connection, and notification settings.</p>
+
+<p>The App does not provide a separate Wear OS application unless explicitly stated in its store listing.</p>
+
+<div class="notice">
+  <strong>Notification and Widget Privacy</strong>
+  <p>Users who wish to restrict exposure of health information should review Android lock-screen privacy settings, smartwatch notification settings, and home-screen widget visibility.</p>
+</div>
+
+<h4>4.4 Technical Limitations of Reminder Delivery</h4>
+
+<p>Notifications may be delayed or omitted due to device shutdown, operating system restrictions, battery optimization, notification permissions, exact alarm permissions, time-zone changes, device clock settings, smartwatch connectivity, or technical failures.</p>
+
+<p>Delivery of a reminder does not confirm actual medication consumption. Completion records do not medically verify whether medication was taken.</p>
+
+<!-- 5. PERMISSIONS -->
+
+<h3 id="en-5">5. Device Permissions and System Capabilities</h3>
+
+<p>Depending on Android versions, supported functionality, and SDK configurations, the App may use the following permissions or system capabilities.</p>
+
+<div class="table-wrapper" role="region" tabindex="0"
+     aria-label="App permissions and purposes">
+<table>
+<thead>
+<tr><th scope="col">Permission or Capability</th><th scope="col">Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td>Notifications</td><td>Medication reminders, advance reminders, and repeat reminders.</td></tr>
+<tr><td>Exact or scheduled alarms</td><td>Scheduling medication reminders subject to Android system controls.</td></tr>
+<tr><td>Vibration</td><td>Providing user-enabled vibration reminders.</td></tr>
+<tr><td>Photo and media selection</td><td>Attaching prescription, receipt, and medication-related images.</td></tr>
+<tr><td>App-specific storage</td><td>Storing medication records, prescription records, images, and settings.</td></tr>
+<tr><td>System file selection</td><td>Saving and restoring supported backup files.</td></tr>
+<tr><td><code>android.permission.INTERNET</code></td><td>Advertising, Google authentication, Drive backup, and necessary platform communications.</td></tr>
+<tr><td><code>android.permission.ACCESS_NETWORK_STATE</code></td><td>Supported network connectivity checks.</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Advertising identifier access where permitted by applicable laws and policies.</td></tr>
+<tr><td>Device boot events</td><td>Restoring supported medication reminders and updating widgets after restart.</td></tr>
+<tr><td>Google account and Drive access</td><td>User-selected authentication, backup, and restoration functionality.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These are examples of permissions and system capabilities that may be used. Actual inclusion and access scope depend on the App version and Android environment.</p>
+
+<p>Photo or media access is used to process attachments selected by users. The Developer does not collect users' entire photo libraries or medical images for advertising purposes.</p>
+
+<p>Users may deny or revoke supported permissions through Android settings. Related notification, image attachment, or backup functionality may not operate correctly without required permissions.</p>
+
+<!-- 6. LOCAL BACKUP -->
+
+<h3 id="en-6">6. Local JSON Backup and Restore</h3>
+
+<p>Supported App versions may allow users to export and restore medication records, prescription records, App preferences, and related metadata using local JSON backup files.</p>
+
+<p>The actual scope of backed-up information and images depends on the App version and selected backup options.</p>
+
+<p>Exported files may be accessed, copied, shared, or deleted by the operating system, file-management applications, cloud-storage providers, or other applications selected by users.</p>
+
+<div class="notice">
+  <strong>Protection of Health Information in Backup Files</strong>
+  <ul>
+    <li>Backup files may contain sensitive medication and prescription information.</li>
+    <li>The JSON file format does not itself guarantee encryption or password protection.</li>
+    <li>Store backup files in trusted and secure locations.</li>
+    <li>Avoid unnecessary sharing of backup files with other people.</li>
+    <li>Avoid restoring files from unknown or potentially modified sources.</li>
+  </ul>
+</div>
+
+<p>Restoration may modify or replace existing records. Important information should be securely preserved before restoration.</p>
+
+<p>After restoration, users should verify medication schedules, completion status, time zones, notification permissions, and scheduled reminders.</p>
+
+<p>Successful restoration of every backup is not guaranteed due to file corruption, App version differences, storage failures, or incompatible formats.</p>
+
+<!-- 7. GOOGLE SIGN-IN AND DRIVE -->
+
+<h3 id="en-7">7. Google Sign-In and Google Drive Backup</h3>
+
+<h4>7.1 Optional Google Sign-In</h4>
+
+<p>The App may provide optional Google Sign-In and Google Drive backup and restoration functionality.</p>
+
+<p>Google Sign-In is not required to use core local medication management functionality.</p>
+
+<p>When users sign in with Google, the App may process account identifiers, display names, email addresses, and related authentication information within the scope of permissions granted by users.</p>
+
+<p>Such information is processed for Google authentication, identifying the selected account, and providing supported Google Drive backup and restoration functionality.</p>
+
+<p>The Developer does not directly receive or store users' Google passwords.</p>
+
+<h4>7.2 Information That May Be Stored in Google Drive</h4>
+
+<p>When users initiate or enable Google Drive backup, the following information may be uploaded to their selected Google Drive accounts:</p>
+
+<ul>
+  <li>Medication schedules and completion history.</li>
+  <li>Prescription details and hospital visit records.</li>
+  <li>Treatment and medication expense records.</li>
+  <li>Personal notes and supported App preferences.</li>
+  <li>Backup dates, App versions, and backup format information.</li>
+  <li>Prescription, receipt, and medication-related images where image backup is supported and selected.</li>
+</ul>
+
+<p>Google Drive backups are designed to be stored in the user's Google Drive account rather than on a separate Developer-operated health information server.</p>
+
+<h4>7.3 Drive Access Scope and Backup Operations</h4>
+
+<p>Google Drive access is used to process files created by the App or selected by users within the scope of OAuth permissions granted by users.</p>
+
+<p>The App is designed to use the minimum access necessary for its functionality. It does not search or analyze users' entire Drive contents for advertising, marketing, or unrelated purposes.</p>
+
+<ul>
+  <li><strong>Manual backups:</strong> Performed when initiated by users.</li>
+  <li><strong>Automatic backups:</strong> May occur when explicitly enabled by users while required authentication and access permissions remain available.</li>
+  <li><strong>Restoration:</strong> May occur when users initiate supported restoration functionality.</li>
+</ul>
+
+<p>Automatic backups may be delayed or fail due to operating system background restrictions, network conditions, Google authentication status, storage capacity, or device environments.</p>
+
+<h4>7.4 Google User Data Usage Restrictions</h4>
+
+<div class="info-box">
+  <strong>Google API Services User Data Policy and Limited Use</strong>
+
+  <p>The App's use and transfer of information received from Google APIs to any other app will be limited in accordance with applicable Google API Services User Data Policy requirements, including the Limited Use requirements.</p>
+
+  <p>Google user data is used only to support clearly disclosed, user-requested functionality such as authentication, backup, and restoration.</p>
+
+  <ul>
+    <li>Google account information is not directly provided to advertising networks.</li>
+    <li>Google Drive backup files and their contents are not provided to advertising SDKs.</li>
+    <li>Google user data is not used for advertising targeting, personalized advertisement selection, marketing, or retargeting.</li>
+    <li>Google user data is not sold or provided to data brokers.</li>
+    <li>Google user data is not used for credit assessment, lending decisions, insurance underwriting, or commercial user profiling.</li>
+    <li>Google user data is not used to develop, improve, or train generalized AI or machine learning models.</li>
+    <li>Human access to Google user data is restricted to circumstances permitted by applicable policies, such as explicit user consent, permitted security needs, or applicable legal requirements.</li>
+    <li>Google user data is not combined with age information or advertising performance data for analysis.</li>
+  </ul>
+
+  <p>Relevant policy:
+    <a href="https://developers.google.com/terms/api-services-user-data-policy"
+       target="_blank" rel="noopener noreferrer">
+      Google API Services User Data Policy
+    </a>
   </p>
 </div>
 
-<p>
-  사용자는 의사, 약사 또는
-  자격을 갖춘 의료 전문가의
-  지시를 따라야 합니다.
-</p>
+<h4>7.5 Disconnection and Revocation of Access</h4>
 
-<p>
-  앱에 표시된 정보만을 근거로
-  약 복용을 시작·중단·변경하거나
-  복용을 지연해서는 안 됩니다.
-</p>
+<p>Users may revoke Google account access through supported in-App sign-out functionality or Google Account settings for connected applications and services.</p>
 
-<p>
-  알림은 기기 설정, 배터리 절전,
-  운영체제 제한, 권한 설정,
-  스마트워치 설정 또는
-  기술적 오류로 인해
-  지연되거나 표시되지 않을 수 있습니다.
-</p>
+<p>Revoking access or signing out may restrict subsequent Google Drive backup and restoration functionality.</p>
 
-<p>
-  생명 유지나 매우 중요한 약의
-  복용을 관리하는 유일한 수단으로
-  본 앱을 사용해서는 안 됩니다.
-</p>
+<p>Signing out, disabling automatic backups, or revoking access does not automatically delete existing local records or backup files already stored in Google Drive.</p>
 
-<p>
-  응급 상황에서는 즉시 해당 지역의
-  응급 구조기관 또는 의료 전문가에게
-  연락해야 합니다.
-</p>
+<p>Users may need to separately manage actual backup files or associated App data within their Google Drive accounts.</p>
 
-<h3>14. 제3자 서비스 및 지식재산권</h3>
+<h4>7.6 Official Google Resources</h4>
 
-<p>
-  본 앱은 Google Play,
-  Google 로그인, Google Drive,
-  Unity LevelPlay, Unity Ads 등의
-  제3자 서비스와 SDK를
-  이용할 수 있습니다.
-</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy"
+         target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://myaccount.google.com/connections"
+         target="_blank" rel="noopener noreferrer">Manage Google Account Connections</a></li>
+  <li><a href="https://support.google.com/drive/"
+         target="_blank" rel="noopener noreferrer">Google Drive Help</a></li>
+  <li><a href="https://developers.google.com/terms/api-services-user-data-policy"
+         target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a></li>
+</ul>
 
-<p>
-  제3자의 제품명, 상표, 서비스명,
-  로고 및 관련 자료에 관한 권리는
-  각각의 권리자에게 귀속됩니다.
-</p>
+<!-- 8. ADVERTISING -->
 
-<p>
-  본 앱은 독립적으로 개발되었으며,
-  별도로 명시하지 않는 한
-  Google, Unity, 제약회사,
-  병원, 의료기관, 정부기관 또는
-  의료서비스 제공자와
-  공식적인 제휴나 후원 관계가 없습니다.
-</p>
+<h3 id="en-8">8. Advertising - Unity LevelPlay and Meta Audience Network</h3>
 
-<h3>15. 국외 처리</h3>
+<h4>8.1 Advertising Configuration</h4>
 
-<p>
-  Google, Unity 및 연결된
-  광고 서비스 제공업체는
-  사용자의 거주 국가 이외의 국가에서
-  정보를 처리할 수 있습니다.
-</p>
+<p>Advertising-enabled releases use the following services to support free App operation and maintenance.</p>
 
-<p>
-  해당 정보 처리에는
-  각 서비스 제공업체의
-  개인정보처리방침,
-  관련 보호 조치 및
-  적용되는 법률이 적용됩니다.
-</p>
+<div class="info-box">
+  <strong>Unity LevelPlay</strong>
+  <p>An advertising mediation platform supporting advertisement requests, network integration, advertisement management, and ordinary advertising performance measurement.</p>
+</div>
 
-<h3>16. 개인정보처리방침 변경</h3>
+<div class="info-box">
+  <strong>Meta Audience Network</strong>
+  <p>The sole configured advertising delivery network described in this revised Privacy Policy. It supports advertisement delivery, performance measurement, security, and fraud prevention.</p>
+</div>
 
-<p>
-  앱 기능, 제3자 서비스,
-  관련 법령 또는 데이터 처리 방식이
-  변경되는 경우 본 개인정보처리방침이
-  변경될 수 있습니다.
-</p>
+<h4>8.2 Advertising Formats and Display</h4>
 
-<p>
-  수정된 내용은 새로운
-  최종 수정일과 함께
-  본 페이지에 게시됩니다.
-</p>
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
 
-<p>
-  이번 개정에서는 광고 플랫폼
-  변경에 따라 Unity LevelPlay 및
-  Unity Ads 관련 내용을 반영했습니다.
-</p>
+<p>Interstitial advertisements may appear at supported natural functional transitions when relevant display conditions are satisfied.</p>
 
-<h3>17. 개발자 및 문의처</h3>
+<p>Minimum display intervals and frequency-control rules may be applied to reduce excessive advertisement displays. Expiration of an interval does not automatically trigger or guarantee an advertisement.</p>
 
-<p>
-  <strong>개발자: JCraft Studio</strong>
-</p>
+<p>Actual advertisement availability depends on ad readiness, connectivity, privacy choices, age-related safeguards, and applicable requirements.</p>
 
-<p>
-  개발자의 최신 연락처와
-  공식 정보는 Google Play 스토어의
-  본 앱 등록정보를 참고해 주세요.
-</p>
+<div class="info-box">
+  <strong>Separation of Advertising and Medication Management</strong>
+  <p>If advertisements are unavailable, ad requests fail, or advertising is restricted, the following functionality is designed to remain available, subject to applicable laws and platform eligibility requirements:</p>
+  <ul>
+    <li>Creating and managing medication schedules.</li>
+    <li>Managing completion status and medication history.</li>
+    <li>Managing prescription records and images.</li>
+    <li>Supported medication reminders and home-screen widgets.</li>
+    <li>Supported local backup and restoration.</li>
+    <li>Google Drive backup and restoration when necessary authentication and network conditions are satisfied.</li>
+  </ul>
+  <p>Viewing advertisements is not a prerequisite for core medication management functionality.</p>
+</div>
 
-<p>
-  개인정보 관련 문의는
-  해당 개발자 연락처를 통해
-  접수할 수 있습니다.
-</p>
+<h4>8.3 Information Processed by Advertising SDKs</h4>
 
-<p>
-  문의 시에는 앱 이름과
-  문의 내용을 명확하게 작성해 주세요.
-</p>
+<div class="table-wrapper" role="region" tabindex="0"
+     aria-label="Advertising information">
+<table>
+<thead>
+<tr><th scope="col">Category</th><th scope="col">Examples</th><th scope="col">Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td>Advertising identifiers</td><td>Android Advertising ID and permitted identifiers</td><td>Ad delivery and measurement</td></tr>
+<tr><td>Device information</td><td>Model, manufacturer, operating system, and language</td><td>Operations and compatibility</td></tr>
+<tr><td>Network information</td><td>IP addresses and connectivity</td><td>Ad delivery and security</td></tr>
+<tr><td>Approximate location</td><td>Region inferred from IP information</td><td>Advertising and operations</td></tr>
+<tr><td>App information</td><td>App identifiers, versions, and SDK information</td><td>Operations and compatibility</td></tr>
+<tr><td>Advertising events</td><td>Requests, impressions, clicks, and interactions</td><td>Measurement and frequency management</td></tr>
+<tr><td>Diagnostics</td><td>Errors, crashes, and technical performance information</td><td>Troubleshooting and stability</td></tr>
+<tr><td>Security information</td><td>Invalid traffic and suspicious advertising activity</td><td>Fraud and abuse prevention</td></tr>
+<tr><td>Privacy choices</td><td>Consent and processing restriction status, where applicable</td><td>Respecting privacy choices</td></tr>
+</tbody>
+</table>
+</div>
 
-<p>
-  이메일로 복약 기록,
-  처방전 이미지, 신분증 번호,
-  비밀번호 또는 불필요한
-  민감정보를 보내지 마세요.
-</p>
+<p>Actual data processing may vary according to SDK configurations, device environments, connected advertising networks, privacy choices, geographic regions, and applicable laws.</p>
 
-<a class="back-to-top" href="#top">맨 위로 이동</a>
+<p>Advertising identifiers, IP addresses, and other online identifiers may constitute personal information under applicable laws.</p>
 
+<h4>8.4 Separation of Health Information, Google Data, and Advertising</h4>
+
+<div class="notice">
+  <strong>Restrictions on Advertising Use of Sensitive Information</strong>
+
+  <p>The Developer does not directly provide the following information to Unity LevelPlay, Meta Audience Network, or other advertising services:</p>
+
+  <ul>
+    <li>Medication names and dosage information.</li>
+    <li>Medication schedules and completion history.</li>
+    <li>Prescription records and hospital visit histories.</li>
+    <li>Doctor names and personal healthcare provider records.</li>
+    <li>Treatment costs, medication costs, and health-related notes.</li>
+    <li>Prescription, receipt, and medication-related images.</li>
+    <li>Specific health information displayed in notifications or widgets.</li>
+    <li>Google account identifiers, email addresses, and authentication information.</li>
+    <li>Google Drive backup files and related health information.</li>
+    <li>Google Play Age Signals information and age confirmation status.</li>
+  </ul>
+
+  <p>Such information is not used for advertising targeting, personalized advertisement selection, marketing, user tracking, disease or health condition analysis, commercial profiling, AI model training, or advertising revenue optimization.</p>
+</div>
+
+<p>The Developer does not instruct advertising services to select advertisements for particular medications, healthcare services, supplements, or insurance products based on users' medication or prescription records.</p>
+
+<p>Ordinary local advertising frequency management may use recent ad display times, display counts, and supported functional transition states. This is distinct from analyzing health records themselves.</p>
+
+<p>The Developer may access ordinary aggregated advertising performance and revenue reports but does not combine those reports with individual health information, Google account information, or age-related information.</p>
+
+<p>Technical information processed by advertising SDKs, including App identifiers, may reveal the use of a health-related App. Applicable privacy requirements also apply to such information.</p>
+
+<h4>8.5 Advertising Personalization and Privacy Choices</h4>
+
+<p>Personalized or non-personalized advertisements may be displayed depending on applicable laws, user privacy choices, and service configurations.</p>
+
+<p>Users may manage available privacy choices through Android settings and supported advertising provider controls, including:</p>
+
+<ul>
+  <li>Resetting or deleting the Android Advertising ID.</li>
+  <li>Managing supported advertising personalization settings.</li>
+  <li>Managing available advertising privacy choices.</li>
+  <li>Withdrawing consent and restricting processing where applicable.</li>
+</ul>
+
+<p>Restricting personalized advertising does not necessarily prevent all advertisements.</p>
+
+<p>Where applicable laws or platform requirements require prior consent or separate privacy choices, those requirements and user choices must be respected.</p>
+
+<p>Google Sign-In, App installation, or confirmation of adult status does not satisfy separate legally required advertising consent procedures.</p>
+
+<h4>8.6 Restrictions on Advertising Use of Age Information</h4>
+
+<p>Age information supplied through the Google Play Age Signals API and age-related status confirmed within the App are not directly provided to Unity LevelPlay, Meta Audience Network, or other advertising networks.</p>
+
+<p>Age information is not used for advertising targeting, personalized advertisement selection, marketing, tracking, profiling, general service analytics, age-based advertising revenue analysis, or advertising revenue optimization.</p>
+
+<h4>8.7 Official Advertising Privacy Resources</h4>
+
+<div class="info-box">
+  <strong>Unity LevelPlay</strong>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy"
+           target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+           target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></li>
+  </ul>
+</div>
+
+<div class="info-box">
+  <strong>Meta Audience Network</strong>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/"
+           target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/"
+           target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+  </ul>
+</div>
+
+<h4>8.8 Previous Versions and Advertising-Disabled Releases</h4>
+
+<p>Previously distributed App versions used advertising configurations involving Google AdMob or Unity LevelPlay and Unity Ads.</p>
+
+<p>The current advertising configuration described in this revised Policy uses Meta Audience Network through Unity LevelPlay for banner and interstitial advertising.</p>
+
+<p>Google AdMob, Unity Ads, ironSource Ads, Unity AdQuality, and rewarded advertisements are not included in this current advertising configuration.</p>
+
+<p>Users continuing to use previous versions may remain subject to the information processing practices of advertising services included in those versions.</p>
+
+<p>Advertising-disabled configurations may be designed to restrict application-initiated advertising SDK initialization calls, advertisement requests, and advertisement displays. Actual SDK inclusion, independent initialization, and network communications depend on the technical configuration of the relevant App version.</p>
+
+<!-- 9. SHARING -->
+
+<h3 id="en-9">9. Data Sharing and Disclosure</h3>
+
+<p>The Developer does not sell or rent user-entered medication records, prescription records, healthcare visit histories, health-related notes, or attached images.</p>
+
+<p>Information may be processed or transmitted in the following circumstances:</p>
+
+<div class="table-wrapper" role="region" tabindex="0"
+     aria-label="Information recipients and purposes">
+<table>
+<thead>
+<tr><th scope="col">Recipient or Service</th><th scope="col">Information and Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td>Google authentication services</td><td>Account and authentication information authorized by users.</td></tr>
+<tr><td>Google Drive</td><td>User-selected medication and prescription record backup and restoration.</td></tr>
+<tr><td>Unity LevelPlay and Meta Audience Network</td><td>Advertising and related technical information. Health information, Google user data, and age signals are not directly provided.</td></tr>
+<tr><td>User-selected external services</td><td>Exporting, sharing, or storing backup files and images.</td></tr>
+<tr><td>Competent authorities</td><td>Information actually possessed by the Developer to the extent necessary to comply with lawful requests.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>When users independently share files or images with external services, those services operate under their respective privacy and security policies.</p>
+
+<p>Advertising services may independently process or share advertising-related information according to their respective privacy policies and applicable laws.</p>
+
+<p>In certain jurisdictions, disclosure of advertising identifiers or similar information may constitute a sale, sharing, or targeted advertising under applicable law. Relevant opt-out and restriction rights may apply.</p>
+
+<p>The Developer does not directly control every independent data processing activity of third-party services. This does not exclude applicable privacy obligations imposed on the Developer.</p>
+
+<!-- 10. RETENTION -->
+
+<h3 id="en-10">10. Data Retention and Deletion</h3>
+
+<h4>10.1 Local Data Retention</h4>
+
+<p>Local medication schedules, prescription records, attached images, completion histories, and preferences may remain on users' devices for as long as necessary for App functionality or until deleted by users.</p>
+
+<p>Google account and authentication information may be processed for the scope and duration necessary to support authentication and backup functionality.</p>
+
+<p>Age information processing is limited to the scope and duration necessary for legal compliance and age-appropriate App experiences.</p>
+
+<h4>10.2 Local Data Deletion</h4>
+
+<p>Users may manage or delete local information through available methods, including:</p>
+
+<ul>
+  <li>Deleting individual medication schedules and completion records.</li>
+  <li>Deleting prescription records and supported attached images.</li>
+  <li>Supported App preference reset functionality.</li>
+  <li>Clearing App data through Android settings.</li>
+  <li>Uninstalling the App.</li>
+  <li>Replacing existing records through supported backup restoration.</li>
+</ul>
+
+<p>Clearing cache alone may not remove all medication records or attached images.</p>
+
+<p>Uninstalling the App generally removes private App storage, although Android backup and restoration settings may restore some information after reinstallation.</p>
+
+<h4>10.3 Deleting Google Drive Backups</h4>
+
+<p>Backup files stored in Google Drive are managed separately from local App data.</p>
+
+<p>Users may take the following actions where necessary:</p>
+
+<ol>
+  <li>Disable automatic backups within the App.</li>
+  <li>Disconnect the Google account or revoke access where necessary.</li>
+  <li>Locate and delete relevant backup files or associated App data within the Google Drive account.</li>
+  <li>Manage remaining files in Google Drive trash where applicable.</li>
+</ol>
+
+<p>Backup file locations and deletion procedures may vary according to actual Drive access methods, storage structures, and Google service settings.</p>
+
+<h4>10.4 Externally Stored Information</h4>
+
+<p>Local JSON backups, original images, screenshots, email attachments, and records shared with external services may remain after the App is uninstalled.</p>
+
+<p>Users may need to delete such information separately through file managers, Google Drive, or relevant external services.</p>
+
+<h4>10.5 User Accounts</h4>
+
+<p>The App does not require creation of an independent Developer-managed user account.</p>
+
+<p>Optional Google Sign-In uses an existing Google account and is distinct from a separate Developer-operated account.</p>
+
+<p>Google account disconnection, local App data deletion, and Google Drive backup deletion are separate procedures.</p>
+
+<h4>10.6 Third-Party Data Retention</h4>
+
+<p>Information independently processed by Unity, Meta, Google, and related providers is retained or deleted according to their respective privacy policies, retention practices, and applicable laws.</p>
+
+<p>Uninstalling the App or clearing App data does not automatically delete information already processed or retained by third-party services.</p>
+
+<!-- 11. SECURITY -->
+
+<h3 id="en-11">11. Data Security</h3>
+
+<p>The Developer makes reasonable efforts to minimize unnecessary personal information processing and permissions and maintain technical and organizational safeguards appropriate to the nature of processed health information.</p>
+
+<p>Local information may be managed through Android app-specific storage, access controls, and supported platform security mechanisms.</p>
+
+<p>Google authentication and Drive communications are subject to the relevant services' authentication and security mechanisms.</p>
+
+<p>However, no device, operating system, storage method, internet communication, advertising SDK, or external backup service can guarantee complete security.</p>
+
+<div class="notice">
+  <strong>User Protection of Health Information</strong>
+  <ul>
+    <li>Use device screen locks and access restrictions.</li>
+    <li>Use strong Google account passwords and supported two-step verification.</li>
+    <li>Securely store prescription images and health-related backup files.</li>
+    <li>Exercise caution when storing sensitive information on shared devices or accounts.</li>
+    <li>Review notification, lock-screen, and widget privacy settings.</li>
+    <li>Appropriately manage unnecessary backups and outdated health records.</li>
+    <li>Maintain current operating system and App updates.</li>
+  </ul>
+</div>
+
+<!-- 12. CHILDREN AND AGE SIGNALS -->
+
+<h3 id="en-12">12. Children's Privacy and Age-Related Safeguards</h3>
+
+<p>The App is a general medication scheduling and health record-management aid and is not specifically directed toward children.</p>
+
+<p>Appropriate supervision by parents or legal guardians may be necessary when children or minors use the App.</p>
+
+<p>Additional safeguards may apply according to the actual target audience, content rating, distribution regions, Google Play policies, and applicable laws.</p>
+
+<h4>12.1 Google Play Age Signals API</h4>
+
+<p>The App may use the Google Play Age Signals API to support legal compliance and age-appropriate App experiences.</p>
+
+<p>Age ranges, age-related status, and related signals supplied through Google Play are processed locally to the extent necessary for these purposes.</p>
+
+<p>Signal availability and contents may depend on geographic regions, Google Play account status, platform settings, and applicable laws.</p>
+
+<p>The Developer does not directly request exact dates of birth, government identification numbers, identity documents, or photographs of identity documents for age confirmation.</p>
+
+<p>Medication records, medication names, prescription images, hospital visit records, and Google Drive backup contents are not used to infer users' actual ages or identities.</p>
+
+<h4>12.2 Age Confirmation and Protective Measures</h4>
+
+<p>The App is designed to apply safeguards for underage users to the extent permitted by applicable laws and platform requirements.</p>
+
+<p>When a user is identified as under 18, or required age confirmation cannot be completed, the App is designed to restrict the following while applicable safeguards remain in effect:</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner and interstitial advertisement requests.</li>
+  <li>Banner and interstitial advertisement displays.</li>
+</ul>
+
+<p>Necessary safeguards are also designed to apply while age confirmation is pending, when age signals are unavailable, or when an age confirmation error occurs.</p>
+
+<p>Where Google Play age confirmation is unavailable, self-reported adult confirmation may be requested only where permitted by applicable laws and platform requirements.</p>
+
+<p>Self-reported confirmation does not replace legally required age verification or parental approval procedures.</p>
+
+<p>Where age confirmation is not required, safeguards are applied according to applicable laws, platform requirements, and protective App settings.</p>
+
+<div class="info-box">
+  <strong>Core Medication Management During Advertising Restrictions</strong>
+  <p>When age confirmation is incomplete or advertising is restricted, core medication scheduling, completion history, prescription record management, and supported reminders are designed to remain available, subject to applicable laws and platform eligibility requirements.</p>
+  <p>Advertising-related safeguards are not intended to unnecessarily disable medication reminders or health record management, or change medication dosages.</p>
+</div>
+
+<h4>12.3 Purpose Limitation of Age Information</h4>
+
+<div class="info-box">
+  <strong>Google Play Age Signals Processing Principles</strong>
+
+  <p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+
+  <p>Age signals are not used as advertising service inputs, advertising targeting criteria, or monetization optimization data.</p>
+
+  <p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+</div>
+
+<ul>
+  <li>No transmission of age signals to a separate Developer-operated server.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age signals or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No separate storage of age signals within Google Drive backup files or user health records.</li>
+  <li>No disclosure of age signals to other third parties except where required by applicable law.</li>
+  <li>No use for advertising targeting or personalized advertisement selection.</li>
+  <li>No use for marketing, tracking, or user profiling.</li>
+  <li>No use for general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or performance analysis.</li>
+  <li>No commercial optimization of advertising placement, frequency, or profitability.</li>
+  <li>No sale, rental, or distribution of age information as commercial data products.</li>
+  <li>No combination of age information with medication schedules, prescription records, Google accounts, or health information to create commercial user profiles.</li>
+  <li>No commercial analysis of diseases, health risks, medication behavior, or medication purchase likelihood.</li>
+  <li>No modification or manipulation of medication names, dosages, medication schedules, or prescription records using age information.</li>
+  <li>No use to determine medication suitability, dosage, treatment methods, or medical decisions.</li>
+  <li>No AI model training or commercial data product development.</li>
+  <li>No use as proof of legal identity, patient identity, medical qualifications, or parental consent.</li>
+  <li>Processing limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</li>
+</ul>
+
+<h4>12.4 Distinction Between App Users and Medication Recipients</h4>
+
+<p>Google Play Age Signals information concerns the App user associated with the relevant platform experience. It does not verify the actual ages of all individuals whose medication records are maintained in the App.</p>
+
+<p>For example, when an adult guardian manages a child's medication records, the guardian's age signal is not used to determine the child's age or medication eligibility.</p>
+
+<p>Medication management and dosage decisions for children must follow appropriate guidance from guardians and qualified healthcare professionals.</p>
+
+<h4>12.5 Age Confirmation and Privacy Consent</h4>
+
+<p>Age confirmation, sensitive health information processing, Google Drive access permissions, and advertising-related privacy consent are separate matters.</p>
+
+<p>Confirmation of adult status does not establish authorization to process another person's health information or satisfy separate advertising consent requirements.</p>
+
+<h4>12.6 Parents and Legal Guardians</h4>
+
+<p>Parents and legal guardians may use supported Android and Google Play parental controls.</p>
+
+<p>Concerns regarding improper processing of children's personal information may be submitted using the Developer contact information in Section 17.</p>
+
+<p>The Developer will review appropriate protective and deletion measures in accordance with applicable laws and procedures.</p>
+
+<p>Where Google Play Families requirements apply, relevant advertising SDK, advertising content, data processing, and parental requirements must be satisfied separately. Age-related safeguards alone do not establish compliance with every Families requirement.</p>
+
+<h4>12.7 Official Resources</h4>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy"
+         target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview"
+         target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+</ul>
+
+<!-- 13. MEDICAL DISCLAIMER -->
+
+<h3 id="en-13">13. Medical Disclaimer and Liability</h3>
+
+<div class="medical-warning">
+  <strong>The App Is Not a Medical Device</strong>
+  <p>The App is a tool for managing medication schedules and health-related records.</p>
+  <p>The App is not intended to provide medical advice, disease diagnosis, treatment, prescriptions, dosage recommendations, drug interaction screening, or emergency medical services.</p>
+</div>
+
+<h4>13.1 Medication Use</h4>
+
+<p>Users must follow actual prescriptions and instructions from qualified doctors, pharmacists, or other healthcare professionals.</p>
+
+<p>Users should not start, stop, change, or delay medication based solely on information displayed by the App.</p>
+
+<p>Missing medication records or reminders must not be used as the sole basis for determining whether to take an additional or duplicate dose.</p>
+
+<p>Questions concerning dosage, medication timing, missed doses, or drug interactions should be addressed to a qualified doctor or pharmacist.</p>
+
+<h4>13.2 Limitations of Reminders and Completion Records</h4>
+
+<p>Medication reminders may be delayed or omitted due to device settings, battery optimization, Android restrictions, permissions, smartwatch settings, time-zone changes, or technical failures.</p>
+
+<p>The App does not automatically verify actual medication consumption through medical means or continuously monitor users' health conditions.</p>
+
+<p>The App must not be used as the sole means of managing critical or life-sustaining medication.</p>
+
+<h4>13.3 Prescription Images and Backup Records</h4>
+
+<p>Attached prescription images and user-entered records are reference information. They do not replace or authenticate valid prescriptions issued by qualified healthcare professionals.</p>
+
+<p>After backup restoration, users should independently verify actual prescription details, medication schedules, completion status, and notification settings.</p>
+
+<h4>13.4 Medical Emergencies</h4>
+
+<p>If a medical emergency is suspected, seek appropriate local emergency medical assistance or contact a qualified healthcare professional without waiting for App reminders or records.</p>
+
+<h4>13.5 Service Availability and Liability</h4>
+
+<p>The Developer seeks to maintain stable functionality but does not guarantee error-free operation on every device, accurate delivery of every reminder, or permanent data retention.</p>
+
+<p>Responsibility for losses or disputes arising from the following circumstances is determined by applicable law and the specific circumstances involved:</p>
+
+<ul>
+  <li>Incorrect medication names, dosages, or schedules entered by users.</li>
+  <li>Delayed or missing medication reminders.</li>
+  <li>Incorrect interpretation of completion records.</li>
+  <li>Device loss, damage, or data loss.</li>
+  <li>Backup and restoration errors.</li>
+  <li>Third-party service interruptions or external advertisement content.</li>
+  <li>Medical decisions relying solely on App records.</li>
+</ul>
+
+<p>Nothing in this Privacy Policy excludes or restricts Developer liability, privacy obligations, or mandatory user rights that cannot lawfully be excluded or restricted.</p>
+
+<!-- 14. THIRD PARTY AND COPYRIGHT -->
+
+<h3 id="en-14">14. Third-Party Services and Intellectual Property</h3>
+
+<h4>14.1 Third-Party Services</h4>
+
+<p>The App may use Google Play, Google Sign-In, Google Drive, Google Play Age Signals API, Unity LevelPlay, Meta Audience Network, and related SDKs and libraries.</p>
+
+<p>Third-party services operate under their respective privacy policies, terms of service, and applicable laws.</p>
+
+<h4>14.2 External Links</h4>
+
+<p>Third-party advertisements or user-selected external functionality may open other websites or applications.</p>
+
+<p>External advertisements or links do not necessarily represent official medical advice, product recommendations, quality guarantees, or affiliations by the Developer.</p>
+
+<p>Users should verify external services and their privacy practices before providing health information or payment information.</p>
+
+<h4>14.3 Intellectual Property</h4>
+
+<p>Rights in independently created software code, user interfaces, designs, text, icons, and other original content belong to JCraft Studio or their respective lawful rights holders.</p>
+
+<p>Unauthorized reproduction, redistribution, or commercial use of original materials may infringe intellectual property rights unless permitted by applicable laws or relevant licenses.</p>
+
+<p>The Developer does not claim separate ownership of user-entered medication records, prescription records, attached images, or backup data.</p>
+
+<p>Flutter, Android, Google, Google Play, Google Drive, Wear OS, Unity, Unity LevelPlay, Meta, and other third-party technologies and trademarks remain the property of their respective lawful rights holders.</p>
+
+<h4>14.4 Independent Service and Non-Affiliation</h4>
+
+<p>The App is an independently developed medication management aid provided by JCraft Studio.</p>
+
+<p>Unless expressly stated, the App is not an official product of and is not affiliated with, endorsed by, or sponsored by Google, Unity, Meta, pharmaceutical companies, hospitals, pharmacies, healthcare institutions, government agencies, or healthcare providers.</p>
+
+<h4>14.5 Privacy Policy Webpage</h4>
+
+<p>This webpage uses browser Local Storage, where available, to remember the selected Korean or English display language.</p>
+
+<p>The language preference is used solely to maintain the selected display language and is not used for advertising, tracking, profiling, or commercial analytics.</p>
+
+<p>This HTML document itself does not include separate advertising or visitor-tracking analytics scripts.</p>
+
+<p>Users may remove the stored language preference by clearing browser site data.</p>
+
+<p>The hosting provider may independently process IP addresses and technical access information for webpage delivery and security.</p>
+
+<!-- 15. INTERNATIONAL PROCESSING AND RIGHTS -->
+
+<h3 id="en-15">15. International Processing and User Privacy Rights</h3>
+
+<h4>15.1 International Data Processing</h4>
+
+<p>Google, Unity, Meta, and related global service providers may process relevant information outside users' countries of residence.</p>
+
+<p>When Google Drive backup is used, selected medication records, prescription records, and supported images may be stored or processed through Google's service infrastructure.</p>
+
+<p>In advertising-enabled configurations, advertising identifiers, IP addresses, device information, and related advertising information may be processed by global advertising service providers.</p>
+
+<p>Details concerning processing locations, transfer arrangements, retention periods, and safeguards may be available through the respective providers' official privacy resources.</p>
+
+<p>The Developer does not internationally transmit health records or Google Play Age Signals information for storage on a separate Developer-operated server.</p>
+
+<p>Where applicable laws require separate international transfer notices, consent, or safeguards, those requirements apply.</p>
+
+<h4>15.2 Legal Bases for Processing</h4>
+
+<p>Depending on information types, processing purposes, and applicable laws, legal bases may include providing user-requested functionality, compliance with legal obligations, legally permitted legitimate interests, or user consent.</p>
+
+<p>Where separate consent or a special lawful basis is required for sensitive health information, those requirements must be satisfied.</p>
+
+<h4>15.3 User Privacy Rights</h4>
+
+<p>Depending on applicable privacy laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal data processing.</li>
+  <li>Request correction or deletion of personal information.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>Specific rights and procedures may depend on geographic regions and applicable laws.</p>
+
+<p>The Developer cannot necessarily remotely access, modify, or delete information that it does not possess and that is stored locally or in users' Google Drive accounts.</p>
+
+<p>Requests concerning personal information actually processed by the Developer may be submitted using the contact information in Section 17.</p>
+
+<!-- 16. CHANGES -->
+
+<h3 id="en-16">16. Changes to This Privacy Policy</h3>
+
+<p>This Privacy Policy may be updated to reflect changes including:</p>
+
+<ul>
+  <li>Applicable privacy and health information laws.</li>
+  <li>Google Play policies and platform requirements.</li>
+  <li>Google API user data requirements.</li>
+  <li>Medication records, prescription records, reminders, and widget functionality.</li>
+  <li>Google Sign-In and Google Drive backup functionality.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>App permissions and third-party service configurations.</li>
+</ul>
+
+<p>Updated versions will be published on this webpage with a revised last-updated date. Material changes will involve appropriate additional notices or consent procedures where required by applicable law.</p>
+
+<p>Google Play Data safety disclosures, health-related App declarations, and necessary Google API permission disclosures will be reviewed and updated when actual information processing, permissions, or SDK configurations change.</p>
+
+<div class="info-box">
+  <strong>Revision History</strong>
+  <p>Original Effective Date: November 9, 2026</p>
+  <p>Previous Update: November 9, 2026</p>
+  <p><strong>Last Updated: December 7, 2026</strong></p>
+</div>
+
+<p>This revision reflects the Unity LevelPlay and Meta Audience Network advertising configuration, Google Play Age Signals API, health information protection, Google user data usage restrictions, backup security, and applicable privacy rights.</p>
+
+<!-- 17. CONTACT -->
+
+<h3 id="en-17">17. Developer and Contact Information</h3>
+
+<div class="info-box">
+  <strong>Developer Information</strong>
+  <p>Developer: JCraft Studio</p>
+  <p>Application: Medication Reminder</p>
+  <p>For privacy inquiries, data deletion requests, or exercise of privacy rights, please use the Developer contact information published on the App's official Google Play Store listing.</p>
+  <p>Google Play Store → Relevant App Listing → App Support or Developer Contact</p>
+</div>
+
+<p>Contact information, inquiry contents, and attachments voluntarily provided by users may be processed for the scope and duration necessary to respond to inquiries and comply with applicable legal obligations.</p>
+
+<p>Information voluntarily provided through contact channels is distinct from ordinary local medication record processing and is not used for advertising targeting, health condition profiling, commercial analysis, or AI model training.</p>
+
+<div class="notice">
+  <strong>Protecting Sensitive Information When Contacting the Developer</strong>
+  <p>Users should avoid sending actual medication records, prescription images, government identification numbers, Google passwords, authentication tokens, medical records, or other unnecessary sensitive health information by email.</p>
+  <p>When reporting App issues, users are encouraged to use fictional medication records or screenshots with personal information removed.</p>
+  <p>The Developer contact channel is intended for App functionality and privacy-related inquiries. It does not provide medical consultation or emergency medical services.</p>
+</div>
+
+<p class="small">Nothing in this Privacy Policy restricts users' privacy rights guaranteed by applicable laws.</p>
+
+<a class="back-to-top" href="#top">Back to top</a>
 </section>
 
+<!-- FOOTER -->
+
 <footer class="footer">
-  <p>
-    <strong>Medication Reminder</strong>
-  </p>
+  <p><strong>Medication Reminder / 복약 알림</strong></p>
   <p>Developer: JCraft Studio</p>
-  <p>Last Updated: November 9, 2026</p>
-  <p>© 2026 JCraft Studio. All rights reserved.</p>
+  <p>Effective Date / 최초 시행일: 2026-11-09</p>
+  <p>Last Updated / 최종 수정일: 2026-12-07</p>
+  <p>&copy; <span id="current-year">2026</span> JCraft Studio. All rights reserved.</p>
+
+  <a class="back-to-top" href="#top"
+     data-ko="맨 위로 이동"
+     data-en="Back to top">
+    맨 위로 이동
+  </a>
 </footer>
 
 </main>
+
+<!-- LANGUAGE SWITCHING -->
+
+<script>
+(function () {
+  "use strict";
+
+  const storageKey = "medication-reminder-privacy-language";
+
+  const sections = {
+    ko: document.getElementById("korean"),
+    en: document.getElementById("english")
+  };
+
+  const buttons = {
+    ko: document.getElementById("btn-ko"),
+    en: document.getElementById("btn-en")
+  };
+
+  const languages = ["ko", "en"];
+
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function resolveInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    try {
+      const savedLanguage =
+        localStorage.getItem(storageKey);
+
+      if (languages.includes(savedLanguage)) {
+        return savedLanguage;
+      }
+    } catch (error) {
+      // Browser storage may be unavailable.
+    }
+
+    const browserLanguage =
+      (navigator.language || "en").toLowerCase();
+
+    return browserLanguage.startsWith("ko")
+      ? "ko"
+      : "en";
+  }
+
+  function setLanguage(language, savePreference) {
+    const selected = languages.includes(language)
+      ? language
+      : "ko";
+
+    document.documentElement.lang = selected;
+
+    languages.forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      buttons[key].classList.toggle(
+        "active",
+        active
+      );
+
+      if (active) {
+        buttons[key].setAttribute(
+          "aria-current",
+          "true"
+        );
+      } else {
+        buttons[key].removeAttribute(
+          "aria-current"
+        );
+      }
+    });
+
+    document.querySelectorAll("[data-ko][data-en]")
+      .forEach(function (element) {
+        const translation =
+          element.dataset[selected];
+
+        if (translation) {
+          element.textContent = translation;
+        }
+      });
+
+    document.title = selected === "ko"
+      ? "개인정보처리방침 | 복약 알림"
+      : "Privacy Policy | Medication Reminder";
+
+    if (savePreference) {
+      try {
+        localStorage.setItem(
+          storageKey,
+          selected
+        );
+      } catch (error) {
+        // Language switching remains available.
+      }
+    }
+  }
+
+  function changeLanguage(event, language) {
+    event.preventDefault();
+
+    setLanguage(language, true);
+
+    const hash = language === "ko"
+      ? "#korean"
+      : "#english";
+
+    try {
+      history.replaceState(null, "", hash);
+    } catch (error) {
+      window.location.hash = hash;
+    }
+  }
+
+  buttons.ko.addEventListener(
+    "click",
+    function (event) {
+      changeLanguage(event, "ko");
+    }
+  );
+
+  buttons.en.addEventListener(
+    "click",
+    function (event) {
+      changeLanguage(event, "en");
+    }
+  );
+
+  function scrollToHashTarget() {
+    const hash = window.location.hash
+      .replace(/^#/, "");
+
+    let targetId = hash;
+
+    if (hash === "ko") {
+      targetId = "korean";
+    }
+
+    if (hash === "en") {
+      targetId = "english";
+    }
+
+    const target =
+      document.getElementById(targetId);
+
+    if (target && languageFromHash()) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  window.addEventListener(
+    "hashchange",
+    function () {
+      const language = languageFromHash();
+
+      if (language) {
+        setLanguage(language, false);
+        scrollToHashTarget();
+      }
+    }
+  );
+
+  const yearElement =
+    document.getElementById("current-year");
+
+  if (yearElement) {
+    yearElement.textContent =
+      new Date().getFullYear();
+  }
+
+  setLanguage(
+    resolveInitialLanguage(),
+    false
+  );
+
+  scrollToHashTarget();
+})();
+</script>
+
 </body>
 </html>
