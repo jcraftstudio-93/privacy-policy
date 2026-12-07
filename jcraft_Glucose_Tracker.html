@@ -2,285 +2,2586 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Glucose Note 혈당노트 개인정보처리방침">
-<title>Privacy Policy - Glucose Note</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Privacy Policy for Glucose Note, a local blood glucose recording and health information management utility developed by JCraft Studio.">
+
+<title>Privacy Policy | Glucose Note</title>
+
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#f7f8fb;color:#202124;font-family:system-ui,-apple-system,"Noto Sans KR",Arial,sans-serif;line-height:1.75}
-.container{width:calc(100% - 32px);max-width:900px;margin:40px auto;background:#fff;border-radius:18px;padding:42px;box-shadow:0 4px 24px #0000000f}
-h1{margin:0 0 8px;font-size:32px;color:#111827}
-h2{margin:38px 0 14px;padding-bottom:8px;border-bottom:1px solid #e5e7eb;font-size:22px;color:#1f2937}
-h3{margin:24px 0 8px;font-size:17px;color:#374151}
-p{margin:10px 0}
-ul{padding-left:24px}
-li{margin:6px 0}
-.subtitle{margin-bottom:24px;color:#6b7280;font-size:14px}
-.notice,.warning{margin:20px 0;padding:18px;border-radius:12px}
-.notice{background:#f3f6ff;border:1px solid #dce5ff}
-.warning{background:#fff8e8;border:1px solid #f4dfaa}
-.language-nav{display:flex;gap:10px;margin:26px 0;flex-wrap:wrap}
-.language-nav a{padding:9px 15px;background:#edf2ff;border-radius:999px;color:#315ecf;text-decoration:none;font-size:14px;font-weight:600}
-.language-nav a:hover{background:#dfe8ff}
-a{color:#315ecf;overflow-wrap:anywhere}
-.footer{margin-top:50px;padding-top:24px;border-top:1px solid #e5e7eb;color:#6b7280;font-size:13px}
-@media(max-width:640px){.container{width:100%;margin:0;padding:26px 20px;border-radius:0;box-shadow:none}h1{font-size:27px}h2{font-size:20px}}
+  :root {
+    color-scheme: light;
+    --primary: #315ecf;
+    --primary-dark: #23469f;
+    --background: #f7f8fb;
+    --surface: #ffffff;
+    --surface-soft: #f8faff;
+    --text: #202124;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --notice: #f3f6ff;
+    --notice-border: #dce5ff;
+    --warning: #fff8e8;
+    --warning-border: #f4dfaa;
+    --warning-text: #78551c;
+    --shadow: 0 4px 24px rgba(0,0,0,.06);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI",
+      Roboto, "Noto Sans KR", Arial, sans-serif;
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+    word-break: keep-all;
+  }
+
+  .container {
+    width: calc(100% - 32px);
+    max-width: 900px;
+    margin: 32px auto;
+    padding-bottom: 32px;
+  }
+
+  .header {
+    padding: 30px;
+    border-radius: 22px;
+    background: linear-gradient(135deg,
+      #23469f, #315ecf, #537ee4);
+    color: #fff;
+    box-shadow: var(--shadow);
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 15px;
+    background: rgba(255,255,255,.15);
+    font-size: 25px;
+  }
+
+  .brand-name { font-size: 18px; font-weight: 800; }
+  .brand-developer { font-size: 13px; opacity: .9; }
+
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(26px, 5vw, 36px);
+    line-height: 1.35;
+  }
+
+  h2 {
+    margin: 0 0 14px;
+    font-size: 22px;
+    line-height: 1.4;
+    color: var(--primary-dark);
+  }
+
+  h3 {
+    margin: 24px 0 10px;
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--primary-dark);
+  }
+
+  p, li { font-size: 15px; }
+  p { margin: 12px 0; }
+  ul, ol { padding-left: 23px; margin: 12px 0; }
+  li { margin-bottom: 8px; }
+
+  .meta p {
+    margin: 5px 0;
+    font-size: 13px;
+    color: rgba(255,255,255,.95);
+  }
+
+  .card {
+    margin: 16px 0;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    scroll-margin-top: 20px;
+  }
+
+  .language-nav {
+    display: flex;
+    gap: 8px;
+    padding: 7px;
+    margin: 18px 0;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: var(--surface);
+  }
+
+  .language-nav a {
+    flex: 1;
+    display: block;
+    min-height: 44px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    background: var(--surface-soft);
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .language-nav a:hover { background: #e5edff; }
+  .language-nav a.active {
+    background: var(--primary);
+    color: #fff;
+  }
+
+  .notice, .warning, .service-box {
+    padding: 16px 18px;
+    margin: 18px 0;
+    border-radius: 12px;
+  }
+
+  .notice {
+    background: var(--notice);
+    border: 1px solid var(--notice-border);
+    border-left: 4px solid var(--primary);
+  }
+
+  .warning {
+    background: var(--warning);
+    border: 1px solid var(--warning-border);
+    color: var(--warning-text);
+  }
+
+  .service-box {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+  }
+
+  .notice > strong,
+  .warning > strong,
+  .service-box > strong {
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .notice > :last-child,
+  .warning > :last-child,
+  .service-box > :last-child {
+    margin-bottom: 0;
+  }
+
+  a {
+    color: var(--primary);
+    font-weight: 600;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+  }
+
+  a:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 4px;
+  }
+
+  .table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 18px 0;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+
+  table {
+    width: 100%;
+    min-width: 460px;
+    border-collapse: collapse;
+  }
+
+  th, td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  th {
+    background: var(--notice);
+    color: var(--primary-dark);
+    font-weight: 700;
+  }
+
+  tr:last-child td { border-bottom: 0; }
+
+  code {
+    padding: 3px 5px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: var(--surface-soft);
+    color: var(--primary-dark);
+    font-family: Consolas, Monaco, monospace;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+
+  .toc { columns: 2; column-gap: 28px; }
+  .toc li { break-inside: avoid; }
+  .small { color: var(--muted); font-size: 13px; }
+  [hidden] { display: none !important; }
+
+  .top-link {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 13px;
+  }
+
+  .footer {
+    margin-top: 30px;
+    padding: 22px 10px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    text-align: center;
+  }
+
+  .footer p { margin: 6px 0; font-size: 13px; }
+
+  @media (max-width: 640px) {
+    .container {
+      width: calc(100% - 20px);
+      margin: 12px auto;
+    }
+    .header { padding: 24px 19px; border-radius: 18px; }
+    .card { padding: 20px 17px; border-radius: 15px; }
+    .brand-icon { width: 46px; height: 46px; }
+    h2 { font-size: 20px; }
+    h3 { font-size: 16px; }
+    p, li { font-size: 14px; }
+    .toc { columns: 1; }
+    body { word-break: normal; }
+    .notice, .warning, .service-box { padding: 13px 14px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+
+  @media print {
+    :root {
+      --primary: #222;
+      --primary-dark: #333;
+      --background: #fff;
+      --surface: #fff;
+      --surface-soft: #f5f5f5;
+      --notice: #f5f5f5;
+      --notice-border: #ddd;
+      --warning: #fff;
+      --warning-border: #ddd;
+      --warning-text: #222;
+      --shadow: none;
+    }
+    .container { width: 100%; margin: 0; padding: 0; }
+    .header { background: #fff; color: #222; padding: 0; }
+    .meta p { color: #333; }
+    .card { border: 0; padding: 0; box-shadow: none; }
+    .language-nav, .brand-icon, .toc-card, .top-link {
+      display: none;
+    }
+    h1, h2, h3 { break-after: avoid; }
+    table { min-width: 0; }
+    th, td { padding: 8px; font-size: 11px; }
+  }
 </style>
 </head>
+
 <body>
-<main class="container">
-<h1>Privacy Policy</h1>
-<div class="subtitle">
-Glucose Note / 혈당노트<br>
-Developer: JCraft Studio<br>
-Effective Date: November 9, 2026<br>
-시행일 및 최종 수정일: 2026년 11월 9일
-</div>
-<nav class="language-nav">
-<a href="#english">English</a>
-<a href="#korean">한국어</a>
-</nav>
+<main class="container" id="top">
 
-<section id="english" lang="en">
-<h2>1. Introduction</h2>
-<p>This Privacy Policy describes how <strong>Glucose Note</strong> ("the App"), developed by JCraft Studio, handles information.</p>
-<p>The App helps users manually record blood glucose measurements, measurement dates and times, weight, notes, reminders, statistics, and related health information.</p>
-<div class="warning">
-<strong>Important Medical Disclaimer</strong>
-<p>Glucose Note is not a medical device, glucose meter, diagnostic system, healthcare provider, or emergency medical service.</p>
-<p>The App does not diagnose conditions, prescribe medication, recommend treatment, or replace professional medical advice. Users should consult a qualified healthcare professional regarding medical decisions.</p>
-</div>
+  <!-- HEADER -->
 
-<h2>2. Information Entered by Users</h2>
-<p>Users may voluntarily enter:</p>
-<ul>
-<li>Blood glucose readings</li>
-<li>Measurement dates and times</li>
-<li>Measurement categories, such as fasting and after meals</li>
-<li>Body weight</li>
-<li>Personal notes</li>
-<li>Reminder schedules</li>
-<li>Target glucose ranges</li>
-<li>App settings and preferences</li>
-</ul>
-<p>This information supports recording, statistics, notifications, JSON backups, PDF reports, and home-screen widgets.</p>
+  <header class="header">
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true">🩺</div>
+      <div>
+        <div class="brand-name">Glucose Note</div>
+        <div class="brand-developer">JCraft Studio</div>
+      </div>
+    </div>
 
-<h2>3. Local Data Storage</h2>
-<p>User-entered records and settings are primarily stored on the user's device. The Developer does not operate a separate account system or remote healthcare database for storing glucose records.</p>
-<p>Removing the App, clearing its data, device failure, or loss of the device may result in data loss. Users should maintain appropriate backups.</p>
+    <h1 data-ko="개인정보처리방침" data-en="Privacy Policy">
+      개인정보처리방침 / Privacy Policy
+    </h1>
 
-<h2>4. JSON Backup and Restore</h2>
-<p>The App provides JSON backup and restore functionality. Users choose a destination through the Android file interface.</p>
-<p>Backup files may contain sensitive glucose and other health records. Files saved outside the App must be protected and managed by the user.</p>
-<p>External cloud storage or sharing services process files according to their own privacy policies.</p>
+    <div class="meta">
+      <p>Glucose Note / 혈당노트</p>
+      <p>Developer / 개발자: JCraft Studio</p>
+      <p data-ko="최초 시행일: 2026년 11월 9일"
+         data-en="Effective Date: November 9, 2026">
+        Effective Date: 2026-11-09
+      </p>
+      <p data-ko="최종 수정일: 2026년 12월 7일"
+         data-en="Last Updated: December 7, 2026">
+        Last Updated: 2026-12-07
+      </p>
+    </div>
+  </header>
 
-<h2>5. PDF Reports and Sharing</h2>
-<p>The App may generate PDF reports containing user-entered records. Users can export or share these reports using Android system features.</p>
-<p>Recipients and third-party services may process shared files according to their respective policies. The Developer does not control user-selected sharing destinations.</p>
+  <nav class="language-nav" aria-label="Language selection / 언어 선택">
+    <a id="btn-ko" href="#korean" hreflang="ko"
+       aria-controls="korean">한국어</a>
+    <a id="btn-en" href="#english" hreflang="en"
+       aria-controls="english">English</a>
+  </nav>
 
-<h2>6. Notifications and Reminders</h2>
-<p>The App may request notification permission to send glucose measurement reminders. Reminder schedules are configured by users.</p>
-<p>Delivery may be affected by Android settings, permissions, battery optimization, and device restrictions. Exact-time delivery is not guaranteed.</p>
+  <!-- ======================================= -->
+  <!-- KOREAN PRIVACY POLICY                   -->
+  <!-- ======================================= -->
 
-<h2>7. Home Screen Widget</h2>
-<p>The App may display the latest glucose reading, measurement category, date or time, and next reminder through a home-screen widget.</p>
-<p>Widget information may be visible to other people who can view the device. Users should review their privacy and screen-lock settings.</p>
+  <section id="korean" lang="ko" aria-label="한국어 개인정보처리방침">
 
-<h2>8. Advertising - Unity LevelPlay and Unity Ads</h2>
-<p>The App uses <strong>Unity LevelPlay</strong> for advertising mediation and <strong>Unity Ads</strong> to deliver advertisements and support free App operation.</p>
-<p>Depending on the released App's configuration, banner, interstitial, or other actually implemented ad formats may be displayed.</p>
-<p>Unity and connected advertising providers may process the Android Advertising ID or similar identifiers, IP address and IP-derived approximate location, device model, operating system, App identifier/version, ad requests, impressions, clicks, interactions, diagnostic information, and applicable consent or privacy-choice data for ad delivery, frequency management, performance measurement, security, and fraud prevention. The actual categories depend on SDK settings, location, applicable law, and the connected advertising networks.</p>
-<div class="notice">
-<strong>Health data and advertising</strong>
-<p>The App is not designed to send user-entered glucose readings, body weight, personal notes, or exported health records to Unity LevelPlay, Unity Ads, or their advertising partners for ad targeting.</p>
-</div>
-<p>For details about processing and privacy rights, see <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a>.</p>
+    <article class="card">
+      <h2>개인정보처리방침</h2>
+      <p>JCraft Studio(이하 "개발자")는 혈당노트(Glucose Note, 이하 "앱")를 독립적으로 개발하고 운영하며 이용자의 개인정보 보호를 중요하게 생각합니다.</p>
 
-<h2>9. Consent and Regional Privacy Requirements</h2>
-<p>Where required by applicable law, the App or its advertising providers may present consent requests or privacy options. Users may also manage available advertising choices through Android settings and relevant provider controls.</p>
-<p>Restricting personalized advertising may not prevent non-personalized advertisements.</p>
+      <div class="notice">
+        <strong>개인정보 처리 핵심 안내</strong>
+        <ul>
+          <li>별도의 회원가입 또는 개발자 운영 사용자 계정을 요구하지 않습니다.</li>
+          <li>혈당, 체중, 측정 시간 및 건강 관련 메모는 기본적으로 기기 내부에서 처리됩니다.</li>
+          <li>건강 기록을 수집하기 위한 별도의 개발자 운영 서버가 없습니다.</li>
+          <li>광고 활성화 배포본은 Unity LevelPlay와 Meta Audience Network를 사용합니다.</li>
+          <li>최신 광고 구성은 배너 및 전면광고를 사용하며 보상형 광고를 포함하지 않습니다.</li>
+          <li>건강정보는 광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</li>
+          <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+          <li>연령 정보는 광고, 마케팅, 프로파일링, 분석 또는 수익 최적화에 사용하지 않습니다.</li>
+        </ul>
+      </div>
 
-<h2>10. Third-Party Services</h2>
-<p>The App may use:</p>
-<ul>
-<li>Unity LevelPlay advertising mediation and Unity Ads</li>
-<li>Android system notifications and reminders</li>
-<li>Android file selection and sharing</li>
-<li>PDF creation and sharing</li>
-<li>Android home-screen widgets</li>
-<li>Google Play distribution and platform services</li>
-</ul>
-<p>Third-party services operate under their own policies and applicable legal requirements.</p>
+      <div class="warning">
+        <strong>중요 의료 관련 안내</strong>
+        <p>본 앱은 의료기기, 혈당측정기, 의료 진단 시스템, 의료기관 또는 응급의료서비스가 아닙니다.</p>
+        <p>본 앱을 근거로 인슐린 투여량이나 약물 복용량을 결정하거나 의료 전문가의 치료 지시를 임의로 변경하지 마시기 바랍니다.</p>
+        <p>의료적 판단이 필요한 경우 자격을 갖춘 의료 전문가와 상담하시기 바랍니다.</p>
+      </div>
+    </article>
 
-<h2>11. Permissions</h2>
-<p>Depending on the Android version and enabled features, the App may use internet access for advertisements, notification permission, vibration, boot-related reminder scheduling, and Android's system file picker.</p>
-<p>The App is designed to avoid broad storage permissions where the system file picker is sufficient.</p>
+    <article class="card toc-card">
+      <h2>목차</h2>
+      <ol class="toc">
+        <li><a href="#ko-1">개인정보처리방침 안내</a></li>
+        <li><a href="#ko-2">사용자가 입력하는 정보</a></li>
+        <li><a href="#ko-3">기기 내부 저장 및 삭제</a></li>
+        <li><a href="#ko-4">JSON 백업 및 복원</a></li>
+        <li><a href="#ko-5">PDF 생성 및 공유</a></li>
+        <li><a href="#ko-6">알림 기능</a></li>
+        <li><a href="#ko-7">홈 화면 위젯</a></li>
+        <li><a href="#ko-8">광고 서비스</a></li>
+        <li><a href="#ko-9">개인정보 보호 선택 및 동의</a></li>
+        <li><a href="#ko-10">제3자 서비스</a></li>
+        <li><a href="#ko-11">앱 권한</a></li>
+        <li><a href="#ko-12">건강 관련 민감정보</a></li>
+        <li><a href="#ko-13">정보 공유 및 국외 처리</a></li>
+        <li><a href="#ko-14">아동 및 미성년자 보호</a></li>
+        <li><a href="#ko-15">보안</a></li>
+        <li><a href="#ko-16">데이터 손실 및 서비스 이용</a></li>
+        <li><a href="#ko-17">의료적 판단에 대한 제한</a></li>
+        <li><a href="#ko-18">저작권 및 지식재산권</a></li>
+        <li><a href="#ko-19">책임의 범위</a></li>
+        <li><a href="#ko-20">개인정보처리방침 변경</a></li>
+        <li><a href="#ko-21">개발자 및 문의 정보</a></li>
+      </ol>
+    </article>
 
-<h2>12. Sensitive Health Information</h2>
-<p>Glucose readings, weight, and notes may constitute sensitive health information. Users should consider carefully what information they record or export.</p>
-<p>Locally stored data and generated reports are not intended to substitute for official medical records.</p>
+    <!-- 1. INTRODUCTION -->
 
-<h2>13. Data Sharing by the Developer</h2>
-<p>The Developer does not sell manually entered glucose records or intentionally transmit these records, weight measurements, or personal notes to a developer-operated server.</p>
-<p>When a user chooses to export or share a JSON backup or PDF, the recipient app or service may process that file under its own policy. Unity LevelPlay, Unity Ads, and any configured advertising partners may independently process device, technical, and advertising-related data as described in Section 8 and their policies.</p>
+    <article class="card" id="ko-1">
+      <h2>1. 개인정보처리방침 안내</h2>
 
-<h2>14. Children</h2>
-<p>The App is not specifically directed at children. Minors should use health-related features with appropriate parental or guardian supervision.</p>
+      <p>본 개인정보처리방침은 앱에서 처리되는 정보, 처리 목적, 제3자 서비스, 데이터 저장 및 삭제 방식과 이용자의 개인정보 보호 권리를 설명합니다.</p>
 
-<h2>15. Security</h2>
-<p>The Developer makes reasonable efforts to minimize unnecessary data handling and keep records locally where practical. No storage or transmission system can guarantee absolute security.</p>
-<p>Users should protect their devices, backup files, PDF documents, and shared records.</p>
+      <p>본 앱은 이용자가 직접 입력한 혈당 측정값, 측정 날짜와 시간, 체중, 메모 및 관련 건강 기록을 관리하고 통계, 알림, 백업, 보고서 및 위젯 기능을 제공하는 일반적인 기록 관리 유틸리티입니다.</p>
 
-<h2>16. Data Loss and Availability</h2>
-<p>The App is provided on an "as available" basis. Continuous operation, permanent storage, exact notification delivery, and compatibility with every device are not guaranteed.</p>
-<p>Users should maintain independent backups of important information.</p>
+      <p>기본적인 혈당 기록 및 기록 관리 기능은 인터넷 연결 없이 이용할 수 있도록 설계되었습니다. 광고 제공, Google Play 관련 기능 및 이용자가 선택한 외부 서비스 이용에는 인터넷 연결이 필요할 수 있습니다.</p>
 
-<h2>17. No Medical Reliance</h2>
-<div class="warning">
-<p>Do not rely on the App as the sole basis for diagnosis, treatment, medication, or emergency decisions.</p>
-<p>Measurements must be obtained using appropriate equipment. The App records values manually entered by users.</p>
-<p>Seek professional medical or emergency assistance when necessary.</p>
-</div>
+      <p>본 앱은 전문 의료서비스 또는 공식 의료기록 관리 시스템을 대체하지 않습니다.</p>
+    </article>
 
-<h2>18. Intellectual Property</h2>
-<p>Original App designs, software, layouts, and developer-created materials belong to JCraft Studio or their lawful rights holders. Third-party libraries, SDKs, trademarks, and materials remain subject to their owners' rights and licenses.</p>
-<p>Google, Android, Google Play, Unity, Unity Ads, and LevelPlay are names or trademarks associated with their respective owners. Their inclusion does not imply sponsorship, endorsement, partnership, or ownership by the Developer.</p>
+    <!-- 2. INFORMATION COLLECTION -->
 
-<h2>19. Limitation of Responsibility</h2>
-<p>To the extent permitted by applicable law, the Developer's liability may be limited for losses arising from incorrect user entries, medical reliance, delayed reminders, local data loss, backup or PDF disclosure, third-party sharing, device failure, or advertising and other third-party services.</p>
-<p>Nothing in this section excludes mandatory legal rights or liability that cannot lawfully be excluded.</p>
+    <article class="card" id="ko-2">
+      <h2>2. 사용자가 직접 입력하는 정보</h2>
 
-<h2>20. Changes to This Privacy Policy</h2>
-<p>This Policy may change when App features, SDKs, data practices, legal requirements, or Google Play policies change. Changes may be published here with an updated date.</p>
-<p>The November 9, 2026 revision reflects the transition to Unity LevelPlay and Unity Ads.</p>
+      <h3>2.1 건강 기록 및 환경설정</h3>
+      <p>이용자는 지원되는 기능을 이용하기 위해 다음 정보를 직접 입력할 수 있습니다.</p>
 
-<h2>21. Developer and Contact Information</h2>
-<p><strong>Developer: JCraft Studio</strong></p>
-<p>Please refer to the App's official Google Play listing for current developer contact information and privacy inquiries.</p>
-</section>
+      <ul>
+        <li>혈당 측정값</li>
+        <li>측정 날짜 및 시간</li>
+        <li>공복, 식전, 식후 등의 측정 구분</li>
+        <li>체중</li>
+        <li>개인 메모 및 건강 관련 참고 정보</li>
+        <li>혈당 측정 알림 일정</li>
+        <li>목표 혈당 범위</li>
+        <li>언어, 화면 및 기타 앱 환경설정</li>
+      </ul>
 
-<section id="korean" lang="ko">
-<h2>1. 개인정보처리방침 안내</h2>
-<p>본 개인정보처리방침은 JCraft Studio의 <strong>혈당노트(Glucose Note)</strong> 앱에서 사용자 정보가 어떻게 처리되는지 설명합니다.</p>
-<p>본 앱은 혈당 측정값, 측정 시간, 체중, 메모, 알림, 통계 등 사용자가 직접 입력한 건강 기록을 관리하는 도구입니다.</p>
-<div class="warning">
-<strong>중요 의료 관련 안내</strong>
-<p>본 앱은 의료기기, 혈당측정기, 의료 진단 시스템 또는 의료서비스가 아닙니다.</p>
-<p>질병 진단, 치료 권고, 처방 또는 투약량 결정을 제공하지 않습니다. 의료적 판단이 필요한 경우 의료 전문가와 상담해야 합니다.</p>
-</div>
+      <p>이러한 정보는 혈당 기록 관리, 통계 표시, 알림 일정 관리, JSON 백업 및 복원, PDF 보고서 생성과 홈 화면 위젯 제공에 사용됩니다.</p>
 
-<h2>2. 사용자가 직접 입력하는 정보</h2>
-<ul>
-<li>혈당 측정값</li>
-<li>측정 날짜 및 시간</li>
-<li>공복, 식전, 식후 등의 측정 구분</li>
-<li>체중</li>
-<li>사용자 메모</li>
-<li>혈당 측정 알림 설정</li>
-<li>목표 혈당 범위</li>
-<li>앱 환경설정</li>
-</ul>
-<p>해당 정보는 기록·통계·알림·JSON 백업·PDF 보고서·홈 화면 위젯 기능에 사용됩니다.</p>
+      <h3>2.2 직접 요구하지 않는 개인정보</h3>
+      <p>기본적인 앱 기능을 제공하기 위해 다음 정보를 필수적으로 요구하지 않습니다.</p>
 
-<h2>3. 기기 내부 저장</h2>
-<p>혈당 기록, 알림 설정 및 관련 데이터는 기본적으로 사용자 기기에 저장됩니다. 개발자는 혈당 기록을 저장하기 위한 별도의 회원계정 시스템이나 자체 클라우드 서버를 운영하지 않습니다.</p>
-<p>앱 삭제, 데이터 초기화, 기기 분실이나 저장소 손상 시 데이터가 사라질 수 있으므로 중요한 기록은 별도로 백업하는 것이 좋습니다.</p>
+      <ul>
+        <li>이용자의 실제 이름, 이메일 주소 및 전화번호</li>
+        <li>거주지 주소 및 정확한 GPS 위치정보</li>
+        <li>정확한 생년월일 및 주민등록번호</li>
+        <li>신분증 및 신분증 사진</li>
+        <li>외부 의료서비스 계정 및 로그인 인증정보</li>
+        <li>결제 카드 및 금융 계좌 정보</li>
+        <li>연락처, 문자 메시지 및 통화 기록</li>
+        <li>건강보험 가입 정보 및 보험 계약 정보</li>
+      </ul>
 
-<h2>4. JSON 백업 및 복원</h2>
-<p>본 앱은 기록과 설정을 JSON 파일로 백업하고 복원하는 기능을 제공합니다. 사용자는 Android 시스템 파일 선택 기능을 통해 저장 위치를 지정합니다.</p>
-<p>백업 파일에는 혈당 등 건강 관련 정보가 포함될 수 있습니다. 외부로 저장된 파일의 보관·공유·삭제는 사용자가 관리해야 합니다.</p>
+      <p>이용자가 메모 항목에 직접 입력하는 정보에는 개인정보 또는 민감정보가 포함될 수 있으므로 기능 이용에 불필요한 개인정보를 입력하지 않는 것을 권장합니다.</p>
 
-<h2>5. PDF 생성 및 공유</h2>
-<p>앱은 혈당 기록을 PDF 문서로 생성할 수 있습니다. 사용자는 Android 공유 기능을 통해 이메일·메신저·클라우드 저장소 등에 공유할 수 있습니다.</p>
-<p>외부 서비스로 전달된 파일에는 해당 제공업체의 개인정보처리방침이 적용됩니다.</p>
+      <h3>2.3 광고 및 연령 관련 정보</h3>
+      <p>광고 활성화 배포본에서는 광고 서비스가 광고 식별자, IP 주소, 기기 정보 및 관련 기술 정보를 처리할 수 있습니다.</p>
 
-<h2>6. 알림 기능</h2>
-<p>본 앱은 혈당 측정 알림을 위해 Android 알림 권한을 요청할 수 있습니다. 알림 일정은 사용자가 설정합니다.</p>
-<p>배터리 절전, 운영체제 제한 및 권한 상태에 따라 알림이 지연되거나 표시되지 않을 수 있습니다.</p>
+      <p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API에서 제공하는 연령대, 연령 관련 상태 및 관련 신호를 처리할 수 있습니다.</p>
 
-<h2>7. 홈 화면 위젯</h2>
-<p>위젯에는 최근 혈당 수치, 측정 유형, 측정 날짜·시간 및 다음 알림이 표시될 수 있습니다.</p>
-<p>기기 화면을 볼 수 있는 다른 사람에게 해당 정보가 노출될 수 있으므로 기기 잠금 및 개인정보 보호 설정을 확인하시기 바랍니다.</p>
+      <p>광고 관련 정보와 연령 관련 정보의 처리 방식은 각각 제8조 및 제14조에서 설명합니다.</p>
+    </article>
 
-<h2>8. 광고 - Unity LevelPlay 및 Unity Ads</h2>
-<p>본 앱은 무료 서비스 운영을 위해 <strong>Unity LevelPlay</strong> 광고 미디에이션 플랫폼과 <strong>Unity Ads</strong>를 사용합니다. 실제 배포 버전 및 광고 설정에 따라 배너, 전면 또는 그 밖에 구현된 광고 유형이 표시될 수 있습니다.</p>
-<p>Unity 및 연결된 광고 서비스 제공업체는 광고 제공, 노출 빈도 관리, 성과 측정, 보안 및 부정행위 방지를 위해 Android 광고 ID 등의 식별자, IP 주소 및 이를 통한 대략적인 지역, 기기 모델·운영체제, 앱 식별자·버전, 광고 요청·노출·클릭·상호작용, 진단 정보, 해당되는 경우 동의·개인정보 보호 선택 정보를 처리할 수 있습니다. 실제 처리 항목은 SDK 설정, 연결 네트워크, 이용 지역 및 관련 법률에 따라 달라집니다.</p>
-<div class="notice">
-<strong>건강정보 및 광고 관련 안내</strong>
-<p>개발자는 사용자가 입력한 혈당 측정값, 체중, 개인 메모 및 건강 기록을 광고 타겟팅 목적으로 Unity LevelPlay, Unity Ads 또는 연결된 광고 제공업체에 의도적으로 전달하지 않습니다.</p>
-</div>
-<p>자세한 사항과 개인정보 권리 행사 방법은 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 공식 개인정보처리방침</a>을 참고해 주세요.</p>
+    <!-- 3. LOCAL DATA STORAGE -->
 
-<h2>9. 지역별 개인정보 및 동의</h2>
-<p>사용자 지역과 적용 법률에 따라 광고 관련 동의 또는 개인정보 보호 선택 기능이 제공될 수 있습니다. Android 설정 또는 해당 광고 서비스의 개인정보 보호 기능을 이용해 선택 사항을 관리할 수 있습니다.</p>
-<p>맞춤형 광고를 제한하더라도 맞춤형이 아닌 광고가 제공될 수 있습니다.</p>
+    <article class="card" id="ko-3">
+      <h2>3. 기기 내부 저장 및 데이터 삭제</h2>
 
-<h2>10. 제3자 서비스</h2>
-<ul>
-<li>Unity LevelPlay 광고 미디에이션 및 Unity Ads</li>
-<li>Android 알림·예약 기능</li>
-<li>Android 파일 선택 및 공유 기능</li>
-<li>PDF 생성 및 공유 기능</li>
-<li>Android 홈 화면 위젯</li>
-<li>Google Play 배포 및 플랫폼 서비스</li>
-</ul>
-<p>제3자 서비스에는 각 제공업체의 개인정보처리방침과 이용약관이 적용됩니다.</p>
+      <h3>3.1 로컬 데이터 저장</h3>
+      <p>혈당 기록, 체중, 메모, 목표 혈당 범위, 알림 설정 및 관련 환경설정은 기본적으로 이용자의 기기에 저장됩니다.</p>
 
-<h2>11. 앱 권한</h2>
-<p>Android 버전과 앱 기능에 따라 광고용 인터넷 연결, 알림 권한, 진동, 기기 재부팅 후 예약 알림 복원 기능 및 시스템 파일 선택 기능을 사용할 수 있습니다.</p>
-<p>가능한 경우 Android 시스템 파일 선택 기능을 이용하여 광범위한 저장소 접근 권한을 최소화하도록 설계되었습니다.</p>
+      <p>개발자는 건강 기록을 수집하거나 보관하기 위한 별도의 회원계정 시스템, 자체 클라우드 서버 또는 원격 의료 데이터베이스를 운영하지 않습니다.</p>
 
-<h2>12. 건강 관련 민감정보</h2>
-<p>혈당·체중·메모 및 관련 기록은 건강 관련 민감정보에 해당할 수 있습니다. JSON·PDF 파일을 외부로 내보내는 경우 특히 주의해야 합니다.</p>
-<p>앱에 저장된 기록은 공식 의료기록을 대체하기 위한 것이 아닙니다.</p>
+      <p>광고 표시 시각, 광고 빈도 관리 상태 및 연령 관련 보호 조치에 필요한 상태값도 지원되는 기능에 따라 기기 내부에 저장될 수 있습니다.</p>
 
-<h2>13. 개발자에 의한 정보 판매 및 공유</h2>
-<p>개발자는 사용자가 입력한 혈당 기록을 판매하거나 개발자 운영 서버로 의도적으로 전송하지 않습니다.</p>
-<p>사용자가 JSON 백업 또는 PDF를 직접 공유·내보내기하면 해당 외부 앱 또는 서비스가 자체 정책에 따라 파일을 처리할 수 있습니다. Unity LevelPlay, Unity Ads 및 설정된 광고 파트너는 8항과 각 업체 정책에 따라 기기·기술·광고 관련 정보를 별도로 처리할 수 있습니다.</p>
+      <h3>3.2 데이터 보관 기간</h3>
+      <p>로컬 건강 기록과 환경설정은 앱 기능 제공에 필요한 기간 또는 이용자가 삭제할 때까지 기기 내부에 보관될 수 있습니다.</p>
 
-<h2>14. 아동의 이용</h2>
-<p>본 앱은 특별히 아동을 대상으로 제작되지 않았습니다. 미성년자의 이용에는 관련 법률에 따라 보호자 관리가 필요할 수 있습니다.</p>
+      <p>연령 관련 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공에 필요한 범위와 기간으로 처리를 제한합니다.</p>
 
-<h2>15. 보안</h2>
-<p>개발자는 불필요한 데이터 처리를 최소화하고 사용자 기록을 가능한 한 기기에 저장하도록 설계합니다. 다만 완전한 보안을 보장할 수는 없습니다.</p>
-<p>사용자는 기기, 화면 잠금, JSON 백업, PDF 및 외부 공유 파일을 적절하게 보호해야 합니다.</p>
+      <h3>3.3 데이터 삭제 방법</h3>
+      <ul>
+        <li>지원되는 앱 내부 혈당 기록 삭제 기능</li>
+        <li>지원되는 체중 및 메모 기록 삭제 기능</li>
+        <li>지원되는 앱 환경설정 초기화 기능</li>
+        <li>Android 설정에서 앱 데이터 삭제</li>
+        <li>Android 설정에서 앱 캐시 삭제</li>
+        <li>앱 제거</li>
+        <li>파일 관리자를 통한 외부 JSON 및 PDF 파일 삭제</li>
+      </ul>
 
-<h2>16. 데이터 손실 및 서비스 이용</h2>
-<p>앱은 현재 제공 가능한 상태를 기준으로 제공됩니다. 모든 기기에서의 완전한 호환성, 영구적인 데이터 보존, 정확한 알림 전달 및 오류 없는 작동을 보장하지 않습니다.</p>
-<p>중요한 정보는 별도 백업을 유지하는 것이 좋습니다.</p>
+      <p>캐시만 삭제하는 경우 저장된 건강 기록 및 환경설정이 모두 삭제되지 않을 수 있습니다.</p>
 
-<h2>17. 의료적 판단에 대한 제한</h2>
-<div class="warning">
-<p>앱을 진단·치료·약물·응급상황 등 의료적 판단의 유일한 근거로 사용해서는 안 됩니다.</p>
-<p>혈당은 적절한 측정 장비로 측정해야 하며, 본 앱은 사용자가 직접 입력한 값을 기록하는 기능을 제공합니다.</p>
-<p>응급상황이 의심되면 즉시 의료 전문가 또는 응급의료서비스에 연락해야 합니다.</p>
-</div>
+      <p>앱을 제거하면 일반적으로 앱 전용 저장소의 데이터가 삭제되지만 Android 백업 및 복원 설정에 따라 일부 데이터가 재설치 후 복원될 수 있습니다.</p>
 
-<h2>18. 저작권 및 지식재산권</h2>
-<p>본 앱의 자체 제작 코드, 화면 구성, 디자인 및 콘텐츠는 JCraft Studio 또는 정당한 권리자의 지식재산권 보호를 받습니다.</p>
-<p>제3자 라이브러리와 SDK, 상표 및 서비스명은 해당 권리자의 권리와 라이선스가 적용됩니다.</p>
-<p>Google, Android, Google Play, Unity, Unity Ads 및 LevelPlay 등의 명칭과 상표는 해당 권리자에게 귀속됩니다. 명칭 사용이 후원, 공식 제휴 또는 파트너 관계를 의미하지 않습니다.</p>
+      <p>외부 저장소, 다운로드 폴더, 이메일, 메신저 또는 클라우드에 저장된 JSON 백업, PDF 보고서 및 스크린샷은 앱 제거 후에도 남아 있을 수 있습니다.</p>
 
-<h2>19. 책임의 범위</h2>
-<p>관련 법령이 허용하는 범위에서 잘못된 사용자 입력, 의료적 판단에 대한 의존, 알림 지연, 데이터 손실, 백업·PDF 유출, 기기 오류 또는 제3자 서비스로 인해 발생하는 손해에 대한 책임은 제한될 수 있습니다.</p>
-<p>본 조항은 법률상 배제할 수 없는 소비자 권리나 법적 책임을 제한하지 않습니다.</p>
+      <h3>3.4 사용자 계정 및 제3자 데이터</h3>
+      <p>앱은 별도의 개발자 운영 사용자 계정을 생성하지 않으므로 독립적인 계정 삭제 절차를 제공하지 않습니다.</p>
 
-<h2>20. 개인정보처리방침 변경</h2>
-<p>앱 기능, 데이터 처리 방식, 법령, Google Play 정책 또는 제3자 광고 서비스가 변경되면 본 방침을 수정할 수 있습니다.</p>
-<p>2026년 11월 9일 개정에서는 Unity LevelPlay 및 Unity Ads 광고 플랫폼 전환 내용을 반영했습니다.</p>
+      <p>Unity, Meta, Google 등 제3자 서비스가 독립적으로 처리하는 정보는 각 제공업체의 개인정보처리방침 및 보관 정책에 따라 관리됩니다. 앱 데이터 삭제만으로 제3자가 보유한 정보까지 자동으로 삭제되지는 않습니다.</p>
+    </article>
 
-<h2>21. 개발자 및 문의 정보</h2>
-<p><strong>개발자: JCraft Studio</strong></p>
-<p>최신 연락처 및 개인정보 관련 문의 방법은 Glucose Note의 공식 Google Play 스토어 등록정보에 표시된 개발자 연락처를 이용해 주세요.</p>
-</section>
+    <!-- 4. JSON BACKUP -->
 
-<div class="footer">
-<strong>Glucose Note / 혈당노트</strong><br>
-JCraft Studio<br>
-Last updated: November 9, 2026<br>
-최종 수정일: 2026년 11월 9일
-</div>
+    <article class="card" id="ko-4">
+      <h2>4. JSON 백업 및 복원</h2>
+
+      <p>본 앱은 건강 기록과 관련 환경설정을 JSON 파일로 백업하고 복원하는 기능을 제공합니다. 이용자는 Android 시스템 파일 인터페이스를 통해 파일 및 저장 위치를 선택할 수 있습니다.</p>
+
+      <p>백업 파일에는 혈당 측정값, 체중, 측정 날짜와 시간, 개인 메모, 알림 일정 및 기타 건강 관련 설정이 포함될 수 있습니다.</p>
+
+      <div class="warning">
+        <strong>JSON 백업 파일의 개인정보 보호</strong>
+        <ul>
+          <li>백업 파일에는 건강 관련 민감정보가 포함될 수 있습니다.</li>
+          <li>JSON 파일이라는 이유만으로 암호화 또는 비밀번호 보호가 적용되는 것은 아닙니다.</li>
+          <li>백업 파일은 신뢰할 수 있는 저장 위치에 보관하시기 바랍니다.</li>
+          <li>다른 사람에게 불필요하게 백업 파일을 전달하지 마시기 바랍니다.</li>
+          <li>출처가 불분명하거나 변경된 백업 파일을 복원하지 않는 것을 권장합니다.</li>
+        </ul>
+      </div>
+
+      <p>백업 및 복원 작업은 기본적으로 기기 내부에서 처리되며 개발자가 별도의 건강 기록 저장 서버에 백업 파일을 자동으로 업로드하지 않습니다.</p>
+
+      <p>이용자가 클라우드 저장소 등 외부 저장 위치를 직접 선택하는 경우 해당 서비스가 파일을 자체 정책에 따라 처리할 수 있습니다.</p>
+
+      <p>복원 과정에서 기존 기록이 변경되거나 대체될 수 있으므로 중요한 데이터는 복원 전에 별도로 백업하시기 바랍니다.</p>
+
+      <p>파일 손상, 형식 차이, 앱 버전 차이 또는 저장소 오류 등으로 인해 모든 백업 파일의 정상적인 복원이 보장되는 것은 아닙니다.</p>
+    </article>
+
+    <!-- 5. PDF REPORTS -->
+
+    <article class="card" id="ko-5">
+      <h2>5. PDF 생성 및 공유</h2>
+
+      <p>앱은 이용자가 입력한 건강 기록을 PDF 보고서로 생성하고 Android 시스템 기능을 통해 저장하거나 공유할 수 있습니다.</p>
+
+      <p>생성된 보고서에는 지원되는 기능에 따라 다음 정보가 포함될 수 있습니다.</p>
+
+      <ul>
+        <li>혈당 측정값 및 측정 날짜와 시간</li>
+        <li>측정 유형 및 체중 기록</li>
+        <li>혈당 관련 통계와 그래프</li>
+        <li>이용자가 입력한 메모 및 관련 건강 기록</li>
+        <li>보고서 생성에 필요한 기타 정보</li>
+      </ul>
+
+      <p>PDF 생성은 기본적으로 기기 내부에서 처리됩니다. 파일 생성 과정에서 임시 파일 또는 캐시가 생성될 수 있으며 실제 보관 및 삭제 방식은 앱의 기술적 구현과 Android 환경에 따라 달라질 수 있습니다.</p>
+
+      <p>이용자가 이메일, 메신저, 클라우드 저장소 또는 다른 외부 앱을 선택하여 보고서를 공유하면 해당 수신자 또는 서비스가 파일을 처리할 수 있습니다.</p>
+
+      <div class="warning">
+        <strong>건강 보고서 공유 시 주의사항</strong>
+        <p>PDF 파일 자체에 암호화 또는 비밀번호 보호가 반드시 적용되는 것은 아닙니다.</p>
+        <p>보고서를 전송하기 전에 포함된 건강정보와 수신자를 확인하고 불필요한 개인정보가 공개되지 않도록 주의하시기 바랍니다.</p>
+        <p>본 앱에서 생성한 보고서는 이용자가 직접 입력한 기록을 정리한 참고 자료이며 공식 진단서, 의료 증명서 또는 의료기관의 공식 기록이 아닙니다.</p>
+      </div>
+    </article>
+
+    <!-- 6. NOTIFICATIONS -->
+
+    <article class="card" id="ko-6">
+      <h2>6. 알림 기능</h2>
+
+      <p>앱은 이용자가 설정한 혈당 측정 일정을 안내하기 위해 Android 알림 기능을 사용할 수 있습니다.</p>
+
+      <ul>
+        <li>알림 일정 및 반복 설정</li>
+        <li>알림 표시 여부</li>
+        <li>지원되는 알림 관련 환경설정</li>
+        <li>기기 재부팅 후 예약 알림 복원에 필요한 상태값</li>
+      </ul>
+
+      <p>알림 일정은 기본적으로 기기 내부에서 관리됩니다. Android 버전에 따라 알림 권한이 필요할 수 있으며 이용자는 기기 설정에서 알림 권한을 관리할 수 있습니다.</p>
+
+      <p>배터리 절전, 운영체제 제한, 권한 상태, 제조사 설정, 기기 종료 및 재부팅 등의 영향으로 알림이 지연되거나 표시되지 않을 수 있습니다.</p>
+
+      <p>알림 내용은 기기의 잠금 화면 또는 알림 영역에서 다른 사람에게 노출될 수 있으므로 필요한 개인정보 보호 설정을 적용하시기 바랍니다.</p>
+
+      <div class="warning">
+        <strong>알림 기능의 의료적 한계</strong>
+        <p>본 앱의 알림은 이용자가 설정한 측정 일정을 안내하는 편의 기능입니다. 실시간 혈당 감시, 저혈당 또는 고혈당 응급 경보, 의료용 경보 시스템을 대체하지 않습니다.</p>
+        <p>정확한 시간의 알림 전달이나 응급상황 감지를 보장하지 않습니다.</p>
+      </div>
+    </article>
+
+    <!-- 7. HOME SCREEN WIDGET -->
+
+    <article class="card" id="ko-7">
+      <h2>7. 홈 화면 위젯</h2>
+
+      <p>앱은 홈 화면 위젯을 통해 지원되는 다음 정보를 표시할 수 있습니다.</p>
+
+      <ul>
+        <li>최근 입력한 혈당 측정값</li>
+        <li>측정 유형</li>
+        <li>측정 날짜 및 시간</li>
+        <li>다음 예정된 혈당 측정 알림</li>
+      </ul>
+
+      <p>위젯은 이용자의 기기에 저장된 건강 기록 및 관련 상태값을 활용하는 편의 기능입니다.</p>
+
+      <p>기기 화면을 볼 수 있는 다른 사람에게 건강정보가 노출될 수 있습니다. 공용 기기 또는 타인이 접근할 수 있는 기기에서는 위젯 사용 여부와 화면 잠금 설정을 검토하시기 바랍니다.</p>
+
+      <p>이용자는 Android 홈 화면에서 위젯을 제거할 수 있습니다. 위젯 제거가 앱 내부에 저장된 원본 건강 기록의 삭제를 의미하지는 않습니다.</p>
+
+      <p>위젯 갱신은 운영체제 및 기기 환경에 따라 지연될 수 있으며 표시된 정보가 실시간으로 측정된 혈당 수치를 의미하지 않습니다.</p>
+    </article>
+
+    <!-- 8. ADVERTISING -->
+
+    <article class="card" id="ko-8">
+      <h2>8. 광고 - Unity LevelPlay 및 Meta Audience Network</h2>
+
+      <h3>8.1 광고 서비스 구성</h3>
+      <p>광고 활성화 배포본에서는 무료 서비스 운영 및 지속적인 유지 관리를 위해 다음 광고 서비스를 이용합니다.</p>
+
+      <div class="service-box">
+        <strong>Unity LevelPlay</strong>
+        <p>광고 미디에이션 플랫폼으로 사용되며 광고 요청, 광고 네트워크 연결, 광고 관리 및 일반적인 광고 성과 보고를 지원합니다.</p>
+      </div>
+
+      <div class="service-box">
+        <strong>Meta Audience Network</strong>
+        <p>본 개정 방침에서 설명하는 최신 광고 구성의 단독 광고 제공 네트워크입니다. 배너 및 전면광고 제공, 성과 측정, 서비스 운영, 보안 및 부정행위 방지 등을 지원합니다.</p>
+      </div>
+
+      <h3>8.2 광고 유형 및 표시 방식</h3>
+
+      <ul>
+        <li>배너 광고</li>
+        <li>전면 광고</li>
+      </ul>
+
+      <p>전면광고는 지원되는 자연스러운 기능 전환 시점에 광고 표시 조건이 충족되는 경우 표시될 수 있습니다.</p>
+
+      <p>과도한 광고 노출을 줄이기 위한 최소 광고 표시 간격 및 빈도 제한이 적용될 수 있습니다. 광고 표시 간격이 경과하더라도 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</p>
+
+      <p>실제 광고 제공 여부는 광고 준비 상태, 네트워크 연결, 이용 환경, 개인정보 보호 선택, 연령 관련 보호 조치 및 관련 요구사항에 따라 달라질 수 있습니다.</p>
+
+      <div class="notice">
+        <strong>광고와 건강 기록 기능의 분리</strong>
+        <p>광고 요청이 실패하거나 광고를 표시할 수 없거나 광고가 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건의 범위에서 다음 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+        <ul>
+          <li>혈당 및 체중 기록</li>
+          <li>건강 기록 확인 및 관리</li>
+          <li>통계 확인</li>
+          <li>혈당 측정 알림 설정</li>
+          <li>지원되는 JSON 백업 및 복원</li>
+          <li>지원되는 PDF 보고서 생성</li>
+          <li>홈 화면 위젯 및 기타 기본 기능</li>
+        </ul>
+        <p>광고 시청은 기본 건강 기록 기능을 이용하기 위한 필수 조건이 아닙니다.</p>
+      </div>
+
+      <h3>8.3 광고 서비스에서 처리할 수 있는 정보</h3>
+
+      <div class="table-wrapper" role="region" tabindex="0"
+           aria-label="광고 관련 정보 유형">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">정보 유형</th>
+              <th scope="col">정보 예시</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>광고 식별자</td>
+              <td>Android 광고 ID 및 허용된 식별자</td>
+              <td>광고 제공, 측정 및 빈도 관리</td>
+            </tr>
+            <tr>
+              <td>기기 정보</td>
+              <td>기기 모델, 제조사, 운영체제, 언어</td>
+              <td>서비스 운영 및 호환성</td>
+            </tr>
+            <tr>
+              <td>네트워크 정보</td>
+              <td>IP 주소 및 연결 상태</td>
+              <td>광고 제공 및 보안</td>
+            </tr>
+            <tr>
+              <td>대략적인 지역</td>
+              <td>IP 주소를 통해 추정되는 지역</td>
+              <td>광고 및 서비스 운영</td>
+            </tr>
+            <tr>
+              <td>앱 정보</td>
+              <td>앱 식별자, 앱 버전, SDK 정보</td>
+              <td>서비스 운영 및 호환성</td>
+            </tr>
+            <tr>
+              <td>광고 이벤트</td>
+              <td>광고 요청, 노출, 클릭, 상호작용</td>
+              <td>광고 성과 측정</td>
+            </tr>
+            <tr>
+              <td>진단 정보</td>
+              <td>SDK 오류, 충돌 및 성능 정보</td>
+              <td>오류 해결 및 안정성</td>
+            </tr>
+            <tr>
+              <td>보안 정보</td>
+              <td>비정상 활동 및 무효 트래픽</td>
+              <td>사기 및 부정행위 방지</td>
+            </tr>
+            <tr>
+              <td>개인정보 보호 선택</td>
+              <td>해당하는 경우 동의 및 처리 제한 상태</td>
+              <td>개인정보 보호 선택 반영</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>실제 정보 처리 범위는 SDK 버전 및 설정, 기기 환경, 이용 지역, 개인정보 보호 선택 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+      <p>광고 ID, IP 주소 및 기타 온라인 식별정보는 적용되는 법령에 따라 개인정보에 해당할 수 있습니다.</p>
+
+      <h3>8.4 광고 관련 정보의 처리 목적</h3>
+      <ul>
+        <li>광고 요청 및 광고 콘텐츠 제공</li>
+        <li>광고 표시 시점 및 빈도 관리</li>
+        <li>광고 성과 측정 및 보고</li>
+        <li>관련 법령 및 정책에서 허용하는 범위의 광고 개인화</li>
+        <li>광고 사기 및 무효 트래픽 방지</li>
+        <li>서비스 보안 및 기술적 오류 진단</li>
+        <li>관련 법적 의무 이행</li>
+      </ul>
+
+      <h3>8.5 건강정보의 광고 목적 사용 금지</h3>
+
+      <div class="notice">
+        <strong>건강정보와 광고 서비스의 분리</strong>
+
+        <p>개발자는 다음 정보를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 서비스에 직접 전달하지 않습니다.</p>
+
+        <ul>
+          <li>이용자가 입력한 혈당 측정값</li>
+          <li>혈당 측정 날짜, 시간 및 측정 유형</li>
+          <li>체중 및 체중 변화 기록</li>
+          <li>건강 관련 메모</li>
+          <li>목표 혈당 범위</li>
+          <li>개별 이용자의 혈당 통계 및 그래프</li>
+          <li>건강 관련 알림 일정의 구체적인 내용</li>
+          <li>JSON 백업 파일 및 PDF 건강 보고서</li>
+          <li>홈 화면 위젯에 표시되는 건강정보</li>
+          <li>Google Play Age Signals를 통해 제공받은 연령 관련 정보</li>
+        </ul>
+
+        <p>해당 정보는 광고 타기팅, 맞춤 광고 선정, 마케팅, 사용자 추적, 건강 상태 분석, 질병 관련 프로파일링, AI 모델 학습 및 광고 수익 최적화에 사용하지 않습니다.</p>
+      </div>
+
+      <p>개발자는 혈당 수치, 체중 또는 건강 상태를 이용해 특정 의약품, 건강기능식품, 보험상품 또는 의료서비스 광고를 선정하도록 광고 서비스에 지시하지 않습니다.</p>
+
+      <p>일반적인 광고 빈도 관리를 위해 최근 광고 표시 시각, 광고 표시 횟수 또는 지원되는 기능 전환 상태가 사용될 수 있습니다. 이러한 관리는 건강정보 자체를 분석하는 것과 구분됩니다.</p>
+
+      <p>개발자는 광고 플랫폼에서 제공하는 일반적인 집계 광고 성과와 수익 보고서를 확인할 수 있으나 이를 이용자의 혈당 기록, 건강정보 또는 연령 정보와 결합하여 분석하지 않습니다.</p>
+
+      <p>광고 서비스는 앱 식별자와 같은 일반적인 기술 정보를 처리할 수 있습니다. 이러한 정보가 건강 관련 앱의 이용 사실을 나타낼 수 있으므로 광고 서비스의 실제 데이터 처리 방식도 개인정보 보호 요구사항에 부합해야 합니다.</p>
+
+      <h3>8.6 연령 정보의 광고 목적 사용 제한</h3>
+
+      <p>Google Play Age Signals API에서 제공되는 연령 신호 및 앱에서 확인한 연령 상태는 광고 네트워크에 직접 전달하지 않습니다.</p>
+
+      <p>연령 정보를 광고 타기팅, 맞춤 광고 선정, 마케팅, 사용자 추적, 프로파일링, 분석, 연령별 광고 수익 분석 또는 광고 수익 최적화에 사용하지 않습니다.</p>
+
+      <h3>8.7 이전 버전 및 무광고 구성</h3>
+
+      <p>이전에 배포된 앱 버전에서는 Unity LevelPlay와 Unity Ads를 사용하는 광고 구성이 제공되었습니다.</p>
+
+      <p>본 개정 방침에서 설명하는 최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network의 배너 및 전면광고를 사용합니다.</p>
+
+      <p>Unity Ads, ironSource Ads, Unity AdQuality 및 보상형 광고는 해당 최신 광고 구성에 포함되지 않습니다.</p>
+
+      <p>이전 버전을 이용하는 경우 해당 버전에 포함된 광고 서비스의 개인정보 처리 방식이 적용될 수 있습니다.</p>
+
+      <p>광고가 비활성화된 구성에서는 앱에서 직접 수행하는 광고 SDK 초기화 호출, 광고 요청 및 광고 표시가 제한되도록 설계될 수 있습니다. 실제 SDK 포함 여부, SDK 자체 초기화 및 네트워크 통신 범위는 해당 앱 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+    </article>
+
+    <!-- 9. PRIVACY CHOICES -->
+
+    <article class="card" id="ko-9">
+      <h2>9. 지역별 개인정보 보호 선택 및 동의</h2>
+
+      <h3>9.1 광고 관련 개인정보 보호 선택</h3>
+      <p>이용자는 Android 설정 및 관련 서비스 제공업체에서 지원하는 개인정보 보호 기능을 통해 다음 설정을 관리할 수 있습니다.</p>
+
+      <ul>
+        <li>Android 광고 ID 재설정 또는 삭제</li>
+        <li>지원되는 광고 개인화 설정 관리</li>
+        <li>광고 서비스의 개인정보 보호 기능 이용</li>
+        <li>관련 법령에 따른 개인정보 처리 동의 철회</li>
+        <li>관련 법령에 따른 처리 거부 또는 제한</li>
+      </ul>
+
+      <p>이용 가능한 설정은 Android 버전, 기기 환경, 이용 지역, SDK 구성 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+      <p>맞춤형 광고를 제한하더라도 모든 광고가 중단되는 것은 아닙니다. 관련 법령 및 이용자의 선택에 따라 비개인화 광고 또는 제한된 광고가 표시될 수 있습니다.</p>
+
+      <h3>9.2 개인정보 처리 동의</h3>
+      <p>관련 법령 또는 플랫폼 요구사항에서 사전 동의, 처리 거부 또는 별도의 개인정보 보호 선택을 요구하는 경우 해당 요구사항과 이용자의 선택이 존중되어야 합니다.</p>
+
+      <p>앱 설치 또는 개인정보처리방침 게시만으로 별도로 요구되는 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+
+      <p>연령 확인, 건강정보 처리 및 광고 관련 개인정보 처리 동의는 각각의 처리 목적과 법적 요구사항에 따라 구분됩니다.</p>
+
+      <h3>9.3 이용자의 개인정보 보호 권리</h3>
+      <p>이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+      <ul>
+        <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+        <li>개인정보 정정 및 삭제 요청</li>
+        <li>개인정보 처리 제한 또는 반대</li>
+        <li>동의에 근거한 처리에 대한 동의 철회</li>
+        <li>해당하는 경우 개인정보 이동 요청</li>
+        <li>해당하는 경우 판매, 공유 및 타기팅 광고에 대한 거부</li>
+        <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+      </ul>
+
+      <p>개발자가 보유하지 않는 기기 내부 건강 기록은 개발자가 원격으로 열람하거나 수정하거나 삭제할 수 없습니다.</p>
+
+      <p>개발자가 실제로 처리하는 정보에 관한 권리 행사는 제21조의 개발자 연락처를 이용하시기 바랍니다.</p>
+
+      <p>제3자가 독립적으로 처리하는 정보에 대해서는 해당 서비스의 공식 개인정보 보호 절차를 참고할 수 있습니다. 이는 개발자가 관련 법령에 따라 부담하는 의무를 배제하지 않습니다.</p>
+    </article>
+
+    <!-- 10. THIRD-PARTY SERVICES -->
+
+    <article class="card" id="ko-10">
+      <h2>10. 제3자 서비스</h2>
+
+      <div class="service-box">
+        <strong>Unity LevelPlay</strong>
+        <p>이용 목적: 광고 미디에이션, 광고 관리 및 광고 성과 측정</p>
+        <ul>
+          <li><a href="https://unity.com/legal/privacy-policy"
+                 target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+                 target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+                 target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="service-box">
+        <strong>Meta Audience Network</strong>
+        <p>이용 목적: 광고 제공, 광고 성과 측정, 보안 및 부정행위 방지</p>
+        <ul>
+          <li><a href="https://www.facebook.com/privacy/policy/"
+                 target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+          <li><a href="https://www.facebook.com/audiencenetwork/"
+                 target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+        </ul>
+      </div>
+
+      <div class="service-box">
+        <strong>Google Play 및 Android</strong>
+        <p>이용 목적: 앱 배포, 업데이트, 플랫폼 기능 및 연령 관련 보호 조치</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy?hl=ko"
+                 target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+          <li><a href="https://developer.android.com/google/play/age-signals/overview"
+                 target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+        </ul>
+      </div>
+
+      <h3>10.1 Android 시스템 및 관련 기능</h3>
+      <ul>
+        <li>Android 시스템 알림 및 예약 기능</li>
+        <li>Android 시스템 파일 선택 기능</li>
+        <li>JSON 파일 생성 및 복원 기능</li>
+        <li>PDF 생성 및 Android 공유 기능</li>
+        <li>Android 홈 화면 위젯</li>
+        <li>Google Play 앱 배포 및 관련 플랫폼 서비스</li>
+      </ul>
+
+      <p>관련 서비스 및 제3자 라이브러리에는 해당 제공업체의 개인정보처리방침, 이용약관 및 적용되는 라이선스가 적용될 수 있습니다.</p>
+
+      <h3>10.2 외부 광고 및 서비스</h3>
+      <p>제3자 광고 또는 이용자가 직접 요청한 외부 파일 공유를 통해 다른 웹사이트나 앱으로 이동할 수 있습니다.</p>
+
+      <p>외부 광고 또는 링크는 개발자의 공식적인 추천, 의료적 권고, 품질 보증 또는 제휴 관계를 의미하지 않습니다.</p>
+
+      <p>이용자는 외부 서비스에 건강정보, 개인정보 또는 결제정보를 제공하기 전에 해당 서비스의 신뢰성과 개인정보 처리 방식을 확인하시기 바랍니다.</p>
+
+      <h3>10.3 개인정보처리방침 웹페이지</h3>
+      <p>본 웹페이지는 이용자가 선택한 한국어 또는 영어 표시 언어를 기억하기 위해 브라우저의 Local Storage를 사용할 수 있습니다.</p>
+
+      <p>저장되는 언어 설정은 표시 언어 유지 목적으로만 사용하며 이용자 추적, 광고 타기팅 또는 상업적 분석에 사용하지 않습니다.</p>
+
+      <p>본 HTML 자체에는 광고 또는 이용자 추적용 분석 스크립트가 포함되어 있지 않습니다. 이용자는 브라우저의 사이트 데이터 삭제 기능으로 저장된 언어 설정을 제거할 수 있습니다.</p>
+
+      <p>웹페이지를 제공하는 호스팅 서비스는 페이지 제공, 안정성 및 보안을 위해 IP 주소와 접속 관련 기술 정보를 독립적으로 처리할 수 있습니다.</p>
+    </article>
+
+    <!-- 11. PERMISSIONS -->
+
+    <article class="card" id="ko-11">
+      <h2>11. 앱 권한</h2>
+
+      <p>앱은 Android 버전, 실제 SDK 구성 및 지원되는 기능에 따라 다음 권한 또는 시스템 기능을 사용할 수 있습니다.</p>
+
+      <div class="table-wrapper" role="region" tabindex="0"
+           aria-label="앱 권한 및 사용 목적">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">권한 또는 기능</th>
+              <th scope="col">이용 목적</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>android.permission.INTERNET</code></td>
+              <td>광고 제공 및 필요한 플랫폼 통신</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+              <td>네트워크 연결 상태 확인</td>
+            </tr>
+            <tr>
+              <td><code>com.google.android.gms.permission.AD_ID</code></td>
+              <td>관련 법령 및 정책에서 허용하는 광고 식별자 접근</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.POST_NOTIFICATIONS</code></td>
+              <td>이용자가 설정한 혈당 측정 알림 표시</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.VIBRATE</code></td>
+              <td>지원되는 알림 진동 기능</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.RECEIVE_BOOT_COMPLETED</code></td>
+              <td>기기 재부팅 후 지원되는 예약 알림 복원</td>
+            </tr>
+            <tr>
+              <td>Android 시스템 파일 선택기</td>
+              <td>JSON 백업 및 복원, 지원되는 파일 저장</td>
+            </tr>
+            <tr>
+              <td>Android 공유 기능</td>
+              <td>이용자가 요청한 PDF 또는 백업 파일 전달</td>
+            </tr>
+            <tr>
+              <td>홈 화면 위젯 기능</td>
+              <td>최근 기록 및 예정된 알림 표시</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>위 항목은 사용될 수 있는 권한과 기능의 예시이며 실제 권한 포함 여부는 해당 앱 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+
+      <p>가능한 경우 Android 시스템 파일 선택 기능을 이용하여 광범위한 저장소 접근 권한을 최소화하도록 설계되었습니다.</p>
+
+      <p>기본적인 수동 혈당 기록 기능은 연락처, 통화 기록, 문자 메시지, 금융 계좌 또는 정확한 GPS 위치에 대한 접근을 필수적으로 요구하지 않습니다.</p>
+    </article>
+
+    <!-- 12. SENSITIVE HEALTH INFORMATION -->
+
+    <article class="card" id="ko-12">
+      <h2>12. 건강 관련 민감정보</h2>
+
+      <p>혈당, 체중, 측정 날짜와 시간, 건강 관련 메모 및 관련 통계는 적용되는 법령에 따라 민감정보 또는 특별한 보호가 필요한 개인정보에 해당할 수 있습니다.</p>
+
+      <h3>12.1 건강정보 처리 목적</h3>
+      <ul>
+        <li>이용자가 요청한 건강 기록의 저장 및 표시</li>
+        <li>혈당 및 체중 관련 통계 제공</li>
+        <li>이용자가 설정한 목표 범위 표시</li>
+        <li>측정 일정 관리 및 알림 제공</li>
+        <li>JSON 백업 및 복원</li>
+        <li>PDF 보고서 생성</li>
+        <li>홈 화면 위젯 제공</li>
+      </ul>
+
+      <h3>12.2 건강정보의 목적 외 사용 제한</h3>
+
+      <div class="notice">
+        <strong>건강정보 보호 원칙</strong>
+        <ul>
+          <li>건강정보를 별도의 개발자 운영 서버로 자동 전송하지 않습니다.</li>
+          <li>건강정보를 광고 SDK에 직접 전달하지 않습니다.</li>
+          <li>건강정보를 맞춤 광고 선정 또는 광고 타기팅에 사용하지 않습니다.</li>
+          <li>건강정보를 판매하거나 임대하지 않습니다.</li>
+          <li>건강정보를 이용자의 질병, 장애 또는 건강 위험에 대한 상업적인 프로파일링에 사용하지 않습니다.</li>
+          <li>건강정보를 보험 가입 심사, 보험료 산정 또는 신용 평가에 사용하지 않습니다.</li>
+          <li>건강정보를 고용 심사, 채용 평가 또는 상업적인 이용자 등급 분류에 사용하지 않습니다.</li>
+          <li>건강정보를 제약회사, 보험회사 또는 광고주에게 상업적 분석을 위해 제공하지 않습니다.</li>
+          <li>건강정보를 이용하여 의약품 또는 건강 관련 상품에 대한 구매 가능성을 분석하지 않습니다.</li>
+          <li>건강정보를 AI 모델 학습 또는 상업적인 데이터 상품 제작에 사용하지 않습니다.</li>
+          <li>건강정보와 Google Play Age Signals 정보를 결합하여 상업적인 사용자 프로파일을 생성하지 않습니다.</li>
+        </ul>
+      </div>
+
+      <h3>12.3 건강 기록의 성격</h3>
+      <p>앱의 건강 기록은 이용자가 직접 입력하고 관리하는 참고용 데이터입니다.</p>
+
+      <p>해당 기록이 의료 전문가에 의해 확인되거나 검증된 측정값이라는 점을 보장하지 않으며 공식 의료기록을 대체하지 않습니다.</p>
+
+      <p>이용자가 다른 사람의 건강정보를 입력하는 경우 해당 정보를 처리할 적절한 권한과 관련 법령에서 요구하는 동의 또는 법적 근거를 확보해야 합니다.</p>
+    </article>
+
+    <!-- 13. DATA SHARING -->
+
+    <article class="card" id="ko-13">
+      <h2>13. 정보의 판매, 공유 및 국외 처리</h2>
+
+      <h3>13.1 개발자에 의한 정보 공유</h3>
+      <p>개발자는 이용자가 직접 입력한 혈당 기록, 체중, 건강 관련 메모, 백업 파일 및 보고서를 판매하거나 임대하지 않습니다.</p>
+
+      <p>해당 정보를 광고주, 데이터 중개업체, 보험회사, 제약회사 또는 기타 제3자에게 광고 타기팅, 상업적 프로파일링 및 AI 모델 학습 목적으로 제공하지 않습니다.</p>
+
+      <h3>13.2 광고 제공업체의 데이터 처리</h3>
+      <p>Unity, Meta 및 관련 광고 기술 협력사는 제8조에 설명된 기기 정보, 기술 정보 및 광고 관련 정보를 자체 개인정보처리방침과 적용 법령에 따라 독립적으로 처리하거나 공유할 수 있습니다.</p>
+
+      <p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 이에 관한 거부 또는 제한 권리가 적용될 수 있습니다.</p>
+
+      <h3>13.3 이용자가 직접 공유하는 정보</h3>
+      <p>이용자가 JSON 백업, PDF 보고서 또는 건강정보가 포함된 스크린샷을 외부 앱, 의료 전문가, 이메일, 메신저 또는 클라우드 서비스에 직접 전달하는 경우 해당 수신자 또는 서비스가 정보를 처리할 수 있습니다.</p>
+
+      <p>이러한 이용자 주도의 파일 전달은 개발자가 건강정보를 자체 서버에 수집하거나 제3자에게 판매하는 행위와 구분됩니다.</p>
+
+      <h3>13.4 개인정보의 국외 처리</h3>
+      <p>Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는 이용자의 거주 국가 외부에서 관련 기술 정보를 처리할 수 있습니다.</p>
+
+      <p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 각 서비스 제공업체의 공식 개인정보 보호 자료를 참고하시기 바랍니다.</p>
+
+      <p>개발자는 혈당 기록, 체중, 건강 관련 메모, JSON 백업, PDF 보고서 또는 Google Play Age Signals 정보를 별도의 개발자 운영 서버에 저장하기 위해 국외로 전송하지 않습니다.</p>
+
+      <p>이용자가 직접 선택한 외부 클라우드 및 공유 서비스에는 해당 서비스의 국제적 데이터 처리 방식이 적용될 수 있습니다.</p>
+
+      <h3>13.5 개인정보 처리의 법적 근거</h3>
+      <p>정보의 유형, 처리 목적 및 적용 법령에 따라 이용자가 요청한 기능 제공, 법적 의무 이행, 법령에서 허용하는 정당한 이익 또는 이용자의 동의가 처리의 법적 근거가 될 수 있습니다.</p>
+
+      <p>건강 관련 민감정보의 처리에 별도의 동의 또는 법적 근거가 요구되는 경우 해당 요건이 적용됩니다. 사전 동의가 요구되는 경우 관련 처리에 앞서 적절한 동의 절차가 제공되어야 합니다.</p>
+
+      <h3>13.6 적법한 정보 제공 요청</h3>
+      <p>관련 법적 의무를 이행하기 위해 필요한 경우 개발자가 실제로 보유한 정보 중 필요한 범위의 정보를 관련 법령에 따라 처리하거나 제공할 수 있습니다.</p>
+    </article>
+
+    <!-- 14. CHILDREN AND AGE SIGNALS -->
+
+    <article class="card" id="ko-14">
+      <h2>14. 아동 및 미성년자 개인정보 보호</h2>
+
+      <p>본 앱은 일반적인 건강 기록 관리 도구이며 특별히 아동을 대상으로 제작된 서비스가 아닙니다.</p>
+
+      <p>미성년자의 건강 기록 관리에는 보호자 또는 의료 전문가의 적절한 관리가 필요할 수 있습니다.</p>
+
+      <p>실제 대상 이용자층, 콘텐츠 등급, 배포 지역, Google Play 정책 및 적용 법령에 따라 추가적인 보호 요건이 적용될 수 있습니다.</p>
+
+      <h3>14.1 Google Play Age Signals API</h3>
+      <p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+      <p>Google Play에서 제공하는 연령대, 연령 관련 상태 및 관련 신호는 해당 목적에 필요한 범위에서 이용자의 기기 내부에서 처리됩니다.</p>
+
+      <p>연령 신호의 제공 여부 및 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+      <p>개발자는 연령 확인을 위해 정확한 생년월일, 주민등록번호, 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+      <p>이용자의 혈당 기록, 체중 또는 건강 관련 메모를 연령 확인이나 신원 검증의 자료로 사용하지 않습니다.</p>
+
+      <h3>14.2 연령 확인 및 보호 조치</h3>
+
+      <p>앱은 관련 법령과 플랫폼 요구사항에서 허용하는 범위에서 미성년자 보호를 위한 연령 관련 보호 조치를 적용하도록 설계되었습니다.</p>
+
+      <p>앱 이용자가 만 18세 미만으로 확인되거나 연령 확인이 필요한 상황에서 확인을 완료하지 못한 경우에는 해당 보호 조치가 적용되는 동안 다음 동작을 제한하도록 설계되었습니다.</p>
+
+      <ul>
+        <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+        <li>배너 및 전면광고 요청</li>
+        <li>배너 및 전면광고 표시</li>
+      </ul>
+
+      <p>연령 확인이 진행 중이거나 연령 신호를 받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도 필요한 보호 조치가 적용되도록 설계되었습니다.</p>
+
+      <p>Google Play를 통한 연령 확인이 불가능한 경우에는 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 성인 여부에 대한 자체 확인을 요청할 수 있습니다.</p>
+
+      <p>자체 확인은 관련 법령에서 별도로 요구하는 연령 검증이나 보호자 승인 절차를 대체하지 않습니다.</p>
+
+      <p>연령 확인이 요구되지 않는 이용 환경에서의 광고 제공 여부는 관련 법령, 플랫폼 요구사항 및 앱의 보호 설정에 따라 결정될 수 있습니다.</p>
+
+      <div class="notice">
+        <strong>광고 제한 시 건강 기록 기능 유지</strong>
+        <p>연령 확인이 완료되지 않았거나 광고가 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건의 범위에서 혈당 기록, 기록 확인, 통계, 알림 및 지원되는 백업·보고서 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+        <p>이러한 보호 조치는 앱의 콘텐츠 등급, 법적 이용 가능 연령 또는 플랫폼 이용 자격을 변경하지 않습니다.</p>
+      </div>
+
+      <h3>14.3 연령 관련 정보의 목적 외 사용 금지</h3>
+
+      <div class="notice">
+        <strong>Google Play Age Signals 정보 처리 원칙</strong>
+
+        <p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+
+        <p>연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준 또는 수익화 최적화 자료로 사용하지 않습니다.</p>
+
+        <p>연령 관련 보호 조치는 관련 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+      </div>
+
+      <ul>
+        <li>정확한 생년월일, 주민등록번호 또는 신분증을 연령 확인 목적으로 직접 수집하지 않습니다.</li>
+        <li>연령 신호를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+        <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+        <li>연령 신호 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+        <li>법령에서 요구하는 경우를 제외하고 연령 신호를 다른 제3자에게 제공하지 않습니다.</li>
+        <li>광고 타기팅 또는 맞춤 광고 선정에 사용하지 않습니다.</li>
+        <li>마케팅, 사용자 추적 및 사용자 프로파일링에 사용하지 않습니다.</li>
+        <li>일반적인 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+        <li>연령별 광고 수익, 광고 클릭률 또는 광고 성과 분석에 사용하지 않습니다.</li>
+        <li>광고 배치, 광고 빈도 또는 광고 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+        <li>연령 정보를 판매하거나 임대하거나 상업적 데이터 상품으로 제공하지 않습니다.</li>
+        <li>연령 정보와 혈당 측정값, 체중, 건강 관련 메모, 목표 혈당 범위 또는 건강 통계를 결합하여 상업적인 프로파일을 생성하지 않습니다.</li>
+        <li>연령 정보를 이용하여 질병 발생 가능성, 건강 위험, 장애 여부 또는 의료서비스 이용 가능성을 상업적으로 분석하지 않습니다.</li>
+        <li>연령 정보를 이용하여 의약품, 건강기능식품, 보험상품 또는 의료서비스에 대한 구매 가능성을 분석하지 않습니다.</li>
+        <li>연령 정보를 보험회사, 제약회사, 의료 관련 광고주 또는 데이터 중개업체에 상업적인 목적으로 제공하지 않습니다.</li>
+        <li>연령 정보를 이용하여 혈당 기록, 측정 결과 또는 건강 통계를 상업적인 목적으로 변경하거나 조작하지 않습니다.</li>
+        <li>연령 정보를 이용자의 적정 혈당 범위, 치료 방법 또는 약물 투여량을 결정하는 데 사용하지 않습니다.</li>
+        <li>연령 정보를 AI 모델 학습 또는 상업적인 데이터 상품 제작에 사용하지 않습니다.</li>
+        <li>연령 정보를 법적 신원, 의료적 자격, 환자 신원 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+        <li>법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 처리를 제한합니다.</li>
+      </ul>
+
+      <h3>14.4 연령 확인과 개인정보 처리 동의</h3>
+      <p>연령 확인 및 연령 관련 보호 조치와 건강정보 또는 광고 관련 개인정보 처리 동의는 서로 구분되는 절차입니다.</p>
+
+      <p>앱 이용자가 성인으로 확인되었다는 사실만으로 건강 관련 민감정보 처리에 필요한 동의, 광고 관련 개인정보 처리 동의 또는 다른 사람의 건강정보를 처리할 권한이 충족되는 것은 아닙니다.</p>
+
+      <h3>14.5 보호자 및 법정대리인</h3>
+      <p>부모 또는 법정대리인은 Android 및 Google Play에서 제공하는 보호자 설정과 이용 제한 기능을 이용할 수 있습니다.</p>
+
+      <p>아동 또는 미성년자의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제21조에 안내된 개발자 연락처로 문의할 수 있습니다.</p>
+
+      <p>개발자는 관련 법령 및 적용되는 절차에 따라 필요한 보호 및 삭제 조치를 검토합니다.</p>
+
+      <h3>14.6 관련 공식 안내</h3>
+      <ul>
+        <li><a href="https://policies.google.com/privacy?hl=ko"
+               target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+        <li><a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+      </ul>
+    </article>
+
+    <!-- 15. SECURITY -->
+
+    <article class="card" id="ko-15">
+      <h2>15. 보안</h2>
+
+      <p>개발자는 불필요한 정보 처리와 권한 요청을 최소화하고 건강정보의 성격에 적합한 합리적인 기술적 및 관리적 보호 조치를 유지하기 위해 노력합니다.</p>
+
+      <p>로컬 데이터는 Android 앱 전용 저장소, 접근 제어 및 기타 지원되는 보안 기능을 이용하여 관리될 수 있습니다.</p>
+
+      <p>다만 어떠한 전자 저장 방식, 기기, 소프트웨어 또는 네트워크 환경도 완전한 보안을 보장할 수 없습니다.</p>
+
+      <h3>15.1 이용자의 건강정보 보호</h3>
+      <ul>
+        <li>기기 화면 잠금 및 접근 제한을 사용하시기 바랍니다.</li>
+        <li>운영체제 및 앱을 최신 상태로 유지하시기 바랍니다.</li>
+        <li>JSON 및 PDF 파일을 신뢰할 수 있는 위치에 보관하시기 바랍니다.</li>
+        <li>외부 공유 전 수신자 및 포함된 건강정보를 확인하시기 바랍니다.</li>
+        <li>공용 기기에서 건강 기록이 무단으로 열람되지 않도록 주의하시기 바랍니다.</li>
+        <li>불필요한 건강 기록 및 외부 공유 파일은 적절하게 삭제하시기 바랍니다.</li>
+      </ul>
+
+      <p>로컬 저장 방식 자체가 모든 건강 기록에 별도의 암호화가 적용되거나 보안 위험이 완전히 제거된다는 의미는 아닙니다.</p>
+    </article>
+
+    <!-- 16. DATA LOSS -->
+
+    <article class="card" id="ko-16">
+      <h2>16. 데이터 손실 및 서비스 이용</h2>
+
+      <p>앱은 관련 법령에서 허용하는 범위에서 현재 제공되는 상태 및 이용 가능한 상태를 기준으로 제공됩니다.</p>
+
+      <p>다음과 같은 상황에서 데이터가 손실되거나 일부 기능을 이용하지 못할 수 있습니다.</p>
+
+      <ul>
+        <li>앱 제거 또는 앱 데이터 초기화</li>
+        <li>기기 분실, 파손 또는 저장소 손상</li>
+        <li>운영체제 또는 앱 업데이트 과정의 기술적 오류</li>
+        <li>백업 파일의 손상 또는 형식 불일치</li>
+        <li>저장공간 또는 메모리 부족</li>
+        <li>알림 권한 및 운영체제 제한</li>
+        <li>제3자 서비스 장애 및 네트워크 연결 문제</li>
+      </ul>
+
+      <p>개발자는 건강 기록을 저장하는 별도의 서버를 운영하지 않으므로 손실되거나 삭제된 로컬 건강 기록을 개발자 서버에서 직접 복구할 수 없습니다.</p>
+
+      <p>이용자는 중요한 건강 기록에 대해 독립적인 백업을 유지하고 복원 가능 여부를 확인하시기 바랍니다.</p>
+    </article>
+
+    <!-- 17. MEDICAL DISCLAIMER -->
+
+    <article class="card" id="ko-17">
+      <h2>17. 의료적 판단에 대한 제한</h2>
+
+      <div class="warning">
+        <strong>본 앱은 의료기기가 아닙니다.</strong>
+        <p>Glucose Note는 사용자가 직접 입력한 혈당 및 건강 기록을 관리하는 참고용 유틸리티입니다.</p>
+        <p>앱 자체가 혈당을 측정하거나 혈당 수치를 의학적으로 검증하는 것은 아닙니다.</p>
+        <p>본 앱은 질병 진단, 치료 권고, 처방, 인슐린 투여량 계산 또는 응급상황 감지를 제공하기 위한 서비스가 아닙니다.</p>
+      </div>
+
+      <h3>17.1 측정값 및 통계의 한계</h3>
+      <p>앱에 표시되는 혈당값, 체중, 통계 및 그래프는 이용자가 입력한 정보에 따라 생성됩니다.</p>
+
+      <p>잘못된 입력, 측정 장비 오류, 단위 차이, 측정 시간 오류, 데이터 누락 또는 앱의 기술적 오류로 인해 표시 결과가 실제 건강 상태와 다를 수 있습니다.</p>
+
+      <p>통계와 그래프는 기록 확인을 위한 참고 자료이며 의학적인 건강 상태 평가나 질병 진단 결과가 아닙니다.</p>
+
+      <h3>17.2 목표 혈당 범위</h3>
+      <p>앱에서 지원하는 목표 혈당 범위 설정은 이용자의 기록 관리 편의를 위한 기능입니다.</p>
+
+      <p>개별 이용자에게 적합한 혈당 목표는 연령, 질환, 임신 여부, 치료 상황 및 기타 건강 상태에 따라 달라질 수 있습니다.</p>
+
+      <p>목표 혈당 범위는 의료 전문가의 지침에 따라 설정하는 것이 좋으며 앱의 표시 내용만으로 치료 방법을 변경하지 마시기 바랍니다.</p>
+
+      <h3>17.3 의료적 의사결정 및 응급상황</h3>
+      <p>본 앱을 진단, 치료, 약물 복용, 인슐린 투여 또는 응급상황 판단의 근거로 사용하지 마시기 바랍니다.</p>
+
+      <p>혈당 측정은 적절한 측정 장비를 사용해야 하며 의료적 의사결정은 자격을 갖춘 의료 전문가와 상담하시기 바랍니다.</p>
+
+      <p>저혈당, 고혈당 또는 기타 응급상황이 의심되는 경우 앱의 알림이나 기록을 기다리지 말고 필요한 의료 또는 응급의료서비스에 연락하시기 바랍니다.</p>
+
+      <p>본 앱은 의료 전문가의 지시, 의료기관의 공식 진료기록 또는 의료용 혈당 모니터링 시스템을 대체하지 않습니다.</p>
+    </article>
+
+    <!-- 18. INTELLECTUAL PROPERTY -->
+
+    <article class="card" id="ko-18">
+      <h2>18. 저작권 및 지식재산권</h2>
+
+      <p>개발자가 독자적으로 제작한 프로그램 코드, 화면 구성, 디자인, 아이콘, 그래픽 및 설명 콘텐츠에 관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+
+      <p>관련 법령 또는 적용 라이선스에서 허용하는 경우를 제외하고 자체 제작 콘텐츠의 무단 복제, 재배포 및 상업적 이용은 지식재산권 침해에 해당할 수 있습니다.</p>
+
+      <p>개발자는 이용자가 입력한 혈당 기록, 체중, 건강 관련 메모, JSON 백업 또는 PDF 건강 보고서에 대해 별도의 소유권을 주장하지 않습니다.</p>
+
+      <p>개발자는 일반적인 혈당 기록 관리 개념, 의학적 사실, 측정 단위 또는 일반적인 통계 방식 자체에 대한 독점적인 소유권을 주장하지 않습니다.</p>
+
+      <p>Flutter, Google, Android, Google Play, Unity, Unity LevelPlay, Meta 및 기타 제3자 기술과 상표는 각 정당한 권리자에게 귀속되며 관련 라이선스를 따릅니다.</p>
+
+      <h3>18.1 독립적인 서비스 및 비제휴</h3>
+      <p>Glucose Note는 JCraft Studio가 독립적으로 개발한 일반적인 건강 기록 관리 유틸리티입니다.</p>
+
+      <p>별도로 명시된 경우를 제외하고 특정 병원, 의료기관, 제약회사, 보험회사, 혈당측정기 제조업체 또는 정부기관을 대표하거나 이들과 공식적으로 제휴된 서비스가 아닙니다.</p>
+
+      <p>본 앱은 의료기관의 공식 의료기기 인증 또는 전문적인 의료서비스 인증을 제공하지 않습니다.</p>
+    </article>
+
+    <!-- 19. LIABILITY -->
+
+    <article class="card" id="ko-19">
+      <h2>19. 책임의 범위</h2>
+
+      <p>관련 법령에서 허용하는 범위에서 개발자는 모든 기기에서의 오류 없는 작동, 영구적인 데이터 보존, 정확한 알림 전달 또는 모든 기록 및 통계의 정확성을 보장하지 않습니다.</p>
+
+      <p>다음 사항으로 발생하는 손해 또는 분쟁에 관한 책임은 관련 법령과 구체적인 발생 원인에 따라 판단됩니다.</p>
+
+      <ul>
+        <li>잘못된 혈당값 또는 건강정보 입력</li>
+        <li>혈당 기록 및 통계의 잘못된 해석</li>
+        <li>앱 정보에 의존한 의료적 의사결정</li>
+        <li>알림 지연, 미표시 또는 위젯 갱신 지연</li>
+        <li>기기 분실, 저장소 오류 및 데이터 손실</li>
+        <li>백업 또는 PDF 보고서의 부적절한 공개 및 공유</li>
+        <li>제3자 서비스 장애 및 외부 광고 콘텐츠</li>
+        <li>기타 기술적 오류 또는 이용 환경의 제한</li>
+      </ul>
+
+      <p>본 개인정보처리방침의 어떠한 내용도 관련 법령상 제한하거나 배제할 수 없는 개발자의 책임, 개인정보 보호 의무 또는 이용자의 강행법규상 권리를 제한하거나 면제하지 않습니다.</p>
+    </article>
+
+    <!-- 20. POLICY CHANGES -->
+
+    <article class="card" id="ko-20">
+      <h2>20. 개인정보처리방침 변경</h2>
+
+      <p>본 개인정보처리방침은 다음 변경사항을 반영하기 위해 개정될 수 있습니다.</p>
+
+      <ul>
+        <li>개인정보 보호 및 건강정보 관련 법령 변경</li>
+        <li>Google Play 정책 및 플랫폼 요구사항 변경</li>
+        <li>혈당 및 건강 기록 관리 기능 변경</li>
+        <li>JSON 백업, PDF 보고서 및 파일 처리 방식 변경</li>
+        <li>알림 및 홈 화면 위젯 기능 변경</li>
+        <li>광고 SDK, 광고 네트워크 및 광고 유형 변경</li>
+        <li>연령 관련 정보 처리 및 보호 조치 변경</li>
+        <li>앱 권한 및 외부 서비스 구성 변경</li>
+      </ul>
+
+      <p>개정된 개인정보처리방침은 본 페이지에 게시하고 최종 수정일을 갱신합니다. 관련 법령에서 요구하는 경우 중요한 변경사항에 대한 추가 안내 또는 동의 절차를 제공합니다.</p>
+
+      <p>향후 사용자 계정, 클라우드 건강 기록 저장, 외부 의료서비스 연동, 자동 혈당 측정 장비 연동 또는 추가적인 개인정보 처리 기능을 도입하는 경우 실제 정보 처리 방식에 맞게 본 방침을 검토하고 갱신합니다.</p>
+
+      <p>실제 데이터 처리 방식, 광고 SDK 구성 및 앱 권한이 변경되는 경우 Google Play 데이터 보안 공개 내용 및 건강 관련 앱 신고 내용도 실제 앱 구성에 맞게 검토하고 갱신합니다.</p>
+
+      <div class="service-box">
+        <strong>개정 이력</strong>
+        <p>최초 시행일: 2026년 11월 9일</p>
+        <p>이전 수정일: 2026년 11월 9일</p>
+        <p><strong>최종 수정일: 2026년 12월 7일</strong></p>
+      </div>
+
+      <p>본 개정에서는 Unity LevelPlay 및 Meta Audience Network 광고 구성, Google Play Age Signals API, 건강 관련 민감정보 보호, 백업 및 보고서 보안, 개인정보 삭제 및 이용자 권리에 관한 내용을 반영했습니다.</p>
+    </article>
+
+    <!-- 21. CONTACT -->
+
+    <article class="card" id="ko-21">
+      <h2>21. 개발자 및 문의 정보</h2>
+
+      <div class="service-box">
+        <strong>개발자 정보</strong>
+        <p>개발자: JCraft Studio</p>
+        <p>앱 이름: Glucose Note (혈당노트)</p>
+        <p>개인정보 관련 문의, 권리 행사 및 삭제 요청은 본 앱의 공식 Google Play 스토어 등록정보에 게시된 개발자 연락처를 이용하시기 바랍니다.</p>
+        <p>Google Play 스토어 → Glucose Note 앱 상세 페이지 → 앱 지원 또는 개발자 연락처</p>
+      </div>
+
+      <p>이용자가 문의 과정에서 자발적으로 제공하는 연락처, 문의 내용 및 첨부파일은 해당 문의에 대응하고 관련 법적 의무를 이행하기 위해 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+      <p>문의 과정에서 직접 제공된 정보는 일반적인 앱 내부 로컬 건강 기록 처리와 구분되며 광고 타기팅, 건강 상태 프로파일링, 상업적 분석 또는 AI 모델 학습에 사용하지 않습니다.</p>
+
+      <div class="warning">
+        <strong>문의 시 건강정보 보호 안내</strong>
+        <p>실제 혈당 기록, 진료기록, 처방전, 주민등록번호, 건강보험 정보 또는 불필요한 건강 관련 민감정보를 개발자에게 전송하지 마시기 바랍니다.</p>
+        <p>앱 오류에 관한 문의는 가능하면 가상의 혈당 기록 및 개인정보가 제거된 스크린샷을 이용하시기 바랍니다.</p>
+        <p>개발자 연락처는 앱 기능 및 개인정보 보호 관련 문의를 위한 것이며 의료 상담, 진단, 처방 또는 응급의료서비스를 제공하지 않습니다.</p>
+      </div>
+
+      <p class="small">본 개인정보처리방침은 관련 법령에서 보장하는 이용자의 개인정보 보호 권리를 제한하지 않습니다.</p>
+
+      <a href="#top" class="top-link">페이지 위로 이동</a>
+    </article>
+
+  </section>
+
+  <!-- ======================================= -->
+  <!-- ENGLISH PRIVACY POLICY                  -->
+  <!-- ======================================= -->
+
+  <section id="english" lang="en" aria-label="English Privacy Policy">
+
+    <article class="card">
+      <h2>Privacy Policy</h2>
+
+      <p>JCraft Studio (the "Developer", "we", "us", or "our") independently develops and operates Glucose Note (the "App") and respects the privacy of its users.</p>
+
+      <div class="notice">
+        <strong>Privacy Summary</strong>
+        <ul>
+          <li>No separate registration or Developer-operated user account is required.</li>
+          <li>Blood glucose readings, body weight, measurement times, and health-related notes are primarily processed locally.</li>
+          <li>The Developer does not operate a separate server to collect health records.</li>
+          <li>Advertising-enabled releases use Unity LevelPlay and Meta Audience Network.</li>
+          <li>The current advertising configuration uses banner and interstitial ads without rewarded ads.</li>
+          <li>Health information is not used for advertising targeting, commercial profiling, or AI model training.</li>
+          <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+          <li>Age information is not used for advertising, marketing, profiling, analytics, or revenue optimization.</li>
+        </ul>
+      </div>
+
+      <div class="warning">
+        <strong>Important Medical Disclaimer</strong>
+        <p>The App is not a medical device, glucose meter, diagnostic system, healthcare provider, or emergency medical service.</p>
+        <p>Do not use the App to determine insulin doses or medication doses or independently change treatment instructions provided by healthcare professionals.</p>
+        <p>Consult a qualified healthcare professional regarding medical decisions.</p>
+      </div>
+    </article>
+
+    <article class="card toc-card">
+      <h2>Contents</h2>
+      <ol class="toc">
+        <li><a href="#en-1">Introduction</a></li>
+        <li><a href="#en-2">Information Entered by Users</a></li>
+        <li><a href="#en-3">Local Storage and Deletion</a></li>
+        <li><a href="#en-4">JSON Backup and Restore</a></li>
+        <li><a href="#en-5">PDF Reports and Sharing</a></li>
+        <li><a href="#en-6">Notifications and Reminders</a></li>
+        <li><a href="#en-7">Home Screen Widget</a></li>
+        <li><a href="#en-8">Advertising</a></li>
+        <li><a href="#en-9">Privacy Choices and Consent</a></li>
+        <li><a href="#en-10">Third-Party Services</a></li>
+        <li><a href="#en-11">Permissions</a></li>
+        <li><a href="#en-12">Sensitive Health Information</a></li>
+        <li><a href="#en-13">Sharing and International Processing</a></li>
+        <li><a href="#en-14">Children and Age Signals</a></li>
+        <li><a href="#en-15">Security</a></li>
+        <li><a href="#en-16">Data Loss and Availability</a></li>
+        <li><a href="#en-17">Medical Disclaimer</a></li>
+        <li><a href="#en-18">Intellectual Property</a></li>
+        <li><a href="#en-19">Limitation of Responsibility</a></li>
+        <li><a href="#en-20">Policy Changes</a></li>
+        <li><a href="#en-21">Developer and Contact Information</a></li>
+      </ol>
+    </article>
+
+    <!-- 1. INTRODUCTION -->
+
+    <article class="card" id="en-1">
+      <h2>1. Introduction</h2>
+
+      <p>This Privacy Policy describes information processed by the App, processing purposes, third-party services, data storage and deletion practices, and applicable privacy rights.</p>
+
+      <p>The App is a general-purpose record management utility that helps users manage manually entered blood glucose readings, measurement dates and times, body weight, notes, and related health records, together with statistics, reminders, backups, reports, and widgets.</p>
+
+      <p>Core health recording and record management functionality is designed to operate without an internet connection. Internet connectivity may be required for advertising, Google Play functionality, or user-selected external services.</p>
+
+      <p>The App does not replace professional healthcare services or official medical record systems.</p>
+    </article>
+
+    <!-- 2. INFORMATION -->
+
+    <article class="card" id="en-2">
+      <h2>2. Information Entered by Users</h2>
+
+      <h3>2.1 Health Records and Preferences</h3>
+      <p>Users may voluntarily enter the following information through supported App features:</p>
+
+      <ul>
+        <li>Blood glucose readings.</li>
+        <li>Measurement dates and times.</li>
+        <li>Measurement categories, such as fasting, before meals, and after meals.</li>
+        <li>Body weight.</li>
+        <li>Personal notes and health-related reference information.</li>
+        <li>Glucose measurement reminder schedules.</li>
+        <li>Target glucose ranges.</li>
+        <li>Language, display, and other App preferences.</li>
+      </ul>
+
+      <p>Such information supports record management, statistics, reminders, JSON backup and restoration, PDF report generation, and home-screen widgets.</p>
+
+      <h3>2.2 Information Not Directly Required</h3>
+      <p>The following information is not required to provide core App functionality:</p>
+
+      <ul>
+        <li>Users' real names, email addresses, and telephone numbers.</li>
+        <li>Residential addresses and precise GPS locations.</li>
+        <li>Exact dates of birth and government identification numbers.</li>
+        <li>Identity documents or photographs of identity documents.</li>
+        <li>External healthcare service account credentials.</li>
+        <li>Payment card and financial account information.</li>
+        <li>Contacts, text messages, and call history.</li>
+        <li>Health insurance enrollment or insurance contract information.</li>
+      </ul>
+
+      <p>User-entered notes may contain personal or sensitive information. Users should avoid entering information unnecessary for requested App functionality.</p>
+
+      <h3>2.3 Advertising and Age-Related Information</h3>
+      <p>Advertising services in advertising-enabled releases may process advertising identifiers, IP addresses, device information, and related technical information.</p>
+
+      <p>The App may process age ranges, age-related status, and related signals supplied through the Google Play Age Signals API for legal compliance and age-appropriate App experiences.</p>
+
+      <p>Advertising-related and age-related information processing is described in Sections 8 and 14, respectively.</p>
+    </article>
+
+    <!-- 3. LOCAL STORAGE -->
+
+    <article class="card" id="en-3">
+      <h2>3. Local Data Storage and Deletion</h2>
+
+      <h3>3.1 Local Data Storage</h3>
+      <p>Glucose records, body weight, notes, target glucose ranges, reminder settings, and related preferences are primarily stored on users' devices.</p>
+
+      <p>The Developer does not operate a separate account system, cloud server, or remote healthcare database for collecting or storing health records.</p>
+
+      <p>Advertising display times, frequency-control state, and status information necessary for age-related safeguards may also be stored locally depending on supported functionality.</p>
+
+      <h3>3.2 Retention Periods</h3>
+      <p>Local health records and preferences may remain on the user's device for as long as necessary for App functionality or until deleted by the user.</p>
+
+      <p>Processing of age-related information is limited to the scope and duration necessary for legal compliance and age-appropriate App experiences.</p>
+
+      <h3>3.3 Data Deletion Methods</h3>
+      <ul>
+        <li>Supported in-app glucose record deletion.</li>
+        <li>Supported weight and note deletion.</li>
+        <li>Supported preference reset functionality.</li>
+        <li>Clearing App data through Android settings.</li>
+        <li>Clearing App cache through Android settings.</li>
+        <li>Uninstalling the App.</li>
+        <li>Deleting external JSON and PDF files through a file manager.</li>
+      </ul>
+
+      <p>Clearing cache alone may not remove all saved health records and preferences.</p>
+
+      <p>Uninstalling the App generally removes private App storage, although Android backup and restoration settings may restore some information after reinstallation.</p>
+
+      <p>JSON backups, PDF reports, and screenshots stored in external storage, download folders, email, messaging apps, or cloud services may remain after uninstallation.</p>
+
+      <h3>3.4 Accounts and Third-Party Data</h3>
+      <p>Because the App does not create Developer-operated user accounts, no separate account deletion procedure is provided.</p>
+
+      <p>Information independently processed by Unity, Meta, Google, and related providers is governed by their respective privacy policies and retention practices. Clearing App data does not automatically delete information already retained by third parties.</p>
+    </article>
+
+    <!-- 4. JSON BACKUP -->
+
+    <article class="card" id="en-4">
+      <h2>4. JSON Backup and Restore</h2>
+
+      <p>The App provides JSON backup and restoration functionality for health records and related preferences. Users may select files and destinations through the Android system file interface.</p>
+
+      <p>Backup files may contain glucose readings, body weight, measurement dates and times, personal notes, reminder schedules, and other health-related preferences.</p>
+
+      <div class="warning">
+        <strong>Privacy Protection for JSON Backups</strong>
+        <ul>
+          <li>Backup files may contain sensitive health information.</li>
+          <li>The JSON file format does not itself guarantee encryption or password protection.</li>
+          <li>Store backup files in trusted and secure locations.</li>
+          <li>Avoid unnecessarily sharing backup files with other people.</li>
+          <li>Avoid restoring files from unknown or untrusted sources.</li>
+        </ul>
+      </div>
+
+      <p>Backup and restoration are primarily processed locally. The Developer does not automatically upload backup files to a separate health record storage server.</p>
+
+      <p>If users select external destinations such as cloud storage, the relevant service may process files according to its own privacy practices.</p>
+
+      <p>Restoration may modify or replace existing records. Users should independently back up important information before restoring files.</p>
+
+      <p>Successful restoration of every backup is not guaranteed due to file corruption, format differences, App version differences, or storage errors.</p>
+    </article>
+
+    <!-- 5. PDF REPORTS -->
+
+    <article class="card" id="en-5">
+      <h2>5. PDF Reports and Sharing</h2>
+
+      <p>The App may generate PDF reports containing user-entered health records and allow users to save or share reports through Android system functionality.</p>
+
+      <p>Generated reports may include the following information depending on supported functionality:</p>
+
+      <ul>
+        <li>Glucose readings and measurement dates and times.</li>
+        <li>Measurement categories and body weight records.</li>
+        <li>Glucose-related statistics and charts.</li>
+        <li>User-entered notes and related health records.</li>
+        <li>Other information necessary for report generation.</li>
+      </ul>
+
+      <p>PDF generation is primarily processed locally. Temporary files or cache may be generated, with actual retention and deletion depending on technical implementation and Android environments.</p>
+
+      <p>If users share reports through email, messaging applications, cloud storage, or other external services, recipients and selected services may process the files.</p>
+
+      <div class="warning">
+        <strong>Precautions When Sharing Health Reports</strong>
+        <p>PDF files are not necessarily encrypted or password-protected.</p>
+        <p>Review report contents and intended recipients before sharing and avoid unnecessary disclosure of personal or health information.</p>
+        <p>Reports are reference materials summarizing user-entered records. They are not official medical certificates, diagnostic reports, or official healthcare institution records.</p>
+      </div>
+    </article>
+
+    <!-- 6. NOTIFICATIONS -->
+
+    <article class="card" id="en-6">
+      <h2>6. Notifications and Reminders</h2>
+
+      <p>The App may use Android notifications to provide glucose measurement reminders configured by users.</p>
+
+      <ul>
+        <li>Reminder schedules and recurrence preferences.</li>
+        <li>Notification enablement status.</li>
+        <li>Supported notification preferences.</li>
+        <li>Status required for restoring supported scheduled reminders after device reboot.</li>
+      </ul>
+
+      <p>Reminder schedules are primarily managed locally. Notification permission may be required depending on the Android version, and users may manage permission through device settings.</p>
+
+      <p>Notifications may be delayed or omitted due to battery optimization, operating system restrictions, permissions, manufacturer settings, device shutdown, or reboot.</p>
+
+      <p>Notification contents may be visible to other people through lock screens or notification panels. Users should review relevant privacy settings.</p>
+
+      <div class="warning">
+        <strong>Medical Limitations of Reminders</strong>
+        <p>Reminders are convenience features for user-configured measurement schedules. They do not replace real-time glucose monitoring, emergency hypoglycemia or hyperglycemia alerts, or medical alarm systems.</p>
+        <p>Exact-time delivery and detection of medical emergencies are not guaranteed.</p>
+      </div>
+    </article>
+
+    <!-- 7. WIDGET -->
+
+    <article class="card" id="en-7">
+      <h2>7. Home Screen Widget</h2>
+
+      <p>The App may display supported information through a home-screen widget, including:</p>
+
+      <ul>
+        <li>The most recently entered glucose reading.</li>
+        <li>Measurement category.</li>
+        <li>Measurement date and time.</li>
+        <li>The next scheduled glucose measurement reminder.</li>
+      </ul>
+
+      <p>The widget is a convenience feature using health records and related state information stored on the user's device.</p>
+
+      <p>Health information may be visible to other people who can view the device. Users should review widget usage and screen-lock settings, particularly on shared or accessible devices.</p>
+
+      <p>Users may remove widgets from the Android home screen. Removing a widget does not necessarily delete underlying health records stored in the App.</p>
+
+      <p>Widget updates may be delayed by the operating system or device environment. Displayed information does not represent real-time glucose measurements.</p>
+    </article>
+
+    <!-- 8. ADVERTISING -->
+
+    <article class="card" id="en-8">
+      <h2>8. Advertising - Unity LevelPlay and Meta Audience Network</h2>
+
+      <h3>8.1 Advertising Configuration</h3>
+      <p>Advertising-enabled releases use the following services to support free App operation and ongoing maintenance.</p>
+
+      <div class="service-box">
+        <strong>Unity LevelPlay</strong>
+        <p>Used as the advertising mediation platform to support ad requests, network integration, advertising management, and ordinary performance reporting.</p>
+      </div>
+
+      <div class="service-box">
+        <strong>Meta Audience Network</strong>
+        <p>The sole configured advertising delivery network described in this revised Privacy Policy. It supports banner and interstitial ad delivery, performance measurement, service operations, security, and fraud prevention.</p>
+      </div>
+
+      <h3>8.2 Advertising Formats and Display</h3>
+      <ul>
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
+      </ul>
+
+      <p>Interstitial advertisements may appear at supported natural functional transitions when relevant display conditions are satisfied.</p>
+
+      <p>Minimum display intervals and frequency restrictions may be applied to reduce excessive advertising. Expiration of an interval does not automatically trigger or guarantee an advertisement.</p>
+
+      <p>Actual advertisement availability may depend on ad readiness, network connectivity, usage environments, privacy choices, age-related safeguards, and applicable requirements.</p>
+
+      <div class="notice">
+        <strong>Separation of Advertising and Health Recording Features</strong>
+        <p>If ad requests fail, advertisements are unavailable, or advertising is restricted, the following functionality is designed to remain available, subject to applicable laws and platform eligibility requirements:</p>
+
+        <ul>
+          <li>Glucose and body weight recording.</li>
+          <li>Viewing and managing health records.</li>
+          <li>Viewing statistics.</li>
+          <li>Configuring glucose measurement reminders.</li>
+          <li>Supported JSON backup and restoration.</li>
+          <li>Supported PDF report generation.</li>
+          <li>Home-screen widgets and other core features.</li>
+        </ul>
+
+        <p>Viewing advertisements is not a prerequisite for using core health recording functionality.</p>
+      </div>
+
+      <h3>8.3 Information Processed by Advertising Services</h3>
+
+      <div class="table-wrapper" role="region" tabindex="0"
+           aria-label="Advertising data categories">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Examples</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Advertising identifiers</td>
+              <td>Android Advertising ID and permitted identifiers</td>
+              <td>Ad delivery, measurement, frequency management</td>
+            </tr>
+            <tr>
+              <td>Device information</td>
+              <td>Device model, manufacturer, operating system, language</td>
+              <td>Operations and compatibility</td>
+            </tr>
+            <tr>
+              <td>Network information</td>
+              <td>IP addresses and connectivity information</td>
+              <td>Ad delivery and security</td>
+            </tr>
+            <tr>
+              <td>Approximate location</td>
+              <td>Region inferred from IP addresses</td>
+              <td>Advertising and service operations</td>
+            </tr>
+            <tr>
+              <td>Application information</td>
+              <td>App identifiers, versions, SDK information</td>
+              <td>Operations and compatibility</td>
+            </tr>
+            <tr>
+              <td>Advertising events</td>
+              <td>Requests, impressions, clicks, interactions</td>
+              <td>Advertising measurement</td>
+            </tr>
+            <tr>
+              <td>Diagnostics</td>
+              <td>SDK errors, crashes, performance information</td>
+              <td>Troubleshooting and stability</td>
+            </tr>
+            <tr>
+              <td>Security information</td>
+              <td>Suspicious activity and invalid traffic</td>
+              <td>Fraud and abuse prevention</td>
+            </tr>
+            <tr>
+              <td>Privacy choices</td>
+              <td>Consent and processing restriction status, where applicable</td>
+              <td>Respecting privacy choices</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Actual processing may vary according to SDK versions and configurations, device environments, geographic regions, privacy choices, and applicable laws.</p>
+
+      <p>Advertising IDs, IP addresses, and other online identifiers may constitute personal information under applicable laws.</p>
+
+      <h3>8.4 Advertising Processing Purposes</h3>
+      <ul>
+        <li>Requesting and delivering advertisements.</li>
+        <li>Managing advertising timing and frequency.</li>
+        <li>Measuring and reporting advertising performance.</li>
+        <li>Advertising personalization where permitted by applicable laws and policies.</li>
+        <li>Preventing advertising fraud and invalid traffic.</li>
+        <li>Service security and technical diagnostics.</li>
+        <li>Compliance with applicable legal obligations.</li>
+      </ul>
+
+      <h3>8.5 Restrictions on Advertising Use of Health Information</h3>
+
+      <div class="notice">
+        <strong>Separation of Health Information and Advertising Services</strong>
+
+        <p>The Developer does not directly provide the following information to Unity LevelPlay, Meta Audience Network, or other advertising services:</p>
+
+        <ul>
+          <li>User-entered glucose readings.</li>
+          <li>Glucose measurement dates, times, and categories.</li>
+          <li>Body weight and weight change records.</li>
+          <li>Health-related personal notes.</li>
+          <li>Target glucose ranges.</li>
+          <li>Individual glucose statistics and charts.</li>
+          <li>Specific contents of health-related reminder schedules.</li>
+          <li>JSON backup files and PDF health reports.</li>
+          <li>Health information displayed through home-screen widgets.</li>
+          <li>Age-related information supplied through Google Play Age Signals.</li>
+        </ul>
+
+        <p>Such information is not used for advertising targeting, personalized advertisement selection, marketing, tracking, health condition analysis, disease-related profiling, AI model training, or advertising revenue optimization.</p>
+      </div>
+
+      <p>The Developer does not instruct advertising services to select advertisements for medications, supplements, insurance products, or healthcare services based on users' glucose readings, body weight, or health conditions.</p>
+
+      <p>Ordinary advertising frequency management may use recent advertisement display times, display counts, or supported functional transition states. Such management is distinct from analysis of health information.</p>
+
+      <p>The Developer may access ordinary aggregated advertising performance and revenue reports but does not combine such reports with individual glucose records, health information, or age information for analysis.</p>
+
+      <p>Advertising services may process ordinary technical information, including App identifiers. Because such information may reveal use of a health-related App, actual advertising data processing must also satisfy applicable privacy requirements.</p>
+
+      <h3>8.6 Restrictions on Advertising Use of Age Information</h3>
+      <p>Age signals supplied through the Google Play Age Signals API and age-related status confirmed within the App are not directly provided to advertising networks.</p>
+
+      <p>Age information is not used for advertising targeting, personalized advertisement selection, marketing, tracking, profiling, analytics, age-based advertising revenue analysis, or advertising revenue optimization.</p>
+
+      <h3>8.7 Previous Versions and Advertising-Disabled Releases</h3>
+      <p>Previously distributed App versions used advertising configurations involving Unity LevelPlay and Unity Ads.</p>
+
+      <p>The current advertising configuration described in this revised Privacy Policy uses Meta Audience Network through Unity LevelPlay for banner and interstitial advertising.</p>
+
+      <p>Unity Ads, ironSource Ads, Unity AdQuality, and rewarded advertisements are not included in this current advertising configuration.</p>
+
+      <p>Users continuing to use previous versions may remain subject to the information processing practices of services included in those versions.</p>
+
+      <p>Advertising-disabled configurations may be designed to restrict application-initiated advertising SDK initialization calls, advertisement requests, and advertisement displays. Actual SDK inclusion, independent SDK initialization, and network communications depend on the technical configuration of the relevant App version.</p>
+    </article>
+
+    <!-- 9. PRIVACY CHOICES -->
+
+    <article class="card" id="en-9">
+      <h2>9. Regional Privacy Choices and Consent</h2>
+
+      <h3>9.1 Advertising Privacy Choices</h3>
+      <p>Users may manage supported privacy choices through Android settings and available provider controls, including:</p>
+
+      <ul>
+        <li>Resetting or deleting the Android Advertising ID.</li>
+        <li>Managing supported advertising personalization settings.</li>
+        <li>Using advertising provider privacy controls.</li>
+        <li>Withdrawing consent where applicable.</li>
+        <li>Exercising applicable opt-out or processing restriction rights.</li>
+      </ul>
+
+      <p>Available controls may vary according to Android versions, device environments, geographic regions, SDK configurations, and applicable laws.</p>
+
+      <p>Restricting personalized advertising does not necessarily disable all advertisements. Non-personalized or limited advertisements may continue where permitted by applicable laws and user choices.</p>
+
+      <h3>9.2 Privacy Consent</h3>
+      <p>Where prior consent, opt-out mechanisms, or other privacy choices are required by applicable laws or platform requirements, those requirements and users' choices must be respected.</p>
+
+      <p>Installing the App or publishing this Privacy Policy does not itself satisfy separate legally required consent procedures.</p>
+
+      <p>Age confirmation, health information processing, and advertising-related privacy consent are distinct matters subject to their respective purposes and legal requirements.</p>
+
+      <h3>9.3 User Privacy Rights</h3>
+      <p>Depending on applicable privacy laws, users may have rights to:</p>
+
+      <ul>
+        <li>Request information about and access to personal data processing.</li>
+        <li>Request correction or deletion of personal information.</li>
+        <li>Restrict or object to processing.</li>
+        <li>Withdraw consent where processing relies on consent.</li>
+        <li>Request data portability where applicable.</li>
+        <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+        <li>Submit complaints to competent privacy authorities.</li>
+      </ul>
+
+      <p>The Developer cannot remotely access, modify, or delete locally stored health records that it does not possess.</p>
+
+      <p>Requests concerning information actually processed by the Developer may be submitted using the contact information in Section 21.</p>
+
+      <p>Users may consult third-party providers' official privacy procedures regarding information independently processed by those providers. This does not exclude the Developer's obligations under applicable law.</p>
+    </article>
+
+    <!-- 10. THIRD-PARTY SERVICES -->
+
+    <article class="card" id="en-10">
+      <h2>10. Third-Party Services</h2>
+
+      <div class="service-box">
+        <strong>Unity LevelPlay</strong>
+        <p>Purpose: Advertising mediation, management, and performance measurement.</p>
+        <ul>
+          <li><a href="https://unity.com/legal/privacy-policy"
+                 target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+                 target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+                 target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="service-box">
+        <strong>Meta Audience Network</strong>
+        <p>Purpose: Ad delivery, performance measurement, security, and fraud prevention.</p>
+        <ul>
+          <li><a href="https://www.facebook.com/privacy/policy/"
+                 target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+          <li><a href="https://www.facebook.com/audiencenetwork/"
+                 target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+        </ul>
+      </div>
+
+      <div class="service-box">
+        <strong>Google Play and Android</strong>
+        <p>Purpose: App distribution, updates, platform functionality, and age-related safeguards.</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy"
+                 target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+          <li><a href="https://developer.android.com/google/play/age-signals/overview"
+                 target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+        </ul>
+      </div>
+
+      <h3>10.1 Android System and Related Features</h3>
+      <ul>
+        <li>Android system notifications and scheduling.</li>
+        <li>Android system file selection.</li>
+        <li>JSON file generation and restoration.</li>
+        <li>PDF generation and Android sharing.</li>
+        <li>Android home-screen widgets.</li>
+        <li>Google Play distribution and related platform services.</li>
+      </ul>
+
+      <p>Relevant services and third-party libraries may be governed by their respective privacy policies, terms of service, and applicable licenses.</p>
+
+      <h3>10.2 External Advertisements and Services</h3>
+      <p>Third-party advertisements or user-requested file sharing may open external websites or applications.</p>
+
+      <p>External advertisements and links do not necessarily represent official recommendations, medical advice, quality guarantees, or affiliations by the Developer.</p>
+
+      <p>Users should verify external services before providing health information, personal information, or payment information.</p>
+
+      <h3>10.3 Privacy Policy Webpage</h3>
+      <p>This webpage may use browser Local Storage to remember the selected Korean or English display language.</p>
+
+      <p>The language preference is used solely to maintain the selected language and is not used for tracking, advertising targeting, or commercial analytics.</p>
+
+      <p>This HTML document itself does not include advertisements or visitor-tracking analytics scripts. Users may remove the language preference by clearing browser site data.</p>
+
+      <p>The hosting provider may independently process IP addresses and technical access information for webpage delivery, stability, and security.</p>
+    </article>
+
+    <!-- 11. PERMISSIONS -->
+
+    <article class="card" id="en-11">
+      <h2>11. Permissions</h2>
+
+      <p>Depending on Android versions, actual SDK configurations, and supported functionality, the App may use the following permissions or system features:</p>
+
+      <div class="table-wrapper" role="region" tabindex="0"
+           aria-label="App permissions and purposes">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Permission or Feature</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>android.permission.INTERNET</code></td>
+              <td>Advertising and necessary platform communications.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+              <td>Network connectivity checks.</td>
+            </tr>
+            <tr>
+              <td><code>com.google.android.gms.permission.AD_ID</code></td>
+              <td>Advertising identifier access where permitted.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.POST_NOTIFICATIONS</code></td>
+              <td>Displaying user-configured glucose reminders.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.VIBRATE</code></td>
+              <td>Supported notification vibration functionality.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.RECEIVE_BOOT_COMPLETED</code></td>
+              <td>Restoring supported scheduled reminders after reboot.</td>
+            </tr>
+            <tr>
+              <td>Android system file picker</td>
+              <td>JSON backup, restoration, and supported file saving.</td>
+            </tr>
+            <tr>
+              <td>Android sharing</td>
+              <td>User-requested PDF or backup file transfers.</td>
+            </tr>
+            <tr>
+              <td>Home-screen widget functionality</td>
+              <td>Displaying recent records and scheduled reminders.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>These are examples of permissions and features that may be used. Actual permission inclusion depends on the technical configuration of the relevant App version.</p>
+
+      <p>The App is designed to minimize broad storage permissions where Android's system file picker is sufficient.</p>
+
+      <p>Core manual glucose recording functionality does not require access to contacts, call history, text messages, financial accounts, or precise GPS location.</p>
+    </article>
+
+    <!-- 12. SENSITIVE HEALTH INFORMATION -->
+
+    <article class="card" id="en-12">
+      <h2>12. Sensitive Health Information</h2>
+
+      <p>Glucose readings, body weight, measurement dates and times, health-related notes, and related statistics may constitute sensitive information or personal information requiring special protection under applicable laws.</p>
+
+      <h3>12.1 Health Information Processing Purposes</h3>
+      <ul>
+        <li>Storing and displaying health records requested by users.</li>
+        <li>Providing glucose and weight statistics.</li>
+        <li>Displaying user-configured target ranges.</li>
+        <li>Managing measurement schedules and reminders.</li>
+        <li>JSON backup and restoration.</li>
+        <li>Generating PDF reports.</li>
+        <li>Providing home-screen widgets.</li>
+      </ul>
+
+      <h3>12.2 Purpose Limitations for Health Information</h3>
+
+      <div class="notice">
+        <strong>Health Information Protection Principles</strong>
+        <ul>
+          <li>No automatic transmission of health information to a separate Developer-operated server.</li>
+          <li>No direct provision of health information to advertising SDKs.</li>
+          <li>No use of health information for advertising targeting or personalized advertisement selection.</li>
+          <li>No sale or rental of health information.</li>
+          <li>No commercial profiling of users' diseases, disabilities, or health risks.</li>
+          <li>No use for insurance underwriting, premium determination, or credit assessment.</li>
+          <li>No use for employment screening, hiring decisions, or commercial user classification.</li>
+          <li>No provision to pharmaceutical companies, insurers, or advertisers for commercial analysis.</li>
+          <li>No analysis of purchase likelihood for medications or health-related products.</li>
+          <li>No AI model training or commercial data product development.</li>
+          <li>No combination of health information and Google Play Age Signals information to create commercial user profiles.</li>
+        </ul>
+      </div>
+
+      <h3>12.3 Nature of Health Records</h3>
+      <p>Health records in the App are reference data manually entered and managed by users.</p>
+
+      <p>The Developer does not guarantee that these records have been verified by qualified healthcare professionals, and such records do not replace official medical records.</p>
+
+      <p>Users entering another person's health information must have appropriate authority and any consent or lawful basis required by applicable laws.</p>
+    </article>
+
+    <!-- 13. DATA SHARING -->
+
+    <article class="card" id="en-13">
+      <h2>13. Sale, Sharing, and International Data Processing</h2>
+
+      <h3>13.1 Sharing by the Developer</h3>
+      <p>The Developer does not sell or rent user-entered glucose records, body weight, health-related notes, backup files, or reports.</p>
+
+      <p>Such information is not provided to advertisers, data brokers, insurers, pharmaceutical companies, or other third parties for advertising targeting, commercial profiling, or AI model training.</p>
+
+      <h3>13.2 Advertising Provider Processing</h3>
+      <p>Unity, Meta, and related advertising technology partners may independently process or share device, technical, and advertising-related information described in Section 8 according to their respective privacy policies and applicable laws.</p>
+
+      <p>In certain jurisdictions, disclosure of advertising identifiers or similar information may constitute a sale, sharing, or targeted advertising under applicable law. Relevant opt-out or restriction rights may apply.</p>
+
+      <h3>13.3 User-Initiated Sharing</h3>
+      <p>If users independently share JSON backups, PDF reports, or screenshots containing health information with external apps, healthcare professionals, email, messaging applications, or cloud services, those recipients or services may process the information.</p>
+
+      <p>Such user-initiated transfers are distinct from the Developer collecting health information on its own server or selling health information to third parties.</p>
+
+      <h3>13.4 International Data Processing</h3>
+      <p>Unity, Meta, Google, and related global service providers may process relevant technical information outside users' countries of residence.</p>
+
+      <p>Details concerning processing locations, transfer arrangements, retention periods, and safeguards may be available through the respective providers' official privacy resources.</p>
+
+      <p>The Developer does not internationally transmit glucose records, weight, health-related notes, JSON backups, PDF reports, or Google Play Age Signals information for storage on a separate Developer-operated server.</p>
+
+      <p>User-selected external cloud and sharing services may be subject to their own international data processing practices.</p>
+
+      <h3>13.5 Legal Bases for Processing</h3>
+      <p>Depending on information types, processing purposes, and applicable laws, legal bases may include providing requested functionality, compliance with legal obligations, legally permitted legitimate interests, or user consent.</p>
+
+      <p>Where separate consent or a specific lawful basis is required for sensitive health information, those requirements apply. Where prior consent is required, appropriate consent procedures must precede the relevant processing.</p>
+
+      <h3>13.6 Lawful Information Requests</h3>
+      <p>Where necessary to comply with legal obligations, information actually possessed by the Developer may be processed or disclosed to the necessary extent under applicable law.</p>
+    </article>
+
+    <!-- 14. CHILDREN AND AGE SIGNALS -->
+
+    <article class="card" id="en-14">
+      <h2>14. Children's Privacy and Age-Related Safeguards</h2>
+
+      <p>The App is a general-purpose health record management utility and is not specifically directed at children.</p>
+
+      <p>Appropriate supervision by parents, legal guardians, or healthcare professionals may be necessary when minors use health-related functionality.</p>
+
+      <p>Additional safeguards may apply according to the actual target audience, content rating, distribution regions, Google Play policies, and applicable laws.</p>
+
+      <h3>14.1 Google Play Age Signals API</h3>
+      <p>The App may use the Google Play Age Signals API to support legal compliance and age-appropriate App experiences.</p>
+
+      <p>Age ranges, age-related status, and related signals supplied by Google Play are processed locally to the extent necessary for these purposes.</p>
+
+      <p>Signal availability and contents may depend on geographic regions, Google Play account status, platform settings, and applicable laws.</p>
+
+      <p>The Developer does not directly request exact dates of birth, government identification numbers, identity documents, or photographs of identity documents for age confirmation.</p>
+
+      <p>Users' glucose records, body weight, and health-related notes are not used as age confirmation or identity verification materials.</p>
+
+      <h3>14.2 Age Confirmation and Protective Measures</h3>
+
+      <p>The App is designed to apply age-related safeguards for underage users to the extent permitted by applicable laws and platform requirements.</p>
+
+      <p>When an App user is identified as under 18, or required age confirmation cannot be completed, the App is designed to restrict the following while applicable safeguards remain in effect:</p>
+
+      <ul>
+        <li>Application-initiated advertising SDK initialization calls.</li>
+        <li>Banner and interstitial advertisement requests.</li>
+        <li>Banner and interstitial advertisement displays.</li>
+      </ul>
+
+      <p>Necessary safeguards are also designed to apply while age confirmation is pending, when age signals are unavailable, or when an age confirmation error occurs.</p>
+
+      <p>Where Google Play age confirmation is unavailable, self-reported adult confirmation may be requested only where permitted by applicable laws and platform requirements.</p>
+
+      <p>Self-reported confirmation does not replace legally required age verification or parental approval procedures.</p>
+
+      <p>Advertising availability where age confirmation is not required may depend on applicable laws, platform requirements, and the App's protective settings.</p>
+
+      <div class="notice">
+        <strong>Health Recording During Advertising Restrictions</strong>
+        <p>When age confirmation is incomplete or advertising is restricted, glucose recording, record viewing, statistics, reminders, and supported backup and report features are designed to remain available, subject to applicable laws and platform eligibility requirements.</p>
+        <p>These safeguards do not change the App's content rating, legal minimum age, or platform eligibility requirements.</p>
+      </div>
+
+      <h3>14.3 Purpose Limitation of Age Information</h3>
+
+      <div class="notice">
+        <strong>Google Play Age Signals Processing Principles</strong>
+
+        <p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+
+        <p>Age signals are not used as advertising service inputs, advertising targeting criteria, or monetization optimization data.</p>
+
+        <p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+      </div>
+
+      <ul>
+        <li>No direct collection of exact dates of birth, government identification numbers, or identity documents for age confirmation.</li>
+        <li>No transmission of age signals to a separate Developer-operated server.</li>
+        <li>No separate user age database.</li>
+        <li>No direct provision of age signals or age-related status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+        <li>No disclosure of age signals to other third parties except where required by applicable law.</li>
+        <li>No use for advertising targeting or personalized advertisement selection.</li>
+        <li>No use for marketing, tracking, or user profiling.</li>
+        <li>No use for general service analytics, behavioral analytics, or usage statistics.</li>
+        <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+        <li>No commercial optimization of advertisement placement, frequency, or profitability.</li>
+        <li>No sale, rental, or distribution of age information as commercial data products.</li>
+        <li>No combination of age information with glucose readings, body weight, health-related notes, target glucose ranges, or health statistics to create commercial profiles.</li>
+        <li>No commercial analysis of disease likelihood, health risks, disability status, or likelihood of using healthcare services.</li>
+        <li>No analysis of purchase likelihood for medications, supplements, insurance products, or healthcare services.</li>
+        <li>No commercial disclosure to insurers, pharmaceutical companies, healthcare advertisers, or data brokers.</li>
+        <li>No commercial modification or manipulation of glucose records, measurement results, or health statistics.</li>
+        <li>No use of age information to determine appropriate glucose targets, treatment methods, or medication dosage.</li>
+        <li>No AI model training or commercial data product development.</li>
+        <li>No use as proof of legal identity, medical qualifications, patient identity, or parental consent.</li>
+        <li>Processing limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</li>
+      </ul>
+
+      <h3>14.4 Age Confirmation and Privacy Consent</h3>
+      <p>Age confirmation and age-related safeguards are distinct from consent procedures concerning health information or advertising-related personal information processing.</p>
+
+      <p>Confirmation of adult status does not satisfy separate consent requirements for sensitive health information, advertising-related data processing, or authority to process another person's health information.</p>
+
+      <h3>14.5 Parents and Legal Guardians</h3>
+      <p>Parents and legal guardians may use supported Android and Google Play parental controls and access restrictions.</p>
+
+      <p>Concerns regarding improper processing of children's or minors' personal information may be submitted using the Developer contact information in Section 21.</p>
+
+      <p>The Developer will review appropriate protective and deletion measures in accordance with applicable laws and procedures.</p>
+
+      <h3>14.6 Official Privacy Resources</h3>
+      <ul>
+        <li><a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://developer.android.com/google/play/age-signals/overview"
+               target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+      </ul>
+    </article>
+
+    <!-- 15. SECURITY -->
+
+    <article class="card" id="en-15">
+      <h2>15. Security</h2>
+
+      <p>The Developer makes reasonable efforts to minimize unnecessary information processing and permissions and maintain technical and administrative safeguards appropriate to the nature of health information.</p>
+
+      <p>Local data may be managed using Android app-specific storage, access controls, and other supported security mechanisms.</p>
+
+      <p>No electronic storage method, device, software, or network environment can guarantee complete security.</p>
+
+      <h3>15.1 User Protection of Health Information</h3>
+      <ul>
+        <li>Use device screen locks and access restrictions.</li>
+        <li>Maintain current operating system and App updates.</li>
+        <li>Store JSON and PDF files in trusted locations.</li>
+        <li>Review recipients and health information before external sharing.</li>
+        <li>Prevent unauthorized access to health records on shared devices.</li>
+        <li>Appropriately delete unnecessary health records and externally shared files.</li>
+      </ul>
+
+      <p>Local storage alone does not mean that every health record is separately encrypted or that all security risks have been eliminated.</p>
+    </article>
+
+    <!-- 16. DATA LOSS -->
+
+    <article class="card" id="en-16">
+      <h2>16. Data Loss and Availability</h2>
+
+      <p>To the extent permitted by applicable law, the App is provided on an "as is" and "as available" basis.</p>
+
+      <p>Data loss or feature unavailability may occur due to:</p>
+
+      <ul>
+        <li>App uninstallation or clearing App data.</li>
+        <li>Device loss, damage, or storage failure.</li>
+        <li>Technical errors during operating system or App updates.</li>
+        <li>Corrupted or incompatible backup files.</li>
+        <li>Insufficient storage or memory.</li>
+        <li>Notification permission or operating system restrictions.</li>
+        <li>Third-party service interruptions or network connectivity issues.</li>
+      </ul>
+
+      <p>Because the Developer does not operate a separate health record storage server, deleted or lost local health records cannot be directly recovered from a Developer-operated server.</p>
+
+      <p>Users should maintain independent backups of important health records and verify restoration availability.</p>
+    </article>
+
+    <!-- 17. MEDICAL DISCLAIMER -->
+
+    <article class="card" id="en-17">
+      <h2>17. No Medical Reliance</h2>
+
+      <div class="warning">
+        <strong>The App Is Not a Medical Device</strong>
+        <p>Glucose Note is a reference utility for managing manually entered glucose and related health records.</p>
+        <p>The App itself does not measure glucose or medically verify glucose readings.</p>
+        <p>The App is not intended to provide diagnosis, treatment recommendations, prescriptions, insulin dosage calculations, or medical emergency detection.</p>
+      </div>
+
+      <h3>17.1 Measurement and Statistics Limitations</h3>
+      <p>Glucose readings, body weight, statistics, and charts displayed by the App are generated from user-entered information.</p>
+
+      <p>Incorrect entries, measurement equipment errors, unit differences, incorrect measurement times, missing data, or technical errors may result in information that differs from actual health conditions.</p>
+
+      <p>Statistics and charts are reference materials for reviewing records. They do not constitute medical assessments or diagnostic results.</p>
+
+      <h3>17.2 Target Glucose Ranges</h3>
+      <p>Supported target glucose range settings are provided for user record management convenience.</p>
+
+      <p>Appropriate individual glucose targets may vary according to age, medical conditions, pregnancy, treatment circumstances, and other health considerations.</p>
+
+      <p>Users should configure glucose targets according to qualified healthcare guidance and should not change treatment based solely on information displayed by the App.</p>
+
+      <h3>17.3 Medical Decisions and Emergencies</h3>
+      <p>Do not rely on the App for diagnosis, treatment, medication use, insulin administration, or emergency decisions.</p>
+
+      <p>Glucose measurements must be obtained using appropriate measurement equipment. Consult a qualified healthcare professional regarding medical decisions.</p>
+
+      <p>If hypoglycemia, hyperglycemia, or another medical emergency is suspected, seek appropriate medical or emergency assistance without waiting for App reminders or records.</p>
+
+      <p>The App does not replace professional medical instructions, official healthcare records, or medical glucose monitoring systems.</p>
+    </article>
+
+    <!-- 18. INTELLECTUAL PROPERTY -->
+
+    <article class="card" id="en-18">
+      <h2>18. Intellectual Property</h2>
+
+      <p>Rights in independently created software code, interfaces, designs, icons, graphics, and explanatory materials belong to JCraft Studio or their respective lawful rights holders.</p>
+
+      <p>Unauthorized reproduction, redistribution, or commercial use of original materials may infringe intellectual property rights unless permitted by applicable laws or relevant licenses.</p>
+
+      <p>The Developer does not claim separate ownership of user-entered glucose records, body weight, health-related notes, JSON backups, or PDF health reports.</p>
+
+      <p>The Developer does not claim exclusive ownership of general health recording concepts, medical facts, measurement units, or general statistical methods.</p>
+
+      <p>Flutter, Google, Android, Google Play, Unity, Unity LevelPlay, Meta, and other third-party technologies and trademarks remain the property of their respective lawful rights holders and are subject to applicable licenses.</p>
+
+      <h3>18.1 Independent Service and Non-Affiliation</h3>
+      <p>Glucose Note is an independently developed general-purpose health recording utility provided by JCraft Studio.</p>
+
+      <p>Unless expressly stated, the App does not represent and is not officially affiliated with hospitals, healthcare institutions, pharmaceutical companies, insurance companies, glucose meter manufacturers, or government organizations.</p>
+
+      <p>The App does not provide official medical device certification or professional healthcare service certification.</p>
+    </article>
+
+    <!-- 19. LIABILITY -->
+
+    <article class="card" id="en-19">
+      <h2>19. Limitation of Responsibility</h2>
+
+      <p>To the extent permitted by applicable law, the Developer does not guarantee error-free operation on every device, permanent data retention, exact notification delivery, or the accuracy of all records and statistics.</p>
+
+      <p>Responsibility for losses or disputes arising from the following circumstances is determined by applicable law and the specific circumstances involved:</p>
+
+      <ul>
+        <li>Incorrect glucose readings or health information entries.</li>
+        <li>Incorrect interpretation of glucose records or statistics.</li>
+        <li>Medical decisions relying on App information.</li>
+        <li>Delayed or missing reminders or widget updates.</li>
+        <li>Device loss, storage errors, or data loss.</li>
+        <li>Inappropriate disclosure or sharing of backups or PDF reports.</li>
+        <li>Third-party service interruptions or external advertisement content.</li>
+        <li>Other technical errors or usage environment limitations.</li>
+      </ul>
+
+      <p>Nothing in this Privacy Policy excludes or restricts Developer liability, privacy protection obligations, or mandatory user rights that cannot lawfully be restricted or excluded.</p>
+    </article>
+
+    <!-- 20. POLICY CHANGES -->
+
+    <article class="card" id="en-20">
+      <h2>20. Changes to This Privacy Policy</h2>
+
+      <p>This Privacy Policy may be updated to reflect changes including:</p>
+
+      <ul>
+        <li>Applicable privacy and health information laws.</li>
+        <li>Google Play policies and platform requirements.</li>
+        <li>Glucose and health record management features.</li>
+        <li>JSON backup, PDF report, and file handling practices.</li>
+        <li>Notifications and home-screen widget functionality.</li>
+        <li>Advertising SDKs, networks, and formats.</li>
+        <li>Age-related information processing and safeguards.</li>
+        <li>App permissions and external service configurations.</li>
+      </ul>
+
+      <p>Updated versions will be published on this webpage with a revised last-updated date. Material changes will involve appropriate additional notice or consent procedures where required by applicable laws.</p>
+
+      <p>If future versions introduce user accounts, cloud health record storage, external healthcare integration, automatic glucose measurement device integration, or additional information processing, this Privacy Policy will be reviewed and updated to reflect actual practices.</p>
+
+      <p>Google Play Data safety disclosures and health-related App declarations will also be reviewed and updated when actual data processing, advertising SDK configurations, or permissions change.</p>
+
+      <div class="service-box">
+        <strong>Revision History</strong>
+        <p>Original Effective Date: November 9, 2026</p>
+        <p>Previous Update: November 9, 2026</p>
+        <p><strong>Last Updated: December 7, 2026</strong></p>
+      </div>
+
+      <p>This revision reflects the Unity LevelPlay and Meta Audience Network advertising configuration, Google Play Age Signals API, sensitive health information protection, backup and report security, data deletion, and applicable privacy rights.</p>
+    </article>
+
+    <!-- 21. CONTACT -->
+
+    <article class="card" id="en-21">
+      <h2>21. Developer and Contact Information</h2>
+
+      <div class="service-box">
+        <strong>Developer Information</strong>
+        <p>Developer: JCraft Studio</p>
+        <p>Application: Glucose Note</p>
+        <p>For privacy inquiries, exercise of privacy rights, or deletion requests, please use the Developer contact information published on the App's official Google Play Store listing.</p>
+        <p>Google Play Store → Glucose Note App Listing → App Support or Developer Contact</p>
+      </div>
+
+      <p>Contact information, inquiry contents, and attachments voluntarily provided by users may be processed for the scope and duration necessary to respond to inquiries and comply with applicable legal obligations.</p>
+
+      <p>Information voluntarily provided through contact channels is distinct from ordinary local health record processing within the App and is not used for advertising targeting, health condition profiling, commercial analysis, or AI model training.</p>
+
+      <div class="warning">
+        <strong>Health Privacy Precautions When Contacting the Developer</strong>
+        <p>Users should avoid unnecessarily sending actual glucose records, medical records, prescriptions, government identification numbers, health insurance information, or other sensitive health information.</p>
+        <p>When reporting technical issues, users are encouraged to use fictional glucose records and screenshots with personal information removed.</p>
+        <p>The Developer contact channel is intended for App functionality and privacy-related inquiries. It does not provide medical consultations, diagnosis, prescriptions, or emergency medical services.</p>
+      </div>
+
+      <p class="small">This Privacy Policy does not restrict users' privacy rights guaranteed by applicable laws.</p>
+
+      <a href="#top" class="top-link">Back to top</a>
+    </article>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+    <p><strong>JCraft Studio</strong></p>
+    <p>Glucose Note / 혈당노트</p>
+    <p>Privacy Policy / 개인정보처리방침</p>
+    <p>Effective Date / 최초 시행일: 2026-11-09</p>
+    <p>Last Updated / 최종 수정일: 2026-12-07</p>
+    <p>
+      &copy; <span id="current-year">2026</span>
+      JCraft Studio. All rights reserved.
+    </p>
+    <a href="#top" class="top-link"
+       data-ko="맨 위로 이동"
+       data-en="Back to top">
+      맨 위로 이동
+    </a>
+  </footer>
+
 </main>
+
+<!-- LANGUAGE SWITCHING -->
+
+<script>
+(function () {
+  "use strict";
+
+  const storageKey = "glucose-note-privacy-language";
+  const languages = ["ko", "en"];
+
+  const sections = {
+    ko: document.getElementById("korean"),
+    en: document.getElementById("english")
+  };
+
+  const buttons = {
+    ko: document.getElementById("btn-ko"),
+    en: document.getElementById("btn-en")
+  };
+
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function resolveInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    try {
+      const savedLanguage = localStorage.getItem(storageKey);
+
+      if (languages.includes(savedLanguage)) {
+        return savedLanguage;
+      }
+    } catch (error) {
+      // Browser storage may be unavailable.
+    }
+
+    const browserLanguage = (
+      navigator.language || "en"
+    ).toLowerCase();
+
+    return browserLanguage.startsWith("ko")
+      ? "ko"
+      : "en";
+  }
+
+  function selectLanguage(language, savePreference) {
+    const selectedLanguage = languages.includes(language)
+      ? language
+      : "ko";
+
+    document.documentElement.lang = selectedLanguage;
+
+    languages.forEach(function (key) {
+      const active = key === selectedLanguage;
+
+      sections[key].hidden = !active;
+
+      buttons[key].classList.toggle(
+        "active",
+        active
+      );
+
+      if (active) {
+        buttons[key].setAttribute(
+          "aria-current",
+          "true"
+        );
+      } else {
+        buttons[key].removeAttribute(
+          "aria-current"
+        );
+      }
+    });
+
+    document.querySelectorAll("[data-ko][data-en]")
+      .forEach(function (element) {
+        const translation =
+          element.dataset[selectedLanguage];
+
+        if (translation) {
+          element.textContent = translation;
+        }
+      });
+
+    document.title = selectedLanguage === "ko"
+      ? "개인정보처리방침 | 혈당노트"
+      : "Privacy Policy | Glucose Note";
+
+    if (savePreference) {
+      try {
+        localStorage.setItem(
+          storageKey,
+          selectedLanguage
+        );
+      } catch (error) {
+        // Language switching remains available.
+      }
+    }
+  }
+
+  function changeLanguage(event, language) {
+    event.preventDefault();
+
+    selectLanguage(language, true);
+
+    const hash = language === "ko"
+      ? "#korean"
+      : "#english";
+
+    try {
+      history.replaceState(
+        null,
+        "",
+        hash
+      );
+    } catch (error) {
+      window.location.hash = hash;
+    }
+  }
+
+  buttons.ko.addEventListener(
+    "click",
+    function (event) {
+      changeLanguage(event, "ko");
+    }
+  );
+
+  buttons.en.addEventListener(
+    "click",
+    function (event) {
+      changeLanguage(event, "en");
+    }
+  );
+
+  function scrollToHashTarget() {
+    const hash = window.location.hash
+      .replace(/^#/, "");
+
+    let targetId = hash;
+
+    if (hash === "ko") {
+      targetId = "korean";
+    }
+
+    if (hash === "en") {
+      targetId = "english";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target && languageFromHash()) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  window.addEventListener(
+    "hashchange",
+    function () {
+      const language = languageFromHash();
+
+      if (language) {
+        selectLanguage(language, false);
+        scrollToHashTarget();
+      }
+    }
+  );
+
+  const yearElement =
+    document.getElementById("current-year");
+
+  if (yearElement) {
+    yearElement.textContent =
+      new Date().getFullYear();
+  }
+
+  selectLanguage(
+    resolveInitialLanguage(),
+    false
+  );
+
+  scrollToHashTarget();
+})();
+</script>
+
 </body>
 </html>
