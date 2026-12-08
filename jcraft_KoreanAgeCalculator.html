@@ -1,1464 +1,2245 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1">
-  <meta name="robots" content="index,follow">
-  <meta name="description"
-        content="Privacy Policy for Korean Age Calculator by JCraft Studio">
-  <title>Privacy Policy | Korean Age Calculator</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="description" content="Privacy Policy for Korean Age Calculator by JCraft Studio.">
+<meta name="theme-color" content="#f6f1e8">
+<title>Privacy Policy | Korean Age Calculator | JCraft Studio</title>
 
-  <style>
-    :root {
-      --bg: #f6f1e8;
-      --card: #ffffff;
-      --ink: #1f1f1f;
-      --muted: #666666;
-      --border: rgba(0,0,0,.08);
-      --accent: #6b5b4a;
-    }
+<style>
+:root {
+  --bg: #f6f1e8;
+  --card: #ffffff;
+  --ink: #1f1f1f;
+  --muted: #666666;
+  --border: rgba(0,0,0,.09);
+  --accent: #6b5b4a;
+  --accent-dark: #514336;
+  --soft: #f9f7f3;
+  --notice: #f2ece2;
+  --warning: #fff8eb;
+  --warning-border: #ead5ac;
+  --shadow: 0 5px 20px rgba(65,49,30,.04);
+}
 
-    * {
-      box-sizing: border-box;
-    }
+* { box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 170px;
+}
 
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system,
-        "Segoe UI", Roboto, Arial,
-        "Noto Sans", "Apple SD Gothic Neo",
-        "Malgun Gothic", sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      overflow-wrap: break-word;
-    }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI",
+    Roboto, Arial, "Noto Sans", "Apple SD Gothic Neo",
+    "Malgun Gothic", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
 
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      backdrop-filter: blur(8px);
-      background: rgba(246,241,232,.92);
-      border-bottom: 1px solid var(--border);
-    }
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(12px);
+  background: rgba(246,241,232,.96);
+  border-bottom: 1px solid var(--border);
+}
 
-    .wrap {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 18px 16px;
-    }
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 18px 16px;
+}
 
-    .top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
 
-    h1 {
-      font-size: 18px;
-      margin: 0;
-      font-weight: 900;
-    }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
 
-    .sub {
-      margin: 6px 0 0;
-      color: var(--muted);
-      font-size: 12px;
-    }
+.logo {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 800;
+}
 
-    .lang {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
+h1 {
+  font-size: 21px;
+  margin: 0;
+  font-weight: 850;
+  line-height: 1.4;
+  color: var(--accent-dark);
+}
 
-    .btn {
-      appearance: none;
-      border: 1px solid var(--border);
-      background: #fff;
-      border-radius: 999px;
-      padding: 8px 12px;
-      cursor: pointer;
-      font-weight: 800;
-      font-size: 13px;
-      color: var(--ink);
-    }
+.sub {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
 
-    .btn[aria-pressed="true"] {
-      border-color: rgba(107,91,74,.35);
-      background: rgba(107,91,74,.12);
-      color: var(--accent);
-    }
+.lang {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
 
-    .btn:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
-    }
+.btn {
+  appearance: none;
+  min-height: 42px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 8px 13px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 750;
+  font-size: 13px;
+  color: var(--ink);
+}
 
-    main {
-      padding: 16px 0 40px;
-    }
+.btn[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
 
-    .card {
-      background: rgba(255,255,255,.9);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 18px;
-      margin: 12px 0;
-    }
+.btn:hover {
+  filter: brightness(.97);
+}
 
-    h2 {
-      font-size: 17px;
-      margin: 0 0 12px;
-      font-weight: 900;
-    }
+.btn:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
 
-    h3 {
-      font-size: 14px;
-      margin: 18px 0 8px;
-      font-weight: 900;
-    }
+main.wrap {
+  padding-top: 10px;
+  padding-bottom: 40px;
+}
 
-    p, li {
-      font-size: 14px;
-    }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  margin: 15px 0;
+  box-shadow: var(--shadow);
+}
 
-    p {
-      margin: 10px 0;
-    }
+h2 {
+  font-size: 19px;
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  font-weight: 850;
+  color: var(--accent-dark);
+  line-height: 1.4;
+}
 
-    ul {
-      margin: 8px 0;
-      padding-left: 22px;
-    }
+h3 {
+  font-size: 16px;
+  margin: 22px 0 9px;
+  font-weight: 800;
+  color: var(--accent);
+}
 
-    li {
-      margin-bottom: 8px;
-    }
+p, li { font-size: 15px; }
+p { margin: 10px 0; }
+ul, ol { margin: 10px 0; padding-left: 23px; }
+li { margin-bottom: 7px; }
 
-    .note {
-      color: var(--muted);
-      font-size: 12px;
-      margin-top: 10px;
-    }
+.note {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 12px;
+}
 
-    .service-box {
-      margin-top: 14px;
-      padding: 14px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: #f9f7f3;
-    }
+.notice, .warning, .service-box {
+  margin: 15px 0;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
 
-    .service-box p {
-      margin: 6px 0;
-    }
+.notice { background: var(--notice); }
+.service-box { background: var(--soft); }
 
-    .pill {
-      display: inline-block;
-      padding: 3px 8px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: #fff;
-      font-size: 12px;
-      color: var(--muted);
-      margin-left: 8px;
-    }
+.warning {
+  background: var(--warning);
+  border-color: var(--warning-border);
+  color: #78531e;
+}
 
-    a {
-      color: var(--accent);
-      overflow-wrap: anywhere;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
+.notice > strong,
+.warning > strong,
+.service-box > strong {
+  display: block;
+  margin-bottom: 8px;
+}
 
-    footer {
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 12px;
-      padding: 18px 0 28px;
-    }
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
 
-    .mono {
-      font-family: ui-monospace, SFMono-Regular,
-        Menlo, Consolas, monospace;
-      font-size: 12px;
-    }
+.service-box p { margin: 7px 0; }
 
-    [hidden] {
-      display: none !important;
-    }
+.toc {
+  columns: 2;
+  column-gap: 30px;
+}
 
-    @media (max-width: 600px) {
-      .wrap {
-        padding: 14px;
-      }
+.toc li { break-inside: avoid; }
 
-      .card {
-        padding: 16px;
-        border-radius: 14px;
-      }
+a {
+  color: var(--accent-dark);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 
-      .btn {
-        padding: 8px 10px;
-        font-size: 12px;
-      }
-    }
-  </style>
+a:hover { text-decoration: none; }
+
+code {
+  font-family: ui-monospace, SFMono-Regular,
+    Menlo, Consolas, monospace;
+  font-size: 12px;
+  padding: 2px 5px;
+  background: var(--soft);
+  border-radius: 5px;
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+  padding: 24px 0 28px;
+  margin-top: 25px;
+  text-align: center;
+}
+
+footer p {
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+[hidden] { display: none !important; }
+
+@media (max-width: 600px) {
+  html { scroll-padding-top: 220px; }
+  .wrap { padding: 12px; }
+  .card { padding: 18px 15px; border-radius: 14px; }
+  .logo { width: 42px; height: 42px; }
+  h1 { font-size: 18px; }
+  h2 { font-size: 17px; }
+  h3 { font-size: 15px; }
+  p, li { font-size: 14px; }
+  .lang { gap: 5px; margin-top: 10px; }
+  .btn { padding: 7px 11px; font-size: 12px; }
+  .toc { columns: 1; }
+  .notice, .warning, .service-box { padding: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  body { background: #ffffff; }
+  header { position: static; background: #ffffff; }
+  .wrap { max-width: none; padding: 0; }
+  .card { border: 0; padding: 0; box-shadow: none; }
+  .lang, .logo, .toc-card, .top-link { display: none; }
+  h2, h3 { break-after: avoid; }
+}
+</style>
 </head>
 
-<body>
+<body id="top">
 
 <header>
-  <div class="wrap">
-    <div class="top">
+<div class="wrap">
+  <div class="top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">365</div>
       <div>
-        <h1>
-          Privacy Policy
-          <span class="pill">Korean Age Calculator</span>
-        </h1>
-        <div class="sub">
-          JCraft Studio · Last updated: 2026-11-09
-        </div>
+        <h1 id="page-title">Privacy Policy</h1>
+        <div class="sub">Korean Age Calculator · JCraft Studio</div>
+        <div class="sub" id="updated-label">Last updated: 2026-12-08</div>
       </div>
-
-      <nav class="lang" aria-label="Language switch">
-        <button class="btn" id="btnKo"
-                type="button" aria-pressed="false">
-          한국어
-        </button>
-        <button class="btn" id="btnEn"
-                type="button" aria-pressed="true">
-          English
-        </button>
-        <button class="btn" id="btnEs"
-                type="button" aria-pressed="false">
-          Español
-        </button>
-        <button class="btn" id="btnPt"
-                type="button" aria-pressed="false">
-          Português
-        </button>
-        <button class="btn" id="btnId"
-                type="button" aria-pressed="false">
-          Bahasa
-        </button>
-        <button class="btn" id="btnEnIn"
-                type="button" aria-pressed="false">
-          English (IN)
-        </button>
-      </nav>
     </div>
   </div>
+
+  <nav class="lang" id="language-nav"
+       aria-label="Language selection" hidden>
+    <button class="btn" id="btnKo" type="button"
+            aria-controls="ko" aria-pressed="false">한국어</button>
+    <button class="btn" id="btnEn" type="button"
+            aria-controls="en" aria-pressed="false">English</button>
+    <button class="btn" id="btnEs" type="button"
+            aria-controls="es" aria-pressed="false">Español</button>
+    <button class="btn" id="btnPt" type="button"
+            aria-controls="pt" aria-pressed="false">Português</button>
+    <button class="btn" id="btnId" type="button"
+            aria-controls="id" aria-pressed="false">Bahasa Indonesia</button>
+    <button class="btn" id="btnEnIn" type="button"
+            aria-controls="en-in" aria-pressed="false">English (IN)</button>
+  </nav>
+</div>
 </header>
 
 <main class="wrap">
 
-  <!-- =================================== -->
-  <!-- KOREAN -->
-  <!-- =================================== -->
-
-  <section id="ko" lang="ko" hidden>
-
-    <div class="card">
-      <h2>개요</h2>
-      <p>
-        본 개인정보처리방침은 JCraft Studio가
-        제공하는 Korean Age Calculator
-        (이하 "앱")의 정보 처리 방식을 설명합니다.
-      </p>
-      <p>
-        본 앱은 입력한 생년월일을 바탕으로
-        만나이, 연나이 및 관련 정보를
-        계산하는 유틸리티 앱입니다.
-      </p>
-      <p class="note">
-        개발자 연락처는 Google Play 스토어의
-        해당 앱 등록정보를 참고해 주세요.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>1. 수집 및 처리하는 정보</h2>
-      <p>
-        본 앱은 회원가입이나 로그인을
-        요구하지 않습니다.
-      </p>
-
-      <h3>1.1 사용자 입력 정보</h3>
-      <p>
-        저장 및 즐겨찾기 기능을 사용하는 경우
-        다음 정보가 기기에 저장될 수 있습니다.
-      </p>
-      <ul>
-        <li>이름 또는 별칭</li>
-        <li>생년월일(양력 기준)</li>
-        <li>즐겨찾기 및 정렬 설정</li>
-        <li>앱 언어 및 환경설정</li>
-      </ul>
-      <p>
-        해당 정보는 앱 기능 제공을 위해
-        사용자 기기 내부에 저장되며,
-        개발자 운영 서버로 전송하지 않습니다.
-      </p>
-
-      <h3>1.2 광고 관련 정보</h3>
-      <p>
-        본 앱은 Unity LevelPlay 광고
-        미디에이션 플랫폼과 Unity Ads를
-        통해 배너 및 전면 광고를
-        제공할 수 있습니다.
-      </p>
-      <p>
-        Unity 및 관련 광고 제공업체는
-        다음 정보를 처리할 수 있습니다.
-      </p>
-      <ul>
-        <li>Android 광고 ID 등 광고 식별자</li>
-        <li>IP 주소 및 네트워크 관련 정보</li>
-        <li>기기 모델 및 운영체제 정보</li>
-        <li>앱 식별 정보 및 앱 버전</li>
-        <li>광고 요청, 노출, 클릭 및 상호작용 정보</li>
-        <li>광고 성과 측정 및 부정행위 방지 정보</li>
-        <li>기술적 오류 및 진단 정보</li>
-      </ul>
-      <p>
-        IP 주소는 대략적인 지역을
-        추정하는 데 사용될 수 있습니다.
-        실제 처리 항목은 SDK 구성,
-        기기 설정, 이용 지역 및
-        개인정보 보호 선택에 따라 달라질 수 있습니다.
-      </p>
-
-      <h3>1.3 진단 정보</h3>
-      <p>
-        앱의 안정성 및 오류 분석을 위해
-        Android 또는 앱 배포 플랫폼의
-        진단 기능이 사용될 수 있습니다.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>2. 정보 이용 목적</h2>
-      <ul>
-        <li>생년월일 기반 만나이 및 연나이 계산</li>
-        <li>저장된 인물 목록 및 즐겨찾기 제공</li>
-        <li>앱 설정 유지</li>
-        <li>광고 제공 및 성과 측정</li>
-        <li>광고 부정행위 방지 및 보안 유지</li>
-        <li>오류 분석 및 서비스 안정성 개선</li>
-      </ul>
-      <p class="note">
-        띠(12지)는 출생 연도를 기준으로
-        계산하며 음력 설 날짜를 기준으로 하지 않습니다.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>3. 제3자 제공 및 공유</h2>
-      <p>
-        개발자는 사용자가 저장한 이름,
-        생년월일 및 즐겨찾기 정보를
-        광고 제공업체에 의도적으로
-        전달하거나 판매하지 않습니다.
-      </p>
-      <p>
-        다만 Unity LevelPlay와 Unity Ads 및
-        관련 광고 파트너는 광고 제공,
-        성과 측정 및 부정행위 방지를 위해
-        광고 식별자와 기기 관련 정보를
-        처리하거나 공유할 수 있습니다.
-      </p>
-      <p>
-        제3자 데이터 처리는 해당 제공업체의
-        개인정보처리방침 및 적용 법률을 따릅니다.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>4. 로컬 저장 및 삭제</h2>
-      <p>
-        이름, 생년월일, 즐겨찾기 및 앱 설정은
-        기기 내부에 저장됩니다.
-      </p>
-      <p>
-        사용자는 앱에서 제공하는 삭제 기능을
-        통해 저장된 항목을 삭제할 수 있습니다.
-        앱 데이터를 초기화하거나 앱을 삭제하면
-        일반적으로 앱 전용 데이터가 제거됩니다.
-      </p>
-      <p>
-        단, Android 백업 및 복원 설정에 따라
-        일부 데이터가 복원될 수 있습니다.
-      </p>
-      <p>
-        광고 서비스에서 처리하는 데이터의
-        보관 및 삭제는 해당 업체의 정책에 따릅니다.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>5. 아동의 개인정보</h2>
-      <p>
-        본 앱은 아동을 주요 대상으로
-        설계된 서비스가 아닙니다.
-        기본 기능을 이용하기 위해
-        회원가입이나 개인정보 제출을
-        요구하지 않습니다.
-      </p>
-      <p>
-        광고 관련 데이터는 관련 법률과
-        광고 제공업체의 정책에 따라
-        처리될 수 있습니다.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>6. 사용자 선택권</h2>
-      <ul>
-        <li>앱 내 저장 기록 및 즐겨찾기 삭제</li>
-        <li>앱 데이터 초기화 또는 앱 제거</li>
-        <li>기기 광고 ID 설정 및 개인정보 설정 관리</li>
-        <li>관련 법률에 따른 개인정보 권리 행사</li>
-      </ul>
-      <p>
-        사용자는 Android 버전에 따라
-        광고 ID를 재설정하거나 삭제할 수 있습니다.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>7. 제3자 서비스</h2>
-      <ul>
-        <li>
-          <strong>Unity LevelPlay:</strong>
-          광고 미디에이션 및 관리
-        </li>
-        <li>
-          <strong>Unity Ads:</strong>
-          광고 제공 및 성과 측정
-        </li>
-        <li>
-          <strong>Google Play:</strong>
-          앱 배포 및 관련 플랫폼 서비스
-        </li>
-      </ul>
-
-      <div class="service-box">
-        <p><strong>Unity 개인정보처리방침</strong></p>
-        <p>
-          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-             target="_blank" rel="noopener noreferrer">
-            Unity Game Player and App User Privacy Policy
-          </a>
-        </p>
-        <p><strong>Google 개인정보처리방침</strong></p>
-        <p>
-          <a href="https://policies.google.com/privacy"
-             target="_blank" rel="noopener noreferrer">
-            Google Privacy Policy
-          </a>
-        </p>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>8. 개인정보처리방침 변경</h2>
-      <p>
-        본 방침은 법률, 앱 기능, 광고 서비스 또는
-        Google Play 정책 변경에 따라
-        수정될 수 있습니다.
-        변경사항은 본 페이지에 게시됩니다.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>9. 개발자 및 문의</h2>
-      <p><strong>개발자: JCraft Studio</strong></p>
-      <p>
-        개인정보 관련 문의는
-        Google Play 스토어에 표시된
-        개발자 연락처를 이용해 주세요.
-      </p>
-      <p class="note">
-        시행일: 2026-11-09<br>
-        최종 수정일: 2026-11-09
-      </p>
-    </div>
-
-  </section>
-
-  <!-- =================================== -->
-  <!-- ENGLISH -->
-  <!-- =================================== -->
-
-  <section id="en" lang="en" hidden>
-
-    <div class="card">
-      <h2>Overview</h2>
-      <p>
-        This Privacy Policy explains how
-        <strong>Korean Age Calculator</strong>
-        ("the App"), provided by JCraft Studio,
-        handles information.
-      </p>
-      <p>
-        The App calculates international age,
-        Korean year-age, and related information
-        based on the date of birth entered.
-      </p>
-      <p class="note">
-        Developer contact information is available
-        on the App's Google Play Store listing.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>1. Information We Process</h2>
-      <p>No account sign-in is required.</p>
-
-      <h3>1.1 User-entered information</h3>
-      <ul>
-        <li>Names or nicknames</li>
-        <li>Dates of birth (Gregorian calendar)</li>
-        <li>Favorites and sorting preferences</li>
-        <li>Language and App settings</li>
-      </ul>
-      <p>
-        Saved information is stored locally
-        on the user's device and is not
-        transmitted to a developer-operated server.
-      </p>
-
-      <h3>1.2 Advertising information</h3>
-      <p>
-        The App uses
-        <strong>Unity LevelPlay</strong>
-        advertising mediation and
-        <strong>Unity Ads</strong>
-        for banner and interstitial advertising.
-      </p>
-      <p>
-        Unity and related advertising providers
-        may process:
-      </p>
-      <ul>
-        <li>Android Advertising ID or similar identifiers</li>
-        <li>IP address and network information</li>
-        <li>Device model and operating system</li>
-        <li>App identifier and version</li>
-        <li>Ad requests, impressions, clicks and interactions</li>
-        <li>Ad measurement and fraud-prevention information</li>
-        <li>Technical diagnostics and errors</li>
-      </ul>
-      <p>
-        IP addresses may be used to estimate
-        approximate location. Actual processing
-        depends on SDK configuration,
-        device settings, privacy choices,
-        location, and applicable laws.
-      </p>
-
-      <h3>1.3 Diagnostics</h3>
-      <p>
-        Basic diagnostic features provided
-        by Android or the distribution platform
-        may be used to improve App stability.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>2. How Information Is Used</h2>
-      <ul>
-        <li>Calculate international and Korean year-age</li>
-        <li>Display saved people and favorites</li>
-        <li>Maintain App preferences</li>
-        <li>Display and measure advertisements</li>
-        <li>Prevent advertising fraud</li>
-        <li>Improve reliability and diagnose errors</li>
-      </ul>
-      <p class="note">
-        Zodiac animals are calculated by birth year,
-        not lunar new year cutoffs.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>3. Sharing of Information</h2>
-      <p>
-        The Developer does not intentionally
-        transmit or sell users' locally
-        stored names, birth dates,
-        or favorites to advertising providers.
-      </p>
-      <p>
-        However, Unity LevelPlay,
-        Unity Ads, and related advertising
-        partners may process or share
-        device identifiers and
-        advertising-related information.
-      </p>
-      <p>
-        Such processing is governed by
-        their privacy policies and applicable laws.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>4. Local Storage and Deletion</h2>
-      <p>
-        Saved names, birth dates,
-        favorites, and settings are
-        stored locally on the device.
-      </p>
-      <p>
-        Users may delete records
-        using available in-App features.
-        Clearing App data or uninstalling
-        generally removes App-specific data.
-      </p>
-      <p>
-        Some data may be restored through
-        Android backup and restore features.
-        Advertising-related information
-        is retained under provider policies.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>5. Children's Privacy</h2>
-      <p>
-        The App is not primarily directed
-        to children and does not require
-        account registration or submission
-        of personal information
-        for its core features.
-      </p>
-      <p>
-        Advertising-related processing is
-        subject to applicable laws
-        and provider privacy policies.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>6. Your Choices</h2>
-      <ul>
-        <li>Delete saved entries and favorites</li>
-        <li>Clear App data or uninstall the App</li>
-        <li>Manage advertising ID and privacy settings</li>
-        <li>Exercise applicable privacy rights</li>
-      </ul>
-      <p>
-        Advertising IDs may be reset
-        or deleted depending on Android version.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>7. Third-Party Services</h2>
-      <ul>
-        <li>Unity LevelPlay — Advertising mediation</li>
-        <li>Unity Ads — Ad delivery and measurement</li>
-        <li>Google Play — App distribution</li>
-      </ul>
-      <div class="service-box">
-        <p>
-          <strong>Unity Privacy Policy</strong><br>
-          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-             target="_blank" rel="noopener noreferrer">
-            Unity Game Player and App User Privacy Policy
-          </a>
-        </p>
-        <p>
-          <strong>Google Privacy Policy</strong><br>
-          <a href="https://policies.google.com/privacy"
-             target="_blank" rel="noopener noreferrer">
-            Google Privacy Policy
-          </a>
-        </p>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>8. Changes to This Policy</h2>
-      <p>
-        This policy may change due to updates
-        in App functionality, advertising,
-        applicable laws, or platform policies.
-        Material changes will be posted here.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>9. Contact</h2>
-      <p><strong>Developer: JCraft Studio</strong></p>
-      <p>
-        For privacy inquiries, refer to
-        the developer contact details
-        on the Google Play listing.
-      </p>
-      <p class="note">
-        Effective Date: 2026-11-09<br>
-        Last Updated: 2026-11-09
-      </p>
-    </div>
-
-  </section>
-
-  <!-- =================================== -->
-  <!-- ENGLISH (INDIA) -->
-  <!-- =================================== -->
-
-  <section id="en-in" lang="en-IN" hidden>
-
-    <div class="card">
-      <h2>Overview</h2>
-      <p>
-        This Privacy Policy explains how
-        <strong>Korean Age Calculator</strong>
-        ("the App") by JCraft Studio
-        processes information.
-      </p>
-      <p>
-        No account sign-in is required.
-        Developer contact details are
-        available on the Google Play listing.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>1. Information We Process</h2>
-      <h3>1.1 Information saved on your device</h3>
-      <ul>
-        <li>Names or nicknames (optional)</li>
-        <li>Dates of birth (Gregorian calendar)</li>
-        <li>Favourites and sorting preferences</li>
-        <li>Language and App settings</li>
-      </ul>
-      <p>
-        Saved information remains on the device
-        and is not sent to the Developer's server.
-      </p>
-
-      <h3>1.2 Advertising information</h3>
-      <p>
-        The App uses Unity LevelPlay
-        and Unity Ads for banner and
-        interstitial advertisements.
-      </p>
-      <p>
-        Advertising providers may process
-        the Android Advertising ID,
-        IP address, device and OS information,
-        App identifiers, ad impressions,
-        clicks, interactions, and diagnostic
-        data for advertising measurement
-        and fraud prevention.
-      </p>
-      <p>
-        IP addresses may indicate an
-        approximate location.
-        Processing varies by SDK settings,
-        region, privacy choices,
-        and applicable laws.
-      </p>
-
-      <h3>1.3 Diagnostics</h3>
-      <p>
-        Android or platform diagnostic
-        information may be used
-        to improve App reliability.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>2. How Information Is Used</h2>
-      <ul>
-        <li>Calculate international age and Korean year-age</li>
-        <li>Display saved people and favourites</li>
-        <li>Maintain App preferences</li>
-        <li>Deliver and measure advertisements</li>
-        <li>Prevent invalid advertising activity</li>
-        <li>Diagnose technical issues</li>
-      </ul>
-      <p class="note">
-        Zodiac is calculated by birth year,
-        not lunar new year cutoffs.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>3. Sharing and Storage</h2>
-      <p>
-        The Developer does not sell or
-        intentionally share locally saved
-        names and birth dates with advertisers.
-        These records are stored on the device.
-      </p>
-      <p>
-        Unity and related advertising partners
-        may process and share advertising
-        identifiers and device information
-        under their privacy policies.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>4. Retention and Deletion</h2>
-      <p>
-        Users can remove saved items
-        inside the App. Uninstalling or
-        clearing App data generally removes
-        local records, subject to
-        device backup and restoration.
-      </p>
-      <p>
-        Advertising information is retained
-        and deleted under providers' policies.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>5. Children and Your Choices</h2>
-      <p>
-        The App is not primarily directed
-        to children. You may manage
-        Android advertising privacy settings
-        and exercise applicable legal rights.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>6. Third-Party Services</h2>
-      <p>
-        Unity LevelPlay, Unity Ads,
-        and Google Play services may
-        process information under
-        their respective policies.
-      </p>
-      <p>
-        Unity:
-        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank" rel="noopener noreferrer">
-          Unity Privacy Policy
-        </a>
-      </p>
-      <p>
-        Google:
-        <a href="https://policies.google.com/privacy"
-           target="_blank" rel="noopener noreferrer">
-          Google Privacy Policy
-        </a>
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>7. Changes and Contact</h2>
-      <p>
-        Updates will be published on this page.
-        For developer contact information,
-        refer to the App's Google Play listing.
-      </p>
-      <p class="note">
-        Effective Date: 2026-11-09
-      </p>
-    </div>
-
-  </section>
-
-  <!-- =================================== -->
-  <!-- ESPAÑOL -->
-  <!-- =================================== -->
-
-  <section id="es" lang="es" hidden>
-
-    <div class="card">
-      <h2>Resumen</h2>
-      <p>
-        Esta Política de Privacidad explica
-        cómo <strong>Korean Age Calculator</strong>,
-        de JCraft Studio, trata la información.
-        No se requiere crear una cuenta.
-      </p>
-      <p class="note">
-        Los datos de contacto del desarrollador
-        están disponibles en Google Play.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>1. Información tratada</h2>
-      <h3>1.1 Datos guardados en el dispositivo</h3>
-      <ul>
-        <li>Nombre o apodo (opcional)</li>
-        <li>Fecha de nacimiento (calendario gregoriano)</li>
-        <li>Favoritos y preferencias de ordenación</li>
-        <li>Idioma y configuración de la aplicación</li>
-      </ul>
-      <p>
-        Los datos se almacenan localmente
-        y no se envían a un servidor
-        operado por el desarrollador.
-      </p>
-
-      <h3>1.2 Datos publicitarios</h3>
-      <p>
-        La aplicación utiliza Unity LevelPlay
-        y Unity Ads para mostrar anuncios
-        de banner e intersticiales.
-      </p>
-      <p>
-        Los proveedores publicitarios
-        pueden tratar identificadores
-        publicitarios de Android,
-        direcciones IP, información
-        del dispositivo y del sistema operativo,
-        identificadores de la aplicación,
-        impresiones, clics, interacciones
-        y datos de diagnóstico.
-      </p>
-      <p>
-        Estos datos pueden utilizarse
-        para mostrar y medir anuncios,
-        prevenir fraudes y mantener
-        la seguridad del servicio.
-        La dirección IP puede permitir
-        estimar una ubicación aproximada.
-      </p>
-      <p>
-        El tratamiento depende de la
-        configuración del SDK, la región,
-        las opciones de privacidad
-        y la legislación aplicable.
-      </p>
-
-      <h3>1.3 Diagnósticos</h3>
-      <p>
-        Se pueden utilizar diagnósticos
-        básicos de Android o de la plataforma
-        para mejorar la estabilidad.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>2. Finalidades del tratamiento</h2>
-      <ul>
-        <li>Calcular la edad internacional y coreana</li>
-        <li>Mostrar personas guardadas y favoritos</li>
-        <li>Mantener la configuración</li>
-        <li>Mostrar y medir anuncios</li>
-        <li>Prevenir el fraude publicitario</li>
-        <li>Mejorar la estabilidad</li>
-      </ul>
-      <p class="note">
-        El signo del zodiaco chino se calcula
-        por el año de nacimiento,
-        no por el año nuevo lunar.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>3. Compartición de información</h2>
-      <p>
-        El desarrollador no vende ni
-        transmite intencionadamente
-        los nombres y fechas de nacimiento
-        guardados a proveedores publicitarios.
-      </p>
-      <p>
-        Unity y sus socios pueden tratar
-        o compartir datos publicitarios
-        y del dispositivo conforme a
-        sus políticas de privacidad.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>4. Conservación y eliminación</h2>
-      <p>
-        Puedes borrar los registros desde
-        la aplicación. Al borrar los datos
-        de la aplicación o desinstalarla,
-        normalmente se eliminan
-        los datos locales.
-      </p>
-      <p>
-        Algunas copias pueden restaurarse
-        mediante las funciones de respaldo
-        del dispositivo. Los datos
-        publicitarios se conservan según
-        las políticas de los proveedores.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>5. Privacidad infantil y opciones</h2>
-      <p>
-        La aplicación no está dirigida
-        principalmente a menores.
-        Puedes gestionar los ajustes
-        de privacidad publicitaria
-        de Android y ejercer los derechos
-        previstos por la legislación aplicable.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>6. Servicios de terceros</h2>
-      <p>
-        Unity LevelPlay, Unity Ads y
-        Google Play pueden tratar datos
-        conforme a sus políticas.
-      </p>
-      <p>
-        Unity:
-        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank" rel="noopener noreferrer">
-          Política de privacidad de Unity
-        </a>
-      </p>
-      <p>
-        Google:
-        <a href="https://policies.google.com/privacy"
-           target="_blank" rel="noopener noreferrer">
-          Política de privacidad de Google
-        </a>
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>7. Cambios y contacto</h2>
-      <p>
-        Los cambios se publicarán en esta página.
-        Para contactar con el desarrollador,
-        consulta la ficha de Google Play.
-      </p>
-      <p class="note">
-        Fecha de entrada en vigor: 2026-11-09
-      </p>
-    </div>
-
-  </section>
-
-  <!-- =================================== -->
-  <!-- PORTUGUÊS (BRASIL) -->
-  <!-- =================================== -->
-
-  <section id="pt" lang="pt-BR" hidden>
-
-    <div class="card">
-      <h2>Visão geral</h2>
-      <p>
-        Esta Política de Privacidade explica
-        como o <strong>Korean Age Calculator</strong>,
-        da JCraft Studio, trata informações.
-        Não é necessário criar uma conta.
-      </p>
-      <p class="note">
-        Os contatos do desenvolvedor
-        estão disponíveis na Google Play.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>1. Informações tratadas</h2>
-      <h3>1.1 Dados armazenados no dispositivo</h3>
-      <ul>
-        <li>Nome ou apelido (opcional)</li>
-        <li>Data de nascimento (calendário gregoriano)</li>
-        <li>Favoritos e preferências de ordenação</li>
-        <li>Idioma e configurações do aplicativo</li>
-      </ul>
-      <p>
-        Os dados são armazenados localmente
-        no dispositivo e não são enviados
-        a um servidor do desenvolvedor.
-      </p>
-
-      <h3>1.2 Dados de publicidade</h3>
-      <p>
-        O aplicativo utiliza Unity LevelPlay
-        e Unity Ads para exibir anúncios
-        de banner e intersticiais.
-      </p>
-      <p>
-        Os provedores de anúncios podem
-        tratar identificadores de publicidade
-        do Android, endereços IP,
-        informações do dispositivo
-        e do sistema operacional,
-        identificadores do aplicativo,
-        impressões, cliques, interações
-        e dados de diagnóstico.
-      </p>
-      <p>
-        Essas informações podem ser usadas
-        para veiculação e medição de anúncios,
-        prevenção de fraudes e segurança.
-        O endereço IP pode indicar
-        uma localização aproximada.
-      </p>
-      <p>
-        O tratamento pode variar conforme
-        a configuração do SDK, a região,
-        as escolhas de privacidade
-        e a legislação aplicável.
-      </p>
-
-      <h3>1.3 Diagnósticos</h3>
-      <p>
-        Recursos básicos de diagnóstico
-        do Android ou da plataforma
-        podem ser utilizados para
-        melhorar a estabilidade.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>2. Finalidades</h2>
-      <ul>
-        <li>Calcular a idade internacional e coreana</li>
-        <li>Mostrar pessoas salvas e favoritos</li>
-        <li>Manter as preferências do aplicativo</li>
-        <li>Exibir anúncios e medir o desempenho</li>
-        <li>Prevenir fraudes publicitárias</li>
-        <li>Melhorar a estabilidade</li>
-      </ul>
-      <p class="note">
-        O zodíaco chinês é calculado pelo
-        ano de nascimento, não pela
-        data do ano novo lunar.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>3. Compartilhamento de informações</h2>
-      <p>
-        O desenvolvedor não vende nem
-        transmite intencionalmente nomes
-        e datas de nascimento salvos
-        a provedores de publicidade.
-      </p>
-      <p>
-        Unity e seus parceiros podem tratar
-        ou compartilhar dados publicitários
-        e do dispositivo conforme
-        suas políticas de privacidade.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>4. Armazenamento e exclusão</h2>
-      <p>
-        Você pode excluir registros no aplicativo.
-        Limpar os dados ou desinstalar o aplicativo
-        geralmente remove os dados locais.
-      </p>
-      <p>
-        Alguns dados podem ser restaurados
-        por mecanismos de backup do dispositivo.
-        Dados de publicidade são mantidos
-        conforme as políticas dos provedores.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>5. Privacidade infantil e escolhas</h2>
-      <p>
-        O aplicativo não é direcionado
-        principalmente a crianças.
-        Você pode gerenciar as configurações
-        de privacidade publicitária do Android
-        e exercer seus direitos legais.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>6. Serviços de terceiros</h2>
-      <p>
-        Unity LevelPlay, Unity Ads e
-        Google Play podem tratar informações
-        conforme suas respectivas políticas.
-      </p>
-      <p>
-        Unity:
-        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank" rel="noopener noreferrer">
-          Política de Privacidade da Unity
-        </a>
-      </p>
-      <p>
-        Google:
-        <a href="https://policies.google.com/privacy"
-           target="_blank" rel="noopener noreferrer">
-          Política de Privacidade do Google
-        </a>
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>7. Alterações e contato</h2>
-      <p>
-        As alterações serão publicadas aqui.
-        Para entrar em contato com o
-        desenvolvedor, consulte a página
-        do aplicativo na Google Play.
-      </p>
-      <p class="note">
-        Data de vigência: 2026-11-09
-      </p>
-    </div>
-
-  </section>
-
-  <!-- =================================== -->
-  <!-- BAHASA INDONESIA -->
-  <!-- =================================== -->
-
-  <section id="id" lang="id" hidden>
-
-    <div class="card">
-      <h2>Ringkasan</h2>
-      <p>
-        Kebijakan Privasi ini menjelaskan
-        bagaimana <strong>Korean Age Calculator</strong>
-        dari JCraft Studio memproses informasi.
-        Aplikasi tidak memerlukan akun.
-      </p>
-      <p class="note">
-        Kontak pengembang tersedia
-        di halaman Google Play.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>1. Informasi yang diproses</h2>
-      <h3>1.1 Data yang disimpan di perangkat</h3>
-      <ul>
-        <li>Nama atau nama panggilan (opsional)</li>
-        <li>Tanggal lahir (kalender Gregorian)</li>
-        <li>Favorit dan preferensi pengurutan</li>
-        <li>Bahasa dan pengaturan aplikasi</li>
-      </ul>
-      <p>
-        Data disimpan secara lokal
-        di perangkat dan tidak dikirim
-        ke server milik pengembang.
-      </p>
-
-      <h3>1.2 Informasi periklanan</h3>
-      <p>
-        Aplikasi menggunakan Unity LevelPlay
-        dan Unity Ads untuk menampilkan
-        iklan banner dan interstisial.
-      </p>
-      <p>
-        Penyedia iklan dapat memproses
-        ID iklan Android, alamat IP,
-        informasi perangkat dan sistem operasi,
-        pengenal aplikasi, tayangan iklan,
-        klik, interaksi, serta
-        data diagnostik.
-      </p>
-      <p>
-        Informasi tersebut dapat digunakan
-        untuk penayangan dan pengukuran iklan,
-        pencegahan penipuan, dan keamanan.
-        Alamat IP dapat digunakan
-        untuk memperkirakan lokasi umum.
-      </p>
-      <p>
-        Pemrosesan bergantung pada
-        konfigurasi SDK, wilayah,
-        pilihan privasi, dan hukum
-        yang berlaku.
-      </p>
-
-      <h3>1.3 Diagnostik</h3>
-      <p>
-        Informasi diagnostik dasar
-        dari Android atau platform
-        dapat digunakan untuk
-        meningkatkan stabilitas.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>2. Tujuan penggunaan</h2>
-      <ul>
-        <li>Menghitung usia internasional dan usia Korea</li>
-        <li>Menampilkan daftar tersimpan dan favorit</li>
-        <li>Mempertahankan pengaturan aplikasi</li>
-        <li>Menampilkan dan mengukur iklan</li>
-        <li>Mencegah penipuan iklan</li>
-        <li>Meningkatkan stabilitas aplikasi</li>
-      </ul>
-      <p class="note">
-        Shio dihitung berdasarkan tahun lahir,
-        bukan pergantian tahun baru lunar.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>3. Pembagian informasi</h2>
-      <p>
-        Pengembang tidak menjual atau
-        secara sengaja mengirimkan nama
-        dan tanggal lahir yang disimpan
-        kepada penyedia iklan.
-      </p>
-      <p>
-        Unity dan mitra iklannya dapat
-        memproses atau membagikan data
-        terkait iklan dan perangkat
-        sesuai kebijakan privasi mereka.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>4. Penyimpanan dan penghapusan</h2>
-      <p>
-        Anda dapat menghapus catatan
-        melalui aplikasi. Menghapus data
-        aplikasi atau mencopot pemasangan
-        biasanya menghapus data lokal.
-      </p>
-      <p>
-        Sebagian data dapat dipulihkan
-        melalui fitur pencadangan perangkat.
-        Data iklan disimpan sesuai
-        kebijakan penyedia layanan.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>5. Privasi anak dan pilihan pengguna</h2>
-      <p>
-        Aplikasi tidak secara khusus
-        ditujukan kepada anak-anak.
-        Anda dapat mengelola pengaturan
-        privasi iklan Android dan
-        menggunakan hak privasi yang
-        diberikan oleh hukum.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>6. Layanan pihak ketiga</h2>
-      <p>
-        Unity LevelPlay, Unity Ads,
-        dan Google Play dapat memproses
-        informasi menurut kebijakan mereka.
-      </p>
-      <p>
-        Unity:
-        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-           target="_blank" rel="noopener noreferrer">
-          Kebijakan Privasi Unity
-        </a>
-      </p>
-      <p>
-        Google:
-        <a href="https://policies.google.com/privacy"
-           target="_blank" rel="noopener noreferrer">
-          Kebijakan Privasi Google
-        </a>
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>7. Perubahan dan kontak</h2>
-      <p>
-        Perubahan kebijakan akan diumumkan
-        di halaman ini. Untuk menghubungi
-        pengembang, lihat informasi
-        kontak pada halaman Google Play.
-      </p>
-      <p class="note">
-        Tanggal berlaku: 2026-11-09
-      </p>
-    </div>
-
-  </section>
-
-  <footer>
-    <div class="wrap" style="padding:0">
-      <div class="mono">
-        Document: privacy-policy.html
-      </div>
-      <div>
-        © 2026 JCraft Studio ·
-        Effective Date: 2026-11-09
-      </div>
-    </div>
-  </footer>
+<!-- ======================================= -->
+<!-- KOREAN                                  -->
+<!-- ======================================= -->
+
+<section id="ko" lang="ko">
+
+<div class="card">
+<h2>개인정보처리방침 안내</h2>
+
+<p><strong>JCraft Studio</strong>(이하 "개발자")는 <strong>Korean Age Calculator(만나이 계산기)</strong>(이하 "앱")를 독립적으로 개발하고 운영하며 이용자의 개인정보 보호를 중요하게 생각합니다.</p>
+
+<p>본 앱은 이용자가 입력한 양력 생년월일을 바탕으로 만나이, 연나이, 띠 및 관련 정보를 계산하는 일반 유틸리티입니다.</p>
+
+<div class="notice">
+<strong>개인정보 처리 핵심 안내</strong>
+<ul>
+  <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+  <li>이름, 별칭, 생년월일 및 즐겨찾기는 기기 내부에 저장됩니다.</li>
+  <li>개발자는 저장된 인물 정보를 자체 서버로 자동 전송하거나 원격으로 열람하지 않습니다.</li>
+  <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network의 배너 및 전면광고를 사용합니다.</li>
+  <li>전면광고에는 직전 실제 표시 시각을 기준으로 최소 3분의 표시 간격을 적용합니다.</li>
+  <li>보상형 광고 및 광고 시청에 따른 광고 면제 기능은 제공하지 않습니다.</li>
+  <li>Google Play Age Signals 정보와 계산을 위해 입력한 생년월일은 서로 구분하여 처리합니다.</li>
+  <li>입력한 생년월일 및 계산된 나이를 광고 타기팅이나 실제 이용자 연령 인증에 사용하지 않습니다.</li>
+  <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+</ul>
+</div>
+
+<div class="warning">
+<strong>나이 계산과 실제 연령 인증의 구분</strong>
+<p>본 앱은 사용자가 입력한 정보를 계산하는 유틸리티이며 신원 확인, 공식 성인 인증, 법적 연령 확인 또는 보호자 동의 인증 서비스를 제공하지 않습니다.</p>
+</div>
+
+<p class="note">최초 시행일: 2026-11-09 · 최종 수정일: 2026-12-08</p>
+</div>
+
+<div class="card toc-card">
+<h2>목차</h2>
+<ol class="toc">
+  <li><a href="#ko-1">수집 및 처리하는 정보</a></li>
+  <li><a href="#ko-2">정보 이용 목적</a></li>
+  <li><a href="#ko-3">제3자 제공 및 공유</a></li>
+  <li><a href="#ko-4">로컬 저장 및 삭제</a></li>
+  <li><a href="#ko-5">아동 및 미성년자 보호</a></li>
+  <li><a href="#ko-6">이용자의 권리 및 선택</a></li>
+  <li><a href="#ko-7">제3자 서비스 및 보안</a></li>
+  <li><a href="#ko-8">개인정보처리방침 변경</a></li>
+  <li><a href="#ko-9">개발자 및 문의</a></li>
+</ol>
+</div>
+
+<article class="card" id="ko-1">
+<h2>1. 수집 및 처리하는 정보</h2>
+
+<h3>1.1 사용자 입력 정보</h3>
+<p>앱은 회원가입이나 로그인을 요구하지 않습니다. 나이 계산 및 저장 기능을 이용하는 경우 다음 정보가 기기 내부에서 처리되거나 저장될 수 있습니다.</p>
+<ul>
+  <li>이름 또는 별칭</li>
+  <li>생년월일(양력 기준)</li>
+  <li>만나이, 연나이 및 관련 계산 결과</li>
+  <li>저장된 인물 목록 및 즐겨찾기</li>
+  <li>정렬 설정</li>
+  <li>앱 언어 및 환경설정</li>
+  <li>전면광고 표시 시각 및 광고 빈도 관리 상태</li>
+</ul>
+<p>사용자가 입력한 이름과 생년월일은 개인을 식별할 수 있는 개인정보에 해당할 수 있습니다. 해당 정보는 앱 기능 제공을 위해 기기 내부에서 처리되며 개발자 운영 서버로 자동 전송하지 않습니다.</p>
+<p>개발자는 별도의 사용자 계정 데이터베이스나 생년월일 수집 데이터베이스를 운영하지 않습니다.</p>
+
+<h3>1.2 타인의 정보 입력 및 저장</h3>
+<p>앱에는 이용자 본인뿐만 아니라 가족, 지인 또는 다른 사람의 생년월일을 입력하거나 저장할 수 있습니다.</p>
+<p>이용자는 타인의 개인정보를 입력하거나 저장할 때 관련 법령에 따른 적절한 권한이나 동의 등 필요한 처리 근거를 확보해야 합니다.</p>
+<p>실명이 필요하지 않은 경우 별칭을 사용하고 주민등록번호, 주소, 금융정보, 연락처 등 계산에 불필요한 정보를 입력하지 않는 것을 권장합니다.</p>
+<p>아동의 생년월일을 저장하는 경우 보호자 권한 및 적용되는 개인정보 보호 요건을 준수해야 합니다.</p>
+
+<h3>1.3 광고 관련 정보</h3>
+<p>최신 광고 구성에서는 <strong>Unity LevelPlay</strong>를 광고 미디에이션 플랫폼으로 사용하며 <strong>Meta Audience Network</strong>를 단독 광고 네트워크로 이용합니다.</p>
+<p>광고 서비스 제공업체는 다음 정보를 처리할 수 있습니다.</p>
+<ul>
+  <li>Android 광고 ID 및 허용된 광고 관련 식별자</li>
+  <li>IP 주소, 네트워크 및 연결 상태 정보</li>
+  <li>IP 주소를 통해 추정되는 대략적인 지역</li>
+  <li>기기 모델, 제조사, 운영체제 및 언어</li>
+  <li>앱 식별자, 앱 버전 및 SDK 관련 정보</li>
+  <li>광고 요청, 노출, 클릭 및 상호작용 정보</li>
+  <li>광고 성과 측정 및 부정행위 방지 정보</li>
+  <li>오류, 성능 및 기술적 진단 정보</li>
+  <li>해당하는 경우 개인정보 보호 동의 및 처리 제한 상태</li>
+</ul>
+<p>실제 처리 범위는 SDK 구성, 기기 설정, 이용 지역, 개인정보 보호 선택 및 관련 법령에 따라 달라질 수 있습니다.</p>
+
+<h3>1.4 진단 정보</h3>
+<p>앱의 안정성 및 오류 분석을 위해 Android 또는 Google Play에서 제공하는 진단 기능이 사용될 수 있습니다.</p>
+<p>개발자는 저장된 이름, 생년월일 또는 Google Play Age Signals 정보를 일반적인 진단 및 서비스 분석을 위한 데이터로 사용하지 않습니다.</p>
+
+<h3>1.5 두 종류의 연령 정보 구분</h3>
+
+<div class="notice">
+<strong>사용자 입력 생년월일</strong>
+<p>만나이 및 연나이 계산과 저장된 인물 관리에 사용되는 정보입니다. 입력된 생년월일이 실제 앱 이용자의 생년월일이라는 사실을 전제로 하지 않습니다.</p>
+<strong>Google Play Age Signals 정보</strong>
+<p>관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play에서 제공하는 연령 관련 신호입니다. 일반적인 나이 계산 데이터와 별도로 처리합니다.</p>
+</div>
+
+<p>사용자가 성인의 생년월일을 계산기에 입력하더라도 이를 실제 앱 이용자의 성인 여부를 확인하거나 연령 관련 보호 조치를 해제하는 근거로 사용하지 않습니다.</p>
+</article>
+
+<article class="card" id="ko-2">
+<h2>2. 정보 이용 목적</h2>
+
+<ul>
+  <li>양력 생년월일 기반 만나이 및 연나이 계산</li>
+  <li>출생 연도에 따른 띠 및 관련 정보 제공</li>
+  <li>저장된 인물 목록 및 즐겨찾기 관리</li>
+  <li>정렬, 언어 및 앱 환경설정 유지</li>
+  <li>배너 및 전면광고 제공</li>
+  <li>일반적인 광고 성과 측정 및 빈도 관리</li>
+  <li>광고 부정행위 방지 및 서비스 보안 유지</li>
+  <li>기술적 오류 대응 및 서비스 안정성 개선</li>
+  <li>관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공</li>
+</ul>
+
+<p>모든 정보가 위의 모든 목적으로 사용되는 것은 아닙니다. 사용자 입력 정보, 광고 관련 기술 정보 및 Google Play Age Signals 정보는 각각의 처리 목적에 따라 구분됩니다.</p>
+
+<h3>2.1 생년월일 및 계산 결과의 목적 외 사용 제한</h3>
+<ul>
+  <li>입력된 이름, 별칭 및 생년월일을 광고 SDK에 직접 전달하지 않습니다.</li>
+  <li>계산된 나이를 맞춤 광고 선정이나 광고 타기팅에 사용하지 않습니다.</li>
+  <li>저장된 인물 목록을 이용하여 가족관계 또는 이용자의 신원을 상업적으로 추론하지 않습니다.</li>
+  <li>출생 연도, 나이 또는 띠를 기반으로 상업적인 사용자 프로파일을 생성하지 않습니다.</li>
+  <li>생년월일 및 계산 결과를 판매하거나 임대하지 않습니다.</li>
+  <li>개인적인 생년월일 기록을 AI 모델 학습 또는 상업적인 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>사용자 입력 정보와 Google Play Age Signals 정보를 결합하여 광고 또는 마케팅에 이용하지 않습니다.</li>
+</ul>
+
+<h3>2.2 계산 기준 및 정확성</h3>
+<p>앱에서 제공하는 나이 계산 결과는 이용자가 입력한 양력 생년월일 및 앱에서 적용하는 날짜와 계산 방식에 따라 달라질 수 있습니다.</p>
+<p>띠(12지)는 출생 연도를 기준으로 계산하며 음력 설이나 입춘 날짜를 기준으로 하지 않습니다.</p>
+<p>기기의 날짜, 시간대, 입력 오류 또는 계산 방식의 차이로 결과가 달라질 수 있습니다.</p>
+<p>본 앱은 공식 신원 확인, 법적 성인 인증, 법률상 연령 자격 판정 또는 공적인 증명서 발급 기능을 제공하지 않습니다.</p>
+<p>법률상 연령 제한, 계약, 행정업무 또는 공식 자격 확인이 필요한 경우 해당 기관의 공식 기준을 확인해야 합니다.</p>
+</article>
+
+<article class="card" id="ko-3">
+<h2>3. 제3자 제공 및 공유</h2>
+
+<p>개발자는 이용자가 입력하거나 저장한 이름, 별칭, 생년월일, 계산 결과, 즐겨찾기 및 Google Play Age Signals 정보를 판매하거나 광고 목적으로 제3자에게 직접 제공하지 않습니다.</p>
+
+<p>다만 Unity LevelPlay, Meta Audience Network 및 관련 광고 파트너는 광고 제공, 일반적인 성과 측정, 서비스 보안 및 부정행위 방지를 위해 광고 관련 기술 정보를 처리하거나 공유할 수 있습니다.</p>
+
+<p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 관련 거부권 또는 처리 제한 권리가 적용될 수 있습니다.</p>
+
+<h3>3.1 국외 데이터 처리</h3>
+<p>Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는 이용자의 거주 국가 외부에서 서비스 제공에 필요한 기술 정보를 처리하거나 보관할 수 있습니다.</p>
+<p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 실제 서비스 구성과 각 제공업체의 개인정보 보호 정책에 따라 달라질 수 있습니다.</p>
+<p>개발자는 이름, 생년월일, 개인적인 계산 기록 및 Google Play Age Signals 정보를 자체 서버에 보관하기 위해 국외로 전송하지 않습니다.</p>
+<p>관련 법령에서 국외 이전에 관한 별도의 고지, 동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
+
+<h3>3.2 기타 정보 제공</h3>
+<p>이용자가 직접 계산 결과를 복사하거나 외부 서비스에 전달하는 경우 해당 외부 서비스의 개인정보처리방침이 적용됩니다.</p>
+<p>법령상 적법한 요청이 있는 경우 개발자가 실제로 보유하는 정보 중 필요한 범위의 정보가 권한 있는 기관에 제공될 수 있습니다.</p>
+</article>
+
+<article class="card" id="ko-4">
+<h2>4. 로컬 저장 및 삭제</h2>
+
+<p>이름, 생년월일, 즐겨찾기, 정렬 상태 및 앱 설정은 기기 내부에 저장되며 기능 제공에 필요한 기간 또는 이용자가 삭제할 때까지 유지될 수 있습니다.</p>
+
+<p>이용자는 다음 방법을 통해 로컬 데이터를 관리하거나 삭제할 수 있습니다.</p>
+<ul>
+  <li>앱 내부의 저장된 인물 및 기록 삭제 기능</li>
+  <li>즐겨찾기 삭제 및 관리 기능</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>캐시 삭제만으로 모든 저장된 이름, 생년월일 및 환경설정이 삭제되는 것은 아닙니다.</p>
+
+<p>앱 데이터 초기화 또는 앱 제거 시 일반적으로 앱 전용 데이터가 제거됩니다. 다만 Android 백업 및 복원 설정에 따라 일부 데이터가 별도로 유지되거나 다시 복원될 수 있습니다.</p>
+
+<p>이용자가 별도로 저장한 스크린샷, 복사한 계산 결과 또는 다른 서비스에 공유한 정보는 해당 저장 위치에서 별도로 삭제해야 할 수 있습니다.</p>
+
+<p>개발자는 기기 내부에만 저장된 인물 정보를 원격으로 열람하거나 복구할 수 없습니다.</p>
+
+<p>광고 SDK 및 플랫폼 서비스에서 처리하는 정보의 보관 기간과 삭제 절차는 각 제공업체의 정책 및 관련 법령에 따릅니다.</p>
+
+<p>앱 제거만으로 제3자가 이미 처리하거나 보유한 정보까지 자동으로 삭제되는 것은 아닙니다.</p>
+
+<p>별도의 개발자 운영 사용자 계정을 생성하지 않으므로 독립적인 계정 삭제 절차는 제공하지 않습니다.</p>
+</article>
+
+<article class="card" id="ko-5">
+<h2>5. 아동 및 미성년자 개인정보 보호</h2>
+
+<p>본 앱은 일반 이용자를 위한 나이 계산 유틸리티이며 아동만을 주요 대상으로 설계된 서비스가 아닙니다.</p>
+
+<p>이용자가 아동의 생년월일을 계산하거나 기기에 저장하는 기능과 실제 앱 이용자의 연령 확인은 서로 다른 사항입니다.</p>
+
+<h3>5.1 Google Play Age Signals API</h3>
+
+<p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+<p>Google Play에서 제공하는 연령대, 연령 확인 상태 및 관련 신호는 필요한 범위에서 기기 내부에서 처리합니다.</p>
+
+<p>연령 신호의 제공 여부 및 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 Age Signals를 통한 연령 확인을 목적으로 정확한 생년월일, 주민등록번호, 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+<p>일반적인 나이 계산을 위해 입력하는 생년월일은 이러한 연령 확인 절차에 해당하지 않습니다.</p>
+
+<h3>5.2 연령 관련 보호 조치</h3>
+
+<p>앱은 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서 아동 및 미성년자를 보호하기 위한 조치를 적용하도록 설계되었습니다.</p>
+
+<p>이용자가 만 18세 미만으로 확인되거나 필요한 연령 확인을 완료하지 못한 경우 다음 동작을 제한하도록 설계되었습니다.</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너 및 전면광고 요청</li>
+  <li>배너 및 전면광고 표시</li>
+</ul>
+
+<p>필요한 연령 신호를 확인하는 과정이 진행 중이거나 확인할 수 없거나 오류가 발생한 경우에도 적절한 보호 조치를 적용하도록 설계되었습니다.</p>
+
+<p>별도의 성인 여부 자체 확인 절차가 제공되는 경우에도 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 사용하며 법적으로 요구되는 연령 검증 또는 보호자 승인을 대체하지 않습니다.</p>
+
+<p>연령 확인이 요구되지 않는 환경에서는 적용 법령, 플랫폼 요구사항 및 앱의 보호 설정을 따릅니다.</p>
+
+<p>SDK 자체 초기화 및 내부 네트워크 통신 여부는 실제 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+
+<h3>5.3 연령 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals 정보 처리 원칙</strong>
+<p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+<p>연령 관련 보호 조치는 관련 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+</div>
+
+<ul>
+  <li>연령 정보를 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 다른 제3자에게 연령 정보를 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 사용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 이용 통계 및 행동 분석에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 배치, 빈도 또는 수익성의 상업적인 최적화에 사용하지 않습니다.</li>
+  <li>판매, 임대 또는 상업적인 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>AI 모델 학습에 사용하지 않습니다.</li>
+  <li>입력한 생년월일, 이름, 즐겨찾기 또는 계산 결과와 결합하여 상업적 사용자 프로파일을 생성하지 않습니다.</li>
+  <li>실제 생년월일이나 신원을 추가로 추론하기 위한 목적으로 사용하지 않습니다.</li>
+  <li>나이 계산 공식, 입력값 또는 계산 결과를 조작하는 데 사용하지 않습니다.</li>
+  <li>법적 신원, 성인 자격 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+</ul>
+
+<p>연령 정보의 처리는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한합니다.</p>
+
+<h3>5.4 계산 기능과 연령 확인의 분리</h3>
+
+<div class="warning">
+<strong>입력한 생년월일은 실제 이용자 인증 정보가 아닙니다.</strong>
+<p>앱에서 다른 사람의 생년월일을 입력하거나 성인 나이가 계산되었다는 사실만으로 Google Play의 연령 확인 결과를 변경하거나 미성년자 보호 조치를 해제하지 않습니다.</p>
+</div>
+
+<p>Google Play Age Signals 정보는 만나이, 연나이 또는 띠를 계산하기 위한 입력값이 아닙니다.</p>
+
+<p>연령 확인이 완료되지 않았거나 광고가 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건에서 허용하는 범위에서 기본적인 나이 계산과 저장 기능을 이용할 수 있도록 설계되었습니다.</p>
+
+<h3>5.5 연령 확인과 개인정보 처리 동의</h3>
+<p>연령 확인과 광고 관련 개인정보 처리 동의는 서로 구분되는 사항입니다. 성인 여부가 확인되었다는 사실만으로 별도로 요구되는 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+
+<h3>5.6 보호자 및 법정대리인</h3>
+<p>보호자 또는 법정대리인은 Android 및 Google Play의 지원되는 보호자 설정을 이용할 수 있습니다.</p>
+<p>아동의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제9조의 연락처를 통해 문의할 수 있습니다.</p>
+<p>Google Play 가족 정책이 적용되는 경우 광고 SDK, 광고 콘텐츠, 개인정보 처리 및 보호자 관련 요구사항을 별도로 준수해야 합니다.</p>
+
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></p>
+</article>
+
+<article class="card" id="ko-6">
+<h2>6. 이용자의 권리 및 선택</h2>
+
+<p>이용자는 다음 기능을 통해 자신의 정보 및 개인정보 보호 선택을 관리할 수 있습니다.</p>
+<ul>
+  <li>앱 내부의 저장 기록 및 즐겨찾기 삭제</li>
+  <li>Android 앱 데이터 초기화 또는 앱 제거</li>
+  <li>지원되는 광고 ID 재설정 및 삭제</li>
+  <li>Android 개인정보 보호 설정 관리</li>
+  <li>적용 법령에 따른 개인정보 보호 권리 행사</li>
+</ul>
+
+<p>이용자는 적용되는 개인정보 보호 법령에 따라 개인정보 열람, 정정, 삭제, 처리 제한, 처리 반대, 동의 철회, 데이터 이동, 타기팅 광고 거부 및 관할 기관에 대한 민원 제기 등의 권리를 가질 수 있습니다.</p>
+
+<p>광고 개인화를 제한하거나 광고 ID를 삭제하더라도 모든 광고 또는 모든 광고 관련 정보 처리가 중단되는 것은 아닙니다.</p>
+
+<p>광고 관련 사전 동의 또는 개인정보 선택이 법적으로 요구되는 경우 해당 요구사항 및 이용자의 선택이 존중되어야 합니다.</p>
+
+<p>개발자가 실제로 보유하거나 처리하는 개인정보에 관한 요청은 제9조의 개발자 연락처를 이용할 수 있습니다.</p>
+
+<p>기기에만 저장된 이름과 생년월일은 이용자가 직접 관리할 수 있으며 개발자가 원격으로 열람, 수정 또는 삭제할 수 없습니다.</p>
+
+<p>제3자 서비스가 독립적으로 처리하는 정보는 해당 제공업체의 개인정보 보호 요청 절차를 이용하시기 바랍니다.</p>
+
+<p>이러한 제한은 관련 법령에 따른 개발자의 개인정보 보호 의무를 배제하지 않습니다.</p>
+</article>
+
+<article class="card" id="ko-7">
+<h2>7. 제3자 서비스 및 보안</h2>
+
+<h3>7.1 광고 서비스 구성</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>광고 미디에이션, 광고 요청 및 광고 표시 관리, 일반적인 성과 측정에 사용합니다.</p>
+<p><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></p>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>최신 광고 구성의 단독 광고 제공 네트워크로 배너 및 전면광고 제공, 성과 측정, 보안 및 부정행위 방지에 사용합니다.</p>
+<p><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></p>
+<p><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></p>
+</div>
+
+<div class="service-box">
+<strong>Google Play 및 Android</strong>
+<p>앱 배포, 플랫폼 서비스, 지원되는 진단 및 연령 관련 보호 기능에 사용합니다.</p>
+<p><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></p>
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API</a></p>
+</div>
+
+<p>이전 앱 버전에서는 Unity LevelPlay와 Unity Ads를 사용하는 광고 구성이 제공되었습니다. 이전 버전 이용 시 해당 버전의 광고 서비스 정보 처리 방식이 적용될 수 있습니다.</p>
+
+<p>최신 광고 구성에는 Unity Ads, ironSource Ads, Unity AdQuality 및 보상형 광고가 포함되지 않습니다.</p>
+
+<h3>7.2 광고 표시 규칙</h3>
+<ul>
+  <li>광고 유형: 배너 및 전면광고</li>
+  <li>전면광고 최소 표시 간격: 3분(180초)</li>
+  <li>기준: 직전 전면광고가 실제로 표시된 시각</li>
+  <li>앱 종료 중에도 표시 간격은 경과할 수 있습니다.</li>
+  <li>보상형 광고 및 보상형 광고에 따른 광고 면제 기능은 제공하지 않습니다.</li>
+</ul>
+
+<p>표시 간격이 경과하더라도 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다. 광고 표시 조건, 광고 준비 상태, 네트워크 및 개인정보 보호 설정에 따라 달라질 수 있습니다.</p>
+
+<p>광고 서비스는 적용 법령 및 이용자의 개인정보 보호 선택에 따라 맞춤형 또는 비개인화 광고를 제공할 수 있습니다. 이러한 처리는 Google Play Age Signals 정보와 구분됩니다.</p>
+
+<p>개발자는 일반적인 집계 광고 수익 보고서를 확인할 수 있으나 연령 신호 또는 개인적인 생년월일 기록과 결합하여 분석하지 않습니다.</p>
+
+<h3>7.3 접근 권한</h3>
+<ul>
+  <li><code>INTERNET</code>: 광고 및 필요한 플랫폼 통신</li>
+  <li><code>ACCESS_NETWORK_STATE</code>: 네트워크 연결 상태 확인</li>
+  <li><code>AD_ID</code>: 관련 법령 및 정책에서 허용하는 광고 식별자 접근</li>
+  <li>Android 앱 전용 저장소: 이름, 생년월일 및 환경설정 저장</li>
+</ul>
+<p>실제 권한 포함 여부는 앱 버전과 SDK 구성에 따라 달라질 수 있습니다. 기본 나이 계산 기능은 카메라, 마이크, 연락처, 정확한 GPS 위치 또는 금융정보 접근을 필요로 하지 않습니다.</p>
+
+<h3>7.4 개인정보의 안전성 확보</h3>
+<p>개발자는 불필요한 정보 처리 및 권한 요청을 최소화하고 저장된 인물 정보를 Android 앱 전용 저장소에서 관리하도록 설계합니다.</p>
+<p>로컬 저장 방식 자체가 모든 정보에 별도의 암호화가 적용되었다는 의미는 아니며 어떠한 전자적 저장 및 전송 방식도 절대적인 보안을 보장할 수 없습니다.</p>
+<p>화면 잠금 사용, 운영체제 업데이트, 불필요한 인물 기록 삭제 및 다른 사람과 기기를 공유할 때의 개인정보 노출 방지를 권장합니다.</p>
+
+<h3>7.5 외부 링크 및 웹페이지</h3>
+<p>외부 광고 또는 개인정보처리방침 링크를 선택하면 제3자 웹사이트로 이동할 수 있으며 해당 서비스의 개인정보 보호 정책이 적용됩니다.</p>
+<p>본 개인정보처리방침 HTML은 브라우저 언어 또는 URL의 언어 선택값을 이용할 수 있으며 별도의 쿠키, Local Storage, 광고 또는 방문자 추적 스크립트를 포함하지 않습니다.</p>
+<p>호스팅 서비스는 웹페이지 제공 및 보안을 위해 IP 주소, 접속 시각 및 요청 정보를 처리할 수 있습니다.</p>
+
+<h3>7.6 저작권 및 책임 범위</h3>
+<p>자체 제작 프로그램 코드, 디자인, 그래픽 및 사용자 인터페이스에 관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+<p>개발자는 이용자가 입력한 생년월일, 개인 기록 및 일반적인 나이 계산 공식 자체에 대한 독점적 소유권을 주장하지 않습니다.</p>
+<p>본 앱은 정부기관이나 공식 신원 확인 기관의 인증 서비스가 아닙니다.</p>
+<p>계산 오류, 입력 오류, 로컬 데이터 손실 또는 외부 서비스 장애에 관한 책임은 적용 법령과 구체적인 발생 원인에 따라 판단됩니다.</p>
+<p>본 방침은 법령상 제한하거나 배제할 수 없는 개발자의 책임 및 이용자의 권리를 제한하지 않습니다.</p>
+</article>
+
+<article class="card" id="ko-8">
+<h2>8. 개인정보처리방침 변경</h2>
+
+<p>본 방침은 관련 법령, Google Play 정책, 앱 기능, 광고 서비스 또는 개인정보 처리 방식의 변경에 따라 개정될 수 있습니다.</p>
+
+<p>개정된 방침은 본 페이지에 게시하며 최종 수정일을 갱신합니다. 법령에서 요구하는 경우 중요한 변경사항에 관한 추가 안내 또는 별도의 동의 절차를 제공합니다.</p>
+
+<p>Google Play 데이터 보안 공개 내용은 실제 앱 기능, 권한 및 SDK 구성과 일치하도록 검토하고 갱신합니다.</p>
+
+<div class="service-box">
+<strong>개정 이력</strong>
+<p>최초 시행일: 2026년 11월 9일</p>
+<p>이전 수정일: 2026년 11월 9일</p>
+<p><strong>최종 수정일: 2026년 12월 8일</strong></p>
+</div>
+
+<p>본 개정에서는 Meta Audience Network 광고 구성, 전면광고 3분 표시 간격, Google Play Age Signals API 및 입력된 생년월일의 목적 외 사용 제한을 반영했습니다.</p>
+</article>
+
+<article class="card" id="ko-9">
+<h2>9. 개발자 및 문의</h2>
+
+<p><strong>개발자:</strong> JCraft Studio</p>
+<p><strong>앱 이름:</strong> Korean Age Calculator (만나이 계산기)</p>
+<p><strong>플랫폼:</strong> Google Play (Android)</p>
+<p>개인정보 관련 문의, 권리 행사 및 앱 이용 관련 요청은 Google Play 스토어의 해당 앱 등록정보에 게시된 개발자 연락처를 이용해 주세요.</p>
+
+<p>문의 과정에서 자발적으로 제공된 연락처, 문의 내용 및 첨부파일은 문의 대응과 관련 법적 의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+<p>문의 정보는 광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다. 더 이상 보유할 필요가 없는 정보는 법령상 보관 의무가 있는 경우를 제외하고 적절하게 삭제하도록 노력합니다.</p>
+
+<div class="warning">
+<strong>문의 시 개인정보 보호 안내</strong>
+<p>실제 이름, 생년월일, 주민등록번호 또는 다른 사람의 개인정보를 불필요하게 전송하지 마시기 바랍니다. 계산 오류를 설명할 때에는 가상의 이름과 생년월일 또는 개인정보가 제거된 스크린샷을 이용하는 것을 권장합니다.</p>
+</div>
+
+<a href="#top" class="top-link">맨 위로 이동</a>
+</article>
+
+</section>
+
+<!-- ======================================= -->
+<!-- ENGLISH                                 -->
+<!-- ======================================= -->
+
+<section id="en" lang="en">
+
+<div class="card">
+<h2>Privacy Policy Overview</h2>
+
+<p><strong>JCraft Studio</strong> (the "Developer") independently develops and operates <strong>Korean Age Calculator</strong> (the "App"). This Privacy Policy explains how information is processed and protected.</p>
+
+<p>The App calculates international age, Korean year-age, zodiac animals, and related information using Gregorian dates of birth entered by users.</p>
+
+<div class="notice">
+<strong>Privacy Summary</strong>
+<ul>
+  <li>No account registration or login is required.</li>
+  <li>Names, nicknames, birth dates, and favorites are stored locally.</li>
+  <li>Personal records are not automatically uploaded to Developer-operated servers.</li>
+  <li>The current advertising configuration uses Meta Audience Network through Unity LevelPlay.</li>
+  <li>Advertising formats are banners and interstitials only.</li>
+  <li>Interstitial advertisements have a minimum interval of three minutes.</li>
+  <li>Rewarded advertisements and rewarded advertising exemptions are not provided.</li>
+  <li>Entered birth dates are separate from Google Play Age Signals information.</li>
+  <li>Entered birth dates and calculated ages are not used for advertising targeting or actual user age verification.</li>
+</ul>
+</div>
+
+<div class="warning">
+<strong>Age Calculation Is Not Identity Verification</strong>
+<p>The App is a calculation utility, not an official identity verification, adult certification, legal eligibility, or parental consent verification service.</p>
+</div>
+
+<p class="note">Effective Date: 2026-11-09 · Last Updated: 2026-12-08</p>
+</div>
+
+<div class="card toc-card">
+<h2>Contents</h2>
+<ol class="toc">
+  <li><a href="#en-1">Information We Process</a></li>
+  <li><a href="#en-2">How Information Is Used</a></li>
+  <li><a href="#en-3">Sharing of Information</a></li>
+  <li><a href="#en-4">Local Storage and Deletion</a></li>
+  <li><a href="#en-5">Children and Age Signals</a></li>
+  <li><a href="#en-6">Your Rights and Choices</a></li>
+  <li><a href="#en-7">Third-Party Services and Security</a></li>
+  <li><a href="#en-8">Changes to This Policy</a></li>
+  <li><a href="#en-9">Developer and Contact</a></li>
+</ol>
+</div>
+
+<article class="card" id="en-1">
+<h2>1. Information We Process</h2>
+
+<h3>1.1 User-entered information</h3>
+<p>No account sign-in is required. The App may process or locally store:</p>
+<ul>
+  <li>Names or nicknames.</li>
+  <li>Dates of birth using the Gregorian calendar.</li>
+  <li>Calculated ages and related results.</li>
+  <li>Saved people and favorites.</li>
+  <li>Sorting preferences.</li>
+  <li>Language and App settings.</li>
+  <li>Interstitial display times and advertising frequency-control state.</li>
+</ul>
+<p>Names and dates of birth may constitute personal information. These records are processed on the device for App functionality and are not automatically transmitted to Developer-operated servers.</p>
+<p>The Developer does not operate a separate user account or birth-date collection database.</p>
+
+<h3>1.2 Information about other people</h3>
+<p>Users may enter birth dates belonging to themselves, family members, acquaintances, or other individuals. Users must have an appropriate legal basis, permission, or consent where required before processing another person's information.</p>
+<p>Use nicknames instead of real names where possible and avoid unnecessary government identification numbers, addresses, financial details, or contact information.</p>
+<p>When storing children's information, applicable parental authorization and privacy requirements must be respected.</p>
+
+<h3>1.3 Advertising information</h3>
+<p>The current advertising configuration uses <strong>Unity LevelPlay</strong> as its mediation platform and <strong>Meta Audience Network</strong> as its sole advertising network.</p>
+<p>Advertising providers may process:</p>
+<ul>
+  <li>Android Advertising ID and permitted identifiers.</li>
+  <li>IP addresses, network information, and connectivity.</li>
+  <li>Approximate location inferred from IP addresses.</li>
+  <li>Device model, manufacturer, operating system, and language.</li>
+  <li>App identifiers, versions, and SDK information.</li>
+  <li>Ad requests, impressions, clicks, and interactions.</li>
+  <li>Advertising measurement and fraud-prevention information.</li>
+  <li>Technical errors, performance, and diagnostics.</li>
+  <li>Privacy consent and processing restriction status, where applicable.</li>
+</ul>
+<p>Actual processing varies according to SDK configurations, device settings, regions, privacy choices, and applicable laws.</p>
+
+<h3>1.4 Diagnostics</h3>
+<p>Android or Google Play diagnostic features may be used to support reliability and troubleshooting. Personal birth-date records and Google Play Age Signals information are not used for ordinary service analytics or diagnostics by the Developer.</p>
+
+<h3>1.5 Separation of age-related information</h3>
+<p>Dates of birth entered into the calculator are used for calculations and local record management. They may belong to someone other than the actual App user.</p>
+<p>Google Play Age Signals information is processed separately for legal compliance and age-appropriate App experiences.</p>
+<p>Entering an adult's birth date does not establish the actual user's adult status or override age-related safeguards.</p>
+</article>
+
+<article class="card" id="en-2">
+<h2>2. How Information Is Used</h2>
+
+<ul>
+  <li>Calculate international age and Korean year-age.</li>
+  <li>Provide birth-year zodiac information.</li>
+  <li>Manage saved people and favorites.</li>
+  <li>Maintain sorting, language, and App preferences.</li>
+  <li>Deliver banner and interstitial advertisements.</li>
+  <li>Measure ordinary advertising performance and manage frequency.</li>
+  <li>Prevent advertising fraud and maintain security.</li>
+  <li>Diagnose technical errors and maintain reliability.</li>
+  <li>Support legal compliance and age-appropriate App experiences.</li>
+</ul>
+
+<p>Not every category of information is used for every purpose. Calculator records, advertising-related technical information, and Google Play Age Signals information are processed separately.</p>
+
+<h3>2.1 Restrictions on unrelated uses</h3>
+<ul>
+  <li>Names, nicknames, and birth dates are not directly provided to advertising SDKs.</li>
+  <li>Calculated ages are not used for personalized advertising or advertising targeting.</li>
+  <li>Saved people are not used to commercially infer family relationships or identities.</li>
+  <li>Birth years, ages, or zodiac signs are not used for commercial profiling.</li>
+  <li>Personal records are not sold, rented, or used for AI model training.</li>
+  <li>Entered birth dates and Google Play Age Signals information are not combined for advertising or marketing.</li>
+</ul>
+
+<h3>2.2 Calculation accuracy and limitations</h3>
+<p>Calculations depend on entered Gregorian birth dates, the applicable date, and supported calculation rules.</p>
+<p>Zodiac animals are calculated by birth year, not lunar new year or the beginning-of-spring cutoff.</p>
+<p>Results may vary because of device dates, time zones, incorrect inputs, or differences in calculation conventions.</p>
+<p>The App does not provide official identity verification, adult certification, legal eligibility determinations, or government-issued certificates. Users should consult official authorities for legally significant age requirements.</p>
+</article>
+
+<article class="card" id="en-3">
+<h2>3. Sharing of Information</h2>
+
+<p>The Developer does not sell, rent, or directly disclose locally stored names, birth dates, calculated ages, favorites, or Google Play Age Signals information to advertisers.</p>
+
+<p>Unity LevelPlay, Meta Audience Network, and associated advertising partners may process or share technical advertising information for ad delivery, measurement, security, and fraud prevention under their respective privacy policies and applicable laws.</p>
+
+<p>In certain jurisdictions, disclosure of advertising identifiers may constitute a sale, sharing, or targeted advertising. Applicable opt-out or restriction rights may be available.</p>
+
+<h3>3.1 International processing</h3>
+<p>Unity, Meta, Google, and associated global providers may process technical information outside users' countries of residence.</p>
+<p>Processing locations, transfer arrangements, retention periods, and safeguards depend on service configurations and provider policies.</p>
+<p>The Developer does not transmit locally saved birth-date records or Age Signals information internationally for storage on its own servers.</p>
+<p>Applicable international transfer notice, consent, and safeguard requirements apply where required by law.</p>
+
+<h3>3.2 Other disclosures</h3>
+<p>Information independently copied or shared by users is subject to the receiving service's policies. Information actually held by the Developer may be disclosed to competent authorities where legally required.</p>
+</article>
+
+<article class="card" id="en-4">
+<h2>4. Local Storage and Deletion</h2>
+
+<p>Saved names, birth dates, favorites, sorting preferences, and settings are stored locally for as long as necessary for App functionality or until deleted.</p>
+
+<p>Users may delete records through supported in-App deletion features, clear App data through Android settings, or uninstall the App.</p>
+
+<p>Clearing cache alone may not delete every saved record or setting.</p>
+
+<p>Android backup and restore settings may retain or restore copies. Screenshots, copied results, and information shared externally may require separate deletion.</p>
+
+<p>The Developer cannot remotely access or recover records stored exclusively on users' devices.</p>
+
+<p>Advertising and platform information is retained and deleted according to the respective providers' policies and applicable laws. Uninstalling the App does not automatically delete information already held by third parties.</p>
+
+<p>No separate account deletion procedure is provided because the App does not create Developer-operated user accounts.</p>
+</article>
+
+<article class="card" id="en-5">
+<h2>5. Children's Privacy and Age-Related Safeguards</h2>
+
+<p>The App is a general-purpose age calculator and is not designed primarily for children. Calculating or locally saving a child's age is distinct from verifying the actual App user's age.</p>
+
+<h3>5.1 Google Play Age Signals API</h3>
+<p>The App may use age ranges, age-related status, and related signals supplied through Google Play for legal compliance and age-appropriate App experiences.</p>
+<p>Signal availability depends on geographic regions, account status, platform settings, and applicable laws. Signals are processed locally to the extent necessary.</p>
+<p>The Developer does not directly request exact dates of birth, government identifiers, identity documents, or identity document photographs for Age Signals verification. Dates entered for ordinary age calculations are separate.</p>
+
+<h3>5.2 Protective measures</h3>
+<p>Where permitted by applicable laws and platform requirements, the App is designed to restrict application-initiated advertising SDK initialization, banner and interstitial requests, and advertisement displays when a user is identified as under 18 or required age confirmation remains incomplete.</p>
+<p>Necessary safeguards are designed to apply while required signals are pending, unavailable, or affected by errors.</p>
+<p>Any supported self-reported adult confirmation may be used only where legally and operationally permitted and does not replace mandatory age verification or parental approval.</p>
+<p>Where age confirmation is not required, applicable laws, platform requirements, and protective App settings apply.</p>
+<p>Independent SDK initialization and internal network communications depend on the technical configuration of the relevant release.</p>
+
+<h3>5.3 Purpose limitation</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals Processing Principles</strong>
+<p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+<p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+</div>
+
+<ul>
+  <li>No transmission to Developer-operated servers or separate user age databases.</li>
+  <li>No direct disclosure of age information or confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No other third-party disclosure except where required by law.</li>
+  <li>No advertising targeting, personalized advertisement selection, marketing, tracking, or profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or performance analysis.</li>
+  <li>No commercial optimization of advertisement placement, frequency, or profitability.</li>
+  <li>No sale, rental, commercial data products, or AI model training.</li>
+  <li>No combination with entered birth dates, names, favorites, or calculation records for commercial profiling.</li>
+  <li>No inference of exact birth dates or identities.</li>
+  <li>No manipulation of calculation formulas, inputs, or results.</li>
+  <li>No use as proof of legal identity, adult eligibility, or parental consent.</li>
+</ul>
+
+<p>Age Signals processing is limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</p>
+
+<h3>5.4 Separation from calculator results</h3>
+
+<div class="warning">
+<strong>Entered Birth Dates Are Not User Age Verification</strong>
+<p>Entering another person's date of birth or calculating an adult age does not change Google Play age confirmation results or override safeguards.</p>
+</div>
+
+<p>Age Signals information is not used as an input for calculating international age, Korean year-age, or zodiac animals.</p>
+<p>Core calculation and record-management features are designed to remain available during advertising restrictions, subject to applicable laws and platform eligibility requirements.</p>
+
+<h3>5.5 Consent and parental safeguards</h3>
+<p>Age confirmation is separate from advertising-related privacy consent. Adult confirmation does not satisfy independently required consent procedures.</p>
+<p>Parents and legal guardians may use supported Android and Google Play parental controls and contact the Developer regarding inappropriate processing of children's information.</p>
+<p>Where Google Play Families requirements apply, relevant advertising SDK, advertisement content, privacy, and parental requirements must be satisfied separately.</p>
+
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></p>
+</article>
+
+<article class="card" id="en-6">
+<h2>6. Your Rights and Choices</h2>
+
+<ul>
+  <li>Delete saved entries and favorites.</li>
+  <li>Clear App data or uninstall the App.</li>
+  <li>Reset or delete supported advertising identifiers.</li>
+  <li>Manage Android privacy settings.</li>
+  <li>Exercise applicable privacy rights.</li>
+</ul>
+
+<p>Depending on applicable laws, users may have rights to access, correct, delete, restrict, or object to processing, withdraw consent, request portability, opt out of targeted advertising, and complain to competent privacy authorities.</p>
+
+<p>Restricting personalized advertising or deleting advertising identifiers does not necessarily stop all advertisements or advertising-related processing.</p>
+
+<p>Where prior consent or privacy choices are legally required, those requirements and user choices must be respected.</p>
+
+<p>Requests concerning information actually processed or held by the Developer may be submitted using the contact details described in Section 9.</p>
+
+<p>Locally stored records cannot be remotely accessed, corrected, or deleted by the Developer. Information independently processed by third-party providers is subject to their respective request procedures.</p>
+
+<p>These limitations do not exclude the Developer's applicable legal obligations.</p>
+</article>
+
+<article class="card" id="en-7">
+<h2>7. Third-Party Services and Security</h2>
+
+<h3>7.1 Service providers</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>Advertising mediation, ad management, and ordinary performance measurement.</p>
+<p><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></p>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>The sole advertising network in the current configuration, supporting banner and interstitial delivery, measurement, security, and fraud prevention.</p>
+<p><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></p>
+<p><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></p>
+</div>
+
+<div class="service-box">
+<strong>Google Play and Android</strong>
+<p>App distribution, platform functionality, supported diagnostics, and age-related safeguards.</p>
+<p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></p>
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API</a></p>
+</div>
+
+<p>Previous versions used Unity LevelPlay and Unity Ads. Users of previous releases may remain subject to their respective advertising configurations.</p>
+<p>Unity Ads, ironSource Ads, Unity AdQuality, and rewarded advertisements are not included in the current advertising configuration.</p>
+
+<h3>7.2 Advertising rules</h3>
+<ul>
+  <li>Formats: banners and interstitials.</li>
+  <li>Minimum interstitial interval: three minutes (180 seconds).</li>
+  <li>Reference time: actual display time of the preceding interstitial.</li>
+  <li>The interval may continue to elapse while the App is closed.</li>
+  <li>No rewarded advertisements or rewarded advertising exemptions.</li>
+</ul>
+<p>Expiration of the interval does not automatically trigger or guarantee an advertisement. Availability depends on display conditions, readiness, connectivity, and privacy safeguards.</p>
+<p>Personalized or non-personalized advertisements may be provided according to applicable laws and privacy choices, separately from Age Signals processing.</p>
+<p>The Developer may review ordinary aggregated advertising reports but does not combine them with individual birth dates or Age Signals information.</p>
+
+<h3>7.3 Permissions</h3>
+<ul>
+  <li><code>INTERNET</code>: advertising and necessary platform communications.</li>
+  <li><code>ACCESS_NETWORK_STATE</code>: network connectivity checks.</li>
+  <li><code>AD_ID</code>: permitted advertising identifier access.</li>
+  <li>App-specific storage: local names, birth dates, and preferences.</li>
+</ul>
+<p>Actual permissions depend on App versions and SDK configurations. Core calculations do not require cameras, microphones, contacts, precise GPS locations, or financial information.</p>
+
+<h3>7.4 Security</h3>
+<p>The Developer seeks to minimize unnecessary data processing and protect local records using Android app-specific storage and system access controls.</p>
+<p>Local storage alone does not guarantee separate encryption or absolute security. Users are encouraged to enable screen locks, maintain updates, and delete unnecessary personal records.</p>
+
+<h3>7.5 External services and this webpage</h3>
+<p>External advertisements and privacy links may open third-party websites governed by their own privacy policies.</p>
+<p>This HTML document uses browser language or URL language selections. It does not include cookies, Local Storage, advertisements, or visitor-tracking scripts. The hosting provider may independently process access logs and technical information.</p>
+
+<h3>7.6 Intellectual property and liability</h3>
+<p>Original software, designs, and interfaces belong to JCraft Studio or their respective rights holders. The Developer does not claim exclusive ownership of personal birth dates, user records, or generally known age calculation formulas.</p>
+<p>The App is not an official government or identity verification service.</p>
+<p>Responsibility for calculation errors, incorrect inputs, local data loss, or external service interruptions is determined by applicable law and the circumstances involved. Nothing in this Policy excludes mandatory liability or statutory user rights.</p>
+</article>
+
+<article class="card" id="en-8">
+<h2>8. Changes to This Policy</h2>
+
+<p>This Policy may be updated to reflect changes in laws, App functionality, advertising services, platform policies, or information processing practices.</p>
+
+<p>Updated versions will be published here. Additional notices or separate consent procedures will be provided where legally required.</p>
+
+<p>Google Play Data safety disclosures will be reviewed to reflect actual functionality, permissions, and SDK configurations.</p>
+
+<div class="service-box">
+<strong>Revision History</strong>
+<p>Effective Date: November 9, 2026</p>
+<p>Previous Update: November 9, 2026</p>
+<p><strong>Last Updated: December 8, 2026</strong></p>
+</div>
+
+<p>This revision reflects Meta Audience Network, the three-minute interstitial interval, Google Play Age Signals API, and restrictions on unrelated uses of entered birth dates.</p>
+</article>
+
+<article class="card" id="en-9">
+<h2>9. Developer and Contact</h2>
+
+<p><strong>Developer:</strong> JCraft Studio</p>
+<p><strong>Application:</strong> Korean Age Calculator</p>
+<p><strong>Platform:</strong> Google Play (Android)</p>
+
+<p>For privacy inquiries, rights requests, or App support, use the developer contact information published on the App's Google Play Store listing.</p>
+
+<p>Contact information, inquiry contents, and attachments voluntarily provided may be processed as necessary to respond and comply with applicable laws. Such information is not used for advertising targeting, commercial profiling, or AI training and is retained only as necessary, subject to legal retention requirements.</p>
+
+<div class="warning">
+<strong>Protect Personal Information When Contacting Us</strong>
+<p>Avoid unnecessarily submitting real names, birth dates, government identifiers, or other people's personal information. Use fictional test values or redacted screenshots when reporting calculation errors.</p>
+</div>
+
+<a href="#top" class="top-link">Back to top</a>
+</article>
+
+</section>
+
+<!-- ======================================= -->
+<!-- ENGLISH (INDIA)                         -->
+<!-- ======================================= -->
+
+<section id="en-in" lang="en-IN">
+
+<div class="card">
+<h2>Privacy Policy Overview</h2>
+
+<p><strong>Korean Age Calculator</strong> is independently developed and operated by <strong>JCraft Studio</strong> (the "Developer").</p>
+
+<p>The App calculates international age, Korean year-age, and related information from Gregorian birth dates. No account registration or sign-in is required.</p>
+
+<div class="notice">
+<strong>Key Privacy Information</strong>
+<p>Personal birth-date records remain on your device. Advertising is provided through Unity LevelPlay using Meta Audience Network only in the current configuration. Entered birth dates are not used for advertising targeting or actual user age verification.</p>
+<p>Google Play Age Signals information is processed separately for legal compliance and age-appropriate App experiences.</p>
+</div>
+
+<p class="note">Effective Date: 2026-11-09 · Last Updated: 2026-12-08</p>
+</div>
+
+<article class="card" id="en-in-1">
+<h2>1. Information We Process</h2>
+
+<h3>1.1 Information saved on your device</h3>
+<ul>
+  <li>Names or nicknames.</li>
+  <li>Dates of birth using the Gregorian calendar.</li>
+  <li>Calculated ages and related results.</li>
+  <li>Saved people, favourites, and sorting preferences.</li>
+  <li>Language and App settings.</li>
+  <li>Interstitial display times and frequency-control state.</li>
+</ul>
+<p>Names and dates of birth may constitute personal information. Saved records remain on the device and are not automatically sent to a Developer-operated server. No separate user account or birth-date database is operated by the Developer.</p>
+
+<p>Users entering another person's information must have an appropriate legal basis, permission, or consent where required. Use nicknames and avoid unnecessary identifiers, contact details, or financial information. Applicable parental authorisation requirements must be respected when storing children's information.</p>
+
+<h3>1.2 Advertising information</h3>
+<p>The current configuration uses Unity LevelPlay for mediation and Meta Audience Network as the sole advertising network.</p>
+<p>Advertising providers may process Android Advertising ID, permitted identifiers, IP addresses, network information, approximate location inferred from IP addresses, device and operating system information, language, App identifiers, versions, impressions, clicks, interactions, diagnostic information, fraud-prevention information, and applicable privacy consent or restriction status.</p>
+<p>Processing varies by SDK settings, device environment, region, privacy choices, and applicable laws.</p>
+
+<h3>1.3 Diagnostics and age-related information</h3>
+<p>Android or Google Play diagnostic features may support App reliability. The Developer does not use personal birth-date records or Age Signals information for ordinary service analytics.</p>
+<p>Calculator birth dates and Google Play Age Signals information are processed separately. Entered dates may belong to other people and do not establish the actual user's age.</p>
+</article>
+
+<article class="card" id="en-in-2">
+<h2>2. How Information Is Used</h2>
+
+<ul>
+  <li>Calculate international age, Korean year-age, and zodiac information.</li>
+  <li>Display saved people and favourites.</li>
+  <li>Maintain sorting and App preferences.</li>
+  <li>Deliver advertisements and measure ordinary performance.</li>
+  <li>Manage advertising frequency and prevent invalid activity.</li>
+  <li>Diagnose technical issues and maintain security.</li>
+  <li>Support legal compliance and age-appropriate App experiences.</li>
+</ul>
+
+<p>Personal birth dates, names, calculated ages, and saved people are not directly provided to advertising SDKs or used for advertising targeting, marketing, family relationship inference, tracking, commercial profiling, sale, rental, AI training, or commercial data products.</p>
+
+<p>The Developer does not combine personal birth-date records or calculated ages with Google Play Age Signals information for advertising or marketing.</p>
+
+<p>Zodiac animals are calculated by birth year, not lunar new year or beginning-of-spring cutoffs.</p>
+
+<p>Calculation results may vary according to inputs, device dates, time zones, and calculation conventions. The App does not provide official identity verification, adult certification, legal eligibility determinations, or official certificates. Legally significant ages must be verified using appropriate official sources.</p>
+</article>
+
+<article class="card" id="en-in-3">
+<h2>3. Sharing and International Processing</h2>
+
+<p>The Developer does not sell, rent, or directly disclose personal birth-date records, favourites, calculated ages, or Google Play Age Signals information to advertisers.</p>
+
+<p>Unity LevelPlay, Meta Audience Network, and related partners may process or share technical advertising information under their privacy policies and applicable laws.</p>
+
+<p>Applicable laws may classify certain advertising identifier disclosures as sale, sharing, or targeted advertising and provide related opt-out rights.</p>
+
+<p>Global service providers may process technical information outside the user's country of residence. Processing locations, retention periods, transfer arrangements, and safeguards depend on their actual services and policies.</p>
+
+<p>The Developer does not transmit personal birth-date records or Age Signals information internationally for storage on its own servers.</p>
+
+<p>Applicable international transfer, consent, and notice requirements apply where legally required. Independently shared information is subject to the receiving service's policies. Information actually held by the Developer may be disclosed where legally required.</p>
+</article>
+
+<article class="card" id="en-in-4">
+<h2>4. Retention and Deletion</h2>
+
+<p>Local records remain on the device for as long as needed for functionality or until deleted. Users may remove saved items inside the App, clear App data through Android settings, or uninstall the App.</p>
+
+<p>Clearing cache alone may not remove all records. Android backup and restoration may retain or restore some data.</p>
+
+<p>Screenshots, copied results, and externally shared information may require separate deletion.</p>
+
+<p>The Developer cannot remotely access or recover exclusively local records. Advertising information is retained and deleted under providers' policies and applicable laws; uninstalling the App does not automatically delete third-party data.</p>
+
+<p>No separate account deletion process is necessary because the App does not create Developer-operated accounts.</p>
+</article>
+
+<article class="card" id="en-in-5">
+<h2>5. Children, Age Signals and User Choices</h2>
+
+<p>The App is intended for general users and is not designed primarily for children. Calculating a child's age does not establish the actual App user's age.</p>
+
+<h3>5.1 Google Play Age Signals API</h3>
+<p>The App may process age ranges and age-related status supplied through Google Play locally for legal compliance and age-appropriate App experiences. Availability depends on region, account status, platform settings, and applicable laws.</p>
+<p>The Developer does not directly request exact birth dates, government identifiers, or identity documents for Age Signals verification. Ordinary calculator birth dates are separate.</p>
+
+<h3>5.2 Protective restrictions</h3>
+<p>Where permitted by applicable laws and platform requirements, the App is designed to restrict application-initiated advertising SDK initialisation, advertisement requests, and displays for users identified as under 18 or users whose required age confirmation is incomplete.</p>
+<p>Necessary safeguards also apply by design while required signals are pending, unavailable, or affected by errors.</p>
+<p>Any supported self-reported adult confirmation may be used only where permitted and does not replace mandatory age verification or parental approval. Where confirmation is not required, applicable laws and protective settings apply.</p>
+<p>Independent SDK initialisation and network communications depend on the actual release configuration.</p>
+
+<h3>5.3 Purpose limitation</h3>
+
+<div class="notice">
+<strong>Age Signals Processing Principles</strong>
+<p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+<p>Protective measures are applied only within the scope permitted by applicable laws and Google Play requirements.</p>
+</div>
+
+<ul>
+  <li>No transmission to Developer-operated servers or separate age databases.</li>
+  <li>No direct provision of age information or confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No other third-party disclosure except where legally required.</li>
+  <li>No advertising targeting, personalised advertisement selection, marketing, tracking, or profiling.</li>
+  <li>No general service analytics, behavioural analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or performance analysis.</li>
+  <li>No commercial optimisation of advertising placement, frequency, or profitability.</li>
+  <li>No sale, rental, commercial data products, or AI model training.</li>
+  <li>No commercial combination with names, entered birth dates, favourites, or calculation records.</li>
+  <li>No inference of exact birth dates or identities.</li>
+  <li>No manipulation of age calculation formulas, inputs, or results.</li>
+  <li>No use as proof of identity, legal adult eligibility, or parental consent.</li>
+</ul>
+
+<p>Processing is limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</p>
+
+<p>Entering an adult birth date does not override the actual user's age-related safeguards. Core calculations and saved-record functionality are designed to remain available during advertising restrictions, subject to applicable laws and platform eligibility.</p>
+
+<p>Age confirmation does not replace separately required privacy consent. Parents and legal guardians may use supported platform controls and contact the Developer. Google Play Families requirements must be satisfied separately where applicable.</p>
+
+<h3>5.4 User rights and choices</h3>
+<p>Users may manage local records, Android advertising identifiers, and supported privacy settings. Depending on applicable laws, users may have access, correction, deletion, restriction, objection, consent withdrawal, portability, advertising opt-out, and complaint rights.</p>
+<p>Deleting advertising identifiers does not necessarily stop all advertising or related processing. Legally required consent and privacy choices must be respected.</p>
+<p>Requests concerning information held by the Developer may be submitted using the contact details below. Third-party data requests may follow the relevant providers' procedures.</p>
+</article>
+
+<article class="card" id="en-in-6">
+<h2>6. Third-Party Services and Security</h2>
+
+<p><strong>Unity LevelPlay:</strong> Advertising mediation and ordinary performance measurement.</p>
+<p><strong>Meta Audience Network:</strong> Sole advertising delivery network in the current configuration.</p>
+<p><strong>Google Play and Android:</strong> App distribution, platform functionality, diagnostics, and age-related safeguards.</p>
+
+<div class="service-box">
+<p><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity App User Privacy Policy</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></p>
+<p><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></p>
+<p><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></p>
+<p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></p>
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API</a></p>
+</div>
+
+<p>Previous releases used Unity Ads through Unity LevelPlay. Unity Ads, ironSource Ads, Unity AdQuality, and rewarded advertisements are excluded from the current advertising configuration.</p>
+
+<h3>6.1 Advertising rules</h3>
+<p>Only banners and interstitial advertisements are supported. The minimum interstitial interval is three minutes (180 seconds), measured from the actual preceding display time. The interval may continue while the App is closed.</p>
+<p>Interval expiration does not guarantee an advertisement. Display depends on readiness, connectivity, eligibility, and privacy safeguards. Rewarded advertisements and rewarded advertising exemptions are not provided.</p>
+<p>Personalised advertising may occur where legally permitted and consistent with user choices, separately from Age Signals information. Ordinary aggregated advertising reports are not combined with personal birth-date records or age signals.</p>
+
+<h3>6.2 Permissions and security</h3>
+<p>The App may use INTERNET, ACCESS_NETWORK_STATE, AD_ID, and Android app-specific storage for advertising, necessary platform communications, connectivity, and local records. Actual permissions depend on release configurations.</p>
+<p>Core calculations do not require camera, microphone, contacts, precise GPS location, or financial information.</p>
+<p>Android storage and access controls help protect records. Local storage alone does not guarantee separate encryption or absolute security. Use device locks, updates, and appropriate deletion practices.</p>
+
+<h3>6.3 External services and limitations</h3>
+<p>External websites are governed by their own policies. This HTML document does not include cookies, Local Storage, advertising, or tracking scripts; its hosting provider may process technical access logs.</p>
+<p>Original code and designs belong to JCraft Studio or their respective rights holders. No exclusive ownership is claimed over personal birth dates or generally known calculation formulas.</p>
+<p>The App is not an official government or identity verification service. Responsibility for incorrect calculations, data loss, or service interruptions is determined by applicable law. Mandatory liability and statutory user rights are not excluded.</p>
+</article>
+
+<article class="card" id="en-in-7">
+<h2>7. Changes and Contact</h2>
+
+<p>Updates reflecting changes in laws, functionality, advertising, or platform requirements will be published on this page. Additional notices and consent procedures will be provided where legally required.</p>
+
+<p>Google Play Data safety disclosures will be reviewed against the actual App configuration.</p>
+
+<p><strong>Developer:</strong> JCraft Studio</p>
+<p>For privacy inquiries, rights requests, and support, use the developer contact details published on the Google Play listing.</p>
+
+<p>Voluntarily provided contact details, inquiries, and attachments may be processed as necessary for support and legal compliance. They are not used for advertising, commercial profiling, or AI training and are retained only as necessary, subject to legal requirements.</p>
+
+<p>Use fictional names and birth dates or redacted screenshots when reporting errors. Avoid sending unnecessary personal information.</p>
+
+<p class="note">Effective Date: 2026-11-09<br>Previous Update: 2026-11-09<br><strong>Last Updated: 2026-12-08</strong></p>
+
+<a href="#top" class="top-link">Back to top</a>
+</article>
+
+</section>
+
+<!-- ======================================= -->
+<!-- ESPAÑOL                                 -->
+<!-- ======================================= -->
+
+<section id="es" lang="es">
+
+<div class="card">
+<h2>Resumen de privacidad</h2>
+
+<p><strong>Korean Age Calculator</strong> es una aplicación desarrollada de forma independiente por <strong>JCraft Studio</strong> (el "Desarrollador").</p>
+
+<p>La aplicación calcula la edad internacional, la edad por año al estilo coreano y otros datos relacionados a partir de fechas de nacimiento del calendario gregoriano. No es necesario crear una cuenta.</p>
+
+<div class="notice">
+<strong>Información esencial</strong>
+<p>Los registros personales se almacenan en el dispositivo. La configuración publicitaria actual utiliza Meta Audience Network mediante Unity LevelPlay.</p>
+<p>Las fechas introducidas para calcular edades no se utilizan para segmentación publicitaria ni para verificar la edad real del usuario. La información de Google Play Age Signals se trata por separado.</p>
+</div>
+
+<p class="note">Entrada en vigor: 2026-11-09 · Última actualización: 2026-12-08</p>
+</div>
+
+<article class="card" id="es-1">
+<h2>1. Información tratada</h2>
+
+<h3>1.1 Datos guardados en el dispositivo</h3>
+<ul>
+  <li>Nombres o apodos.</li>
+  <li>Fechas de nacimiento del calendario gregoriano.</li>
+  <li>Edades calculadas y resultados relacionados.</li>
+  <li>Personas guardadas y favoritos.</li>
+  <li>Preferencias de ordenación, idioma y configuración.</li>
+  <li>Horarios de presentación de anuncios intersticiales y control de frecuencia.</li>
+</ul>
+
+<p>Los nombres y las fechas de nacimiento pueden constituir datos personales. Los registros se almacenan localmente y no se envían automáticamente a servidores del Desarrollador. No existe una base de datos independiente de cuentas o fechas de nacimiento administrada por el Desarrollador.</p>
+
+<p>Si introduces información de otras personas, debes disponer de una base jurídica, autorización o consentimiento cuando corresponda. Utiliza apodos cuando sea posible y evita documentos de identidad, direcciones, datos financieros y datos de contacto innecesarios. Respeta los requisitos de protección y autorización parental cuando guardes información de menores.</p>
+
+<h3>1.2 Datos publicitarios</h3>
+<p>La configuración actual utiliza Unity LevelPlay como plataforma de mediación y Meta Audience Network como única red publicitaria.</p>
+<p>Los proveedores pueden tratar identificadores publicitarios de Android, direcciones IP, información de red, ubicación aproximada inferida de la IP, modelo del dispositivo, sistema operativo, idioma, identificadores y versiones de la aplicación, solicitudes de anuncios, impresiones, clics, interacciones, diagnósticos, información de seguridad y prevención del fraude, así como estados de consentimiento o restricción cuando corresponda.</p>
+<p>El tratamiento depende de la configuración del SDK, el dispositivo, la región, las opciones de privacidad y la legislación aplicable.</p>
+
+<h3>1.3 Diagnósticos e información de edad</h3>
+<p>Se pueden utilizar funciones de diagnóstico de Android o Google Play para mantener la estabilidad. El Desarrollador no utiliza los registros personales de nacimiento ni Google Play Age Signals para análisis generales del servicio.</p>
+<p>Las fechas introducidas en la calculadora y las señales de edad de Google Play se tratan por separado. Una fecha introducida puede pertenecer a otra persona.</p>
+</article>
+
+<article class="card" id="es-2">
+<h2>2. Finalidades del tratamiento</h2>
+
+<ul>
+  <li>Calcular la edad internacional y la edad por año al estilo coreano.</li>
+  <li>Mostrar información zodiacal según el año de nacimiento.</li>
+  <li>Gestionar personas guardadas y favoritos.</li>
+  <li>Mantener las preferencias de la aplicación.</li>
+  <li>Mostrar anuncios y medir su rendimiento general.</li>
+  <li>Gestionar la frecuencia publicitaria y prevenir fraudes.</li>
+  <li>Diagnosticar errores y mantener la seguridad.</li>
+  <li>Cumplir la legislación y proporcionar experiencias adecuadas a la edad.</li>
+</ul>
+
+<p>Los nombres, las fechas de nacimiento, las edades calculadas y los registros personales no se proporcionan directamente a los SDK publicitarios ni se utilizan para segmentación publicitaria, publicidad personalizada, marketing, seguimiento, inferencias comerciales sobre relaciones familiares, elaboración de perfiles, venta, alquiler o entrenamiento de modelos de IA.</p>
+
+<p>No se combinan estos registros con Google Play Age Signals para publicidad o marketing.</p>
+
+<p>El signo zodiacal se calcula por el año de nacimiento, no por la fecha del año nuevo lunar ni por el inicio tradicional de la primavera.</p>
+
+<p>Los resultados pueden variar por errores de entrada, fechas del dispositivo, zonas horarias o métodos de cálculo. La aplicación no proporciona verificación oficial de identidad, certificación de mayoría de edad, determinación de requisitos legales ni certificados oficiales.</p>
+</article>
+
+<article class="card" id="es-3">
+<h2>3. Comunicación y tratamiento internacional de datos</h2>
+
+<p>El Desarrollador no vende, alquila ni comunica directamente a anunciantes los nombres, fechas de nacimiento, favoritos, edades calculadas ni datos de Google Play Age Signals.</p>
+
+<p>Unity LevelPlay, Meta Audience Network y sus socios pueden tratar o compartir información técnica publicitaria conforme a sus políticas y a la legislación aplicable.</p>
+
+<p>En determinadas jurisdicciones, la comunicación de identificadores publicitarios puede considerarse venta, intercambio de datos o publicidad dirigida y estar sujeta a derechos de oposición.</p>
+
+<p>Los proveedores globales pueden tratar datos técnicos fuera del país de residencia del usuario. Los países de tratamiento, plazos de conservación, mecanismos de transferencia y garantías dependen de los servicios y políticas de cada proveedor.</p>
+
+<p>El Desarrollador no transfiere internacionalmente registros personales de nacimiento ni señales de edad para almacenarlos en sus propios servidores.</p>
+
+<p>Se aplicarán los requisitos legales de información, consentimiento y protección de transferencias internacionales cuando corresponda.</p>
+
+<p>La información compartida voluntariamente por el usuario está sujeta a las políticas del servicio receptor. Los datos realmente disponibles para el Desarrollador podrán comunicarse a autoridades competentes cuando la ley lo exija.</p>
+</article>
+
+<article class="card" id="es-4">
+<h2>4. Conservación y eliminación</h2>
+
+<p>Los registros locales se conservan mientras sean necesarios para las funciones de la aplicación o hasta que el usuario los elimine.</p>
+
+<p>Puedes eliminar registros mediante las funciones disponibles, borrar los datos de la aplicación en Android o desinstalarla.</p>
+
+<p>Borrar únicamente la caché puede no eliminar todos los registros. Las copias de seguridad y restauración de Android pueden conservar o restaurar algunos datos.</p>
+
+<p>Las capturas de pantalla, los resultados copiados y los datos compartidos externamente pueden requerir una eliminación independiente.</p>
+
+<p>El Desarrollador no puede acceder de forma remota a los registros exclusivamente locales ni recuperarlos.</p>
+
+<p>La conservación y eliminación de datos publicitarios se rige por las políticas de los proveedores y las leyes aplicables. Desinstalar la aplicación no elimina automáticamente los datos conservados por terceros.</p>
+
+<p>No se ofrece un procedimiento independiente de eliminación de cuenta porque no se crean cuentas administradas por el Desarrollador.</p>
+</article>
+
+<article class="card" id="es-5">
+<h2>5. Privacidad infantil, señales de edad y opciones</h2>
+
+<p>La aplicación es una herramienta de uso general y no está dirigida principalmente a menores. Calcular la edad de un menor no equivale a verificar la edad real del usuario.</p>
+
+<h3>5.1 Google Play Age Signals API</h3>
+<p>La aplicación puede tratar localmente rangos de edad, estados de verificación y señales proporcionadas por Google Play para cumplir la legislación y ofrecer experiencias adecuadas a la edad.</p>
+<p>La disponibilidad depende de la región, la cuenta, la configuración de la plataforma y la legislación aplicable.</p>
+<p>El Desarrollador no solicita directamente fechas de nacimiento exactas, documentos de identidad ni fotografías de documentos para verificar las señales de edad. Las fechas introducidas para cálculos ordinarios son independientes.</p>
+
+<h3>5.2 Medidas de protección</h3>
+<p>Dentro de lo permitido por las leyes y los requisitos de la plataforma, la aplicación está diseñada para restringir las llamadas de inicialización del SDK publicitario realizadas por la aplicación, las solicitudes de anuncios y su presentación cuando el usuario sea identificado como menor de 18 años o no se haya completado una verificación de edad requerida.</p>
+<p>Las medidas necesarias también están previstas cuando las señales requeridas estén pendientes, no estén disponibles o presenten errores.</p>
+<p>Cualquier confirmación de mayoría de edad declarada por el usuario solo puede utilizarse cuando esté permitida y no sustituye la verificación obligatoria ni la autorización parental. Si no se requiere verificación, se aplican las leyes y medidas de protección correspondientes.</p>
+<p>La inicialización independiente del SDK y sus comunicaciones de red dependen de la configuración técnica de la versión distribuida.</p>
+
+<h3>5.3 Limitación de finalidad</h3>
+
+<div class="notice">
+<strong>Principios de Google Play Age Signals</strong>
+<p>El Desarrollador trata la información relacionada con la edad recibida mediante Google Play Age Signals API exclusivamente para cumplir la legislación aplicable y proporcionar experiencias adecuadas a la edad, y no la utiliza para ninguna otra finalidad.</p>
+<p>Las medidas de protección se aplican únicamente dentro de lo permitido por la legislación y los requisitos pertinentes de Google Play.</p>
+</div>
+
+<ul>
+  <li>No se envían señales de edad a servidores del Desarrollador ni a bases de datos independientes de edades.</li>
+  <li>No se comunican directamente las señales ni el estado de verificación a Unity LevelPlay, Meta Audience Network u otras redes publicitarias.</li>
+  <li>No se comunican a otros terceros salvo obligación legal.</li>
+  <li>No se utilizan para segmentación, publicidad personalizada, marketing, seguimiento ni elaboración de perfiles.</li>
+  <li>No se utilizan para análisis generales, estadísticas de uso ni análisis de comportamiento.</li>
+  <li>No se utilizan para analizar ingresos, tasas de clics ni rendimiento publicitario por edad.</li>
+  <li>No se utilizan para optimizar comercialmente la ubicación, frecuencia o rentabilidad de anuncios.</li>
+  <li>No se venden, alquilan ni utilizan para productos comerciales de datos o entrenamiento de IA.</li>
+  <li>No se combinan con nombres, fechas de nacimiento, favoritos o registros para elaborar perfiles comerciales.</li>
+  <li>No se utilizan para inferir fechas exactas de nacimiento o identidades.</li>
+  <li>No se utilizan para alterar fórmulas, entradas ni resultados de cálculo.</li>
+  <li>No constituyen prueba de identidad, mayoría de edad legal ni consentimiento parental.</li>
+</ul>
+
+<p>El tratamiento se limita al alcance y al tiempo necesarios para el cumplimiento legal y la protección adecuada a la edad.</p>
+
+<p>Introducir la fecha de nacimiento de un adulto no modifica la verificación del usuario real ni desactiva las medidas de protección.</p>
+
+<p>Las funciones básicas están diseñadas para seguir disponibles durante las restricciones publicitarias, dentro de lo permitido por la ley y la plataforma.</p>
+
+<p>La confirmación de edad no sustituye el consentimiento publicitario requerido. Los padres o tutores pueden utilizar los controles de la plataforma y contactar al Desarrollador. Los requisitos de Google Play Families deben cumplirse por separado cuando correspondan.</p>
+
+<h3>5.4 Derechos y opciones</h3>
+<p>Puedes eliminar registros, gestionar el identificador publicitario de Android y utilizar las opciones de privacidad disponibles.</p>
+<p>Según la legislación aplicable, puedes tener derechos de acceso, rectificación, eliminación, limitación, oposición, retirada del consentimiento, portabilidad, rechazo de publicidad dirigida y reclamación ante autoridades competentes.</p>
+<p>Eliminar un identificador publicitario no necesariamente detiene todos los anuncios o tratamientos asociados. Deben respetarse los requisitos legales de consentimiento y privacidad.</p>
+<p>Las solicitudes sobre datos del Desarrollador pueden enviarse mediante el contacto indicado más abajo. Los datos de terceros están sujetos a sus procedimientos correspondientes.</p>
+</article>
+
+<article class="card" id="es-6">
+<h2>6. Servicios de terceros y seguridad</h2>
+
+<p><strong>Unity LevelPlay:</strong> Mediación publicitaria y medición general.</p>
+<p><strong>Meta Audience Network:</strong> Única red publicitaria de la configuración actual.</p>
+<p><strong>Google Play y Android:</strong> Distribución, funciones de plataforma, diagnósticos y protección relacionada con la edad.</p>
+
+<div class="service-box">
+<p><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Política de privacidad de Unity</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Privacidad de usuarios de aplicaciones de Unity</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Preguntas frecuentes de privacidad de Unity</a></p>
+<p><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Política de privacidad de Meta</a></p>
+<p><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></p>
+<p><a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener noreferrer">Política de privacidad de Google</a></p>
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API</a></p>
+</div>
+
+<p>Las versiones anteriores utilizaban Unity Ads mediante Unity LevelPlay. La configuración actual no incluye Unity Ads, ironSource Ads, Unity AdQuality ni anuncios recompensados.</p>
+
+<h3>6.1 Reglas publicitarias</h3>
+<p>Se ofrecen anuncios de banner e intersticiales. El intervalo mínimo entre anuncios intersticiales es de tres minutos (180 segundos), contado desde la presentación real del anuncio anterior. El tiempo puede transcurrir mientras la aplicación esté cerrada.</p>
+<p>La finalización del intervalo no garantiza la presentación de un anuncio. Depende de la disponibilidad, la conexión, las condiciones de presentación y las medidas de privacidad.</p>
+<p>No se ofrecen anuncios recompensados ni exenciones publicitarias por ver anuncios.</p>
+<p>La publicidad personalizada puede ofrecerse cuando esté permitida y sea compatible con las opciones del usuario, independientemente de las señales de edad. Los informes publicitarios agregados no se combinan con registros personales de nacimiento ni señales de edad.</p>
+
+<h3>6.2 Permisos y seguridad</h3>
+<p>La aplicación puede utilizar INTERNET, ACCESS_NETWORK_STATE, AD_ID y almacenamiento privado de Android. Los permisos efectivos dependen de la versión y del SDK.</p>
+<p>Los cálculos básicos no requieren cámara, micrófono, contactos, ubicación GPS precisa ni información financiera.</p>
+<p>Se utilizan mecanismos de almacenamiento y control de acceso de Android para proteger registros. El almacenamiento local no garantiza cifrado independiente ni seguridad absoluta. Se recomienda bloquear el dispositivo, mantenerlo actualizado y eliminar registros innecesarios.</p>
+
+<h3>6.3 Servicios externos y responsabilidad</h3>
+<p>Los sitios externos se rigen por sus propias políticas. Este documento HTML no contiene cookies, Local Storage, anuncios ni scripts de seguimiento. El proveedor de alojamiento puede tratar registros técnicos de acceso.</p>
+<p>El código y los diseños originales pertenecen a JCraft Studio o a sus titulares legítimos. No se reclama propiedad exclusiva sobre fechas de nacimiento personales ni fórmulas de cálculo de uso general.</p>
+<p>La aplicación no es un servicio gubernamental ni de verificación oficial de identidad. La responsabilidad por errores, pérdida de datos o interrupciones se determina según la legislación aplicable. No se excluyen responsabilidades obligatorias ni derechos legales.</p>
+</article>
+
+<article class="card" id="es-7">
+<h2>7. Cambios y contacto</h2>
+
+<p>Las actualizaciones de esta política se publicarán en esta página. Cuando la ley lo exija, se proporcionarán avisos adicionales o procedimientos de consentimiento independientes.</p>
+<p>La información de seguridad de datos de Google Play se revisará conforme a la configuración real de la aplicación.</p>
+
+<p><strong>Desarrollador:</strong> JCraft Studio</p>
+<p>Para consultas de privacidad, solicitudes de derechos o asistencia, utiliza los datos de contacto publicados en la ficha de Google Play.</p>
+
+<p>Los datos de contacto, consultas y archivos proporcionados voluntariamente pueden tratarse durante el tiempo necesario para responder y cumplir las obligaciones legales. No se utilizan para publicidad, perfiles comerciales ni entrenamiento de IA.</p>
+
+<p>Utiliza nombres y fechas ficticias o capturas con datos personales ocultos al informar de errores.</p>
+
+<p class="note">Entrada en vigor: 2026-11-09<br>Actualización anterior: 2026-11-09<br><strong>Última actualización: 2026-12-08</strong></p>
+
+<a href="#top" class="top-link">Volver arriba</a>
+</article>
+
+</section>
+
+<!-- ======================================= -->
+<!-- PORTUGUÊS (BRASIL)                      -->
+<!-- ======================================= -->
+
+<section id="pt" lang="pt-BR">
+
+<div class="card">
+<h2>Visão geral da privacidade</h2>
+
+<p><strong>Korean Age Calculator</strong> é um aplicativo desenvolvido de forma independente pela <strong>JCraft Studio</strong> (o "Desenvolvedor").</p>
+
+<p>O aplicativo calcula a idade internacional, a idade coreana baseada no ano de nascimento e informações relacionadas utilizando datas do calendário gregoriano. Não é necessário criar uma conta.</p>
+
+<div class="notice">
+<strong>Informações essenciais</strong>
+<p>Os registros pessoais são armazenados no dispositivo. A configuração atual utiliza Meta Audience Network por meio da Unity LevelPlay.</p>
+<p>As datas de nascimento inseridas não são utilizadas para direcionamento de anúncios ou verificação da idade real do usuário. Os dados do Google Play Age Signals são tratados separadamente.</p>
+</div>
+
+<p class="note">Vigência: 2026-11-09 · Última atualização: 2026-12-08</p>
+</div>
+
+<article class="card" id="pt-1">
+<h2>1. Informações tratadas</h2>
+
+<h3>1.1 Dados armazenados no dispositivo</h3>
+<ul>
+  <li>Nomes ou apelidos.</li>
+  <li>Datas de nascimento do calendário gregoriano.</li>
+  <li>Idades calculadas e resultados relacionados.</li>
+  <li>Pessoas salvas e favoritos.</li>
+  <li>Preferências de ordenação, idioma e configurações.</li>
+  <li>Horários de exibição de anúncios intersticiais e controle de frequência.</li>
+</ul>
+
+<p>Nomes e datas de nascimento podem constituir dados pessoais. Os registros são armazenados localmente e não são enviados automaticamente a servidores do Desenvolvedor. Não existe um banco de dados separado de contas ou datas de nascimento mantido pelo Desenvolvedor.</p>
+
+<p>Ao inserir informações de terceiros, o usuário deve possuir base legal, autorização ou consentimento quando necessário. Utilize apelidos sempre que possível e evite documentos de identificação, endereços, dados financeiros e contatos desnecessários. Respeite os requisitos de proteção e autorização dos responsáveis ao armazenar dados de crianças.</p>
+
+<h3>1.2 Dados de publicidade</h3>
+<p>A configuração atual utiliza Unity LevelPlay como plataforma de mediação e Meta Audience Network como única rede de anúncios.</p>
+<p>Os provedores podem tratar identificadores de publicidade do Android, endereços IP, informações de rede, localização aproximada inferida pelo IP, modelo do dispositivo, sistema operacional, idioma, identificadores e versões do aplicativo, solicitações de anúncios, impressões, cliques, interações, diagnósticos, informações de segurança e prevenção de fraudes, além de estados de consentimento ou restrição quando aplicável.</p>
+<p>O tratamento varia conforme a configuração do SDK, o dispositivo, a região, as escolhas de privacidade e a legislação aplicável.</p>
+
+<h3>1.3 Diagnósticos e informações de idade</h3>
+<p>Recursos de diagnóstico do Android ou Google Play podem ser utilizados para melhorar a estabilidade. O Desenvolvedor não utiliza registros pessoais de nascimento ou Google Play Age Signals para análises gerais do serviço.</p>
+<p>As datas inseridas na calculadora e os sinais de idade do Google Play são tratados separadamente. Uma data inserida pode pertencer a outra pessoa.</p>
+</article>
+
+<article class="card" id="pt-2">
+<h2>2. Finalidades do tratamento</h2>
+
+<ul>
+  <li>Calcular a idade internacional e a idade coreana baseada no ano.</li>
+  <li>Apresentar informações zodiacais pelo ano de nascimento.</li>
+  <li>Gerenciar pessoas salvas e favoritos.</li>
+  <li>Manter as preferências do aplicativo.</li>
+  <li>Exibir anúncios e medir seu desempenho geral.</li>
+  <li>Gerenciar a frequência e prevenir fraudes publicitárias.</li>
+  <li>Diagnosticar erros e manter a segurança.</li>
+  <li>Cumprir a legislação e proporcionar experiências adequadas à idade.</li>
+</ul>
+
+<p>Nomes, datas de nascimento, idades calculadas e registros pessoais não são fornecidos diretamente aos SDKs de anúncios nem utilizados para direcionamento, publicidade personalizada, marketing, rastreamento, inferências comerciais sobre relações familiares, criação de perfis, venda, aluguel ou treinamento de modelos de IA.</p>
+
+<p>Esses registros não são combinados com Google Play Age Signals para publicidade ou marketing.</p>
+
+<p>O zodíaco é calculado pelo ano de nascimento, não pela data do ano novo lunar nem pelo início tradicional da primavera.</p>
+
+<p>Os resultados podem variar por erros de entrada, datas do dispositivo, fusos horários ou métodos de cálculo. O aplicativo não oferece verificação oficial de identidade, certificação de maioridade, determinação de elegibilidade legal ou emissão de certificados oficiais.</p>
+</article>
+
+<article class="card" id="pt-3">
+<h2>3. Compartilhamento e tratamento internacional</h2>
+
+<p>O Desenvolvedor não vende, aluga nem fornece diretamente a anunciantes nomes, datas de nascimento, idades calculadas, favoritos ou informações do Google Play Age Signals.</p>
+
+<p>Unity LevelPlay, Meta Audience Network e parceiros relacionados podem tratar ou compartilhar informações técnicas publicitárias conforme suas políticas e a legislação aplicável.</p>
+
+<p>Em determinadas jurisdições, o fornecimento de identificadores publicitários pode ser considerado venda, compartilhamento ou publicidade direcionada, com direitos de oposição aplicáveis.</p>
+
+<p>Provedores globais podem tratar informações técnicas fora do país de residência do usuário. Locais de processamento, mecanismos de transferência, prazos de retenção e garantias dependem dos serviços e políticas de cada fornecedor.</p>
+
+<p>O Desenvolvedor não transfere internacionalmente registros pessoais de nascimento ou sinais de idade para armazenamento em seus próprios servidores.</p>
+
+<p>Os requisitos legais de informação, consentimento e proteção de transferências internacionais serão aplicáveis quando exigidos.</p>
+
+<p>Informações compartilhadas voluntariamente pelo usuário estão sujeitas às políticas do serviço receptor. Dados efetivamente mantidos pelo Desenvolvedor podem ser fornecidos às autoridades competentes quando exigido por lei.</p>
+</article>
+
+<article class="card" id="pt-4">
+<h2>4. Armazenamento, retenção e exclusão</h2>
+
+<p>Os registros locais permanecem no dispositivo enquanto necessários às funcionalidades ou até que sejam excluídos.</p>
+
+<p>Você pode excluir registros pelas funções disponíveis, limpar os dados do aplicativo nas configurações do Android ou desinstalar o aplicativo.</p>
+
+<p>Limpar apenas o cache pode não excluir todos os registros. Os mecanismos de backup e restauração do Android podem manter ou restaurar algumas informações.</p>
+
+<p>Capturas de tela, resultados copiados e informações compartilhadas externamente podem exigir exclusão separada.</p>
+
+<p>O Desenvolvedor não pode acessar remotamente ou recuperar registros exclusivamente locais.</p>
+
+<p>A retenção e exclusão de dados publicitários seguem as políticas dos fornecedores e as leis aplicáveis. A desinstalação não exclui automaticamente dados mantidos por terceiros.</p>
+
+<p>Não existe um procedimento separado de exclusão de conta porque o aplicativo não cria contas administradas pelo Desenvolvedor.</p>
+</article>
+
+<article class="card" id="pt-5">
+<h2>5. Privacidade infantil, sinais de idade e escolhas</h2>
+
+<p>O aplicativo é uma ferramenta de uso geral e não é direcionado principalmente a crianças. Calcular a idade de uma criança não equivale a verificar a idade real do usuário.</p>
+
+<h3>5.1 Google Play Age Signals API</h3>
+<p>O aplicativo pode tratar localmente faixas etárias, estados de verificação e sinais fornecidos pelo Google Play para cumprimento legal e experiências adequadas à idade.</p>
+<p>A disponibilidade depende da região, da conta, das configurações da plataforma e da legislação aplicável.</p>
+<p>O Desenvolvedor não solicita diretamente datas de nascimento exatas, documentos de identificação ou fotografias de documentos para verificação pelo Age Signals. As datas usadas em cálculos comuns são independentes.</p>
+
+<h3>5.2 Medidas de proteção</h3>
+<p>Dentro do permitido pelas leis e requisitos da plataforma, o aplicativo foi projetado para restringir chamadas de inicialização do SDK publicitário feitas pelo aplicativo, solicitações de anúncios e suas exibições quando o usuário for identificado como menor de 18 anos ou quando uma confirmação de idade necessária estiver incompleta.</p>
+<p>Medidas necessárias também são previstas quando sinais obrigatórios estiverem pendentes, indisponíveis ou apresentarem erros.</p>
+<p>Qualquer confirmação de maioridade autodeclarada somente pode ser utilizada quando permitida e não substitui a verificação obrigatória nem a autorização parental. Quando não houver exigência de confirmação, aplicam-se as leis e configurações de proteção pertinentes.</p>
+<p>A inicialização independente do SDK e suas comunicações de rede dependem da configuração técnica da versão distribuída.</p>
+
+<h3>5.3 Limitação de finalidade</h3>
+
+<div class="notice">
+<strong>Princípios do Google Play Age Signals</strong>
+<p>O Desenvolvedor trata as informações relacionadas à idade recebidas por meio da Google Play Age Signals API exclusivamente para cumprimento da legislação aplicável e fornecimento de experiências adequadas à idade, não utilizando essas informações para nenhuma outra finalidade.</p>
+<p>As medidas de proteção são aplicadas somente dentro do permitido pela legislação e pelos requisitos pertinentes do Google Play.</p>
+</div>
+
+<ul>
+  <li>Não há envio de sinais de idade a servidores do Desenvolvedor ou bancos de dados separados de idade.</li>
+  <li>Os sinais e estados de confirmação não são fornecidos diretamente à Unity LevelPlay, Meta Audience Network ou outras redes de anúncios.</li>
+  <li>Não há compartilhamento com outros terceiros, salvo exigência legal.</li>
+  <li>Não são utilizados para direcionamento, publicidade personalizada, marketing, rastreamento ou criação de perfis.</li>
+  <li>Não são utilizados para análises gerais, estatísticas de uso ou análises comportamentais.</li>
+  <li>Não são utilizados para analisar receitas, taxas de cliques ou desempenho publicitário por idade.</li>
+  <li>Não são utilizados para otimização comercial de posição, frequência ou rentabilidade de anúncios.</li>
+  <li>Não são vendidos, alugados ou utilizados para produtos comerciais de dados ou treinamento de IA.</li>
+  <li>Não são combinados com nomes, datas de nascimento, favoritos ou registros para criação de perfis comerciais.</li>
+  <li>Não são utilizados para inferir datas exatas de nascimento ou identidades.</li>
+  <li>Não são utilizados para alterar fórmulas, valores de entrada ou resultados de cálculos.</li>
+  <li>Não constituem prova de identidade, maioridade legal ou consentimento parental.</li>
+</ul>
+
+<p>O tratamento é limitado ao alcance e período necessários para cumprimento legal e proteção adequada à idade.</p>
+
+<p>Inserir a data de nascimento de um adulto não altera a confirmação de idade do usuário real nem desativa as medidas de proteção.</p>
+
+<p>As funções principais foram projetadas para continuar disponíveis durante restrições publicitárias, conforme permitido pela legislação e pela plataforma.</p>
+
+<p>A confirmação de idade não substitui o consentimento publicitário exigido. Pais e responsáveis podem utilizar controles da plataforma e entrar em contato com o Desenvolvedor. Os requisitos do Google Play Families devem ser atendidos separadamente quando aplicáveis.</p>
+
+<h3>5.4 Direitos e escolhas</h3>
+<p>Você pode excluir registros locais, gerenciar identificadores de anúncios do Android e utilizar configurações de privacidade disponíveis.</p>
+<p>Conforme a legislação aplicável, podem existir direitos de acesso, correção, exclusão, limitação, oposição, revogação de consentimento, portabilidade, recusa de publicidade direcionada e reclamação perante autoridades competentes.</p>
+<p>Excluir identificadores publicitários não necessariamente interrompe todos os anúncios ou tratamentos associados. Os requisitos legais de consentimento e as escolhas de privacidade devem ser respeitados.</p>
+<p>Solicitações sobre dados mantidos pelo Desenvolvedor podem ser enviadas pelo contato indicado abaixo. Dados de terceiros seguem os procedimentos dos respectivos fornecedores.</p>
+</article>
+
+<article class="card" id="pt-6">
+<h2>6. Serviços de terceiros e segurança</h2>
+
+<p><strong>Unity LevelPlay:</strong> Mediação publicitária e medição geral de desempenho.</p>
+<p><strong>Meta Audience Network:</strong> Única rede de publicidade na configuração atual.</p>
+<p><strong>Google Play e Android:</strong> Distribuição, funções da plataforma, diagnósticos e proteção relacionada à idade.</p>
+
+<div class="service-box">
+<p><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Política de Privacidade da Unity</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Privacidade de usuários de aplicativos da Unity</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Perguntas frequentes sobre privacidade da Unity</a></p>
+<p><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Política de Privacidade da Meta</a></p>
+<p><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></p>
+<p><a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a></p>
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API</a></p>
+</div>
+
+<p>Versões anteriores utilizavam Unity Ads por meio da Unity LevelPlay. Unity Ads, ironSource Ads, Unity AdQuality e anúncios recompensados não estão incluídos na configuração atual.</p>
+
+<h3>6.1 Regras de publicidade</h3>
+<p>São oferecidos anúncios de banner e intersticiais. O intervalo mínimo entre anúncios intersticiais é de três minutos (180 segundos), contado a partir da exibição efetiva do anúncio anterior. O tempo pode decorrer enquanto o aplicativo estiver fechado.</p>
+<p>O término do intervalo não garante a exibição de um anúncio. A disponibilidade depende das condições de exibição, conexão, preparação do anúncio e proteções de privacidade.</p>
+<p>Não são oferecidos anúncios recompensados nem isenções publicitárias por assistir a anúncios.</p>
+<p>A publicidade personalizada pode ocorrer quando legalmente permitida e compatível com as escolhas do usuário, separadamente dos sinais de idade. Relatórios publicitários agregados não são combinados com registros pessoais de nascimento ou sinais de idade.</p>
+
+<h3>6.2 Permissões e segurança</h3>
+<p>O aplicativo pode utilizar INTERNET, ACCESS_NETWORK_STATE, AD_ID e armazenamento privado do Android. As permissões efetivas dependem da versão e do SDK.</p>
+<p>Os cálculos básicos não exigem câmera, microfone, contatos, localização GPS precisa ou informações financeiras.</p>
+<p>O armazenamento e os controles de acesso do Android ajudam a proteger os registros. O armazenamento local não garante criptografia separada ou segurança absoluta. Recomenda-se utilizar bloqueio de tela, atualizações e exclusão de registros desnecessários.</p>
+
+<h3>6.3 Serviços externos e responsabilidade</h3>
+<p>Sites externos seguem suas próprias políticas. Este documento HTML não contém cookies, Local Storage, anúncios ou scripts de rastreamento. O provedor de hospedagem pode tratar registros técnicos de acesso.</p>
+<p>O código e os designs originais pertencem à JCraft Studio ou aos respectivos titulares legítimos. Não se reivindica propriedade exclusiva sobre datas de nascimento pessoais ou fórmulas de cálculo de uso geral.</p>
+<p>O aplicativo não é um serviço governamental ou de verificação oficial de identidade. A responsabilidade por erros, perda de dados ou interrupções depende da legislação aplicável. Responsabilidades obrigatórias e direitos legais não são excluídos.</p>
+</article>
+
+<article class="card" id="pt-7">
+<h2>7. Alterações e contato</h2>
+
+<p>As atualizações desta política serão publicadas nesta página. Avisos adicionais e procedimentos separados de consentimento serão fornecidos quando legalmente exigidos.</p>
+<p>As informações de segurança de dados do Google Play serão revisadas conforme a configuração real do aplicativo.</p>
+
+<p><strong>Desenvolvedor:</strong> JCraft Studio</p>
+<p>Para consultas de privacidade, solicitações de direitos ou suporte, utilize os dados de contato publicados na página do aplicativo no Google Play.</p>
+
+<p>Informações de contato, solicitações e arquivos fornecidos voluntariamente podem ser tratados pelo período necessário ao atendimento e cumprimento legal. Não são utilizados para publicidade, criação de perfis comerciais ou treinamento de IA.</p>
+
+<p>Ao relatar erros, utilize nomes e datas fictícios ou capturas de tela com dados pessoais ocultos.</p>
+
+<p class="note">Vigência: 2026-11-09<br>Atualização anterior: 2026-11-09<br><strong>Última atualização: 2026-12-08</strong></p>
+
+<a href="#top" class="top-link">Voltar ao topo</a>
+</article>
+
+</section>
+
+<!-- ======================================= -->
+<!-- BAHASA INDONESIA                        -->
+<!-- ======================================= -->
+
+<section id="id" lang="id">
+
+<div class="card">
+<h2>Ringkasan Kebijakan Privasi</h2>
+
+<p><strong>Korean Age Calculator</strong> dikembangkan dan dioperasikan secara independen oleh <strong>JCraft Studio</strong> ("Pengembang").</p>
+
+<p>Aplikasi menghitung usia internasional, usia Korea berdasarkan tahun kelahiran, dan informasi terkait menggunakan tanggal lahir kalender Gregorian. Pendaftaran akun tidak diperlukan.</p>
+
+<div class="notice">
+<strong>Informasi privasi utama</strong>
+<p>Catatan pribadi disimpan secara lokal di perangkat. Konfigurasi iklan terbaru menggunakan Meta Audience Network melalui Unity LevelPlay.</p>
+<p>Tanggal lahir yang dimasukkan tidak digunakan untuk penargetan iklan atau verifikasi usia pengguna sebenarnya. Informasi Google Play Age Signals diproses secara terpisah.</p>
+</div>
+
+<p class="note">Tanggal berlaku: 2026-11-09 · Pembaruan terakhir: 2026-12-08</p>
+</div>
+
+<article class="card" id="id-1">
+<h2>1. Informasi yang diproses</h2>
+
+<h3>1.1 Data yang disimpan di perangkat</h3>
+<ul>
+  <li>Nama atau nama panggilan.</li>
+  <li>Tanggal lahir berdasarkan kalender Gregorian.</li>
+  <li>Hasil perhitungan usia dan informasi terkait.</li>
+  <li>Daftar orang yang disimpan dan favorit.</li>
+  <li>Preferensi pengurutan, bahasa, dan pengaturan.</li>
+  <li>Waktu penayangan iklan interstisial dan status pengendalian frekuensi.</li>
+</ul>
+
+<p>Nama dan tanggal lahir dapat merupakan data pribadi. Catatan disimpan secara lokal dan tidak dikirim secara otomatis ke server Pengembang. Pengembang tidak mengoperasikan basis data akun atau tanggal lahir pengguna yang terpisah.</p>
+
+<p>Jika memasukkan informasi orang lain, pengguna harus memiliki dasar hukum, izin, atau persetujuan yang sesuai jika diperlukan. Gunakan nama panggilan apabila memungkinkan dan hindari nomor identitas, alamat, informasi keuangan, atau kontak yang tidak diperlukan. Penuhi persyaratan perlindungan dan persetujuan orang tua ketika menyimpan informasi anak.</p>
+
+<h3>1.2 Informasi periklanan</h3>
+<p>Konfigurasi terbaru menggunakan Unity LevelPlay sebagai platform mediasi dan Meta Audience Network sebagai satu-satunya jaringan iklan.</p>
+<p>Penyedia iklan dapat memproses ID iklan Android, pengenal yang diizinkan, alamat IP, informasi jaringan, perkiraan lokasi berdasarkan IP, model perangkat, sistem operasi, bahasa, pengenal dan versi aplikasi, permintaan iklan, tayangan, klik, interaksi, diagnostik, informasi keamanan dan pencegahan penipuan, serta status persetujuan atau pembatasan jika berlaku.</p>
+<p>Pemrosesan bergantung pada konfigurasi SDK, perangkat, wilayah, pilihan privasi, dan hukum yang berlaku.</p>
+
+<h3>1.3 Diagnostik dan informasi usia</h3>
+<p>Fitur diagnostik Android atau Google Play dapat digunakan untuk menjaga stabilitas aplikasi. Pengembang tidak menggunakan catatan tanggal lahir pribadi atau informasi Google Play Age Signals untuk analisis umum layanan.</p>
+<p>Tanggal lahir yang dimasukkan ke kalkulator dan sinyal usia Google Play diproses secara terpisah. Tanggal yang dimasukkan dapat merupakan tanggal lahir orang lain.</p>
+</article>
+
+<article class="card" id="id-2">
+<h2>2. Tujuan penggunaan</h2>
+
+<ul>
+  <li>Menghitung usia internasional dan usia Korea berdasarkan tahun.</li>
+  <li>Menampilkan informasi shio berdasarkan tahun kelahiran.</li>
+  <li>Mengelola daftar tersimpan dan favorit.</li>
+  <li>Mempertahankan preferensi aplikasi.</li>
+  <li>Menampilkan dan mengukur kinerja umum iklan.</li>
+  <li>Mengelola frekuensi dan mencegah penipuan iklan.</li>
+  <li>Mendiagnosis kesalahan dan menjaga keamanan.</li>
+  <li>Mematuhi hukum dan menyediakan pengalaman yang sesuai dengan usia.</li>
+</ul>
+
+<p>Nama, tanggal lahir, usia yang dihitung, dan catatan pribadi tidak diberikan langsung kepada SDK iklan atau digunakan untuk penargetan, iklan personal, pemasaran, pelacakan, penarikan kesimpulan komersial tentang hubungan keluarga, pembuatan profil, penjualan, penyewaan, atau pelatihan model AI.</p>
+
+<p>Catatan tersebut tidak digabungkan dengan Google Play Age Signals untuk tujuan iklan atau pemasaran.</p>
+
+<p>Shio dihitung berdasarkan tahun lahir, bukan pergantian tahun baru lunar atau awal musim semi tradisional.</p>
+
+<p>Hasil perhitungan dapat berbeda karena kesalahan input, tanggal perangkat, zona waktu, atau metode perhitungan. Aplikasi tidak menyediakan verifikasi identitas resmi, sertifikasi usia dewasa, penetapan kelayakan hukum, atau penerbitan dokumen resmi.</p>
+</article>
+
+<article class="card" id="id-3">
+<h2>3. Pembagian dan pemrosesan internasional</h2>
+
+<p>Pengembang tidak menjual, menyewakan, atau memberikan secara langsung nama, tanggal lahir, usia yang dihitung, favorit, maupun informasi Google Play Age Signals kepada pengiklan.</p>
+
+<p>Unity LevelPlay, Meta Audience Network, dan mitra terkait dapat memproses atau membagikan informasi teknis periklanan sesuai kebijakan privasi dan hukum yang berlaku.</p>
+
+<p>Di yurisdiksi tertentu, pengungkapan pengenal iklan dapat dianggap sebagai penjualan, pembagian data, atau iklan tertarget dan tunduk pada hak penolakan yang berlaku.</p>
+
+<p>Penyedia layanan global dapat memproses informasi teknis di luar negara tempat tinggal pengguna. Lokasi, mekanisme transfer, periode penyimpanan, dan perlindungan bergantung pada layanan serta kebijakan penyedia.</p>
+
+<p>Pengembang tidak mengirim catatan tanggal lahir pribadi atau sinyal usia ke luar negeri untuk disimpan di server miliknya.</p>
+
+<p>Persyaratan pemberitahuan, persetujuan, dan perlindungan transfer internasional berlaku apabila diwajibkan oleh hukum.</p>
+
+<p>Informasi yang dibagikan secara mandiri oleh pengguna tunduk pada kebijakan layanan penerima. Informasi yang benar-benar dimiliki Pengembang dapat diberikan kepada otoritas berwenang apabila diwajibkan oleh hukum.</p>
+</article>
+
+<article class="card" id="id-4">
+<h2>4. Penyimpanan dan penghapusan</h2>
+
+<p>Catatan lokal disimpan selama diperlukan untuk fungsi aplikasi atau sampai dihapus oleh pengguna.</p>
+
+<p>Pengguna dapat menghapus catatan melalui fitur aplikasi, menghapus data melalui pengaturan Android, atau mencopot pemasangan aplikasi.</p>
+
+<p>Menghapus cache saja mungkin tidak menghapus semua catatan. Fitur pencadangan dan pemulihan Android dapat menyimpan atau memulihkan sebagian informasi.</p>
+
+<p>Tangkapan layar, hasil yang disalin, dan informasi yang dibagikan ke layanan eksternal mungkin memerlukan penghapusan terpisah.</p>
+
+<p>Pengembang tidak dapat mengakses atau memulihkan catatan yang hanya disimpan secara lokal dari jarak jauh.</p>
+
+<p>Penyimpanan dan penghapusan data iklan mengikuti kebijakan penyedia dan hukum yang berlaku. Mencopot pemasangan aplikasi tidak otomatis menghapus data yang telah disimpan pihak ketiga.</p>
+
+<p>Tidak ada prosedur penghapusan akun yang terpisah karena aplikasi tidak membuat akun yang dikelola Pengembang.</p>
+</article>
+
+<article class="card" id="id-5">
+<h2>5. Privasi anak, sinyal usia, dan pilihan pengguna</h2>
+
+<p>Aplikasi merupakan utilitas umum dan tidak ditujukan terutama kepada anak-anak. Menghitung usia anak berbeda dari memverifikasi usia pengguna aplikasi yang sebenarnya.</p>
+
+<h3>5.1 Google Play Age Signals API</h3>
+<p>Aplikasi dapat memproses rentang usia, status terkait usia, dan sinyal yang disediakan Google Play secara lokal untuk kepatuhan hukum dan pengalaman yang sesuai dengan usia.</p>
+<p>Ketersediaan sinyal bergantung pada wilayah, akun, pengaturan platform, dan hukum yang berlaku.</p>
+<p>Pengembang tidak meminta langsung tanggal lahir yang tepat, nomor identitas pemerintah, dokumen identitas, atau foto dokumen untuk verifikasi Age Signals. Tanggal lahir untuk perhitungan biasa diproses secara terpisah.</p>
+
+<h3>5.2 Tindakan perlindungan</h3>
+<p>Dalam batas yang diizinkan oleh hukum dan persyaratan platform, aplikasi dirancang untuk membatasi pemanggilan inisialisasi SDK iklan oleh aplikasi, permintaan iklan, dan penayangan iklan ketika pengguna teridentifikasi berusia di bawah 18 tahun atau konfirmasi usia yang diwajibkan belum selesai.</p>
+<p>Perlindungan yang diperlukan juga dirancang untuk berlaku ketika sinyal yang diwajibkan masih diproses, tidak tersedia, atau mengalami kesalahan.</p>
+<p>Konfirmasi usia dewasa yang dinyatakan sendiri hanya dapat digunakan jika diizinkan dan tidak menggantikan verifikasi wajib atau persetujuan orang tua. Jika konfirmasi tidak diwajibkan, hukum dan pengaturan perlindungan yang sesuai tetap berlaku.</p>
+<p>Inisialisasi SDK secara independen dan komunikasi jaringan internal bergantung pada konfigurasi teknis versi aplikasi yang didistribusikan.</p>
+
+<h3>5.3 Pembatasan tujuan</h3>
+
+<div class="notice">
+<strong>Prinsip Google Play Age Signals</strong>
+<p>Pengembang memproses informasi terkait usia yang diterima melalui Google Play Age Signals API hanya untuk mematuhi hukum yang berlaku dan menyediakan pengalaman aplikasi yang sesuai dengan usia, serta tidak menggunakan informasi tersebut untuk tujuan lain.</p>
+<p>Tindakan perlindungan hanya diterapkan dalam batas yang diizinkan oleh hukum dan persyaratan Google Play yang relevan.</p>
+</div>
+
+<ul>
+  <li>Tidak mengirim informasi usia ke server Pengembang atau basis data usia yang terpisah.</li>
+  <li>Tidak memberikan sinyal usia atau status konfirmasi secara langsung kepada Unity LevelPlay, Meta Audience Network, atau jaringan iklan lain.</li>
+  <li>Tidak mengungkapkan informasi kepada pihak ketiga lain kecuali diwajibkan oleh hukum.</li>
+  <li>Tidak digunakan untuk penargetan, iklan personal, pemasaran, pelacakan, atau pembuatan profil.</li>
+  <li>Tidak digunakan untuk analisis umum layanan, statistik penggunaan, atau analisis perilaku.</li>
+  <li>Tidak digunakan untuk analisis pendapatan, rasio klik, atau kinerja iklan berdasarkan usia.</li>
+  <li>Tidak digunakan untuk optimalisasi komersial posisi, frekuensi, atau keuntungan iklan.</li>
+  <li>Tidak dijual, disewakan, atau digunakan untuk produk data komersial maupun pelatihan AI.</li>
+  <li>Tidak digabungkan dengan nama, tanggal lahir, favorit, atau catatan untuk pembuatan profil komersial.</li>
+  <li>Tidak digunakan untuk memperkirakan tanggal lahir yang tepat atau identitas pengguna.</li>
+  <li>Tidak digunakan untuk mengubah rumus, nilai masukan, atau hasil perhitungan.</li>
+  <li>Tidak digunakan sebagai bukti identitas, kelayakan usia dewasa secara hukum, atau persetujuan orang tua.</li>
+</ul>
+
+<p>Pemrosesan dibatasi pada cakupan dan jangka waktu yang diperlukan untuk kepatuhan hukum dan perlindungan sesuai usia.</p>
+
+<p>Memasukkan tanggal lahir orang dewasa tidak mengubah status verifikasi pengguna yang sebenarnya atau menonaktifkan perlindungan usia.</p>
+
+<p>Fungsi utama dirancang agar tetap tersedia selama pembatasan iklan, sejauh diizinkan oleh hukum dan persyaratan platform.</p>
+
+<p>Konfirmasi usia tidak menggantikan persetujuan pemrosesan iklan yang diwajibkan secara terpisah. Orang tua atau wali dapat menggunakan kontrol platform dan menghubungi Pengembang. Persyaratan Google Play Families harus dipenuhi secara terpisah jika berlaku.</p>
+
+<h3>5.4 Hak dan pilihan pengguna</h3>
+<p>Pengguna dapat menghapus catatan lokal, mengelola ID iklan Android, dan menggunakan pengaturan privasi yang tersedia.</p>
+<p>Sesuai hukum yang berlaku, pengguna dapat memiliki hak akses, koreksi, penghapusan, pembatasan, keberatan, penarikan persetujuan, portabilitas, penolakan iklan tertarget, dan pengaduan kepada otoritas berwenang.</p>
+<p>Menghapus ID iklan tidak selalu menghentikan semua iklan atau pemrosesan terkait. Persyaratan persetujuan dan pilihan privasi yang diwajibkan harus dihormati.</p>
+<p>Permintaan terkait informasi yang dimiliki Pengembang dapat disampaikan melalui kontak di bawah. Data pihak ketiga mengikuti prosedur masing-masing penyedia.</p>
+</article>
+
+<article class="card" id="id-6">
+<h2>6. Layanan pihak ketiga dan keamanan</h2>
+
+<p><strong>Unity LevelPlay:</strong> Mediasi iklan dan pengukuran kinerja umum.</p>
+<p><strong>Meta Audience Network:</strong> Satu-satunya jaringan iklan dalam konfigurasi terbaru.</p>
+<p><strong>Google Play dan Android:</strong> Distribusi aplikasi, fungsi platform, diagnostik, dan perlindungan terkait usia.</p>
+
+<div class="service-box">
+<p><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Unity</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Pengguna Aplikasi Unity</a></p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">FAQ Privasi Unity</a></p>
+<p><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Meta</a></p>
+<p><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></p>
+<p><a href="https://policies.google.com/privacy?hl=id" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Google</a></p>
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API</a></p>
+</div>
+
+<p>Versi sebelumnya menggunakan Unity Ads melalui Unity LevelPlay. Konfigurasi terbaru tidak menyertakan Unity Ads, ironSource Ads, Unity AdQuality, atau iklan berhadiah.</p>
+
+<h3>6.1 Aturan periklanan</h3>
+<p>Format iklan adalah banner dan interstisial. Interval minimum iklan interstisial adalah tiga menit (180 detik), dihitung sejak iklan sebelumnya benar-benar ditampilkan. Waktu dapat terus berjalan ketika aplikasi ditutup.</p>
+<p>Berakhirnya interval tidak menjamin penayangan iklan. Penayangan bergantung pada kesiapan iklan, koneksi, kondisi penayangan, dan perlindungan privasi.</p>
+<p>Tidak ada iklan berhadiah atau pembebasan iklan yang diperoleh dengan menonton iklan.</p>
+<p>Iklan personal dapat ditampilkan jika diizinkan oleh hukum dan sesuai pilihan pengguna, secara terpisah dari informasi Age Signals. Laporan iklan agregat tidak digabungkan dengan catatan tanggal lahir pribadi atau sinyal usia.</p>
+
+<h3>6.2 Izin dan keamanan</h3>
+<p>Aplikasi dapat menggunakan INTERNET, ACCESS_NETWORK_STATE, AD_ID, dan penyimpanan privat Android. Izin sebenarnya bergantung pada versi aplikasi dan konfigurasi SDK.</p>
+<p>Perhitungan utama tidak memerlukan kamera, mikrofon, kontak, lokasi GPS yang tepat, atau informasi keuangan.</p>
+<p>Penyimpanan dan kontrol akses Android membantu melindungi catatan. Penyimpanan lokal tidak menjamin enkripsi terpisah atau keamanan mutlak. Pengguna dianjurkan menggunakan kunci layar, memperbarui perangkat, dan menghapus catatan yang tidak diperlukan.</p>
+
+<h3>6.3 Layanan eksternal dan tanggung jawab</h3>
+<p>Situs eksternal tunduk pada kebijakan masing-masing. Dokumen HTML ini tidak berisi cookie, Local Storage, iklan, atau skrip pelacakan. Penyedia hosting dapat memproses catatan akses teknis.</p>
+<p>Kode, desain, dan antarmuka asli merupakan milik JCraft Studio atau pemegang hak yang sah. Pengembang tidak mengklaim kepemilikan eksklusif atas tanggal lahir pribadi atau rumus perhitungan umum.</p>
+<p>Aplikasi bukan layanan pemerintah atau layanan verifikasi identitas resmi. Tanggung jawab atas kesalahan perhitungan, kehilangan data, atau gangguan layanan ditentukan oleh hukum yang berlaku. Tanggung jawab wajib dan hak hukum pengguna tidak dikecualikan.</p>
+</article>
+
+<article class="card" id="id-7">
+<h2>7. Perubahan dan kontak</h2>
+
+<p>Pembaruan kebijakan akan dipublikasikan di halaman ini. Pemberitahuan tambahan atau prosedur persetujuan terpisah akan diberikan apabila diwajibkan oleh hukum.</p>
+<p>Informasi keamanan data Google Play akan ditinjau agar sesuai dengan konfigurasi aplikasi yang sebenarnya.</p>
+
+<p><strong>Pengembang:</strong> JCraft Studio</p>
+<p>Untuk pertanyaan privasi, permintaan hak pengguna, atau dukungan aplikasi, gunakan informasi kontak pengembang yang dipublikasikan pada halaman Google Play.</p>
+
+<p>Informasi kontak, isi pertanyaan, dan lampiran yang diberikan secara sukarela dapat diproses selama diperlukan untuk menanggapi pertanyaan dan memenuhi kewajiban hukum. Informasi tersebut tidak digunakan untuk iklan, pembuatan profil komersial, atau pelatihan AI.</p>
+
+<p>Gunakan nama dan tanggal lahir fiktif atau tangkapan layar yang telah menyembunyikan informasi pribadi ketika melaporkan kesalahan.</p>
+
+<p class="note">Tanggal berlaku: 2026-11-09<br>Pembaruan sebelumnya: 2026-11-09<br><strong>Pembaruan terakhir: 2026-12-08</strong></p>
+
+<a href="#top" class="top-link">Kembali ke atas</a>
+</article>
+
+</section>
+
+<!-- ======================================= -->
+<!-- FOOTER                                  -->
+<!-- ======================================= -->
+
+<footer>
+  <p><strong>JCraft Studio</strong></p>
+  <p>Korean Age Calculator</p>
+  <p>Privacy Policy</p>
+  <p>Effective Date: 2026-11-09</p>
+  <p>Previous Update: 2026-11-09</p>
+  <p>Last Updated: 2026-12-08</p>
+  <p>&copy; <span id="current-year">2026</span> JCraft Studio. All rights reserved.</p>
+  <a href="#top" id="footer-top" class="top-link">Back to top</a>
+</footer>
 
 </main>
 
+<!-- ======================================= -->
+<!-- LANGUAGE SWITCHING                      -->
+<!-- ======================================= -->
+
 <script>
-(function() {
+(function () {
+  "use strict";
+
   const get = (id) => document.getElementById(id);
 
-  const langs = [
-    { key: "ko", sec: get("ko"), btn: get("btnKo"), htmlLang: "ko" },
-    { key: "en", sec: get("en"), btn: get("btnEn"), htmlLang: "en" },
-    { key: "es", sec: get("es"), btn: get("btnEs"), htmlLang: "es" },
-    { key: "pt", sec: get("pt"), btn: get("btnPt"), htmlLang: "pt-BR" },
-    { key: "id", sec: get("id"), btn: get("btnId"), htmlLang: "id" },
-    { key: "en-in", sec: get("en-in"), btn: get("btnEnIn"), htmlLang: "en-IN" }
+  const languages = [
+    {
+      key: "ko",
+      section: get("ko"),
+      button: get("btnKo"),
+      htmlLang: "ko",
+      title: "개인정보처리방침",
+      updated: "최종 수정일",
+      back: "맨 위로 이동"
+    },
+    {
+      key: "en",
+      section: get("en"),
+      button: get("btnEn"),
+      htmlLang: "en",
+      title: "Privacy Policy",
+      updated: "Last updated",
+      back: "Back to top"
+    },
+    {
+      key: "es",
+      section: get("es"),
+      button: get("btnEs"),
+      htmlLang: "es",
+      title: "Política de Privacidad",
+      updated: "Última actualización",
+      back: "Volver arriba"
+    },
+    {
+      key: "pt",
+      section: get("pt"),
+      button: get("btnPt"),
+      htmlLang: "pt-BR",
+      title: "Política de Privacidade",
+      updated: "Última atualização",
+      back: "Voltar ao topo"
+    },
+    {
+      key: "id",
+      section: get("id"),
+      button: get("btnId"),
+      htmlLang: "id",
+      title: "Kebijakan Privasi",
+      updated: "Pembaruan terakhir",
+      back: "Kembali ke atas"
+    },
+    {
+      key: "en-in",
+      section: get("en-in"),
+      button: get("btnEnIn"),
+      htmlLang: "en-IN",
+      title: "Privacy Policy",
+      updated: "Last updated",
+      back: "Back to top"
+    }
   ];
 
+  function isSupported(key) {
+    return languages.some(
+      item => item.key === key
+    );
+  }
+
+  function normalizeLanguage(value) {
+    const lang = String(value || "")
+      .trim()
+      .toLowerCase();
+
+    if (lang.startsWith("ko")) return "ko";
+    if (lang.startsWith("es")) return "es";
+    if (lang.startsWith("pt")) return "pt";
+    if (lang.startsWith("id")) return "id";
+
+    if (
+      lang === "en-in" ||
+      lang.startsWith("en-in-")
+    ) {
+      return "en-in";
+    }
+
+    if (lang.startsWith("en")) return "en";
+
+    return "en";
+  }
+
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (
+      hash === "en-in" ||
+      hash.startsWith("en-in-")
+    ) {
+      return "en-in";
+    }
+
+    for (const item of languages) {
+      if (
+        hash === item.key ||
+        hash.startsWith(item.key + "-")
+      ) {
+        return item.key;
+      }
+    }
+
+    return null;
+  }
+
+  function initialLanguage() {
+    const hashLang = languageFromHash();
+
+    if (hashLang) {
+      return hashLang;
+    }
+
+    const queryLang = new URLSearchParams(
+      window.location.search
+    ).get("lang");
+
+    if (queryLang) {
+      const normalized = normalizeLanguage(queryLang);
+
+      if (isSupported(normalized)) {
+        return normalized;
+      }
+    }
+
+    return normalizeLanguage(
+      navigator.language || "en"
+    );
+  }
+
   function setLang(key) {
-    const selected = langs.some(item => item.key === key)
+    const selected = isSupported(key)
       ? key
       : "en";
 
-    for (const item of langs) {
+    for (const item of languages) {
       const active = item.key === selected;
-      item.sec.hidden = !active;
-      item.btn.setAttribute(
+
+      item.section.hidden = !active;
+
+      item.button.setAttribute(
         "aria-pressed",
         String(active)
       );
 
       if (active) {
-        document.documentElement.lang = item.htmlLang;
+        document.documentElement.lang =
+          item.htmlLang;
+
+        document.title =
+          item.title +
+          " | Korean Age Calculator | JCraft Studio";
+
+        get("page-title").textContent =
+          item.title;
+
+        get("updated-label").textContent =
+          item.updated + ": 2026-12-08";
+
+        get("footer-top").textContent =
+          item.back;
       }
     }
   }
 
-  for (const item of langs) {
-    item.btn.addEventListener("click", function() {
-      setLang(item.key);
+  function changeLanguage(key) {
+    setLang(key);
+
+    try {
+      const url = new URL(
+        window.location.href
+      );
+
+      url.searchParams.set("lang", key);
+      url.hash = "";
+
+      window.history.replaceState(
+        null,
+        "",
+        url
+      );
+    } catch (error) {
+      // URL updates are optional.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
     });
   }
 
-  const browserLanguage =
-    (navigator.language || "en").toLowerCase();
+  function scrollToHashTarget() {
+    const hash = window.location.hash
+      .replace(/^#/, "");
 
-  if (browserLanguage.startsWith("ko")) {
-    setLang("ko");
-  } else if (browserLanguage.startsWith("es")) {
-    setLang("es");
-  } else if (browserLanguage.startsWith("pt")) {
-    setLang("pt");
-  } else if (browserLanguage.startsWith("id")) {
-    setLang("id");
-  } else if (browserLanguage.startsWith("en-in")) {
-    setLang("en-in");
-  } else {
-    setLang("en");
+    if (!languageFromHash()) {
+      return;
+    }
+
+    const target = get(hash);
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
   }
+
+  for (const item of languages) {
+    item.button.addEventListener(
+      "click",
+      function () {
+        changeLanguage(item.key);
+      }
+    );
+  }
+
+  window.addEventListener(
+    "hashchange",
+    function () {
+      const lang = languageFromHash();
+
+      if (lang) {
+        setLang(lang);
+        scrollToHashTarget();
+      }
+    }
+  );
+
+  window.addEventListener(
+    "popstate",
+    function () {
+      setLang(initialLanguage());
+      scrollToHashTarget();
+    }
+  );
+
+  const yearElement = get("current-year");
+
+  if (yearElement) {
+    yearElement.textContent =
+      new Date().getFullYear();
+  }
+
+  setLang(initialLanguage());
+
+  get("language-nav").hidden = false;
+
+  scrollToHashTarget();
+
 })();
 </script>
 
