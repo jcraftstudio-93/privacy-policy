@@ -1,1631 +1,2195 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WiFi Log & Password Memo Privacy Policy by JCraft Studio.">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#2563eb">
+<title>개인정보처리방침 | WiFi Log & Password Memo | JCraft Studio</title>
 
-  <meta name="description"
-        content="WiFi Log & Password Memo Privacy Policy / 개인정보처리방침" />
+<style>
+:root {
+  color-scheme: light dark;
+  --fg: #0f172a;
+  --bg: #f5f7fb;
+  --muted: #475569;
+  --card: #ffffff;
+  --soft: #f8fafc;
+  --line: #e2e8f0;
+  --accent: #2563eb;
+  --heading: #1d4ed8;
+  --danger: #b91c1c;
+  --danger-bg: #fef2f2;
+  --danger-line: #fecaca;
+  --ok: #047857;
+  --ok-bg: #ecfdf5;
+  --ok-line: #a7f3d0;
+  --notice: #eff6ff;
+  --notice-line: #bfdbfe;
+  --shadow: 0 5px 22px rgba(15,23,42,.05);
+}
 
-  <meta name="robots" content="index, follow" />
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #e5e7eb;
+    --bg: #0b1220;
+    --muted: #94a3b8;
+    --card: #111827;
+    --soft: #172033;
+    --line: #26354d;
+    --accent: #60a5fa;
+    --heading: #93c5fd;
+    --danger: #fda4af;
+    --danger-bg: #351c25;
+    --danger-line: #783747;
+    --ok: #6ee7b7;
+    --ok-bg: #12342a;
+    --ok-line: #28624e;
+    --notice: #172b49;
+    --notice-line: #31557f;
+    --shadow: none;
+  }
+}
 
-  <title>
-    개인정보처리방침 | WiFi Log & Password Memo
-  </title>
+* { box-sizing: border-box; }
 
-  <style>
-    :root {
-      color-scheme: light dark;
-      --fg: #0f172a;
-      --bg: #ffffff;
-      --muted: #475569;
-      --card: #f8fafc;
-      --line: #e2e8f0;
-      --accent: #2563eb;
-      --danger: #b91c1c;
-      --ok: #047857;
-    }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
 
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --fg: #e5e7eb;
-        --bg: #0b1220;
-        --muted: #94a3b8;
-        --card: #0f172a;
-        --line: #22304a;
-        --accent: #60a5fa;
-        --danger: #fb7185;
-        --ok: #34d399;
-      }
-    }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui,-apple-system,"Segoe UI",
+    Roboto,"Noto Sans KR",Arial,sans-serif;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
 
-    * {
-      box-sizing: border-box;
-    }
+.wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+header {
+  background: linear-gradient(135deg,#1e3a8a,#2563eb,#0284c7);
+  color: #fff;
+  padding: 28px;
+  border-radius: 20px;
+}
 
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--fg);
-      font-family: ui-sans-serif, system-ui,
-        -apple-system, "Segoe UI", Roboto,
-        "Noto Sans KR", Arial, sans-serif;
-      line-height: 1.7;
-      overflow-wrap: break-word;
-    }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
 
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
+.logo {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.3);
+  background: rgba(255,255,255,.12);
+}
 
-    a:hover, a:focus {
-      text-decoration: underline;
-    }
+.logo svg {
+  width: 34px;
+  height: 34px;
+}
 
-    .wrap {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
+.brand-name {
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.4;
+}
 
-    .top {
-      display: flex;
-      gap: 12px;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 14px;
-      flex-wrap: wrap;
-    }
+.brand-sub {
+  font-size: 13px;
+  opacity: .9;
+}
 
-    .brand {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
+h1 {
+  font-size: clamp(23px,5vw,30px);
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
 
-    .brand h1 {
-      font-size: 22px;
-      margin: 0;
-    }
+header p {
+  color: #dbeafe;
+  font-size: 13px;
+  margin: 5px 0;
+}
 
-    .brand p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 13px;
-    }
+.lang {
+  display: flex;
+  gap: 8px;
+  padding: 6px;
+  margin: 16px 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
 
-    .lang {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
+.btn {
+  flex: 1;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--soft);
+  color: var(--fg);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+}
 
-    .btn {
-      border: 1px solid var(--line);
-      background: transparent;
-      color: var(--fg);
-      padding: 8px 12px;
-      border-radius: 10px;
-      font-weight: 800;
-      cursor: pointer;
-    }
+.btn.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
 
-    .btn.active {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 2px
-        color-mix(in srgb, var(--accent) 25%, transparent);
-    }
+.card {
+  margin: 15px 0;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
 
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 18px;
-      margin-top: 12px;
-    }
+h2 {
+  margin: 0 0 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+  color: var(--heading);
+  font-size: 21px;
+  line-height: 1.4;
+}
 
-    h2 {
-      font-size: 17px;
-      margin: 22px 0 10px;
-    }
+h3 {
+  margin: 22px 0 10px;
+  color: var(--heading);
+  font-size: 17px;
+}
 
-    h3 {
-      font-size: 15px;
-      margin: 18px 0 8px;
-    }
+p, li { font-size: 15px; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; margin: 10px 0; }
+li { margin: 7px 0; }
 
-    p, li {
-      font-size: 14px;
-    }
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 
-    ul {
-      margin: 8px 0 0 18px;
-      padding-left: 12px;
-    }
+a:hover { text-decoration: none; }
 
-    li {
-      margin: 7px 0;
-      line-height: 1.6;
-    }
+button:focus-visible, a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
 
-    .muted {
-      color: var(--muted);
-    }
+.notice, .service-box {
+  border: 1px solid var(--notice-line);
+  border-left: 4px solid var(--accent);
+  background: var(--notice);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 15px 0;
+}
 
-    .pill {
-      display: inline-block;
-      padding: 3px 10px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      font-size: 12px;
-      color: var(--muted);
-    }
+.notice.ok {
+  border-color: var(--ok-line);
+  border-left-color: var(--ok);
+  background: var(--ok-bg);
+}
 
-    .grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
+.notice.danger {
+  border-color: var(--danger-line);
+  border-left-color: var(--danger);
+  background: var(--danger-bg);
+}
 
-    @media (min-width: 800px) {
-      .grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
+.notice.danger > strong { color: var(--danger); }
+.notice.ok > strong { color: var(--ok); }
 
-    .notice {
-      border-left: 4px solid var(--accent);
-      padding: 12px 14px;
-      background: color-mix(
-        in srgb, var(--accent) 10%, transparent
-      );
-      border-radius: 10px;
-    }
+.service-box {
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
 
-    .danger {
-      border-left-color: var(--danger);
-      background: color-mix(
-        in srgb, var(--danger) 12%, transparent
-      );
-    }
+.notice > strong, .service-box > strong {
+  display: block;
+  margin-bottom: 8px;
+}
 
-    .ok {
-      border-left-color: var(--ok);
-      background: color-mix(
-        in srgb, var(--ok) 12%, transparent
-      );
-    }
+.notice > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
 
-    .table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 8px;
-    }
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
 
-    .table th,
-    .table td {
-      border: 1px solid var(--line);
-      padding: 10px;
-      vertical-align: top;
-      font-size: 13px;
-    }
+@media (min-width: 800px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
 
-    .table th {
-      background: color-mix(
-        in srgb, var(--line) 35%, transparent
-      );
-      text-align: left;
-    }
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin: 15px 0;
+}
 
-    .table-wrap {
-      overflow-x: auto;
-    }
+.table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+}
 
-    code {
-      background: color-mix(
-        in srgb, var(--line) 25%, transparent
-      );
-      padding: 2px 6px;
-      border-radius: 6px;
-    }
+.table th, .table td {
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
 
-    .section-link {
-      display: inline-block;
-      margin-top: 18px;
-      font-size: 13px;
-    }
+.table th {
+  background: var(--notice);
+  color: var(--heading);
+}
 
-    footer {
-      margin-top: 24px;
-      padding-top: 16px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 12px;
-      text-align: center;
-    }
+.table tr:last-child td { border-bottom: 0; }
 
-    @media (max-width: 600px) {
-      .wrap {
-        padding: 16px 10px 32px;
-      }
+code {
+  background: var(--soft);
+  border-radius: 5px;
+  padding: 2px 5px;
+  font-family: ui-monospace,Consolas,monospace;
+  font-size: 12px;
+}
 
-      .brand h1 {
-        font-size: 19px;
-      }
+.toc { columns: 2; column-gap: 30px; }
+.toc li { break-inside: avoid; }
 
-      .top {
-        flex-direction: column;
-        align-items: flex-start;
-      }
+.muted { color: var(--muted); font-size: 13px; }
 
-      .card {
-        padding: 15px;
-      }
+.section-link {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 13px;
+  font-weight: 700;
+}
 
-      .lang {
-        width: 100%;
-      }
+footer {
+  margin-top: 28px;
+  padding: 24px 12px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  text-align: center;
+}
 
-      .btn {
-        flex: 1;
-      }
+footer p { font-size: 13px; margin: 5px 0; }
 
-      .table th,
-      .table td {
-        padding: 8px;
-        font-size: 12px;
-      }
-    }
-  </style>
+[hidden] { display: none !important; }
+
+@media (max-width: 600px) {
+  .wrap { padding: 12px 10px 32px; }
+  header, .card { padding: 20px 16px; border-radius: 14px; }
+  .logo { width: 46px; height: 46px; }
+  .logo svg { width: 28px; height: 28px; }
+  .brand-name { font-size: 18px; }
+  h2 { font-size: 19px; }
+  h3 { font-size: 16px; }
+  p, li { font-size: 14px; }
+  .toc { columns: 1; }
+  .notice, .service-box { padding: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --bg: #fff;
+    --fg: #111;
+    --card: #fff;
+    --muted: #555;
+    --line: #ddd;
+    --soft: #f5f5f5;
+    --accent: #1d4ed8;
+    --heading: #1d4ed8;
+    --notice: #eff6ff;
+    --notice-line: #ddd;
+    --ok: #047857;
+    --ok-bg: #ecfdf5;
+    --ok-line: #ddd;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --danger-line: #ddd;
+  }
+
+  .wrap { max-width: none; padding: 0; }
+
+  header, .card {
+    background: #fff;
+    color: #111;
+    border: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  header p { color: #333; }
+  .lang, .logo, .toc-card, .section-link { display: none; }
+  h2, h3 { break-after: avoid; }
+  .table { min-width: 0; }
+  .table th, .table td { font-size: 11px; padding: 8px; }
+}
+</style>
 </head>
 
 <body>
-<div class="wrap" id="top">
+<main class="wrap" id="top">
 
-  <header class="top">
-    <div class="brand">
-      <h1>WiFi Log &amp; Password Memo</h1>
-      <p>개인정보처리방침 / Privacy Policy</p>
-      <p>Developer: JCraft Studio</p>
+<header>
+  <div class="brand">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none"
+           stroke="currentColor" stroke-width="4"
+           stroke-linecap="round">
+        <path d="M5 15 Q24 -1 43 15"/>
+        <path d="M11 23 Q24 11 37 23"/>
+        <path d="M17 31 Q24 25 31 31"/>
+        <circle cx="24" cy="39" r="2.5" fill="currentColor" stroke="none"/>
+      </svg>
     </div>
-
-    <nav class="lang" aria-label="Language selection">
-      <span class="pill" id="lastUpdated">
-        Last updated: 2026-11-16
-      </span>
-
-      <button
-        class="btn active"
-        id="btnKo"
-        type="button"
-        aria-pressed="true"
-      >
-        한국어
-      </button>
-
-      <button
-        class="btn"
-        id="btnEn"
-        type="button"
-        aria-pressed="false"
-      >
-        English
-      </button>
-    </nav>
-  </header>
-
-  <!-- ================================= -->
-  <!-- Korean Privacy Policy             -->
-  <!-- ================================= -->
-
-  <section id="ko" lang="ko">
-
-    <div class="card notice ok">
-      <strong>개인정보 처리 핵심 안내</strong>
-
-      <ul>
-        <li>
-          이 앱은 회원가입 및 로그인 기능이 없으며,
-          사용자의 개인정보를 개발자 서버로
-          직접 전송하거나 저장하지 않습니다.
-        </li>
-
-        <li>
-          Wi-Fi 기록, 즐겨찾기, 비밀번호 및 메모는
-          기기 로컬 저장소에 보관됩니다.
-          앱은 로컬 암호화 저장 방식을 사용합니다.
-        </li>
-
-        <li>
-          광고 제공을 위해 Unity LevelPlay 및
-          Unity Ads를 사용하며, 광고 SDK는
-          일부 기기 정보와 광고 식별자 등을
-          처리할 수 있습니다.
-        </li>
-      </ul>
+    <div>
+      <div class="brand-name">WiFi Log &amp; Password Memo</div>
+      <div class="brand-sub">JCraft Studio</div>
     </div>
-
-    <div class="card">
-
-      <h2>1. 앱 정보</h2>
-
-      <p>
-        <strong>앱명:</strong>
-        WiFi Log &amp; Password Memo
-      </p>
-
-      <p>
-        <strong>개발자:</strong>
-        JCraft Studio
-      </p>
-
-      <p>
-        개인정보 관련 문의 및 개발자 연락 방법은
-        Google Play 스토어에 게시된
-        해당 앱의 개발자 연락처를
-        참고하시기 바랍니다.
-      </p>
-
-      <p class="muted">
-        본 개인정보처리방침은 앱 기능,
-        관련 법률 또는 제3자 광고 서비스
-        변경에 따라 수정될 수 있습니다.
-      </p>
-
-      <h2>2. 수집 및 저장하는 정보</h2>
-
-      <div class="grid">
-
-        <div class="notice ok">
-          <strong>
-            (A) 개발자가 직접 수집하는 정보
-          </strong>
-
-          <ul>
-            <li>
-              개발자는 앱 사용자의 개인정보를
-              수집하거나 보관하기 위한
-              별도 서버를 운영하지 않습니다.
-            </li>
-
-            <li>
-              회원가입, 로그인, 이메일,
-              전화번호 등의 직접적인 식별 정보를
-              앱 이용을 위해 요구하지 않습니다.
-            </li>
-
-            <li>
-              이용자가 입력한 Wi-Fi 기록과
-              비밀번호를 개발자 서버로
-              자동 전송하지 않습니다.
-            </li>
-          </ul>
-        </div>
-
-        <div class="notice">
-          <strong>
-            (B) 기기 내부에 저장되는 정보
-          </strong>
-
-          <ul>
-            <li>
-              사용자가 입력한 Wi-Fi SSID
-            </li>
-
-            <li>
-              메모 및 선택적으로 입력한
-              비밀번호 또는 비밀번호 힌트
-            </li>
-
-            <li>
-              Wi-Fi 사용 기록(History)
-            </li>
-
-            <li>
-              즐겨찾기(Favorites)
-            </li>
-
-            <li>
-              언어 및 기타 앱 환경설정
-            </li>
-
-            <li>
-              광고 면제 종료 시각 등
-              광고 표시 제어를 위한 로컬 설정
-            </li>
-          </ul>
-        </div>
-
-      </div>
-
-      <p>
-        해당 정보는 앱 기능 제공,
-        사용 기록 관리 및 설정 유지를
-        위한 목적으로 사용됩니다.
-      </p>
-
-      <p>
-        로컬 데이터는 개발자 서버로
-        자동 업로드되지 않으며,
-        이용자가 직접 내보내거나 공유하지
-        않는 한 앱 내부에 보관됩니다.
-      </p>
-
-      <p>
-        단, 광고 제공업체는 아래에
-        설명된 광고 관련 정보를
-        별도로 처리할 수 있습니다.
-      </p>
-
-      <h2>3. 광고 및 제3자 서비스</h2>
-
-      <p>
-        본 앱은 광고 제공을 위해
-        <strong>Unity LevelPlay</strong>
-        광고 미디에이션 플랫폼을 사용합니다.
-      </p>
-
-      <p>
-        실제 광고는
-        <strong>Unity Ads</strong> 및
-        Unity LevelPlay에 활성화된
-        기타 제휴 광고 네트워크를 통해
-        제공될 수 있습니다.
-      </p>
-
-      <p>
-        참여 광고 네트워크는
-        개발자의 광고 운영 설정에 따라
-        변경될 수 있습니다.
-      </p>
-
-      <h3>3.1 광고 서비스에서 처리할 수 있는 정보</h3>
-
-      <p>
-        광고 SDK와 광고 제공업체는
-        광고 제공, 성과 측정,
-        광고 노출 빈도 관리,
-        부정행위 방지 및 서비스 보안 등을
-        위해 일부 정보를 자동으로
-        수집하거나 처리할 수 있습니다.
-      </p>
-
-      <ul>
-        <li>
-          <strong>광고 식별자</strong>
-          — Android Advertising ID 등
-        </li>
-
-        <li>
-          <strong>IP 주소</strong>
-          — IP 주소를 통한 대략적인
-          위치 정보 추정 등
-        </li>
-
-        <li>
-          <strong>기기 및 앱 정보</strong>
-          — 기기 모델, 운영체제 버전,
-          앱 버전 및 언어 정보
-        </li>
-
-        <li>
-          <strong>광고 이용 정보</strong>
-          — 광고 요청, 노출,
-          클릭 및 광고 상호작용 기록
-        </li>
-
-        <li>
-          <strong>진단 및 성능 정보</strong>
-          — 오류, 성능 및 부정행위
-          방지 관련 기술 정보
-        </li>
-      </ul>
-
-      <p>
-        실제로 처리되는 정보는
-        사용자의 기기, 국가,
-        개인정보 관련 선택 사항 및
-        활성화된 광고 네트워크에 따라
-        달라질 수 있습니다.
-      </p>
-
-      <h3>3.2 광고 정보의 이용 목적</h3>
-
-      <ul>
-        <li>광고 제공 및 표시</li>
-        <li>광고 성과 및 노출 측정</li>
-        <li>광고 노출 빈도 관리</li>
-        <li>부정 광고 및 사기 방지</li>
-        <li>서비스 보안 및 안정성 유지</li>
-        <li>관련 법적 의무 준수</li>
-      </ul>
-
-      <p>
-        관련 법률 및 이용자의
-        개인정보 선택 사항에 따라
-        맞춤형 광고 제공 목적으로
-        정보가 이용될 수 있습니다.
-      </p>
-
-      <h3>3.3 광고 개인정보 선택</h3>
-
-      <p>
-        사용자는 기기 설정에서
-        광고 식별자 및 맞춤형 광고와
-        관련된 선택 사항을
-        관리할 수 있습니다.
-      </p>
-
-      <p>
-        관련 법률에서 요구하는 경우
-        광고 정보 처리에 관한
-        동의 또는 개인정보 선택 수단이
-        제공되어야 합니다.
-      </p>
-
-      <p>
-        해당 기능의 제공 방식은
-        앱의 실제 구현 및
-        사용자의 지역에 따라
-        달라질 수 있습니다.
-      </p>
-
-      <h3>3.4 제3자 광고 및 플랫폼 제공업체</h3>
-
-      <ul>
-        <li>
-          <strong>Unity LevelPlay</strong>
-          — 광고 미디에이션 및 관리
-        </li>
-
-        <li>
-          <strong>Unity Ads</strong>
-          — 광고 제공 및 성과 측정
-        </li>
-
-        <li>
-          <strong>기타 활성화된 광고 네트워크</strong>
-          — 해당하는 경우 광고 제공
-        </li>
-
-        <li>
-          <strong>Google Play 서비스</strong>
-          — Android 플랫폼 기능 및 관련 서비스
-        </li>
-      </ul>
-
-      <p>
-        각 광고 서비스 제공업체는
-        자체 개인정보처리방침에 따라
-        관련 정보를 처리할 수 있습니다.
-      </p>
-
-      <p>
-        Unity의 개인정보 처리에 관한
-        자세한 내용은 다음 문서를
-        참고하시기 바랍니다.
-      </p>
-
-      <ul>
-        <li>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Unity 게임 플레이어 및
-            앱 이용자 개인정보처리방침
-          </a>
-        </li>
-
-        <li>
-          <a
-            href="https://unity.com/legal/privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Unity 개인정보처리방침
-          </a>
-        </li>
-      </ul>
-
-      <p class="muted">
-        Unity 및 기타 광고 제공업체는
-        서비스 운영 과정에서 광고 관련
-        정보를 이용자의 거주 국가 외
-        지역에서 처리할 수 있습니다.
-      </p>
-
-      <h2>4. 권한(Permissions) 사용</h2>
-
-      <p>
-        앱은 Wi-Fi 기록 및 파일 공유
-        기능 제공을 위해 다음과 같은
-        권한을 사용할 수 있습니다.
-      </p>
-
-      <div class="table-wrap">
-        <table class="table" aria-label="permissions">
-          <thead>
-            <tr>
-              <th>권한 또는 접근</th>
-              <th>사용 목적</th>
-            </tr>
-          </thead>
-
-          <tbody>
-            <tr>
-              <td>
-                <code>위치 권한</code>
-                또는
-                <code>근처 Wi-Fi 기기</code>
-              </td>
-
-              <td>
-                일부 Android 버전에서
-                현재 연결된 Wi-Fi SSID를
-                확인하기 위해
-                필요할 수 있습니다.
-                <p class="muted">
-                  기기 및 Android 정책에 따라
-                  자동 읽기가 제한될 수 있으며,
-                  이 경우 수동으로 입력할 수 있습니다.
-                </p>
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <code>저장공간/파일 접근</code>
-              </td>
-
-              <td>
-                CSV 파일 내보내기 및
-                공유 기능 사용 시
-                파일을 생성하거나
-                공유하는 데 사용될 수 있습니다.
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <code>INTERNET</code>
-                /
-                <code>ACCESS_NETWORK_STATE</code>
-              </td>
-
-              <td>
-                광고 SDK의 광고 요청,
-                네트워크 상태 확인 및
-                관련 서비스 제공에 사용될 수 있습니다.
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <code>AD_ID</code>
-              </td>
-
-              <td>
-                기기 및 Android 버전에서
-                허용되는 경우 광고 식별자를
-                이용한 광고 제공,
-                성과 측정 및 부정행위
-                방지에 사용될 수 있습니다.
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2>5. 데이터 보관 및 삭제</h2>
-
-      <ul>
-        <li>
-          사용자가 입력한 Wi-Fi 기록,
-          비밀번호 및 메모 등은
-          기기 내부에 저장됩니다.
-          앱은 로컬 암호화 저장 방식을 사용합니다.
-        </li>
-
-        <li>
-          사용자는 앱에서 제공하는 기능을
-          통해 기록 및 즐겨찾기
-          항목을 삭제할 수 있습니다.
-        </li>
-
-        <li>
-          앱을 삭제하거나 앱 데이터를
-          초기화하면 일반적으로
-          로컬 데이터도 삭제됩니다.
-        </li>
-
-        <li>
-          단, 기기의 백업·복원 설정이나
-          저장 위치에 따라 일부 데이터는
-          별도로 남아 있을 수 있습니다.
-        </li>
-
-        <li>
-          Unity 및 광고 제공업체가 처리하는
-          데이터의 보관·삭제에는
-          각 업체의 개인정보처리방침이
-          적용됩니다.
-        </li>
-      </ul>
-
-      <div class="notice danger">
-        <strong>보안 유의사항</strong>
-
-        <ul>
-          <li>
-            앱은 로컬 암호화 저장을 사용하지만,
-            루팅된 기기, 악성코드 감염,
-            물리적 기기 접근 등의 환경에서는
-            보호가 제한될 수 있습니다.
-          </li>
-
-          <li>
-            중요한 비밀번호를 보관하는 경우
-            기기 잠금 및 보안 기능을
-            함께 사용하는 것을 권장합니다.
-          </li>
-        </ul>
-      </div>
-
-      <h2>6. 공유 기능(사용자 선택)</h2>
-
-      <ul>
-        <li>
-          CSV 내보내기 및 공유 기능은
-          사용자가 선택한 메신저,
-          이메일 또는 기타 외부 앱으로
-          내용을 전달할 수 있습니다.
-        </li>
-
-        <li>
-          사용자가 외부 앱으로
-          데이터를 공유한 이후에는
-          해당 서비스의 개인정보처리방침 및
-          이용약관이 적용됩니다.
-        </li>
-
-        <li>
-          개발자는 사용자가 선택한
-          외부 서비스의 개인정보 처리 및
-          보안 정책을 통제하지 않습니다.
-        </li>
-      </ul>
-
-      <h2>7. 개인정보의 공유 및 판매</h2>
-
-      <p>
-        개발자는 사용자가 저장한
-        Wi-Fi 기록, 비밀번호,
-        메모 또는 기타 로컬 정보를
-        판매하지 않습니다.
-      </p>
-
-      <p>
-        개발자는 이러한 로컬 기록을
-        광고 제공업체에 의도적으로
-        전달하지 않습니다.
-      </p>
-
-      <p>
-        다만 광고 SDK는 자체 서비스를
-        제공하기 위해 광고 관련 정보를
-        각 업체의 개인정보처리방침에 따라
-        처리하거나 공유할 수 있습니다.
-      </p>
-
-      <h2>8. 아동의 개인정보</h2>
-
-      <p>
-        이 앱은 일반적인 Wi-Fi 기록 및
-        메모 유틸리티이며
-        만 13세 미만 아동을
-        주요 대상으로 설계되지 않았습니다.
-      </p>
-
-      <p>
-        개발자는 아동의 개인정보를
-        고의로 요구하거나 직접 수집하지 않습니다.
-      </p>
-
-      <h2>9. 이용자의 권리</h2>
-
-      <p>
-        이용자는 관련 개인정보 보호법에 따라
-        개인정보의 열람, 정정, 삭제,
-        처리 제한 또는 이의를
-        요청할 권리가 있을 수 있습니다.
-      </p>
-
-      <p>
-        기기에 저장된 Wi-Fi 기록과
-        메모는 앱에서 제공하는 기능이나
-        기기의 앱 데이터 관리 기능을
-        통해 관리할 수 있습니다.
-      </p>
-
-      <p>
-        광고 제공업체가 처리하는
-        정보에 관한 권리 행사 방법은
-        각 업체의 개인정보처리방침을
-        참고하시기 바랍니다.
-      </p>
-
-      <h2>10. 개인정보처리방침 변경</h2>
-
-      <p>
-        본 개인정보처리방침은
-        앱 기능, 광고 서비스,
-        관련 법률 또는 플랫폼 정책
-        변경에 따라 수정될 수 있습니다.
-      </p>
-
-      <p>
-        중요한 변경사항이 발생하면
-        본 페이지의 최종 수정일을
-        갱신하여 안내할 수 있습니다.
-      </p>
-
-      <h2>11. 개발자 정보 및 문의</h2>
-
-      <p>
-        <strong>개발자:</strong>
-        JCraft Studio
-      </p>
-
-      <p>
-        개인정보 관련 문의 및
-        기타 연락 방법은
-        Google Play 스토어에 표시된
-        해당 앱의 개발자 연락처를
-        참고하시기 바랍니다.
-      </p>
-
-      <a class="section-link" href="#top">
-        페이지 위로 이동
-      </a>
-
-    </div>
-  </section>
-
-  <!-- ================================= -->
-  <!-- English Privacy Policy            -->
-  <!-- ================================= -->
-
-  <section id="en" lang="en" hidden>
-
-    <div class="card notice ok">
-      <strong>Privacy Summary</strong>
-
-      <ul>
-        <li>
-          The App does not require
-          user registration or login.
-          It does not upload or store
-          personal records on
-          Developer-operated servers.
-        </li>
-
-        <li>
-          Wi-Fi logs, favorites,
-          passwords, and memos are
-          stored locally on the device
-          using encrypted local storage.
-        </li>
-
-        <li>
-          The App uses Unity LevelPlay
-          and Unity Ads for advertising.
-          Advertising providers may
-          process certain device and
-          advertising-related information.
-        </li>
-      </ul>
-    </div>
-
-    <div class="card">
-
-      <h2>1. App Information</h2>
-
-      <p>
-        <strong>App name:</strong>
-        WiFi Log &amp; Password Memo
-      </p>
-
-      <p>
-        <strong>Developer:</strong>
-        JCraft Studio
-      </p>
-
-      <p>
-        For privacy inquiries and
-        contact information, please
-        refer to the Developer Contact
-        section of the App's
-        Google Play Store listing.
-      </p>
-
-      <p class="muted">
-        This Privacy Policy may be
-        updated when App features,
-        legal requirements, or
-        third-party advertising
-        services change.
-      </p>
-
-      <h2>2. Information Collection and Local Storage</h2>
-
-      <div class="grid">
-
-        <div class="notice ok">
-          <strong>
-            (A) Information Collected by the Developer
-          </strong>
-
-          <ul>
-            <li>
-              The Developer does not
-              operate a server that
-              collects or stores
-              users' personal records.
-            </li>
-
-            <li>
-              The App does not require
-              accounts, email addresses,
-              phone numbers, or other
-              directly identifying information.
-            </li>
-
-            <li>
-              User-entered Wi-Fi records
-              and passwords are not
-              automatically uploaded
-              to Developer-operated servers.
-            </li>
-          </ul>
-        </div>
-
-        <div class="notice">
-          <strong>
-            (B) Information Stored Locally
-          </strong>
-
-          <ul>
-            <li>
-              Wi-Fi SSIDs entered by users
-            </li>
-
-            <li>
-              Memos and optional passwords
-              or password hints
-            </li>
-
-            <li>
-              Wi-Fi usage history
-            </li>
-
-            <li>
-              Favorites
-            </li>
-
-            <li>
-              Language and application settings
-            </li>
-
-            <li>
-              Advertising exemption expiration
-              times and related local settings
-            </li>
-          </ul>
-        </div>
-
-      </div>
-
-      <p>
-        This information is used
-        for application functionality,
-        record management,
-        and preference retention.
-      </p>
-
-      <p>
-        Local data is not automatically
-        uploaded to Developer-operated
-        servers and remains within
-        the App unless the user chooses
-        to export or share it.
-      </p>
-
-      <p>
-        Third-party advertising providers
-        may independently process
-        advertising-related information
-        as described below.
-      </p>
-
-      <h2>3. Advertising and Third-Party Services</h2>
-
-      <p>
-        This application uses
-        <strong>Unity LevelPlay</strong>,
-        an advertising mediation platform,
-        to manage and display advertisements.
-      </p>
-
-      <p>
-        Advertisements may be delivered
-        through <strong>Unity Ads</strong>
-        and other advertising networks
-        enabled within the
-        Unity LevelPlay configuration.
-      </p>
-
-      <p>
-        The participating advertising
-        networks may change based
-        on the Developer's
-        advertising configuration.
-      </p>
-
-      <h3>3.1 Information Processed by Advertising Services</h3>
-
-      <p>
-        Advertising SDKs and their partners
-        may automatically process certain
-        information for advertisement
-        delivery, performance measurement,
-        frequency management,
-        fraud prevention, and security.
-      </p>
-
-      <ul>
-        <li>
-          <strong>Advertising identifiers</strong>,
-          including Android Advertising ID
-        </li>
-
-        <li>
-          <strong>IP address</strong>
-          and approximate location
-          inferred from IP information
-        </li>
-
-        <li>
-          <strong>Device and App details</strong>,
-          including device model,
-          operating system version,
-          App version, and language
-        </li>
-
-        <li>
-          <strong>Advertising activity</strong>,
-          including ad requests,
-          impressions, clicks,
-          and interactions
-        </li>
-
-        <li>
-          <strong>Diagnostic information</strong>,
-          including errors, performance,
-          and fraud-prevention data
-        </li>
-      </ul>
-
-      <p>
-        The actual information processed
-        may depend on the user's device,
-        region, privacy choices,
-        and active advertising networks.
-      </p>
-
-      <h3>3.2 Purposes of Advertising Data Processing</h3>
-
-      <ul>
-        <li>Advertisement delivery</li>
-        <li>Advertising performance measurement</li>
-        <li>Advertisement frequency management</li>
-        <li>Advertising fraud prevention</li>
-        <li>Service security and stability</li>
-        <li>Legal compliance</li>
-      </ul>
-
-      <p>
-        Information may also be used
-        for personalized advertising,
-        subject to applicable laws
-        and user privacy choices.
-      </p>
-
-      <h3>3.3 Advertising Privacy Choices</h3>
-
-      <p>
-        Users may manage certain
-        advertising preferences through
-        their device settings.
-      </p>
-
-      <p>
-        Where required by applicable law,
-        appropriate consent or privacy
-        choice mechanisms must be provided.
-      </p>
-
-      <p>
-        The availability of these
-        mechanisms depends on the
-        actual App implementation
-        and the user's region.
-      </p>
-
-      <h3>3.4 Third-Party Providers</h3>
-
-      <ul>
-        <li>
-          <strong>Unity LevelPlay</strong>
-          — advertising mediation
-        </li>
-
-        <li>
-          <strong>Unity Ads</strong>
-          — advertisement delivery
-          and performance measurement
-        </li>
-
-        <li>
-          <strong>Other enabled ad networks</strong>
-          — advertisement delivery,
-          where applicable
-        </li>
-
-        <li>
-          <strong>Google Play services</strong>
-          — Android platform
-          functionality and related services
-        </li>
-      </ul>
-
-      <p>
-        Third-party providers process
-        information according to
-        their respective privacy policies.
-      </p>
-
-      <p>
-        For additional information
-        about Unity's data practices,
-        please refer to:
-      </p>
-
-      <ul>
-        <li>
-          <a
-            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Unity Game Player and App User Privacy Policy
-          </a>
-        </li>
-
-        <li>
-          <a
-            href="https://unity.com/legal/privacy-policy"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Unity Privacy Policy
-          </a>
-        </li>
-      </ul>
-
-      <p class="muted">
-        Unity and other advertising
-        providers may process
-        advertising-related information
-        on servers outside the
-        user's country or region.
-      </p>
-
-      <h2>4. Permissions</h2>
-
-      <p>
-        The application may request
-        permissions necessary to
-        provide its features.
-      </p>
-
-      <div class="table-wrap">
-        <table class="table" aria-label="permissions">
-
-          <thead>
-            <tr>
-              <th>Permission or Access</th>
-              <th>Purpose</th>
-            </tr>
-          </thead>
-
-          <tbody>
-            <tr>
-              <td>
-                <code>Location</code>
-                /
-                <code>Nearby Wi-Fi devices</code>
-              </td>
-
-              <td>
-                On some Android versions,
-                these permissions may
-                be required to read
-                the currently connected
-                Wi-Fi SSID.
-
-                <p class="muted">
-                  Automatic SSID detection
-                  may be restricted by
-                  Android version or
-                  device settings.
-                  Manual entry is available.
-                </p>
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <code>Storage / File Access</code>
-              </td>
-
-              <td>
-                May be used for creating,
-                exporting, and sharing
-                CSV files.
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <code>INTERNET</code>
-                /
-                <code>ACCESS_NETWORK_STATE</code>
-              </td>
-
-              <td>
-                May be used for
-                advertisement requests,
-                network status checks,
-                and related services.
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <code>AD_ID</code>
-              </td>
-
-              <td>
-                Where available and permitted,
-                may be used for advertising,
-                performance measurement,
-                and fraud prevention.
-              </td>
-            </tr>
-          </tbody>
-
-        </table>
-      </div>
-
-      <h2>5. Data Retention and Deletion</h2>
-
-      <ul>
-        <li>
-          User-entered Wi-Fi records,
-          passwords, and memos are
-          stored locally on the device.
-          The App uses encrypted
-          local storage.
-        </li>
-
-        <li>
-          Users can delete history
-          and favorite items through
-          available App features.
-        </li>
-
-        <li>
-          Clearing application data
-          or uninstalling the App
-          generally removes local data.
-        </li>
-
-        <li>
-          Some information may remain
-          depending on device backups,
-          restoration settings,
-          or storage locations.
-        </li>
-
-        <li>
-          Advertising data processed
-          by Unity and other providers
-          is governed by their
-          respective retention
-          and deletion policies.
-        </li>
-      </ul>
-
-      <div class="notice danger">
-        <strong>Security Notice</strong>
-
-        <ul>
-          <li>
-            Although the App uses
-            encrypted local storage,
-            security may be limited
-            on rooted devices,
-            malware-infected devices,
-            or devices with unauthorized
-            physical access.
-          </li>
-
-          <li>
-            Users storing sensitive
-            passwords should enable
-            device locks and other
-            available security features.
-          </li>
-        </ul>
-      </div>
-
-      <h2>6. Sharing (User-Initiated)</h2>
-
-      <ul>
-        <li>
-          CSV export and sharing
-          may transfer information
-          to messaging applications,
-          email services, or other
-          external apps selected
-          by the user.
-        </li>
-
-        <li>
-          Once shared, the external
-          service's privacy policy
-          and terms govern how
-          the information is processed.
-        </li>
-
-        <li>
-          The Developer does not
-          control the privacy
-          or security practices
-          of external services
-          chosen by the user.
-        </li>
-      </ul>
-
-      <h2>7. Data Sharing and Sale</h2>
-
-      <p>
-        The Developer does not sell
-        user-entered Wi-Fi records,
-        passwords, memos,
-        or other locally stored data.
-      </p>
-
-      <p>
-        The Developer does not
-        intentionally provide
-        locally stored records
-        to advertising providers.
-      </p>
-
-      <p>
-        However, advertising SDKs
-        may process or share
-        advertising-related information
-        under their respective policies.
-      </p>
-
-      <h2>8. Children's Privacy</h2>
-
-      <p>
-        This application is a
-        general-purpose Wi-Fi log
-        and memo utility.
-        It is not directed toward
-        children under the age of 13.
-      </p>
-
-      <p>
-        The Developer does not
-        knowingly request or directly
-        collect personal information
-        from children.
-      </p>
-
-      <h2>9. User Rights</h2>
-
-      <p>
-        Depending on applicable laws,
-        users may have rights to
-        access, correct, delete,
-        restrict, or object to
-        the processing of personal data.
-      </p>
-
-      <p>
-        Locally stored Wi-Fi records
-        and memos can be managed
-        through available App features
-        or device application settings.
-      </p>
-
-      <p>
-        For data processed by
-        advertising providers,
-        please refer to their
-        respective privacy policies
-        and privacy request procedures.
-      </p>
-
-      <h2>10. Changes to This Policy</h2>
-
-      <p>
-        This Privacy Policy may
-        be updated to reflect
-        changes in application features,
-        advertising services,
-        applicable laws,
-        or platform requirements.
-      </p>
-
-      <p>
-        Material changes may
-        be reflected by updating
-        the revision date on this page.
-      </p>
-
-      <h2>11. Developer Information and Contact</h2>
-
-      <p>
-        <strong>Developer:</strong>
-        JCraft Studio
-      </p>
-
-      <p>
-        For privacy-related questions
-        or other inquiries,
-        please refer to the
-        Developer Contact information
-        displayed on the application's
-        Google Play Store listing.
-      </p>
-
-      <a class="section-link" href="#top">
-        Back to top
-      </a>
-
-    </div>
-  </section>
-
-  <footer>
-    <p>
-      © 2026 JCraft Studio. All rights reserved.
-    </p>
-    <p>
-      본 개인정보처리방침은 앱의 실제 기능,
-      사용되는 광고 SDK 및 관련 법률에 따라
-      수정될 수 있습니다.
-    </p>
-  </footer>
-
+  </div>
+
+  <h1 data-ko="개인정보처리방침"
+      data-en="Privacy Policy">
+    개인정보처리방침 / Privacy Policy
+  </h1>
+
+  <p>Developer / 개발자: JCraft Studio</p>
+  <p data-ko="이전 수정일: 2026년 11월 16일"
+     data-en="Previous Update: November 16, 2026">
+    Previous Update: 2026-11-16
+  </p>
+  <p id="lastUpdated"
+     data-ko="최종 수정일: 2026년 12월 9일"
+     data-en="Last Updated: December 9, 2026">
+    Last Updated: 2026-12-09
+  </p>
+</header>
+
+<nav class="lang" id="language-nav"
+     aria-label="Language selection / 언어 선택" hidden>
+  <button class="btn" id="btnKo" type="button"
+          aria-controls="ko" aria-pressed="false">한국어</button>
+  <button class="btn" id="btnEn" type="button"
+          aria-controls="en" aria-pressed="false">English</button>
+</nav>
+
+<!-- ========================================= -->
+<!-- KOREAN PRIVACY POLICY                     -->
+<!-- ========================================= -->
+
+<section id="ko" lang="ko" aria-label="한국어 개인정보처리방침">
+
+<div class="card">
+  <h2>개인정보처리방침 안내</h2>
+
+  <p><strong>JCraft Studio</strong>(이하 "개발자")는 <strong>WiFi Log &amp; Password Memo</strong>(이하 "앱")를 독립적으로 개발하고 운영하며 이용자의 개인정보 보호를 중요하게 생각합니다.</p>
+
+  <div class="notice ok">
+    <strong>개인정보 처리 핵심 안내</strong>
+    <ul>
+      <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+      <li>Wi-Fi SSID, 비밀번호, 비밀번호 힌트, 메모 및 즐겨찾기는 기기 내부에 저장됩니다.</li>
+      <li>앱은 로컬 암호화 저장 방식을 사용합니다.</li>
+      <li>Wi-Fi 기록과 비밀번호를 개발자 서버로 자동 전송하지 않습니다.</li>
+      <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 사용합니다.</li>
+      <li>광고는 배너 및 전면광고 형태로 제공될 수 있습니다.</li>
+      <li>보상형 광고 및 광고 시청에 따른 광고 면제 기능은 제공하지 않습니다.</li>
+      <li>Wi-Fi 기록 및 비밀번호를 광고 타기팅이나 상업적 프로파일링에 사용하지 않습니다.</li>
+      <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+    </ul>
+  </div>
+
+  <div class="notice danger">
+    <strong>Wi-Fi 비밀번호 및 CSV 파일 보안 안내</strong>
+    <p>로컬 암호화 저장이 적용되더라도 기기의 보안 상태, 물리적 접근, 악성코드, 백업 및 외부 공유 방식에 따라 정보가 노출될 수 있습니다.</p>
+    <p>특히 외부로 내보낸 CSV 파일에 대해서는 앱 내부의 암호화 보호가 동일하게 적용된다고 가정해서는 안 됩니다.</p>
+  </div>
 </div>
+
+<div class="card toc-card">
+  <h2>목차</h2>
+  <ol class="toc">
+    <li><a href="#ko-1">앱 정보</a></li>
+    <li><a href="#ko-2">수집 및 저장하는 정보</a></li>
+    <li><a href="#ko-3">광고 및 제3자 서비스</a></li>
+    <li><a href="#ko-4">권한 사용</a></li>
+    <li><a href="#ko-5">데이터 보관 및 삭제</a></li>
+    <li><a href="#ko-6">내보내기 및 공유</a></li>
+    <li><a href="#ko-7">개인정보 공유 및 판매</a></li>
+    <li><a href="#ko-8">아동 및 미성년자 보호</a></li>
+    <li><a href="#ko-9">이용자의 권리</a></li>
+    <li><a href="#ko-10">개인정보처리방침 변경</a></li>
+    <li><a href="#ko-11">개발자 정보 및 문의</a></li>
+  </ol>
+</div>
+
+<article class="card" id="ko-1">
+<h2>1. 앱 정보</h2>
+
+<p><strong>앱 이름:</strong> WiFi Log &amp; Password Memo</p>
+<p><strong>개발자:</strong> JCraft Studio</p>
+<p><strong>플랫폼:</strong> Google Play (Android)</p>
+
+<p>본 앱은 이용자가 자신의 Wi-Fi 연결 관련 정보와 비밀번호, 메모 등을 기기 내부에 기록하고 관리할 수 있도록 지원하는 일반적인 유틸리티입니다.</p>
+
+<p>앱은 지원되는 기능에 따라 다음 기능을 제공합니다.</p>
+<ul>
+  <li>Wi-Fi SSID 기록 및 관리</li>
+  <li>현재 연결된 Wi-Fi SSID 확인</li>
+  <li>Wi-Fi 정보 수동 입력</li>
+  <li>비밀번호 및 비밀번호 힌트 저장</li>
+  <li>메모 작성 및 관리</li>
+  <li>히스토리 및 즐겨찾기 관리</li>
+  <li>CSV 파일 내보내기 및 공유</li>
+  <li>언어 및 앱 환경설정 관리</li>
+</ul>
+
+<p>본 앱은 이용자가 입력하거나 접근 권한을 통해 확인할 수 있는 정보를 관리하는 도구입니다. 다른 사람의 Wi-Fi 비밀번호를 무단으로 알아내거나 네트워크 접근 권한을 우회하는 서비스를 제공하지 않습니다.</p>
+
+<p>개인정보 관련 문의는 Google Play 스토어에 게시된 해당 앱의 개발자 연락처를 이용하시기 바랍니다.</p>
+</article>
+
+<article class="card" id="ko-2">
+<h2>2. 수집 및 저장하는 정보</h2>
+
+<div class="grid">
+  <div class="notice ok">
+    <strong>2.1 개발자가 직접 수집하는 정보</strong>
+    <ul>
+      <li>별도의 회원가입 및 로그인 기능을 요구하지 않습니다.</li>
+      <li>이용자의 이름, 이메일, 전화번호 등 직접적인 식별 정보를 앱 이용 조건으로 요구하지 않습니다.</li>
+      <li>Wi-Fi 기록과 비밀번호를 수집하거나 보관하기 위한 개발자 운영 서버를 사용하지 않습니다.</li>
+      <li>저장된 비밀번호를 개발자 서버로 자동 전송하지 않습니다.</li>
+    </ul>
+  </div>
+
+  <div class="notice">
+    <strong>2.2 기기 내부에 저장되는 정보</strong>
+    <ul>
+      <li>Wi-Fi SSID</li>
+      <li>이용자가 입력한 비밀번호</li>
+      <li>비밀번호 힌트 및 메모</li>
+      <li>Wi-Fi 사용 기록</li>
+      <li>즐겨찾기</li>
+      <li>언어 및 기타 앱 환경설정</li>
+      <li>광고 표시 시각 및 빈도 관리에 필요한 상태</li>
+    </ul>
+  </div>
+</div>
+
+<p>위 정보는 앱 기능 제공, 기록 관리 및 환경설정 유지에 필요한 범위에서 처리됩니다. Wi-Fi 기록과 비밀번호는 로컬 암호화 저장 방식을 이용하여 기기 내부에서 관리됩니다.</p>
+
+<p>개발자는 로컬 기록을 자체 서버로 자동 업로드하거나 원격으로 열람하지 않습니다.</p>
+
+<h3>2.3 정보 유형별 처리 목적</h3>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="정보 처리 항목">
+<table class="table">
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Wi-Fi SSID</td><td>네트워크 식별 및 기록 관리</td><td>기기 내부 처리 및 저장</td></tr>
+<tr><td>Wi-Fi 비밀번호</td><td>이용자가 요청한 비밀번호 기록 관리</td><td>로컬 암호화 저장</td></tr>
+<tr><td>비밀번호 힌트 및 메모</td><td>네트워크 관련 정보 관리</td><td>기기 내부 저장</td></tr>
+<tr><td>히스토리 및 즐겨찾기</td><td>저장된 기록 조회 및 관리</td><td>기기 내부 저장</td></tr>
+<tr><td>언어 및 앱 환경설정</td><td>사용자 환경 유지</td><td>로컬 저장</td></tr>
+<tr><td>광고 표시 시각</td><td>과도한 광고 표시 방지</td><td>필요한 로컬 처리</td></tr>
+<tr><td>광고 관련 기술 정보</td><td>광고 제공 및 성과 측정</td><td>제3자 광고 서비스</td></tr>
+<tr><td>연령 관련 정보</td><td>법령 준수 및 연령 보호</td><td>필요한 범위의 기기 내부 처리</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>2.4 Wi-Fi SSID 및 위치 관련 정보</h3>
+
+<p>일부 Android 버전에서는 현재 연결된 Wi-Fi SSID를 확인하기 위해 위치 관련 권한 또는 근처 Wi-Fi 기기 접근 권한이 필요할 수 있습니다.</p>
+
+<p>해당 권한은 지원되는 SSID 확인 기능을 제공하기 위한 것이며 이용자의 이동 경로를 지속적으로 추적하거나 위치 기반 광고 프로파일을 생성하기 위한 것이 아닙니다.</p>
+
+<p>개발자는 Wi-Fi SSID와 저장 기록을 이용하여 이용자의 거주지, 직장, 방문 장소 또는 이동 패턴을 상업적으로 추론하지 않습니다.</p>
+
+<p>Wi-Fi SSID에는 개인 이름, 회사명 또는 장소를 식별할 수 있는 정보가 포함될 수 있으므로 이를 외부로 공유할 때 주의하시기 바랍니다.</p>
+
+<h3>2.5 Wi-Fi 정보의 목적 외 사용 제한</h3>
+
+<div class="notice ok">
+<strong>Wi-Fi 정보 보호 원칙</strong>
+<ul>
+  <li>Wi-Fi 비밀번호를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>Wi-Fi SSID, 비밀번호 힌트 및 메모를 광고 SDK의 입력값으로 제공하지 않습니다.</li>
+  <li>저장된 네트워크 및 접속 관련 기록을 광고 타기팅이나 맞춤 광고 선정에 사용하지 않습니다.</li>
+  <li>Wi-Fi 기록을 이용하여 개인의 생활 패턴이나 방문 장소를 상업적으로 분석하지 않습니다.</li>
+  <li>비밀번호의 길이, 문자 구성 또는 보안 특성을 광고나 마케팅에 활용하지 않습니다.</li>
+  <li>사용자의 Wi-Fi 정보 및 인증정보를 판매하거나 임대하지 않습니다.</li>
+  <li>Wi-Fi 기록 및 비밀번호를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>Google Play Age Signals 정보와 Wi-Fi 기록을 결합하여 상업적인 사용자 프로파일을 생성하지 않습니다.</li>
+</ul>
+</div>
+
+<h3>2.6 이전 버전의 광고 관련 저장 정보</h3>
+
+<p>이전 앱 버전에서 사용하던 보상형 광고 면제 종료 시각 등 광고 관련 로컬 설정이 업데이트 이후에도 남아 있을 수 있습니다.</p>
+
+<p>최신 광고 구성에서는 해당 정보를 신규 보상형 광고 제공 또는 광고 시청에 따른 광고 면제 기능에 사용하지 않습니다.</p>
+</article>
+
+<article class="card" id="ko-3">
+<h2>3. 광고 및 제3자 서비스</h2>
+
+<h3>3.1 광고 서비스 구성</h3>
+
+<p>본 앱의 최신 광고 활성화 구성에서는 무료 서비스 운영 및 유지 관리를 위해 다음 광고 서비스를 사용합니다.</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>광고 요청, 광고 네트워크 연결, 광고 관리 및 일반적인 광고 성과 측정을 지원하는 광고 미디에이션 플랫폼입니다.</p>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>최신 광고 구성의 단독 광고 제공 네트워크입니다. 광고 콘텐츠 제공, 성과 측정, 보안 및 부정행위 방지를 지원합니다.</p>
+</div>
+
+<p>최신 광고 구성에는 Unity Ads, ironSource Ads, Unity AdQuality 및 보상형 광고가 포함되지 않습니다.</p>
+
+<h3>3.2 광고 유형 및 표시 간격</h3>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면 광고</li>
+</ul>
+
+<div class="notice">
+  <strong>전면광고 최소 표시 간격</strong>
+  <ul>
+    <li>최소 표시 간격: 3분(180초)</li>
+    <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+    <li>앱을 종료하거나 사용하지 않는 동안에도 표시 간격이 경과할 수 있습니다.</li>
+    <li>표시 간격이 경과했다고 해서 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</li>
+  </ul>
+</div>
+
+<p>전면광고는 앱의 자연스러운 기능 전환 시점에 표시 조건이 충족되는 경우 제공될 수 있습니다.</p>
+
+<p>실제 광고 표시 여부는 광고 준비 상태, 네트워크 연결, 이용자의 개인정보 보호 선택 및 적용되는 보호 조치에 따라 달라질 수 있습니다.</p>
+
+<p>최신 광고 구성에서는 보상형 광고, 광고 시청에 따른 기능 해금 및 일시적인 광고 면제 기능을 제공하지 않습니다.</p>
+
+<p>광고가 준비되지 않거나 광고가 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건에서 허용하는 범위에서 Wi-Fi 기록, 비밀번호 및 메모 관리 등 기본 기능을 이용할 수 있도록 설계되었습니다.</p>
+
+<h3>3.3 광고 서비스에서 처리할 수 있는 정보</h3>
+
+<p>광고 SDK 및 광고 서비스 제공업체는 기기 환경, SDK 구성, 이용 지역, 개인정보 보호 선택 및 적용 법령에 따라 다음 정보를 처리할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="광고 관련 정보">
+<table class="table">
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>광고 식별자</td><td>Android Advertising ID 및 허용된 식별자</td><td>광고 제공 및 측정</td></tr>
+<tr><td>기기 정보</td><td>기기 모델, 제조사, 운영체제</td><td>호환성 및 서비스 운영</td></tr>
+<tr><td>네트워크 정보</td><td>IP 주소 및 인터넷 연결 상태</td><td>광고 제공 및 보안</td></tr>
+<tr><td>대략적인 지역</td><td>IP 주소를 통해 추정되는 지역</td><td>광고 및 서비스 운영</td></tr>
+<tr><td>앱 정보</td><td>앱 식별자, 버전, 언어 및 SDK 정보</td><td>서비스 운영</td></tr>
+<tr><td>광고 상호작용</td><td>광고 요청, 노출, 클릭 및 관련 이벤트</td><td>성과 측정 및 빈도 관리</td></tr>
+<tr><td>진단 정보</td><td>오류, 충돌 및 성능 정보</td><td>서비스 안정성 유지</td></tr>
+<tr><td>보안 정보</td><td>무효 트래픽 및 비정상 광고 활동</td><td>부정행위 방지</td></tr>
+<tr><td>개인정보 보호 선택</td><td>해당하는 경우 동의 및 처리 제한 상태</td><td>이용자 선택 반영</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>위 항목은 처리될 수 있는 정보의 예시이며 모든 항목이 모든 기기에서 항상 처리되는 것은 아닙니다.</p>
+
+<p>광고 서비스에서 처리하는 IP 주소나 인터넷 연결 상태 등의 일반적인 네트워크 기술 정보는 이용자가 저장한 Wi-Fi 비밀번호, 메모 및 네트워크 기록과 구분됩니다.</p>
+
+<h3>3.4 광고 정보의 이용 목적</h3>
+
+<ul>
+  <li>광고 요청 및 광고 콘텐츠 제공</li>
+  <li>일반적인 광고 성과 측정 및 보고</li>
+  <li>광고 노출 빈도 관리</li>
+  <li>관련 법령 및 정책에서 허용하는 광고 개인화</li>
+  <li>광고 부정행위 및 무효 트래픽 방지</li>
+  <li>서비스 보안 및 안정성 유지</li>
+  <li>관련 법적 의무 이행</li>
+</ul>
+
+<p>위 목적은 일반적인 광고 관련 기술 정보에 관한 것이며 이용자의 Wi-Fi 비밀번호, SSID, 개인적인 메모, 히스토리, 즐겨찾기 및 Google Play Age Signals 정보의 처리 목적에는 적용되지 않습니다.</p>
+
+<h3>3.5 Wi-Fi 정보 및 연령 정보와 광고 데이터의 분리</h3>
+
+<div class="notice ok">
+<strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+<ul>
+  <li>이용자가 입력하거나 저장한 Wi-Fi SSID</li>
+  <li>현재 연결된 Wi-Fi SSID를 확인하는 기능에서 얻은 정보</li>
+  <li>Wi-Fi 비밀번호 및 비밀번호 힌트</li>
+  <li>Wi-Fi 관련 메모</li>
+  <li>히스토리 및 즐겨찾기의 내용</li>
+  <li>CSV 내보내기 파일의 내용</li>
+  <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+</ul>
+
+<p>개발자는 이러한 정보를 광고 네트워크에 직접 제공하거나 광고 타기팅, 맞춤 광고 선정, 마케팅, 사용자 추적, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+</div>
+
+<p>개발자는 일반적인 집계 광고 수익 및 성과 보고서를 확인할 수 있으나 이를 개별 이용자의 Wi-Fi 기록, 비밀번호 또는 연령 정보와 결합하여 분석하지 않습니다.</p>
+
+<h3>3.6 광고 개인정보 선택 및 동의</h3>
+
+<p>이용자는 Android 개인정보 보호 설정을 통해 지원되는 광고 ID 재설정, 삭제 및 광고 개인화 관련 선택을 관리할 수 있습니다.</p>
+
+<p>광고 서비스는 관련 법령, 이용 지역, 기기 설정 및 이용자의 개인정보 보호 선택에 따라 맞춤형 또는 비개인화 광고를 제공할 수 있습니다.</p>
+
+<p>광고 ID를 삭제하거나 광고 개인화를 제한하더라도 모든 광고 또는 모든 광고 관련 정보 처리가 중단되는 것은 아닙니다.</p>
+
+<p>관련 법령 또는 플랫폼 요구사항에서 별도의 사전 동의, 거부 또는 처리 제한 수단을 요구하는 경우 해당 요구사항과 이용자의 선택이 존중되어야 합니다.</p>
+
+<p>앱 설치, 개인정보처리방침 열람, 위치 권한 허용 또는 성인 여부 확인만으로 별도로 요구되는 광고 관련 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+
+<h3>3.7 제3자 서비스 및 개인정보처리방침</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>이용 목적: 광고 미디에이션, 광고 관리 및 일반적인 광고 성과 측정</p>
+<ul>
+  <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>이용 목적: 광고 제공, 성과 측정, 보안 및 부정행위 방지</p>
+<ul>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+  <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Google Play 및 Android</strong>
+<p>이용 목적: 앱 배포, 플랫폼 기능 및 연령 관련 보호 조치</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+</ul>
+</div>
+
+<h3>3.8 이전 앱 버전</h3>
+
+<p>이전 앱 버전에서는 Unity LevelPlay, Unity Ads 및 당시 활성화된 광고 네트워크가 사용되었을 수 있습니다.</p>
+
+<p>이전 버전을 계속 이용하는 경우 해당 버전에 포함된 광고 서비스의 개인정보 처리 방식이 적용될 수 있습니다.</p>
+
+<p>본 개정 방침에서 설명하는 최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network의 배너 및 전면광고를 기준으로 합니다.</p>
+</article>
+
+<article class="card" id="ko-4">
+<h2>4. 권한(Permissions) 사용</h2>
+
+<p>앱은 Wi-Fi 기록 관리, 현재 연결된 SSID 확인, CSV 내보내기 및 광고 서비스 제공을 위해 다음과 같은 권한 또는 Android 시스템 기능을 사용할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="앱 권한 및 사용 목적">
+<table class="table">
+<thead>
+<tr>
+  <th scope="col">권한 또는 접근</th>
+  <th scope="col">사용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>위치 관련 권한</td>
+  <td>일부 Android 버전에서 현재 연결된 Wi-Fi SSID 확인에 필요할 수 있습니다.</td>
+</tr>
+<tr>
+  <td><code>NEARBY_WIFI_DEVICES</code></td>
+  <td>지원되는 Android 버전에서 필요한 Wi-Fi 관련 기능을 이용하기 위해 사용될 수 있습니다.</td>
+</tr>
+<tr>
+  <td><code>ACCESS_WIFI_STATE</code></td>
+  <td>지원되는 Wi-Fi 연결 상태 및 네트워크 정보 확인에 사용될 수 있습니다.</td>
+</tr>
+<tr>
+  <td>저장공간 및 파일 접근</td>
+  <td>CSV 파일 생성, 내보내기 및 이용자가 선택한 파일 공유에 사용될 수 있습니다.</td>
+</tr>
+<tr>
+  <td>Android 앱 전용 저장소</td>
+  <td>Wi-Fi 기록, 비밀번호, 메모 및 환경설정 저장에 사용됩니다.</td>
+</tr>
+<tr>
+  <td><code>INTERNET</code></td>
+  <td>광고 서비스 및 필요한 Google Play 플랫폼 통신에 사용될 수 있습니다.</td>
+</tr>
+<tr>
+  <td><code>ACCESS_NETWORK_STATE</code></td>
+  <td>네트워크 연결 상태 확인 및 관련 서비스 운영에 사용될 수 있습니다.</td>
+</tr>
+<tr>
+  <td><code>AD_ID</code></td>
+  <td>관련 법령 및 정책에서 허용되는 광고 식별자 접근, 광고 제공 및 성과 측정에 사용될 수 있습니다.</td>
+</tr>
+<tr>
+  <td>Google Play 플랫폼 기능</td>
+  <td>앱 배포 및 연령 관련 보호 조치에 사용될 수 있습니다.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>위 권한은 사용될 수 있는 권한 및 시스템 기능의 예시이며 실제 포함 여부는 앱 버전, Android 버전 및 SDK 구성에 따라 달라질 수 있습니다.</p>
+
+<h3>4.1 위치 권한 및 SSID 확인</h3>
+
+<p>현재 연결된 Wi-Fi SSID의 자동 확인은 Android 버전, 기기 제조사, 시스템 정책, 위치 서비스 상태 및 권한 설정에 따라 제한될 수 있습니다.</p>
+
+<p>자동 확인 기능을 사용할 수 없거나 이용자가 관련 권한을 허용하지 않는 경우 Wi-Fi 정보를 수동으로 입력할 수 있습니다.</p>
+
+<p>SSID 확인을 위해 필요한 위치 관련 권한은 이용자의 이동 경로를 지속적으로 수집하거나 별도의 위치 추적 데이터베이스를 운영하기 위한 것이 아닙니다.</p>
+
+<p>광고 SDK에 의한 IP 주소 기반 대략적인 지역 추정은 Wi-Fi SSID 확인을 위한 권한 사용과 구분됩니다.</p>
+
+<h3>4.2 권한 관리</h3>
+
+<p>이용자는 Android 설정을 통해 지원되는 앱 권한을 관리하거나 철회할 수 있습니다.</p>
+
+<p>특정 권한을 허용하지 않으면 해당 권한이 필요한 자동 SSID 확인 또는 파일 관련 기능이 제한될 수 있습니다.</p>
+
+<p>기본적인 Wi-Fi 정보 수동 입력과 메모 관리에는 카메라, 마이크, 연락처 및 금융 계좌 접근이 필요하지 않습니다.</p>
+</article>
+
+<article class="card" id="ko-5">
+<h2>5. 데이터 보관 및 삭제</h2>
+
+<h3>5.1 로컬 암호화 저장</h3>
+
+<p>이용자가 입력한 Wi-Fi 기록, 비밀번호 및 메모는 기기 내부에 저장되며 앱은 로컬 암호화 저장 방식을 사용합니다.</p>
+
+<p>로컬 암호화는 저장된 정보의 무단 접근 위험을 줄이기 위한 보호 조치입니다. 모든 형태의 공격, 정보 노출 또는 데이터 손실을 완전히 방지한다는 의미는 아닙니다.</p>
+
+<p>암호화 저장의 구체적인 보호 범위는 앱 버전, 저장 방식, 운영체제 및 기기 보안 상태에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 Wi-Fi 비밀번호를 수집하거나 보관하기 위한 별도의 온라인 비밀번호 데이터베이스를 운영하지 않습니다.</p>
+
+<h3>5.2 데이터 보관 기간</h3>
+
+<p>Wi-Fi 기록, 비밀번호, 비밀번호 힌트, 메모, 히스토리, 즐겨찾기 및 환경설정은 앱 기능 제공에 필요한 기간 또는 이용자가 삭제할 때까지 기기 내부에 유지될 수 있습니다.</p>
+
+<p>광고 표시 간격 관리에 필요한 상태 정보는 과도한 광고 표시를 방지하기 위해 필요한 범위에서 유지될 수 있습니다.</p>
+
+<p>연령 관련 정보의 처리는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한합니다.</p>
+
+<h3>5.3 이용자의 데이터 삭제 방법</h3>
+
+<ul>
+  <li>앱 내부의 Wi-Fi 기록 삭제 기능</li>
+  <li>히스토리 및 즐겨찾기 삭제 기능</li>
+  <li>지원되는 앱 환경설정 초기화 기능</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>캐시 삭제만으로 모든 저장된 비밀번호, Wi-Fi 기록 및 환경설정이 삭제되는 것은 아닙니다.</p>
+
+<p>앱을 제거하거나 앱 데이터를 초기화하면 일반적으로 앱 전용 로컬 저장소의 데이터가 삭제됩니다.</p>
+
+<p>다만 Android 백업 및 복원 설정, 외부 저장 위치 또는 이용자가 별도로 생성한 파일에 따라 일부 정보의 사본이 남아 있거나 복원될 수 있습니다.</p>
+
+<p>앱 외부로 내보낸 CSV 파일, 스크린샷, 클립보드 및 다른 서비스에 공유한 정보는 해당 저장 위치에서 별도로 삭제해야 할 수 있습니다.</p>
+
+<h3>5.4 계정 및 데이터 복구</h3>
+
+<p>본 앱은 개발자가 운영하는 별도의 사용자 계정을 생성하지 않으므로 독립적인 계정 삭제 절차를 제공하지 않습니다.</p>
+
+<p>개발자는 이용자의 기기에만 저장된 Wi-Fi 기록이나 비밀번호를 원격으로 열람하거나 복구할 수 없습니다.</p>
+
+<p>기기 분실, 저장소 오류, 앱 데이터 초기화, 암호화 키의 손실 또는 앱 제거 등으로 저장된 정보에 접근할 수 없게 될 수 있습니다.</p>
+
+<h3>5.5 제3자 서비스 데이터 보관 및 삭제</h3>
+
+<p>Unity, Meta, Google 및 관련 제3자 서비스 제공업체가 처리하는 정보의 보관 기간과 삭제 절차는 해당 제공업체의 개인정보처리방침과 관련 법령에 따라 달라질 수 있습니다.</p>
+
+<p>앱을 삭제하거나 앱 데이터를 초기화하더라도 제3자 서비스가 이미 처리하거나 보유한 정보까지 자동으로 삭제되는 것은 아닙니다.</p>
+
+<h3>5.6 보안 유의사항</h3>
+
+<div class="notice danger">
+<strong>중요한 Wi-Fi 비밀번호를 보호하시기 바랍니다.</strong>
+<ul>
+  <li>루팅된 기기에서는 저장 정보에 대한 보호가 제한될 수 있습니다.</li>
+  <li>악성코드에 감염된 기기에서는 암호화된 정보도 이용 과정에서 노출될 수 있습니다.</li>
+  <li>잠금이 해제된 기기에 대한 물리적 접근으로 정보가 노출될 수 있습니다.</li>
+  <li>스크린샷, 화면 녹화 또는 클립보드에는 비밀번호가 별도로 남을 수 있습니다.</li>
+  <li>외부로 내보낸 파일에는 앱 내부 암호화 보호가 동일하게 적용되지 않을 수 있습니다.</li>
+  <li>업무용 네트워크의 비밀번호는 소속 기관의 보안 규정에 따라 관리해야 합니다.</li>
+</ul>
+</div>
+
+<p>이용자는 화면 잠금, 운영체제 보안 업데이트 및 지원되는 기기 보안 기능을 사용하는 것을 권장합니다.</p>
+
+<p>더 이상 필요하지 않은 Wi-Fi 기록과 비밀번호는 삭제하고, 다른 사람과 공유하는 기기에서는 중요한 인증정보가 노출되지 않도록 주의하시기 바랍니다.</p>
+
+<p>개발자는 불필요한 정보 처리와 접근 권한을 최소화하고 합리적인 보호 조치를 적용하도록 노력하지만 어떠한 전자적 저장 방식도 절대적인 보안을 보장할 수는 없습니다.</p>
+</article>
+
+<article class="card" id="ko-6">
+<h2>6. 내보내기 및 공유 기능(사용자 선택)</h2>
+
+<h3>6.1 CSV 파일 내보내기</h3>
+
+<p>앱에서 제공하는 CSV 파일 내보내기 기능은 이용자가 선택한 Wi-Fi 관련 기록을 파일 형태로 저장하거나 공유하는 데 사용될 수 있습니다.</p>
+
+<p>CSV 파일에 포함되는 정보의 범위는 실제 앱 버전 및 내보내기 기능의 구성에 따라 달라질 수 있습니다.</p>
+
+<div class="notice danger">
+<strong>CSV 파일의 비밀번호 노출 위험</strong>
+<p>CSV는 일반적으로 텍스트 기반 파일 형식입니다. 별도의 파일 암호화가 적용되지 않은 경우 파일에 포함된 SSID, 비밀번호, 비밀번호 힌트 또는 메모가 일반 텍스트로 열람될 수 있습니다.</p>
+<p>앱 내부의 암호화 저장과 외부로 내보낸 CSV 파일의 보안은 서로 구분됩니다.</p>
+<ul>
+  <li>내보내기 전에 파일에 포함되는 정보를 확인하시기 바랍니다.</li>
+  <li>중요한 비밀번호가 포함된 파일을 공개 저장소에 보관하지 마시기 바랍니다.</li>
+  <li>필요한 경우 별도의 암호화 또는 접근 제한이 적용된 저장 방식을 사용하시기 바랍니다.</li>
+  <li>사용이 완료된 파일 및 불필요한 사본은 별도로 삭제하시기 바랍니다.</li>
+</ul>
+</div>
+
+<h3>6.2 외부 서비스 공유</h3>
+
+<p>이용자가 직접 공유 기능을 실행하면 메신저, 이메일, 클라우드 저장소 또는 기타 이용자가 선택한 외부 서비스로 정보가 전달될 수 있습니다.</p>
+
+<p>공유된 정보의 보관, 전송 및 삭제에는 해당 외부 서비스의 개인정보처리방침, 이용약관 및 보안 정책이 적용됩니다.</p>
+
+<p>개발자는 이용자가 독립적으로 선택한 외부 서비스의 모든 데이터 처리 및 보안 방식을 통제할 수 없습니다.</p>
+
+<h3>6.3 클립보드 및 외부 입력 서비스</h3>
+
+<p>이용자가 Wi-Fi 비밀번호나 기타 정보를 직접 복사하는 경우 해당 정보는 운영체제의 클립보드 관리 방식에 따라 처리될 수 있습니다.</p>
+
+<p>이용자가 별도로 사용하는 키보드 앱, 클립보드 관리 앱 또는 운영체제 동기화 기능에는 해당 서비스의 데이터 처리 방식이 적용될 수 있습니다.</p>
+
+<p>민감한 정보를 복사한 경우 사용이 완료된 후 필요한 범위에서 클립보드와 외부 저장 사본을 관리하시기 바랍니다.</p>
+
+<h3>6.4 타인의 네트워크 정보</h3>
+
+<p>이용자가 다른 사람 또는 회사·기관의 Wi-Fi 정보를 저장하거나 공유하는 경우 해당 정보에 대한 적절한 이용 권한과 필요한 동의를 확보해야 합니다.</p>
+
+<p>본 앱의 기록 및 공유 기능은 타인의 네트워크에 대한 접근 권한이나 비밀번호 공개 권한을 부여하지 않습니다.</p>
+</article>
+
+<article class="card" id="ko-7">
+<h2>7. 개인정보의 공유 및 판매</h2>
+
+<h3>7.1 로컬 정보의 공유 및 판매 제한</h3>
+
+<p>개발자는 이용자가 저장한 Wi-Fi SSID, 비밀번호, 비밀번호 힌트, 메모, 히스토리 및 즐겨찾기를 판매하거나 임대하지 않습니다.</p>
+
+<p>이러한 정보와 Google Play Age Signals 정보를 광고 목적으로 제3자에게 직접 제공하지 않습니다.</p>
+
+<p>다만 광고 관련 기술 정보는 Unity, Meta 및 관련 서비스 제공업체의 개인정보처리방침과 적용 법령에 따라 처리되거나 공유될 수 있습니다.</p>
+
+<p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 관련 거부 및 처리 제한 권리가 적용될 수 있습니다.</p>
+
+<p>법령상 적법한 요청이 있는 경우 개발자가 실제로 보유하는 정보 중 필요한 범위의 정보가 권한 있는 기관에 제공될 수 있습니다.</p>
+
+<h3>7.2 국외 데이터 처리</h3>
+
+<p>Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는 이용자의 거주 국가 외부에서 서비스 제공에 필요한 기술 정보를 처리하거나 보관할 수 있습니다.</p>
+
+<p>광고 식별자, IP 주소, 기기 정보 및 광고 관련 기술 정보는 글로벌 서비스 인프라에서 처리될 수 있습니다.</p>
+
+<p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 실제 서비스 구성과 각 제공업체의 개인정보 보호 자료에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 Wi-Fi 비밀번호, 저장된 네트워크 기록, 메모 및 Google Play Age Signals 정보를 별도의 개발자 운영 서버에 저장하기 위해 국외로 전송하지 않습니다.</p>
+
+<p>이용자가 직접 외부 서비스에 CSV 파일 또는 Wi-Fi 정보를 공유하는 경우 해당 서비스의 데이터 처리 및 국외 이전 방식이 적용될 수 있습니다.</p>
+
+<p>관련 법령에서 국외 이전에 관한 별도의 고지, 동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
+
+<h3>7.3 외부 광고 및 웹사이트</h3>
+
+<p>이용자가 외부 광고 또는 링크를 선택하면 제3자 웹사이트 또는 앱으로 이동할 수 있습니다.</p>
+
+<p>외부 서비스에는 각 제공업체의 개인정보처리방침, 이용약관 및 보안 정책이 적용됩니다.</p>
+
+<p>외부 광고의 표시는 개발자의 공식적인 서비스 추천이나 보안 인증을 의미하지 않습니다.</p>
+</article>
+
+<article class="card" id="ko-8">
+<h2>8. 아동 및 미성년자 개인정보 보호</h2>
+
+<p>본 앱은 일반적인 Wi-Fi 기록 및 메모 유틸리티이며 만 13세 미만 아동을 주요 대상으로 설계하거나 운영하지 않습니다.</p>
+
+<p>개발자는 아동의 이름, 연락처 또는 기타 직접적인 개인 식별 정보를 의도적으로 직접 수집하지 않습니다.</p>
+
+<p>실제 대상 이용자층, 콘텐츠 등급, 배포 지역, Google Play 정책 및 관련 법령에 따라 추가적인 보호 요건이 적용될 수 있습니다.</p>
+
+<h3>8.1 Google Play Age Signals API</h3>
+
+<p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+<p>Google Play에서 제공하는 연령대, 연령 관련 상태 및 관련 신호는 해당 목적에 필요한 범위에서 기기 내부에서 처리합니다.</p>
+
+<p>연령 신호의 제공 여부 및 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 연령 확인을 위해 정확한 생년월일, 주민등록번호, 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+<p>Wi-Fi SSID, 비밀번호, 메모, 네트워크 기록 또는 사용자의 연결 정보를 분석하여 실제 이용자의 연령이나 신원을 추론하지 않습니다.</p>
+
+<h3>8.2 연령 확인 및 보호 조치</h3>
+
+<p>앱은 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서 아동 및 미성년자를 보호하기 위한 연령 관련 보호 조치를 적용하도록 설계되었습니다.</p>
+
+<p>이용자가 만 18세 미만으로 확인되거나 이용자의 연령을 확인할 수 없는 경우 해당 보호 조치에 따라 다음 동작을 제한하도록 설계되었습니다.</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>연령 확인이 진행 중이거나 필요한 연령 신호를 받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도 광고 제한을 유지하도록 설계되었습니다.</p>
+
+<p>연령 확인을 완료하지 않고 나중에 진행하기로 선택하는 경우에도 필요한 보호 조치가 적용될 수 있습니다.</p>
+
+<p>별도의 성인 여부 자체 확인 절차가 지원되는 경우 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 사용할 수 있으며 법적으로 요구되는 연령 검증 또는 보호자 승인을 대체하지 않습니다.</p>
+
+<p>연령 확인이 요구되지 않는 이용 환경에서도 앱의 보호 설정과 적용되는 법령 및 플랫폼 요구사항에 따라 필요한 보호 조치를 적용합니다.</p>
+
+<p>광고 제한은 앱 코드에서 직접 수행하는 광고 SDK 초기화, 요청 및 표시를 제한하기 위한 것입니다. SDK 자체 초기화 및 내부 네트워크 통신 여부는 실제 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+
+<div class="notice ok">
+<strong>광고 제한 시 기본 기능 유지</strong>
+<p>연령 확인이 완료되지 않거나 광고가 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건에서 허용하는 범위에서 다음 기본 기능을 이용할 수 있도록 설계되었습니다.</p>
+<ul>
+  <li>Wi-Fi 기록 및 비밀번호 관리</li>
+  <li>SSID 수동 입력 및 지원되는 자동 확인</li>
+  <li>메모 및 즐겨찾기 관리</li>
+  <li>히스토리 조회 및 삭제</li>
+  <li>CSV 내보내기 및 지원되는 공유 기능</li>
+</ul>
+</div>
+
+<h3>8.3 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals 정보 처리 원칙</strong>
+<p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+<p>연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준 또는 수익화 최적화 자료로 사용하지 않습니다.</p>
+<p>연령 관련 보호 조치는 관련 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 사용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 배치, 빈도 또는 수익성의 상업적인 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 Wi-Fi SSID, 비밀번호, 메모, 히스토리 또는 즐겨찾기와 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 이용하여 이용자의 거주지, 직장, 학교 또는 네트워크 이용 패턴을 상업적으로 추론하지 않습니다.</li>
+  <li>연령 정보를 이용하여 Wi-Fi 비밀번호의 암호화 보호 수준을 상업적으로 차별하거나 낮추지 않습니다.</li>
+  <li>연령 정보를 이용하여 저장된 비밀번호나 네트워크 기록을 조작하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적인 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원, 네트워크 접근 권한 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+</ul>
+
+<p>연령 관련 정보의 처리는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한합니다.</p>
+
+<h3>8.4 Wi-Fi 정보와 연령 확인의 구분</h3>
+
+<p>Google Play Age Signals 정보는 Wi-Fi 비밀번호, SSID 및 메모를 저장하거나 암호화하기 위한 사용자 입력 정보가 아닙니다.</p>
+
+<p>이용자가 Wi-Fi 메모에 성인의 이름이나 생년월일을 입력하더라도 해당 정보를 실제 이용자의 성인 여부를 확인하거나 연령 관련 보호 조치를 해제하기 위한 근거로 사용하지 않습니다.</p>
+
+<p>Google Play에서 제공하는 연령 관련 신호는 특정 Wi-Fi 네트워크에 대한 이용자의 접근 권한을 증명하지 않습니다.</p>
+
+<h3>8.5 연령 확인과 개인정보 처리 동의</h3>
+
+<p>연령 확인, Wi-Fi 관련 접근 권한 및 광고 관련 개인정보 처리 동의는 서로 구분되는 사항입니다.</p>
+
+<p>성인 여부 확인이나 위치 관련 권한 허용만으로 별도로 요구되는 광고 관련 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+
+<h3>8.6 보호자 및 법정대리인</h3>
+
+<p>보호자 또는 법정대리인은 Android 및 Google Play에서 지원하는 보호자 설정을 이용할 수 있습니다.</p>
+
+<p>아동 또는 미성년자의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제11조의 개발자 연락처를 통해 문의할 수 있습니다.</p>
+
+<p>개발자는 관련 법령 및 절차에 따라 필요한 보호 및 삭제 조치를 검토합니다.</p>
+
+<p>Google Play 가족 정책이 적용되는 경우 광고 SDK, 광고 콘텐츠, 개인정보 처리 및 보호자 관련 요구사항을 별도로 준수해야 합니다.</p>
+
+<p>연령 관련 보호 조치만으로 모든 가족 정책 및 콘텐츠 등급 요구사항이 충족되는 것은 아닙니다.</p>
+
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></p>
+</article>
+
+<article class="card" id="ko-9">
+<h2>9. 이용자의 권리</h2>
+
+<h3>9.1 개인정보 보호 권리</h3>
+
+<p>이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고에 대한 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<h3>9.2 이용자가 직접 관리할 수 있는 정보</h3>
+
+<ul>
+  <li>Wi-Fi 기록 및 비밀번호 삭제</li>
+  <li>메모, 히스토리 및 즐겨찾기 관리</li>
+  <li>Android 앱 데이터 초기화</li>
+  <li>위치 및 근처 Wi-Fi 관련 접근 권한 관리</li>
+  <li>지원되는 광고 식별자 재설정 또는 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>개발자는 이용자의 기기에만 저장된 비밀번호와 Wi-Fi 기록을 원격으로 열람하거나 수정하거나 삭제할 수 없습니다.</p>
+
+<p>개발자가 실제로 처리하거나 보유하는 개인정보에 관한 권리 행사는 제11조의 개발자 연락처를 이용하시기 바랍니다.</p>
+
+<p>Unity, Meta 및 Google에서 독립적으로 처리하는 정보에 대해서는 각 서비스 제공업체의 개인정보처리방침과 개인정보 보호 요청 절차를 참고하시기 바랍니다.</p>
+
+<p>이러한 제한은 관련 법령에 따른 개발자의 개인정보 보호 의무를 배제하지 않습니다.</p>
+
+<h3>9.3 개인정보처리방침 웹페이지</h3>
+
+<p>본 웹페이지는 이용자가 선택한 한국어 또는 영어 표시 언어를 기억하기 위해 지원되는 경우 브라우저의 Local Storage를 사용합니다.</p>
+
+<p>기존 저장 키인 <code>wifi_log_privacy_language</code>를 언어 설정 유지 목적으로 사용하며, 이전 언어 설정 키인 <code>pp_lang</code>을 읽어 기존 선택을 복원할 수 있습니다.</p>
+
+<p>해당 언어 설정은 광고 타기팅, 사용자 추적, 프로파일링 또는 상업적 분석에 사용하지 않습니다.</p>
+
+<p>본 HTML 자체에는 별도의 광고, 쿠키 또는 방문자 추적용 분석 스크립트가 포함되어 있지 않습니다.</p>
+
+<p>이용자는 브라우저의 사이트 데이터 삭제 기능을 통해 저장된 언어 설정을 삭제할 수 있습니다.</p>
+
+<p>호스팅 서비스는 웹페이지 제공 및 보안을 위해 IP 주소, 접속 시각 및 요청 관련 기술 정보를 독립적으로 처리할 수 있습니다.</p>
+</article>
+
+<article class="card" id="ko-10">
+<h2>10. 개인정보처리방침 변경</h2>
+
+<p>본 개인정보처리방침은 다음 사항의 변경에 따라 개정될 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 보호 관련 법령</li>
+  <li>Google Play 정책 및 플랫폼 요구사항</li>
+  <li>Wi-Fi 기록 및 비밀번호 관리 기능</li>
+  <li>로컬 데이터 저장 및 암호화 방식</li>
+  <li>CSV 내보내기 및 공유 기능</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리 방식</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>앱 권한 및 제3자 서비스 구성</li>
+</ul>
+
+<p>개정된 개인정보처리방침은 본 웹페이지에 게시하며 최종 수정일을 갱신합니다.</p>
+
+<p>관련 법령에서 요구하는 경우 중요한 변경사항에 대한 추가 안내 또는 별도의 동의 절차를 제공합니다.</p>
+
+<p>실제 개인정보 처리 방식, 앱 권한 또는 광고 SDK 구성이 변경되는 경우 Google Play 데이터 보안 공개 내용도 실제 앱 구성과 일치하도록 검토하고 갱신합니다.</p>
+
+<div class="service-box">
+<strong>개정 이력</strong>
+<p>이전 수정일: 2026년 11월 16일</p>
+<p><strong>최종 수정일: 2026년 12월 9일</strong></p>
+</div>
+
+<p>본 개정에서는 Meta Audience Network 단독 광고 구성, 보상형 광고 제거, 전면광고 표시 간격 관리, Google Play Age Signals API, Wi-Fi 비밀번호 및 네트워크 정보의 목적 외 사용 제한, CSV 내보내기 보안 및 이용자의 개인정보 보호 권리에 관한 내용을 반영했습니다.</p>
+</article>
+
+<article class="card" id="ko-11">
+<h2>11. 개발자 정보 및 문의</h2>
+
+<div class="service-box">
+<p><strong>개발자:</strong> JCraft Studio</p>
+<p><strong>앱 이름:</strong> WiFi Log &amp; Password Memo</p>
+<p><strong>플랫폼:</strong> Google Play (Android)</p>
+<p><strong>문의처:</strong> Google Play 스토어의 해당 앱 등록정보에 게시된 개발자 연락처</p>
+</div>
+
+<p>개인정보처리방침, 데이터 삭제 요청, 개인정보 보호 권리 행사 및 앱 이용 관련 문의는 Google Play 스토어에 게시된 개발자 연락처를 이용하시기 바랍니다.</p>
+
+<p>이용자가 문의 과정에서 자발적으로 제공하는 연락처, 문의 내용 및 첨부파일은 문의 대응과 관련 법적 의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+<p>문의 과정에서 제공된 정보는 광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+
+<p>문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는 법령상 보존 의무가 있는 경우를 제외하고 적절하게 삭제하도록 노력합니다.</p>
+
+<div class="notice danger">
+<strong>문의 시 비밀번호 및 인증정보 보호</strong>
+<p>실제 Wi-Fi 비밀번호, 회사 내부 네트워크 정보, 공유기 관리자 비밀번호, 계정 비밀번호 또는 기타 인증정보를 개발자에게 불필요하게 전송하지 마시기 바랍니다.</p>
+<p>오류를 설명할 때에는 가상의 SSID와 테스트용 비밀번호를 사용하거나 개인정보 및 인증정보가 제거된 스크린샷을 첨부하는 것을 권장합니다.</p>
+</div>
+
+<h3>11.1 저작권 및 지식재산권</h3>
+
+<p>개발자가 독자적으로 제작한 프로그램 코드, 사용자 인터페이스, 디자인, 아이콘 및 자체 제작 콘텐츠에 관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+
+<p>개발자는 이용자가 입력하거나 저장한 Wi-Fi 기록, 비밀번호 및 개인적인 메모 자체에 대한 독점적 소유권을 주장하지 않습니다.</p>
+
+<p>Android, Google Play, Unity, Unity LevelPlay, Meta 및 기타 제3자 기술과 상표에는 각 권리자의 권리 및 관련 라이선스가 적용됩니다.</p>
+
+<p>본 앱은 JCraft Studio가 독립적으로 개발한 유틸리티이며 별도로 명시하지 않는 한 통신사, 공유기 제조업체, 네트워크 운영기관 또는 보안 인증기관의 공식 서비스가 아닙니다.</p>
+
+<h3>11.2 서비스의 한계 및 책임 범위</h3>
+
+<p>본 앱은 Wi-Fi 기록 및 비밀번호 관리 유틸리티입니다. 이용자가 저장한 비밀번호의 정확성, 실제 네트워크 접속 가능 여부 또는 네트워크 자체의 보안 수준을 보증하지 않습니다.</p>
+
+<p>Wi-Fi 비밀번호 변경, 네트워크 설정 변경, Android 시스템 제한 및 기기 환경에 따라 저장된 정보와 실제 네트워크 상태가 다를 수 있습니다.</p>
+
+<p>잘못된 입력, 비밀번호 변경, 데이터 손실, 기기 보안 침해 또는 외부 공유 등으로 발생하는 손해에 관한 책임은 적용 법령과 구체적인 발생 원인에 따라 판단됩니다.</p>
+
+<p>본 개인정보처리방침은 관련 법령상 제한하거나 배제할 수 없는 개발자의 책임, 개인정보 보호 의무 또는 이용자의 권리를 제한하지 않습니다.</p>
+
+<a class="section-link" href="#top">페이지 위로 이동</a>
+</article>
+
+</section>
+
+<!-- ========================================= -->
+<!-- ENGLISH PRIVACY POLICY                    -->
+<!-- ========================================= -->
+
+<section id="en" lang="en" aria-label="English Privacy Policy">
+
+<div class="card">
+<h2>Privacy Policy Overview</h2>
+
+<p><strong>JCraft Studio</strong> (the "Developer", "we", "us", or "our") independently develops and operates <strong>WiFi Log &amp; Password Memo</strong> (the "App") and respects the privacy of its users.</p>
+
+<div class="notice ok">
+<strong>Privacy Summary</strong>
+<ul>
+  <li>No separate registration or login is required.</li>
+  <li>Wi-Fi SSIDs, passwords, password hints, memos, and Favorites are stored locally.</li>
+  <li>The App uses encrypted local storage.</li>
+  <li>Wi-Fi records and passwords are not automatically uploaded to Developer-operated servers.</li>
+  <li>The current advertising configuration uses Meta Audience Network through Unity LevelPlay.</li>
+  <li>Advertisements may be provided in banner and interstitial formats.</li>
+  <li>Rewarded advertisements and rewarded advertising exemptions are not provided.</li>
+  <li>Wi-Fi records and passwords are not used for advertising targeting or commercial profiling.</li>
+  <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+</ul>
+</div>
+
+<div class="notice danger">
+<strong>Important Wi-Fi Password and CSV Security Notice</strong>
+<p>Although encrypted local storage is used, information may be exposed depending on device security, physical access, malware, backups, and external sharing.</p>
+<p>Do not assume that exported CSV files receive the same encryption protection as information stored internally by the App.</p>
+</div>
+</div>
+
+<div class="card toc-card">
+<h2>Contents</h2>
+<ol class="toc">
+  <li><a href="#en-1">App Information</a></li>
+  <li><a href="#en-2">Information Collection and Storage</a></li>
+  <li><a href="#en-3">Advertising and Third-Party Services</a></li>
+  <li><a href="#en-4">Permissions</a></li>
+  <li><a href="#en-5">Data Retention and Deletion</a></li>
+  <li><a href="#en-6">Export and Sharing</a></li>
+  <li><a href="#en-7">Data Sharing and Sale</a></li>
+  <li><a href="#en-8">Children and Age Signals</a></li>
+  <li><a href="#en-9">User Rights</a></li>
+  <li><a href="#en-10">Changes to This Policy</a></li>
+  <li><a href="#en-11">Developer Information and Contact</a></li>
+</ol>
+</div>
+
+<article class="card" id="en-1">
+<h2>1. App Information</h2>
+
+<p><strong>App Name:</strong> WiFi Log &amp; Password Memo</p>
+<p><strong>Developer:</strong> JCraft Studio</p>
+<p><strong>Platform:</strong> Google Play (Android)</p>
+
+<p>The App is a general-purpose utility designed to help users record and manage their Wi-Fi information, passwords, and memos on their devices.</p>
+
+<p>Supported functionality includes:</p>
+<ul>
+  <li>Recording and managing Wi-Fi SSIDs.</li>
+  <li>Reading the currently connected Wi-Fi SSID where supported.</li>
+  <li>Manually entering Wi-Fi information.</li>
+  <li>Saving passwords and password hints.</li>
+  <li>Creating and managing memos.</li>
+  <li>Managing History and Favorites.</li>
+  <li>Exporting and sharing CSV files.</li>
+  <li>Managing language and App preferences.</li>
+</ul>
+
+<p>The App manages information entered by users or accessible through supported permissions. It does not provide unauthorized password discovery or network access-control bypass services.</p>
+
+<p>For privacy inquiries, please use the Developer contact information published on the App's official Google Play Store listing.</p>
+</article>
+
+<article class="card" id="en-2">
+<h2>2. Information Collection and Local Storage</h2>
+
+<div class="grid">
+  <div class="notice ok">
+    <strong>2.1 Information Collected by the Developer</strong>
+    <ul>
+      <li>No separate account registration or login is required.</li>
+      <li>Names, email addresses, telephone numbers, and other direct identifiers are not required to use the App.</li>
+      <li>No separate Developer-operated server collects or stores Wi-Fi records and passwords.</li>
+      <li>Saved passwords are not automatically uploaded to Developer-operated servers.</li>
+    </ul>
+  </div>
+
+  <div class="notice">
+    <strong>2.2 Information Stored Locally</strong>
+    <ul>
+      <li>Wi-Fi SSIDs.</li>
+      <li>User-entered Wi-Fi passwords.</li>
+      <li>Password hints and memos.</li>
+      <li>Wi-Fi usage history.</li>
+      <li>Favorites.</li>
+      <li>Language and App preferences.</li>
+      <li>Advertising display times and frequency-control state.</li>
+    </ul>
+  </div>
+</div>
+
+<p>Information is processed as necessary for App functionality, record management, and preference retention. Wi-Fi records and passwords are managed locally using encrypted local storage.</p>
+
+<p>The Developer does not automatically upload or remotely access locally stored records.</p>
+
+<h3>2.3 Information Categories and Purposes</h3>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Information processing">
+<table class="table">
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing Method</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Wi-Fi SSIDs</td><td>Network identification and record management</td><td>Local processing and storage</td></tr>
+<tr><td>Wi-Fi passwords</td><td>User-requested password management</td><td>Encrypted local storage</td></tr>
+<tr><td>Password hints and memos</td><td>Managing network-related information</td><td>Local storage</td></tr>
+<tr><td>History and Favorites</td><td>Reviewing and managing records</td><td>Local storage</td></tr>
+<tr><td>Language and App preferences</td><td>Maintaining user settings</td><td>Local storage</td></tr>
+<tr><td>Advertising display times</td><td>Reducing excessive advertising</td><td>Necessary local processing</td></tr>
+<tr><td>Advertising-related information</td><td>Advertisement delivery and measurement</td><td>Third-party advertising services</td></tr>
+<tr><td>Age-related information</td><td>Legal compliance and age-related safeguards</td><td>Necessary local processing</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>2.4 Wi-Fi SSIDs and Location-Related Information</h3>
+
+<p>Some Android versions may require location-related permissions or nearby Wi-Fi device permissions to read the currently connected Wi-Fi SSID.</p>
+
+<p>These permissions support applicable SSID-reading functionality and are not intended for continuous tracking of users' movements or creation of location-based advertising profiles.</p>
+
+<p>The Developer does not commercially infer users' homes, workplaces, visited locations, or movement patterns from Wi-Fi SSIDs or saved records.</p>
+
+<p>Wi-Fi SSIDs may contain personal names, organization names, or information identifying particular locations. Users should exercise caution when sharing them externally.</p>
+
+<h3>2.5 Restrictions on Other Uses of Wi-Fi Information</h3>
+
+<div class="notice ok">
+<strong>Wi-Fi Information Protection Principles</strong>
+<ul>
+  <li>No direct provision of Wi-Fi passwords to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No direct provision of Wi-Fi SSIDs, password hints, or memos as advertising SDK inputs.</li>
+  <li>No advertising targeting or personalized advertisement selection using saved networks or connection records.</li>
+  <li>No commercial analysis of personal routines or visited locations using Wi-Fi records.</li>
+  <li>No advertising or marketing use of password length, character composition, or security characteristics.</li>
+  <li>No sale or rental of users' Wi-Fi information or authentication credentials.</li>
+  <li>No AI model training or commercial data product development using Wi-Fi records or passwords.</li>
+  <li>No combination of Google Play Age Signals information with Wi-Fi records for commercial profiling.</li>
+</ul>
+</div>
+
+<h3>2.6 Previous-Version Advertising Data</h3>
+
+<p>Rewarded advertising exemption expiration times and related local settings from previous App versions may remain after an update.</p>
+
+<p>Such information is not used to provide new rewarded advertisements or rewarded advertising exemptions under the current configuration.</p>
+</article>
+
+<article class="card" id="en-3">
+<h2>3. Advertising and Third-Party Services</h2>
+
+<h3>3.1 Advertising Configuration</h3>
+
+<p>The current advertising-enabled configuration uses the following services to support free App operation and ongoing maintenance.</p>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>An advertising mediation platform supporting ad requests, network integration, advertisement management, and ordinary advertising performance measurement.</p>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>The sole configured advertising delivery network in the current configuration, supporting ad delivery, measurement, security, and fraud prevention.</p>
+</div>
+
+<p>Unity Ads, ironSource Ads, Unity AdQuality, and rewarded advertisements are not included in the current advertising configuration.</p>
+
+<h3>3.2 Advertising Formats and Display Interval</h3>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<div class="notice">
+<strong>Minimum Interstitial Advertising Interval</strong>
+<ul>
+  <li>Minimum interval: three minutes (180 seconds).</li>
+  <li>Reference time: the actual display time of the preceding interstitial advertisement.</li>
+  <li>The interval may continue to elapse while the App is closed or not being used.</li>
+  <li>Expiration of the interval does not automatically trigger or guarantee an advertisement.</li>
+</ul>
+</div>
+
+<p>Interstitial advertisements may appear at natural functional transitions when applicable display conditions are satisfied.</p>
+
+<p>Actual advertisement availability depends on readiness, network connectivity, user privacy choices, and applicable safeguards.</p>
+
+<p>The current configuration does not provide rewarded advertisements, rewarded feature unlocks, or temporary advertising exemptions obtained by watching advertisements.</p>
+
+<p>When advertisements are unavailable or restricted, core Wi-Fi record, password, and memo management functionality is designed to remain available, subject to applicable laws and platform eligibility requirements.</p>
+
+<h3>3.3 Information Processed by Advertising Services</h3>
+
+<p>Advertising SDKs and advertising providers may process the following information depending on device environments, SDK configurations, geographic regions, privacy choices, and applicable laws.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Advertising information">
+<table class="table">
+<thead>
+<tr>
+  <th scope="col">Category</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Advertising identifiers</td><td>Android Advertising ID and permitted identifiers</td><td>Ad delivery and measurement</td></tr>
+<tr><td>Device information</td><td>Device model, manufacturer, and operating system</td><td>Compatibility and operations</td></tr>
+<tr><td>Network information</td><td>IP addresses and Internet connectivity</td><td>Ad delivery and security</td></tr>
+<tr><td>Approximate location</td><td>Region inferred from IP addresses</td><td>Advertising and operations</td></tr>
+<tr><td>App information</td><td>App identifiers, versions, language, and SDK information</td><td>Service operations</td></tr>
+<tr><td>Advertising interactions</td><td>Requests, impressions, clicks, and related events</td><td>Measurement and frequency management</td></tr>
+<tr><td>Diagnostics</td><td>Errors, crashes, and performance information</td><td>Service stability</td></tr>
+<tr><td>Security information</td><td>Invalid traffic and abnormal advertising activity</td><td>Fraud prevention</td></tr>
+<tr><td>Privacy choices</td><td>Consent and processing restriction status, where applicable</td><td>Respecting user choices</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These are examples of information that may be processed. Not every category is necessarily processed on every device.</p>
+
+<p>Ordinary technical network information, such as IP addresses and Internet connectivity, is distinct from users' saved Wi-Fi passwords, memos, and network records.</p>
+
+<h3>3.4 Purposes of Advertising Data Processing</h3>
+
+<ul>
+  <li>Requesting and delivering advertisements.</li>
+  <li>Measuring and reporting ordinary advertising performance.</li>
+  <li>Managing advertising frequency.</li>
+  <li>Advertising personalization where permitted by applicable laws and policies.</li>
+  <li>Preventing advertising fraud and invalid traffic.</li>
+  <li>Maintaining service security and stability.</li>
+  <li>Compliance with applicable legal obligations.</li>
+</ul>
+
+<p>These purposes concern ordinary advertising-related technical information and do not apply to Wi-Fi passwords, SSIDs, personal memos, History, Favorites, or Google Play Age Signals information.</p>
+
+<h3>3.5 Separation of Wi-Fi, Age, and Advertising Data</h3>
+
+<div class="notice ok">
+<strong>Information Not Directly Provided to Advertising SDKs</strong>
+<ul>
+  <li>Wi-Fi SSIDs entered or saved by users.</li>
+  <li>Information obtained through supported current-SSID reading functionality.</li>
+  <li>Wi-Fi passwords and password hints.</li>
+  <li>Wi-Fi-related memos.</li>
+  <li>Contents of History and Favorites.</li>
+  <li>Contents of exported CSV files.</li>
+  <li>Google Play Age Signals information and age confirmation status.</li>
+</ul>
+
+<p>The Developer does not directly provide such information to advertising networks or use it for advertising targeting, personalized advertisement selection, marketing, tracking, commercial profiling, or AI model training.</p>
+</div>
+
+<p>The Developer may review ordinary aggregated advertising revenue and performance reports but does not combine them with individual users' Wi-Fi records, passwords, or age information.</p>
+
+<h3>3.6 Advertising Privacy Choices and Consent</h3>
+
+<p>Users may manage supported advertising identifier reset, deletion, and personalization settings through Android privacy controls.</p>
+
+<p>Personalized or non-personalized advertisements may be provided according to applicable laws, geographic regions, device settings, and user privacy choices.</p>
+
+<p>Deleting advertising identifiers or restricting personalized advertising does not necessarily stop all advertisements or all advertising-related processing.</p>
+
+<p>Where applicable laws or platform requirements require prior consent, opt-out, or processing restriction mechanisms, those requirements and user choices must be respected.</p>
+
+<p>Installing the App, reading this Privacy Policy, granting location permissions, or confirming adult status does not itself satisfy separately required advertising-related privacy consent procedures.</p>
+
+<h3>3.7 Third-Party Services and Privacy Resources</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>Purpose: Advertising mediation, management, and ordinary performance measurement.</p>
+<ul>
+  <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>Purpose: Advertisement delivery, performance measurement, security, and fraud prevention.</p>
+<ul>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+  <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Google Play and Android</strong>
+<p>Purpose: App distribution, platform functionality, and age-related safeguards.</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+</ul>
+</div>
+
+<h3>3.8 Previous App Versions</h3>
+
+<p>Previous App versions may have used Unity LevelPlay, Unity Ads, and other advertising networks enabled at that time.</p>
+
+<p>Users continuing to use previous versions may remain subject to the information processing practices of advertising services included in those versions.</p>
+
+<p>This revised Privacy Policy describes the current configuration using Meta Audience Network through Unity LevelPlay for banner and interstitial advertising.</p>
+</article>
+
+<article class="card" id="en-4">
+<h2>4. Permissions</h2>
+
+<p>The App may use the following permissions or Android system capabilities for Wi-Fi record management, current SSID detection, CSV export, and advertising services.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="App permissions">
+<table class="table">
+<thead>
+<tr>
+  <th scope="col">Permission or Access</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Location-related permissions</td><td>May be required on certain Android versions to read the currently connected Wi-Fi SSID.</td></tr>
+<tr><td><code>NEARBY_WIFI_DEVICES</code></td><td>May support applicable Wi-Fi functionality on supported Android versions.</td></tr>
+<tr><td><code>ACCESS_WIFI_STATE</code></td><td>May support Wi-Fi connection status and network information checks.</td></tr>
+<tr><td>Storage and file access</td><td>May be used for creating, exporting, and sharing CSV files.</td></tr>
+<tr><td>Android app-specific storage</td><td>Storing Wi-Fi records, passwords, memos, and preferences.</td></tr>
+<tr><td><code>INTERNET</code></td><td>Advertising services and necessary Google Play communications.</td></tr>
+<tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Network connectivity checks and related services.</td></tr>
+<tr><td><code>AD_ID</code></td><td>Permitted advertising identifier access, advertising, and measurement.</td></tr>
+<tr><td>Google Play platform functionality</td><td>App distribution and age-related safeguards.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These are examples of permissions and system capabilities that may be used. Actual inclusion depends on App versions, Android versions, and SDK configurations.</p>
+
+<h3>4.1 Location Permissions and SSID Detection</h3>
+
+<p>Automatic detection of the currently connected Wi-Fi SSID may be restricted by Android versions, device manufacturers, system policies, location service status, and permission settings.</p>
+
+<p>Manual entry is available when automatic detection cannot be used or when users decline applicable permissions.</p>
+
+<p>Location-related permissions supporting SSID detection are not intended for continuous movement tracking or creation of a separate location-tracking database.</p>
+
+<p>Approximate geographic information inferred from IP addresses by advertising services is distinct from permission use for SSID detection.</p>
+
+<h3>4.2 Permission Management</h3>
+
+<p>Users may manage or revoke supported App permissions through Android settings.</p>
+
+<p>Declining certain permissions may restrict automatic SSID detection or file functionality requiring those permissions.</p>
+
+<p>Core manual Wi-Fi entry and memo management do not require access to cameras, microphones, contacts, or financial accounts.</p>
+</article>
+
+<article class="card" id="en-5">
+<h2>5. Data Retention and Deletion</h2>
+
+<h3>5.1 Encrypted Local Storage</h3>
+
+<p>User-entered Wi-Fi records, passwords, and memos are stored locally, and the App uses encrypted local storage.</p>
+
+<p>Local encryption is a safeguard intended to reduce unauthorized access risks. It does not guarantee protection against every form of attack, information exposure, or data loss.</p>
+
+<p>The specific scope of encryption protection may vary depending on App versions, storage implementations, operating systems, and device security.</p>
+
+<p>The Developer does not operate a separate online password database for collecting or retaining Wi-Fi passwords.</p>
+
+<h3>5.2 Local Data Retention</h3>
+
+<p>Wi-Fi records, passwords, password hints, memos, History, Favorites, and preferences may remain locally for as long as necessary for App functionality or until deleted by users.</p>
+
+<p>Advertising display times and frequency-control state may be retained as necessary to reduce excessive advertising.</p>
+
+<p>Age-related information processing is limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</p>
+
+<h3>5.3 Local Data Deletion</h3>
+
+<ul>
+  <li>Delete Wi-Fi records using available in-App functionality.</li>
+  <li>Delete History and Favorites.</li>
+  <li>Reset supported App preferences.</li>
+  <li>Clear App data through Android settings.</li>
+  <li>Uninstall the App.</li>
+</ul>
+
+<p>Clearing cache alone may not remove all saved passwords, Wi-Fi records, or preferences.</p>
+
+<p>Clearing App data or uninstalling the App generally removes private App storage.</p>
+
+<p>However, Android backup and restoration settings, external storage locations, or independently created files may retain or restore copies of information.</p>
+
+<p>Exported CSV files, screenshots, clipboard contents, and information shared with external services may require separate deletion.</p>
+
+<h3>5.4 Accounts and Data Recovery</h3>
+
+<p>No independent account deletion procedure is provided because the App does not create Developer-operated user accounts.</p>
+
+<p>The Developer cannot remotely access or recover Wi-Fi records or passwords stored exclusively on users' devices.</p>
+
+<p>Device loss, storage errors, clearing App data, loss of encryption keys, or uninstallation may result in inaccessible or lost records.</p>
+
+<h3>5.5 Third-Party Data Retention and Deletion</h3>
+
+<p>Retention periods and deletion procedures for information processed by Unity, Meta, Google, and associated providers depend on their respective privacy policies and applicable laws.</p>
+
+<p>Clearing App data or uninstalling the App does not automatically delete information already processed or retained by third-party services.</p>
+
+<h3>5.6 Security Notice</h3>
+
+<div class="notice danger">
+<strong>Protect Important Wi-Fi Passwords</strong>
+<ul>
+  <li>Information protection may be limited on rooted devices.</li>
+  <li>Malware may expose encrypted information while it is being accessed or used.</li>
+  <li>Unauthorized physical access to unlocked devices may expose saved information.</li>
+  <li>Passwords may remain in screenshots, screen recordings, or clipboard contents.</li>
+  <li>Exported files may not receive the same encryption protection as internal App storage.</li>
+  <li>Workplace network passwords must be managed according to applicable organizational security rules.</li>
+</ul>
+</div>
+
+<p>Users are encouraged to enable device screen locks, install operating system security updates, and use supported device security features.</p>
+
+<p>Delete unnecessary Wi-Fi records and passwords, and exercise caution when using shared devices.</p>
+
+<p>The Developer seeks to minimize unnecessary processing and permissions and maintain reasonable safeguards. However, no electronic storage method can guarantee absolute security.</p>
+</article>
+
+<article class="card" id="en-6">
+<h2>6. Export and Sharing (User-Initiated)</h2>
+
+<h3>6.1 CSV Export</h3>
+
+<p>Supported CSV export functionality may allow users to save or share selected Wi-Fi-related records as files.</p>
+
+<p>The information included in exported CSV files depends on the actual App version and export implementation.</p>
+
+<div class="notice danger">
+<strong>Risk of Password Exposure in CSV Files</strong>
+<p>CSV is generally a text-based file format. Without separate file encryption, included SSIDs, passwords, password hints, or memos may be readable as plain text.</p>
+<p>Encrypted internal App storage and the security of exported CSV files are separate matters.</p>
+<ul>
+  <li>Review the information included before exporting.</li>
+  <li>Avoid storing files containing important passwords in publicly accessible locations.</li>
+  <li>Use separately encrypted or access-controlled storage where appropriate.</li>
+  <li>Delete unnecessary exported files and copies after use.</li>
+</ul>
+</div>
+
+<h3>6.2 Sharing with External Services</h3>
+
+<p>When users independently initiate sharing, information may be transferred to messaging applications, email services, cloud storage, or other user-selected external services.</p>
+
+<p>Retention, transmission, and deletion of shared information are governed by the receiving services' privacy policies, terms, and security practices.</p>
+
+<p>The Developer cannot control every information processing or security practice of independently selected external services.</p>
+
+<h3>6.3 Clipboard and External Input Services</h3>
+
+<p>When users independently copy Wi-Fi passwords or other information, such information may be processed according to operating system clipboard behavior.</p>
+
+<p>Keyboard applications, clipboard managers, and operating system synchronization features independently used by users may apply their own processing practices.</p>
+
+<p>Users should separately manage clipboard contents and external copies of sensitive information after use when necessary.</p>
+
+<h3>6.4 Network Information Belonging to Others</h3>
+
+<p>Users storing or sharing another person's, company's, or organization's Wi-Fi information must have appropriate authorization and any legally required consent.</p>
+
+<p>The App's record-management and sharing features do not grant permission to access another person's network or disclose its passwords.</p>
+</article>
+
+<article class="card" id="en-7">
+<h2>7. Data Sharing and Sale</h2>
+
+<h3>7.1 Restrictions on Sharing and Sale</h3>
+
+<p>The Developer does not sell or rent saved Wi-Fi SSIDs, passwords, password hints, memos, History, or Favorites.</p>
+
+<p>The Developer does not directly disclose such information or Google Play Age Signals information to third parties for advertising purposes.</p>
+
+<p>Advertising-related technical information may be processed or shared by Unity, Meta, and associated providers according to their respective privacy policies and applicable laws.</p>
+
+<p>In certain jurisdictions, disclosure of advertising identifiers may constitute a sale, sharing, or targeted advertising under applicable law. Relevant opt-out and restriction rights may apply.</p>
+
+<p>Information actually held by the Developer may be disclosed to competent authorities to the extent necessary to comply with lawful requests.</p>
+
+<h3>7.2 International Data Processing</h3>
+
+<p>Unity, Meta, Google, and related global service providers may process or retain technical information necessary for their services outside users' countries of residence.</p>
+
+<p>Advertising identifiers, IP addresses, device information, and advertising-related technical information may be processed through global service infrastructure.</p>
+
+<p>Processing locations, transfer arrangements, retention periods, and safeguards depend on actual service configurations and provider privacy resources.</p>
+
+<p>The Developer does not internationally transmit Wi-Fi passwords, saved network records, memos, or Google Play Age Signals information for storage on its own servers.</p>
+
+<p>When users independently share CSV files or Wi-Fi information with external services, the receiving services' data processing and international transfer practices may apply.</p>
+
+<p>Where applicable laws require separate international transfer notices, consent, or safeguards, those requirements apply.</p>
+
+<h3>7.3 External Advertisements and Websites</h3>
+
+<p>Selecting external advertisements or links may open third-party websites or applications governed by their respective privacy policies, terms of service, and security practices.</p>
+
+<p>External advertisements do not represent official service recommendations or security certifications by the Developer.</p>
+</article>
+
+<article class="card" id="en-8">
+<h2>8. Children's Privacy and Age-Related Safeguards</h2>
+
+<p>The App is a general-purpose Wi-Fi log and memo utility and is not designed or operated primarily for children under 13.</p>
+
+<p>The Developer does not knowingly directly collect children's names, contact details, or other directly identifying personal information.</p>
+
+<p>Additional safeguards may apply according to the actual target audience, content rating, distribution regions, Google Play policies, and applicable laws.</p>
+
+<h3>8.1 Google Play Age Signals API</h3>
+
+<p>The App may use the Google Play Age Signals API to support legal compliance and age-appropriate App experiences.</p>
+
+<p>Age ranges, age-related status, and related signals supplied through Google Play are processed locally to the extent necessary for these purposes.</p>
+
+<p>Signal availability and contents may depend on geographic regions, Google Play account status, platform settings, and applicable laws.</p>
+
+<p>The Developer does not directly request exact dates of birth, government-issued identification numbers, identity documents, or identity document photographs for age confirmation.</p>
+
+<p>Wi-Fi SSIDs, passwords, memos, network records, and connection information are not analyzed to infer users' actual ages or identities.</p>
+
+<h3>8.2 Age Confirmation and Protective Measures</h3>
+
+<p>The App is designed to apply age-related safeguards for children and minors within the scope permitted by applicable laws and platform requirements.</p>
+
+<p>When a user is identified as under 18, or when the user's age cannot be established, the App is designed to restrict the following under applicable protective measures:</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>Advertising restrictions are designed to remain in effect while age confirmation is pending, when necessary age signals are unavailable, or when an age confirmation error occurs.</p>
+
+<p>Necessary safeguards may continue to apply when users postpone age confirmation.</p>
+
+<p>Any separately supported self-reported adult confirmation procedure may be used only where permitted by applicable laws and platform requirements. It does not replace mandatory age verification or parental approval procedures.</p>
+
+<p>Where age confirmation is not required, applicable laws, platform requirements, and protective App settings continue to govern necessary safeguards.</p>
+
+<p>Advertising restrictions are designed to limit application-initiated SDK initialization, requests, and displays. Independent SDK initialization and internal network communications depend on the actual technical configuration of the relevant release.</p>
+
+<div class="notice ok">
+<strong>Core Functionality During Advertising Restrictions</strong>
+<p>When age confirmation is incomplete or advertising is restricted, the following functionality is designed to remain available, subject to applicable laws and platform eligibility requirements:</p>
+<ul>
+  <li>Wi-Fi record and password management.</li>
+  <li>Manual SSID entry and supported automatic detection.</li>
+  <li>Memo and Favorites management.</li>
+  <li>History viewing and deletion.</li>
+  <li>CSV export and supported sharing functionality.</li>
+</ul>
+</div>
+
+<h3>8.3 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals Processing Principles</strong>
+<p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+<p>Age signals are not used as advertising service inputs, advertising targeting criteria, or monetization optimization data.</p>
+<p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, tracking, or user profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+  <li>No commercial optimization of advertising placement, frequency, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No commercial analysis combining age information with Wi-Fi SSIDs, passwords, memos, History, or Favorites.</li>
+  <li>No commercial inference of users' homes, workplaces, schools, or network usage patterns using age information.</li>
+  <li>No commercially motivated differentiation or reduction of Wi-Fi password encryption protection based on age information.</li>
+  <li>No manipulation of saved passwords or network records using age information.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+  <li>No use as proof of legal identity, network access authorization, or parental consent.</li>
+</ul>
+
+<p>Age-related information processing is limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</p>
+
+<h3>8.4 Separation of Wi-Fi Information and Age Confirmation</h3>
+
+<p>Google Play Age Signals information is not used as user input for storing or encrypting Wi-Fi passwords, SSIDs, or memos.</p>
+
+<p>Entering an adult's name or date of birth in a Wi-Fi memo does not establish the actual user's adult status or provide a basis for overriding age-related safeguards.</p>
+
+<p>Age signals supplied through Google Play do not establish a user's permission to access a particular Wi-Fi network.</p>
+
+<h3>8.5 Age Confirmation and Privacy Consent</h3>
+
+<p>Age confirmation, Wi-Fi-related permissions, and advertising-related privacy consent are separate matters.</p>
+
+<p>Confirmation of adult status or granting location-related permissions does not satisfy separately required advertising-related privacy consent procedures.</p>
+
+<h3>8.6 Parents and Legal Guardians</h3>
+
+<p>Parents and legal guardians may use supported Android and Google Play parental controls.</p>
+
+<p>Concerns regarding inappropriate processing of children's or minors' personal information may be submitted using the Developer contact information described in Section 11.</p>
+
+<p>The Developer will review appropriate protective and deletion measures in accordance with applicable laws and procedures.</p>
+
+<p>Where Google Play Families requirements apply, relevant advertising SDK, advertisement content, personal information processing, and parental requirements must be satisfied separately.</p>
+
+<p>Age-related safeguards alone do not establish compliance with every Families or content rating requirement.</p>
+
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></p>
+</article>
+
+<article class="card" id="en-9">
+<h2>9. User Rights</h2>
+
+<h3>9.1 Applicable Privacy Rights</h3>
+
+<p>Depending on applicable privacy laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion of personal information.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<h3>9.2 Information Users Can Manage</h3>
+
+<ul>
+  <li>Delete Wi-Fi records and passwords.</li>
+  <li>Manage memos, History, and Favorites.</li>
+  <li>Clear App data through Android settings.</li>
+  <li>Manage location and nearby Wi-Fi permissions.</li>
+  <li>Reset or delete supported advertising identifiers.</li>
+  <li>Uninstall the App.</li>
+</ul>
+
+<p>The Developer cannot remotely access, modify, or delete passwords and Wi-Fi records stored exclusively on users' devices.</p>
+
+<p>Requests concerning personal information actually processed or held by the Developer may be submitted using the contact details described in Section 11.</p>
+
+<p>For information independently processed by Unity, Meta, or Google, users may consult the respective providers' privacy policies and privacy request procedures.</p>
+
+<p>These limitations do not exclude the Developer's applicable privacy protection obligations.</p>
+
+<h3>9.3 Privacy Policy Webpage</h3>
+
+<p>This webpage uses browser Local Storage, where available, to remember the selected Korean or English display language.</p>
+
+<p>The existing storage key <code>wifi_log_privacy_language</code> is used to maintain the selected language. The previous preference key <code>pp_lang</code> may be read to restore an existing selection.</p>
+
+<p>Stored language preferences are not used for advertising targeting, tracking, profiling, or commercial analytics.</p>
+
+<p>This HTML document itself does not include advertisements, cookies, or visitor-tracking analytics scripts.</p>
+
+<p>Users may remove stored language preferences by clearing browser site data.</p>
+
+<p>The hosting provider may independently process IP addresses, access times, and request-related technical information for webpage delivery and security.</p>
+</article>
+
+<article class="card" id="en-10">
+<h2>10. Changes to This Policy</h2>
+
+<p>This Privacy Policy may be updated to reflect changes including:</p>
+
+<ul>
+  <li>Applicable privacy laws.</li>
+  <li>Google Play policies and platform requirements.</li>
+  <li>Wi-Fi record and password management functionality.</li>
+  <li>Local storage and encryption practices.</li>
+  <li>CSV export and sharing functionality.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Advertising intervals and frequency-control practices.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>App permissions and third-party service configurations.</li>
+</ul>
+
+<p>Updated versions will be published on this webpage with a revised last-updated date.</p>
+
+<p>Material changes will involve additional notices or separate consent procedures where required by applicable law.</p>
+
+<p>Google Play Data safety disclosures will be reviewed and updated to reflect actual information processing, App permissions, and advertising SDK configurations.</p>
+
+<div class="service-box">
+<strong>Revision History</strong>
+<p>Previous Update: November 16, 2026</p>
+<p><strong>Last Updated: December 9, 2026</strong></p>
+</div>
+
+<p>This revision reflects the Meta Audience Network advertising configuration, removal of rewarded advertising, interstitial advertising interval management, Google Play Age Signals API, restrictions on unrelated uses of Wi-Fi information and passwords, CSV export security, and user privacy rights.</p>
+</article>
+
+<article class="card" id="en-11">
+<h2>11. Developer Information and Contact</h2>
+
+<div class="service-box">
+<p><strong>Developer:</strong> JCraft Studio</p>
+<p><strong>Application:</strong> WiFi Log &amp; Password Memo</p>
+<p><strong>Platform:</strong> Google Play (Android)</p>
+<p><strong>Contact:</strong> Developer contact information published on the App's official Google Play Store listing.</p>
+</div>
+
+<p>For privacy inquiries, data deletion requests, exercise of privacy rights, or App support, please use the Developer contact information published on Google Play.</p>
+
+<p>Contact information, inquiry contents, and attachments voluntarily provided by users may be processed for the scope and duration necessary to respond to inquiries and comply with applicable legal obligations.</p>
+
+<p>Information voluntarily provided through contact channels is not used for advertising targeting, commercial profiling, or AI model training.</p>
+
+<p>The Developer seeks to appropriately delete inquiry-related information that is no longer necessary after its processing purpose has been fulfilled, except where retention is required by applicable law.</p>
+
+<div class="notice danger">
+<strong>Protect Passwords and Credentials When Contacting the Developer</strong>
+<p>Avoid unnecessarily submitting actual Wi-Fi passwords, internal business network information, router administrator passwords, account passwords, or other authentication credentials.</p>
+<p>When reporting errors, use fictional SSIDs and test passwords or screenshots with personal information and credentials removed whenever possible.</p>
+</div>
+
+<h3>11.1 Copyright and Intellectual Property</h3>
+
+<p>Rights in independently created software code, user interfaces, designs, icons, and original content belong to JCraft Studio or their respective lawful rights holders.</p>
+
+<p>The Developer does not claim exclusive ownership of users' Wi-Fi records, passwords, or personal memos.</p>
+
+<p>Android, Google Play, Unity, Unity LevelPlay, Meta, and other third-party technologies and trademarks are subject to their respective owners' rights and applicable licenses.</p>
+
+<p>The App is independently developed by JCraft Studio and is not an official service of a telecommunications provider, router manufacturer, network authority, or security certification organization unless expressly stated.</p>
+
+<h3>11.2 Service Limitations and Liability</h3>
+
+<p>The App is a Wi-Fi record and password management utility. It does not guarantee the accuracy of saved passwords, actual network accessibility, or the security of a network itself.</p>
+
+<p>Saved information may differ from actual network conditions because of password changes, network configuration changes, Android system restrictions, or device environments.</p>
+
+<p>Responsibility for losses arising from incorrect inputs, changed passwords, data loss, device security compromises, or external sharing is determined by applicable law and the specific circumstances involved.</p>
+
+<p>Nothing in this Privacy Policy excludes or restricts Developer liability, privacy obligations, or user rights that cannot lawfully be excluded or restricted.</p>
+
+<a class="section-link" href="#top">Back to top</a>
+</article>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <p><strong>JCraft Studio</strong></p>
+  <p>WiFi Log &amp; Password Memo</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Previous Update / 이전 수정일: 2026-11-16</p>
+  <p>Last Updated / 최종 수정일: 2026-12-09</p>
+  <p>&copy; <span id="current-year">2026</span> JCraft Studio. All rights reserved.</p>
+  <a class="section-link" href="#top"
+     data-ko="맨 위로 이동"
+     data-en="Back to top">맨 위로 이동</a>
+</footer>
+
+</main>
+
+<!-- LANGUAGE SWITCHING -->
 
 <script>
 (function () {
   "use strict";
 
-  const UPDATED = "2026-11-16";
+  const UPDATED = "2026-12-09";
   const STORAGE_KEY = "wifi_log_privacy_language";
+  const LEGACY_STORAGE_KEY = "pp_lang";
+  const languages = ["ko", "en"];
 
-  const ko = document.getElementById("ko");
-  const en = document.getElementById("en");
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
 
-  const btnKo = document.getElementById("btnKo");
-  const btnEn = document.getElementById("btnEn");
+  const buttons = {
+    ko: document.getElementById("btnKo"),
+    en: document.getElementById("btnEn")
+  };
 
-  const updatedLabel =
-    document.getElementById("lastUpdated");
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
 
-  updatedLabel.textContent =
-    "Last updated: " + UPDATED;
+    if (hash === "ko" ||
+        hash === "korean" ||
+        hash.startsWith("ko-")) {
+      return "ko";
+    }
 
-  function showLang(language) {
-    const isKo = language === "ko";
+    if (hash === "en" ||
+        hash === "english" ||
+        hash.startsWith("en-")) {
+      return "en";
+    }
 
-    ko.hidden = !isKo;
-    en.hidden = isKo;
+    return null;
+  }
 
-    btnKo.classList.toggle("active", isKo);
-    btnEn.classList.toggle("active", !isKo);
+  function initialLanguage() {
+    const hashLanguage = languageFromHash();
 
-    btnKo.setAttribute(
-      "aria-pressed",
-      String(isKo)
-    );
+    if (hashLanguage) {
+      return hashLanguage;
+    }
 
-    btnEn.setAttribute(
-      "aria-pressed",
-      String(!isKo)
-    );
+    const queryLanguage =
+      new URLSearchParams(window.location.search).get("lang");
 
-    document.documentElement.lang =
-      isKo ? "ko" : "en";
+    if (languages.includes(queryLanguage)) {
+      return queryLanguage;
+    }
 
     try {
-      localStorage.setItem(
-        STORAGE_KEY,
-        language
-      );
+      let savedLanguage =
+        localStorage.getItem(STORAGE_KEY);
+
+      if (!languages.includes(savedLanguage)) {
+        savedLanguage =
+          localStorage.getItem(LEGACY_STORAGE_KEY);
+      }
+
+      if (languages.includes(savedLanguage)) {
+        return savedLanguage;
+      }
     } catch (error) {
-      // Storage may be unavailable.
+      // Browser storage may be unavailable.
+    }
+
+    return (navigator.language || "en")
+      .toLowerCase().startsWith("ko") ? "ko" : "en";
+  }
+
+  function showLang(language, savePreference) {
+    const selected = languages.includes(language)
+      ? language
+      : "ko";
+
+    document.documentElement.lang = selected;
+
+    languages.forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      buttons[key].classList.toggle("active", active);
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.querySelectorAll("[data-ko][data-en]")
+      .forEach(function (element) {
+        const translation = element.dataset[selected];
+
+        if (translation) {
+          element.textContent = translation;
+        }
+      });
+
+    document.title = selected === "ko"
+      ? "개인정보처리방침 | WiFi Log & Password Memo | JCraft Studio"
+      : "Privacy Policy | WiFi Log & Password Memo | JCraft Studio";
+
+    document.getElementById("lastUpdated").textContent =
+      selected === "ko"
+        ? "최종 수정일: " + UPDATED
+        : "Last Updated: " + UPDATED;
+
+    if (savePreference) {
+      try {
+        localStorage.setItem(STORAGE_KEY, selected);
+      } catch (error) {
+        // Language switching remains available.
+      }
     }
   }
 
-  btnKo.addEventListener("click", function () {
-    showLang("ko");
-  });
+  function changeLanguage(language) {
+    showLang(language, true);
 
-  btnEn.addEventListener("click", function () {
-    showLang("en");
-  });
-
-  let savedLanguage = null;
-
-  try {
-    savedLanguage =
-      localStorage.getItem(STORAGE_KEY);
-
-    if (!savedLanguage) {
-      savedLanguage =
-        localStorage.getItem("pp_lang");
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("lang", language);
+      url.hash = "";
+      window.history.replaceState(null, "", url);
+    } catch (error) {
+      // URL updates are optional.
     }
-  } catch (error) {
-    savedLanguage = null;
+
+    window.scrollTo({ top: 0, behavior: "auto" });
   }
 
-  if (savedLanguage === "ko" ||
-      savedLanguage === "en") {
+  function scrollToHashTarget() {
+    if (!languageFromHash()) return;
 
-    showLang(savedLanguage);
+    let targetId = window.location.hash
+      .replace(/^#/, "");
 
-  } else {
+    if (targetId.toLowerCase() === "korean") {
+      targetId = "ko";
+    }
 
-    const browserLanguage = (
-      navigator.language || "en"
-    ).toLowerCase();
+    if (targetId.toLowerCase() === "english") {
+      targetId = "en";
+    }
 
-    showLang(
-      browserLanguage.startsWith("ko")
-        ? "ko"
-        : "en"
-    );
+    const target = document.getElementById(targetId);
+
+    if (target) {
+      target.scrollIntoView({ block: "start" });
+    }
   }
 
+  buttons.ko.addEventListener("click", function () {
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  window.addEventListener("hashchange", function () {
+    const language = languageFromHash();
+
+    if (language) {
+      showLang(language, false);
+      scrollToHashTarget();
+    }
+  });
+
+  window.addEventListener("popstate", function () {
+    showLang(initialLanguage(), false);
+    scrollToHashTarget();
+  });
+
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+
+  showLang(initialLanguage(), false);
+
+  document.getElementById("language-nav").hidden = false;
+
+  scrollToHashTarget();
 })();
 </script>
 
