@@ -1,572 +1,3075 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
-  <meta name="description" content="Party Arena Privacy Policy by JCraft Studio. Available in English and Korean.">
-  <meta name="robots" content="index, follow">
-  <title>Privacy Policy | Party Arena | JCraft Studio</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --background: #f6f8fc;
-      --surface: #ffffff;
-      --text: #172238;
-      --muted: #5d6a7e;
-      --accent: #2859ce;
-      --border: #e1e7f0;
-      --focus: #ffb62e;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--text);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-                   "Noto Sans KR", "Malgun Gothic", sans-serif;
-      font-size: 16px;
-      line-height: 1.75;
-      overflow-wrap: break-word;
-    }
-    a { color: var(--accent); text-underline-offset: 3px; }
-    a:hover { text-decoration-thickness: 2px; }
-    a:focus-visible, button:focus-visible {
-      outline: 3px solid var(--focus);
-      outline-offset: 3px;
-    }
-    [hidden] { display: none !important; }
-    .topbar {
-      border-bottom: 1px solid var(--border);
-      background: var(--surface);
-    }
-    .topbar-inner {
-      max-width: 930px;
-      margin: 0 auto;
-      padding: 15px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-    .brand { font-size: 15px; font-weight: 800; letter-spacing: .01em; }
-    .brand small { display: block; font-weight: 500; color: var(--muted); }
-    .switcher {
-      display: inline-flex;
-      gap: 4px;
-      padding: 4px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: var(--background);
-    }
-    .switcher button {
-      cursor: pointer;
-      border: 0;
-      background: transparent;
-      color: var(--muted);
-      border-radius: 9px;
-      padding: 8px 14px;
-      font: inherit;
-      font-size: 14px;
-      font-weight: 700;
-    }
-    .switcher button[aria-pressed="true"] {
-      background: var(--accent);
-      color: #fff;
-    }
-    main { max-width: 930px; margin: 32px auto 70px; padding: 0 24px; }
-    .document {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: clamp(24px, 5vw, 54px);
-      box-shadow: 0 12px 34px rgba(14, 38, 76, .045);
-    }
-    h1, h2, h3 { line-height: 1.38; letter-spacing: -.02em; }
-    h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 38px); }
-    h2 { margin: 35px 0 12px; font-size: 21px; }
-    h3 { margin: 20px 0 8px; font-size: 17px; }
-    p { margin: 11px 0; }
-    ul { margin: 10px 0 16px; padding-left: 25px; }
-    li + li { margin-top: 7px; }
-    .meta { font-size: 14px; color: var(--muted); margin-bottom: 25px; }
-    .lead { font-size: 17px; }
-    .toc {
-      border-block: 1px solid var(--border);
-      padding: 16px 0;
-      margin: 27px 0;
-    }
-    .toc strong { display: block; margin-bottom: 4px; }
-    .toc a { margin-right: 13px; font-size: 14px; display: inline-block; }
-    .note { font-size: 14px; color: var(--muted); }
-    footer {
-      max-width: 930px;
-      margin: 0 auto 32px;
-      padding: 0 24px;
-      color: var(--muted);
-      font-size: 13px;
-      text-align: center;
-    }
-    @media (max-width: 520px) {
-      .topbar-inner { padding: 14px 16px; }
-      main { margin-top: 18px; padding: 0 12px; }
-      .document { border-radius: 14px; padding: 23px 18px; }
-      h2 { font-size: 19px; }
-    }
-    @media print {
-      body { background: white; }
-      .topbar { display: none; }
-      main { max-width: none; margin: 0; padding: 0; }
-      .document { border: 0; padding: 0; box-shadow: none; }
-      .toc { display: none; }
-      a { color: inherit; }
-    }
-  </style>
-  <noscript>
-    <style>
-      #policy-ko[hidden] { display: block !important; margin-top: 50px; }
-    </style>
-  </noscript>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#2859ce">
+<meta name="description" content="Party Arena Privacy Policy by JCraft Studio. Available in English and Korean.">
+<meta name="robots" content="index, follow">
+<title>Privacy Policy | Party Arena | JCraft Studio</title>
+
+<style>
+:root {
+  color-scheme: light;
+  --background: #f6f8fc;
+  --surface: #ffffff;
+  --text: #172238;
+  --muted: #5d6a7e;
+  --accent: #2859ce;
+  --heading: #214aa9;
+  --border: #e1e7f0;
+  --focus: #ffb62e;
+  --soft: #f8faff;
+  --notice: #eef4ff;
+  --notice-border: #c9d9fa;
+  --warning: #fff8e9;
+  --warning-border: #efdbad;
+  --warning-text: #80591c;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+a:hover { text-decoration-thickness: 2px; }
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+[hidden] { display: none !important; }
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--border);
+  background: rgba(255,255,255,.97);
+  backdrop-filter: blur(12px);
+}
+
+.topbar-inner {
+  max-width: 930px;
+  margin: 0 auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 22px;
+}
+
+.brand small {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.switcher {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--background);
+}
+
+.switcher button {
+  min-height: 40px;
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  border-radius: 9px;
+  padding: 8px 14px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.switcher button[aria-pressed="true"] {
+  background: var(--accent);
+  color: #fff;
+}
+
+main {
+  max-width: 930px;
+  margin: 28px auto 60px;
+  padding: 0 24px;
+}
+
+.hero {
+  margin-bottom: 20px;
+  padding: 30px;
+  color: #fff;
+  border-radius: 20px;
+  background: linear-gradient(135deg,#183b8c,#2859ce,#526fdd);
+}
+
+.hero-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  background: rgba(255,255,255,.15);
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 16px;
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  color: #e6edff;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.document {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: clamp(24px,5vw,48px);
+  box-shadow: 0 12px 34px rgba(14,38,76,.045);
+}
+
+.document + .document { margin-top: 24px; }
+
+h1,h2,h3 {
+  line-height: 1.38;
+  letter-spacing: -.02em;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: clamp(27px,4vw,36px);
+}
+
+h2 {
+  margin: 35px 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  color: var(--heading);
+  font-size: 21px;
+}
+
+h3 {
+  margin: 24px 0 10px;
+  font-size: 17px;
+  color: var(--heading);
+}
+
+p { margin: 11px 0; }
+p,li { font-size: 15px; }
+ul,ol { margin: 10px 0 16px; padding-left: 25px; }
+li + li { margin-top: 7px; }
+
+.lead { font-size: 16px; }
+
+.toc {
+  border-block: 1px solid var(--border);
+  padding: 16px 0;
+  margin: 27px 0;
+}
+
+.toc strong { display: block; margin-bottom: 8px; }
+.toc ol { columns: 2; column-gap: 24px; }
+.toc li { break-inside: avoid; font-size: 14px; }
+
+.notice,.warning,.service-box {
+  padding: 16px;
+  margin: 16px 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.notice {
+  background: var(--notice);
+  border-color: var(--notice-border);
+  border-left: 4px solid var(--accent);
+}
+
+.warning {
+  background: var(--warning);
+  border-color: var(--warning-border);
+  color: var(--warning-text);
+}
+
+.service-box { background: var(--soft); }
+
+.notice > strong,
+.warning > strong,
+.service-box > strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 15px 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+}
+
+th,td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+th {
+  background: var(--notice);
+  color: var(--heading);
+}
+
+tr:last-child td { border-bottom: 0; }
+
+code {
+  background: var(--soft);
+  padding: 2px 5px;
+  border-radius: 5px;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: .9em;
+}
+
+.note {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+footer {
+  max-width: 930px;
+  margin: 0 auto 32px;
+  padding: 24px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  text-align: center;
+}
+
+footer p { margin: 5px 0; font-size: 13px; }
+
+@media (max-width: 600px) {
+  .topbar-inner { padding: 12px; gap: 8px; }
+  .brand { font-size: 13px; }
+  .brand-icon { width: 32px; height: 32px; font-size: 18px; }
+  .switcher button { padding: 7px 11px; font-size: 12px; }
+  main { margin-top: 14px; padding: 0 10px; }
+  .hero { padding: 23px 18px; border-radius: 15px; }
+  .document { border-radius: 14px; padding: 22px 16px; }
+  h2 { font-size: 19px; }
+  h3 { font-size: 16px; }
+  p,li { font-size: 14px; }
+  .toc ol { columns: 1; }
+  .notice,.warning,.service-box { padding: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  body { background: #fff; }
+  .topbar,.toc,.top-link,.hero-icon { display: none; }
+  main { max-width: none; margin: 0; padding: 0; }
+  .document,.hero {
+    color: #111;
+    background: #fff;
+    border: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+  .hero p { color: #333; }
+  h2,h3 { break-after: avoid; }
+  table { min-width: 0; }
+  th,td { padding: 8px; font-size: 11px; }
+  a { color: inherit; }
+}
+</style>
 </head>
-<body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">JCraft Studio <small>Party Arena</small></div>
-      <nav class="switcher" aria-label="Policy language / 언어 선택">
-        <button id="button-en" type="button" lang="en" aria-pressed="true">English</button>
-        <button id="button-ko" type="button" lang="ko" aria-pressed="false">한국어</button>
-      </nav>
+
+<body id="top">
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true">🎭</div>
+      <div>
+        JCraft Studio
+        <small>Party Arena</small>
+      </div>
     </div>
-  </header>
 
-  <main>
-    <article id="policy-en" class="document" lang="en">
-      <h1>Privacy Policy</h1>
-      <div class="meta">Party Arena · JCraft Studio · Effective date: October 13, 2026</div>
-      <p class="lead">
-        JCraft Studio (the “Developer”) provides Party Arena (the “App”), a companion
-        tool for in-person Mafia, Liar, and random tagger selection games. This policy
-        explains how the App handles information, including data handled by its advertising provider.
-      </p>
-      <p>
-        The App does not require an account. Its main game information is stored on your
-        device, but third-party advertising technology may collect and process certain
-        device and usage information as described below.
-      </p>
+    <nav class="switcher" id="language-nav"
+         aria-label="Policy language / 언어 선택" hidden>
+      <button id="button-en" type="button" lang="en"
+              aria-controls="policy-en"
+              aria-pressed="false">English</button>
+      <button id="button-ko" type="button" lang="ko"
+              aria-controls="policy-ko"
+              aria-pressed="false">한국어</button>
+    </nav>
+  </div>
+</header>
 
-      <nav class="toc" aria-label="Contents">
-        <strong>Contents</strong>
-        <a href="#en-data">Information</a>
-        <a href="#en-use">Use and sharing</a>
-        <a href="#en-retention">Retention and deletion</a>
-        <a href="#en-rights">Your choices</a>
-        <a href="#en-contact">Contact</a>
-      </nav>
+<main>
 
-      <h2 id="en-data">1. Information handled by the App</h2>
-      <h3>1.1 Information stored locally</h3>
-      <p>The App may save the following information on your device to provide its features:</p>
-      <ul>
-        <li>Participant names you enter; game setup, assignments, rounds, and outcomes.</li>
-        <li>Saved game history, including roles, selected words, and game-related results.</li>
-        <li>Categories and secret words you create or modify for the Liar game.</li>
-        <li>Language, theme, animation preferences, and the expiry time of an earned ad-free interval.</li>
-        <li>In-progress game state, which helps restore your session after restarting the App.</li>
-      </ul>
-      <p>
-        These items are stored in the App's local storage. In the currently described
-        version, JCraft Studio does not operate a user-account server, upload this game
-        content to a Developer-controlled server, or provide a game-data cloud-sync feature.
-        Names and other words entered by users may be personal information, so avoid
-        entering sensitive or unnecessary information about yourself or others.
-      </p>
+<!-- ===================================== -->
+<!-- ENGLISH PRIVACY POLICY                -->
+<!-- ===================================== -->
 
-      <h3>1.2 Advertising and consent information</h3>
-      <p>
-        The App integrates Google AdMob (Google Mobile Ads SDK) to display banner,
-        interstitial, and optional rewarded ads, and Google's User Messaging Platform
-        (UMP) to manage applicable ad privacy choices. Depending on device settings,
-        applicable law, consent, and Google service configuration, Google's SDKs may
-        automatically collect or process:
-      </p>
-      <ul>
-        <li>IP address, which can be used to infer an approximate location.</li>
-        <li>Advertising ID, app set ID, and other applicable device or account identifiers.</li>
-        <li>App interactions, such as launches, taps, and ad impressions or video views.</li>
-        <li>Diagnostic and performance information, such as errors, app launch timing, and stability metrics.</li>
-        <li>Ad privacy consent or preference signals needed to apply your choices.</li>
-      </ul>
-      <p>
-        Google and its advertising partners may process data according to their
-        own policies and applicable legal requirements. The Developer does not receive
-        your locally entered participant lists or secret words from these ad integrations.
-        Advertising-related collection can occur even when ads are non-personalized,
-        subject to the relevant consent and technical settings.
-      </p>
+<section id="policy-en" lang="en"
+         aria-label="English Privacy Policy">
 
-      <h2 id="en-use">2. Purposes of use and sharing</h2>
-      <p>Information is used or processed for the following purposes:</p>
-      <ul>
-        <li><strong>Game functions:</strong> assigning roles, selecting players, tracking rounds, saving history, and retaining settings locally.</li>
-        <li><strong>Advertising:</strong> showing and measuring ads and administering the voluntary rewarded-ad feature.</li>
-        <li><strong>Security and quality:</strong> detecting invalid ad activity, preventing fraud, and diagnosing service or SDK issues.</li>
-        <li><strong>Legal compliance:</strong> implementing applicable consent or privacy choices and meeting legal obligations.</li>
-      </ul>
-      <p>
-        The Developer does not sell the participant names, custom topics, or game
-        history you enter locally. Advertising-related device and interaction data may
-        be shared with Google and advertising partners as part of the advertising service.
-        If you choose to open a recommendation for another app, you leave Party Arena and
-        the destination service's privacy practices apply.
-      </p>
+<header class="hero">
+  <div class="hero-icon" aria-hidden="true">🎭</div>
+  <h1>Privacy Policy</h1>
+  <p><strong>Party Arena · JCraft Studio</strong></p>
+  <p>Mafia · Liar · Random Tagger Selection</p>
+  <p>Original Effective Date: October 13, 2026</p>
+  <p>Last Updated: December 10, 2026</p>
+</header>
 
-      <h2>3. Third-party services</h2>
-      <p>The App uses or may link to these external services:</p>
-      <ul>
-        <li>
-          <strong>Google AdMob / Google Mobile Ads and UMP:</strong> ad delivery,
-          measurement, fraud prevention, and consent management.
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> ·
-          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's partner-data explanation</a>.
-        </li>
-        <li>
-          <strong>Google Play:</strong> app distribution and optional links to other apps.
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
-        </li>
-      </ul>
-      <p>
-        The App does not currently implement a separate Developer-operated analytics
-        account, social login, or cloud game-data backup service. If the services
-        integrated into the App change, this policy will be updated as appropriate.
-      </p>
+<article class="document">
 
-      <h2 id="en-retention">4. Retention and deletion</h2>
-      <ul>
-        <li>
-          <strong>Local game data:</strong> generally remains until you delete individual
-          items through an available in-app function, clear the App's storage in Android
-          settings, or uninstall the App. Clearing App data or uninstalling can remove
-          locally saved history and preferences.
-        </li>
-        <li>
-          <strong>Device backups:</strong> depending on your Android and backup settings,
-          some local App data may be included in operating-system backup or device-transfer
-          services, which are administered separately from JCraft Studio.
-        </li>
-        <li>
-          <strong>Advertising data:</strong> retained and deleted in accordance with
-          Google's applicable policies, legal requirements, and available privacy controls.
-          JCraft Studio cannot directly erase records held by Google simply by deleting
-          locally stored game data.
-        </li>
-      </ul>
-      <p>
-        Because this version of the App does not create user accounts or upload game
-        history to a Developer-controlled server, the Developer cannot remotely retrieve
-        or erase content saved only on your device. For data held by a third-party
-        provider, please also use that provider's privacy tools.
-      </p>
+<p class="lead">
+  JCraft Studio (the "Developer", "we", "us", or "our")
+  independently develops and operates Party Arena
+  (the "App"), a companion utility for in-person Mafia,
+  Liar, and random tagger selection games.
+</p>
 
-      <h2>5. Information security</h2>
-      <p>
-        The App uses Android application storage for local game information and
-        standard SDK mechanisms for applicable advertising and consent features.
-        Google states that data transmitted by the Google Mobile Ads SDK is encrypted
-        in transit. However, no method of storage or transmission can be guaranteed
-        completely secure. Please protect access to your device and avoid including
-        sensitive information in participant names or custom words.
-      </p>
+<p>
+  This Privacy Policy explains the App's information
+  processing practices, local game data storage,
+  third-party advertising services, age-related
+  safeguards, and applicable user privacy rights.
+</p>
 
-      <h2 id="en-rights">6. Your choices and privacy rights</h2>
-      <ul>
-        <li>Edit or remove player lists, history entries, and custom topics using the App's available controls.</li>
-        <li>Clear all local App storage or uninstall the App using Android device settings.</li>
-        <li>Where required and available, open the App's <strong>Privacy and ad choices</strong> option to review advertising privacy preferences.</li>
-        <li>Manage or delete the Android advertising ID through the privacy controls provided by your device.</li>
-        <li>Use Google's privacy controls for data processed by Google: <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener noreferrer">Google Data &amp; Privacy</a>.</li>
-        <li>Contact the Developer through the Google Play contact route below to make a privacy inquiry or exercise rights available under applicable law.</li>
-      </ul>
-      <p>
-        Ad consent and privacy options vary by region and service configuration.
-        Changing an advertising choice does not necessarily stop every form of
-        processing that is permitted or required for security, fraud prevention,
-        or non-personalized ad delivery.
-      </p>
+<div class="notice">
+<strong>Privacy Summary</strong>
+<ul>
+  <li>No separate account registration or login is required.</li>
+  <li>Participant names, game records, custom topics, and secret words are processed or stored locally.</li>
+  <li>In-progress game state may be retained locally to restore interrupted sessions.</li>
+  <li>Game content is not automatically uploaded to Developer-operated servers.</li>
+  <li>The current advertising configuration uses Meta Audience Network as its sole advertising network through Unity LevelPlay.</li>
+  <li>Banner and interstitial advertisements are used.</li>
+  <li>Rewarded advertisements, rewarded feature unlocks, and temporary advertising exemptions are not provided in the current configuration.</li>
+  <li>Interstitial advertisements are designed to have a minimum three-minute display interval.</li>
+  <li>Participant information and game content are not used for advertising targeting or AI model training.</li>
+  <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+</ul>
+</div>
 
-      <h2>7. Children and other participants</h2>
-      <p>
-        The App does not require users to submit email addresses, phone numbers,
-        or account details to play its main games. When minors participate, a parent,
-        guardian, or responsible organizer should supervise the information entered
-        and ensure appropriate use. Do not include sensitive details about children
-        in player names or custom content. Advertising and age-related safeguards
-        depend on the App's published audience settings and applicable law.
-      </p>
+<div class="warning">
+<strong>Privacy When Playing with Other Participants</strong>
+<p>
+  Participant lists and custom game content may contain
+  other people's personal information. Use nicknames or
+  arbitrary display names whenever possible, and avoid
+  entering unnecessary sensitive information.
+</p>
+<p>
+  When children or minors participate, parents,
+  guardians, or responsible organizers should supervise
+  the information entered and ensure appropriate use.
+</p>
+</div>
 
-      <h2>8. International processing</h2>
-      <p>
-        Google and its service providers may process advertising and related device
-        information in countries outside your country of residence, subject to their
-        privacy policies and applicable legal safeguards. The App's locally stored
-        game information is not independently transferred to a Developer-controlled
-        overseas server by the current game features.
-      </p>
+<nav class="toc" aria-label="Contents">
+<strong>Contents</strong>
+<ol>
+  <li><a href="#en-data">Information handled by the App</a></li>
+  <li><a href="#en-use">Purposes of use and sharing</a></li>
+  <li><a href="#en-services">Third-party services</a></li>
+  <li><a href="#en-retention">Retention and deletion</a></li>
+  <li><a href="#en-security">Information security</a></li>
+  <li><a href="#en-rights">Your choices and privacy rights</a></li>
+  <li><a href="#en-children">Children, participants, and Age Signals</a></li>
+  <li><a href="#en-international">International processing</a></li>
+  <li><a href="#en-updates">Updates to this policy</a></li>
+  <li><a href="#en-contact">Developer information and contact</a></li>
+</ol>
+</nav>
 
-      <h2>9. Updates to this policy</h2>
-      <p>
-        This Privacy Policy may be revised to reflect changes in the App, third-party
-        services, or applicable requirements. An updated version will be published
-        on this page with its effective date. Where additional notice or consent is
-        legally required, appropriate steps will be taken.
-      </p>
+<h2 id="en-data">1. Information handled by the App</h2>
 
-      <h2 id="en-contact">10. Developer information and contact</h2>
-      <p>
-        <strong>App:</strong> Party Arena<br>
-        <strong>Developer:</strong> JCraft Studio<br>
-        <strong>Developer contact / privacy inquiries:</strong> See the official
-        <a href="https://play.google.com/store/apps/details?id=com.jcraft.party_arena"
-           target="_blank" rel="noopener noreferrer">Party Arena Google Play listing</a>
-        and use the contact details provided under <strong>App support</strong> or
-        <strong>Developer contact</strong>. This is the contact route designated by
-        the Developer for inquiries about this App, including requests concerning privacy.
-      </p>
-      <p class="note">
-        The Google Play listing is the source for the Developer's currently published
-        business and contact details. The listing must be publicly accessible and its
-        contact details must be kept current.
-      </p>
-    </article>
+<h3>1.1 Information stored locally</h3>
 
-    <article id="policy-ko" class="document" lang="ko" hidden>
-      <h1>개인정보처리방침</h1>
-      <div class="meta">Party Arena(파티 아레나) · JCraft Studio · 시행일: 2026년 10월 13일</div>
-      <p class="lead">
-        JCraft Studio(이하 “개발자”)는 마피아 게임, 라이어 게임 및 술래뽑기 진행을
-        돕는 Party Arena(이하 “앱”)를 제공합니다. 본 개인정보처리방침은 앱의
-        정보 처리 방식과 광고 서비스 제공업체의 정보 처리에 관하여 안내합니다.
-      </p>
-      <p>
-        앱의 주요 기능은 회원가입 없이 이용할 수 있으며, 게임 정보는 원칙적으로
-        이용자의 기기에 저장됩니다. 다만 외부 광고 기술을 통해 일부 기기 정보와
-        이용 관련 정보가 수집·처리될 수 있습니다.
-      </p>
+<p>
+  The App may process or store the following information
+  on users' devices to provide its game and management
+  functionality.
+</p>
 
-      <nav class="toc" aria-label="목차">
-        <strong>목차</strong>
-        <a href="#ko-data">처리 정보</a>
-        <a href="#ko-use">이용 목적 및 제공</a>
-        <a href="#ko-retention">보관 및 삭제</a>
-        <a href="#ko-rights">이용자 권리</a>
-        <a href="#ko-contact">개발자 문의</a>
-      </nav>
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Locally processed information">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Participant names</td><td>Identifying game participants</td><td>Local storage</td></tr>
+<tr><td>Game configurations</td><td>Preparing game sessions</td><td>Local processing</td></tr>
+<tr><td>Role assignments</td><td>Mafia and Liar game functionality</td><td>Local processing</td></tr>
+<tr><td>Selected participants</td><td>Random tagger selection</td><td>Local processing</td></tr>
+<tr><td>Rounds and game outcomes</td><td>Game progression and results</td><td>Local processing and storage</td></tr>
+<tr><td>Saved game history</td><td>Reviewing previous games</td><td>Local storage</td></tr>
+<tr><td>Custom categories and secret words</td><td>Managing Liar game content</td><td>Local storage</td></tr>
+<tr><td>In-progress game state</td><td>Restoring interrupted sessions</td><td>Local storage</td></tr>
+<tr><td>Language, theme, and animations</td><td>Maintaining user preferences</td><td>Local storage</td></tr>
+<tr><td>Advertising display times</td><td>Advertising frequency management</td><td>Necessary local processing</td></tr>
+</tbody>
+</table>
+</div>
 
-      <h2 id="ko-data">1. 앱에서 처리하는 정보</h2>
-      <h3>1.1 기기에 저장되는 정보</h3>
-      <p>앱의 기능 제공을 위해 다음과 같은 정보가 기기 내부에 저장될 수 있습니다.</p>
-      <ul>
-        <li>직접 입력한 참가자 이름, 게임 설정, 역할 배정, 라운드 및 게임 결과</li>
-        <li>역할, 제시어, 게임 관련 결과가 포함된 저장 기록</li>
-        <li>라이어 게임에서 직접 추가·수정한 주제와 제시어</li>
-        <li>언어, 테마, 애니메이션 설정 및 보상형 광고 시청에 따른 전면광고 면제 종료 시각</li>
-        <li>앱 재실행 시 진행 상황을 복원하기 위한 게임 상태</li>
-      </ul>
-      <p>
-        이러한 정보는 앱의 로컬 저장 공간에 보관됩니다. 현재 설명된 버전에서는
-        개발자가 별도의 회원 계정 서버를 운영하거나, 참가자 명단·게임 기록·직접
-        입력한 제시어를 개발자 운영 서버로 전송하거나, 게임 데이터 클라우드 동기화
-        기능을 제공하지 않습니다. 참가자 이름이나 자유 입력 문구는 개인정보가 될
-        수 있으므로 본인 또는 타인의 민감한 정보를 입력하지 않기를 권장합니다.
-      </p>
+<p>
+  The Developer does not operate a separate user-account
+  server, automatically upload game content to a
+  Developer-controlled server, or provide a
+  Developer-operated game-data cloud synchronization service.
+</p>
 
-      <h3>1.2 광고 및 동의 관련 정보</h3>
-      <p>
-        앱은 배너광고, 전면광고, 선택적 보상형 광고를 제공하기 위해 Google AdMob
-        (Google Mobile Ads SDK)을 사용하며, 적용되는 광고 개인정보 선택사항의
-        관리를 위해 Google UMP(User Messaging Platform)를 이용합니다.
-        기기 설정, 법률, 동의 여부 및 서비스 구성에 따라 Google의 SDK에서 다음
-        정보를 자동으로 수집하거나 처리할 수 있습니다.
-      </p>
-      <ul>
-        <li>대략적인 위치 추정에 사용될 수 있는 IP 주소</li>
-        <li>광고 ID, 앱 세트 ID 및 적용 가능한 기타 기기·계정 식별자</li>
-        <li>앱 실행, 화면 터치, 광고 노출 및 동영상 시청 등 앱 상호작용 정보</li>
-        <li>오류, 앱 시작 시간, 안정성 등 진단 및 성능 관련 정보</li>
-        <li>광고 개인정보 선택사항을 반영하기 위해 필요한 동의 상태와 선호 정보</li>
-      </ul>
-      <p>
-        Google 및 광고 파트너는 자체 개인정보처리방침과 적용 법령에 따라 관련
-        정보를 처리할 수 있습니다. 개발자는 해당 광고 연동만으로 이용자가 앱에
-        입력한 참가자 명단이나 비밀 제시어를 전달받지 않습니다. 비개인 맞춤형
-        광고가 제공되는 경우에도 관련 동의 및 기술 설정에 따라 일부 정보가 처리될
-        수 있습니다.
-      </p>
+<p>
+  The App does not require users to separately provide
+  email addresses, telephone numbers, government-issued
+  identity documents, payment details, precise GPS
+  locations, or external account credentials for its
+  core game functionality.
+</p>
 
-      <h2 id="ko-use">2. 처리 목적 및 제3자 관련 사항</h2>
-      <p>정보는 다음 목적을 위해 이용되거나 처리됩니다.</p>
-      <ul>
-        <li><strong>게임 기능 제공:</strong> 역할 배정, 참가자 선정, 라운드 진행, 기록과 설정의 기기 내 저장</li>
-        <li><strong>광고 제공:</strong> 광고 표시·성과 측정 및 이용자가 선택한 보상형 광고 기능 운영</li>
-        <li><strong>보안 및 품질 관리:</strong> 무효 광고 활동 탐지, 부정행위 방지, SDK 문제 진단</li>
-        <li><strong>법적 의무 준수:</strong> 필요한 동의·개인정보 선택사항 반영 및 관련 법적 요구사항 이행</li>
-      </ul>
-      <p>
-        개발자는 이용자가 기기에 저장한 참가자 이름, 직접 추가한 제시어 또는
-        게임 기록을 판매하지 않습니다. 광고 서비스 운영 과정에서 광고 관련 기기
-        정보와 상호작용 정보가 Google 및 광고 파트너와 공유될 수 있습니다.
-        다른 앱 추천 링크를 선택하는 경우 외부 서비스로 이동하며, 이동한 서비스의
-        개인정보 처리 방식이 적용됩니다.
-      </p>
+<p>
+  However, participant names, custom categories, secret
+  words, and other freely entered content may contain
+  personal information.
+</p>
 
-      <h2>3. 외부 서비스</h2>
-      <p>앱은 다음 외부 서비스를 사용하거나 해당 서비스로 연결할 수 있습니다.</p>
-      <ul>
-        <li>
-          <strong>Google AdMob / Google Mobile Ads 및 UMP:</strong> 광고 게재,
-          측정, 부정행위 방지 및 개인정보 동의 관리.
-          <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a> ·
-          <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener noreferrer">Google의 파트너 서비스 정보 처리 안내</a>.
-        </li>
-        <li>
-          <strong>Google Play:</strong> 앱 배포 및 다른 앱으로 연결하는 선택적 링크.
-          <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>.
-        </li>
-      </ul>
-      <p>
-        현재 앱에는 개발자가 별도로 운영하는 분석 계정 서비스, 소셜 로그인 또는
-        게임 데이터 클라우드 백업 기능이 구현되어 있지 않습니다. 연동 서비스가
-        변경되는 경우 필요한 범위에서 본 방침도 변경합니다.
-      </p>
+<h3>1.2 Advertising and technical information</h3>
 
-      <h2 id="ko-retention">4. 정보의 보관 기간 및 삭제</h2>
-      <ul>
-        <li>
-          <strong>기기 내 게임 정보:</strong> 앱의 삭제 기능으로 해당 정보를
-          삭제하거나, Android 설정에서 앱 데이터를 삭제하거나, 앱을 제거하기 전까지
-          일반적으로 기기에 보관됩니다. 앱 데이터 삭제나 제거 시 기록과 설정이
-          함께 삭제될 수 있습니다.
-        </li>
-        <li>
-          <strong>기기 백업:</strong> Android 및 이용자 백업 설정에 따라 로컬
-          데이터 일부가 운영체제의 백업 또는 기기 이전 서비스에 포함될 수 있습니다.
-          해당 서비스는 개발자와 별도로 운영됩니다.
-        </li>
-        <li>
-          <strong>광고 관련 정보:</strong> Google의 적용 정책, 법적 요구사항 및
-          제공되는 개인정보 관리 수단에 따라 보관·삭제됩니다. 개발자가 기기 내
-          게임 정보를 삭제하는 것만으로 Google이 보유한 정보를 직접 삭제할 수는 없습니다.
-        </li>
-      </ul>
-      <p>
-        현재 앱은 회원 계정을 만들거나 게임 기록을 개발자 운영 서버에 업로드하지
-        않으므로, 기기에만 저장된 정보를 개발자가 원격으로 조회하거나 삭제할 수
-        없습니다. 외부 서비스가 보유한 정보에 대해서는 해당 서비스의 개인정보
-        관리 수단도 이용해 주세요.
-      </p>
+<p>
+  Unity LevelPlay and Meta Audience Network may process
+  certain device-related and advertising-related
+  information depending on SDK configuration, device
+  settings, geographic region, privacy choices, consent,
+  and applicable law.
+</p>
 
-      <h2>5. 정보 보호 조치</h2>
-      <p>
-        앱은 게임 정보를 Android의 앱 저장 공간에 보관하고, 광고·동의 기능에는
-        관련 SDK의 일반적인 보호 체계를 이용합니다. Google은 Google Mobile Ads
-        SDK를 통해 전송되는 정보에 전송 구간 암호화(TLS)가 적용된다고 안내합니다.
-        다만 모든 저장·통신 방식의 완전한 안전을 보장할 수는 없습니다. 기기 접근을
-        보호하고 참가자 이름이나 사용자 제시어에 민감한 정보를 입력하지 마세요.
-      </p>
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Advertising-related information">
+<table>
+<thead>
+<tr>
+  <th scope="col">Category</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Identifiers</td><td>Android Advertising ID, App Set ID, and permitted identifiers</td><td>Advertising and measurement</td></tr>
+<tr><td>Network information</td><td>IP address and connectivity</td><td>Ad delivery and security</td></tr>
+<tr><td>Approximate location</td><td>Region inferred from IP address</td><td>Service operations</td></tr>
+<tr><td>Device information</td><td>Device model and operating system</td><td>Compatibility and operations</td></tr>
+<tr><td>App information</td><td>App identifiers, versions, and SDK information</td><td>Advertising operations</td></tr>
+<tr><td>Interactions</td><td>Ad requests, impressions, clicks, and related events</td><td>Advertising measurement</td></tr>
+<tr><td>Diagnostics</td><td>Errors, performance, and stability information</td><td>Service reliability</td></tr>
+<tr><td>Security information</td><td>Invalid traffic and fraud-related signals</td><td>Fraud prevention</td></tr>
+<tr><td>Privacy choices</td><td>Consent or restriction status, where applicable</td><td>Respecting privacy choices</td></tr>
+</tbody>
+</table>
+</div>
 
-      <h2 id="ko-rights">6. 이용자의 선택권 및 권리 행사</h2>
-      <ul>
-        <li>앱에서 제공하는 기능을 통해 참가자 명단, 게임 기록, 사용자 지정 주제를 수정하거나 삭제할 수 있습니다.</li>
-        <li>Android 기기 설정에서 앱 데이터를 삭제하거나 앱을 제거할 수 있습니다.</li>
-        <li>관련 지역과 설정에서 제공되는 경우 앱의 <strong>개인정보 및 광고 선택</strong> 메뉴에서 광고 관련 선택사항을 다시 확인할 수 있습니다.</li>
-        <li>Android의 개인정보 설정에서 광고 ID를 관리하거나 삭제할 수 있습니다.</li>
-        <li>Google이 처리하는 정보는 <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener noreferrer">Google 데이터 및 개인정보</a> 페이지에서 관리할 수 있습니다.</li>
-        <li>적용 법령에 따른 개인정보 문의 및 권리 행사는 아래 Google Play 개발자 연락처를 통해 요청할 수 있습니다.</li>
-      </ul>
-      <p>
-        광고 동의와 개인정보 선택사항은 지역 및 서비스 설정에 따라 다르게
-        제공될 수 있습니다. 광고 관련 선택을 변경하더라도 보안, 부정행위 방지 또는
-        비개인 맞춤형 광고 제공을 위해 법령상 허용되거나 필요한 모든 정보 처리가
-        중단되는 것은 아닐 수 있습니다.
-      </p>
+<p>
+  These categories are examples of information that
+  may be processed. Actual processing depends on
+  the installed App version, SDK implementation,
+  service configuration, and applicable requirements.
+</p>
 
-      <h2>7. 아동 및 다른 참가자의 정보</h2>
-      <p>
-        앱의 주요 게임은 이메일 주소, 전화번호 또는 계정 정보 입력 없이 이용할
-        수 있습니다. 미성년자가 참가하는 경우 보호자 또는 책임 있는 진행자가
-        입력 정보를 관리하고 적절한 이용을 지도해 주세요. 아동의 민감한 정보를
-        참가자 이름이나 사용자 지정 제시어에 입력하지 않도록 주의해 주세요.
-        아동 대상 광고 보호 조치는 앱의 게시된 이용자 연령 설정 및 적용 법령에
-        따라 달라집니다.
-      </p>
+<p>
+  Advertising-related information may also be processed
+  when non-personalized advertisements are provided,
+  subject to applicable privacy choices and legal requirements.
+</p>
 
-      <h2>8. 국외 정보 처리</h2>
-      <p>
-        Google 및 관련 서비스 제공업체는 자체 개인정보 보호 정책과 적용 가능한
-        법적 보호 조치에 따라 이용자의 국가 외 지역에서 광고 및 기기 관련 정보를
-        처리할 수 있습니다. 현재 게임 기능은 기기 내 게임 정보를 개발자가 운영하는
-        해외 서버로 별도 전송하지 않습니다.
-      </p>
+<h3>1.3 Age-related information</h3>
 
-      <h2>9. 개인정보처리방침의 변경</h2>
-      <p>
-        앱 기능, 외부 서비스 또는 관련 법적 요구사항이 변경되면 본 방침도
-        개정될 수 있습니다. 변경된 방침은 시행일과 함께 이 페이지에 게시하며,
-        법령에 따라 추가 고지 또는 동의가 필요한 경우 적절한 절차를 진행합니다.
-      </p>
+<p>
+  The App may process age ranges, age-related status,
+  and associated signals supplied through Google Play
+  Age Signals API for legal compliance and the
+  provision of age-appropriate App experiences.
+</p>
 
-      <h2 id="ko-contact">10. 개발자 정보 및 문의</h2>
-      <p>
-        <strong>앱 이름:</strong> Party Arena(파티 아레나)<br>
-        <strong>개발자:</strong> JCraft Studio<br>
-        <strong>개발자 연락처 및 개인정보 문의:</strong>
-        <a href="https://play.google.com/store/apps/details?id=com.jcraft.party_arena"
-           target="_blank" rel="noopener noreferrer">Party Arena의 공식 Google Play 스토어 등록정보</a>에서
-        <strong>앱 지원</strong> 또는 <strong>개발자 연락처</strong> 항목에 게시된
-        연락 수단을 이용해 주세요. 개인정보 관련 문의 및 권리 행사 요청 역시
-        해당 연락 수단으로 접수할 수 있습니다.
-      </p>
-      <p class="note">
-        개발자의 공개 사업자·연락처 정보는 Google Play 등록정보를 기준으로
-        확인할 수 있습니다. 스토어 등록정보는 누구나 접근 가능해야 하며,
-        공개 연락처는 최신 상태로 유지되어야 합니다.
-      </p>
-    </article>
-  </main>
+<p>
+  The processing purposes and applicable safeguards
+  are described in Section 7.
+</p>
 
-  <footer>© 2026 JCraft Studio · Party Arena</footer>
+<h2 id="en-use">2. Purposes of use and sharing</h2>
 
-  <script>
-    (function () {
-      'use strict';
-      const english = document.getElementById('policy-en');
-      const korean = document.getElementById('policy-ko');
-      const enButton = document.getElementById('button-en');
-      const koButton = document.getElementById('button-ko');
+<h3>2.1 Processing purposes</h3>
 
-      function setLanguage(language) {
-        const ko = language === 'ko';
-        english.hidden = ko;
-        korean.hidden = !ko;
-        enButton.setAttribute('aria-pressed', String(!ko));
-        koButton.setAttribute('aria-pressed', String(ko));
-        document.documentElement.lang = ko ? 'ko' : 'en';
-        document.title = ko
-          ? '개인정보처리방침 | Party Arena | JCraft Studio'
-          : 'Privacy Policy | Party Arena | JCraft Studio';
-      }
+<ul>
+  <li><strong>Game functionality:</strong> assigning roles, selecting participants, managing rounds, and presenting game results.</li>
+  <li><strong>Local records:</strong> saving game history, custom topics, secret words, and game settings.</li>
+  <li><strong>Session restoration:</strong> maintaining in-progress game state where supported.</li>
+  <li><strong>Advertising:</strong> delivering banner and interstitial advertisements and measuring ordinary advertising performance.</li>
+  <li><strong>Security and quality:</strong> preventing invalid traffic, advertising fraud, and diagnosing technical issues.</li>
+  <li><strong>Legal compliance:</strong> implementing applicable privacy requirements and age-appropriate safeguards.</li>
+</ul>
 
-      enButton.addEventListener('click', function () { setLanguage('en'); });
-      koButton.addEventListener('click', function () { setLanguage('ko'); });
+<p>
+  Not every information category is used for every listed
+  purpose. Game content, advertising-related information,
+  and age-related information are processed for distinct
+  purposes.
+</p>
 
-      const preferred = (navigator.language || 'en').toLowerCase();
-      const hash = window.location.hash.toLowerCase();
-      const initialLanguage = hash.startsWith('#ko-') ? 'ko'
-        : hash.startsWith('#en-') ? 'en'
-        : preferred.startsWith('ko') ? 'ko' : 'en';
-      setLanguage(initialLanguage);
-    }());
-  </script>
+<h3>2.2 Restrictions on use of game content</h3>
+
+<div class="notice">
+<strong>Participant and Game Data Protection Principles</strong>
+<ul>
+  <li>No direct provision of participant names or lists to advertising SDKs.</li>
+  <li>No direct disclosure of Mafia or Liar game roles to advertising networks.</li>
+  <li>No advertising targeting based on custom topics or secret words.</li>
+  <li>No commercial profiling using game outcomes, selected participants, or role assignments.</li>
+  <li>No commercial evaluation of participants' personalities, intelligence, honesty, or social relationships based on game records.</li>
+  <li>No commercial inference of sensitive characteristics from custom game content.</li>
+  <li>No sale or rental of participant information or locally stored game records.</li>
+  <li>No AI model training or commercial data product development using user-entered game content.</li>
+  <li>No commercial analysis combining Google Play Age Signals information with game records or participant information.</li>
+</ul>
+</div>
+
+<p>
+  The Developer may review ordinary aggregated
+  advertising performance and revenue reports but does
+  not combine such reports with individual participants'
+  names, game roles, secret words, or age-related information.
+</p>
+
+<h3>2.3 Sharing and disclosure</h3>
+
+<p>
+  The Developer does not automatically upload locally
+  entered participant names, custom topics, secret words,
+  or game history to its own servers or directly disclose
+  such information for advertising purposes.
+</p>
+
+<p>
+  Unity LevelPlay, Meta Audience Network, and associated
+  advertising technology providers may process or share
+  technical advertising information for service delivery,
+  measurement, security, and fraud prevention.
+</p>
+
+<p>
+  In certain jurisdictions, disclosure of advertising
+  identifiers may constitute a sale, sharing, or targeted
+  advertising under applicable privacy laws. Relevant
+  opt-out and processing restriction rights may apply.
+</p>
+
+<p>
+  Information actually held by the Developer may be
+  disclosed to competent authorities to the extent
+  necessary to comply with lawful requests or legal obligations.
+</p>
+
+<h3>2.4 User-initiated sharing</h3>
+
+<p>
+  When users independently share participant lists,
+  game records, screenshots, or other game content,
+  the receiving individuals or services may retain
+  or further disclose that information.
+</p>
+
+<p>
+  The App does not guarantee the confidentiality of
+  information displayed on a device that is shared
+  among multiple participants.
+</p>
+
+<h2 id="en-services">3. Third-party services</h2>
+
+<h3>3.1 Current advertising configuration</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>
+  An advertising mediation platform supporting
+  advertisement requests, advertising network integration,
+  advertising management, and ordinary performance measurement.
+</p>
+<ul>
+  <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>
+  The sole advertising delivery network in the current
+  configuration, supporting advertisement delivery,
+  performance measurement, security, and fraud prevention.
+</p>
+<ul>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+  <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+</ul>
+</div>
+
+<p>
+  Google AdMob, Google Mobile Ads SDK, Unity Ads,
+  ironSource Ads, Unity AdQuality, AppLovin, and Pangle
+  are not part of the intended current advertising configuration.
+</p>
+
+<h3>3.2 Advertising formats</h3>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>
+  The current configuration does not provide rewarded
+  advertisements, rewarded feature unlocks, temporary
+  advertising exemptions obtained by watching advertisements,
+  or interstitial advertisements triggered by App exit.
+</p>
+
+<h3>3.3 Interstitial advertising interval</h3>
+
+<div class="notice">
+<strong>Minimum Interstitial Advertising Interval</strong>
+<ul>
+  <li>Minimum interval: three minutes (180 seconds).</li>
+  <li>Reference time: the actual display time of the preceding interstitial advertisement.</li>
+  <li>The interval is designed to continue elapsing while the App is closed or not being used.</li>
+  <li>Restarting the App is designed not to reset the remaining interval.</li>
+  <li>Failed advertisement displays are distinguished from successful displays.</li>
+  <li>Expiration of the interval does not automatically trigger or guarantee an advertisement.</li>
+</ul>
+</div>
+
+<p>
+  Interstitial advertisements may appear at natural
+  functional transitions when applicable display
+  conditions are satisfied.
+</p>
+
+<p>
+  Advertising presentation is intended to avoid unnecessary
+  disruption to active games and role-reveal procedures.
+  Actual advertisement availability depends on connectivity,
+  readiness, privacy choices, and applicable safeguards.
+</p>
+
+<p>
+  When advertising is unavailable or restricted,
+  core game functionality is designed to remain available,
+  subject to applicable laws and platform eligibility
+  requirements.
+</p>
+
+<h3>3.4 Google Play and Android</h3>
+
+<div class="service-box">
+<strong>Google Play</strong>
+<p>
+  Used for App distribution, platform functionality,
+  and applicable age-related safeguards through
+  Google Play Age Signals API.
+</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener noreferrer">Google Data &amp; Privacy</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+</ul>
+</div>
+
+<p>
+  The App does not provide a separate Developer-operated
+  analytics service, social login, or cloud game-data
+  backup service.
+</p>
+
+<h3>3.5 Previous App versions</h3>
+
+<p>
+  Previous versions of Party Arena used Google AdMob,
+  Google Mobile Ads SDK, and Google's User Messaging
+  Platform (UMP) for advertising and applicable
+  advertising privacy choices.
+</p>
+
+<p>
+  Users continuing to use previous releases may remain
+  subject to the processing practices of the services
+  included in those releases.
+</p>
+
+<p>
+  Previous versions may have provided optional rewarded
+  advertisements and temporary ad-free intervals.
+  Related local settings, including previous exemption
+  expiration times, may remain after an update but are
+  not intended to provide new rewards or advertising
+  exemptions under the current configuration.
+</p>
+
+<p>
+  The previous AdMob-specific UMP disclosure does not
+  establish that all applicable consent requirements
+  are satisfied by the new advertising configuration.
+  Required privacy choices and consent mechanisms must
+  be implemented separately where applicable.
+</p>
+
+<p>
+  Previous Google advertising privacy resources remain
+  available at:
+</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's Partner Data Processing Information</a></li>
+</ul>
+
+<h3>3.6 External advertisements and services</h3>
+
+<p>
+  Selecting an external advertisement or privacy
+  policy link may open a third-party website or application.
+  Such services are governed by their respective privacy
+  policies, terms, and security practices.
+</p>
+
+<p>
+  External advertisements do not represent official
+  endorsements, quality guarantees, or security
+  certifications by the Developer.
+</p>
+
+<h2 id="en-retention">4. Retention and deletion</h2>
+
+<h3>4.1 Local game data</h3>
+
+<p>
+  Participant names, saved game history, custom
+  categories, secret words, game state, and preferences
+  may remain locally for as long as necessary for
+  App functionality or until deleted by users.
+</p>
+
+<p>
+  Advertising display times and necessary frequency-control
+  state may be retained locally to reduce excessive
+  advertising.
+</p>
+
+<p>
+  Age-related information processing is limited to the
+  scope and duration necessary for legal compliance and
+  age-appropriate safeguards.
+</p>
+
+<h3>4.2 Local data deletion</h3>
+
+<p>Users may manage or delete locally stored data by:</p>
+
+<ul>
+  <li>Using supported participant list editing or deletion controls.</li>
+  <li>Deleting saved game history through available App functionality.</li>
+  <li>Managing or deleting custom topics and secret words.</li>
+  <li>Clearing App storage through Android settings.</li>
+  <li>Uninstalling the App.</li>
+</ul>
+
+<p>
+  Clearing cache alone may not remove all saved game
+  records, participant information, and preferences.
+</p>
+
+<p>
+  Clearing App data or uninstalling the App generally
+  removes App-specific local storage, including game
+  history, saved settings, and retained game state.
+</p>
+
+<h3>4.3 Device backups and restoration</h3>
+
+<p>
+  Depending on Android settings and the App's backup
+  configuration, certain local data may be retained
+  or restored through operating-system backup,
+  restoration, or device-transfer services.
+</p>
+
+<p>
+  These platform services are administered separately
+  from the Developer's game functionality.
+</p>
+
+<p>
+  Independently saved screenshots, external copies,
+  and shared game content may require separate deletion.
+</p>
+
+<h3>4.4 Accounts and remote recovery</h3>
+
+<p>
+  The App does not create Developer-operated user accounts.
+  Therefore, it does not provide an independent
+  account-deletion procedure.
+</p>
+
+<p>
+  The Developer cannot remotely retrieve, modify,
+  restore, or erase game information stored exclusively
+  on users' devices.
+</p>
+
+<h3>4.5 Third-party advertising data</h3>
+
+<p>
+  Retention periods and deletion procedures for information
+  processed by Unity, Meta, Google, and associated
+  providers depend on their respective privacy policies,
+  legal obligations, and available privacy controls.
+</p>
+
+<p>
+  Clearing locally stored game data or uninstalling
+  the App does not automatically delete information
+  already processed or retained by third-party providers.
+</p>
+
+<h2 id="en-security">5. Information security</h2>
+
+<h3>5.1 Local data protection</h3>
+
+<p>
+  The App uses Android application storage for local
+  game information. The Developer seeks to minimize
+  unnecessary information processing and access permissions
+  and maintain reasonable technical and organizational safeguards.
+</p>
+
+<p>
+  Local storage alone does not establish that every
+  stored item is separately encrypted.
+</p>
+
+<p>
+  Advertising-related information may be processed
+  according to third-party providers' technical
+  safeguards and security practices.
+</p>
+
+<p>
+  No electronic storage or communication method can
+  guarantee absolute security.
+</p>
+
+<h3>5.2 Permissions and system capabilities</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="App permissions">
+<table>
+<thead>
+<tr><th scope="col">Permission or capability</th><th scope="col">Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td><code>android.permission.INTERNET</code></td><td>Advertising requests and necessary platform communications.</td></tr>
+<tr><td><code>android.permission.ACCESS_NETWORK_STATE</code></td><td>Network connectivity checks.</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Permitted advertising identifier access and advertising measurement.</td></tr>
+<tr><td>Android App-specific storage</td><td>Saving game records, participant information, custom content, and preferences.</td></tr>
+<tr><td>Google Play platform functionality</td><td>App distribution and applicable age-related safeguards.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>
+  These are examples of permissions and system capabilities
+  that may be used. Actual inclusion depends on
+  App versions, Android versions, and SDK configurations.
+</p>
+
+<p>
+  Core game functionality does not require access to
+  cameras, microphones, contact lists, precise GPS
+  locations, biometric information, or financial accounts.
+</p>
+
+<h3>5.3 Shared-device and participant privacy</h3>
+
+<div class="warning">
+<strong>Protect Participant Information</strong>
+<ul>
+  <li>Use nicknames instead of unnecessary real names.</li>
+  <li>Avoid including addresses, contact details, school names, or government identifiers.</li>
+  <li>Do not enter passwords, medical information, financial information, or other sensitive content as custom words.</li>
+  <li>Use caution when displaying participant lists and game results in public.</li>
+  <li>Prevent unintended disclosure of secret roles and secret words when passing the device between participants.</li>
+  <li>Delete unnecessary participant information and game records after use.</li>
+</ul>
+</div>
+
+<p>
+  Users should protect device access through supported
+  screen-lock and security controls and keep the
+  operating system and App up to date.
+</p>
+
+<h2 id="en-rights">6. Your choices and privacy rights</h2>
+
+<h3>6.1 Advertising privacy choices</h3>
+
+<p>
+  Advertising services may provide personalized or
+  non-personalized advertisements depending on applicable
+  law, regions, service configurations, and privacy choices.
+</p>
+
+<p>
+  Users may manage or delete supported advertising
+  identifiers and review available advertising privacy
+  settings through Android privacy controls.
+</p>
+
+<p>
+  Where Unity LevelPlay or Meta provides additional
+  privacy controls, users may review the applicable
+  choices through those mechanisms.
+</p>
+
+<p>
+  Where applicable laws require prior consent, opt-out,
+  withdrawal, or processing restriction mechanisms,
+  those requirements and user choices must be respected.
+</p>
+
+<p>
+  Restricting personalized advertising or deleting an
+  advertising identifier does not necessarily stop
+  all advertisements or all advertising-related processing,
+  including processing permitted or required for
+  security and fraud prevention.
+</p>
+
+<div class="notice">
+<strong>Age Confirmation and Privacy Consent Are Separate</strong>
+<p>
+  Confirmation of adult status, installing the App,
+  or reading this Privacy Policy does not satisfy
+  separately required advertising-related privacy consent.
+</p>
+</div>
+
+<h3>6.2 Applicable privacy rights</h3>
+
+<p>
+  Depending on applicable privacy laws, users may
+  have rights to:
+</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion of personal information.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>
+  Requests concerning information actually processed
+  or held by the Developer may be submitted using
+  the contact details described in Section 10.
+</p>
+
+<p>
+  The Developer cannot remotely access or delete
+  information stored exclusively on users' devices.
+  Users should also consult third-party providers'
+  privacy tools for information independently
+  processed by those providers.
+</p>
+
+<p>
+  These limitations do not exclude the Developer's
+  applicable privacy protection obligations.
+</p>
+
+<h3>6.3 Privacy policy webpage</h3>
+
+<p>
+  This webpage uses browser language settings and
+  URL language selections to display the Korean
+  or English Privacy Policy.
+</p>
+
+<p>
+  This HTML document itself does not contain separate
+  cookies, Local Storage, advertisements, or
+  visitor-tracking analytics scripts.
+</p>
+
+<p>
+  The hosting provider may independently process
+  IP addresses, access times, and request-related
+  technical information for webpage delivery and security.
+</p>
+
+<h2 id="en-children">7. Children, participants, and Age Signals</h2>
+
+<h3>7.1 Children and other participants</h3>
+
+<p>
+  The App provides general-purpose companion
+  functionality for in-person group games.
+</p>
+
+<p>
+  Main game functionality does not require
+  children or other participants to register
+  individual user accounts or provide email
+  addresses, telephone numbers, or identity documents.
+</p>
+
+<p>
+  When minors participate, parents, guardians,
+  or responsible organizers should supervise
+  the information entered and ensure that
+  game content is appropriate for participants.
+</p>
+
+<p>
+  Applicable safeguards depend on the App's actual
+  target audience, published audience settings,
+  content rating, distribution regions,
+  Google Play policies, and applicable laws.
+</p>
+
+<h3>7.2 Google Play Age Signals API</h3>
+
+<p>
+  The App may use Google Play Age Signals API to
+  support compliance with applicable laws and
+  the provision of age-appropriate App experiences.
+</p>
+
+<p>
+  Age ranges, age-related status, and associated
+  signals supplied through Google Play are processed
+  locally to the extent necessary for these purposes.
+</p>
+
+<p>
+  Signal availability and contents may vary
+  according to geographic regions, Google Play
+  account status, platform settings, and applicable laws.
+</p>
+
+<p>
+  The Developer does not directly request exact
+  dates of birth, government-issued identification
+  numbers, identity documents, or photographs of
+  identity documents for age confirmation.
+</p>
+
+<p>
+  Participant names, game behavior, role assignments,
+  secret words, and game results are not analyzed
+  to infer users' actual ages or identities.
+</p>
+
+<h3>7.3 Age confirmation and protective measures</h3>
+
+<p>
+  The App is designed to apply age-related safeguards
+  for children and minors within the scope permitted
+  by applicable laws and platform requirements.
+</p>
+
+<p>
+  When a user is identified as under 18, or when
+  the user's age cannot be established, the App
+  is designed to restrict:
+</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>
+  Necessary restrictions are designed to remain
+  in effect while age confirmation is pending,
+  when necessary age signals are unavailable,
+  or when an age confirmation error occurs.
+</p>
+
+<p>
+  Necessary safeguards may continue to apply
+  when users postpone age confirmation.
+</p>
+
+<p>
+  Any separately supported self-reported adult
+  confirmation procedure may be used only where
+  permitted by applicable laws and platform
+  requirements. It does not replace mandatory
+  age verification or parental approval procedures.
+</p>
+
+<p>
+  Where age confirmation is not required,
+  applicable laws, platform requirements,
+  and protective App settings continue to govern
+  necessary safeguards.
+</p>
+
+<p>
+  These restrictions concern application-initiated
+  SDK initialization, advertisement requests, and
+  advertisement displays. Independent SDK initialization
+  and internal network communications depend on the
+  actual technical configuration of the relevant release.
+</p>
+
+<div class="notice">
+<strong>Core Game Functionality During Advertising Restrictions</strong>
+<p>
+  When advertising is unavailable or restricted,
+  the following core functionality is designed
+  to remain available, subject to applicable laws
+  and platform eligibility requirements:
+</p>
+<ul>
+  <li>Mafia game role assignment and progression.</li>
+  <li>Liar game topic and secret word management.</li>
+  <li>Random tagger selection.</li>
+  <li>Participant list management.</li>
+  <li>Game round and history management.</li>
+  <li>Custom categories and secret words.</li>
+  <li>Supported game state restoration and user preferences.</li>
+</ul>
+</div>
+
+<h3>7.4 Purpose limitation of age information</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals Processing Principles</strong>
+<p>
+  The Developer processes age-related information
+  received through the Google Play Age Signals API
+  solely for compliance with applicable laws and the
+  provision of age-appropriate App experiences,
+  and does not use such information for any other purpose.
+</p>
+
+<p>
+  Age signals are not used as advertising service
+  inputs, advertising targeting criteria, or
+  monetization optimization data.
+</p>
+
+<p>
+  Age-related safeguards are applied only within
+  the scope permitted by applicable laws and
+  relevant Google Play requirements.
+</p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, tracking, or user profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or performance analysis.</li>
+  <li>No commercial optimization of advertisement placement, frequency, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No commercial analysis combining age information with participant lists, game records, roles, or secret words.</li>
+  <li>No commercial inference of personalities, social relationships, or game-playing abilities from age information.</li>
+  <li>No manipulation of random selection, role assignment, secret word selection, or game outcomes using age information.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+  <li>No use as proof of legal identity or parental consent.</li>
+</ul>
+
+<p>
+  Age-related information processing is limited to the
+  scope and duration necessary for legal compliance
+  and age-appropriate safeguards.
+</p>
+
+<h3>7.5 Separation of App users and game participants</h3>
+
+<p>
+  Party Arena may be used by multiple participants
+  sharing a single device.
+</p>
+
+<p>
+  Age-related signals supplied by Google Play concern
+  the relevant App usage environment and do not establish
+  the actual age of every participant in a Mafia,
+  Liar, or random tagger selection game.
+</p>
+
+<p>
+  The Developer does not create individual participant
+  age profiles from participant names or game records.
+</p>
+
+<p>
+  Google Play Age Signals information is not used
+  as an input to random role assignment, random
+  participant selection, secret word selection,
+  or ordinary game result algorithms.
+</p>
+
+<p>
+  Entering a specific age or date of birth in a
+  participant name or custom topic does not establish
+  actual adult status or provide a basis for overriding
+  age-related safeguards.
+</p>
+
+<h3>7.6 Parents, guardians, and responsible organizers</h3>
+
+<p>
+  Parents and legal guardians may use supported
+  Android and Google Play parental controls.
+</p>
+
+<p>
+  Responsible organizers should avoid entering
+  children's real names, school information,
+  contact details, or other unnecessary identifiers.
+</p>
+
+<p>
+  Where minors share an adult's device, the adult
+  account's age status does not establish that
+  all participants are adults.
+</p>
+
+<p>
+  Concerns regarding inappropriate processing
+  of children's or minors' personal information
+  may be submitted using the Developer contact
+  information described in Section 10.
+</p>
+
+<p>
+  The Developer will review appropriate protective
+  and deletion measures in accordance with
+  applicable laws and procedures.
+</p>
+
+<p>
+  Where Google Play Families requirements apply,
+  relevant advertising SDK, advertisement content,
+  personal information processing, and parental
+  requirements must be satisfied separately.
+</p>
+
+<p>
+  Age-related safeguards alone do not establish
+  compliance with every Families or content
+  rating requirement.
+</p>
+
+<p>
+  <a href="https://developer.android.com/google/play/age-signals/overview"
+     target="_blank" rel="noopener noreferrer">
+    Google Play Age Signals API Documentation
+  </a>
+</p>
+
+<h2 id="en-international">8. International processing</h2>
+
+<p>
+  Unity, Meta, Google, and associated global
+  service providers may process or retain
+  advertising-related and technical information
+  outside users' countries of residence.
+</p>
+
+<p>
+  Such information may include advertising identifiers,
+  IP addresses, device information, advertising
+  interactions, and technical diagnostic information.
+</p>
+
+<p>
+  Specific processing countries, transfer arrangements,
+  retention periods, and safeguards depend on actual
+  service configurations and the providers'
+  privacy resources.
+</p>
+
+<p>
+  The Developer does not internationally transmit
+  participant names, custom topics, secret words,
+  game history, or Google Play Age Signals information
+  for storage on its own servers.
+</p>
+
+<p>
+  Where applicable laws require separate
+  international transfer notices, consent, or
+  safeguards, those requirements apply.
+</p>
+
+<h2 id="en-updates">9. Updates to this policy</h2>
+
+<p>
+  This Privacy Policy may be updated to reflect
+  changes including:
+</p>
+
+<ul>
+  <li>Game functionality and participant management.</li>
+  <li>Local game data storage and deletion practices.</li>
+  <li>Advertising SDKs, networks, and advertising formats.</li>
+  <li>Advertising intervals and frequency-control practices.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>App permissions and third-party service configurations.</li>
+  <li>Applicable privacy laws and Google Play policies.</li>
+</ul>
+
+<p>
+  Updated versions will be published on this page
+  with a revised last-updated date.
+</p>
+
+<p>
+  Material changes will involve additional notices
+  or separate consent procedures where required
+  by applicable law.
+</p>
+
+<p>
+  Google Play Data safety disclosures will be
+  reviewed and updated to reflect actual information
+  processing, permissions, and SDK configurations.
+</p>
+
+<div class="service-box">
+<strong>Revision History</strong>
+<p>Original Effective Date: October 13, 2026</p>
+<p><strong>Last Updated: December 10, 2026</strong></p>
+<p>
+  This revision reflects the transition from Google
+  AdMob to Unity LevelPlay with Meta Audience Network,
+  removal of rewarded advertising, Google Play
+  Age Signals API, and enhanced participant privacy safeguards.
+</p>
+</div>
+
+<h2 id="en-contact">10. Developer information and contact</h2>
+
+<h3>10.1 Developer contact</h3>
+
+<div class="service-box">
+<p><strong>App:</strong> Party Arena</p>
+<p><strong>Developer:</strong> JCraft Studio</p>
+<p><strong>Platform:</strong> Google Play (Android)</p>
+<p><strong>Package:</strong> <code>com.jcraft.party_arena</code></p>
+<p>
+  <strong>Developer contact and privacy inquiries:</strong>
+  <a href="https://play.google.com/store/apps/details?id=com.jcraft.party_arena"
+     target="_blank" rel="noopener noreferrer">
+    Official Party Arena Google Play listing
+  </a>
+</p>
+<p>
+  Please use the contact information published under
+  App support or Developer contact in the official listing.
+</p>
+</div>
+
+<p>
+  Users may submit privacy inquiries, deletion requests,
+  App support inquiries, and requests to exercise
+  applicable privacy rights through the designated
+  Developer contact route.
+</p>
+
+<p>
+  Contact details, inquiry contents, and attachments
+  voluntarily submitted by users may be processed for
+  the scope and duration necessary to respond to
+  inquiries and comply with applicable legal obligations.
+</p>
+
+<p>
+  Information provided through support inquiries
+  is not used for advertising targeting,
+  commercial profiling, or AI model training.
+</p>
+
+<p>
+  Inquiry-related information that is no longer
+  necessary will be appropriately deleted, except
+  where retention is required by applicable law.
+</p>
+
+<div class="warning">
+<strong>Protect Participant Information When Contacting the Developer</strong>
+<p>
+  Avoid unnecessarily sending actual participant
+  names, children's personal information, sensitive
+  custom topics, private conversations, or screenshots
+  containing unnecessary personal information.
+</p>
+<p>
+  Use fictional participant names, ordinary test
+  words, and redacted screenshots when reporting
+  game errors whenever possible.
+</p>
+</div>
+
+<h3>10.2 Copyright and intellectual property</h3>
+
+<p>
+  Rights in original software code, interface
+  designs, graphics, icons, and independently
+  created App content belong to JCraft Studio
+  or their respective lawful rights holders.
+</p>
+
+<p>
+  The Developer does not claim exclusive ownership
+  of generally known Mafia game rules, Liar game
+  concepts, random selection methods, or user-entered
+  participant lists and custom content.
+</p>
+
+<p>
+  Users must respect applicable copyright,
+  privacy, trademark, and other legal rights when
+  creating or sharing custom game content.
+</p>
+
+<p>
+  Android, Google Play, Unity, Unity LevelPlay,
+  Meta, Meta Audience Network, and other third-party
+  trademarks remain the property of their respective owners.
+</p>
+
+<h3>10.3 Nature of the App and game results</h3>
+
+<p>
+  Party Arena is an independent entertainment and
+  group-game companion utility.
+</p>
+
+<p>
+  Mafia, Liar, and random tagger selection results
+  are provided for recreational purposes.
+</p>
+
+<p>
+  A participant's assigned role, game performance,
+  or selected secret word does not establish that
+  participant's actual honesty, personality, intelligence,
+  behavior, or other personal characteristics.
+</p>
+
+<p>
+  The App does not provide professional psychological
+  assessments, lie detection, disciplinary evaluations,
+  or legally binding selection results.
+</p>
+
+<p>
+  Random role assignments and participant selection
+  are not intended for cryptographic security,
+  legally regulated drawings, or other high-stakes
+  selection procedures requiring independently
+  verified randomness.
+</p>
+
+<p>
+  The App does not provide real-money gambling,
+  wagering, prize settlement, deposits, or withdrawals.
+</p>
+
+<h3>10.4 User responsibility and service limitations</h3>
+
+<p>
+  Participants and responsible organizers should use
+  game functionality in a lawful, respectful, and
+  age-appropriate manner.
+</p>
+
+<p>
+  Custom topics and secret words may be created by
+  users. Their contents are not necessarily reviewed
+  or approved by the Developer.
+</p>
+
+<p>
+  Users should avoid entering content that unlawfully
+  infringes another person's rights or unnecessarily
+  exposes sensitive information.
+</p>
+
+<p>
+  Game functionality, saved records, and session
+  restoration may be affected by device conditions,
+  operating system restrictions, storage errors,
+  interruptions, or incorrect settings.
+</p>
+
+<p>
+  The Developer does not guarantee uninterrupted
+  or error-free operation on every device or
+  under every usage condition.
+</p>
+
+<p>
+  Responsibility for losses is determined according
+  to applicable law and the specific circumstances.
+</p>
+
+<p>
+  Nothing in this Privacy Policy excludes or restricts
+  Developer liability, privacy obligations, consumer
+  rights, or other rights that cannot lawfully be
+  excluded or restricted.
+</p>
+
+<p class="note">
+  Applicable laws of the Republic of Korea and
+  mandatory privacy and consumer protection laws
+  in regions where the App is offered may apply.
+  Developer contact details should remain current
+  and publicly accessible through the official App listing.
+</p>
+
+<a class="top-link" href="#top">Back to top</a>
+
+</article>
+</section>
+
+<!-- ===================================== -->
+<!-- KOREAN PRIVACY POLICY                 -->
+<!-- ===================================== -->
+
+<section id="policy-ko" lang="ko"
+         aria-label="한국어 개인정보처리방침">
+
+<header class="hero">
+  <div class="hero-icon" aria-hidden="true">🎭</div>
+  <h1>개인정보처리방침</h1>
+  <p><strong>Party Arena(파티 아레나) · JCraft Studio</strong></p>
+  <p>마피아 게임 · 라이어 게임 · 술래뽑기</p>
+  <p>최초 시행일: 2026년 10월 13일</p>
+  <p>최종 수정일: 2026년 12월 10일</p>
+</header>
+
+<article class="document">
+
+<p class="lead">
+  JCraft Studio(이하 "개발자")는 마피아 게임,
+  라이어 게임 및 술래뽑기 진행을 돕는
+  Party Arena(이하 "앱")를 독립적으로
+  개발하고 운영하며 이용자의 개인정보 보호를
+  중요하게 생각합니다.
+</p>
+
+<p>
+  본 개인정보처리방침은 앱의 정보 처리 방식,
+  게임 데이터의 로컬 저장, 제3자 광고 서비스,
+  연령 관련 보호 조치 및 이용자의 개인정보
+  보호 권리를 설명합니다.
+</p>
+
+<div class="notice">
+<strong>개인정보 처리 핵심 안내</strong>
+<ul>
+  <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+  <li>참가자 이름, 게임 기록, 사용자 지정 주제 및 비밀 제시어는 기기 내부에서 처리하거나 저장합니다.</li>
+  <li>중단된 게임을 복원하기 위해 진행 중인 게임 상태가 로컬에 저장될 수 있습니다.</li>
+  <li>게임 정보를 개발자 운영 서버로 자동 전송하지 않습니다.</li>
+  <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 사용합니다.</li>
+  <li>광고 유형은 배너광고 및 전면광고입니다.</li>
+  <li>최신 광고 구성에서는 보상형 광고, 광고 시청에 따른 기능 해금 및 일시적인 광고 면제를 제공하지 않습니다.</li>
+  <li>전면광고에는 최소 3분의 표시 간격을 적용하도록 설계되었습니다.</li>
+  <li>참가자 정보와 게임 내용을 광고 타기팅 또는 AI 모델 학습에 사용하지 않습니다.</li>
+  <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+</ul>
+</div>
+
+<div class="warning">
+<strong>여러 참가자가 함께 이용하는 경우의 개인정보 보호</strong>
+<p>
+  참가자 명단과 사용자 지정 게임 내용에는
+  다른 사람의 개인정보가 포함될 수 있습니다.
+  가능한 경우 실제 이름 대신 별명이나 임의의
+  표시 이름을 사용하고 불필요한 민감정보는
+  입력하지 마시기 바랍니다.
+</p>
+<p>
+  아동 또는 미성년자가 게임에 참가하는 경우
+  보호자 또는 책임 있는 진행자가 입력 정보를
+  관리하고 적절한 이용을 지도하시기 바랍니다.
+</p>
+</div>
+
+<nav class="toc" aria-label="목차">
+<strong>목차</strong>
+<ol>
+  <li><a href="#ko-data">앱에서 처리하는 정보</a></li>
+  <li><a href="#ko-use">처리 목적 및 정보 공유</a></li>
+  <li><a href="#ko-services">제3자 서비스</a></li>
+  <li><a href="#ko-retention">정보의 보관 기간 및 삭제</a></li>
+  <li><a href="#ko-security">정보 보호 조치</a></li>
+  <li><a href="#ko-rights">이용자의 선택권 및 권리 행사</a></li>
+  <li><a href="#ko-children">아동·참가자 및 연령 정보 보호</a></li>
+  <li><a href="#ko-international">국외 정보 처리</a></li>
+  <li><a href="#ko-updates">개인정보처리방침 변경</a></li>
+  <li><a href="#ko-contact">개발자 정보 및 문의</a></li>
+</ol>
+</nav>
+
+<h2 id="ko-data">1. 앱에서 처리하는 정보</h2>
+
+<h3>1.1 기기에 저장되는 정보</h3>
+
+<p>
+  앱은 게임 진행 및 관리 기능을 제공하기 위해
+  다음 정보를 이용자의 기기 내부에서 처리하거나
+  저장할 수 있습니다.
+</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="로컬 정보 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>참가자 이름</td><td>게임 참가자 구분</td><td>로컬 저장</td></tr>
+<tr><td>게임 설정</td><td>게임 진행 준비</td><td>기기 내부 처리</td></tr>
+<tr><td>역할 배정 정보</td><td>마피아 및 라이어 게임 진행</td><td>기기 내부 처리</td></tr>
+<tr><td>선정된 참가자</td><td>무작위 술래 선정</td><td>기기 내부 처리</td></tr>
+<tr><td>라운드 및 게임 결과</td><td>게임 진행 및 결과 표시</td><td>기기 내부 처리 및 저장</td></tr>
+<tr><td>저장된 게임 기록</td><td>이전 게임 기록 조회</td><td>로컬 저장</td></tr>
+<tr><td>사용자 지정 주제 및 비밀 제시어</td><td>라이어 게임 내용 관리</td><td>로컬 저장</td></tr>
+<tr><td>진행 중인 게임 상태</td><td>중단된 게임 복원</td><td>로컬 저장</td></tr>
+<tr><td>언어·테마·애니메이션 설정</td><td>사용자 환경 유지</td><td>로컬 저장</td></tr>
+<tr><td>광고 표시 시각</td><td>광고 노출 빈도 관리</td><td>필요한 로컬 처리</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>
+  개발자는 별도의 회원 계정 서버를 운영하거나
+  게임 정보를 개발자 운영 서버로 자동 전송하거나
+  개발자가 운영하는 게임 데이터 클라우드 동기화
+  기능을 제공하지 않습니다.
+</p>
+
+<p>
+  앱의 기본 게임 기능을 이용하기 위해 이메일 주소,
+  전화번호, 정부 발급 신분증, 결제정보,
+  정확한 GPS 위치정보 또는 외부 서비스 계정 정보를
+  개발자에게 별도로 제공할 필요는 없습니다.
+</p>
+
+<p>
+  다만 이용자가 직접 입력하는 참가자 이름,
+  사용자 지정 주제, 비밀 제시어 및 기타 자유 입력
+  내용에는 개인정보가 포함될 수 있습니다.
+</p>
+
+<h3>1.2 광고 및 기술 관련 정보</h3>
+
+<p>
+  Unity LevelPlay 및 Meta Audience Network는
+  SDK 구성, 기기 설정, 이용 지역, 개인정보 보호 선택,
+  동의 상태 및 적용 법령에 따라 일부 기기 정보와
+  광고 관련 정보를 처리할 수 있습니다.
+</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="광고 관련 정보 처리">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>식별자</td><td>Android 광고 ID, 앱 세트 ID 및 허용된 식별자</td><td>광고 제공 및 측정</td></tr>
+<tr><td>네트워크 정보</td><td>IP 주소 및 연결 상태</td><td>광고 제공 및 보안</td></tr>
+<tr><td>대략적인 위치</td><td>IP 주소를 통해 추정되는 지역</td><td>서비스 운영</td></tr>
+<tr><td>기기 정보</td><td>기기 모델 및 운영체제</td><td>호환성 및 서비스 운영</td></tr>
+<tr><td>앱 정보</td><td>앱 식별자, 버전 및 SDK 정보</td><td>광고 서비스 운영</td></tr>
+<tr><td>상호작용 정보</td><td>광고 요청, 노출, 클릭 및 관련 이벤트</td><td>광고 성과 측정</td></tr>
+<tr><td>진단 정보</td><td>오류, 성능 및 안정성 정보</td><td>서비스 안정성 유지</td></tr>
+<tr><td>보안 정보</td><td>무효 트래픽 및 부정행위 관련 정보</td><td>부정행위 방지</td></tr>
+<tr><td>개인정보 보호 선택</td><td>해당하는 경우 동의 또는 처리 제한 상태</td><td>이용자 선택 반영</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>
+  위 항목은 처리될 수 있는 정보의 예시입니다.
+  실제 정보 처리 범위는 설치된 앱 버전,
+  SDK 구현, 서비스 구성 및 적용되는 요구사항에
+  따라 달라질 수 있습니다.
+</p>
+
+<p>
+  비개인 맞춤형 광고가 제공되는 경우에도
+  적용되는 개인정보 보호 선택 및 법적 요구사항에
+  따라 일부 광고 관련 정보가 처리될 수 있습니다.
+</p>
+
+<h3>1.3 연령 관련 정보</h3>
+
+<p>
+  앱은 관련 법령 준수 및 연령에 적합한
+  앱 이용 환경 제공을 위해 Google Play
+  Age Signals API에서 제공하는 연령대,
+  연령 관련 상태 및 관련 신호를 처리할 수 있습니다.
+</p>
+
+<p>
+  구체적인 처리 목적과 보호 조치는 제7조에서
+  설명합니다.
+</p>
+
+<h2 id="ko-use">2. 처리 목적 및 정보 공유</h2>
+
+<h3>2.1 정보 이용 목적</h3>
+
+<ul>
+  <li><strong>게임 기능 제공:</strong> 역할 배정, 참가자 선정, 라운드 진행 및 게임 결과 표시.</li>
+  <li><strong>로컬 기록 관리:</strong> 게임 기록, 사용자 지정 주제, 비밀 제시어 및 설정 저장.</li>
+  <li><strong>게임 상태 복원:</strong> 지원되는 진행 중 게임 상태 유지 및 복원.</li>
+  <li><strong>광고 제공:</strong> 배너 및 전면광고 표시와 일반적인 광고 성과 측정.</li>
+  <li><strong>보안 및 품질 관리:</strong> 무효 트래픽, 광고 부정행위 방지 및 기술적 문제 진단.</li>
+  <li><strong>법적 의무 준수:</strong> 적용되는 개인정보 보호 요구사항 및 연령 관련 보호 조치 이행.</li>
+</ul>
+
+<p>
+  모든 정보가 위의 모든 목적으로 사용되는 것은
+  아닙니다. 게임 정보, 광고 관련 정보 및
+  연령 관련 정보는 각각의 처리 목적에 따라
+  구분하여 처리합니다.
+</p>
+
+<h3>2.2 게임 데이터의 목적 외 사용 제한</h3>
+
+<div class="notice">
+<strong>참가자 및 게임 데이터 보호 원칙</strong>
+<ul>
+  <li>참가자 이름 및 참가자 명단을 광고 SDK에 직접 전달하지 않습니다.</li>
+  <li>마피아 및 라이어 게임 역할 정보를 광고 네트워크에 직접 제공하지 않습니다.</li>
+  <li>사용자 지정 주제 및 비밀 제시어를 광고 타기팅에 사용하지 않습니다.</li>
+  <li>게임 결과, 선정된 참가자 또는 역할 배정을 이용한 상업적 프로파일링을 수행하지 않습니다.</li>
+  <li>게임 기록으로 참가자의 성격, 지능, 정직성 또는 사회적 관계를 상업적으로 평가하지 않습니다.</li>
+  <li>사용자 지정 게임 내용에서 민감한 개인적 특성을 상업적으로 추론하지 않습니다.</li>
+  <li>참가자 정보 및 로컬 게임 기록을 판매하거나 임대하지 않습니다.</li>
+  <li>사용자가 입력한 게임 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>Google Play Age Signals 정보와 게임 기록 또는 참가자 정보를 결합하여 상업적으로 분석하지 않습니다.</li>
+</ul>
+</div>
+
+<p>
+  개발자는 일반적인 집계 광고 성과 및 수익
+  보고서를 확인할 수 있으나 이를 개별 참가자의
+  이름, 게임 역할, 비밀 제시어 또는 연령 정보와
+  결합하여 분석하지 않습니다.
+</p>
+
+<h3>2.3 정보의 공유 및 제공</h3>
+
+<p>
+  개발자는 기기에 입력된 참가자 이름,
+  사용자 지정 주제, 비밀 제시어 또는 게임 기록을
+  자체 서버에 자동 업로드하거나 광고 목적으로
+  제3자에게 직접 제공하지 않습니다.
+</p>
+
+<p>
+  다만 Unity LevelPlay, Meta Audience Network 및
+  관련 광고 기술 제공업체는 광고 제공,
+  성과 측정, 보안 및 부정행위 방지를 위해
+  광고 관련 기술 정보를 처리하거나 공유할 수 있습니다.
+</p>
+
+<p>
+  일부 관할 지역에서는 광고 식별자 등의 제공이
+  법률상 개인정보의 판매, 공유 또는 타기팅 광고에
+  해당할 수 있으며 관련 거부권 및 처리 제한 권리가
+  적용될 수 있습니다.
+</p>
+
+<p>
+  법령상 적법한 요청 또는 법적 의무가 있는 경우
+  개발자가 실제로 보유하는 정보 중 필요한 범위의
+  정보가 권한 있는 기관에 제공될 수 있습니다.
+</p>
+
+<h3>2.4 이용자가 직접 공유하는 정보</h3>
+
+<p>
+  이용자가 참가자 명단, 게임 기록, 화면 캡처
+  또는 기타 게임 정보를 직접 다른 사람이나
+  외부 서비스에 전달하는 경우 해당 정보가
+  외부에 저장되거나 추가로 공개될 수 있습니다.
+</p>
+
+<p>
+  여러 참가자가 공유하는 기기의 화면에
+  표시된 정보에 대해 완전한 기밀성을
+  보장하는 것은 아닙니다.
+</p>
+
+<h2 id="ko-services">3. 제3자 서비스</h2>
+
+<h3>3.1 최신 광고 구성</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>
+  광고 요청, 광고 네트워크 연결, 광고 관리 및
+  일반적인 광고 성과 측정을 지원하는 광고
+  미디에이션 플랫폼입니다.
+</p>
+<ul>
+  <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>
+  최신 광고 구성의 단독 광고 제공 네트워크로
+  광고 콘텐츠 제공, 성과 측정, 보안 및
+  부정행위 방지를 지원합니다.
+</p>
+<ul>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+  <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+</ul>
+</div>
+
+<p>
+  최신 광고 구성에서는 Google AdMob,
+  Google Mobile Ads SDK, Unity Ads, ironSource Ads,
+  Unity AdQuality, AppLovin 및 Pangle을
+  사용하지 않는 것을 기준으로 합니다.
+</p>
+
+<h3>3.2 광고 유형</h3>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면 광고</li>
+</ul>
+
+<p>
+  최신 광고 구성에서는 보상형 광고,
+  광고 시청에 따른 기능 해금, 일시적인 광고 면제
+  및 앱 종료를 조건으로 하는 전면광고를
+  제공하지 않습니다.
+</p>
+
+<h3>3.3 전면광고 표시 간격</h3>
+
+<div class="notice">
+<strong>전면광고 최소 표시 간격</strong>
+<ul>
+  <li>최소 표시 간격: 3분(180초)</li>
+  <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+  <li>앱 종료 및 미사용 중에도 표시 간격이 경과하도록 설계되었습니다.</li>
+  <li>앱 재실행만으로 남은 표시 간격이 초기화되지 않도록 설계되었습니다.</li>
+  <li>광고 표시 실패는 실제 광고 표시와 구분합니다.</li>
+  <li>표시 간격의 종료만으로 광고가 자동 표시되거나 반드시 표시되는 것은 아닙니다.</li>
+</ul>
+</div>
+
+<p>
+  전면광고는 앱의 자연스러운 기능 전환 시점에
+  광고 표시 조건이 충족되는 경우 제공될 수 있습니다.
+</p>
+
+<p>
+  진행 중인 게임 및 역할 확인 과정이
+  불필요하게 방해되지 않도록 광고 표시
+  시점을 관리하는 것을 원칙으로 합니다.
+</p>
+
+<p>
+  실제 광고 표시 여부는 네트워크 연결,
+  광고 준비 상태, 개인정보 보호 선택 및
+  적용되는 보호 조치에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+  광고 요청에 실패하거나 광고가 제한되는
+  경우에도 관련 법령 및 플랫폼 이용 요건에서
+  허용하는 범위에서 기본 게임 기능을 계속
+  이용할 수 있도록 설계되었습니다.
+</p>
+
+<h3>3.4 Google Play 및 Android</h3>
+
+<div class="service-box">
+<strong>Google Play</strong>
+<p>
+  앱 배포, 플랫폼 기능 및 Google Play
+  Age Signals API를 통한 적용 가능한
+  연령 관련 보호 조치를 위해 이용합니다.
+</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener noreferrer">Google 데이터 및 개인정보</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+</ul>
+</div>
+
+<p>
+  앱은 개발자가 별도로 운영하는 분석 서비스,
+  소셜 로그인 또는 게임 데이터 클라우드 백업
+  기능을 제공하지 않습니다.
+</p>
+
+<h3>3.5 이전 앱 버전</h3>
+
+<p>
+  이전 Party Arena 버전에서는 광고 제공 및
+  적용되는 광고 개인정보 선택사항 관리를 위해
+  Google AdMob, Google Mobile Ads SDK 및
+  Google UMP(User Messaging Platform)를 사용했습니다.
+</p>
+
+<p>
+  이전 버전을 계속 이용하는 경우 해당 버전에
+  포함된 서비스의 개인정보 처리 방식이
+  적용될 수 있습니다.
+</p>
+
+<p>
+  이전 버전에서는 선택적 보상형 광고 및
+  일시적인 광고 면제 기능이 제공되었을 수 있습니다.
+  광고 면제 종료 시각 등을 포함한 이전 로컬 설정이
+  업데이트 이후에도 남아 있을 수 있으나,
+  최신 광고 구성에서는 신규 보상 지급이나
+  광고 면제 기능을 위해 사용하지 않습니다.
+</p>
+
+<p>
+  이전 AdMob 연동에 관한 UMP 설명만으로
+  변경된 광고 구성의 모든 개인정보 동의
+  요구사항이 충족되는 것은 아닙니다.
+  별도의 동의 또는 개인정보 보호 선택 절차가
+  요구되는 경우 이를 별도로 적용해야 합니다.
+</p>
+
+<p>이전 Google 광고 서비스의 개인정보 보호 자료는 다음과 같습니다.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener noreferrer">Google의 파트너 서비스 정보 처리 안내</a></li>
+</ul>
+
+<h3>3.6 외부 광고 및 서비스</h3>
+
+<p>
+  외부 광고 또는 개인정보처리방침 링크를
+  선택하면 제3자 웹사이트나 앱으로 이동할 수 있습니다.
+  해당 서비스에는 자체 개인정보처리방침,
+  이용약관 및 보안 정책이 적용됩니다.
+</p>
+
+<p>
+  외부 광고의 표시는 개발자의 공식적인 상품 추천,
+  품질 보증 또는 보안 인증을 의미하지 않습니다.
+</p>
+
+<h2 id="ko-retention">4. 정보의 보관 기간 및 삭제</h2>
+
+<h3>4.1 로컬 게임 데이터</h3>
+
+<p>
+  참가자 이름, 저장 게임 기록, 사용자 지정 주제,
+  비밀 제시어, 게임 상태 및 환경설정은
+  앱 기능 제공에 필요한 기간 또는 이용자가
+  삭제할 때까지 기기 내부에 보관될 수 있습니다.
+</p>
+
+<p>
+  광고 표시 시각 및 필요한 빈도 관리 상태는
+  과도한 광고 표시를 방지하기 위해 로컬에
+  저장될 수 있습니다.
+</p>
+
+<p>
+  연령 관련 정보의 처리는 법령 준수 및
+  연령에 적합한 보호 조치에 필요한 범위와
+  기간으로 제한합니다.
+</p>
+
+<h3>4.2 로컬 데이터 삭제</h3>
+
+<p>이용자는 다음 방법을 통해 로컬 데이터를 관리하거나 삭제할 수 있습니다.</p>
+
+<ul>
+  <li>지원되는 참가자 명단 수정 및 삭제 기능 이용</li>
+  <li>앱에서 제공하는 게임 기록 삭제 기능 이용</li>
+  <li>사용자 지정 주제 및 비밀 제시어 관리 또는 삭제</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>
+  캐시 삭제만으로 모든 게임 기록, 참가자 정보
+  및 환경설정이 삭제되는 것은 아닙니다.
+</p>
+
+<p>
+  앱 데이터를 삭제하거나 앱을 제거하면
+  일반적으로 게임 기록, 저장 설정 및 진행 중
+  게임 상태를 포함한 앱 전용 로컬 저장소의
+  데이터가 삭제됩니다.
+</p>
+
+<h3>4.3 기기 백업 및 복원</h3>
+
+<p>
+  Android 설정 및 앱의 백업 구성에 따라
+  일부 로컬 데이터가 운영체제의 백업, 복원
+  또는 기기 이전 서비스에 포함되거나 복원될 수 있습니다.
+</p>
+
+<p>
+  이러한 플랫폼 서비스는 개발자의 게임 기능과
+  별도로 운영됩니다.
+</p>
+
+<p>
+  별도로 저장한 스크린샷, 외부 사본 및
+  공유된 게임 정보는 해당 저장 위치에서
+  별도로 삭제해야 할 수 있습니다.
+</p>
+
+<h3>4.4 계정 및 원격 복구</h3>
+
+<p>
+  앱은 개발자가 운영하는 별도의 사용자 계정을
+  생성하지 않으므로 독립적인 계정 삭제 절차를
+  제공하지 않습니다.
+</p>
+
+<p>
+  개발자는 이용자의 기기에만 저장된 게임 정보를
+  원격으로 조회하거나 수정하거나 복구하거나
+  삭제할 수 없습니다.
+</p>
+
+<h3>4.5 제3자 광고 데이터</h3>
+
+<p>
+  Unity, Meta, Google 및 관련 서비스 제공업체에서
+  처리하는 정보의 보관 기간과 삭제 절차는
+  각 제공업체의 개인정보처리방침, 법적 의무 및
+  지원되는 개인정보 보호 선택 수단에 따릅니다.
+</p>
+
+<p>
+  로컬 게임 데이터를 삭제하거나 앱을 제거하더라도
+  제3자 서비스에서 이미 처리하거나 보유한
+  정보까지 자동으로 삭제되는 것은 아닙니다.
+</p>
+
+<h2 id="ko-security">5. 정보 보호 조치</h2>
+
+<h3>5.1 로컬 데이터 보호</h3>
+
+<p>
+  앱은 로컬 게임 정보를 Android의 앱 저장 공간에
+  보관합니다. 개발자는 불필요한 정보 처리 및
+  접근 권한을 최소화하고 합리적인 기술적·관리적
+  보호 조치를 유지하도록 노력합니다.
+</p>
+
+<p>
+  로컬 저장 방식 자체가 모든 저장 정보에
+  별도의 암호화가 적용되었다는 의미는 아닙니다.
+</p>
+
+<p>
+  광고 관련 정보는 제3자 서비스 제공업체의
+  기술적 보호 조치 및 보안 정책에 따라
+  처리될 수 있습니다.
+</p>
+
+<p>
+  어떠한 전자적 저장 또는 통신 방식도
+  절대적인 보안을 보장할 수 없습니다.
+</p>
+
+<h3>5.2 앱 권한 및 시스템 기능</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="앱 권한 및 사용 목적">
+<table>
+<thead>
+<tr><th scope="col">권한 또는 기능</th><th scope="col">사용 목적</th></tr>
+</thead>
+<tbody>
+<tr><td><code>android.permission.INTERNET</code></td><td>광고 요청 및 필요한 플랫폼 통신</td></tr>
+<tr><td><code>android.permission.ACCESS_NETWORK_STATE</code></td><td>네트워크 연결 상태 확인</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>허용되는 광고 식별자 접근 및 광고 성과 측정</td></tr>
+<tr><td>Android 앱 전용 저장소</td><td>게임 기록, 참가자 정보, 사용자 지정 내용 및 설정 저장</td></tr>
+<tr><td>Google Play 플랫폼 기능</td><td>앱 배포 및 적용 가능한 연령 관련 보호 조치</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>
+  위 항목은 사용될 수 있는 권한 및 시스템 기능의
+  예시이며 실제 포함 여부는 앱 버전,
+  Android 버전 및 SDK 구성에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+  기본적인 게임 진행 기능은 카메라, 마이크,
+  연락처 목록, 정확한 GPS 위치정보, 생체인식 정보
+  또는 금융 계좌에 대한 접근을 필요로 하지 않습니다.
+</p>
+
+<h3>5.3 공유 기기 및 참가자 개인정보 보호</h3>
+
+<div class="warning">
+<strong>참가자 개인정보 보호 권장사항</strong>
+<ul>
+  <li>불필요한 실제 이름 대신 별명을 사용하시기 바랍니다.</li>
+  <li>주소, 연락처, 학교명 및 정부 발급 식별정보를 입력하지 않도록 주의하시기 바랍니다.</li>
+  <li>비밀번호, 의료정보, 금융정보 및 기타 민감정보를 사용자 지정 제시어로 입력하지 마시기 바랍니다.</li>
+  <li>공개된 장소에서 참가자 명단 및 게임 결과를 표시할 때 주의하시기 바랍니다.</li>
+  <li>기기를 다른 참가자에게 전달할 때 비밀 역할과 제시어가 의도하지 않게 노출되지 않도록 주의하시기 바랍니다.</li>
+  <li>사용 후 불필요한 참가자 정보 및 게임 기록을 삭제하시기 바랍니다.</li>
+</ul>
+</div>
+
+<p>
+  이용자는 지원되는 화면 잠금 및 기기 보안 기능을
+  사용하고 운영체제와 앱을 최신 상태로
+  유지하는 것을 권장합니다.
+</p>
+
+<h2 id="ko-rights">6. 이용자의 선택권 및 권리 행사</h2>
+
+<h3>6.1 광고 관련 개인정보 보호 선택</h3>
+
+<p>
+  광고 서비스는 적용 법령, 이용 지역,
+  서비스 구성 및 개인정보 보호 선택에 따라
+  맞춤형 또는 비개인 맞춤형 광고를 제공할 수 있습니다.
+</p>
+
+<p>
+  이용자는 Android 개인정보 보호 설정에서
+  지원되는 광고 ID 관리 및 삭제 기능과
+  광고 개인화 관련 설정을 이용할 수 있습니다.
+</p>
+
+<p>
+  Unity LevelPlay 또는 Meta에서 별도의
+  개인정보 보호 선택 기능을 제공하는 경우
+  해당 수단을 통해 관련 선택사항을 확인할 수 있습니다.
+</p>
+
+<p>
+  관련 법령에서 사전 동의, 거부,
+  동의 철회 또는 처리 제한 수단을 요구하는
+  경우 해당 요구사항과 이용자의 선택이
+  존중되어야 합니다.
+</p>
+
+<p>
+  맞춤형 광고를 제한하거나 광고 ID를 삭제하더라도
+  모든 광고 또는 보안 및 부정행위 방지 등을 위해
+  허용되거나 필요한 모든 정보 처리가
+  중단되는 것은 아닙니다.
+</p>
+
+<div class="notice">
+<strong>연령 확인과 개인정보 처리 동의의 구분</strong>
+<p>
+  성인 여부 확인, 앱 설치 또는 개인정보처리방침
+  열람만으로 별도로 요구되는 광고 관련 개인정보
+  처리 동의가 충족되는 것은 아닙니다.
+</p>
+</div>
+
+<h3>6.2 개인정보 보호 권리</h3>
+
+<p>
+  이용자는 적용되는 개인정보 보호 법령에 따라
+  다음 권리를 행사할 수 있습니다.
+</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고에 대한 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>
+  개발자가 실제로 처리하거나 보유하는 개인정보에
+  관한 권리 행사는 제10조의 개발자 연락처를
+  이용하시기 바랍니다.
+</p>
+
+<p>
+  개발자는 이용자의 기기에만 저장된 정보를
+  원격으로 조회하거나 삭제할 수 없습니다.
+  제3자 서비스에서 독립적으로 처리하는 정보는
+  각 서비스 제공업체의 개인정보 보호 수단도
+  이용하시기 바랍니다.
+</p>
+
+<p>
+  이러한 제한은 관련 법령에 따른 개발자의
+  개인정보 보호 의무를 배제하지 않습니다.
+</p>
+
+<h3>6.3 개인정보처리방침 웹페이지</h3>
+
+<p>
+  본 웹페이지는 브라우저의 언어 설정 및
+  URL의 언어 선택값을 이용하여 한국어 또는
+  영어 개인정보처리방침을 표시합니다.
+</p>
+
+<p>
+  본 HTML 자체에는 별도의 쿠키,
+  Local Storage, 광고 또는 방문자 추적용
+  분석 스크립트가 포함되어 있지 않습니다.
+</p>
+
+<p>
+  호스팅 서비스는 웹페이지 제공 및 보안을 위해
+  IP 주소, 접속 시각 및 요청 관련 기술 정보를
+  독립적으로 처리할 수 있습니다.
+</p>
+
+<h2 id="ko-children">7. 아동·참가자 및 연령 정보 보호</h2>
+
+<h3>7.1 아동 및 다른 참가자의 정보</h3>
+
+<p>
+  본 앱은 여러 사람이 함께 진행하는 게임을
+  지원하는 일반적인 게임 보조 유틸리티입니다.
+</p>
+
+<p>
+  기본 게임 기능을 이용하기 위해 아동 또는
+  다른 참가자가 개별 회원 계정을 등록하거나
+  이메일 주소, 전화번호 또는 신분증 정보를
+  제공할 필요는 없습니다.
+</p>
+
+<p>
+  미성년자가 참가하는 경우 보호자 또는 책임 있는
+  진행자가 입력 정보를 관리하고 참가자에게
+  적합한 게임 내용이 사용되도록 지도하시기 바랍니다.
+</p>
+
+<p>
+  실제 보호 요건은 앱의 대상 이용자층,
+  게시된 연령 설정, 콘텐츠 등급, 배포 지역,
+  Google Play 정책 및 관련 법령에 따라 달라집니다.
+</p>
+
+<h3>7.2 Google Play Age Signals API</h3>
+
+<p>
+  앱은 관련 법령 준수 및 연령에 적합한
+  앱 이용 환경 제공을 위해 Google Play
+  Age Signals API를 이용할 수 있습니다.
+</p>
+
+<p>
+  Google Play에서 제공하는 연령대,
+  연령 관련 상태 및 관련 신호는 해당 목적에
+  필요한 범위에서 기기 내부에서 처리합니다.
+</p>
+
+<p>
+  연령 신호의 제공 여부 및 내용은 이용 지역,
+  Google Play 계정 상태, 플랫폼 설정 및
+  적용 법령에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+  개발자는 연령 확인을 위해 정확한 생년월일,
+  주민등록번호, 신분증 또는 신분증 사진을
+  직접 요구하지 않습니다.
+</p>
+
+<p>
+  참가자 이름, 게임 행동, 역할 배정,
+  비밀 제시어 및 게임 결과를 분석하여
+  실제 이용자의 연령이나 신원을 추론하지 않습니다.
+</p>
+
+<h3>7.3 연령 확인 및 보호 조치</h3>
+
+<p>
+  앱은 관련 법령 및 플랫폼 요구사항에서
+  허용하는 범위에서 아동 및 미성년자를 보호하기
+  위한 연령 관련 보호 조치를 적용하도록
+  설계되었습니다.
+</p>
+
+<p>
+  이용자가 만 18세 미만으로 확인되거나
+  이용자의 연령을 확인할 수 없는 경우
+  다음 동작을 제한하도록 설계되었습니다.
+</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>
+  연령 확인이 진행 중이거나 필요한 연령 신호를
+  받을 수 없거나 확인 과정에서 오류가 발생하는
+  경우에도 필요한 보호 조치를 유지하도록
+  설계되었습니다.
+</p>
+
+<p>
+  연령 확인을 완료하지 않고 나중에 진행하기로
+  선택하는 경우에도 필요한 보호 조치가
+  계속 적용될 수 있습니다.
+</p>
+
+<p>
+  별도의 성인 여부 자체 확인 절차가 지원되는 경우
+  관련 법령 및 플랫폼 요구사항에서 허용하는
+  범위에서만 사용할 수 있으며 법적으로 요구되는
+  연령 검증 또는 보호자 승인을 대체하지 않습니다.
+</p>
+
+<p>
+  연령 확인이 요구되지 않는 이용 환경에서도
+  적용 법령, 플랫폼 요구사항 및 앱의 보호 설정에
+  따라 필요한 보호 조치를 적용합니다.
+</p>
+
+<p>
+  이러한 제한은 앱 코드에서 직접 수행하는
+  광고 SDK 초기화, 광고 요청 및 표시를 제한하기
+  위한 것입니다. SDK 자체 초기화 및 내부
+  네트워크 통신 여부는 실제 배포 버전의
+  기술적 구성에 따라 달라질 수 있습니다.
+</p>
+
+<div class="notice">
+<strong>광고 제한 시 기본 게임 기능 유지</strong>
+<p>
+  광고가 제공되지 않거나 제한되는 경우에도
+  관련 법령 및 플랫폼 이용 요건에서 허용하는
+  범위에서 다음 기본 기능을 이용할 수 있도록
+  설계되었습니다.
+</p>
+<ul>
+  <li>마피아 게임 역할 배정 및 게임 진행</li>
+  <li>라이어 게임 주제 및 비밀 제시어 관리</li>
+  <li>무작위 술래뽑기</li>
+  <li>참가자 명단 관리</li>
+  <li>라운드 및 게임 기록 관리</li>
+  <li>사용자 지정 주제 및 제시어</li>
+  <li>지원되는 게임 상태 복원 및 환경설정</li>
+</ul>
+</div>
+
+<h3>7.4 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals 정보 처리 원칙</strong>
+<p>
+  개발자는 Google Play Age Signals API를 통해
+  제공받은 연령 관련 정보를 관련 법령 준수 및
+  연령에 적합한 앱 이용 환경 제공을 위한 목적으로만
+  처리하며, 그 밖의 목적으로 사용하지 않습니다.
+</p>
+
+<p>
+  연령 신호는 광고 서비스의 입력값,
+  광고 타기팅 기준 또는 수익화 최적화 자료로
+  사용하지 않습니다.
+</p>
+
+<p>
+  연령 관련 보호 조치는 관련 법령 및 Google Play의
+  적용 가능한 요구사항에서 허용하는 범위에서만
+  수행합니다.
+</p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 사용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 배치, 광고 빈도 또는 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 참가자 명단, 게임 기록, 역할 또는 비밀 제시어와 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 이용하여 성격, 사회적 관계 또는 게임 능력을 상업적으로 추론하지 않습니다.</li>
+  <li>연령 정보를 이용하여 무작위 선정, 역할 배정, 제시어 선정 또는 게임 결과를 조작하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+</ul>
+
+<p>
+  연령 관련 정보의 처리는 법령 준수 및
+  연령에 적합한 보호 조치에 필요한 범위와
+  기간으로 제한합니다.
+</p>
+
+<h3>7.5 앱 이용자와 개별 게임 참가자의 구분</h3>
+
+<p>
+  Party Arena는 여러 참가자가 하나의 기기를
+  공유하여 이용할 수 있는 앱입니다.
+</p>
+
+<p>
+  Google Play에서 제공하는 연령 관련 신호는
+  해당 앱 이용 환경에 관한 정보이며 마피아 게임,
+  라이어 게임 또는 술래뽑기에 참가하는
+  모든 참가자의 실제 연령을 확인하거나
+  증명하는 것은 아닙니다.
+</p>
+
+<p>
+  개발자는 참가자 이름이나 게임 기록을 이용하여
+  개별 참가자의 연령 프로파일을 생성하지 않습니다.
+</p>
+
+<p>
+  Google Play Age Signals 정보는 무작위 역할 배정,
+  참가자 선정, 비밀 제시어 선정 또는 일반적인
+  게임 결과 알고리즘의 입력값으로 사용하지 않습니다.
+</p>
+
+<p>
+  참가자 이름이나 사용자 지정 주제에 특정 연령
+  또는 생년월일을 입력하더라도 이를 실제 이용자의
+  성인 여부 확인이나 연령 관련 보호 조치 해제의
+  근거로 사용하지 않습니다.
+</p>
+
+<h3>7.6 보호자·법정대리인 및 책임 있는 진행자</h3>
+
+<p>
+  보호자 또는 법정대리인은 Android 및
+  Google Play에서 지원하는 보호자 설정을
+  이용할 수 있습니다.
+</p>
+
+<p>
+  책임 있는 진행자는 아동의 실제 이름,
+  학교 정보, 연락처 또는 기타 불필요한
+  개인 식별 정보를 입력하지 않도록 주의해야 합니다.
+</p>
+
+<p>
+  미성년자가 성인의 기기를 함께 이용하는 경우
+  해당 성인 계정의 연령 확인 상태가 모든
+  게임 참가자가 성인임을 증명하는 것은 아닙니다.
+</p>
+
+<p>
+  아동 또는 미성년자의 개인정보가 부적절하게
+  처리되었다고 판단하는 경우 제10조의
+  개발자 연락처를 통해 문의할 수 있습니다.
+</p>
+
+<p>
+  개발자는 관련 법령 및 절차에 따라 필요한
+  보호 및 삭제 조치를 검토합니다.
+</p>
+
+<p>
+  Google Play 가족 정책이 적용되는 경우 광고 SDK,
+  광고 콘텐츠, 개인정보 처리 및 보호자 관련
+  요구사항을 별도로 준수해야 합니다.
+</p>
+
+<p>
+  연령 관련 보호 조치만으로 모든 가족 정책 및
+  콘텐츠 등급 요구사항이 충족되는 것은 아닙니다.
+</p>
+
+<p>
+  <a href="https://developer.android.com/google/play/age-signals/overview"
+     target="_blank" rel="noopener noreferrer">
+    Google Play Age Signals API 공식 문서
+  </a>
+</p>
+
+<h2 id="ko-international">8. 국외 정보 처리</h2>
+
+<p>
+  Unity, Meta, Google 및 관련 글로벌 서비스
+  제공업체는 이용자의 거주 국가 외부에서
+  광고 관련 정보 및 서비스 제공에 필요한
+  기술 정보를 처리하거나 보관할 수 있습니다.
+</p>
+
+<p>
+  해당 정보에는 광고 식별자, IP 주소,
+  기기 정보, 광고 상호작용 및 기술적 진단
+  정보 등이 포함될 수 있습니다.
+</p>
+
+<p>
+  구체적인 처리 국가, 이전 방식, 보관 기간
+  및 보호 조치는 실제 서비스 구성과 각
+  제공업체의 개인정보 보호 자료에 따라
+  달라질 수 있습니다.
+</p>
+
+<p>
+  개발자는 참가자 이름, 사용자 지정 주제,
+  비밀 제시어, 게임 기록 및 Google Play
+  Age Signals 정보를 자체 서버에 저장하기 위해
+  국외로 전송하지 않습니다.
+</p>
+
+<p>
+  관련 법령에서 국외 이전에 관한 별도의 고지,
+  동의 또는 보호 조치를 요구하는 경우
+  해당 요구사항이 적용됩니다.
+</p>
+
+<h2 id="ko-updates">9. 개인정보처리방침 변경</h2>
+
+<p>
+  본 개인정보처리방침은 다음 사항의 변경에 따라
+  개정될 수 있습니다.
+</p>
+
+<ul>
+  <li>게임 기능 및 참가자 관리 방식</li>
+  <li>로컬 게임 데이터 저장 및 삭제 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리 방식</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>앱 권한 및 제3자 서비스 구성</li>
+  <li>관련 개인정보 보호 법령 및 Google Play 정책</li>
+</ul>
+
+<p>
+  변경된 개인정보처리방침은 본 페이지에 게시하며
+  최종 수정일을 갱신합니다.
+</p>
+
+<p>
+  관련 법령에서 요구하는 경우 중요한 변경사항에
+  대한 추가 안내 또는 별도의 동의 절차를 제공합니다.
+</p>
+
+<p>
+  실제 개인정보 처리 방식, 앱 권한 또는
+  광고 SDK 구성이 변경되는 경우 Google Play
+  데이터 보안 공개 내용도 실제 앱 구성과
+  일치하도록 검토하고 갱신합니다.
+</p>
+
+<div class="service-box">
+<strong>개정 이력</strong>
+<p>최초 시행일: 2026년 10월 13일</p>
+<p><strong>최종 수정일: 2026년 12월 10일</strong></p>
+<p>
+  본 개정에서는 기존 Google AdMob에서
+  Unity LevelPlay 및 Meta Audience Network
+  구성으로의 전환, 보상형 광고 제거,
+  Google Play Age Signals API 및 참가자 개인정보
+  보호 강화에 관한 내용을 반영했습니다.
+</p>
+</div>
+
+<h2 id="ko-contact">10. 개발자 정보 및 문의</h2>
+
+<h3>10.1 개발자 연락처</h3>
+
+<div class="service-box">
+<p><strong>앱 이름:</strong> Party Arena(파티 아레나)</p>
+<p><strong>개발자:</strong> JCraft Studio</p>
+<p><strong>플랫폼:</strong> Google Play (Android)</p>
+<p><strong>패키지명:</strong> <code>com.jcraft.party_arena</code></p>
+<p>
+  <strong>개발자 연락처 및 개인정보 문의:</strong>
+  <a href="https://play.google.com/store/apps/details?id=com.jcraft.party_arena"
+     target="_blank" rel="noopener noreferrer">
+    Party Arena 공식 Google Play 스토어 등록정보
+  </a>
+</p>
+<p>
+  해당 앱 등록정보의 앱 지원 또는 개발자 연락처
+  항목에 게시된 연락 수단을 이용하시기 바랍니다.
+</p>
+</div>
+
+<p>
+  이용자는 지정된 개발자 연락처를 통해
+  개인정보 관련 문의, 데이터 삭제 요청,
+  앱 이용 문의 및 적용 법령에 따른
+  개인정보 보호 권리 행사 요청을 할 수 있습니다.
+</p>
+
+<p>
+  이용자가 문의 과정에서 자발적으로 제공하는
+  연락처, 문의 내용 및 첨부파일은 문의 대응과
+  관련 법적 의무 이행에 필요한 범위와
+  기간 동안 처리될 수 있습니다.
+</p>
+
+<p>
+  문의 과정에서 제공된 정보는 광고 타기팅,
+  상업적 프로파일링 또는 AI 모델 학습에
+  사용하지 않습니다.
+</p>
+
+<p>
+  문의 목적이 달성되어 더 이상 보유할 필요가
+  없는 정보는 관련 법령상 보존 의무가 있는
+  경우를 제외하고 적절하게 삭제합니다.
+</p>
+
+<div class="warning">
+<strong>문의 시 참가자 개인정보 보호</strong>
+<p>
+  실제 참가자 이름, 아동의 개인정보,
+  민감한 사용자 지정 주제, 사적인 대화 내용
+  또는 불필요한 개인정보가 포함된 스크린샷을
+  개발자에게 전송하지 않도록 주의하시기 바랍니다.
+</p>
+<p>
+  게임 오류를 설명할 때에는 가상의 참가자 이름,
+  일반적인 테스트 제시어 또는 개인정보가
+  제거된 스크린샷을 이용하는 것을 권장합니다.
+</p>
+</div>
+
+<h3>10.2 저작권 및 지식재산권</h3>
+
+<p>
+  앱의 독창적인 프로그램 코드, 사용자 인터페이스,
+  디자인, 그래픽, 아이콘 및 자체 제작 콘텐츠에
+  관한 권리는 JCraft Studio 또는 정당한
+  권리자에게 귀속됩니다.
+</p>
+
+<p>
+  개발자는 일반적으로 알려진 마피아 게임 규칙,
+  라이어 게임 개념, 무작위 선정 방식 또는
+  사용자가 입력한 참가자 명단과 사용자 지정
+  콘텐츠 자체에 대한 독점적 소유권을 주장하지 않습니다.
+</p>
+
+<p>
+  이용자는 사용자 지정 게임 내용을 생성하거나
+  공유할 때 관련 저작권, 개인정보 보호,
+  상표권 및 기타 법적 권리를 준수해야 합니다.
+</p>
+
+<p>
+  Android, Google Play, Unity, Unity LevelPlay,
+  Meta, Meta Audience Network 및 기타 제3자의
+  상표는 각 정당한 권리자에게 귀속됩니다.
+</p>
+
+<h3>10.3 앱의 성격 및 게임 결과</h3>
+
+<p>
+  Party Arena는 오락 및 단체 게임 진행을
+  지원하는 독립적인 유틸리티입니다.
+</p>
+
+<p>
+  마피아 게임, 라이어 게임 및 술래뽑기 결과는
+  오락 목적으로 제공됩니다.
+</p>
+
+<p>
+  참가자에게 배정된 역할, 게임 수행 결과
+  또는 선정된 제시어는 해당 참가자의 실제
+  정직성, 성격, 지능, 행동 성향 또는
+  기타 개인적 특성을 증명하지 않습니다.
+</p>
+
+<p>
+  본 앱은 전문적인 심리 평가, 거짓말 탐지,
+  징계 평가 또는 법적 효력이 있는
+  선정 결과를 제공하는 서비스가 아닙니다.
+</p>
+
+<p>
+  무작위 역할 배정 및 참가자 선정 기능은
+  암호학적 보안, 법적 규제를 받는 추첨
+  또는 독립적으로 검증된 무작위성이 필요한
+  중요한 선정 절차를 위한 기능이 아닙니다.
+</p>
+
+<p>
+  본 앱은 실제 금전 도박, 베팅,
+  상금 정산, 입금 또는 출금 서비스를
+  제공하지 않습니다.
+</p>
+
+<h3>10.4 이용자 책임 및 서비스의 한계</h3>
+
+<p>
+  참가자 및 책임 있는 진행자는 게임 기능을
+  적법하고 다른 사람을 존중하며 연령에
+  적합한 방식으로 이용하시기 바랍니다.
+</p>
+
+<p>
+  사용자 지정 주제 및 비밀 제시어는
+  이용자가 직접 생성할 수 있으며 해당 내용이
+  항상 개발자의 검토 또는 승인을 받은 것은 아닙니다.
+</p>
+
+<p>
+  이용자는 타인의 권리를 위법하게 침해하거나
+  불필요한 민감정보를 노출하는 내용을
+  입력하지 않도록 주의해야 합니다.
+</p>
+
+<p>
+  게임 기능, 저장 기록 및 게임 상태 복원은
+  기기 환경, 운영체제 제한, 저장소 오류,
+  앱 중단 또는 잘못된 설정 등의 영향을
+  받을 수 있습니다.
+</p>
+
+<p>
+  개발자는 모든 기기 및 이용 환경에서 앱이
+  중단 또는 오류 없이 동작하는 것을
+  보장하지 않습니다.
+</p>
+
+<p>
+  손해에 관한 책임은 적용 법령과 구체적인
+  발생 원인에 따라 판단됩니다.
+</p>
+
+<p>
+  본 개인정보처리방침은 관련 법령상 제한하거나
+  배제할 수 없는 개발자의 책임, 개인정보 보호 의무,
+  소비자의 권리 또는 기타 이용자의 권리를
+  제한하지 않습니다.
+</p>
+
+<p class="note">
+  대한민국의 관련 법령 및 앱이 제공되는 국가와
+  지역에서 강제적으로 적용되는 개인정보 보호법과
+  소비자 보호법이 적용될 수 있습니다.
+  개발자 연락처는 공식 앱 등록정보를 통해
+  최신 상태로 공개되어야 합니다.
+</p>
+
+<a class="top-link" href="#top">페이지 위로 이동</a>
+
+</article>
+</section>
+
+</main>
+
+<!-- ===================================== -->
+<!-- FOOTER                                -->
+<!-- ===================================== -->
+
+<footer>
+  <p><strong>JCraft Studio</strong></p>
+  <p>Party Arena · Privacy Policy / 개인정보처리방침</p>
+  <p>Original Effective Date / 최초 시행일: 2026-10-13</p>
+  <p>Last Updated / 최종 수정일: 2026-12-10</p>
+  <p>&copy; <span id="current-year">2026</span> JCraft Studio. All rights reserved.</p>
+</footer>
+
+<!-- ===================================== -->
+<!-- LANGUAGE SWITCHING                    -->
+<!-- ===================================== -->
+
+<script>
+(function () {
+  "use strict";
+
+  const languages = ["ko", "en"];
+
+  const sections = {
+    ko: document.getElementById("policy-ko"),
+    en: document.getElementById("policy-en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("button-ko"),
+    en: document.getElementById("button-en")
+  };
+
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash === "policy-ko" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash === "policy-en" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function getInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    const queryLanguage =
+      new URLSearchParams(window.location.search)
+        .get("lang");
+
+    if (languages.includes(queryLanguage)) {
+      return queryLanguage;
+    }
+
+    return (navigator.language || "en")
+      .toLowerCase()
+      .startsWith("ko") ? "ko" : "en";
+  }
+
+  function setLanguage(language) {
+    const selected = languages.includes(language)
+      ? language
+      : "en";
+
+    document.documentElement.lang = selected;
+
+    languages.forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.title = selected === "ko"
+      ? "개인정보처리방침 | Party Arena | JCraft Studio"
+      : "Privacy Policy | Party Arena | JCraft Studio";
+  }
+
+  function changeLanguage(language) {
+    setLanguage(language);
+
+    try {
+      const url = new URL(window.location.href);
+
+      url.searchParams.set("lang", language);
+      url.hash = "";
+
+      window.history.replaceState(null, "", url);
+    } catch (error) {
+      // Language switching remains available.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    if (!languageFromHash()) {
+      return;
+    }
+
+    let targetId = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (targetId === "ko" || targetId === "korean") {
+      targetId = "policy-ko";
+    }
+
+    if (targetId === "en" || targetId === "english") {
+      targetId = "policy-en";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.ko.addEventListener("click", function () {
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  window.addEventListener("hashchange", function () {
+    const language = languageFromHash();
+
+    if (language) {
+      setLanguage(language);
+      scrollToHashTarget();
+    }
+  });
+
+  window.addEventListener("popstate", function () {
+    setLanguage(getInitialLanguage());
+    scrollToHashTarget();
+  });
+
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+
+  setLanguage(getInitialLanguage());
+
+  document.getElementById("language-nav").hidden = false;
+
+  scrollToHashTarget();
+})();
+</script>
+
 </body>
 </html>
