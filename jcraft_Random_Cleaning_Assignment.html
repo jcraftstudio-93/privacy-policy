@@ -1,1061 +1,2214 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="index, follow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1f5f52">
+<meta name="description" content="Privacy Policy for Random Cleaning Assignment by JCraft Studio. Available in Korean and English.">
 
-  <title>Privacy Policy | 청소구역 랜덤 배정</title>
+<title>Privacy Policy | 청소구역 랜덤 배정 | JCraft Studio</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f5f8f7;
+  --surface: #ffffff;
+  --text: #26332f;
+  --sub: #485c55;
+  --muted: #66736f;
+  --line: #e3eae7;
+  --accent: #236453;
+  --heading: #1f5f52;
+  --notice: #f0f6f4;
+  --notice-line: #cce5dc;
+  --warning: #fff8e8;
+  --warning-line: #ebd6a5;
+  --warning-text: #80591c;
+  --soft: #f8fbfa;
+  --shadow: 0 6px 24px rgba(0,0,0,.04);
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101915;
+    --surface: #19251f;
+    --text: #e5eee9;
+    --sub: #c0d1c7;
+    --muted: #9cadA3;
+    --line: #34483e;
+    --accent: #91ddbf;
+    --heading: #a5e8cd;
+    --notice: #203b30;
+    --notice-line: #3d6554;
+    --warning: #352d1e;
+    --warning-line: #796039;
+    --warning-text: #f5d58c;
+    --soft: #223129;
+    --shadow: none;
+  }
+}
 
-    body {
-      margin: 0;
-      padding: 0;
-      background: #f5f8f7;
-      color: #26332f;
-      font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        "Noto Sans KR",
-        Arial,
-        sans-serif;
-      line-height: 1.7;
-      overflow-wrap: break-word;
-    }
+* { box-sizing: border-box; }
 
-    .container {
-      width: min(920px, calc(100% - 32px));
-      margin: 40px auto;
-      background: #ffffff;
-      border: 1px solid #e3eae7;
-      border-radius: 20px;
-      padding: 40px;
-      box-shadow:
-        0 6px 24px rgba(0, 0, 0, 0.04);
-    }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
 
-    h1 {
-      margin-top: 0;
-      margin-bottom: 8px;
-      color: #1f5f52;
-      font-size: 30px;
-      line-height: 1.35;
-    }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system,BlinkMacSystemFont,
+    "Segoe UI","Noto Sans KR","Malgun Gothic",Arial,sans-serif;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
 
-    h2 {
-      margin-top: 34px;
-      margin-bottom: 12px;
-      color: #2e7d6b;
-      font-size: 21px;
-    }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
 
-    p {
-      margin: 10px 0;
-    }
+.topbar-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
-    ul {
-      padding-left: 24px;
-    }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 800;
+}
 
-    li {
-      margin: 7px 0;
-    }
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #236453;
+  color: #fff;
+  font-size: 23px;
+}
 
-    a {
-      color: #236453;
-      overflow-wrap: anywhere;
-    }
+.brand small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+}
 
-    .app-name {
-      margin-top: 0;
-      color: #66736f;
-      font-size: 15px;
-    }
+.language-nav {
+  display: flex;
+  gap: 5px;
+  padding: 4px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
 
-    .language-nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 24px 0 30px;
-    }
+.language-nav a {
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 9px;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
 
-    .language-nav a {
-      display: inline-block;
-      padding: 8px 14px;
-      background: #e8f3ef;
-      color: #236453;
-      border-radius: 20px;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-    }
+.language-nav a[aria-current="true"] {
+  background: #236453;
+  color: #fff;
+}
 
-    .language-nav a:hover {
-      background: #d5eae2;
-    }
+a:focus-visible {
+  outline: 3px solid #e6b649;
+  outline-offset: 3px;
+}
 
-    .notice {
-      margin: 20px 0;
-      padding: 16px 18px;
-      background: #f0f6f4;
-      border-radius: 14px;
-    }
+.container {
+  width: min(920px,calc(100% - 32px));
+  margin: 26px auto 48px;
+}
 
-    .notice p:first-child {
-      margin-top: 0;
-    }
+.hero {
+  padding: 30px;
+  margin-bottom: 18px;
+  background: linear-gradient(135deg,#17483c,#236453,#398b74);
+  color: #fff;
+  border-radius: 22px;
+  box-shadow: 0 14px 30px rgba(31,95,82,.12);
+}
 
-    .notice p:last-child {
-      margin-bottom: 0;
-    }
+.hero-icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  background: rgba(255,255,255,.15);
+  border: 1px solid rgba(255,255,255,.25);
+  font-size: 32px;
+}
 
-    .divider {
-      height: 1px;
-      margin: 50px 0;
-      background: #e3eae7;
-    }
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(26px,5vw,34px);
+  line-height: 1.35;
+}
 
-    .updated {
-      margin-top: 36px;
-      color: #7b8783;
-      font-size: 13px;
-    }
+.hero p {
+  margin: 5px 0;
+  color: #e5f4ed;
+  font-size: 14px;
+}
 
-    footer {
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid #e3eae7;
-      color: #7b8783;
-      font-size: 13px;
-      text-align: center;
-    }
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
 
-    @media (max-width: 600px) {
-      .container {
-        width: 100%;
-        margin: 0;
-        padding: 28px 20px;
-        border: 0;
-        border-radius: 0;
-        box-shadow: none;
-      }
+.meta {
+  padding: 7px 12px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 20px;
+  background: rgba(255,255,255,.12);
+  font-size: 12px;
+  font-weight: 700;
+}
 
-      h1 {
-        font-size: 26px;
-      }
+.document {
+  padding: clamp(22px,5vw,40px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
 
-      h2 {
-        font-size: 19px;
-      }
-    }
-  </style>
+.policy + .policy { margin-top: 32px; }
+
+h2 {
+  margin: 34px 0 14px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line);
+  color: var(--heading);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+h3 {
+  margin: 22px 0 10px;
+  color: var(--heading);
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+p,li {
+  color: var(--sub);
+  font-size: 15px;
+}
+
+p { margin: 10px 0; }
+ul,ol { margin: 10px 0 16px; padding-left: 24px; }
+li { margin-bottom: 7px; }
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.notice,.warning,.service-box {
+  margin: 18px 0;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.notice {
+  background: var(--notice);
+  border-color: var(--notice-line);
+  border-left: 4px solid var(--accent);
+}
+
+.warning {
+  background: var(--warning);
+  border-color: var(--warning-line);
+  border-left: 4px solid #dfaa3d;
+}
+
+.warning p,.warning li,.warning strong {
+  color: var(--warning-text);
+}
+
+.service-box { background: var(--soft); }
+
+.notice > strong,
+.warning > strong,
+.service-box > strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
+
+.toc {
+  padding: 16px 0;
+  margin: 24px 0;
+  border-block: 1px solid var(--line);
+}
+
+.toc ol {
+  columns: 2;
+  column-gap: 30px;
+}
+
+.toc li {
+  break-inside: avoid;
+  font-size: 14px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 16px 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  min-width: 380px;
+  border-collapse: collapse;
+}
+
+th,td {
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+
+th {
+  background: var(--notice);
+  color: var(--heading);
+}
+
+td { color: var(--sub); }
+tr:last-child td { border-bottom: 0; }
+
+code {
+  padding: 2px 5px;
+  border-radius: 5px;
+  background: var(--soft);
+  font-family: ui-monospace,Consolas,monospace;
+  font-size: .9em;
+}
+
+.updated {
+  margin-top: 30px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+footer {
+  margin-top: 36px;
+  padding: 24px 10px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+footer p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+[hidden] { display: none !important; }
+
+@media (max-width:600px) {
+  .topbar-inner { padding: 10px 12px; }
+  .brand { font-size: 12px; }
+  .brand-icon { width: 33px; height: 33px; font-size: 19px; }
+  .language-nav a { font-size: 12px; padding: 8px 11px; }
+  .container { width: calc(100% - 20px); margin: 12px auto 28px; }
+  .hero,.document { padding: 22px 16px; border-radius: 15px; }
+  h2 { font-size: 19px; }
+  h3 { font-size: 16px; }
+  p,li { font-size: 14px; }
+  .toc ol { columns: 1; }
+  .notice,.warning,.service-box { padding: 13px; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --bg: #fff;
+    --surface: #fff;
+    --text: #111;
+    --sub: #333;
+    --muted: #555;
+    --line: #ddd;
+    --accent: #236453;
+    --heading: #1f5f52;
+    --notice: #f0f6f4;
+    --notice-line: #ddd;
+    --warning: #fff8e8;
+    --warning-line: #ddd;
+    --warning-text: #80591c;
+    --soft: #f6f6f6;
+  }
+
+  .topbar,.toc,.hero-icon,.top-link { display: none; }
+  .container { width: 100%; margin: 0; }
+  .hero,.document {
+    background: #fff;
+    color: #111;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+  }
+  .hero p,.meta { color: #333; }
+  .meta { padding: 2px; border: 0; }
+  h2,h3 { break-after: avoid; }
+  table { min-width: 0; }
+  th,td { font-size: 11px; padding: 8px; }
+}
+</style>
 </head>
 
-<body>
+<body id="top">
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true">🧹</div>
+      <div>
+        JCraft Studio
+        <small>Random Cleaning Assignment</small>
+      </div>
+    </div>
+
+    <nav class="language-nav" aria-label="Language selection / 언어 선택">
+      <a id="btn-ko" href="#ko" lang="ko">한국어</a>
+      <a id="btn-en" href="#en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
 
 <main class="container">
 
-  <!-- ========================================== -->
-  <!-- Korean Privacy Policy -->
-  <!-- ========================================== -->
-
-  <section id="ko" lang="ko">
-
-    <h1>개인정보처리방침</h1>
-
-    <p class="app-name">
-      청소구역 랜덤 배정
-    </p>
-
-    <nav class="language-nav"
-         aria-label="Language selection">
-      <a href="#ko">한국어</a>
-      <a href="#en">English</a>
-    </nav>
-
-    <p>
-      본 개인정보처리방침은 JCraft Studio가
-      제공하는 「청소구역 랜덤 배정」
-      애플리케이션(이하 "앱")에서
-      사용자 정보가 어떻게 처리되는지
-      설명합니다.
-    </p>
-
-    <p>
-      앱은 청소 담당자와 청소구역을 입력하고
-      무작위로 배정할 수 있는 기능을 제공하며,
-      사용자의 개인정보 보호를 중요하게 생각합니다.
-    </p>
-
-    <h2>1. 사용자가 입력하는 정보</h2>
-
-    <p>
-      사용자는 앱의 기능을 이용하기 위해
-      다음과 같은 정보를 직접 입력할 수 있습니다.
-    </p>
-
-    <ul>
-      <li>청소 담당자 이름 또는 별명</li>
-      <li>청소구역 이름</li>
-      <li>구역별 배정 인원</li>
-      <li>랜덤 배정에 필요한 기타 입력 정보</li>
-    </ul>
-
-    <p>
-      이러한 정보는 랜덤 배정 및 관련 기능을
-      제공하기 위한 목적으로 사용됩니다.
-    </p>
-
-    <p>
-      사용자는 실제 이름 대신 별명이나
-      식별하기 어려운 표현을 사용할 수 있습니다.
-    </p>
-
-    <p>
-      개발자는 앱의 기본 기능을 제공하기 위해
-      별도의 사용자 계정이나 자체 서버에
-      해당 입력 정보를 제출하도록 요구하지 않습니다.
-    </p>
-
-    <h2>2. 사용자 계정</h2>
-
-    <p>
-      앱은 별도의 회원가입이나 사용자 계정
-      생성을 요구하지 않습니다.
-    </p>
-
-    <p>
-      사용자는 계정을 생성하거나 로그인하지 않고
-      앱의 주요 기능을 이용할 수 있습니다.
-    </p>
-
-    <h2>3. 광고 서비스</h2>
-
-    <p>
-      앱은 무료 서비스 운영 및 유지 관리를 위해
-      Unity LevelPlay 광고 미디에이션 플랫폼과
-      Unity Ads 광고 서비스를 사용합니다.
-    </p>
-
-    <p>
-      앱에는 다음과 같은 광고 형식이
-      제공될 수 있습니다.
-    </p>
-
-    <ul>
-      <li>배너 광고</li>
-      <li>전면 광고</li>
-      <li>사용자가 선택하여 시청하는 보상형 광고</li>
-    </ul>
-
-    <p>
-      광고 제공 과정에서 Unity 및 관련 광고
-      서비스 제공업체는 광고 제공,
-      광고 성과 측정, 부정행위 방지 및
-      서비스 운영을 위해 필요한 정보를
-      처리할 수 있습니다.
-    </p>
-
-    <p>
-      광고 관련 데이터 처리는 사용자의
-      기기 설정, 개인정보 보호 선택,
-      적용되는 법률 및 광고 서비스 제공업체의
-      정책에 따라 달라질 수 있습니다.
-    </p>
-
-    <h2>4. 광고 관련 데이터 처리</h2>
-
-    <p>
-      Unity LevelPlay 및 Unity Ads를 통한
-      광고 제공 과정에서는 다음과 같은
-      정보가 처리될 수 있습니다.
-    </p>
-
-    <ul>
-      <li>
-        기기 정보 및 운영체제 관련 정보
-      </li>
-      <li>
-        광고 식별자(Android 광고 ID 등)
-      </li>
-      <li>
-        IP 주소 및 네트워크 연결 관련 정보
-      </li>
-      <li>
-        광고 요청 및 광고 노출 정보
-      </li>
-      <li>
-        광고 클릭 및 상호작용 정보
-      </li>
-      <li>
-        광고 성과 측정 및 부정행위 방지에
-        필요한 정보
-      </li>
-    </ul>
-
-    <p>
-      이러한 정보는 광고 제공 및 측정,
-      서비스 보안, 부정 사용 방지,
-      광고 서비스 개선 등의 목적으로
-      처리될 수 있습니다.
-    </p>
-
-    <p>
-      개발자는 앱의 랜덤 청소구역 배정 기능을
-      제공하기 위한 목적으로 사용자의
-      광고 식별자를 직접 수집하여
-      자체 사용자 프로필을 생성하지 않습니다.
-    </p>
-
-    <p>
-      광고 서비스 제공업체의 데이터 처리에 관한
-      자세한 사항은 아래 Unity의 공식
-      개인정보처리방침에서 확인할 수 있습니다.
-    </p>
-
-    <p>
-      <a
-        href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-        target="_blank"
-        rel="noopener noreferrer">
-        Unity 개인정보처리방침
-      </a>
-    </p>
-
-    <h2>5. 앱 내 데이터 저장</h2>
-
-    <p>
-      앱은 기능 제공 및 사용자 설정 유지를 위해
-      일부 정보를 사용자의 기기에
-      로컬로 저장할 수 있습니다.
-    </p>
-
-    <p>
-      저장되는 정보에는 앱 설정,
-      기능 사용에 필요한 데이터,
-      광고 관련 상태 정보 등이
-      포함될 수 있습니다.
-    </p>
-
-    <p>
-      예를 들어 보상형 광고 시청 완료 후
-      제공되는 일정 시간의 전면광고 면제
-      상태가 기기에 저장될 수 있습니다.
-    </p>
-
-    <p>
-      이러한 로컬 데이터는 앱의 기능과
-      사용자 설정을 유지하기 위한
-      목적으로 사용됩니다.
-    </p>
-
-    <h2>6. 데이터 공유</h2>
-
-    <p>
-      개발자는 사용자가 직접 입력한
-      청소 담당자 이름 또는 청소구역 정보를
-      판매하지 않습니다.
-    </p>
-
-    <p>
-      또한 앱의 기본 랜덤 배정 기능을
-      제공하기 위해 해당 입력 정보를
-      광고 서비스 제공업체에 의도적으로
-      전달하지 않습니다.
-    </p>
-
-    <p>
-      다만 앱에 포함된 Unity LevelPlay,
-      Unity Ads 및 관련 광고 서비스는
-      광고 제공에 필요한 기기 정보와
-      광고 관련 정보를 처리하거나
-      관련 업체와 공유할 수 있습니다.
-    </p>
-
-    <p>
-      이러한 제3자 데이터 처리는
-      해당 서비스 제공업체의 개인정보처리방침
-      및 적용 법률에 따릅니다.
-    </p>
-
-    <h2>7. 데이터 보관 및 삭제</h2>
-
-    <p>
-      앱에 로컬로 저장되는 정보는
-      앱의 기능 제공 및 설정 유지를 위해
-      필요한 기간 동안 사용자의 기기에
-      보관될 수 있습니다.
-    </p>
-
-    <p>
-      사용자는 앱에서 제공하는 삭제 기능을
-      이용하거나 기기의 앱 데이터 삭제 기능을
-      통해 관련 로컬 데이터를 삭제할 수 있습니다.
-    </p>
-
-    <p>
-      앱을 제거하면 일반적으로 기기에 저장된
-      앱 전용 로컬 데이터가 삭제됩니다.
-      단, 기기의 백업 및 복원 설정에 따라
-      일부 데이터가 복원될 수 있습니다.
-    </p>
-
-    <p>
-      Unity 및 기타 제3자 서비스 제공업체가
-      처리하는 데이터의 보관 및 삭제는
-      해당 업체의 정책에 따릅니다.
-    </p>
-
-    <h2>8. 개인정보 보호 및 광고 설정</h2>
-
-    <p>
-      사용자는 Android 기기에서 제공하는
-      개인정보 보호 및 광고 관련 설정을 통해
-      광고 식별자와 관련된 선택 사항을
-      관리할 수 있습니다.
-    </p>
-
-    <p>
-      기기 및 운영체제 버전에 따라
-      광고 ID를 재설정하거나 삭제하는
-      기능 등이 제공될 수 있습니다.
-    </p>
-
-    <p>
-      Unity Ads 광고에서 개인정보 관련
-      선택 기능이 제공되는 경우
-      해당 기능을 통해 개인정보 설정을
-      확인하거나 변경할 수 있습니다.
-    </p>
-
-    <p>
-      개인정보 관련 선택권의 제공 범위는
-      사용자의 국가, 기기 및 적용 법률에
-      따라 달라질 수 있습니다.
-    </p>
-
-    <h2>9. 데이터 보안</h2>
-
-    <p>
-      개발자는 앱에서 처리되는 정보를
-      보호하기 위해 합리적인 범위에서
-      적절한 기술적 및 관리적 조치를
-      유지하도록 노력합니다.
-    </p>
-
-    <p>
-      다만 인터넷 통신 또는 전자적 저장 방식의
-      특성상 어떠한 방법도 절대적인 보안을
-      보장할 수는 없습니다.
-    </p>
-
-    <h2>10. 제3자 서비스</h2>
-
-    <p>
-      앱은 서비스 운영 및 광고 제공을 위해
-      다음과 같은 제3자 서비스를
-      사용할 수 있습니다.
-    </p>
-
-    <ul>
-      <li>
-        Unity LevelPlay
-        (광고 미디에이션)
-      </li>
-      <li>
-        Unity Ads
-        (광고 제공)
-      </li>
-      <li>
-        Google Play 및 관련 Google 서비스
-        (앱 배포 및 플랫폼 서비스)
-      </li>
-    </ul>
-
-    <p>
-      제3자 서비스의 개인정보 처리 방식은
-      각 서비스 제공업체의 정책에 따릅니다.
-    </p>
-
-    <p>
-      <strong>Unity 공식 개인정보처리방침</strong>
-    </p>
-
-    <p>
-      <a
-        href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-        target="_blank"
-        rel="noopener noreferrer">
-        https://unity.com/legal/game-player-and-app-user-privacy-policy
-      </a>
-    </p>
-
-    <p>
-      <strong>Google 개인정보처리방침</strong>
-    </p>
-
-    <p>
-      <a
-        href="https://policies.google.com/privacy"
-        target="_blank"
-        rel="noopener noreferrer">
-        https://policies.google.com/privacy
-      </a>
-    </p>
-
-    <h2>11. 외부 링크</h2>
-
-    <p>
-      앱은 Google Play 또는 외부 페이지로
-      연결되는 링크를 제공할 수 있습니다.
-    </p>
-
-    <p>
-      외부 사이트나 서비스의 콘텐츠 및
-      개인정보 처리 방식은 해당 서비스
-      제공업체의 정책에 따릅니다.
-    </p>
-
-    <p>
-      사용자는 외부 서비스를 이용하기 전에
-      해당 서비스의 개인정보처리방침을
-      확인할 수 있습니다.
-    </p>
-
-    <h2>12. 아동의 개인정보 보호</h2>
-
-    <p>
-      앱은 일반 사용자를 위한
-      청소구역 랜덤 배정 도구이며,
-      아동의 개인정보를 의도적으로
-      수집하기 위한 서비스가 아닙니다.
-    </p>
-
-    <p>
-      사용자는 다른 사람의 실명이나
-      민감한 개인정보 대신 별명 등의
-      표현을 사용할 것을 권장합니다.
-    </p>
-
-    <h2>13. 개인정보처리방침 변경</h2>
-
-    <p>
-      앱 기능, 광고 서비스,
-      제3자 서비스 또는 관련 정책의
-      변경에 따라 본 개인정보처리방침이
-      변경될 수 있습니다.
-    </p>
-
-    <p>
-      중요한 변경사항이 발생하는 경우
-      본 페이지를 업데이트하여
-      변경된 내용을 안내합니다.
-    </p>
-
-    <h2>14. 개발자 정보 및 문의</h2>
-
-    <div class="notice">
-
-      <p>
-        <strong>개발자: JCraft Studio</strong>
-      </p>
-
-      <p>
-        최신 개발자 정보 및 연락처는
-        Google Play 스토어에 게시된
-        본 앱의 등록정보에 있는
-        개발자 연락처를 참고해 주세요.
-      </p>
-
-      <p>
-        개인정보 및 앱 관련 문의는
-        Google Play 스토어 등록정보에
-        표시된 개발자 연락처를 통해
-        문의할 수 있습니다.
-      </p>
-
-    </div>
-
-    <p class="updated">
-      시행일: 2026년 11월 9일<br>
-      최종 수정일: 2026년 11월 9일
-    </p>
-
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- ========================================== -->
-  <!-- English Privacy Policy -->
-  <!-- ========================================== -->
-
-  <section id="en" lang="en">
-
-    <h1>Privacy Policy</h1>
-
-    <p class="app-name">
-      Random Cleaning Assignment
-    </p>
-
-    <nav class="language-nav"
-         aria-label="Language selection">
-      <a href="#ko">한국어</a>
-      <a href="#en">English</a>
-    </nav>
-
-    <p>
-      This Privacy Policy explains how information
-      is handled by the Random Cleaning Assignment
-      application ("the App") provided by
-      JCraft Studio.
-    </p>
-
-    <p>
-      The App provides tools for entering people
-      and cleaning areas and assigning them randomly.
-      We value the privacy of our users.
-    </p>
-
-    <h2>1. Information Entered by Users</h2>
-
-    <p>
-      Users may enter information such as:
-    </p>
-
-    <ul>
-      <li>Participant names or nicknames</li>
-      <li>Cleaning area names</li>
-      <li>Number of people assigned to each area</li>
-      <li>
-        Other information required for
-        random assignment
-      </li>
-    </ul>
-
-    <p>
-      This information is used to provide
-      random assignment and related functionality
-      within the App.
-    </p>
-
-    <p>
-      Users may use nicknames, aliases,
-      or other non-identifying labels
-      instead of real names.
-    </p>
-
-    <p>
-      The developer does not require users
-      to submit this information to a separate
-      user account or developer-operated server
-      to use the App's core functionality.
-    </p>
-
-    <h2>2. User Accounts</h2>
-
-    <p>
-      The App does not require users
-      to register or create an account.
-    </p>
-
-    <p>
-      Users can access the App's core features
-      without creating an account or logging in.
-    </p>
-
-    <h2>3. Advertising Services</h2>
-
-    <p>
-      The App uses Unity LevelPlay,
-      an advertising mediation platform,
-      and Unity Ads to support the operation
-      and maintenance of the free service.
-    </p>
-
-    <p>
-      The App may display the following
-      advertising formats:
-    </p>
-
-    <ul>
-      <li>Banner advertisements</li>
-      <li>Interstitial advertisements</li>
-      <li>
-        Optional rewarded advertisements
-        initiated by the user
-      </li>
-    </ul>
-
-    <p>
-      Unity and related advertising service
-      providers may process information
-      necessary for delivering advertisements,
-      measuring advertising performance,
-      preventing fraud, and operating
-      advertising services.
-    </p>
-
-    <p>
-      Such processing may vary depending on
-      the user's device settings,
-      privacy choices, applicable laws,
-      and the policies of the relevant providers.
-    </p>
-
-    <h2>4. Advertising Data Processing</h2>
-
-    <p>
-      When advertisements are delivered through
-      Unity LevelPlay and Unity Ads,
-      the following information may be processed:
-    </p>
-
-    <ul>
-      <li>
-        Device and operating system information
-      </li>
-      <li>
-        Advertising identifiers,
-        including Android Advertising ID
-      </li>
-      <li>
-        IP addresses and network-related information
-      </li>
-      <li>
-        Advertising requests and impressions
-      </li>
-      <li>
-        Advertisement clicks and interactions
-      </li>
-      <li>
-        Information needed for advertising
-        measurement and fraud prevention
-      </li>
-    </ul>
-
-    <p>
-      This information may be used for
-      delivering and measuring advertisements,
-      maintaining service security,
-      preventing fraudulent activity,
-      and improving advertising services.
-    </p>
-
-    <p>
-      The developer does not directly collect
-      advertising identifiers to create
-      its own user profiles for the App's
-      core random cleaning assignment feature.
-    </p>
-
-    <p>
-      For further information about
-      advertising-related data processing,
-      please refer to Unity's official
-      privacy policy.
-    </p>
-
-    <p>
-      <a
-        href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-        target="_blank"
-        rel="noopener noreferrer">
-        Unity Game Player and App User Privacy Policy
-      </a>
-    </p>
-
-    <h2>5. Data Stored on the Device</h2>
-
-    <p>
-      The App may store certain information
-      locally on the user's device
-      to provide functionality and
-      maintain user settings.
-    </p>
-
-    <p>
-      Such information may include
-      App settings, data required for
-      certain features, and advertising-related
-      status information.
-    </p>
-
-    <p>
-      For example, the temporary
-      interstitial-ad-free period
-      granted after completing a rewarded
-      advertisement may be stored locally.
-    </p>
-
-    <p>
-      Local data is used to maintain
-      App functionality and user preferences.
-    </p>
-
-    <h2>6. Data Sharing</h2>
-
-    <p>
-      The developer does not sell
-      participant names or cleaning area
-      information directly entered
-      by users into the App.
-    </p>
-
-    <p>
-      The developer does not intentionally
-      transmit this input information
-      to advertising service providers
-      for the App's core random assignment
-      functionality.
-    </p>
-
-    <p>
-      However, Unity LevelPlay,
-      Unity Ads, and related advertising
-      services may process or share
-      device information and advertising-related
-      information necessary to provide
-      their services.
-    </p>
-
-    <p>
-      Such third-party data processing
-      is governed by the applicable privacy
-      policies and laws.
-    </p>
-
-    <h2>7. Data Retention and Deletion</h2>
-
-    <p>
-      Data stored locally by the App
-      may remain on the user's device
-      as long as necessary to provide
-      functionality and maintain settings.
-    </p>
-
-    <p>
-      Users may delete relevant local data
-      through available in-app deletion
-      features or their device's
-      application data clearing options.
-    </p>
-
-    <p>
-      Uninstalling the App generally removes
-      App-specific local data from the device.
-      However, some data may be restored
-      depending on device backup and
-      restoration settings.
-    </p>
-
-    <p>
-      Information processed by Unity
-      or other third-party service providers
-      is retained and deleted according
-      to their respective policies.
-    </p>
-
-    <h2>8. Privacy and Advertising Choices</h2>
-
-    <p>
-      Users may manage certain
-      advertising-related privacy choices
-      through the privacy and advertising
-      settings available on their
-      Android devices.
-    </p>
-
-    <p>
-      Depending on the device and operating
-      system version, users may be able
-      to reset or delete their
-      advertising identifier.
-    </p>
-
-    <p>
-      Where privacy controls are available
-      within Unity Ads advertisements,
-      users may review or modify
-      applicable privacy choices.
-    </p>
-
-    <p>
-      The availability of privacy controls
-      may depend on the user's location,
-      device, and applicable laws.
-    </p>
-
-    <h2>9. Data Security</h2>
-
-    <p>
-      The developer seeks to maintain
-      reasonable technical and administrative
-      measures to protect information
-      processed through the App.
-    </p>
-
-    <p>
-      However, no method of electronic
-      storage or transmission can
-      guarantee absolute security.
-    </p>
-
-    <h2>10. Third-Party Services</h2>
-
-    <p>
-      The App may use the following
-      third-party services:
-    </p>
-
-    <ul>
-      <li>
-        Unity LevelPlay
-        (advertising mediation)
-      </li>
-      <li>
-        Unity Ads
-        (advertisement delivery)
-      </li>
-      <li>
-        Google Play and related Google services
-        (application distribution
-        and platform services)
-      </li>
-    </ul>
-
-    <p>
-      Information processed by these
-      services is subject to their
-      respective privacy policies.
-    </p>
-
-    <p>
-      <strong>Unity Privacy Policy</strong>
-    </p>
-
-    <p>
-      <a
-        href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-        target="_blank"
-        rel="noopener noreferrer">
-        https://unity.com/legal/game-player-and-app-user-privacy-policy
-      </a>
-    </p>
-
-    <p>
-      <strong>Google Privacy Policy</strong>
-    </p>
-
-    <p>
-      <a
-        href="https://policies.google.com/privacy"
-        target="_blank"
-        rel="noopener noreferrer">
-        https://policies.google.com/privacy
-      </a>
-    </p>
-
-    <h2>11. External Links</h2>
-
-    <p>
-      The App may provide links to
-      Google Play or external webpages.
-    </p>
-
-    <p>
-      External websites and services
-      are governed by the privacy policies
-      and practices of their
-      respective providers.
-    </p>
-
-    <p>
-      Users are encouraged to review
-      the applicable privacy policies
-      before using external services.
-    </p>
-
-    <h2>12. Children's Privacy</h2>
-
-    <p>
-      The App is a general-purpose
-      random cleaning assignment tool
-      and is not designed to intentionally
-      collect personal information
-      from children.
-    </p>
-
-    <p>
-      Users are encouraged to use
-      nicknames or other non-identifying
-      labels instead of real names
-      or sensitive personal information.
-    </p>
-
-    <h2>13. Changes to This Privacy Policy</h2>
-
-    <p>
-      This Privacy Policy may be updated
-      when App functionality,
-      advertising services,
-      third-party services,
-      or applicable requirements change.
-    </p>
-
-    <p>
-      Material changes will be reflected
-      on this page by publishing
-      an updated version of the policy.
-    </p>
-
-    <h2>14. Developer Information and Contact</h2>
-
-    <div class="notice">
-
-      <p>
-        <strong>Developer: JCraft Studio</strong>
-      </p>
-
-      <p>
-        For the most current developer
-        information and contact details,
-        please refer to the Developer Contact
-        section of this App's listing
-        on Google Play.
-      </p>
-
-      <p>
-        Privacy-related and App-related
-        inquiries may be submitted using
-        the developer contact information
-        displayed on the Google Play
-        Store listing.
-      </p>
-
-    </div>
-
-    <p class="updated">
-      Effective date: November 9, 2026<br>
-      Last updated: November 9, 2026
-    </p>
-
-  </section>
-
-  <footer>
-    © 2026 JCraft Studio. All rights reserved.
-  </footer>
+<!-- ======================================== -->
+<!-- KOREAN PRIVACY POLICY                    -->
+<!-- ======================================== -->
+
+<section id="ko" class="policy" lang="ko"
+         aria-label="한국어 개인정보처리방침">
+
+<header class="hero">
+  <div class="hero-icon" aria-hidden="true">🧹</div>
+  <h1>개인정보처리방침</h1>
+  <p><strong>청소구역 랜덤 배정</strong></p>
+  <p>Random Cleaning Assignment · JCraft Studio</p>
+
+  <div class="meta-row">
+    <span class="meta">최초 시행일: 2026-11-09</span>
+    <span class="meta">최종 수정일: 2026-12-10</span>
+  </div>
+</header>
+
+<article class="document">
+
+<p>본 개인정보처리방침은 JCraft Studio(이하 "개발자")가 제공하는 「청소구역 랜덤 배정」 애플리케이션(이하 "앱")에서 이용자의 정보가 어떻게 처리되는지 설명합니다.</p>
+
+<p>본 앱은 청소 담당자와 청소구역 및 구역별 배정 인원을 입력하여 무작위로 청소 담당자를 배정할 수 있도록 지원하는 일반적인 유틸리티입니다.</p>
+
+<p>개발자는 이용자의 개인정보 보호를 중요하게 생각하며 로컬 데이터 처리, 제3자 광고 서비스, 연령 관련 보호 조치 및 이용자의 개인정보 보호 권리에 관한 정보를 투명하게 제공하고자 합니다.</p>
+
+<div class="notice">
+<strong>개인정보 처리 핵심 안내</strong>
+<ul>
+  <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+  <li>청소 담당자 이름, 별명 및 청소구역 정보는 기본적으로 기기 내부에서 처리합니다.</li>
+  <li>구역별 배정 인원 및 무작위 배정 결과는 앱 기능 제공을 위해 처리합니다.</li>
+  <li>사용자 입력 정보를 개발자 운영 서버로 자동 업로드하지 않습니다.</li>
+  <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 사용합니다.</li>
+  <li>배너 및 전면광고를 사용하며 보상형 광고를 제공하지 않습니다.</li>
+  <li>전면광고는 최소 3분의 표시 간격을 적용하도록 설계되었습니다.</li>
+  <li>청소 담당자 정보 및 배정 결과를 광고 타기팅이나 AI 모델 학습에 사용하지 않습니다.</li>
+  <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+</ul>
+</div>
+
+<div class="warning">
+<strong>학교·직장·단체 활동에서의 개인정보 보호</strong>
+<p>다른 사람의 개인정보를 입력하는 경우 적법한 처리 권한을 확인하고 필요한 최소한의 정보만 입력하시기 바랍니다.</p>
+<p>실제 이름 대신 별명, 번호 또는 임의의 식별자를 사용하는 것을 권장합니다. 주민등록번호, 연락처, 주소, 건강정보 및 기타 불필요한 민감정보는 입력하지 마시기 바랍니다.</p>
+</div>
+
+<nav class="toc" aria-label="목차">
+<strong>목차</strong>
+<ol>
+  <li><a href="#ko-1">사용자가 입력하는 정보</a></li>
+  <li><a href="#ko-2">사용자 계정</a></li>
+  <li><a href="#ko-3">광고 서비스</a></li>
+  <li><a href="#ko-4">광고 관련 데이터 처리</a></li>
+  <li><a href="#ko-5">앱 내 데이터 저장</a></li>
+  <li><a href="#ko-6">데이터 공유 및 국외 처리</a></li>
+  <li><a href="#ko-7">데이터 보관 및 삭제</a></li>
+  <li><a href="#ko-8">개인정보 보호 및 광고 설정</a></li>
+  <li><a href="#ko-9">데이터 보안</a></li>
+  <li><a href="#ko-10">제3자 서비스</a></li>
+  <li><a href="#ko-11">외부 링크</a></li>
+  <li><a href="#ko-12">아동 및 연령 정보 보호</a></li>
+  <li><a href="#ko-13">개인정보처리방침 변경</a></li>
+  <li><a href="#ko-14">개발자 정보 및 문의</a></li>
+</ol>
+</nav>
+
+<h2 id="ko-1">1. 사용자가 입력하는 정보</h2>
+
+<h3>1.1 사용자 입력 정보</h3>
+
+<p>사용자는 앱의 랜덤 청소구역 배정 기능을 이용하기 위해 다음 정보를 직접 입력할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="사용자 정보 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>청소 담당자 이름 또는 별명</td>
+  <td>배정 대상자 구분</td>
+  <td>기기 내부 처리</td>
+</tr>
+<tr>
+  <td>청소구역 이름</td>
+  <td>배정 대상 구역 구성</td>
+  <td>기기 내부 처리</td>
+</tr>
+<tr>
+  <td>구역별 배정 인원</td>
+  <td>배정 인원수 설정</td>
+  <td>기기 내부 처리</td>
+</tr>
+<tr>
+  <td>기타 배정 조건</td>
+  <td>랜덤 배정 기능 제공</td>
+  <td>기기 내부 처리</td>
+</tr>
+<tr>
+  <td>청소구역 배정 결과</td>
+  <td>생성된 결과 표시 및 관리</td>
+  <td>기기 내부 처리</td>
+</tr>
+<tr>
+  <td>앱 환경설정</td>
+  <td>이용자 설정 유지</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>광고 표시 시각 및 상태</td>
+  <td>광고 빈도 관리</td>
+  <td>필요한 로컬 처리</td>
+</tr>
+<tr>
+  <td>연령 관련 정보</td>
+  <td>법령 준수 및 연령 보호</td>
+  <td>필요한 범위의 로컬 처리</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>위 정보는 앱에서 지원하는 기능 및 실제 이용 방식에 따라 처리되거나 저장될 수 있습니다.</p>
+
+<p>개발자는 기본적인 랜덤 배정 기능을 제공하기 위해 사용자 입력 정보를 별도의 개발자 운영 서버에 제출하도록 요구하지 않습니다.</p>
+
+<h3>1.2 개발자가 직접 요구하지 않는 정보</h3>
+
+<p>기본적인 청소구역 랜덤 배정 기능을 이용하기 위해 다음 정보를 개발자에게 제공할 필요는 없습니다.</p>
+
+<ul>
+  <li>이용자의 법적 성명 및 개인 연락처</li>
+  <li>이메일 주소 및 전화번호</li>
+  <li>거주지 주소 및 정확한 GPS 위치정보</li>
+  <li>주민등록번호 및 정부 발급 신분증</li>
+  <li>학교 학생증 또는 직장 사원증 정보</li>
+  <li>금융 계좌 및 결제정보</li>
+  <li>연락처 목록 및 생체인식 정보</li>
+</ul>
+
+<p>다만 이용자가 청소 담당자 이름, 청소구역 이름 또는 기타 자유 입력 항목에 개인정보를 직접 입력하는 경우 해당 정보가 로컬 데이터에 포함될 수 있습니다.</p>
+
+<h3>1.3 정보 이용 목적</h3>
+
+<ul>
+  <li>청소 담당자 및 청소구역 구성</li>
+  <li>구역별 배정 인원 설정</li>
+  <li>무작위 청소구역 배정 및 결과 표시</li>
+  <li>앱 기능 및 이용자 환경설정 유지</li>
+  <li>배너 및 전면광고 제공</li>
+  <li>광고 표시 간격 및 일반적인 광고 성과 관리</li>
+  <li>서비스 안정성 유지 및 부정행위 방지</li>
+  <li>관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공</li>
+</ul>
+
+<p>모든 정보가 위의 모든 목적으로 사용되는 것은 아닙니다. 사용자 입력 정보, 광고 관련 기술 정보 및 연령 관련 정보는 각각의 처리 목적에 따라 구분합니다.</p>
+
+<h3>1.4 사용자 입력 정보의 목적 외 사용 제한</h3>
+
+<div class="notice">
+<strong>청소 담당자 및 배정 데이터 보호 원칙</strong>
+<ul>
+  <li>청소 담당자 이름 및 명단을 광고 SDK에 직접 전달하지 않습니다.</li>
+  <li>청소구역 이름 및 구역별 배정 인원을 광고 타기팅에 사용하지 않습니다.</li>
+  <li>청소구역 배정 결과를 광고 네트워크에 직접 제공하지 않습니다.</li>
+  <li>사용자 입력 정보를 이용한 상업적 사용자 프로파일링을 수행하지 않습니다.</li>
+  <li>청소 담당자의 업무 능력, 성실도, 학업 성취도 또는 행동 성향을 상업적으로 평가하지 않습니다.</li>
+  <li>학교, 직장 및 단체의 구성원 정보를 광고 목적으로 분석하지 않습니다.</li>
+  <li>사용자 입력 정보 및 배정 데이터를 판매하거나 임대하지 않습니다.</li>
+  <li>사용자 입력 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>Google Play Age Signals 정보와 청소 담당자 정보 또는 배정 결과를 결합하여 상업적으로 분석하지 않습니다.</li>
+</ul>
+</div>
+
+<p>개발자는 일반적인 집계 광고 성과 및 수익 보고서를 확인할 수 있으나 이를 개별 청소 담당자의 이름, 청소구역 배정 결과 또는 연령 정보와 결합하여 분석하지 않습니다.</p>
+
+<h2 id="ko-2">2. 사용자 계정</h2>
+
+<p>본 앱은 별도의 회원가입이나 사용자 계정 생성을 요구하지 않습니다.</p>
+
+<p>이용자는 계정을 생성하거나 로그인하지 않고 기본적인 청소구역 랜덤 배정 기능을 이용할 수 있습니다.</p>
+
+<p>개발자는 사용자 입력 정보를 수집하거나 저장하기 위한 별도의 회원 계정 서버 또는 사용자 데이터베이스를 운영하지 않습니다.</p>
+
+<p>별도의 개발자 운영 계정이 생성되지 않으므로 독립적인 계정 삭제 절차를 제공하지 않습니다.</p>
+
+<p>Google Play 계정 및 관련 플랫폼 기능은 Google에서 별도로 운영하며 개발자가 운영하는 사용자 계정과 구분됩니다.</p>
+
+<h2 id="ko-3">3. 광고 서비스</h2>
+
+<p>본 앱의 최신 광고 활성화 구성에서는 무료 서비스 운영 및 지속적인 유지 관리를 위해 Unity LevelPlay 및 Meta Audience Network를 사용합니다.</p>
+
+<h3>3.1 광고 미디에이션 및 광고 네트워크</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>광고 요청, 광고 네트워크 연결, 광고 관리 및 일반적인 광고 성과 측정을 지원하는 광고 미디에이션 플랫폼입니다.</p>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>최신 광고 구성의 단독 광고 제공 네트워크로 광고 콘텐츠 제공, 성과 측정, 서비스 보안 및 부정행위 방지를 지원합니다.</p>
+</div>
+
+<p>최신 광고 구성에서는 Google AdMob, Google Mobile Ads SDK, Unity Ads, ironSource Ads, Unity AdQuality, AppLovin 및 Pangle을 광고 제공에 사용하지 않는 것을 기준으로 합니다.</p>
+
+<h3>3.2 광고 유형</h3>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면 광고</li>
+</ul>
+
+<p>최신 광고 구성에서는 보상형 광고, 광고 시청에 따른 기능 해금, 일시적인 광고 면제, 개발자 응원 목적의 광고 시청 기능 및 앱 종료를 조건으로 하는 전면광고를 제공하지 않습니다.</p>
+
+<p>최신 앱 구성에는 개발자의 다른 앱이나 웹툴을 홍보하기 위한 별도의 교차 홍보 기능을 포함하지 않는 것을 기준으로 합니다.</p>
+
+<h3>3.3 전면광고 표시 간격</h3>
+
+<div class="notice">
+<strong>전면광고 최소 표시 간격</strong>
+<ul>
+  <li>최소 표시 간격: 3분(180초)</li>
+  <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+  <li>앱 종료 및 미사용 중에도 표시 간격이 경과하도록 설계되었습니다.</li>
+  <li>앱 재실행만으로 남은 표시 간격이 초기화되지 않도록 설계되었습니다.</li>
+  <li>광고 표시 실패는 실제 광고 표시와 구분합니다.</li>
+  <li>표시 간격이 경과하더라도 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</li>
+</ul>
+</div>
+
+<p>전면광고는 앱의 자연스러운 기능 전환 시점에 광고 표시 조건이 충족되는 경우 제공될 수 있습니다.</p>
+
+<p>청소 담당자 입력, 청소구역 구성 및 배정 결과 확인 과정이 불필요하게 방해되지 않도록 광고 표시 시점을 관리하는 것을 원칙으로 합니다.</p>
+
+<p>실제 광고 표시 여부는 네트워크 연결, 광고 준비 상태, 개인정보 보호 선택 및 적용되는 보호 조치에 따라 달라질 수 있습니다.</p>
+
+<h3>3.4 광고 제한 시 기본 기능</h3>
+
+<p>광고 요청에 실패하거나 광고가 제공되지 않거나 연령 관련 보호 조치로 광고가 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건에서 허용하는 범위에서 기본적인 청소구역 랜덤 배정 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+
+<h3>3.5 이전 앱 버전</h3>
+
+<p>이전 앱 버전에서는 Unity LevelPlay 및 Unity Ads를 이용하여 광고를 제공하였을 수 있습니다.</p>
+
+<p>이전 버전에서는 이용자가 선택하여 시청하는 보상형 광고 및 보상형 광고 시청 완료 후 제공되는 일시적인 전면광고 면제 기능이 포함되었을 수 있습니다.</p>
+
+<p>이전 버전을 계속 이용하는 경우 해당 버전에 포함된 광고 서비스의 개인정보 처리 방식이 적용될 수 있습니다.</p>
+
+<p>이전 보상형 광고 관련 상태 정보 또는 광고 면제 종료 시각이 업데이트 이후에도 기기에 남아 있을 수 있으나 최신 광고 구성에서는 신규 보상 지급 또는 광고 면제 기능을 위해 사용하지 않습니다.</p>
+
+<h2 id="ko-4">4. 광고 관련 데이터 처리</h2>
+
+<h3>4.1 처리될 수 있는 광고 관련 정보</h3>
+
+<p>Unity LevelPlay, Meta Audience Network 및 관련 광고 기술 제공업체는 광고 제공, 성과 측정, 서비스 운영 및 부정행위 방지를 위해 다음 정보를 처리할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="광고 관련 데이터">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>광고 식별자</td><td>Android 광고 ID 및 허용된 식별자</td><td>광고 제공 및 측정</td></tr>
+<tr><td>네트워크 정보</td><td>IP 주소 및 연결 상태</td><td>광고 제공 및 보안</td></tr>
+<tr><td>대략적인 위치</td><td>IP 주소로 추정되는 지역</td><td>서비스 운영</td></tr>
+<tr><td>기기 정보</td><td>기기 모델, 제조사 및 운영체제</td><td>호환성 및 서비스 운영</td></tr>
+<tr><td>앱 정보</td><td>앱 식별자, 버전 및 SDK 정보</td><td>광고 서비스 운영</td></tr>
+<tr><td>광고 상호작용</td><td>광고 요청, 노출, 클릭 및 관련 이벤트</td><td>성과 측정</td></tr>
+<tr><td>진단 정보</td><td>오류, 성능 및 안정성 정보</td><td>서비스 안정성 유지</td></tr>
+<tr><td>보안 정보</td><td>무효 트래픽 및 부정행위 관련 정보</td><td>부정행위 방지</td></tr>
+<tr><td>개인정보 보호 선택</td><td>해당하는 경우 동의 및 처리 제한 상태</td><td>이용자 선택 반영</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>실제 처리되는 정보는 광고 SDK 버전 및 구성, 기기 환경, 이용 지역, 개인정보 보호 선택, 동의 상태 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>위 항목은 처리될 수 있는 정보의 예시이며 모든 항목이 모든 기기에서 항상 처리되는 것은 아닙니다.</p>
+
+<p>개발자는 기본적인 청소구역 랜덤 배정 기능을 제공하기 위한 목적으로 이용자의 광고 식별자를 직접 수집하여 자체 사용자 프로파일을 생성하지 않습니다.</p>
+
+<h3>4.2 사용자 입력 데이터와 광고 정보의 분리</h3>
+
+<div class="notice">
+<strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+<ul>
+  <li>청소 담당자 이름, 별명 및 참가자 명단</li>
+  <li>청소구역 이름 및 구역별 배정 인원</li>
+  <li>사용자가 입력한 배정 조건</li>
+  <li>무작위 청소구역 배정 결과</li>
+  <li>사용자 입력 정보에 포함된 학교 또는 직장 관련 정보</li>
+  <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+</ul>
+<p>개발자는 위 정보를 광고 서비스의 입력값으로 직접 제공하거나 광고 타기팅, 마케팅, 사용자 추적, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+</div>
+
+<h3>4.3 광고 서비스 개인정보처리방침</h3>
+
+<p>광고 관련 데이터 처리에 관한 자세한 사항은 다음 서비스 제공업체의 개인정보 보호 자료를 참고하시기 바랍니다.</p>
+
+<ul>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+</ul>
+
+<h2 id="ko-5">5. 앱 내 데이터 저장</h2>
+
+<h3>5.1 로컬 데이터 저장</h3>
+
+<p>앱은 기능 제공 및 이용자 설정 유지를 위해 일부 정보를 사용자의 기기에 로컬로 저장할 수 있습니다.</p>
+
+<p>저장되는 정보에는 앱 환경설정, 청소 담당자 및 청소구역 구성에 필요한 데이터, 배정 조건 및 기능 제공에 필요한 로컬 상태가 포함될 수 있습니다.</p>
+
+<p>실제 저장 항목은 설치된 앱 버전 및 이용하는 기능에 따라 달라질 수 있습니다.</p>
+
+<h3>5.2 광고 빈도 관리 정보</h3>
+
+<p>과도한 전면광고 표시를 방지하기 위해 직전 광고 표시 시각 및 필요한 광고 빈도 관리 상태를 기기 내부에 저장할 수 있습니다.</p>
+
+<p>최신 광고 구성에서는 보상형 광고 시청을 통한 광고 면제 상태를 새롭게 생성하지 않습니다.</p>
+
+<h3>5.3 서버 저장 및 클라우드 동기화</h3>
+
+<p>개발자는 사용자 입력 정보 및 청소구역 배정 데이터를 자동 수집하거나 저장하기 위한 별도의 서버 또는 개발자 운영 클라우드 동기화 서비스를 제공하지 않습니다.</p>
+
+<p>Android에서 제공하는 백업 및 복원 기능은 기기 설정과 실제 앱 백업 구성에 따라 별도로 작동할 수 있습니다.</p>
+
+<h3>5.4 연령 관련 정보</h3>
+
+<p>Google Play Age Signals API를 통해 제공되는 연령 관련 정보는 제12조에서 설명하는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한하여 처리합니다.</p>
+
+<h2 id="ko-6">6. 데이터 공유 및 개인정보 국외 처리</h2>
+
+<h3>6.1 사용자 입력 정보의 공유 제한</h3>
+
+<p>개발자는 사용자가 직접 입력한 청소 담당자 이름, 별명, 청소구역 이름, 구역별 배정 인원 및 배정 결과를 판매하거나 임대하지 않습니다.</p>
+
+<p>이러한 정보를 자체 서버에 자동 업로드하거나 광고 서비스 제공업체에 광고 목적으로 직접 전달하지 않습니다.</p>
+
+<h3>6.2 광고 관련 정보의 처리 및 공유</h3>
+
+<p>Unity LevelPlay, Meta Audience Network 및 관련 광고 기술 제공업체는 광고 제공, 성과 측정, 서비스 보안 및 부정행위 방지에 필요한 기기 정보와 광고 관련 정보를 처리하거나 공유할 수 있습니다.</p>
+
+<p>해당 제3자 데이터 처리에는 각 서비스 제공업체의 개인정보처리방침 및 적용 법령이 적용됩니다.</p>
+
+<p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 관련 거부권 및 처리 제한 권리가 적용될 수 있습니다.</p>
+
+<h3>6.3 개인정보 국외 처리</h3>
+
+<p>Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는 이용자의 거주 국가 외부에서 서비스 제공에 필요한 기술 정보를 처리하거나 보관할 수 있습니다.</p>
+
+<p>해당 정보에는 광고 식별자, IP 주소, 기기 정보, 앱 식별 정보, 광고 상호작용 및 기술적 진단 정보 등이 포함될 수 있습니다.</p>
+
+<p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 실제 서비스 구성과 각 제공업체의 개인정보 보호 자료에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 청소 담당자 이름, 청소구역 정보, 배정 결과 또는 Google Play Age Signals 정보를 자체 서버에 저장하기 위해 국외로 전송하지 않습니다.</p>
+
+<p>관련 법령에서 국외 이전에 관한 별도의 고지, 동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
+
+<h3>6.4 이용자가 직접 공유하는 정보</h3>
+
+<p>이용자가 청소구역 배정 결과, 참가자 명단 또는 화면 캡처를 다른 사람이나 외부 서비스에 직접 전달하는 경우 해당 정보는 앱 외부에서 별도로 저장되거나 처리될 수 있습니다.</p>
+
+<p>외부로 전달된 정보에는 해당 서비스 제공업체의 개인정보처리방침 및 이용약관이 적용될 수 있습니다.</p>
+
+<h3>6.5 법적 의무에 따른 제공</h3>
+
+<p>법령상 적법한 요청 또는 법적 의무가 있는 경우 개발자가 실제로 보유하는 정보 중 필요한 범위의 정보가 권한 있는 기관에 제공될 수 있습니다.</p>
+
+<h2 id="ko-7">7. 데이터 보관 및 삭제</h2>
+
+<h3>7.1 로컬 데이터 보관 기간</h3>
+
+<p>앱에 로컬로 저장되는 정보는 기능 제공 및 설정 유지에 필요한 기간 또는 이용자가 삭제할 때까지 사용자의 기기에 남아 있을 수 있습니다.</p>
+
+<p>광고 빈도 관리 정보는 과도한 광고 표시를 방지하기 위해 필요한 범위에서 보관될 수 있습니다.</p>
+
+<h3>7.2 로컬 데이터 삭제 방법</h3>
+
+<p>이용자는 다음 방법을 통해 로컬 데이터를 관리하거나 삭제할 수 있습니다.</p>
+
+<ul>
+  <li>앱에서 지원하는 입력 정보 및 데이터 삭제 기능 이용</li>
+  <li>지원되는 환경설정 관리 및 초기화 기능 이용</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>캐시 삭제만으로 모든 사용자 입력 정보 및 앱 환경설정이 삭제되는 것은 아닙니다.</p>
+
+<p>앱 데이터를 삭제하거나 앱을 제거하면 일반적으로 기기에 저장된 앱 전용 로컬 데이터가 삭제됩니다.</p>
+
+<h3>7.3 Android 백업 및 복원</h3>
+
+<p>기기의 백업 및 복원 설정, 기기 이전 기능 및 실제 앱 백업 구성에 따라 일부 데이터가 백업되거나 복원될 수 있습니다.</p>
+
+<p>이러한 플랫폼 서비스는 개발자가 별도로 운영하는 데이터 저장 서비스와 구분됩니다.</p>
+
+<p>외부에 저장한 화면 캡처, 복사한 배정 결과 및 다른 서비스에 공유한 정보는 해당 저장 위치에서 별도로 관리하거나 삭제해야 할 수 있습니다.</p>
+
+<h3>7.4 원격 데이터 관리 제한</h3>
+
+<p>개발자는 이용자의 기기에만 저장된 청소 담당자 정보, 청소구역 정보, 배정 결과 및 앱 설정을 원격으로 조회하거나 수정하거나 복구하거나 삭제할 수 없습니다.</p>
+
+<h3>7.5 제3자 서비스의 데이터 보관 및 삭제</h3>
+
+<p>Unity, Meta, Google 및 기타 제3자 서비스 제공업체가 처리하는 정보의 보관 기간 및 삭제 절차는 해당 업체의 개인정보처리방침과 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>앱 데이터를 삭제하거나 앱을 제거하더라도 제3자 서비스가 이미 처리하거나 보유한 정보까지 자동으로 삭제되는 것은 아닙니다.</p>
+
+<h2 id="ko-8">8. 개인정보 보호 및 광고 설정</h2>
+
+<h3>8.1 광고 관련 개인정보 보호 선택</h3>
+
+<p>광고 서비스는 적용 법령, 이용 지역, 기기 설정, 서비스 구성 및 이용자의 개인정보 보호 선택에 따라 맞춤형 또는 비개인 맞춤형 광고를 제공할 수 있습니다.</p>
+
+<p>이용자는 Android 기기에서 제공하는 개인정보 보호 및 광고 관련 설정을 통해 광고 식별자와 관련된 선택 사항을 관리할 수 있습니다.</p>
+
+<p>기기 및 운영체제 버전에 따라 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
+
+<p>Unity LevelPlay 또는 Meta에서 개인정보 보호 선택 기능을 제공하는 경우 해당 수단을 통해 관련 개인정보 설정을 확인하거나 변경할 수 있습니다.</p>
+
+<p>광고 개인화를 제한하거나 광고 ID를 삭제하더라도 모든 광고 또는 모든 광고 관련 정보 처리가 중단되는 것은 아닙니다.</p>
+
+<p>관련 법령에서 사전 동의, 거부, 동의 철회 또는 처리 제한 수단을 요구하는 경우 해당 요구사항과 이용자의 선택이 존중되어야 합니다.</p>
+
+<div class="notice">
+<strong>연령 확인과 개인정보 처리 동의의 구분</strong>
+<p>앱 설치, 본 개인정보처리방침 열람 또는 성인 여부 확인만으로 별도로 요구되는 광고 관련 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+</div>
+
+<h3>8.2 이용자의 개인정보 보호 권리</h3>
+
+<p>이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고에 대한 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>개발자가 실제로 처리하거나 보유하는 개인정보에 관한 권리 행사는 제14조의 개발자 연락처를 이용하시기 바랍니다.</p>
+
+<p>Unity, Meta 및 Google에서 독립적으로 처리하는 정보에 대해서는 해당 서비스 제공업체의 개인정보 보호 요청 절차도 이용하시기 바랍니다.</p>
+
+<p>이러한 제한은 관련 법령에 따른 개발자의 개인정보 보호 의무를 배제하지 않습니다.</p>
+
+<h2 id="ko-9">9. 데이터 보안</h2>
+
+<h3>9.1 정보 보호 조치</h3>
+
+<p>개발자는 앱에서 처리되는 정보를 보호하기 위해 불필요한 정보 처리 및 접근 권한을 최소화하고 합리적인 기술적·관리적 보호 조치를 유지하도록 노력합니다.</p>
+
+<p>로컬 저장 방식 자체가 모든 저장 정보에 별도의 암호화가 적용되었다는 의미는 아닙니다.</p>
+
+<p>인터넷 통신, 모바일 기기 및 전자적 저장 방식의 특성상 어떠한 방법도 절대적인 보안을 보장할 수 없습니다.</p>
+
+<h3>9.2 학교 및 직장에서의 개인정보 보호</h3>
+
+<div class="warning">
+<strong>청소 담당자 정보 보호 권장사항</strong>
+<ul>
+  <li>실제 이름 대신 별명, 번호 또는 임의의 식별자를 사용하시기 바랍니다.</li>
+  <li>학교, 학급 및 직장의 불필요한 개인정보를 입력하지 마시기 바랍니다.</li>
+  <li>학생이나 직원의 개인정보를 처리할 적법한 권한을 확인하시기 바랍니다.</li>
+  <li>청소 담당자의 연락처, 주소 및 건강정보를 입력하지 마시기 바랍니다.</li>
+  <li>공개된 화면이나 프로젝터에 참가자 명단을 표시할 때 주의하시기 바랍니다.</li>
+  <li>배정 결과를 외부로 공유하기 전에 개인정보 포함 여부를 확인하시기 바랍니다.</li>
+  <li>사용 후 불필요한 담당자 명단 및 배정 데이터를 삭제하시기 바랍니다.</li>
+  <li>기기의 화면 잠금 기능을 사용하고 운영체제와 앱을 최신 상태로 유지하시기 바랍니다.</li>
+</ul>
+</div>
+
+<p>여러 사람이 하나의 기기를 공유하는 경우 화면에 표시되거나 기기에 저장된 모든 정보의 기밀성을 보장할 수 없습니다.</p>
+
+<h2 id="ko-10">10. 제3자 서비스</h2>
+
+<p>앱은 서비스 운영, 광고 제공 및 필요한 플랫폼 기능을 위해 다음 제3자 서비스와 시스템 구성요소를 이용할 수 있습니다.</p>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>이용 목적: 광고 미디에이션, 광고 관리, 일반적인 광고 성과 측정 및 부정행위 방지</p>
+<ul>
+  <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>이용 목적: 배너 및 전면광고 제공, 성과 측정, 서비스 보안 및 부정행위 방지</p>
+<ul>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+  <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Google Play 및 Android</strong>
+<p>이용 목적: 앱 배포, 필요한 플랫폼 기능 및 적용 가능한 연령 관련 보호 조치</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+</ul>
+</div>
+
+<h3>10.1 앱 권한 및 시스템 기능</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="앱 권한 및 사용 목적">
+<table>
+<thead>
+<tr>
+  <th scope="col">권한 또는 기능</th>
+  <th scope="col">사용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>android.permission.INTERNET</code></td>
+  <td>광고 요청 및 필요한 플랫폼 통신</td>
+</tr>
+<tr>
+  <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+  <td>네트워크 연결 상태 확인</td>
+</tr>
+<tr>
+  <td><code>com.google.android.gms.permission.AD_ID</code></td>
+  <td>허용되는 광고 식별자 접근 및 광고 측정</td>
+</tr>
+<tr>
+  <td>Android 앱 전용 저장소</td>
+  <td>기능 제공에 필요한 로컬 데이터 및 환경설정 저장</td>
+</tr>
+<tr>
+  <td>Google Play 플랫폼 기능</td>
+  <td>앱 배포 및 적용 가능한 연령 관련 보호 조치</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>위 항목은 사용될 수 있는 권한 및 시스템 기능의 예시이며 실제 포함 여부는 앱 버전, Android 버전 및 SDK 구성에 따라 달라질 수 있습니다.</p>
+
+<p>기본적인 청소구역 랜덤 배정 기능은 카메라, 마이크, 연락처 목록, 정확한 GPS 위치정보, 생체인식 정보 또는 금융 계좌에 대한 접근을 필요로 하지 않습니다.</p>
+
+<h2 id="ko-11">11. 외부 링크</h2>
+
+<p>이용자가 앱에 표시되는 광고, 개인정보처리방침 또는 필요한 플랫폼 관련 링크를 선택하면 외부 웹사이트나 애플리케이션으로 이동할 수 있습니다.</p>
+
+<p>외부 사이트나 서비스의 콘텐츠, 개인정보 처리 방식 및 보안 정책은 해당 서비스 제공업체의 정책에 따릅니다.</p>
+
+<p>외부 광고의 표시는 개발자의 공식적인 상품 추천, 품질 보증, 보안 인증 또는 광고주와의 공식 제휴 관계를 의미하지 않습니다.</p>
+
+<p>개발자는 제3자의 독립적인 개인정보 처리 방식을 모두 직접 통제하지 않으나 관련 법령에 따른 개인정보 보호 의무는 계속 적용됩니다.</p>
+
+<p>이용자는 외부 서비스를 이용하거나 개인정보를 입력하기 전에 해당 서비스의 신뢰성과 개인정보처리방침을 확인하시기 바랍니다.</p>
+
+<h2 id="ko-12">12. 아동 및 미성년자의 개인정보 보호</h2>
+
+<p>본 앱은 일반 사용자를 위한 청소구역 랜덤 배정 도구이며 아동의 개인정보를 의도적으로 수집하기 위한 서비스가 아닙니다.</p>
+
+<p>다만 학교, 학급, 가정 및 단체 활동에서 아동 또는 미성년자가 앱을 이용하거나 청소구역 배정 대상자가 될 수 있습니다.</p>
+
+<p>개발자는 기본 기능 제공을 위해 아동의 연락처, 주소, 신분증 및 기타 직접적인 개인 식별 정보를 의도적으로 요구하지 않습니다.</p>
+
+<p>실제 대상 이용자층, 콘텐츠 등급, 배포 지역, Google Play 정책 및 관련 법령에 따라 추가적인 보호 요건이 적용될 수 있습니다.</p>
+
+<h3>12.1 Google Play Age Signals API</h3>
+
+<p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+<p>Google Play에서 제공하는 연령대, 연령 관련 상태 및 관련 신호는 해당 목적에 필요한 범위에서 기기 내부에서 처리합니다.</p>
+
+<p>연령 신호의 제공 여부 및 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 연령 확인을 위해 정확한 생년월일, 주민등록번호, 정부 발급 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+<p>청소 담당자 이름, 청소구역 정보, 학교 또는 직장 관련 입력 정보 및 배정 결과를 분석하여 이용자의 실제 연령이나 신원을 추론하지 않습니다.</p>
+
+<h3>12.2 연령 확인 및 보호 조치</h3>
+
+<p>앱은 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서 아동 및 미성년자를 보호하기 위한 연령 관련 보호 조치를 적용하도록 설계되었습니다.</p>
+
+<p>이용자가 만 18세 미만으로 확인되거나 이용자의 연령을 확인할 수 없는 경우 다음 동작을 제한하도록 설계되었습니다.</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>연령 확인이 진행 중이거나 필요한 연령 신호를 받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도 필요한 보호 조치를 유지하도록 설계되었습니다.</p>
+
+<p>연령 확인을 완료하지 않고 나중에 진행하기로 선택하는 경우에도 필요한 보호 조치가 계속 적용될 수 있습니다.</p>
+
+<p>별도의 성인 여부 자체 확인 절차가 지원되는 경우 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 사용할 수 있으며 법적으로 요구되는 연령 검증 또는 보호자 승인을 대체하지 않습니다.</p>
+
+<p>연령 확인이 요구되지 않는 이용 환경에서도 적용 법령, 플랫폼 요구사항 및 앱의 보호 설정에 따라 필요한 보호 조치를 적용합니다.</p>
+
+<p>이러한 광고 제한은 앱 코드에서 직접 수행하는 광고 SDK 초기화, 광고 요청 및 표시를 제한하기 위한 것입니다. SDK 자체 초기화 및 내부 네트워크 통신 여부는 실제 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+
+<div class="notice">
+<strong>광고 제한 시 기본 기능 유지</strong>
+<p>광고가 제공되지 않거나 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건에서 허용하는 범위에서 다음 기본 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+<ul>
+  <li>청소 담당자 이름 및 별명 입력</li>
+  <li>청소구역 이름 입력 및 구성</li>
+  <li>구역별 배정 인원 설정</li>
+  <li>무작위 청소 담당자 및 청소구역 배정</li>
+  <li>생성된 배정 결과 확인</li>
+  <li>지원되는 로컬 데이터 및 환경설정 관리</li>
+</ul>
+</div>
+
+<h3>12.3 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals 정보 처리 원칙</strong>
+
+<p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+
+<p>연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준 또는 수익화 최적화 자료로 사용하지 않습니다.</p>
+
+<p>연령 관련 보호 조치는 관련 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤형 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 사용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 배치, 광고 빈도 또는 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 청소 담당자 명단, 청소구역, 배정 인원 및 배정 결과와 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 이용하여 무작위 청소구역 배정 알고리즘 또는 개별 담당자의 선정 확률을 변경하거나 조작하지 않습니다.</li>
+  <li>연령 정보를 이용하여 학생 또는 직원의 성실도, 업무 능력 및 행동 성향을 상업적으로 평가하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원, 교사 자격, 고용 관계 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+</ul>
+
+<p>연령 관련 정보의 처리는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한합니다.</p>
+
+<h3>12.4 앱 이용자와 청소 배정 대상자의 구분</h3>
+
+<p>본 앱은 교사, 보호자, 직장 관리자 또는 단체 활동 진행자가 여러 사람의 이름을 하나의 기기에 입력하여 이용할 수 있는 앱입니다.</p>
+
+<p>Google Play에서 제공하는 연령 관련 신호는 해당 앱 이용 환경에 관한 정보이며, 입력된 청소 담당자 명단에 포함된 모든 사람의 실제 연령을 확인하거나 증명하는 것은 아닙니다.</p>
+
+<p>성인 이용자가 학생 또는 미성년자의 이름을 입력하더라도 해당 성인의 연령 정보가 모든 청소 배정 대상자가 성인임을 의미하지 않습니다.</p>
+
+<p>개발자는 청소 담당자 이름, 학교 정보, 직장 정보 또는 배정 데이터를 이용하여 개별 참가자의 연령 프로파일을 생성하지 않습니다.</p>
+
+<p>Google Play Age Signals 정보는 일반적인 청소 담당자 무작위 선정, 구역별 인원 배정 또는 청소구역 배정 알고리즘의 입력값으로 사용하지 않습니다.</p>
+
+<h3>12.5 보호자 및 책임 있는 진행자</h3>
+
+<p>보호자 또는 법정대리인은 Android 및 Google Play에서 지원하는 보호자 설정을 이용할 수 있습니다.</p>
+
+<p>교사, 보호자, 직장 관리자 및 단체 활동 진행자는 참가자의 개인정보를 처리할 적법한 권한을 확보하고 필요한 최소한의 정보만 입력하시기 바랍니다.</p>
+
+<p>특히 아동의 실제 이름, 학교명, 연락처, 주소 및 기타 불필요한 식별 정보를 입력하거나 공개된 화면에 표시하지 않도록 주의하시기 바랍니다.</p>
+
+<p>아동 또는 미성년자의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제14조의 개발자 연락처를 통해 문의할 수 있습니다.</p>
+
+<p>개발자는 관련 법령 및 절차에 따라 필요한 보호 및 삭제 조치를 검토합니다.</p>
+
+<h3>12.6 Google Play 가족 정책 및 개인정보 처리 동의</h3>
+
+<p>연령 확인과 광고 관련 개인정보 처리 동의는 서로 구분되는 사항입니다.</p>
+
+<p>성인 여부 확인만으로 별도로 요구되는 개인정보 처리 동의 또는 법적으로 요구되는 보호자 승인이 충족되는 것은 아닙니다.</p>
+
+<p>Google Play 가족 정책이 적용되는 경우 광고 SDK, 광고 콘텐츠, 개인정보 처리 및 보호자 관련 요구사항을 별도로 준수해야 합니다.</p>
+
+<p>연령 관련 보호 조치만으로 모든 가족 정책 및 콘텐츠 등급 요구사항이 충족되는 것은 아닙니다.</p>
+
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></p>
+
+<h2 id="ko-13">13. 개인정보처리방침 변경</h2>
+
+<p>본 개인정보처리방침은 다음 사항의 변경에 따라 개정될 수 있습니다.</p>
+
+<ul>
+  <li>청소구역 랜덤 배정 및 관련 앱 기능</li>
+  <li>로컬 데이터 저장 및 삭제 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리 방식</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>앱 권한 및 제3자 서비스 구성</li>
+  <li>관련 개인정보 보호 법령 및 Google Play 정책</li>
+</ul>
+
+<p>개정된 개인정보처리방침은 본 웹페이지에 게시하며 최종 수정일을 갱신합니다.</p>
+
+<p>관련 법령에서 요구하는 경우 중요한 변경사항에 대한 추가 고지 또는 별도의 동의 절차를 제공합니다.</p>
+
+<p>실제 개인정보 처리 방식, 앱 권한 또는 SDK 구성이 변경되는 경우 Google Play 데이터 보안 공개 내용도 실제 앱 구성과 일치하도록 검토하고 갱신합니다.</p>
+
+<div class="service-box">
+<strong>개정 이력</strong>
+<p>최초 시행일: 2026년 11월 9일</p>
+<p>이전 수정일: 2026년 11월 9일</p>
+<p><strong>최종 수정일: 2026년 12월 10일</strong></p>
+<p>본 개정에서는 Meta Audience Network 단독 광고 구성, 보상형 광고 제거, 전면광고 표시 간격, Google Play Age Signals API, 청소 담당자 개인정보 보호, 개인정보 국외 처리 및 이용자 권리에 관한 내용을 반영했습니다.</p>
+</div>
+
+<h2 id="ko-14">14. 개발자 정보 및 문의</h2>
+
+<h3>14.1 개발자 연락처</h3>
+
+<div class="service-box">
+<p><strong>개발자:</strong> JCraft Studio</p>
+<p><strong>앱 이름:</strong> 청소구역 랜덤 배정</p>
+<p><strong>영문명:</strong> Random Cleaning Assignment</p>
+<p><strong>플랫폼:</strong> Google Play (Android)</p>
+<p><strong>문의처:</strong> Google Play 스토어의 해당 앱 공식 등록정보에 게시된 개발자 연락처</p>
+</div>
+
+<p>개인정보 처리, 데이터 삭제, 개인정보 보호 권리 행사 및 앱 이용 관련 문의는 Google Play 스토어에 게시된 개발자 연락처를 이용하시기 바랍니다.</p>
+
+<p>이용자가 문의 과정에서 자발적으로 제공하는 연락처, 문의 내용 및 첨부파일은 문의 대응과 관련 법적 의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+<p>문의 과정에서 제공된 정보를 광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+
+<p>문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는 관련 법령상 보존 의무가 있는 경우를 제외하고 적절하게 삭제합니다.</p>
+
+<div class="warning">
+<strong>문의 시 청소 담당자 개인정보 보호</strong>
+<p>실제 학생 또는 직원의 이름, 학급 정보, 연락처, 업무 관련 기밀 및 기타 민감한 정보를 개발자에게 불필요하게 전송하지 마시기 바랍니다.</p>
+<p>오류를 설명할 때에는 가상의 이름, 테스트용 청소구역 또는 개인정보가 제거된 스크린샷을 이용하시기 바랍니다.</p>
+</div>
+
+<h3>14.2 청소구역 랜덤 배정 결과 안내</h3>
+
+<p>본 앱의 청소구역 배정 결과는 이용자가 입력한 담당자, 청소구역, 구역별 배정 인원 및 앱에 구현된 무작위 배정 방식에 따라 생성됩니다.</p>
+
+<p>생성된 결과는 일상적인 참고 및 편의 제공 목적으로 제공됩니다.</p>
+
+<p>본 앱은 모든 상황에서 완전한 공평성, 균등한 업무 부담, 동일한 청소 난이도 또는 특정 배정 결과를 보장하지 않습니다.</p>
+
+<p>청소구역별 실제 작업량, 안전성, 참가자의 신체적 조건 및 기타 필요한 사항은 책임 있는 진행자가 별도로 확인해야 합니다.</p>
+
+<p>배정 결과는 학생이나 직원의 성실도, 학업 성취도, 업무 수행 능력 또는 개인적 특성을 평가하거나 인증하는 결과가 아닙니다.</p>
+
+<p>본 앱은 공식적인 근태관리 시스템, 인사평가 시스템, 학교 행정 시스템 또는 산업안전 관리 전문 시스템으로 제공되는 것이 아닙니다.</p>
+
+<p>이용자는 앱의 결과만으로 특정 참가자에게 불합리한 불이익을 주거나 차별하거나 위험한 작업을 강요하지 않아야 합니다.</p>
+
+<h3>14.3 저작권 및 지식재산권</h3>
+
+<p>앱의 독창적인 프로그램 코드, 사용자 인터페이스, 디자인, 아이콘 및 자체 제작 콘텐츠에 관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+
+<p>개발자는 사용자가 입력한 청소 담당자 이름, 청소구역 정보, 배정 결과 또는 일반적으로 알려진 무작위 배정 방식 자체에 대한 독점적 소유권을 주장하지 않습니다.</p>
+
+<p>이용자는 다른 사람의 개인정보 및 사용자 입력 내용을 처리하거나 공유할 때 관련 법령과 제3자의 권리를 존중해야 합니다.</p>
+
+<p>Android, Google Play, Unity, Unity LevelPlay, Meta 및 Meta Audience Network의 명칭과 상표는 각 정당한 권리자에게 귀속됩니다.</p>
+
+<h3>14.4 서비스의 한계 및 책임 범위</h3>
+
+<p>개발자는 안정적인 서비스 제공을 위해 합리적인 노력을 기울이나 모든 기기 및 이용 환경에서 앱이 중단이나 오류 없이 작동한다고 보장하지 않습니다.</p>
+
+<p>입력 오류, 중복된 이름, 배정 인원 설정 오류, 운영체제 동작, 저장소 오류, 기기 고장 및 기타 기술적 문제가 배정 결과 또는 로컬 데이터에 영향을 줄 수 있습니다.</p>
+
+<p>손해에 관한 책임은 적용 법령과 구체적인 발생 원인에 따라 판단됩니다.</p>
+
+<p>본 개인정보처리방침은 관련 법령상 제한하거나 배제할 수 없는 개발자의 책임, 개인정보 보호 의무 또는 이용자의 권리를 제한하지 않습니다.</p>
+
+<h3>14.5 개인정보처리방침 웹페이지</h3>
+
+<p>본 웹페이지는 브라우저 언어 설정 및 URL의 언어 선택값을 이용하여 한국어 또는 영어 개인정보처리방침을 표시합니다.</p>
+
+<p>본 HTML 자체에는 별도의 쿠키, Local Storage, 광고 또는 방문자 추적용 분석 스크립트가 포함되어 있지 않습니다.</p>
+
+<p>호스팅 서비스는 웹페이지 제공 및 보안을 위해 IP 주소, 접속 시각 및 요청 관련 기술 정보를 독립적으로 처리할 수 있습니다.</p>
+
+<h3>14.6 적용 법령</h3>
+
+<p>대한민국의 관련 법령 및 앱이 제공되는 국가와 지역에서 강제적으로 적용되는 개인정보 보호법과 소비자 보호법이 적용될 수 있습니다.</p>
+
+<p>본 개인정보처리방침은 관련 법령에 따른 이용자의 권리와 개발자의 개인정보 보호 의무를 배제하지 않습니다.</p>
+
+<p class="updated">
+최초 시행일: 2026년 11월 9일<br>
+최종 수정일: 2026년 12월 10일
+</p>
+
+<a class="top-link" href="#top">페이지 위로 이동</a>
+
+</article>
+</section>
+
+<!-- ======================================== -->
+<!-- ENGLISH PRIVACY POLICY                   -->
+<!-- ======================================== -->
+
+<section id="en" class="policy" lang="en"
+         aria-label="English Privacy Policy">
+
+<header class="hero">
+  <div class="hero-icon" aria-hidden="true">🧹</div>
+  <h1>Privacy Policy</h1>
+  <p><strong>Random Cleaning Assignment</strong></p>
+  <p>JCraft Studio</p>
+
+  <div class="meta-row">
+    <span class="meta">Effective Date: 2026-11-09</span>
+    <span class="meta">Last Updated: 2026-12-10</span>
+  </div>
+</header>
+
+<article class="document">
+
+<p>This Privacy Policy explains how information is processed by Random Cleaning Assignment (the "App"), independently developed and operated by JCraft Studio (the "Developer", "we", "us", or "our").</p>
+
+<p>The App is a general-purpose utility that allows users to enter participant names, cleaning areas, and the number of people assigned to each area and generate random cleaning assignments.</p>
+
+<p>The Developer respects user privacy and seeks to provide transparent information about local data processing, third-party advertising services, age-related safeguards, and applicable user privacy rights.</p>
+
+<div class="notice">
+<strong>Privacy Summary</strong>
+<ul>
+  <li>No separate account registration or login is required.</li>
+  <li>Participant names, nicknames, and cleaning area information are generally processed locally.</li>
+  <li>Assignment quantities and random assignment results are processed for App functionality.</li>
+  <li>User-entered information is not automatically uploaded to Developer-operated servers.</li>
+  <li>The current advertising configuration uses Meta Audience Network as its sole advertising network through Unity LevelPlay.</li>
+  <li>Banner and interstitial advertisements are used. Rewarded advertisements are not provided.</li>
+  <li>Interstitial advertisements are designed to have a minimum three-minute display interval.</li>
+  <li>Participant information and assignment results are not used for advertising targeting or AI model training.</li>
+  <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+</ul>
+</div>
+
+<div class="warning">
+<strong>Privacy in Schools, Workplaces, and Group Activities</strong>
+<p>When entering other people's personal information, ensure appropriate lawful authorization and enter only the minimum information necessary.</p>
+<p>Use nicknames, numbers, or arbitrary identifiers instead of unnecessary real names. Avoid entering government identification numbers, contact details, addresses, health information, or other unnecessary sensitive information.</p>
+</div>
+
+<nav class="toc" aria-label="Contents">
+<strong>Contents</strong>
+<ol>
+  <li><a href="#en-1">Information Entered by Users</a></li>
+  <li><a href="#en-2">User Accounts</a></li>
+  <li><a href="#en-3">Advertising Services</a></li>
+  <li><a href="#en-4">Advertising Data Processing</a></li>
+  <li><a href="#en-5">Data Stored on the Device</a></li>
+  <li><a href="#en-6">Sharing and International Processing</a></li>
+  <li><a href="#en-7">Data Retention and Deletion</a></li>
+  <li><a href="#en-8">Privacy and Advertising Choices</a></li>
+  <li><a href="#en-9">Data Security</a></li>
+  <li><a href="#en-10">Third-Party Services</a></li>
+  <li><a href="#en-11">External Links</a></li>
+  <li><a href="#en-12">Children and Age Signals</a></li>
+  <li><a href="#en-13">Changes to This Privacy Policy</a></li>
+  <li><a href="#en-14">Developer Information and Contact</a></li>
+</ol>
+</nav>
+
+<h2 id="en-1">1. Information Entered by Users</h2>
+
+<h3>1.1 User-Entered Information</h3>
+
+<p>Users may enter the following information to use the App's random cleaning assignment functionality.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="User information processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Participant names or nicknames</td><td>Identifying assignment participants</td><td>Local processing</td></tr>
+<tr><td>Cleaning area names</td><td>Configuring assignment areas</td><td>Local processing</td></tr>
+<tr><td>Number of people assigned to each area</td><td>Configuring assignment quantities</td><td>Local processing</td></tr>
+<tr><td>Other assignment conditions</td><td>Random assignment functionality</td><td>Local processing</td></tr>
+<tr><td>Cleaning assignment results</td><td>Displaying and managing generated results</td><td>Local processing</td></tr>
+<tr><td>App preferences</td><td>Maintaining user settings</td><td>Local storage</td></tr>
+<tr><td>Advertising display times and state</td><td>Advertising frequency management</td><td>Necessary local processing</td></tr>
+<tr><td>Age-related information</td><td>Legal compliance and age-related safeguards</td><td>Necessary local processing</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Actual processing and storage depend on the supported functionality and how users use the App.</p>
+
+<p>The Developer does not require users to submit user-entered information to a separate Developer-operated server for core random assignment functionality.</p>
+
+<h3>1.2 Information Not Directly Required</h3>
+
+<p>Users do not need to provide the following information to the Developer for core random cleaning assignment functionality:</p>
+
+<ul>
+  <li>Legal names or personal contact information.</li>
+  <li>Email addresses and telephone numbers.</li>
+  <li>Residential addresses and precise GPS locations.</li>
+  <li>Government identification numbers and identity documents.</li>
+  <li>School identification cards or employee identification documents.</li>
+  <li>Financial account and payment information.</li>
+  <li>Contact lists and biometric information.</li>
+</ul>
+
+<p>However, personal information may be included in local data if users voluntarily enter personal information into participant names, cleaning area names, or other free-entry fields.</p>
+
+<h3>1.3 Processing Purposes</h3>
+
+<ul>
+  <li>Configuring cleaning participants and cleaning areas.</li>
+  <li>Setting the number of people assigned to each area.</li>
+  <li>Generating random cleaning assignments and displaying results.</li>
+  <li>Maintaining App functionality and user preferences.</li>
+  <li>Delivering banner and interstitial advertisements.</li>
+  <li>Managing advertising intervals and ordinary advertising performance.</li>
+  <li>Maintaining service stability and preventing fraudulent activity.</li>
+  <li>Legal compliance and age-appropriate App experiences.</li>
+</ul>
+
+<p>Not every information category is used for every listed purpose. User-entered information, advertising-related technical information, and age-related information are processed for distinct purposes.</p>
+
+<h3>1.4 Restrictions on Unrelated Use</h3>
+
+<div class="notice">
+<strong>Participant and Assignment Data Protection Principles</strong>
+<ul>
+  <li>No direct provision of participant names or lists to advertising SDKs.</li>
+  <li>No advertising targeting based on cleaning area names or assignment quantities.</li>
+  <li>No direct disclosure of cleaning assignment results to advertising networks.</li>
+  <li>No commercial user profiling based on user-entered information.</li>
+  <li>No commercial evaluation of participants' work performance, diligence, academic achievement, or behavior.</li>
+  <li>No advertising analysis of school, workplace, or group membership information.</li>
+  <li>No sale or rental of user-entered information or assignment data.</li>
+  <li>No AI model training or commercial data product development using user-entered information.</li>
+  <li>No commercial analysis combining Google Play Age Signals information with participant information or assignment results.</li>
+</ul>
+</div>
+
+<p>The Developer may review ordinary aggregated advertising performance and revenue reports but does not combine them with individual participant names, cleaning assignment results, or age-related information.</p>
+
+<h2 id="en-2">2. User Accounts</h2>
+
+<p>The App does not require separate registration or the creation of a user account.</p>
+
+<p>Users may access core random cleaning assignment functionality without creating an account or logging in.</p>
+
+<p>The Developer does not operate a separate user account server or user database for collecting or storing user-entered information.</p>
+
+<p>Because separate Developer-operated user accounts are not created, the App does not provide an independent account-deletion procedure.</p>
+
+<p>Google Play accounts and related platform functionality are operated separately by Google and are distinct from Developer-operated user accounts.</p>
+
+<h2 id="en-3">3. Advertising Services</h2>
+
+<p>The current advertising-enabled configuration uses Unity LevelPlay and Meta Audience Network to support free App operation and ongoing maintenance.</p>
+
+<h3>3.1 Advertising Mediation and Advertising Network</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>An advertising mediation platform supporting advertisement requests, advertising network integration, advertising management, and ordinary advertising performance measurement.</p>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>The sole advertising delivery network in the current configuration, supporting advertisement delivery, performance measurement, service security, and fraud prevention.</p>
+</div>
+
+<p>Google AdMob, Google Mobile Ads SDK, Unity Ads, ironSource Ads, Unity AdQuality, AppLovin, and Pangle are not part of the intended current advertising delivery configuration.</p>
+
+<h3>3.2 Advertising Formats</h3>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>The current configuration does not provide rewarded advertisements, rewarded feature unlocks, temporary advertising exemptions obtained by watching advertisements, advertisements presented specifically to support the Developer, or interstitial advertisements triggered by App exit.</p>
+
+<p>The intended current App configuration does not include separate cross-promotional features advertising the Developer's other apps or web utilities.</p>
+
+<h3>3.3 Interstitial Advertising Interval</h3>
+
+<div class="notice">
+<strong>Minimum Interstitial Advertising Interval</strong>
+<ul>
+  <li>Minimum interval: three minutes (180 seconds).</li>
+  <li>Reference time: actual display time of the preceding interstitial advertisement.</li>
+  <li>The interval is designed to continue elapsing while the App is closed or not being used.</li>
+  <li>Restarting the App is designed not to reset the remaining interval.</li>
+  <li>Failed advertisement displays are distinguished from successful displays.</li>
+  <li>Expiration of the interval does not automatically trigger or guarantee an advertisement.</li>
+</ul>
+</div>
+
+<p>Interstitial advertisements may appear at natural functional transitions when applicable display conditions are satisfied.</p>
+
+<p>Advertising presentation is intended to avoid unnecessary disruption to participant entry, cleaning area configuration, and assignment result review.</p>
+
+<p>Actual advertisement availability may depend on network connectivity, advertising readiness, privacy choices, and applicable safeguards.</p>
+
+<h3>3.4 Core Functionality During Advertising Restrictions</h3>
+
+<p>When advertisement requests fail, advertising is unavailable, or advertising is restricted by age-related safeguards, core random cleaning assignment functionality is designed to remain available, subject to applicable laws and platform eligibility requirements.</p>
+
+<h3>3.5 Previous App Versions</h3>
+
+<p>Previous App versions may have used Unity LevelPlay and Unity Ads to provide advertisements.</p>
+
+<p>Previous versions may have included optional rewarded advertisements initiated by users and temporary interstitial-ad-free periods granted after completing rewarded advertisements.</p>
+
+<p>Users continuing to use earlier releases may remain subject to the information processing practices of the advertising services included in those releases.</p>
+
+<p>Previous rewarded advertising state or exemption expiration times may remain locally after an update but are not intended to provide new rewards or advertising exemptions under the current configuration.</p>
+
+<h2 id="en-4">4. Advertising Data Processing</h2>
+
+<h3>4.1 Information That May Be Processed</h3>
+
+<p>Unity LevelPlay, Meta Audience Network, and associated advertising technology providers may process the following information for advertisement delivery, performance measurement, service operations, and fraud prevention.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Advertising information">
+<table>
+<thead>
+<tr>
+  <th scope="col">Category</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Advertising identifiers</td><td>Android Advertising ID and permitted identifiers</td><td>Advertising and measurement</td></tr>
+<tr><td>Network information</td><td>IP addresses and connectivity</td><td>Advertising and security</td></tr>
+<tr><td>Approximate location</td><td>Regions inferred from IP addresses</td><td>Service operations</td></tr>
+<tr><td>Device information</td><td>Device model, manufacturer, and operating system</td><td>Compatibility and operations</td></tr>
+<tr><td>App information</td><td>App identifiers, versions, and SDK information</td><td>Advertising operations</td></tr>
+<tr><td>Advertising interactions</td><td>Requests, impressions, clicks, and related events</td><td>Performance measurement</td></tr>
+<tr><td>Diagnostics</td><td>Errors, performance, and stability information</td><td>Service reliability</td></tr>
+<tr><td>Security information</td><td>Invalid traffic and fraud-related information</td><td>Fraud prevention</td></tr>
+<tr><td>Privacy choices</td><td>Consent and restriction status, where applicable</td><td>Respecting user choices</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Actual information processing may vary depending on advertising SDK versions and configurations, device environments, geographic regions, privacy choices, consent status, and applicable laws.</p>
+
+<p>These categories are examples of information that may be processed. Not every category is necessarily processed on every device.</p>
+
+<p>The Developer does not directly collect users' advertising identifiers to create its own user profiles for core random cleaning assignment functionality.</p>
+
+<h3>4.2 Separation of User Data and Advertising Information</h3>
+
+<div class="notice">
+<strong>Information Not Directly Provided to Advertising SDKs</strong>
+<ul>
+  <li>Participant names, nicknames, and participant lists.</li>
+  <li>Cleaning area names and assignment quantities.</li>
+  <li>User-entered assignment conditions.</li>
+  <li>Random cleaning assignment results.</li>
+  <li>School or workplace information contained in user-entered content.</li>
+  <li>Google Play Age Signals information and age confirmation status.</li>
+</ul>
+<p>The Developer does not directly provide such information as advertising service inputs or use it for advertising targeting, marketing, user tracking, commercial profiling, or AI model training.</p>
+</div>
+
+<h3>4.3 Advertising Provider Privacy Policies</h3>
+
+<p>For further information about advertising-related data processing, please refer to the following provider privacy resources.</p>
+
+<ul>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+</ul>
+
+<h2 id="en-5">5. Data Stored on the Device</h2>
+
+<h3>5.1 Local Data Storage</h3>
+
+<p>The App may store certain information locally on users' devices to provide functionality and maintain user settings.</p>
+
+<p>Such information may include App preferences, data necessary for participant and cleaning area configuration, assignment conditions, and local state necessary for supported functionality.</p>
+
+<p>Actual storage practices may vary according to the installed App version and functionality used.</p>
+
+<h3>5.2 Advertising Frequency Management</h3>
+
+<p>The preceding advertisement display time and necessary advertising frequency-control state may be stored locally to reduce excessive interstitial advertising.</p>
+
+<p>The current advertising configuration does not create new advertising exemption state through rewarded advertisement viewing.</p>
+
+<h3>5.3 Server Storage and Cloud Synchronization</h3>
+
+<p>The Developer does not provide a separate server or Developer-operated cloud synchronization service for automatically collecting or storing user-entered information and cleaning assignment data.</p>
+
+<p>Android backup and restoration functionality may operate separately according to device settings and the actual App backup configuration.</p>
+
+<h3>5.4 Age-Related Information</h3>
+
+<p>Age-related information received through Google Play Age Signals API is processed only within the scope and duration necessary for legal compliance and age-appropriate safeguards as described in Section 12.</p>
+
+<h2 id="en-6">6. Data Sharing and International Processing</h2>
+
+<h3>6.1 Restrictions on Sharing User Data</h3>
+
+<p>The Developer does not sell or rent participant names, nicknames, cleaning area names, assignment quantities, or assignment results entered or generated by users.</p>
+
+<p>Such information is not automatically uploaded to Developer-operated servers or directly transmitted to advertising providers for advertising purposes.</p>
+
+<h3>6.2 Advertising Information Processing and Sharing</h3>
+
+<p>Unity LevelPlay, Meta Audience Network, and associated advertising technology providers may process or share device-related and advertising-related information necessary for advertising delivery, performance measurement, service security, and fraud prevention.</p>
+
+<p>Such third-party data processing is governed by the respective providers' privacy policies and applicable laws.</p>
+
+<p>In certain jurisdictions, disclosure of advertising identifiers may constitute a sale, sharing, or targeted advertising under applicable privacy laws. Relevant opt-out and processing restriction rights may apply.</p>
+
+<h3>6.3 International Data Processing</h3>
+
+<p>Unity, Meta, Google, and associated global service providers may process or retain technical information necessary for their services outside users' countries of residence.</p>
+
+<p>Such information may include advertising identifiers, IP addresses, device information, App identifiers, advertising interactions, and technical diagnostics.</p>
+
+<p>Specific processing locations, transfer arrangements, retention periods, and safeguards depend on actual service configurations and the providers' privacy resources.</p>
+
+<p>The Developer does not internationally transmit participant names, cleaning area information, assignment results, or Google Play Age Signals information for storage on its own servers.</p>
+
+<p>Where applicable laws require separate international transfer notices, consent, or safeguards, those requirements apply.</p>
+
+<h3>6.4 User-Initiated Sharing</h3>
+
+<p>When users independently transfer cleaning assignment results, participant lists, or screenshots to other individuals or external services, such information may be separately stored or processed outside the App.</p>
+
+<p>Information transferred to external services may be governed by their respective privacy policies and terms of service.</p>
+
+<h3>6.5 Legally Required Disclosure</h3>
+
+<p>Information actually held by the Developer may be disclosed to competent authorities to the extent necessary to comply with lawful requests or legal obligations.</p>
+
+<h2 id="en-7">7. Data Retention and Deletion</h2>
+
+<h3>7.1 Local Data Retention</h3>
+
+<p>Data stored locally by the App may remain on users' devices for as long as necessary to provide functionality and maintain settings or until deleted by users.</p>
+
+<p>Advertising frequency-control information may be retained locally as necessary to reduce excessive advertising.</p>
+
+<h3>7.2 Local Data Deletion</h3>
+
+<p>Users may manage or delete locally stored data through the following methods:</p>
+
+<ul>
+  <li>Use supported in-App input and data deletion functionality.</li>
+  <li>Use supported preference management and reset functionality.</li>
+  <li>Clear App data through Android settings.</li>
+  <li>Uninstall the App.</li>
+</ul>
+
+<p>Clearing cache alone may not remove all user-entered information and App preferences.</p>
+
+<p>Clearing App data or uninstalling the App generally removes App-specific local data from the device.</p>
+
+<h3>7.3 Android Backup and Restoration</h3>
+
+<p>Depending on device backup and restoration settings, device transfer functionality, and the actual App backup configuration, certain data may be backed up or restored.</p>
+
+<p>These platform services are separate from any Developer-operated data storage service.</p>
+
+<p>Externally saved screenshots, copied assignment results, and information shared with other services may require separate management or deletion.</p>
+
+<h3>7.4 Remote Data Management Limitations</h3>
+
+<p>The Developer cannot remotely retrieve, modify, restore, or delete participant information, cleaning area information, assignment results, or App preferences stored exclusively on users' devices.</p>
+
+<h3>7.5 Third-Party Data Retention and Deletion</h3>
+
+<p>Retention periods and deletion procedures for information processed by Unity, Meta, Google, and other third-party service providers depend on their respective privacy policies and applicable laws.</p>
+
+<p>Clearing App data or uninstalling the App does not automatically delete information already processed or retained by third-party services.</p>
+
+<h2 id="en-8">8. Privacy and Advertising Choices</h2>
+
+<h3>8.1 Advertising Privacy Choices</h3>
+
+<p>Advertising services may provide personalized or non-personalized advertisements depending on applicable laws, geographic regions, device settings, service configurations, and user privacy choices.</p>
+
+<p>Users may manage advertising identifier-related choices through the privacy and advertising settings available on their Android devices.</p>
+
+<p>Depending on the device and operating system version, users may be able to reset or delete their advertising identifier.</p>
+
+<p>Where Unity LevelPlay or Meta provides additional privacy controls, users may review or modify applicable privacy choices through those mechanisms.</p>
+
+<p>Restricting personalized advertising or deleting an advertising identifier does not necessarily stop all advertisements or all advertising-related information processing.</p>
+
+<p>Where applicable laws require prior consent, opt-out, withdrawal, or processing restriction mechanisms, those requirements and user choices must be respected.</p>
+
+<div class="notice">
+<strong>Age Confirmation and Privacy Consent Are Separate</strong>
+<p>Installing the App, reading this Privacy Policy, or confirming adult status does not itself satisfy separately required advertising-related privacy consent procedures.</p>
+</div>
+
+<h3>8.2 Applicable Privacy Rights</h3>
+
+<p>Depending on applicable privacy laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion of personal information.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>Requests concerning personal information actually processed or held by the Developer may be submitted using the contact information described in Section 14.</p>
+
+<p>For information independently processed by Unity, Meta, or Google, users may also consult the respective providers' privacy request procedures.</p>
+
+<p>These limitations do not exclude the Developer's applicable privacy protection obligations.</p>
+
+<h2 id="en-9">9. Data Security</h2>
+
+<h3>9.1 Information Protection Measures</h3>
+
+<p>The Developer seeks to protect information processed by the App by minimizing unnecessary information processing and permissions and maintaining reasonable technical and organizational safeguards.</p>
+
+<p>Local storage alone does not establish that all stored information is separately encrypted.</p>
+
+<p>No Internet communication method, mobile device, or electronic storage method can guarantee absolute security.</p>
+
+<h3>9.2 Privacy in Schools and Workplaces</h3>
+
+<div class="warning">
+<strong>Recommended Participant Privacy Practices</strong>
+<ul>
+  <li>Use nicknames, numbers, or arbitrary identifiers instead of unnecessary real names.</li>
+  <li>Avoid entering unnecessary personal information concerning schools, classes, and workplaces.</li>
+  <li>Ensure lawful authorization when processing students' or employees' personal information.</li>
+  <li>Avoid entering participants' contact details, addresses, and health information.</li>
+  <li>Use caution when displaying participant lists on public screens or projectors.</li>
+  <li>Review assignment results for personal information before sharing them externally.</li>
+  <li>Delete unnecessary participant lists and assignment data after use.</li>
+  <li>Use supported device screen-lock controls and keep the operating system and App updated.</li>
+</ul>
+</div>
+
+<p>When multiple people share a single device, the App cannot guarantee the confidentiality of all information displayed or stored on that device.</p>
+
+<h2 id="en-10">10. Third-Party Services</h2>
+
+<p>The App may use the following third-party services and system components for service operations, advertising, and necessary platform functionality.</p>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>Purpose: Advertising mediation, advertising management, ordinary performance measurement, and fraud prevention.</p>
+<ul>
+  <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>Purpose: Banner and interstitial advertising delivery, performance measurement, service security, and fraud prevention.</p>
+<ul>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+  <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Google Play and Android</strong>
+<p>Purpose: App distribution, necessary platform functionality, and applicable age-related safeguards.</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+</ul>
+</div>
+
+<h3>10.1 Permissions and System Capabilities</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="App permissions and purposes">
+<table>
+<thead>
+<tr>
+  <th scope="col">Permission or Capability</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>android.permission.INTERNET</code></td><td>Advertisement requests and necessary platform communications.</td></tr>
+<tr><td><code>android.permission.ACCESS_NETWORK_STATE</code></td><td>Network connectivity checks.</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Permitted advertising identifier access and measurement.</td></tr>
+<tr><td>Android App-specific storage</td><td>Saving necessary local functionality data and preferences.</td></tr>
+<tr><td>Google Play platform functionality</td><td>App distribution and applicable age-related safeguards.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These are examples of permissions and capabilities that may be used. Actual inclusion depends on App versions, Android versions, and SDK configurations.</p>
+
+<p>Core random cleaning assignment functionality does not require access to cameras, microphones, contact lists, precise GPS locations, biometric information, or financial accounts.</p>
+
+<h2 id="en-11">11. External Links</h2>
+
+<p>Selecting advertisements, privacy policy links, or necessary platform-related links may open external websites or applications.</p>
+
+<p>The contents, privacy practices, and security policies of external websites and services are governed by the respective service providers.</p>
+
+<p>External advertisements do not represent official product endorsements, quality guarantees, security certifications, or official affiliations with advertisers.</p>
+
+<p>The Developer does not directly control every independent third-party information processing practice. However, applicable Developer privacy obligations continue to apply.</p>
+
+<p>Users should verify the trustworthiness and privacy practices of external services before using them or providing personal information.</p>
+
+<h2 id="en-12">12. Children's Privacy and Age-Related Safeguards</h2>
+
+<p>The App is a general-purpose random cleaning assignment utility and is not designed to intentionally collect personal information from children.</p>
+
+<p>However, children or minors may use the App or participate in cleaning assignments in schools, classrooms, households, and group activities.</p>
+
+<p>The Developer does not intentionally require children's contact details, addresses, identity documents, or other directly identifying personal information for core functionality.</p>
+
+<p>Additional safeguards may apply according to the actual target audience, content rating, distribution regions, Google Play policies, and applicable laws.</p>
+
+<h3>12.1 Google Play Age Signals API</h3>
+
+<p>The App may use Google Play Age Signals API to support legal compliance and age-appropriate App experiences.</p>
+
+<p>Age ranges, age-related status, and associated signals supplied through Google Play are processed locally to the extent necessary for these purposes.</p>
+
+<p>Signal availability and contents may vary according to geographic regions, Google Play account status, platform settings, and applicable laws.</p>
+
+<p>The Developer does not directly request exact dates of birth, government-issued identification numbers, identity documents, or identity document photographs for age confirmation.</p>
+
+<p>Participant names, cleaning area information, school or workplace-related input, and assignment results are not analyzed to infer users' actual ages or identities.</p>
+
+<h3>12.2 Age Confirmation and Protective Measures</h3>
+
+<p>The App is designed to apply age-related safeguards for children and minors within the scope permitted by applicable laws and platform requirements.</p>
+
+<p>When a user is identified as under 18, or when the user's age cannot be established, the App is designed to restrict:</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>Necessary restrictions are designed to remain in effect while age confirmation is pending, when necessary age signals are unavailable, or when an age confirmation error occurs.</p>
+
+<p>Necessary safeguards may continue to apply when users postpone age confirmation.</p>
+
+<p>Any separately supported self-reported adult confirmation procedure may be used only where permitted by applicable laws and platform requirements. It does not replace mandatory age verification or parental approval procedures.</p>
+
+<p>Where age confirmation is not required, applicable laws, platform requirements, and protective App settings continue to govern necessary safeguards.</p>
+
+<p>These advertising restrictions concern application-initiated SDK initialization, advertisement requests, and displays. Independent SDK initialization and internal network communications depend on the actual technical configuration of the relevant release.</p>
+
+<div class="notice">
+<strong>Core Functionality During Advertising Restrictions</strong>
+
+<p>When advertising is unavailable or restricted, the following core functionality is designed to remain available, subject to applicable laws and platform eligibility requirements:</p>
+
+<ul>
+  <li>Entering participant names and nicknames.</li>
+  <li>Entering and configuring cleaning areas.</li>
+  <li>Setting the number of people assigned to each area.</li>
+  <li>Random assignment of participants to cleaning areas.</li>
+  <li>Viewing generated assignment results.</li>
+  <li>Managing supported local data and App preferences.</li>
+</ul>
+</div>
+
+<h3>12.3 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals Processing Principles</strong>
+
+<p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+
+<p>Age signals are not used as advertising service inputs, advertising targeting criteria, or monetization optimization data.</p>
+
+<p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, user tracking, or profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+  <li>No commercial optimization of advertising placement, frequency, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No commercial analysis combining age information with participant lists, cleaning areas, assignment quantities, or assignment results.</li>
+  <li>No alteration or manipulation of random cleaning assignment algorithms or individual participant selection probabilities using age information.</li>
+  <li>No commercial evaluation of students' or employees' diligence, work performance, or behavior using age information.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+  <li>No use as proof of legal identity, teaching qualifications, employment relationships, or parental consent.</li>
+</ul>
+
+<p>Age-related information processing is limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</p>
+
+<h3>12.4 Separation of App Users and Assignment Participants</h3>
+
+<p>The App may be used by teachers, guardians, workplace managers, or group organizers entering multiple people's names on a single device.</p>
+
+<p>Age-related signals supplied by Google Play concern the relevant App usage environment and do not establish the actual age of every person included in a cleaning participant list.</p>
+
+<p>When an adult user enters the names of students or minors, that adult's age information does not establish that every assignment participant is an adult.</p>
+
+<p>The Developer does not create individual participant age profiles using participant names, school information, workplace information, or assignment data.</p>
+
+<p>Google Play Age Signals information is not used as an input to ordinary random participant selection, assignment quantity allocation, or cleaning area assignment algorithms.</p>
+
+<h3>12.5 Parents, Guardians, and Responsible Organizers</h3>
+
+<p>Parents and legal guardians may use supported Android and Google Play parental controls.</p>
+
+<p>Teachers, guardians, workplace managers, and group organizers should ensure lawful authorization to process participant information and enter only the minimum information necessary.</p>
+
+<p>Particular care should be taken to avoid unnecessarily entering or publicly displaying children's real names, school names, contact details, addresses, or other identifiers.</p>
+
+<p>Concerns regarding inappropriate processing of children's or minors' personal information may be submitted using the Developer contact information described in Section 14.</p>
+
+<p>The Developer will review appropriate protective and deletion measures in accordance with applicable laws and procedures.</p>
+
+<h3>12.6 Google Play Families Requirements and Privacy Consent</h3>
+
+<p>Age confirmation and advertising-related privacy consent are separate matters.</p>
+
+<p>Confirmation of adult status does not satisfy separately required privacy consent procedures or mandatory parental approval requirements.</p>
+
+<p>Where Google Play Families requirements apply, relevant advertising SDK, advertisement content, personal information processing, and parental requirements must be satisfied separately.</p>
+
+<p>Age-related safeguards alone do not establish compliance with every Families or content rating requirement.</p>
+
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></p>
+
+<h2 id="en-13">13. Changes to This Privacy Policy</h2>
+
+<p>This Privacy Policy may be updated to reflect changes including:</p>
+
+<ul>
+  <li>Random cleaning assignment and related App functionality.</li>
+  <li>Local data storage and deletion practices.</li>
+  <li>Advertising SDKs, networks, and advertising formats.</li>
+  <li>Advertising intervals and frequency-control practices.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>App permissions and third-party service configurations.</li>
+  <li>Applicable privacy laws and Google Play policies.</li>
+</ul>
+
+<p>Updated versions will be published on this webpage with a revised last-updated date.</p>
+
+<p>Material changes will involve additional notices or separate consent procedures where required by applicable law.</p>
+
+<p>Google Play Data safety disclosures will be reviewed and updated to reflect actual information processing, App permissions, and SDK configurations.</p>
+
+<div class="service-box">
+<strong>Revision History</strong>
+<p>Original Effective Date: November 9, 2026</p>
+<p>Previous Update: November 9, 2026</p>
+<p><strong>Last Updated: December 10, 2026</strong></p>
+<p>This revision reflects the Meta Audience Network advertising configuration, removal of rewarded advertising, interstitial advertising intervals, Google Play Age Signals API, participant privacy safeguards, international data processing, and applicable user privacy rights.</p>
+</div>
+
+<h2 id="en-14">14. Developer Information and Contact</h2>
+
+<h3>14.1 Developer Contact</h3>
+
+<div class="service-box">
+<p><strong>Developer:</strong> JCraft Studio</p>
+<p><strong>Application:</strong> Random Cleaning Assignment</p>
+<p><strong>Platform:</strong> Google Play (Android)</p>
+<p><strong>Contact:</strong> Developer contact information published on the App's official Google Play Store listing.</p>
+</div>
+
+<p>For privacy-related inquiries, data deletion requests, exercise of privacy rights, or App support, please use the Developer contact information published on Google Play.</p>
+
+<p>Contact information, inquiry contents, and attachments voluntarily submitted by users may be processed for the scope and duration necessary to respond to inquiries and comply with applicable legal obligations.</p>
+
+<p>Information provided through support inquiries is not used for advertising targeting, commercial profiling, or AI model training.</p>
+
+<p>Inquiry-related information that is no longer necessary will be appropriately deleted, except where retention is required by applicable law.</p>
+
+<div class="warning">
+<strong>Protect Participant Privacy When Contacting the Developer</strong>
+<p>Avoid unnecessarily submitting actual student or employee names, classroom information, contact details, confidential workplace information, or other sensitive information.</p>
+<p>When reporting errors, use fictional names, test cleaning areas, or screenshots with personal information removed whenever possible.</p>
+</div>
+
+<h3>14.2 Random Cleaning Assignment Results</h3>
+
+<p>Cleaning assignment results are generated according to user-entered participants, cleaning areas, assignment quantities, and the random assignment method implemented in the App.</p>
+
+<p>Generated results are provided for ordinary reference and convenience.</p>
+
+<p>The App does not guarantee complete fairness, equal workloads, identical cleaning difficulty, or any particular assignment outcome under every circumstance.</p>
+
+<p>Actual workloads, safety conditions, participants' physical abilities, and other relevant factors should be separately reviewed by responsible organizers.</p>
+
+<p>Assignment results do not constitute evaluations or certifications of students' or employees' diligence, academic achievement, work performance, or other personal characteristics.</p>
+
+<p>The App is not provided as an official attendance management system, personnel evaluation system, school administration system, or professional occupational safety management system.</p>
+
+<p>Users should not impose unreasonable disadvantages, discriminate against participants, or require dangerous work solely because of App-generated results.</p>
+
+<h3>14.3 Copyright and Intellectual Property</h3>
+
+<p>Rights in original software code, user interfaces, designs, icons, and independently created App content belong to JCraft Studio or their respective lawful rights holders.</p>
+
+<p>The Developer does not claim exclusive ownership of user-entered participant names, cleaning area information, assignment results, or generally known random assignment methods.</p>
+
+<p>Users must respect applicable laws and third-party rights when processing or sharing other people's personal information or user-entered content.</p>
+
+<p>Android, Google Play, Unity, Unity LevelPlay, Meta, and Meta Audience Network are names or trademarks belonging to their respective lawful owners.</p>
+
+<h3>14.4 Service Limitations and Liability</h3>
+
+<p>The Developer makes reasonable efforts to provide stable operation but does not guarantee uninterrupted or error-free functionality on every device or under every usage condition.</p>
+
+<p>Input errors, duplicate names, incorrect assignment quantities, operating system behavior, storage errors, device failure, and other technical issues may affect assignment results or local data.</p>
+
+<p>Responsibility for losses is determined according to applicable laws and the specific circumstances involved.</p>
+
+<p>Nothing in this Privacy Policy excludes or restricts Developer liability, privacy obligations, or user rights that cannot lawfully be excluded or restricted.</p>
+
+<h3>14.5 Privacy Policy Webpage</h3>
+
+<p>This webpage uses browser language settings and URL language selections to display the Korean or English Privacy Policy.</p>
+
+<p>This HTML document itself does not contain separate cookies, Local Storage, advertisements, or visitor-tracking analytics scripts.</p>
+
+<p>The hosting provider may independently process IP addresses, access times, and request-related technical information for webpage delivery and security.</p>
+
+<h3>14.6 Applicable Laws</h3>
+
+<p>Applicable laws of the Republic of Korea and mandatory privacy and consumer protection laws in countries and regions where the App is offered may apply.</p>
+
+<p>Nothing in this Privacy Policy excludes users' rights or the Developer's applicable privacy protection obligations.</p>
+
+<p class="updated">
+Original Effective Date: November 9, 2026<br>
+Last Updated: December 10, 2026
+</p>
+
+<a class="top-link" href="#top">Back to top</a>
+
+</article>
+</section>
+
+<!-- ======================================== -->
+<!-- FOOTER                                   -->
+<!-- ======================================== -->
+
+<footer>
+  <p><strong>JCraft Studio</strong></p>
+  <p>Random Cleaning Assignment · 청소구역 랜덤 배정</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Original Effective Date / 최초 시행일: 2026-11-09</p>
+  <p>Last Updated / 최종 수정일: 2026-12-10</p>
+  <p>&copy; <span id="current-year">2026</span> JCraft Studio. All rights reserved.</p>
+
+  <a class="top-link" href="#top"
+     data-ko="맨 위로 이동"
+     data-en="Back to top">맨 위로 이동</a>
+</footer>
 
 </main>
+
+<!-- ======================================== -->
+<!-- LANGUAGE SWITCHING                       -->
+<!-- ======================================== -->
+
+<script>
+(function () {
+  "use strict";
+
+  const languages = ["ko", "en"];
+
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("btn-ko"),
+    en: document.getElementById("btn-en")
+  };
+
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function getInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    const queryLanguage = new URLSearchParams(
+      window.location.search
+    ).get("lang");
+
+    if (languages.includes(queryLanguage)) {
+      return queryLanguage;
+    }
+
+    return (navigator.language || "ko")
+      .toLowerCase()
+      .startsWith("ko") ? "ko" : "en";
+  }
+
+  function setLanguage(language) {
+    const selected = languages.includes(language)
+      ? language
+      : "ko";
+
+    document.documentElement.lang = selected;
+
+    languages.forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      if (active) {
+        buttons[key].setAttribute("aria-current", "true");
+      } else {
+        buttons[key].removeAttribute("aria-current");
+      }
+    });
+
+    document.querySelectorAll("[data-ko][data-en]")
+      .forEach(function (element) {
+        const translation = element.dataset[selected];
+
+        if (translation) {
+          element.textContent = translation;
+        }
+      });
+
+    document.title = selected === "ko"
+      ? "개인정보처리방침 | 청소구역 랜덤 배정 | JCraft Studio"
+      : "Privacy Policy | Random Cleaning Assignment | JCraft Studio";
+  }
+
+  function changeLanguage(language) {
+    setLanguage(language);
+
+    try {
+      const url = new URL(window.location.href);
+
+      url.searchParams.set("lang", language);
+      url.hash = language;
+
+      window.history.replaceState(null, "", url);
+    } catch (error) {
+      // Language switching remains available.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    if (!languageFromHash()) {
+      return;
+    }
+
+    let targetId = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (targetId === "korean") {
+      targetId = "ko";
+    }
+
+    if (targetId === "english") {
+      targetId = "en";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.ko.addEventListener("click", function (event) {
+    event.preventDefault();
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function (event) {
+    event.preventDefault();
+    changeLanguage("en");
+  });
+
+  window.addEventListener("hashchange", function () {
+    const language = languageFromHash();
+
+    if (language) {
+      setLanguage(language);
+      scrollToHashTarget();
+    }
+  });
+
+  window.addEventListener("popstate", function () {
+    setLanguage(getInitialLanguage());
+    scrollToHashTarget();
+  });
+
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+
+  setLanguage(getInitialLanguage());
+  scrollToHashTarget();
+})();
+</script>
 
 </body>
 </html>
