@@ -1,165 +1,2149 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy - LED Drawing Board</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 24px;
-      line-height: 1.6;
-      color: #222;
-    }
-    h1, h2 {
-      color: #111;
-    }
-    hr {
-      margin: 36px 0;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LED 그림 전광판 개인정보처리방침. Privacy Policy for LED Drawing Board by JCraft Studio.">
+<meta name="theme-color" content="#172033">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="index, follow">
+
+<title>LED 그림 전광판 개인정보처리방침 | LED Drawing Board Privacy Policy</title>
+
+<style>
+:root {
+  color-scheme: light dark;
+  --primary: #2563eb;
+  --heading: #172033;
+  --background: #f5f7fa;
+  --surface: #ffffff;
+  --text: #252b35;
+  --secondary: #64748b;
+  --border: #e0e5ed;
+  --notice: #eff6ff;
+  --soft: #f8fafc;
+  --warning: #fff8e8;
+  --warning-border: #ead5a5;
+  --warning-text: #80571d;
+  --shadow: 0 6px 24px rgba(15,23,42,.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #93c5fd;
+    --heading: #e2e8f0;
+    --background: #10141c;
+    --surface: #1b2230;
+    --text: #e5eaf2;
+    --secondary: #a6b2c5;
+    --border: #364153;
+    --notice: #202f49;
+    --soft: #242d3b;
+    --warning: #352c20;
+    --warning-border: #705a35;
+    --warning-text: #f3d79d;
+    --shadow: none;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",
+    "Noto Sans KR","Malgun Gothic",Arial,sans-serif;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.container {
+  width: min(940px,calc(100% - 32px));
+  margin: 0 auto;
+  padding: 28px 0 48px;
+}
+
+.header {
+  padding: 34px;
+  margin-bottom: 22px;
+  border-radius: 22px;
+  background: linear-gradient(135deg,#101827,#172b4d,#254d91);
+  color: #ffffff;
+  box-shadow: 0 12px 30px rgba(23,32,51,.18);
+}
+
+.app-icon {
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: 4px;
+  width: 74px;
+  height: 74px;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+  background: #0b1220;
+  border: 1px solid rgba(255,255,255,.2);
+}
+
+.app-icon span {
+  border-radius: 2px;
+  background: #253247;
+}
+
+.app-icon span.on {
+  background: #60a5fa;
+  box-shadow: 0 0 7px rgba(96,165,250,.65);
+}
+
+.app-icon span.green {
+  background: #4ade80;
+  box-shadow: 0 0 7px rgba(74,222,128,.55);
+}
+
+.header h1 {
+  margin: 0 0 10px;
+  font-size: clamp(25px,5vw,36px);
+  line-height: 1.35;
+  letter-spacing: -.03em;
+}
+
+.header p {
+  margin: 5px 0;
+  color: #dbeafe;
+}
+
+.app-name {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.date-group,.language-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.date-label {
+  padding: 7px 12px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.language-button {
+  min-width: 100px;
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  color: #ffffff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.language-button:hover {
+  background: rgba(255,255,255,.22);
+}
+
+.language-button[aria-pressed="true"] {
+  background: #ffffff;
+  color: #172033;
+  border-color: #ffffff;
+}
+
+button:focus-visible,a:focus-visible {
+  outline: 3px solid #eab54e;
+  outline-offset: 4px;
+}
+
+.policy {
+  padding: clamp(20px,5vw,34px);
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  margin: 32px 0 14px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--border);
+  color: var(--heading);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+h3 {
+  margin: 23px 0 9px;
+  color: var(--heading);
+  font-size: 17px;
+}
+
+.policy > h2:first-child {
+  margin-top: 0;
+}
+
+p { margin: 10px 0; }
+
+ul,ol {
+  margin: 10px 0 16px;
+  padding-left: 24px;
+}
+
+li { margin-bottom: 7px; }
+
+a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.notice,.warning,.service-box {
+  margin: 18px 0;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.notice {
+  background: var(--notice);
+  border-left: 4px solid var(--primary);
+}
+
+.warning {
+  background: var(--warning);
+  color: var(--warning-text);
+  border-color: var(--warning-border);
+  border-left: 4px solid #d6a244;
+}
+
+.service-box { background: var(--soft); }
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  min-width: 410px;
+  border-collapse: collapse;
+}
+
+th,td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+th {
+  background: var(--notice);
+  color: var(--heading);
+}
+
+tr:last-child td { border-bottom: 0; }
+
+.toc {
+  margin: 22px 0;
+  padding: 16px 0;
+  border-block: 1px solid var(--border);
+}
+
+.toc ol {
+  columns: 2;
+  column-gap: 28px;
+}
+
+.toc li {
+  break-inside: avoid;
+  font-size: 14px;
+}
+
+.updated,.small {
+  color: var(--secondary);
+  font-size: 13px;
+}
+
+code {
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: var(--soft);
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.footer {
+  padding: 22px 12px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--secondary);
+  font-size: 13px;
+}
+
+.footer p { margin: 5px 0; }
+
+[hidden] { display: none !important; }
+
+@media (max-width:600px) {
+  .container {
+    width: calc(100% - 20px);
+    padding-top: 12px;
+  }
+  .header,.policy {
+    padding: 22px 16px;
+    border-radius: 15px;
+  }
+  .header { margin-bottom: 14px; }
+  h2 { font-size: 20px; }
+  h3 { font-size: 16px; }
+  p,li { font-size: 14px; }
+  .toc ol { columns: 1; }
+  .notice,.warning,.service-box { padding: 14px; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --primary: #2563eb;
+    --heading: #172033;
+    --background: #ffffff;
+    --surface: #ffffff;
+    --text: #111111;
+    --secondary: #555555;
+    --border: #dddddd;
+    --notice: #eff6ff;
+    --soft: #f8fafc;
+    --warning: #fff8e8;
+    --warning-border: #dddddd;
+    --warning-text: #80571d;
+    --shadow: none;
+  }
+
+  .container { width: 100%; padding: 0; }
+  .header { background: #fff; color: #111; padding: 12px 0; box-shadow: none; }
+  .header p,.date-label { color: #333; }
+  .date-label { border: 0; padding: 2px; }
+  .app-icon,.language-buttons,.toc,.top-link { display: none; }
+  .policy { border: 0; padding: 0; box-shadow: none; }
+  .policy[hidden] { display: block !important; }
+  .policy + .policy { break-before: page; }
+  h2,h3 { break-after: avoid; }
+  table { min-width: 0; }
+  th,td { padding: 8px; font-size: 11px; }
+}
+</style>
 </head>
-<body>
 
-  <h1>Privacy Policy</h1>
-  <p><strong>App:</strong> LED Drawing Board</p>
-  <p><strong>Last updated:</strong> May 26, 2026</p>
+<body id="top">
+<main class="container">
 
-  <h2>1. Overview</h2>
-  <p>
-    LED Drawing Board is a pixel drawing and LED board display app. This app is designed to let users create, save, and share pixel-style drawings.
-  </p>
+<header class="header">
+  <div class="app-icon" aria-hidden="true">
+    <span></span><span class="on"></span><span></span><span class="on"></span><span></span>
+    <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span>
+    <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span>
+    <span></span><span class="green"></span><span class="green"></span><span class="green"></span><span></span>
+    <span></span><span></span><span class="green"></span><span></span><span></span>
+  </div>
 
-  <h2>2. Personal Information</h2>
-  <p>
-    This app does not require users to create an account and does not ask users to directly provide personal information such as name, email address, phone number, or address.
-  </p>
+  <h1 id="page-title">LED 그림 전광판 개인정보처리방침</h1>
+  <p class="app-name">LED Drawing Board · LED 그림 전광판</p>
+  <p>JCraft Studio</p>
 
-  <h2>3. Locally Stored Data</h2>
-  <p>
-    The app may store user-created drawing data, app settings, language preferences, theme preferences, and history data locally on the user’s device.
-  </p>
-  <p>
-    This locally stored data is used only to provide app features such as saved drawing history, re-editing saved boards, and app preference management.
-  </p>
+  <div class="date-group">
+    <span class="date-label" id="previous-date">이전 수정일: 2026-05-26</span>
+    <span class="date-label" id="updated-date">최종 수정일: 2026-12-11</span>
+  </div>
 
-  <h2>4. Image Saving and Sharing</h2>
-  <p>
-    Users may save their LED board drawings as PNG images or share them through other apps installed on their device.
-  </p>
-  <p>
-    The app does not control how third-party apps handle shared images after the user chooses to share them.
-  </p>
+  <nav class="language-buttons" id="language-switcher"
+       aria-label="언어 선택 / Language selection" hidden>
+    <button type="button" class="language-button" id="ko-button"
+            lang="ko" aria-controls="ko" aria-pressed="false">한국어</button>
+    <button type="button" class="language-button" id="en-button"
+            lang="en" aria-controls="en" aria-pressed="false">English</button>
+  </nav>
+</header>
 
-  <h2>5. Advertising</h2>
-  <p>
-    This app may display advertisements using Google AdMob. Advertising SDKs may collect or use device identifiers and related technical information to provide, measure, and improve ads.
-  </p>
-  <p>
-    For more information about how Google handles data, please refer to Google’s Privacy Policy and Google’s advertising policies.
-  </p>
+<!-- ======================================== -->
+<!-- 한국어 개인정보처리방침                   -->
+<!-- ======================================== -->
 
-  <h2>6. Third-Party Services</h2>
-  <p>
-    This app may use third-party services such as Google AdMob and Google Play services. These services may process data according to their own privacy policies.
-  </p>
+<article class="policy" id="ko" lang="ko">
 
-  <h2>7. Permissions</h2>
-  <p>
-    The app may use device storage or sharing-related functions only for saving and sharing user-created images. The app does not access user files for unrelated purposes.
-  </p>
+<h2>개인정보 처리 핵심 안내</h2>
 
-  <h2>8. Children’s Privacy</h2>
-  <p>
-    This app is not specifically directed to children. The app does not knowingly collect personal information from children.
-  </p>
+<p>본 개인정보처리방침은 JCraft Studio(이하 "개발자")가 독립적으로 개발하고 운영하는 <strong>LED 그림 전광판(LED Drawing Board)</strong> 앱에 적용됩니다.</p>
 
-  <h2>9. Data Security</h2>
-  <p>
-    User-created drawing data and app settings are primarily stored locally on the user’s device. However, no method of electronic storage or transmission is completely secure.
-  </p>
+<div class="notice">
+  <strong>개인정보 보호 원칙</strong>
+  <ul>
+    <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+    <li>이용자가 제작한 픽셀 그림과 작업 기록은 원칙적으로 기기 내부에 저장됩니다.</li>
+    <li>그림 데이터 및 PNG 이미지를 개발자 운영 서버로 자동 업로드하지 않습니다.</li>
+    <li>그림 데이터와 이미지의 내용을 광고 타기팅 또는 AI 모델 학습에 사용하지 않습니다.</li>
+    <li>PNG 이미지 저장 및 외부 공유는 이용자의 직접적인 동작에 따라 이루어집니다.</li>
+    <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 기준으로 합니다.</li>
+    <li>배너 및 전면광고를 사용하며 보상형 광고를 제공하지 않습니다.</li>
+    <li>전면광고는 최소 3분의 표시 간격을 적용하도록 설계되었습니다.</li>
+    <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+  </ul>
+</div>
 
-  <h2>10. Changes to This Policy</h2>
-  <p>
-    This Privacy Policy may be updated from time to time. Any changes will be posted on this page with an updated date.
-  </p>
+<nav class="toc" aria-label="목차">
+  <strong>목차</strong>
+  <ol>
+    <li><a href="#ko-1">개요</a></li>
+    <li><a href="#ko-2">개인정보</a></li>
+    <li><a href="#ko-3">기기 내 저장 데이터</a></li>
+    <li><a href="#ko-4">이미지 저장 및 공유</a></li>
+    <li><a href="#ko-5">광고</a></li>
+    <li><a href="#ko-6">제3자 서비스</a></li>
+    <li><a href="#ko-7">권한</a></li>
+    <li><a href="#ko-8">아동 개인정보 및 연령 보호</a></li>
+    <li><a href="#ko-9">데이터 보안 및 이용자 권리</a></li>
+    <li><a href="#ko-10">개인정보처리방침 변경</a></li>
+    <li><a href="#ko-11">개발자 정보</a></li>
+  </ol>
+</nav>
 
-  <h2>11. Developer Information</h2>
-  <p>
-    For developer information and contact details, please refer to the app’s Google Play Store listing.
-  </p>
+<section id="ko-1">
+<h2>1. 개요</h2>
 
-  <hr>
+<p>LED 그림 전광판은 이용자가 픽셀 형태의 그림을 직접 제작하고 LED 전광판과 유사한 형태로 표시할 수 있도록 지원하는 유틸리티 앱입니다.</p>
 
-  <h1>개인정보처리방침</h1>
-  <p><strong>앱:</strong> LED 그림 전광판</p>
-  <p><strong>최종 업데이트:</strong> 2026년 5월 26일</p>
+<p>본 앱에서 제공하는 주요 기능은 다음과 같습니다.</p>
 
-  <h2>1. 개요</h2>
-  <p>
-    LED 그림 전광판은 사용자가 픽셀 그림을 그리고 LED 전광판처럼 표시할 수 있도록 제공되는 앱입니다.
-  </p>
+<ul>
+  <li>픽셀 그림 제작 및 편집</li>
+  <li>LED 전광판 형태의 그림 표시</li>
+  <li>제작한 그림 저장 및 조회</li>
+  <li>저장한 그림 다시 편집</li>
+  <li>제작한 그림의 PNG 이미지 저장</li>
+  <li>기기에 설치된 다른 앱을 통한 이미지 공유</li>
+  <li>언어, 테마 및 앱 환경설정 관리</li>
+</ul>
 
-  <h2>2. 개인정보</h2>
-  <p>
-    본 앱은 사용자 계정 생성을 요구하지 않으며, 이름, 이메일 주소, 전화번호, 주소와 같은 개인정보를 사용자가 직접 입력하도록 요구하지 않습니다.
-  </p>
+<p>실제 제공되는 기능은 설치된 앱 버전과 기기 환경에 따라 달라질 수 있습니다.</p>
 
-  <h2>3. 기기 내 저장 데이터</h2>
-  <p>
-    앱은 사용자가 만든 그림 데이터, 앱 설정, 언어 설정, 테마 설정, 작업 기록 등을 사용자 기기 내에 저장할 수 있습니다.
-  </p>
-  <p>
-    이러한 데이터는 저장된 그림 기록, 다시 편집 기능, 앱 설정 유지 등 앱 기능 제공을 위해서만 사용됩니다.
-  </p>
+<p>기본적인 그림 제작 및 편집 기능은 별도의 개발자 운영 서버 없이 이용할 수 있도록 설계되었습니다. 광고 및 필요한 플랫폼 서비스는 인터넷 연결을 사용할 수 있습니다.</p>
 
-  <h2>4. 이미지 저장 및 공유</h2>
-  <p>
-    사용자는 자신이 만든 LED 보드 이미지를 PNG 이미지로 저장하거나, 기기에 설치된 다른 앱을 통해 공유할 수 있습니다.
-  </p>
-  <p>
-    사용자가 이미지를 다른 앱으로 공유한 이후 해당 제3자 앱에서의 데이터 처리 방식은 본 앱이 통제하지 않습니다.
-  </p>
+<p>앱 설치, 앱 이용 또는 본 개인정보처리방침의 열람 자체가 관계 법령에서 별도로 요구하는 개인정보 처리 동의를 의미하지는 않습니다.</p>
+</section>
 
-  <h2>5. 광고</h2>
-  <p>
-    본 앱은 Google AdMob을 통해 광고를 표시할 수 있습니다. 광고 SDK는 광고 제공, 측정 및 개선을 위해 기기 식별자 및 관련 기술 정보를 수집하거나 사용할 수 있습니다.
-  </p>
-  <p>
-    Google의 데이터 처리 방식에 대한 자세한 내용은 Google 개인정보처리방침 및 광고 관련 정책을 참고하시기 바랍니다.
-  </p>
+<section id="ko-2">
+<h2>2. 개인정보</h2>
 
-  <h2>6. 제3자 서비스</h2>
-  <p>
-    본 앱은 Google AdMob, Google Play 서비스 등 제3자 서비스를 사용할 수 있습니다. 해당 서비스는 각자의 개인정보처리방침에 따라 데이터를 처리할 수 있습니다.
-  </p>
+<h3>2.1 개발자가 직접 요구하지 않는 정보</h3>
 
-  <h2>7. 권한</h2>
-  <p>
-    앱은 사용자가 만든 이미지를 저장하거나 공유하기 위한 목적의 저장 및 공유 관련 기능을 사용할 수 있습니다. 앱은 이와 무관한 목적으로 사용자 파일에 접근하지 않습니다.
-  </p>
+<p>본 앱은 별도의 사용자 계정 생성을 요구하지 않으며 기본적인 기능을 이용하기 위해 다음 정보를 개발자에게 직접 제출할 필요가 없습니다.</p>
 
-  <h2>8. 아동 개인정보</h2>
-  <p>
-    본 앱은 아동을 특별히 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.
-  </p>
+<ul>
+  <li>이용자의 법적 성명</li>
+  <li>이메일 주소 및 전화번호</li>
+  <li>거주지 주소</li>
+  <li>계정 비밀번호</li>
+  <li>주민등록번호 및 정부 발급 신분증</li>
+  <li>은행계좌 및 결제카드 정보</li>
+  <li>연락처 목록, 통화기록 및 문자메시지</li>
+  <li>정확한 GPS 위치정보</li>
+  <li>의료정보 및 생체인식 정보</li>
+</ul>
 
-  <h2>9. 데이터 보안</h2>
-  <p>
-    사용자가 만든 그림 데이터와 앱 설정은 주로 사용자 기기 내에 저장됩니다. 다만 전자적 저장 또는 전송 방식이 완전히 안전하다고 보장할 수는 없습니다.
-  </p>
+<p>다만 광고 및 플랫폼 서비스에 포함된 SDK는 제5조와 제8조에서 설명하는 기술 정보 및 연령 관련 정보를 처리할 수 있습니다.</p>
 
-  <h2>10. 개인정보처리방침 변경</h2>
-  <p>
-    본 개인정보처리방침은 필요에 따라 변경될 수 있으며, 변경 시 본 페이지에 업데이트된 날짜와 함께 게시됩니다.
-  </p>
+<p>이용자가 개발자에게 직접 문의하는 경우 자발적으로 제공한 연락처와 문의 내용이 처리될 수 있습니다.</p>
 
-  <h2>11. 개발자 정보</h2>
-  <p>
-    개발자 정보 및 문의처는 Google Play 스토어의 앱 등록정보를 참고하시기 바랍니다.
-  </p>
+<h3>2.2 이용자가 제작한 그림에 포함되는 개인정보</h3>
+
+<p>이용자가 직접 제작한 픽셀 그림에는 이름, 연락처, 주소, 특정 개인을 식별할 수 있는 표현 또는 기타 개인정보가 포함될 수 있습니다.</p>
+
+<p>개발자는 그림에 포함된 내용을 분석하여 이용자의 신원, 연령, 건강 상태, 종교, 정치적 성향 또는 기타 개인적 특성을 추론하지 않습니다.</p>
+
+<p>이용자는 불필요한 개인정보나 다른 사람의 민감정보를 그림에 포함하지 않도록 주의하시기 바랍니다.</p>
+
+<div class="notice">
+  <strong>이용자 제작 콘텐츠 보호 원칙</strong>
+  <ul>
+    <li>그림 데이터를 개발자 운영 서버로 자동 전송하지 않습니다.</li>
+    <li>그림의 내용, 색상, 픽셀 배열 및 디자인을 광고 SDK에 직접 제공하지 않습니다.</li>
+    <li>그림 데이터를 광고 타기팅, 사용자 추적 또는 상업적 프로파일링에 사용하지 않습니다.</li>
+    <li>그림이나 이미지의 내용을 얼굴 인식 또는 신원 확인에 사용하지 않습니다.</li>
+    <li>이용자가 제작한 그림을 판매하거나 임대하지 않습니다.</li>
+    <li>이용자 제작 콘텐츠를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  </ul>
+</div>
+</section>
+
+<section id="ko-3">
+<h2>3. 기기 내 저장 데이터</h2>
+
+<h3>3.1 로컬 저장 정보</h3>
+
+<p>앱은 이용자가 요청한 기능을 제공하기 위해 다음과 같은 정보를 기기 내부에서 처리하거나 저장할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="로컬 데이터 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>픽셀 그림 데이터</td><td>그림 제작 및 편집</td><td>로컬 처리 및 저장</td></tr>
+<tr><td>픽셀 색상 및 배열 정보</td><td>그림과 전광판 화면 표시</td><td>로컬 처리</td></tr>
+<tr><td>저장한 그림 및 작업 기록</td><td>저장 기록 조회 및 다시 편집</td><td>로컬 저장</td></tr>
+<tr><td>PNG 이미지</td><td>이용자가 요청한 이미지 저장 및 공유</td><td>기기 또는 이용자 선택 저장소</td></tr>
+<tr><td>언어 및 테마 설정</td><td>앱 환경설정 유지</td><td>로컬 저장</td></tr>
+<tr><td>광고 표시 시각 및 상태</td><td>광고 표시 빈도 관리</td><td>필요한 로컬 처리</td></tr>
+<tr><td>연령 관련 정보</td><td>법령 준수 및 연령 관련 보호 조치</td><td>필요한 범위의 로컬 처리</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>실제 저장되는 정보는 앱 버전과 이용하는 기능에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 이용자가 제작한 그림을 자동 수집하거나 중앙에서 관리하기 위한 별도의 온라인 사용자 데이터베이스를 운영하지 않습니다.</p>
+
+<h3>3.2 정보의 이용 목적</h3>
+
+<p>이용자가 직접 제작한 그림과 앱 환경설정은 다음과 같은 기능을 제공하기 위해 사용됩니다.</p>
+
+<ul>
+  <li>그림 제작, 편집 및 표시</li>
+  <li>작업 기록 저장 및 조회</li>
+  <li>저장한 그림 다시 편집</li>
+  <li>PNG 이미지 생성 및 저장</li>
+  <li>이용자가 요청한 이미지 공유</li>
+  <li>언어 및 테마 등 환경설정 유지</li>
+</ul>
+
+<p>그림 데이터, 광고 관련 기술 정보 및 연령 관련 정보는 각각의 처리 목적에 따라 구분합니다.</p>
+
+<p>Google Play Age Signals 정보는 제8조에서 설명하는 제한적인 목적으로만 처리하며 그림 제작이나 일반 서비스 분석에 사용하지 않습니다.</p>
+
+<h3>3.3 데이터 보관 및 삭제</h3>
+
+<p>그림 기록과 환경설정은 기능 제공에 필요한 기간 또는 이용자가 삭제할 때까지 기기 내부에 저장될 수 있습니다.</p>
+
+<p>광고 표시 빈도 관리를 위해 직전 전면광고의 실제 표시 시각과 필요한 상태 정보가 로컬에 저장될 수 있습니다.</p>
+
+<p>연령 관련 정보는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한하여 처리합니다.</p>
+
+<p>이용자는 다음 방법을 이용하여 로컬 데이터를 관리하거나 삭제할 수 있습니다.</p>
+
+<ul>
+  <li>앱에서 지원하는 그림 기록 삭제 기능 이용</li>
+  <li>지원되는 앱 환경설정 관리</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>캐시 삭제만으로 모든 저장 그림과 환경설정이 삭제되는 것은 아닙니다.</p>
+
+<p>앱 데이터를 삭제하거나 앱을 제거하면 일반적으로 앱 전용 로컬 데이터가 삭제됩니다. 다만 Android 백업 설정, 기기 이전 기능 및 실제 앱 백업 구성에 따라 일부 데이터가 복원될 수 있습니다.</p>
+
+<p>외부 저장소에 저장한 PNG 이미지, 화면 캡처 및 다른 앱에 공유한 파일은 앱을 제거한 이후에도 남아 있을 수 있습니다.</p>
+
+<p>본 앱은 별도의 개발자 운영 회원계정 시스템을 제공하지 않으므로 개발자에게 별도로 삭제를 요청해야 하는 독립적인 앱 계정은 존재하지 않습니다.</p>
+
+<p>개발자는 이용자의 기기에만 저장된 그림을 원격으로 조회, 수정, 복구 또는 삭제할 수 없습니다.</p>
+</section>
+
+<section id="ko-4">
+<h2>4. 이미지 저장 및 공유</h2>
+
+<h3>4.1 PNG 이미지 생성 및 저장</h3>
+
+<p>이용자는 자신이 제작한 LED 보드 그림을 PNG 이미지로 생성하고 저장할 수 있습니다.</p>
+
+<p>이미지 생성 및 저장은 이용자가 요청한 기능을 제공하기 위한 목적으로 이루어지며, 개발자는 생성한 PNG 이미지의 내용을 자동으로 전송받지 않습니다.</p>
+
+<p>실제 저장 위치와 파일 접근 방식은 Android 버전, 기기 환경 및 이용자의 저장 위치 선택에 따라 달라질 수 있습니다.</p>
+
+<p>이미지 생성 또는 공유 과정에서 기능 제공을 위한 임시 파일이나 캐시 파일이 생성될 수 있습니다.</p>
+
+<h3>4.2 이용자가 직접 요청하는 이미지 공유</h3>
+
+<p>이용자는 Android의 공유 기능을 이용하여 기기에 설치된 메신저, 이메일, 소셜 미디어, 클라우드 저장소 또는 기타 지원되는 앱으로 그림을 공유할 수 있습니다.</p>
+
+<p>이미지 공유는 이용자의 선택에 따라 이루어집니다.</p>
+
+<p>이용자가 다른 앱으로 이미지를 전송한 이후에는 해당 서비스의 개인정보처리방침, 이용약관 및 보안 정책이 적용됩니다.</p>
+
+<p>외부 서비스에서 이미지가 저장, 복제, 재공유, 분석 또는 국외 처리되는 방식은 해당 서비스의 정책과 설정에 따라 달라질 수 있습니다.</p>
+
+<p>개발자가 독립적인 외부 서비스의 처리 방식을 직접 통제하지 않는다는 사실은 관계 법령상 개발자의 개인정보 보호 의무를 배제하지 않습니다.</p>
+
+<h3>4.3 이미지 및 파일 보호</h3>
+
+<div class="warning">
+  <strong>이미지 공유 시 개인정보 보호</strong>
+  <ul>
+    <li>개인정보가 포함된 그림의 외부 공유에 주의하시기 바랍니다.</li>
+    <li>다른 사람의 개인정보나 저작물을 무단으로 포함하지 않도록 주의하시기 바랍니다.</li>
+    <li>공개된 소셜 미디어 및 공유 폴더에 이미지를 게시할 때 공개 범위를 확인하시기 바랍니다.</li>
+    <li>외부에 저장한 PNG 파일은 파일 관리자 또는 관련 서비스에서 별도로 삭제해야 할 수 있습니다.</li>
+  </ul>
+</div>
+
+<p>앱 내부의 그림 기록을 삭제하더라도 이전에 내보낸 PNG 이미지나 외부에 공유한 사본이 자동으로 삭제되는 것은 아닙니다.</p>
+
+<p>앱에서 생성한 이미지라는 이유만으로 모든 파일 메타데이터가 제거되거나 파일에 별도의 암호화가 적용된다고 가정해서는 안 됩니다.</p>
+</section>
+
+<section id="ko-5">
+<h2>5. 광고</h2>
+
+<h3>5.1 최신 광고 구성</h3>
+
+<p>본 앱은 무료 서비스 운영과 지속적인 유지 관리를 위해 Unity LevelPlay와 Meta Audience Network를 이용하는 광고 구성을 사용하도록 설계되었습니다.</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>광고 미디에이션, 광고 요청 및 관리, 일반적인 광고 성과 측정과 부정행위 방지를 지원하는 플랫폼입니다.</p>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>최신 광고 구성에서 사용하는 단독 광고 제공 네트워크로 광고 제공, 광고 성과 측정, 서비스 보안 및 부정행위 방지를 지원합니다.</p>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+  </ul>
+</div>
+
+<p>최신 광고 구성에서는 Google AdMob, Google Mobile Ads SDK, Unity Ads, ironSource Ads, Unity AdQuality, AppLovin 및 Pangle을 광고 제공에 사용하지 않는 것을 기준으로 합니다.</p>
+
+<h3>5.2 광고 유형</h3>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면광고</li>
+</ul>
+
+<p>최신 광고 구성에서는 다음 광고 기능을 제공하지 않습니다.</p>
+
+<ul>
+  <li>보상형 광고</li>
+  <li>광고 시청을 통한 기능 해금</li>
+  <li>광고 시청을 통한 일시적인 광고 면제</li>
+  <li>개발자 응원 목적의 광고 시청</li>
+  <li>앱 종료를 조건으로 하는 전면광고</li>
+</ul>
+
+<p>개발자의 다른 앱이나 웹툴을 홍보하기 위한 별도의 교차 홍보 기능도 포함하지 않는 것을 기준으로 합니다.</p>
+
+<h3>5.3 전면광고 표시 간격</h3>
+
+<div class="notice">
+  <strong>전면광고 최소 표시 간격</strong>
+  <ul>
+    <li>최소 표시 간격: 3분(180초)</li>
+    <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+    <li>앱 종료 및 미사용 중에도 표시 간격이 경과하도록 설계되었습니다.</li>
+    <li>앱 재실행만으로 남은 표시 간격이 초기화되지 않도록 설계되었습니다.</li>
+    <li>광고 표시 실패는 실제 광고 표시와 구분합니다.</li>
+    <li>표시 간격이 경과하더라도 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</li>
+  </ul>
+</div>
+
+<p>전면광고는 앱의 자연스러운 기능 전환 시점에 광고 표시 조건이 충족되는 경우 제공될 수 있습니다.</p>
+
+<p>그림 제작, 편집, 저장 및 전광판 표시가 불필요하게 방해되지 않도록 광고 표시 시점을 관리하는 것을 원칙으로 합니다.</p>
+
+<h3>5.4 광고 관련 정보 처리</h3>
+
+<p>Unity LevelPlay, Meta Audience Network 및 관련 광고 기술 제공업체는 다음과 같은 정보를 처리할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="광고 관련 정보 처리">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>식별자</td><td>Android 광고 ID 및 허용된 기기 식별자</td><td>광고 제공 및 측정</td></tr>
+<tr><td>네트워크 정보</td><td>IP 주소 및 연결 상태</td><td>광고 제공 및 보안</td></tr>
+<tr><td>대략적인 위치</td><td>IP 주소로 추정되는 지역</td><td>서비스 운영</td></tr>
+<tr><td>기기 정보</td><td>모델, 제조사, 운영체제 및 언어</td><td>호환성 및 운영</td></tr>
+<tr><td>앱 정보</td><td>앱 식별자, 버전 및 SDK 정보</td><td>광고 서비스 운영</td></tr>
+<tr><td>광고 상호작용</td><td>광고 요청, 노출 및 클릭</td><td>광고 성과 측정</td></tr>
+<tr><td>기술적 이용 정보</td><td>SDK 관련 이벤트 및 앱 활동</td><td>서비스 운영</td></tr>
+<tr><td>진단 정보</td><td>오류, 충돌 및 성능 정보</td><td>안정성 유지</td></tr>
+<tr><td>보안 정보</td><td>무효 트래픽 및 부정행위 관련 신호</td><td>부정행위 방지</td></tr>
+<tr><td>개인정보 보호 선택</td><td>해당하는 경우 동의 및 처리 제한 상태</td><td>이용자 선택 반영</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>실제 처리되는 정보는 SDK 버전, 광고 서비스 구성, 이용 지역, 기기 설정, 개인정보 보호 선택 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<h3>5.5 그림 데이터와 광고 정보의 분리</h3>
+
+<div class="notice">
+  <strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+  <ul>
+    <li>이용자가 직접 제작한 그림의 내용</li>
+    <li>픽셀 색상 및 배열 정보</li>
+    <li>저장한 그림 및 작업 기록</li>
+    <li>생성한 PNG 이미지의 내용</li>
+    <li>이용자 제작 이미지의 파일명 및 저장 경로</li>
+    <li>그림에 포함된 개인정보 및 표현 내용</li>
+    <li>그림을 공유한 외부 서비스의 수신자 정보</li>
+    <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+  </ul>
+  <p>개발자는 이러한 정보를 광고 타기팅, 마케팅, 사용자 추적, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+</div>
+
+<p>개발자는 일반적인 집계 광고 성과 및 수익 보고서를 확인할 수 있으나 이를 개별 이용자가 제작한 그림 또는 이용자 연령 정보와 결합하여 분석하지 않습니다.</p>
+
+<h3>5.6 광고 개인화 및 이용자 선택</h3>
+
+<p>광고 서비스는 이용 지역, 기기 설정, 서비스 구성, 개인정보 보호 선택 및 관련 법령에 따라 맞춤형 또는 비맞춤형 광고를 제공할 수 있습니다.</p>
+
+<p>이용자는 Android 개인정보 보호 설정에서 지원되는 광고 ID 재설정, 삭제 및 광고 관련 개인정보 보호 설정을 관리할 수 있습니다.</p>
+
+<p>앱 또는 광고 서비스에서 추가적인 개인정보 보호 선택 수단을 제공하는 경우 해당 수단을 이용할 수 있습니다.</p>
+
+<p>광고 개인화를 제한하거나 광고 ID를 삭제하더라도 모든 광고 또는 모든 기술 정보 처리가 중단되는 것은 아닙니다.</p>
+
+<p>관련 법령에서 사전 동의, 동의 철회, 거부 또는 처리 제한 수단을 요구하는 경우 해당 요구사항과 이용자의 선택이 존중되어야 합니다.</p>
+
+<p>연령 확인과 광고 관련 개인정보 처리 동의는 별개의 사항입니다.</p>
+
+<h3>5.7 광고 제한 시 기본 기능 유지</h3>
+
+<p>광고가 제공되지 않거나 광고 요청에 실패하거나 연령 관련 보호 조치에 의해 광고가 제한되는 경우에도 기본적인 그림 제작, 편집, 전광판 표시, 저장 및 공유 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+
+<p>다만 관계 법령 및 플랫폼 이용 요건에 따른 제한은 별도로 적용될 수 있습니다.</p>
+
+<h3>5.8 이전 앱 버전</h3>
+
+<p>이전 앱 버전에서는 Google AdMob 및 Google Mobile Ads SDK를 이용하여 광고를 제공하였을 수 있습니다.</p>
+
+<p>이전 버전을 계속 이용하는 경우 해당 버전에 포함된 광고 서비스의 개인정보 처리 방식이 적용될 수 있습니다.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://policies.google.com/technologies/ads?hl=ko" target="_blank" rel="noopener noreferrer">Google 광고 개인정보 보호 안내</a></li>
+</ul>
+</section>
+
+<section id="ko-6">
+<h2>6. 제3자 서비스</h2>
+
+<h3>6.1 제3자 서비스 및 처리 목적</h3>
+
+<p>본 앱은 지원되는 기능과 광고 제공을 위해 다음과 같은 제3자 서비스 및 시스템 기능을 이용할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="제3자 서비스">
+<table>
+<thead>
+<tr><th scope="col">서비스</th><th scope="col">이용 목적</th></tr>
+</thead>
+<tbody>
+<tr><td>Unity LevelPlay</td><td>광고 미디에이션 및 광고 관리</td></tr>
+<tr><td>Meta Audience Network</td><td>배너 및 전면광고 제공</td></tr>
+<tr><td>Google Play 및 Android</td><td>앱 배포 및 필요한 플랫폼 기능 제공</td></tr>
+<tr><td>Google Play Age Signals API</td><td>법령 준수 및 연령에 적합한 이용 환경 제공</td></tr>
+<tr><td>Android 파일 및 공유 기능</td><td>이용자가 요청한 PNG 이미지 저장 및 공유</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>관련 서비스는 각자의 개인정보처리방침 및 적용 법령에 따라 정보를 처리할 수 있습니다.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+</ul>
+
+<h3>6.2 정보의 공유 및 제공</h3>
+
+<p>개발자는 이용자가 제작한 그림, 작업 기록 및 PNG 이미지를 판매하거나 임대하지 않습니다.</p>
+
+<p>다음과 같은 경우 관계 법령에서 허용하는 범위에서 정보가 처리되거나 제공될 수 있습니다.</p>
+
+<ul>
+  <li>이용자가 직접 이미지 공유 또는 외부 저장을 요청한 경우</li>
+  <li>광고 및 플랫폼 서비스가 본 방침에 설명된 기술 정보를 처리하는 경우</li>
+  <li>관계 법령 또는 적법한 절차에 따라 개발자가 실제 보유하는 정보의 제공이 요구되는 경우</li>
+  <li>부정행위, 보안 사고 또는 법적 분쟁에 대응하기 위해 적법한 정보 처리가 필요한 경우</li>
+</ul>
+
+<p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 관련 거부권이 적용될 수 있습니다.</p>
+
+<p>Google Play Age Signals 정보에는 제8조에서 설명하는 별도의 목적 제한 및 제공 제한이 적용됩니다.</p>
+
+<h3>6.3 개인정보 국외 처리</h3>
+
+<p>Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는 서비스 제공에 필요한 기술 정보를 이용자의 거주 국가 또는 지역 외부에서 처리하거나 보관할 수 있습니다.</p>
+
+<p>해당 정보에는 광고 식별자, IP 주소, 기기 정보, 앱 식별 정보, 광고 상호작용 및 진단 정보 등이 포함될 수 있습니다.</p>
+
+<p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 실제 서비스 구성과 각 제공업체의 개인정보 보호 자료에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 이용자가 제작한 그림, PNG 이미지 및 Google Play Age Signals 정보를 자체 서버에 저장하기 위해 국외로 전송하지 않습니다.</p>
+
+<p>이용자가 외부 클라우드 저장소 또는 기타 서비스에 직접 이미지를 저장하거나 공유하면 해당 서비스가 정보를 국외 처리할 수 있습니다.</p>
+
+<p>관련 법령에서 국외 이전에 관한 구체적인 고지, 동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
+
+<h3>6.4 제3자 데이터 보관 및 삭제</h3>
+
+<p>Unity, Meta, Google 및 기타 제3자 서비스가 처리하는 정보의 보관 기간과 삭제 절차는 각 제공업체의 개인정보처리방침 및 적용 법령에 따릅니다.</p>
+
+<p>앱 데이터를 삭제하거나 앱을 제거하더라도 제3자 서비스가 이전에 처리하거나 보관한 정보가 자동으로 삭제되는 것은 아닙니다.</p>
+
+<h3>6.5 외부 링크</h3>
+
+<p>광고, 개인정보 보호 자료 및 필요한 플랫폼 관련 링크를 통해 외부 웹사이트나 애플리케이션으로 이동할 수 있습니다.</p>
+
+<p>독립적인 외부 서비스에는 각 제공업체의 개인정보처리방침, 이용약관 및 보안 정책이 적용됩니다.</p>
+
+<p>외부 광고의 표시는 개발자의 공식 상품 추천, 안전성 인증 또는 해당 서비스와의 공식 제휴를 의미하지 않습니다.</p>
+</section>
+
+<section id="ko-7">
+<h2>7. 권한</h2>
+
+<p>앱은 이용자가 요청한 기능을 제공하기 위해 필요한 Android 권한 또는 시스템 기능을 이용할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="권한 및 사용 목적">
+<table>
+<thead>
+<tr><th scope="col">권한 또는 시스템 기능</th><th scope="col">이용 목적</th></tr>
+</thead>
+<tbody>
+<tr><td>인터넷 접근</td><td>광고 제공 및 필요한 플랫폼 통신</td></tr>
+<tr><td>네트워크 상태</td><td>네트워크 연결 상태 확인</td></tr>
+<tr><td>광고 ID</td><td>허용되는 광고 제공 및 성과 측정</td></tr>
+<tr><td>파일 및 저장소 접근</td><td>이용자가 요청한 PNG 이미지 저장</td></tr>
+<tr><td>앱 전용 저장공간</td><td>그림 데이터, 작업 기록 및 환경설정 저장</td></tr>
+<tr><td>Android 공유 기능</td><td>이용자가 선택한 다른 앱으로 이미지 공유</td></tr>
+<tr><td>Google Play 플랫폼 기능</td><td>앱 배포 및 적용 가능한 연령 관련 보호 조치</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>위 항목은 사용될 수 있는 권한과 시스템 기능의 예시이며 실제 포함 여부는 설치된 앱 버전, Android 버전 및 SDK 구성에 따라 달라질 수 있습니다.</p>
+
+<p>파일 접근 및 저장 관련 기능은 이용자가 제작한 그림을 저장하거나 공유하는 등 앱 기능 제공에 필요한 범위에서 사용합니다.</p>
+
+<p>앱은 이와 무관한 목적으로 이용자의 개인 파일을 탐색하거나 수집하지 않도록 설계되었습니다.</p>
+
+<p>기본적인 그림 제작 기능은 연락처, 마이크, 카메라, 정확한 GPS 위치정보 또는 통화기록 접근을 필요로 하지 않습니다.</p>
+
+<p>이용자는 Android 설정에서 지원되는 권한을 허용하거나 거부할 수 있습니다. 필요한 권한을 거부하면 해당 권한이 필요한 일부 기능이 제한될 수 있습니다.</p>
+</section>
+
+<section id="ko-8">
+<h2>8. 아동 개인정보 및 연령 관련 보호 조치</h2>
+
+<h3>8.1 앱의 이용 대상</h3>
+
+<p>본 앱은 일반 이용자를 위한 픽셀 그림 제작 및 LED 전광판 표시 도구이며 아동에게 직접 개인정보 제출을 유도하기 위한 서비스가 아닙니다.</p>
+
+<p>다만 아동 또는 미성년자가 그림 제작과 편집 기능을 이용할 수 있습니다.</p>
+
+<p>실제 대상 이용자층, 콘텐츠 등급, 배포 지역, Google Play 정책 및 관계 법령에 따라 추가적인 아동 개인정보 보호 요건이 적용될 수 있습니다.</p>
+
+<p>부모 또는 법정대리인은 아동이 개인정보를 그림에 포함하거나 불필요하게 외부에 공유하지 않도록 지도하시기 바랍니다.</p>
+
+<h3>8.2 Google Play Age Signals API</h3>
+
+<p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+<p>Google Play를 통해 제공받는 연령대, 연령 관련 상태 및 관련 신호는 해당 목적에 필요한 범위에서 기기 내부에서 처리합니다.</p>
+
+<p>연령 신호의 제공 여부 및 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 연령 확인을 위해 이용자의 정확한 생년월일, 주민등록번호, 정부 발급 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+<h3>8.3 연령 관련 보호 조치</h3>
+
+<p>앱은 관계 법령 및 Google Play 요구사항에서 허용하는 범위에서 이용자가 만 18세 미만으로 확인되거나 이용자의 연령을 확인할 수 없는 경우 다음 동작을 제한하도록 설계되었습니다.</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>연령 확인이 진행 중이거나 필요한 연령 신호를 받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도 필요한 보호 조치를 유지하도록 설계되었습니다.</p>
+
+<p>이용자가 연령 확인을 나중에 진행하기로 선택하는 경우에도 필요한 보호 조치를 계속 적용할 수 있습니다.</p>
+
+<p>별도의 성인 여부 자체 확인 절차가 지원되는 경우 관계 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 이용할 수 있으며 법적으로 요구되는 연령 검증 또는 보호자 승인을 대체하지 않습니다.</p>
+
+<p>연령 확인이 요구되지 않는 이용 환경에서도 적용 법령, 플랫폼 요구사항 및 앱의 보호 설정에 따라 필요한 보호 조치를 적용합니다.</p>
+
+<p>이러한 제한은 앱 코드에서 직접 수행하는 광고 SDK 초기화, 광고 요청 및 표시를 제한하기 위한 것입니다. SDK 자체 초기화 및 내부 네트워크 통신 여부는 실제 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+
+<div class="notice">
+  <strong>광고 제한 시 기본 기능 유지</strong>
+  <p>광고가 제공되지 않거나 제한되는 경우에도 관계 법령 및 플랫폼 이용 요건에서 허용하는 범위에서 다음 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+  <ul>
+    <li>픽셀 그림 제작 및 편집</li>
+    <li>LED 전광판 형태의 그림 표시</li>
+    <li>그림 저장 및 작업 기록 조회</li>
+    <li>저장한 그림 다시 편집</li>
+    <li>PNG 이미지 생성 및 저장</li>
+    <li>지원되는 이미지 공유 기능</li>
+    <li>언어 및 테마 설정</li>
+  </ul>
+</div>
+
+<h3>8.4 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals 정보 처리 원칙</strong>
+
+  <p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+
+  <p>연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준 또는 수익화 최적화 자료로 사용하지 않습니다.</p>
+
+  <p>연령 관련 보호 조치는 관계 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤형 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 사용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 빈도, 배치 또는 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 이용자가 제작한 그림이나 작업 기록과 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원 또는 보호자 권한을 증명하는 수단으로 사용하지 않습니다.</li>
+</ul>
+
+<h3>8.5 연령 정보와 그림 제작 기능의 분리</h3>
+
+<p>Google Play Age Signals 정보는 픽셀 그림 제작, 색상 선택, 그림 편집, PNG 이미지 생성 또는 전광판 표시 기능의 입력값으로 사용하지 않습니다.</p>
+
+<p>개발자는 이용자가 제작한 그림의 내용, 색상, 표현 방식 또는 그림 제작 능력을 분석하여 실제 이용자의 연령이나 신원을 추론하지 않습니다.</p>
+
+<p>연령 관련 정보를 이용하여 그림 내용, 색상 또는 저장된 작업 결과를 상업적인 목적으로 변경하거나 조작하지 않습니다.</p>
+
+<p>이용자가 제작한 그림은 연령 확인 또는 법적으로 요구되는 보호자 승인 절차의 대체 수단으로 사용하지 않습니다.</p>
+
+<h3>8.6 부모 및 법정대리인의 권리</h3>
+
+<p>부모 또는 법정대리인은 Android 및 Google Play에서 지원하는 보호자 설정을 이용할 수 있습니다.</p>
+
+<p>아동의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제11조의 개발자 연락처를 통해 문의할 수 있습니다.</p>
+
+<p>개발자는 필요한 경우 적법한 권한 확인을 거쳐 관계 법령에 따른 보호 및 삭제 조치를 검토합니다.</p>
+
+<p>개발자가 이용자의 기기에만 저장된 그림을 원격으로 삭제할 수 없는 경우 이용자가 직접 삭제할 수 있는 방법을 안내할 수 있습니다.</p>
+
+<p>Google Play 가족 정책이 적용되는 경우 광고 SDK, 광고 콘텐츠, 개인정보 처리 및 보호자 관련 요구사항을 별도로 충족해야 합니다. 연령 관련 보호 조치만으로 모든 가족 정책 및 콘텐츠 등급 요건이 충족되는 것은 아닙니다.</p>
+
+<p>관련 자료:
+<a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></p>
+</section>
+
+<section id="ko-9">
+<h2>9. 데이터 보안 및 이용자 권리</h2>
+
+<h3>9.1 데이터 보안</h3>
+
+<p>개발자는 불필요한 정보 접근 및 처리를 최소화하고 이용자의 정보를 보호하기 위해 합리적인 기술적·관리적 보호 조치를 적용하도록 노력합니다.</p>
+
+<p>다만 인터넷 통신, 모바일 기기, 운영체제 및 전자적 저장 방식은 절대적인 보안을 보장할 수 없습니다.</p>
+
+<p>로컬 저장 방식 자체가 모든 그림 데이터와 PNG 이미지에 별도의 암호화가 적용되었다는 의미는 아닙니다.</p>
+
+<div class="warning">
+  <strong>권장 보안 관리 방법</strong>
+  <ul>
+    <li>기기의 화면 잠금 기능을 사용하시기 바랍니다.</li>
+    <li>운영체제 및 앱을 최신 상태로 유지하시기 바랍니다.</li>
+    <li>개인정보가 포함된 그림의 외부 공유에 주의하시기 바랍니다.</li>
+    <li>공용 기기에서 중요한 그림을 저장하거나 열람할 때 주의하시기 바랍니다.</li>
+    <li>중요한 그림은 지원되는 이미지 저장 기능 등을 이용하여 별도로 보관하시기 바랍니다.</li>
+    <li>더 이상 필요하지 않은 그림 및 외부 저장 파일을 삭제하시기 바랍니다.</li>
+  </ul>
+</div>
+
+<h3>9.2 이용자의 개인정보 보호 권리</h3>
+
+<p>이용자는 적용 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>개발자가 실제로 처리하거나 보유하는 정보에 관한 권리 행사는 제11조의 연락처를 이용하시기 바랍니다.</p>
+
+<p>Unity, Meta, Google 등이 독립적으로 관리하는 정보에 대해서는 각 제공업체의 개인정보 보호 요청 절차도 이용할 수 있습니다.</p>
+
+<h3>9.3 이용자 제작 콘텐츠 및 저작권</h3>
+
+<p>앱의 독창적인 프로그램 코드, 사용자 인터페이스, 디자인, 문구, 아이콘 및 개발자가 직접 제작한 콘텐츠에 관한 지식재산권은 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+
+<p>개발자는 이용자가 직접 제작한 그림, 픽셀 디자인 및 내보낸 PNG 이미지 자체에 대한 소유권을 주장하지 않습니다.</p>
+
+<p>이용자가 제작한 콘텐츠에 관한 권리는 해당 이용자 또는 정당한 권리자에게 귀속되며 관계 법령에 따라 보호됩니다.</p>
+
+<p>일반적인 색상, 픽셀 배열 방식 및 수학적 사실에 대한 독점적 권리를 주장하지 않습니다.</p>
+
+<p>이용자는 그림을 제작하거나 외부로 공유할 때 다른 사람의 저작권, 상표권, 초상권, 개인정보 및 기타 법적 권리를 존중해야 합니다.</p>
+
+<p>관계 법령에서 허용하는 경우를 제외하고 앱 자체의 보호되는 코드나 디자인을 무단 복제, 배포, 판매, 수정 또는 상업적으로 악용해서는 안 됩니다.</p>
+
+<p>Google, Google Play, Android, Unity, Unity LevelPlay, Meta 및 Meta Audience Network의 명칭과 상표는 각 정당한 권리자에게 귀속됩니다.</p>
+
+<h3>9.4 LED 화면 표시 관련 안내</h3>
+
+<p>본 앱은 모바일 기기 화면에 픽셀 그림을 LED 전광판과 유사한 형태로 표시하는 유틸리티입니다.</p>
+
+<p>전문적인 옥외 전광판, 교통 통제 장비, 안전 표지 장비 또는 응급상황 경보 시스템을 대체하지 않습니다.</p>
+
+<p>표시 결과는 기기의 화면 해상도, 밝기, 색상 설정 및 운영체제 환경 등에 따라 달라질 수 있습니다.</p>
+
+<p>높은 화면 밝기로 장시간 이용하는 경우 눈의 피로, 배터리 소모 및 기기 발열이 발생할 수 있습니다.</p>
+
+<p>이용자는 화면 표시 기능을 다른 사람의 안전이나 시야를 방해하는 방식으로 사용하지 않도록 주의하시기 바랍니다.</p>
+
+<p>앱 버전에서 빠르게 변경되는 시각 효과가 지원되는 경우 빛에 민감한 이용자는 해당 효과 사용에 주의하시기 바랍니다.</p>
+
+<h3>9.5 서비스 제공 및 책임 범위</h3>
+
+<p>개발자는 안정적인 서비스 제공을 위해 합리적인 노력을 기울이나 모든 기기에서 앱이 중단이나 오류 없이 작동한다고 보장하지 않습니다.</p>
+
+<p>기기 고장, 저장소 손상, 앱 데이터 초기화, 앱 제거, 운영체제 변경 및 외부 서비스 장애 등으로 그림이나 저장 파일이 손실될 수 있습니다.</p>
+
+<p>개발자는 기기에만 저장되었던 데이터를 항상 복구할 수 있다고 보장하지 않습니다.</p>
+
+<p>손해에 관한 책임은 적용 법령 및 구체적인 발생 원인에 따라 판단됩니다.</p>
+
+<p>본 개인정보처리방침은 관계 법령상 제한하거나 배제할 수 없는 개발자의 책임, 개인정보 보호 의무, 소비자 보호 및 이용자의 권리를 제한하거나 배제하지 않습니다.</p>
+</section>
+
+<section id="ko-10">
+<h2>10. 개인정보처리방침 변경</h2>
+
+<p>본 개인정보처리방침은 다음 사항의 변경을 반영하기 위해 개정될 수 있습니다.</p>
+
+<ul>
+  <li>그림 제작, 편집 및 전광판 표시 기능</li>
+  <li>로컬 저장, 보관 및 삭제 방식</li>
+  <li>PNG 이미지 생성, 저장 및 공유 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리 방식</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>기기 권한 및 제3자 서비스 구성</li>
+  <li>관계 법령 및 Google Play 정책</li>
+</ul>
+
+<p>개정된 개인정보처리방침은 본 페이지에 게시하며 최종 수정일을 갱신합니다.</p>
+
+<p>관계 법령에서 요구하는 경우 중요한 변경사항에 대한 별도의 안내 또는 동의 절차를 제공합니다.</p>
+
+<p>Google Play 데이터 보안 공개 내용은 실제 앱의 개인정보 처리 방식, 앱 권한 및 SDK 구성과 일치하도록 검토하고 갱신합니다.</p>
+
+<div class="service-box">
+  <strong>개정 이력</strong>
+  <p>이전 수정일: 2026년 5월 26일</p>
+  <p><strong>최종 수정일: 2026년 12월 11일</strong></p>
+  <p>본 개정에서는 Google AdMob에서 Unity LevelPlay 및 Meta Audience Network 구성으로의 전환 기준, 광고 표시 간격, Google Play Age Signals API, 그림 데이터 및 PNG 이미지 보호, 이용자 제작 콘텐츠의 저작권, 개인정보 국외 처리 및 이용자 권리를 반영했습니다.</p>
+</div>
+</section>
+
+<section id="ko-11">
+<h2>11. 개발자 정보</h2>
+
+<div class="service-box">
+  <p><strong>개발자명:</strong> JCraft Studio</p>
+  <p><strong>앱명:</strong> LED 그림 전광판</p>
+  <p><strong>영문명:</strong> LED Drawing Board</p>
+  <p><strong>플랫폼:</strong> Google Play (Android)</p>
+  <p><strong>문의처:</strong> Google Play 스토어 해당 앱의 공식 등록정보에 표시된 개발자 연락처 또는 앱 지원 항목</p>
+</div>
+
+<p>개인정보 처리, 데이터 삭제, 이용자 권리 행사 및 앱 이용 관련 문의는 Google Play에 공개된 개발자 연락처를 통해 제출할 수 있습니다.</p>
+
+<p>이용자가 문의 과정에서 자발적으로 제공하는 연락처, 문의 내용 및 첨부파일은 문의 대응과 관계 법령상 의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+<p>문의 과정에서 제공된 그림이나 개인정보를 광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+
+<p>문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는 법령상 보존 의무가 있는 경우를 제외하고 적절하게 삭제합니다.</p>
+
+<p>기술적인 오류를 문의할 때에는 앱 버전, 기기 모델 및 오류 내용을 제공하시되 개인정보가 포함된 그림이나 파일은 불필요하게 전송하지 마시기 바랍니다.</p>
+
+<p>가능한 경우 테스트용 그림 또는 개인정보가 제거된 스크린샷을 이용하시기 바랍니다.</p>
+
+<h3>11.1 개인정보처리방침 웹페이지</h3>
+
+<p>본 웹페이지는 브라우저 언어 설정, URL 언어 선택값 및 브라우저 로컬 저장소를 이용하여 이용자가 선택한 언어를 유지할 수 있습니다.</p>
+
+<p>브라우저 로컬 저장소의 <code>led-drawing-board-privacy-language</code> 항목에는 선택한 언어만 저장되며 방문자 추적용 식별자로 사용하지 않습니다.</p>
+
+<p>본 HTML 자체에는 광고 스크립트, 방문자 추적용 분석 스크립트 또는 별도의 추적용 쿠키가 포함되어 있지 않습니다.</p>
+
+<p>호스팅 서비스는 웹페이지 제공 및 보안을 위해 IP 주소, 접속 시각 및 요청 관련 기술 정보를 독립적으로 처리할 수 있습니다.</p>
+
+<h3>11.2 적용 법령 및 언어</h3>
+
+<p>본 개인정보처리방침은 대한민국의 관련 법령을 기본으로 해석하며 앱이 제공되는 국가 및 이용자의 거주 지역에서 강제적으로 적용되는 개인정보 보호법과 소비자 보호법이 적용될 수 있습니다.</p>
+
+<p>본 개인정보처리방침은 한국어와 영어로 제공되며 두 언어 버전은 동일한 정보 처리 방식을 설명하기 위한 것입니다.</p>
+
+<p>관계 법령에서 특정 언어 버전이 우선하도록 요구하는 경우 해당 요건이 적용됩니다. 언어의 차이가 이용자의 법적 권리를 제한하지 않습니다.</p>
+
+<p class="updated">이전 수정일: 2026-05-26<br>최종 수정일: 2026-12-11</p>
+
+<a class="top-link" href="#top">페이지 위로 이동</a>
+</section>
+
+</article>
+
+<!-- ======================================== -->
+<!-- ENGLISH PRIVACY POLICY                   -->
+<!-- ======================================== -->
+
+<article class="policy" id="en" lang="en">
+
+<h2>Privacy Summary</h2>
+
+<p>This Privacy Policy applies to <strong>LED Drawing Board</strong> (the "App"), independently developed and operated by JCraft Studio (the "Developer," "we," "us," or "our").</p>
+
+<div class="notice">
+  <strong>Privacy Protection Principles</strong>
+  <ul>
+    <li>No separate account registration or login is required.</li>
+    <li>User-created pixel drawings and drawing history are generally stored locally.</li>
+    <li>Drawing data and PNG images are not automatically uploaded to Developer-operated servers.</li>
+    <li>Drawing contents and images are not used for advertising targeting or AI model training.</li>
+    <li>PNG image saving and external sharing are initiated by users.</li>
+    <li>The intended current advertising configuration uses Meta Audience Network as its sole advertising network through Unity LevelPlay.</li>
+    <li>Banner and interstitial advertisements are used. Rewarded advertisements are not provided.</li>
+    <li>Interstitial advertisements are designed to have a minimum three-minute display interval.</li>
+    <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+  </ul>
+</div>
+
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#en-1">Overview</a></li>
+    <li><a href="#en-2">Personal Information</a></li>
+    <li><a href="#en-3">Locally Stored Data</a></li>
+    <li><a href="#en-4">Image Saving and Sharing</a></li>
+    <li><a href="#en-5">Advertising</a></li>
+    <li><a href="#en-6">Third-Party Services</a></li>
+    <li><a href="#en-7">Permissions</a></li>
+    <li><a href="#en-8">Children's Privacy and Age Safeguards</a></li>
+    <li><a href="#en-9">Data Security and User Rights</a></li>
+    <li><a href="#en-10">Changes to This Policy</a></li>
+    <li><a href="#en-11">Developer Information</a></li>
+  </ol>
+</nav>
+
+<section id="en-1">
+<h2>1. Overview</h2>
+
+<p>LED Drawing Board is a utility that allows users to create pixel-style drawings and display them in a manner similar to an LED display board.</p>
+
+<p>The App provides functionality including:</p>
+
+<ul>
+  <li>Creating and editing pixel drawings.</li>
+  <li>Displaying drawings in an LED board style.</li>
+  <li>Saving and viewing user-created drawings.</li>
+  <li>Re-editing saved drawings.</li>
+  <li>Saving drawings as PNG images.</li>
+  <li>Sharing images through other applications installed on the device.</li>
+  <li>Managing language, theme, and App preferences.</li>
+</ul>
+
+<p>Actual functionality may vary depending on the installed App version and device environment.</p>
+
+<p>Core drawing and editing functionality is designed to operate without a separate Developer-operated server. Advertising and necessary platform services may require Internet connectivity.</p>
+
+<p>Installing or using the App, or reading this Privacy Policy, does not itself constitute consent where separate privacy consent is required by applicable law.</p>
+</section>
+
+<section id="en-2">
+<h2>2. Personal Information</h2>
+
+<h3>2.1 Information Not Directly Required</h3>
+
+<p>The App does not require separate user account creation. Users are not required to directly provide the following information to the Developer for core functionality:</p>
+
+<ul>
+  <li>Legal names.</li>
+  <li>Email addresses and telephone numbers.</li>
+  <li>Residential addresses.</li>
+  <li>Account passwords.</li>
+  <li>Government identification numbers or identity documents.</li>
+  <li>Bank account or payment card information.</li>
+  <li>Contact lists, call logs, or SMS contents.</li>
+  <li>Precise GPS location.</li>
+  <li>Medical records or biometric information.</li>
+</ul>
+
+<p>Advertising and platform SDKs may process technical information and age-related information as described in Sections 5 and 8.</p>
+
+<p>Contact information and inquiry contents voluntarily submitted to the Developer during support requests may also be processed.</p>
+
+<h3>2.2 Personal Information Included in User-Created Drawings</h3>
+
+<p>Pixel drawings created by users may contain names, contact details, addresses, representations identifying individuals, or other personal information.</p>
+
+<p>The Developer does not analyze drawing contents to infer users' identities, ages, health conditions, religious beliefs, political views, or other personal characteristics.</p>
+
+<p>Users should avoid including unnecessary personal information or sensitive information concerning other individuals in their drawings.</p>
+
+<div class="notice">
+  <strong>User-Created Content Protection Principles</strong>
+  <ul>
+    <li>No automatic transmission of drawing data to Developer-operated servers.</li>
+    <li>No direct provision of drawing contents, colors, pixel arrangements, or designs to advertising SDKs.</li>
+    <li>No advertising targeting, user tracking, or commercial profiling using drawing data.</li>
+    <li>No facial recognition or identity verification using drawings or images.</li>
+    <li>No sale or rental of user-created drawings.</li>
+    <li>No AI model training or commercial data product development using user-created content.</li>
+  </ul>
+</div>
+</section>
+
+<section id="en-3">
+<h2>3. Locally Stored Data</h2>
+
+<h3>3.1 Local Information Storage</h3>
+
+<p>The App may process or store the following information locally to provide functionality requested by users.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Local data processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Pixel drawing data</td><td>Creating and editing drawings</td><td>Local processing and storage</td></tr>
+<tr><td>Pixel colors and arrangements</td><td>Drawing and LED board display</td><td>Local processing</td></tr>
+<tr><td>Saved drawings and drawing history</td><td>Viewing and re-editing saved records</td><td>Local storage</td></tr>
+<tr><td>PNG images</td><td>User-requested image saving and sharing</td><td>Device or user-selected storage</td></tr>
+<tr><td>Language and theme settings</td><td>Maintaining App preferences</td><td>Local storage</td></tr>
+<tr><td>Advertising display times and state</td><td>Advertising frequency management</td><td>Necessary local processing</td></tr>
+<tr><td>Age-related information</td><td>Legal compliance and age safeguards</td><td>Necessary local processing</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Actual stored information may vary depending on the installed App version and functionality used.</p>
+
+<p>The Developer does not operate a separate online user database for automatically collecting or centrally managing user-created drawings.</p>
+
+<h3>3.2 Purposes of Processing</h3>
+
+<p>User-created drawings and App preferences are used to provide functionality including:</p>
+
+<ul>
+  <li>Creating, editing, and displaying drawings.</li>
+  <li>Saving and viewing drawing history.</li>
+  <li>Re-editing saved drawings.</li>
+  <li>Generating and saving PNG images.</li>
+  <li>Providing user-requested image sharing.</li>
+  <li>Maintaining language, theme, and other preferences.</li>
+</ul>
+
+<p>Drawing data, advertising-related technical information, and age-related information are processed for distinct purposes.</p>
+
+<p>Google Play Age Signals information is processed only for the limited purposes described in Section 8 and is not used for drawing creation or general service analytics.</p>
+
+<h3>3.3 Data Retention and Deletion</h3>
+
+<p>Drawing history and App preferences may remain stored locally for as long as necessary to provide functionality or until deleted by users.</p>
+
+<p>The actual display time of the preceding interstitial advertisement and necessary frequency-control state may be stored locally.</p>
+
+<p>Age-related information is processed only within the scope and duration necessary for legal compliance and age-appropriate safeguards.</p>
+
+<p>Users may manage or delete local data through:</p>
+
+<ul>
+  <li>Supported in-app drawing deletion functionality.</li>
+  <li>Supported App preference management.</li>
+  <li>Clearing App data through Android settings.</li>
+  <li>Uninstalling the App.</li>
+</ul>
+
+<p>Clearing cache alone may not remove all saved drawings or App preferences.</p>
+
+<p>Clearing App data or uninstalling the App generally removes App-specific local data. However, some information may be restored depending on Android backup settings, device transfer functionality, and the App's actual backup configuration.</p>
+
+<p>PNG images saved to external storage, screenshots, and files shared with other applications may remain after the App is uninstalled.</p>
+
+<p>The App does not provide a separate Developer-operated account system. Accordingly, there is no independent App account requiring a separate deletion request to the Developer.</p>
+
+<p>The Developer cannot remotely access, modify, restore, or delete drawings stored exclusively on users' devices.</p>
+</section>
+
+<section id="en-4">
+<h2>4. Image Saving and Sharing</h2>
+
+<h3>4.1 PNG Image Generation and Saving</h3>
+
+<p>Users may generate and save their LED board drawings as PNG images.</p>
+
+<p>Image generation and saving are performed to provide user-requested functionality. The Developer does not automatically receive the contents of generated PNG images.</p>
+
+<p>Actual storage locations and file access methods may vary depending on the Android version, device environment, and storage locations selected by users.</p>
+
+<p>Temporary files or cache files may be created as necessary during image generation or sharing.</p>
+
+<h3>4.2 User-Initiated Image Sharing</h3>
+
+<p>Users may use Android sharing functionality to share drawings through installed messaging applications, email services, social media platforms, cloud storage services, or other supported applications.</p>
+
+<p>Image sharing is initiated by user choice.</p>
+
+<p>After users transmit images to other applications, the relevant services' privacy policies, terms, and security practices apply.</p>
+
+<p>External storage, copying, redistribution, analysis, or international processing of images may depend on the relevant service's policies and settings.</p>
+
+<p>The Developer's lack of direct control over independent external processing does not exclude applicable legal privacy obligations.</p>
+
+<h3>4.3 Image and File Protection</h3>
+
+<div class="warning">
+  <strong>Privacy When Sharing Images</strong>
+  <ul>
+    <li>Use caution when sharing drawings containing personal information.</li>
+    <li>Do not unlawfully include other individuals' personal information or copyrighted works.</li>
+    <li>Review visibility settings before publishing images on social media or shared folders.</li>
+    <li>Externally saved PNG files may require separate deletion through file managers or relevant external services.</li>
+  </ul>
+</div>
+
+<p>Deleting drawing history within the App does not automatically delete previously exported PNG images or externally shared copies.</p>
+
+<p>Images should not be assumed to have all metadata removed or to be separately encrypted merely because they were generated by the App.</p>
+</section>
+
+<section id="en-5">
+<h2>5. Advertising</h2>
+
+<h3>5.1 Current Advertising Configuration</h3>
+
+<p>The App is designed to use Unity LevelPlay and Meta Audience Network to support free service operation and ongoing maintenance.</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>An advertising mediation platform supporting advertisement requests, advertising management, ordinary performance measurement, and fraud prevention.</p>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>The sole advertising delivery network in the intended current advertising configuration, supporting advertising delivery, performance measurement, service security, and fraud prevention.</p>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+  </ul>
+</div>
+
+<p>Google AdMob, Google Mobile Ads SDK, Unity Ads, ironSource Ads, Unity AdQuality, AppLovin, and Pangle are not part of the intended current advertising delivery configuration.</p>
+
+<h3>5.2 Advertising Formats</h3>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>The current advertising configuration does not provide:</p>
+
+<ul>
+  <li>Rewarded advertisements.</li>
+  <li>Rewarded feature unlocks.</li>
+  <li>Temporary advertising exemptions obtained through advertisement viewing.</li>
+  <li>Advertisement viewing specifically intended to support the Developer.</li>
+  <li>Interstitial advertisements triggered by App exit.</li>
+</ul>
+
+<p>The intended current configuration does not include separate cross-promotional features for the Developer's other applications or web utilities.</p>
+
+<h3>5.3 Interstitial Advertising Interval</h3>
+
+<div class="notice">
+  <strong>Minimum Interstitial Advertising Interval</strong>
+  <ul>
+    <li>Minimum interval: three minutes (180 seconds).</li>
+    <li>Reference time: actual display time of the preceding interstitial advertisement.</li>
+    <li>The interval is designed to continue elapsing while the App is closed or unused.</li>
+    <li>Restarting the App is designed not to reset the remaining interval.</li>
+    <li>Failed advertisement displays are distinguished from successful displays.</li>
+    <li>Expiration of the interval does not automatically trigger or guarantee an advertisement.</li>
+  </ul>
+</div>
+
+<p>Interstitial advertisements may appear at natural functional transitions when applicable display conditions are satisfied.</p>
+
+<p>Advertising presentation is intended to avoid unnecessary interference with drawing creation, editing, saving, and LED board display.</p>
+
+<h3>5.4 Advertising-Related Information</h3>
+
+<p>Unity LevelPlay, Meta Audience Network, and associated advertising technology providers may process information such as:</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Advertising data processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Identifiers</td><td>Android Advertising ID and permitted device identifiers</td><td>Advertising and measurement</td></tr>
+<tr><td>Network information</td><td>IP address and connectivity</td><td>Advertising and security</td></tr>
+<tr><td>Approximate location</td><td>Region inferred from IP address</td><td>Service operation</td></tr>
+<tr><td>Device information</td><td>Model, manufacturer, operating system, and language</td><td>Compatibility and operations</td></tr>
+<tr><td>App information</td><td>App identifiers, versions, and SDK information</td><td>Advertising operations</td></tr>
+<tr><td>Advertising interactions</td><td>Requests, impressions, and clicks</td><td>Performance measurement</td></tr>
+<tr><td>Technical usage</td><td>SDK-related events and App activity</td><td>Service operation</td></tr>
+<tr><td>Diagnostics</td><td>Errors, crashes, and performance information</td><td>Service reliability</td></tr>
+<tr><td>Security information</td><td>Invalid traffic and fraud-related signals</td><td>Fraud prevention</td></tr>
+<tr><td>Privacy choices</td><td>Consent and restriction status, where applicable</td><td>Respecting user choices</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Actual information processing may vary according to SDK versions, advertising service configurations, geographic regions, device settings, privacy choices, and applicable laws.</p>
+
+<h3>5.5 Separation of Drawing Data and Advertising Information</h3>
+
+<div class="notice">
+  <strong>Information Not Directly Provided to Advertising SDKs</strong>
+  <ul>
+    <li>Contents of drawings created by users.</li>
+    <li>Pixel colors and arrangement information.</li>
+    <li>Saved drawings and drawing history.</li>
+    <li>Contents of generated PNG images.</li>
+    <li>Filenames and storage paths of user-created images.</li>
+    <li>Personal information or expressions contained in drawings.</li>
+    <li>Recipient information associated with externally shared drawings.</li>
+    <li>Google Play Age Signals information and age confirmation status.</li>
+  </ul>
+  <p>The Developer does not use such information for advertising targeting, marketing, user tracking, commercial profiling, or AI model training.</p>
+</div>
+
+<p>The Developer may review ordinary aggregated advertising performance and revenue reports without combining them with individual user-created drawings or user age information.</p>
+
+<h3>5.6 Advertising Personalization and User Choices</h3>
+
+<p>Advertising services may provide personalized or non-personalized advertisements depending on geographic regions, device settings, service configurations, privacy choices, and applicable laws.</p>
+
+<p>Users may manage supported advertising identifier reset, deletion, and advertising privacy settings through Android.</p>
+
+<p>Additional privacy choice mechanisms may be used where available through the App or advertising service providers.</p>
+
+<p>Restricting personalized advertising or deleting an advertising identifier does not necessarily stop all advertisements or all technical information processing.</p>
+
+<p>Where applicable laws require prior consent, withdrawal, opt-out, or processing restriction mechanisms, those requirements and user choices must be respected.</p>
+
+<p>Age confirmation and advertising-related privacy consent are separate matters.</p>
+
+<h3>5.7 Core Functionality During Advertising Restrictions</h3>
+
+<p>Core drawing creation, editing, LED board display, saving, and sharing functionality is designed to remain available when advertisements are unavailable, advertising requests fail, or advertising is restricted by age-related safeguards.</p>
+
+<p>This remains subject to applicable laws and platform eligibility requirements.</p>
+
+<h3>5.8 Previous App Versions</h3>
+
+<p>Previous App versions may have used Google AdMob and Google Mobile Ads SDK to provide advertisements.</p>
+
+<p>Users continuing to use earlier releases may remain subject to the data processing practices of advertising services included in those releases.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Privacy Information</a></li>
+</ul>
+</section>
+
+<section id="en-6">
+<h2>6. Third-Party Services</h2>
+
+<h3>6.1 Third-Party Services and Processing Purposes</h3>
+
+<p>The App may use the following third-party services and system capabilities to provide supported functionality and advertising.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Third-party services">
+<table>
+<thead>
+<tr><th scope="col">Service</th><th scope="col">Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td>Unity LevelPlay</td><td>Advertising mediation and management</td></tr>
+<tr><td>Meta Audience Network</td><td>Banner and interstitial advertisement delivery</td></tr>
+<tr><td>Google Play and Android</td><td>App distribution and necessary platform functionality</td></tr>
+<tr><td>Google Play Age Signals API</td><td>Legal compliance and age-appropriate App experiences</td></tr>
+<tr><td>Android file and sharing functionality</td><td>User-requested PNG image saving and sharing</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Relevant services may process information according to their respective privacy policies and applicable laws.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+</ul>
+
+<h3>6.2 Sharing and Disclosure</h3>
+
+<p>The Developer does not sell or rent user-created drawings, drawing history, or PNG images.</p>
+
+<p>Information may be processed or disclosed in the following circumstances, subject to applicable laws:</p>
+
+<ul>
+  <li>When users independently request image sharing or external storage.</li>
+  <li>When advertising or platform services process technical information described in this Privacy Policy.</li>
+  <li>When disclosure of information actually held by the Developer is required by law or valid legal process.</li>
+  <li>When lawful processing is necessary to address fraud, security incidents, or legal disputes.</li>
+</ul>
+
+<p>In certain jurisdictions, disclosure of advertising identifiers may constitute sale, sharing, or targeted advertising under applicable privacy laws. Relevant opt-out rights may apply.</p>
+
+<p>Google Play Age Signals information is subject to the separate purpose and disclosure restrictions described in Section 8.</p>
+
+<h3>6.3 International Data Processing</h3>
+
+<p>Unity, Meta, Google, and associated global service providers may process or retain technical information outside users' countries or regions.</p>
+
+<p>Such information may include advertising identifiers, IP addresses, device information, App identifiers, advertising interactions, and diagnostic information.</p>
+
+<p>Specific processing countries, transfer arrangements, retention periods, and safeguards depend on actual service configurations and provider privacy resources.</p>
+
+<p>The Developer does not internationally transmit user-created drawings, PNG images, or Google Play Age Signals information for storage on its own servers.</p>
+
+<p>When users independently save or share images through external cloud storage or other services, those services may process information internationally.</p>
+
+<p>Where applicable laws require specific international transfer notices, consent, or safeguards, those requirements apply.</p>
+
+<h3>6.4 Third-Party Data Retention and Deletion</h3>
+
+<p>Retention periods and deletion procedures for information processed by Unity, Meta, Google, and other third-party services are governed by their respective privacy policies and applicable laws.</p>
+
+<p>Clearing App data or uninstalling the App does not automatically delete information previously processed or retained by third-party services.</p>
+
+<h3>6.5 External Links</h3>
+
+<p>Advertisements, privacy resources, and necessary platform links may open external websites or applications.</p>
+
+<p>Independent external services are governed by their respective privacy policies, terms, and security practices.</p>
+
+<p>External advertisements do not represent the Developer's official product endorsements, safety certifications, or official affiliations with the advertised services.</p>
+</section>
+
+<section id="en-7">
+<h2>7. Permissions</h2>
+
+<p>The App may use Android permissions or system capabilities necessary to provide functionality requested by users.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Device permissions">
+<table>
+<thead>
+<tr><th scope="col">Permission or Capability</th><th scope="col">Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td>Internet access</td><td>Advertising and necessary platform communications.</td></tr>
+<tr><td>Network state</td><td>Checking network connectivity.</td></tr>
+<tr><td>Advertising ID</td><td>Permitted advertising delivery and measurement.</td></tr>
+<tr><td>File and storage access</td><td>Saving user-requested PNG images.</td></tr>
+<tr><td>App-specific storage</td><td>Storing drawings, history, and preferences.</td></tr>
+<tr><td>Android sharing functionality</td><td>Sharing images with applications selected by users.</td></tr>
+<tr><td>Google Play platform functionality</td><td>App distribution and applicable age-related safeguards.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These are examples of permissions and system capabilities that may be used. Actual inclusion depends on the installed App version, Android version, and SDK configuration.</p>
+
+<p>File access and storage functionality are used to the extent necessary to provide App functionality, including saving or sharing user-created drawings.</p>
+
+<p>The App is designed not to browse or collect users' personal files for unrelated purposes.</p>
+
+<p>Core drawing functionality does not require access to contacts, microphones, cameras, precise GPS location, or call logs.</p>
+
+<p>Users may manage supported permissions through Android settings. Denying necessary permissions may restrict associated functionality.</p>
+</section>
+
+<section id="en-8">
+<h2>8. Children's Privacy and Age-Related Safeguards</h2>
+
+<h3>8.1 Intended App Users</h3>
+
+<p>The App is a general-purpose pixel drawing and LED board display utility. It is not designed to induce children to submit personal information directly.</p>
+
+<p>Children or minors may nevertheless use the App's drawing and editing functionality.</p>
+
+<p>Additional child privacy requirements may apply depending on the actual target audience, content rating, distribution region, Google Play requirements, and applicable laws.</p>
+
+<p>Parents and legal guardians should help prevent children from including unnecessary personal information in drawings or sharing it externally.</p>
+
+<h3>8.2 Google Play Age Signals API</h3>
+
+<p>The App may use Google Play Age Signals API to support legal compliance and age-appropriate App experiences.</p>
+
+<p>Age ranges, age-related status, and associated signals supplied through Google Play are processed locally to the extent necessary for those purposes.</p>
+
+<p>Signal availability and contents may vary according to geographic regions, Google Play account status, platform settings, and applicable laws.</p>
+
+<p>The Developer does not directly request users' exact dates of birth, government identification numbers, identity documents, or identity document photographs for age confirmation.</p>
+
+<h3>8.3 Age-Related Protective Measures</h3>
+
+<p>Within the scope permitted by applicable laws and Google Play requirements, the App is designed to restrict the following operations when a user is identified as under 18 or the user's age cannot be established:</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>Necessary safeguards are designed to remain in effect while age confirmation is pending, when necessary age signals are unavailable, or when an age confirmation error occurs.</p>
+
+<p>Necessary safeguards may continue to apply when users postpone age confirmation.</p>
+
+<p>Where separately supported, self-reported adult confirmation may be used only where legally and contractually permitted. It does not replace mandatory age verification or parental approval procedures.</p>
+
+<p>Where age confirmation is not required, applicable laws, platform requirements, and protective App settings continue to govern necessary safeguards.</p>
+
+<p>These restrictions concern application-initiated SDK initialization, advertisement requests, and displays. Independent SDK initialization and internal network communications depend on the actual technical configuration of the relevant release.</p>
+
+<div class="notice">
+  <strong>Core Functionality During Advertising Restrictions</strong>
+  <p>When advertisements are unavailable or restricted, the following functionality is designed to remain available, subject to applicable laws and platform eligibility requirements:</p>
+  <ul>
+    <li>Creating and editing pixel drawings.</li>
+    <li>Displaying drawings in an LED board style.</li>
+    <li>Saving drawings and viewing drawing history.</li>
+    <li>Re-editing saved drawings.</li>
+    <li>Generating and saving PNG images.</li>
+    <li>Supported image sharing functionality.</li>
+    <li>Language and theme settings.</li>
+  </ul>
+</div>
+
+<h3>8.4 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals Processing Principles</strong>
+
+  <p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+
+  <p>Age signals are not used as advertising service inputs, advertising targeting criteria, or monetization optimization data.</p>
+
+  <p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, user tracking, or profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+  <li>No commercial optimization of advertising frequency, placement, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No commercial analysis combining age information with user-created drawings or drawing history.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+  <li>No use as proof of legal identity or parental authority.</li>
+</ul>
+
+<h3>8.5 Separation of Age Information and Drawing Functionality</h3>
+
+<p>Google Play Age Signals information is not used as an input to pixel drawing creation, color selection, drawing editing, PNG image generation, or LED board display functionality.</p>
+
+<p>The Developer does not analyze drawing contents, colors, artistic expressions, or drawing abilities to infer the actual App user's age or identity.</p>
+
+<p>Age-related information is not used to commercially alter or manipulate drawing contents, colors, or saved drawing results.</p>
+
+<p>User-created drawings are not used as substitutes for age confirmation or legally required parental approval procedures.</p>
+
+<h3>8.6 Parents' and Legal Representatives' Rights</h3>
+
+<p>Parents and legal guardians may use supported Android and Google Play parental controls.</p>
+
+<p>Concerns regarding inappropriate processing of children's personal information may be submitted using the Developer contact information described in Section 11.</p>
+
+<p>Where necessary, the Developer may verify lawful authorization and review appropriate protective and deletion measures under applicable laws.</p>
+
+<p>Where the Developer cannot remotely delete drawings stored exclusively on users' devices, the Developer may provide guidance concerning available local deletion methods.</p>
+
+<p>Where Google Play Families requirements apply, relevant advertising SDK, advertisement content, privacy, and parental requirements must be satisfied separately. Age-related safeguards alone do not establish compliance with every Families or content rating requirement.</p>
+
+<p>Additional information:
+<a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></p>
+</section>
+
+<section id="en-9">
+<h2>9. Data Security and User Rights</h2>
+
+<h3>9.1 Data Security</h3>
+
+<p>The Developer makes reasonable efforts to minimize unnecessary information access and processing and apply appropriate technical and organizational safeguards.</p>
+
+<p>No method of Internet transmission, mobile-device operation, operating-system operation, or electronic storage can guarantee absolute security.</p>
+
+<p>Local storage alone does not establish that all drawing data and PNG images are separately encrypted.</p>
+
+<div class="warning">
+  <strong>Recommended Security Practices</strong>
+  <ul>
+    <li>Use device screen-lock functionality.</li>
+    <li>Keep the operating system and App updated.</li>
+    <li>Exercise caution when sharing drawings containing personal information.</li>
+    <li>Use caution when storing or viewing important drawings on shared devices.</li>
+    <li>Maintain separate copies of important drawings through supported image-saving functionality or other appropriate methods.</li>
+    <li>Delete drawings and externally stored files that are no longer necessary.</li>
+  </ul>
+</div>
+
+<h3>9.2 User Privacy Rights</h3>
+
+<p>Depending on applicable laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion of personal information.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>Requests concerning information actually processed or held by the Developer may be submitted using the contact information in Section 11.</p>
+
+<p>For information independently managed by Unity, Meta, Google, or other providers, users may also consult their respective privacy request procedures.</p>
+
+<h3>9.3 User-Created Content and Copyright</h3>
+
+<p>Intellectual property rights relating to original App software, user interfaces, designs, text, icons, and independently created content belong to JCraft Studio or their respective lawful rights holders.</p>
+
+<p>The Developer does not claim ownership of user-created drawings, pixel designs, or exported PNG images themselves.</p>
+
+<p>Rights in user-created content remain with the relevant users or lawful rights holders, subject to applicable laws.</p>
+
+<p>The Developer does not claim exclusive rights over ordinary colors, pixel arrangement methods, or mathematical facts.</p>
+
+<p>Users must respect third-party copyrights, trademarks, image rights, privacy, and other applicable rights when creating or sharing drawings.</p>
+
+<p>Except where permitted by applicable law, users may not unlawfully copy, distribute, sell, modify, or commercially exploit protected App software or designs.</p>
+
+<p>Google, Google Play, Android, Unity, Unity LevelPlay, Meta, and Meta Audience Network are names or trademarks belonging to their respective lawful owners.</p>
+
+<h3>9.4 LED Display Notice</h3>
+
+<p>The App is a utility that displays pixel drawings on a mobile device in a manner similar to an LED display board.</p>
+
+<p>It is not a substitute for professional outdoor signage, traffic-control equipment, safety signage equipment, or emergency alert systems.</p>
+
+<p>Displayed results may vary according to device screen resolution, brightness, color settings, and operating-system environments.</p>
+
+<p>Prolonged use at high screen brightness may contribute to eye fatigue, battery consumption, or device heating.</p>
+
+<p>Users should avoid using display functionality in a manner that interferes with other individuals' safety or visibility.</p>
+
+<p>Where an App version supports rapidly changing visual effects, users sensitive to flashing lights should exercise appropriate caution.</p>
+
+<h3>9.5 Availability and Liability</h3>
+
+<p>The Developer makes reasonable efforts to provide stable service but does not guarantee uninterrupted or error-free operation on every device.</p>
+
+<p>Device failure, storage corruption, clearing App data, App removal, operating-system changes, or external service failures may result in loss of drawings or stored files.</p>
+
+<p>The Developer does not guarantee recovery of information previously stored exclusively on users' devices.</p>
+
+<p>Responsibility for losses is determined according to applicable laws and the specific circumstances involved.</p>
+
+<p>Nothing in this Privacy Policy excludes or restricts liability, privacy obligations, consumer protections, or user rights that cannot lawfully be excluded or restricted.</p>
+</section>
+
+<section id="en-10">
+<h2>10. Changes to This Policy</h2>
+
+<p>This Privacy Policy may be revised to reflect changes in:</p>
+
+<ul>
+  <li>Drawing creation, editing, and LED board display functionality.</li>
+  <li>Local storage, retention, and deletion practices.</li>
+  <li>PNG image generation, saving, and sharing practices.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Advertising display intervals and frequency management.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>Device permissions and third-party service configurations.</li>
+  <li>Applicable laws and Google Play requirements.</li>
+</ul>
+
+<p>Updated versions will be published on this page with a revised last-updated date.</p>
+
+<p>Material changes will involve additional notices or separate consent procedures where required by applicable laws.</p>
+
+<p>Google Play Data safety disclosures will be reviewed and updated to reflect actual information processing practices, App permissions, and SDK configurations.</p>
+
+<div class="service-box">
+  <strong>Revision History</strong>
+  <p>Previous Update: May 26, 2026</p>
+  <p><strong>Last Updated: December 11, 2026</strong></p>
+  <p>This revision reflects the intended transition from Google AdMob to Unity LevelPlay with Meta Audience Network, advertising interval management, Google Play Age Signals API, enhanced protection of drawing data and PNG images, user-created content rights, international processing, and applicable user privacy rights.</p>
+</div>
+</section>
+
+<section id="en-11">
+<h2>11. Developer Information</h2>
+
+<div class="service-box">
+  <p><strong>Developer:</strong> JCraft Studio</p>
+  <p><strong>Application:</strong> LED Drawing Board</p>
+  <p><strong>Korean Name:</strong> LED 그림 전광판</p>
+  <p><strong>Platform:</strong> Google Play (Android)</p>
+  <p><strong>Contact:</strong> Developer contact information or App support section published on the App's official Google Play Store listing.</p>
+</div>
+
+<p>Privacy inquiries, data deletion requests, exercise of privacy rights, and App support inquiries may be submitted through the Developer contact information published on Google Play.</p>
+
+<p>Contact information, inquiry contents, and attachments voluntarily provided during support requests may be processed for the scope and duration necessary to respond to inquiries and comply with applicable legal obligations.</p>
+
+<p>Drawings or personal information submitted through support requests are not used for advertising targeting, commercial profiling, or AI model training.</p>
+
+<p>Information no longer necessary for inquiry handling will be appropriately deleted, except where retention is required by applicable laws.</p>
+
+<p>When reporting technical problems, provide the App version, device model, and a description of the issue. Avoid unnecessarily transmitting drawings or files containing personal information.</p>
+
+<p>Use sample drawings or screenshots with personal information removed whenever possible.</p>
+
+<h3>11.1 Privacy Policy Webpage</h3>
+
+<p>This webpage may use browser language settings, URL language selections, and browser local storage to remember the selected policy language.</p>
+
+<p>The browser local storage key <code>led-drawing-board-privacy-language</code> stores only the selected language and is not used as a visitor-tracking identifier.</p>
+
+<p>This HTML document does not contain advertising scripts, visitor-tracking analytics scripts, or separate tracking cookies.</p>
+
+<p>The hosting provider may independently process IP addresses, access times, and technical request information for webpage delivery and security.</p>
+
+<h3>11.2 Applicable Laws and Language</h3>
+
+<p>This Privacy Policy is generally interpreted in accordance with the applicable laws of the Republic of Korea. Mandatory privacy and consumer protection laws in users' countries or regions, or countries where the App is distributed, may also apply.</p>
+
+<p>This Privacy Policy is available in Korean and English. Both language versions are intended to describe the same information processing practices.</p>
+
+<p>Where mandatory applicable laws require one language version to take priority, those requirements apply. Language differences do not restrict mandatory legal rights.</p>
+
+<p class="updated">Previous Update: 2026-05-26<br>Last Updated: 2026-12-11</p>
+
+<a class="top-link" href="#top">Back to top</a>
+</section>
+
+</article>
+
+<!-- ======================================== -->
+<!-- FOOTER                                   -->
+<!-- ======================================== -->
+
+<footer class="footer">
+  <p><strong>JCraft Studio</strong></p>
+  <p>LED Drawing Board / LED 그림 전광판</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Previous Update / 이전 수정일: 2026-05-26</p>
+  <p>Last Updated / 최종 수정일: 2026-12-11</p>
+  <p>&copy; <span id="current-year">2026</span> JCraft Studio. All rights reserved.</p>
+  <a class="top-link" href="#top" id="footer-top-link">맨 위로 이동</a>
+</footer>
+
+</main>
+
+<!-- ======================================== -->
+<!-- LANGUAGE SWITCHING                       -->
+<!-- ======================================== -->
+
+<script>
+(function () {
+  "use strict";
+
+  const STORAGE_KEY = "led-drawing-board-privacy-language";
+
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("ko-button"),
+    en: document.getElementById("en-button")
+  };
+
+  const translations = {
+    ko: {
+      title: "LED 그림 전광판 개인정보처리방침",
+      previous: "이전 수정일: 2026-05-26",
+      updated: "최종 수정일: 2026-12-11",
+      top: "맨 위로 이동",
+      documentTitle: "LED 그림 전광판 개인정보처리방침 | JCraft Studio"
+    },
+    en: {
+      title: "LED Drawing Board Privacy Policy",
+      previous: "Previous Update: 2026-05-26",
+      updated: "Last Updated: 2026-12-11",
+      top: "Back to top",
+      documentTitle: "LED Drawing Board Privacy Policy | JCraft Studio"
+    }
+  };
+
+  function isValidLanguage(language) {
+    return language === "ko" || language === "en";
+  }
+
+  function readSavedLanguage() {
+    try {
+      return localStorage.getItem(STORAGE_KEY);
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function saveLanguage(language) {
+    try {
+      localStorage.setItem(STORAGE_KEY, language);
+    } catch (error) {
+      // Language selection remains available without local storage.
+    }
+  }
+
+  function languageFromHash() {
+    const hash = window.location.hash.slice(1).toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function getInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    const queryLanguage = new URLSearchParams(
+      window.location.search
+    ).get("lang");
+
+    if (isValidLanguage(queryLanguage)) {
+      return queryLanguage;
+    }
+
+    const savedLanguage = readSavedLanguage();
+
+    if (isValidLanguage(savedLanguage)) {
+      return savedLanguage;
+    }
+
+    return (navigator.language || "ko")
+      .toLowerCase()
+      .startsWith("ko") ? "ko" : "en";
+  }
+
+  function setLanguage(language) {
+    const selected = isValidLanguage(language)
+      ? language
+      : "ko";
+
+    const translation = translations[selected];
+
+    document.documentElement.lang = selected;
+
+    ["ko", "en"].forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.getElementById("page-title").textContent =
+      translation.title;
+
+    document.getElementById("previous-date").textContent =
+      translation.previous;
+
+    document.getElementById("updated-date").textContent =
+      translation.updated;
+
+    document.getElementById("footer-top-link").textContent =
+      translation.top;
+
+    document.title = translation.documentTitle;
+  }
+
+  function changeLanguage(language) {
+    if (!isValidLanguage(language)) {
+      return;
+    }
+
+    setLanguage(language);
+    saveLanguage(language);
+
+    try {
+      const url = new URL(window.location.href);
+
+      url.searchParams.set("lang", language);
+      url.hash = "";
+
+      window.history.replaceState(null, "", url);
+    } catch (error) {
+      // URL updates are optional.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    let targetId = window.location.hash.slice(1);
+    const normalized = targetId.toLowerCase();
+
+    if (normalized === "korean") {
+      targetId = "ko";
+    }
+
+    if (normalized === "english") {
+      targetId = "en";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.ko.addEventListener("click", function () {
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  window.addEventListener("hashchange", function () {
+    const language = languageFromHash();
+
+    if (language) {
+      setLanguage(language);
+      scrollToHashTarget();
+    }
+  });
+
+  window.addEventListener("popstate", function () {
+    setLanguage(getInitialLanguage());
+    scrollToHashTarget();
+  });
+
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+
+  setLanguage(getInitialLanguage());
+
+  document.getElementById("language-switcher").hidden = false;
+
+  if (window.location.hash) {
+    scrollToHashTarget();
+  }
+})();
+</script>
 
 </body>
 </html>
