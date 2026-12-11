@@ -1,396 +1,2267 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Privacy Policy - PDF Viewer - PDF Reader</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#991b1b">
+<meta name="description" content="Privacy Policy for PDF Viewer - PDF Reader by JCraft Studio. Available in English and Korean.">
+<title>Privacy Policy | PDF Viewer - PDF Reader | JCraft Studio</title>
 
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      background: #f5f5f5;
-      color: #222;
-      font-family: Arial, sans-serif;
-      line-height: 1.7;
-    }
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --text: #222222;
+  --sub: #475569;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --accent: #1565c0;
+  --heading: #991b1b;
+  --notice: #eff6ff;
+  --notice-line: #bfdbfe;
+  --warning: #fff8e8;
+  --warning-line: #efd49a;
+  --warning-text: #854d0e;
+  --soft: #f8fafc;
+  --shadow: 0 6px 24px rgba(0,0,0,.05);
+}
 
-    .container {
-      max-width: 920px;
-      margin: 40px auto;
-      background: #ffffff;
-      padding: 32px;
-      border-radius: 14px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-    }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111318;
+    --surface: #1c2028;
+    --text: #f1f5f9;
+    --sub: #cbd5e1;
+    --muted: #94a3b8;
+    --line: #374151;
+    --accent: #93c5fd;
+    --heading: #fca5a5;
+    --notice: #1c304a;
+    --notice-line: #385777;
+    --warning: #352b1b;
+    --warning-line: #745b32;
+    --warning-text: #f5d58c;
+    --soft: #252c38;
+    --shadow: none;
+  }
+}
 
-    h1 {
-      margin-top: 0;
-      font-size: 32px;
-      border-bottom: 2px solid #e5e5e5;
-      padding-bottom: 14px;
-    }
+* { box-sizing: border-box; }
 
-    h2 {
-      margin-top: 34px;
-      font-size: 22px;
-      color: #111;
-    }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
 
-    p {
-      margin: 12px 0;
-    }
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system,BlinkMacSystemFont,
+    "Segoe UI",Arial,"Noto Sans KR","Malgun Gothic",sans-serif;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
 
-    ul {
-      padding-left: 22px;
-    }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
 
-    li {
-      margin-bottom: 8px;
-    }
+.topbar-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
-    .lang-section {
-      margin-top: 60px;
-    }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 800;
+}
 
-    .updated {
-      color: #666;
-      font-size: 14px;
-    }
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: #b91c1c;
+  color: #fff;
+  border-radius: 11px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .4px;
+}
 
-    .divider {
-      margin: 60px 0;
-      border-top: 2px dashed #ddd;
-    }
+.brand small {
+  display: block;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 12px;
+}
 
-    a {
-      color: #1565c0;
-      text-decoration: none;
-    }
+.language-nav {
+  display: flex;
+  gap: 5px;
+  padding: 4px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
 
-    a:hover {
-      text-decoration: underline;
-    }
-  </style>
+.language-nav a {
+  min-height: 40px;
+  padding: 8px 14px;
+  color: var(--sub);
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.language-nav a[aria-current="true"] {
+  background: #b91c1c;
+  color: #ffffff;
+}
+
+.container {
+  max-width: 920px;
+  width: calc(100% - 32px);
+  margin: 26px auto 48px;
+}
+
+.hero {
+  margin-bottom: 18px;
+  padding: 30px;
+  color: #ffffff;
+  background: linear-gradient(135deg,#641414,#991b1b,#dc2626);
+  border-radius: 20px;
+  box-shadow: 0 14px 32px rgba(153,27,27,.15);
+}
+
+.hero-icon {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 70px;
+  margin-bottom: 18px;
+  background: rgba(255,255,255,.16);
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 12px;
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(25px,5vw,34px);
+  line-height: 1.35;
+}
+
+.hero p {
+  margin: 5px 0;
+  color: #fee2e2;
+  font-size: 14px;
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.meta {
+  display: inline-block;
+  padding: 7px 12px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.24);
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.document {
+  padding: clamp(22px,5vw,38px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.policy + .policy { margin-top: 32px; }
+
+h2 {
+  margin: 34px 0 14px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line);
+  color: var(--heading);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+h3 {
+  margin: 24px 0 10px;
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+p,li {
+  color: var(--sub);
+  font-size: 15px;
+}
+
+p { margin: 10px 0; }
+
+ul,ol {
+  margin: 10px 0 16px;
+  padding-left: 24px;
+}
+
+li { margin-bottom: 7px; }
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+.notice,.warning,.service-box {
+  margin: 18px 0;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.notice {
+  background: var(--notice);
+  border-color: var(--notice-line);
+  border-left: 4px solid var(--accent);
+}
+
+.warning {
+  background: var(--warning);
+  border-color: var(--warning-line);
+  border-left: 4px solid #e6a729;
+}
+
+.warning p,.warning li,.warning strong {
+  color: var(--warning-text);
+}
+
+.service-box { background: var(--soft); }
+
+.notice > strong,
+.warning > strong,
+.service-box > strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
+
+.toc {
+  padding: 16px 0;
+  margin: 24px 0;
+  border-block: 1px solid var(--line);
+}
+
+.toc ol {
+  columns: 2;
+  column-gap: 30px;
+}
+
+.toc li {
+  break-inside: avoid;
+  font-size: 14px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 16px 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  min-width: 380px;
+  border-collapse: collapse;
+}
+
+th,td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+th {
+  background: var(--notice);
+  color: var(--text);
+}
+
+td { color: var(--sub); }
+
+tr:last-child td { border-bottom: 0; }
+
+code {
+  background: var(--soft);
+  border-radius: 5px;
+  padding: 2px 5px;
+  font-family: ui-monospace,Consolas,monospace;
+  font-size: .9em;
+}
+
+.updated {
+  margin-top: 30px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+footer {
+  margin-top: 36px;
+  padding: 24px 10px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+footer p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+[hidden] { display: none !important; }
+
+@media (max-width:600px) {
+  .topbar-inner { padding: 10px 12px; }
+  .brand { font-size: 12px; }
+  .brand-icon { width: 34px; height: 34px; font-size: 10px; }
+  .language-nav a { font-size: 12px; padding: 8px 11px; }
+  .container { width: calc(100% - 20px); margin: 12px auto 28px; }
+  .hero,.document { padding: 22px 16px; border-radius: 14px; }
+  h2 { font-size: 19px; }
+  h3 { font-size: 16px; }
+  p,li { font-size: 14px; }
+  .toc ol { columns: 1; }
+  .notice,.warning,.service-box { padding: 13px; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --bg: #fff;
+    --surface: #fff;
+    --text: #111;
+    --sub: #333;
+    --muted: #555;
+    --line: #ddd;
+    --accent: #1565c0;
+    --heading: #991b1b;
+    --notice: #eff6ff;
+    --notice-line: #ddd;
+    --warning: #fff8e8;
+    --warning-line: #ddd;
+    --warning-text: #854d0e;
+    --soft: #f6f6f6;
+  }
+
+  .topbar,.toc,.hero-icon,.top-link { display: none; }
+  .container { width: 100%; max-width: none; margin: 0; }
+  .hero,.document {
+    background: #fff;
+    color: #111;
+    border: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+  .hero p,.meta { color: #333; }
+  .meta { border: 0; padding: 2px; }
+  h2,h3 { break-after: avoid; }
+  table { min-width: 0; }
+  th,td { padding: 8px; font-size: 11px; }
+  a { color: inherit; }
+}
+</style>
 </head>
 
-<body>
-
-  <div class="container">
-
-    <h1>Privacy Policy</h1>
-
-    <p class="updated">
-      Last updated: May 28, 2026
-    </p>
-
-    <p>
-      This Privacy Policy explains how PDF Viewer - PDF Reader handles information when you use the application.
-    </p>
-
-    <h2>1. Overview</h2>
-
-    <p>
-      PDF Viewer - PDF Reader is a utility application that allows users to open and read PDF documents stored on their device.
-    </p>
-
-    <h2>2. Information Collection</h2>
-
-    <p>
-      This application does not require account registration or login.
-    </p>
-
-    <p>
-      The app does not directly collect personal information such as:
-    </p>
-
-    <ul>
-      <li>Name</li>
-      <li>Email address</li>
-      <li>Phone number</li>
-      <li>Address</li>
-      <li>Contacts</li>
-      <li>Photos or videos</li>
-      <li>Precise location information</li>
-    </ul>
-
-    <h2>3. PDF Files and Local Storage</h2>
-
-    <p>
-      PDF files selected by the user are opened locally on the device.
-    </p>
-
-    <p>
-      The application does not upload PDF files to external developer servers.
-    </p>
-
-    <p>
-      To provide app functionality, the application may store limited local data on the device, including:
-    </p>
-
-    <ul>
-      <li>Recent PDF file history</li>
-      <li>Last viewed page information</li>
-      <li>Theme settings</li>
-      <li>Language settings</li>
-    </ul>
-
-    <p>
-      This information is stored locally on the user's device only.
-    </p>
-
-    <h2>4. Advertising</h2>
-
-    <p>
-      The application may display advertisements using Google AdMob.
-    </p>
-
-    <p>
-      Google AdMob may collect and process certain data according to Google's own policies, including advertising identifiers, device information, diagnostics, and approximate location data.
-    </p>
-
-    <p>
-      For more information:
-      <br />
-      <a href="https://policies.google.com/technologies/ads">
-        https://policies.google.com/technologies/ads
-      </a>
-    </p>
-
-    <h2>5. Permissions</h2>
-
-    <p>
-      The application may request file access permissions when necessary for opening PDF files selected by the user.
-    </p>
-
-    <p>
-      Permissions are used only for app functionality.
-    </p>
-
-    <h2>6. Data Sharing</h2>
-
-    <p>
-      The developer does not sell personal information.
-    </p>
-
-    <p>
-      PDF files are not shared with external servers by the application.
-    </p>
-
-    <p>
-      Advertising-related data may be processed by Google according to Google's privacy policy.
-    </p>
-
-    <h2>7. Data Retention</h2>
-
-    <p>
-      Recent file history and settings may remain on the device until deleted by the user, app data is cleared, or the app is uninstalled.
-    </p>
-
-    <p>
-      Deleting recent history inside the app removes only the local app history and does not delete original PDF files.
-    </p>
-
-    <h2>8. Children's Privacy</h2>
-
-    <p>
-      This application is not specifically directed toward children.
-    </p>
-
-    <p>
-      The app does not knowingly collect personal information from children.
-    </p>
-
-    <h2>9. Security</h2>
-
-    <p>
-      Reasonable measures are used to protect information stored by the application.
-    </p>
-
-    <p>
-      However, no electronic storage method can guarantee complete security.
-    </p>
-
-    <h2>10. Changes to This Policy</h2>
-
-    <p>
-      This Privacy Policy may be updated from time to time.
-    </p>
-
-    <p>
-      Changes will be reflected on this page.
-    </p>
-
-    <h2>11. Developer Information</h2>
-
-    <p>
-      For developer information and contact details, please refer to the Google Play Store listing for this application.
-    </p>
-
-
-
-
-
-    <div class="divider"></div>
-
-
-
-
-
-    <div class="lang-section">
-
-      <h1>개인정보처리방침</h1>
-
-      <p class="updated">
-        최종 업데이트: 2026년 5월 28일
-      </p>
-
-      <p>
-        본 개인정보처리방침은 PDF Viewer - PDF Reader 앱 사용 시 정보 처리 방식에 대해 설명합니다.
-      </p>
-
-      <h2>1. 개요</h2>
-
-      <p>
-        PDF Viewer - PDF Reader는 사용자가 기기에 저장된 PDF 문서를 열고 읽을 수 있도록 제공되는 유틸리티 앱입니다.
-      </p>
-
-      <h2>2. 정보 수집</h2>
-
-      <p>
-        본 앱은 회원가입이나 로그인을 요구하지 않습니다.
-      </p>
-
-      <p>
-        앱은 다음과 같은 개인정보를 직접 수집하지 않습니다.
-      </p>
-
-      <ul>
-        <li>이름</li>
-        <li>이메일 주소</li>
-        <li>전화번호</li>
-        <li>주소</li>
-        <li>연락처</li>
-        <li>사진 또는 동영상</li>
-        <li>정확한 위치 정보</li>
-      </ul>
-
-      <h2>3. PDF 파일 및 로컬 저장</h2>
-
-      <p>
-        사용자가 선택한 PDF 파일은 기기 내부에서 로컬로 열람됩니다.
-      </p>
-
-      <p>
-        앱은 PDF 파일을 외부 개발자 서버로 업로드하지 않습니다.
-      </p>
-
-      <p>
-        앱 기능 제공을 위해 다음과 같은 제한적인 데이터가 기기에 저장될 수 있습니다.
-      </p>
-
-      <ul>
-        <li>최근 PDF 파일 기록</li>
-        <li>마지막 열람 페이지 정보</li>
-        <li>테마 설정</li>
-        <li>언어 설정</li>
-      </ul>
-
-      <p>
-        해당 정보는 사용자 기기 내부에만 저장됩니다.
-      </p>
-
-      <h2>4. 광고</h2>
-
-      <p>
-        본 앱은 Google AdMob 광고를 표시할 수 있습니다.
-      </p>
-
-      <p>
-        Google AdMob은 광고 ID, 기기 정보, 진단 정보, 대략적인 위치 정보 등을 Google 정책에 따라 처리할 수 있습니다.
-      </p>
-
-      <p>
-        자세한 내용은 아래 정책을 참고하시기 바랍니다.
-        <br />
-        <a href="https://policies.google.com/technologies/ads">
-          https://policies.google.com/technologies/ads
-        </a>
-      </p>
-
-      <h2>5. 권한</h2>
-
-      <p>
-        앱은 사용자가 선택한 PDF 파일을 열기 위해 필요한 경우 파일 접근 권한을 사용할 수 있습니다.
-      </p>
-
-      <p>
-        권한은 앱 기능 제공 목적으로만 사용됩니다.
-      </p>
-
-      <h2>6. 데이터 공유</h2>
-
-      <p>
-        개발자는 개인정보를 판매하지 않습니다.
-      </p>
-
-      <p>
-        PDF 파일은 앱에 의해 외부 서버로 공유되지 않습니다.
-      </p>
-
-      <p>
-        광고 관련 데이터는 Google 개인정보처리방침에 따라 처리될 수 있습니다.
-      </p>
-
-      <h2>7. 데이터 보관</h2>
-
-      <p>
-        최근 파일 기록 및 설정 정보는 사용자가 삭제하거나 앱 데이터를 초기화하거나 앱을 제거할 때까지 기기에 남아 있을 수 있습니다.
-      </p>
-
-      <p>
-        앱 내 최근 기록 삭제 기능은 앱 기록만 삭제하며 원본 PDF 파일은 삭제하지 않습니다.
-      </p>
-
-      <h2>8. 아동 개인정보</h2>
-
-      <p>
-        본 앱은 아동을 주요 대상으로 하지 않습니다.
-      </p>
-
-      <p>
-        앱은 아동의 개인정보를 고의로 수집하지 않습니다.
-      </p>
-
-      <h2>9. 보안</h2>
-
-      <p>
-        앱은 저장된 정보를 보호하기 위해 합리적인 조치를 사용합니다.
-      </p>
-
-      <p>
-        그러나 어떠한 전자 저장 방식도 완전한 보안을 보장할 수는 없습니다.
-      </p>
-
-      <h2>10. 개인정보처리방침 변경</h2>
-
-      <p>
-        본 개인정보처리방침은 필요 시 변경될 수 있습니다.
-      </p>
-
-      <p>
-        변경 사항은 본 페이지를 통해 안내됩니다.
-      </p>
-
-      <h2>11. 개발자 정보</h2>
-
-      <p>
-        개발자 정보 및 연락처는 Google Play 스토어 앱 등록정보를 참고하시기 바랍니다.
-      </p>
-
+<body id="top">
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true">PDF</div>
+      <div>
+        PDF Viewer - PDF Reader
+        <small>JCraft Studio</small>
+      </div>
     </div>
-
+    <nav class="language-nav" aria-label="Language selection / 언어 선택">
+      <a id="btn-en" href="#en" lang="en">English</a>
+      <a id="btn-ko" href="#ko" lang="ko">한국어</a>
+    </nav>
   </div>
+</header>
+
+<main class="container">
+
+<!-- ========================================== -->
+<!-- ENGLISH PRIVACY POLICY                     -->
+<!-- ========================================== -->
+
+<section id="en" class="policy" lang="en"
+         aria-label="English Privacy Policy">
+
+<header class="hero">
+  <div class="hero-icon" aria-hidden="true">PDF</div>
+  <h1>Privacy Policy</h1>
+  <p><strong>PDF Viewer - PDF Reader</strong></p>
+  <p>Local PDF Reading · Document Privacy · JCraft Studio</p>
+  <div class="meta-row">
+    <span class="meta">Previous Update: 2026-05-28</span>
+    <span class="meta">Last Updated: 2026-12-11</span>
+  </div>
+</header>
+
+<article class="document">
+
+<p>This Privacy Policy explains how information is processed by PDF Viewer - PDF Reader (the "App"), independently developed and operated by JCraft Studio (the "Developer", "we", "us", or "our").</p>
+
+<div class="notice">
+<strong>Privacy Summary</strong>
+<ul>
+  <li>No separate account registration or login is required.</li>
+  <li>User-selected PDF documents are opened and processed locally.</li>
+  <li>PDF documents are not automatically uploaded to Developer-operated servers.</li>
+  <li>Recent file history, last viewed pages, language settings, and theme settings may be stored locally.</li>
+  <li>Deleting recent file history does not delete original PDF documents.</li>
+  <li>The current advertising configuration uses Meta Audience Network as its sole advertising network through Unity LevelPlay.</li>
+  <li>Banner and interstitial advertisements are used. Rewarded advertisements are not provided.</li>
+  <li>Interstitial advertisements are designed to have a minimum three-minute display interval.</li>
+  <li>PDF contents and reading history are not used for advertising targeting or AI model training.</li>
+  <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+</ul>
+</div>
+
+<div class="warning">
+<strong>Important Document Privacy Notice</strong>
+<p>PDF documents may contain identity documents, financial records, medical information, contracts, confidential business materials, or other sensitive information.</p>
+<p>Users should protect their devices and avoid unnecessarily sharing confidential documents or screenshots with external services.</p>
+<p>The App is a general-purpose PDF reader and is not represented as a certified secure document vault or enterprise document protection system.</p>
+</div>
+
+<nav class="toc" aria-label="Contents">
+<strong>Contents</strong>
+<ol>
+  <li><a href="#en-1">Overview</a></li>
+  <li><a href="#en-2">Information Collection</a></li>
+  <li><a href="#en-3">PDF Files and Local Storage</a></li>
+  <li><a href="#en-4">Advertising</a></li>
+  <li><a href="#en-5">Permissions and Third-Party Services</a></li>
+  <li><a href="#en-6">Data Sharing and International Processing</a></li>
+  <li><a href="#en-7">Data Retention and Deletion</a></li>
+  <li><a href="#en-8">Children and Age Signals</a></li>
+  <li><a href="#en-9">Security and Important Notices</a></li>
+  <li><a href="#en-10">Changes to This Policy</a></li>
+  <li><a href="#en-11">Developer Information and Contact</a></li>
+</ol>
+</nav>
+
+<h2 id="en-1">1. Overview</h2>
+
+<p>PDF Viewer - PDF Reader is a general-purpose utility that allows users to open and read PDF documents stored on their devices or made available through supported system file providers.</p>
+
+<p>The App is designed to provide local PDF viewing, recent file management, restoration of supported reading positions, and user preference management.</p>
+
+<p>Core PDF viewing functionality is designed to operate without a separate Developer-operated document processing server. Advertising, system file providers, and applicable Google Play platform functions may require network connectivity.</p>
+
+<p>This Privacy Policy describes local document processing, advertising services, age-related safeguards, information retention and deletion, security limitations, and applicable privacy rights.</p>
+
+<h2 id="en-2">2. Information Collection</h2>
+
+<h3>2.1 Information Not Directly Required</h3>
+
+<p>The App does not require separate account registration or login for core PDF reading functionality.</p>
+
+<p>Users are not required to directly provide the following information to the Developer:</p>
+
+<ul>
+  <li>Legal names or personal contact details.</li>
+  <li>Email addresses and telephone numbers.</li>
+  <li>Residential addresses.</li>
+  <li>Contact lists.</li>
+  <li>Government identification numbers or identity documents.</li>
+  <li>Personal photographs or videos.</li>
+  <li>Precise GPS location information.</li>
+  <li>Financial account or payment information.</li>
+  <li>Biometric information or external account credentials.</li>
+</ul>
+
+<p>However, PDF documents selected by users may themselves contain personal information, photographs, identification details, or other sensitive content. Such information is processed locally to the extent necessary to display the selected document.</p>
+
+<h3>2.2 Information Processed Locally</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Locally processed information">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>User-selected PDF documents</td><td>Opening and displaying documents</td><td>Local processing</td></tr>
+<tr><td>PDF file contents</td><td>Document rendering</td><td>Local processing</td></tr>
+<tr><td>File names and access references</td><td>Supported recent file management</td><td>Local processing or storage</td></tr>
+<tr><td>Recent PDF file history</td><td>Reopening previously viewed documents</td><td>Local storage</td></tr>
+<tr><td>Last viewed page information</td><td>Restoring reading positions</td><td>Local storage</td></tr>
+<tr><td>Theme and language preferences</td><td>Maintaining user settings</td><td>Local storage</td></tr>
+<tr><td>Temporary rendering data</td><td>Displaying selected PDF pages</td><td>Necessary local processing</td></tr>
+<tr><td>Advertising display times</td><td>Advertising frequency management</td><td>Necessary local processing</td></tr>
+<tr><td>Age-related information</td><td>Legal compliance and age-related safeguards</td><td>Necessary local processing</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Actual processing and storage may vary according to the installed App version and functionality used.</p>
+
+<h3>2.3 Processing Purposes</h3>
+
+<ul>
+  <li>Opening and displaying user-selected PDF documents.</li>
+  <li>Maintaining recent PDF file history.</li>
+  <li>Restoring supported last viewed page information.</li>
+  <li>Maintaining language, theme, and other preferences.</li>
+  <li>Delivering banner and interstitial advertisements.</li>
+  <li>Managing advertising frequency and ordinary advertising performance measurement.</li>
+  <li>Maintaining service stability and preventing advertising fraud.</li>
+  <li>Legal compliance and age-appropriate App experiences.</li>
+</ul>
+
+<p>Not every category of information is used for every listed purpose. Document information, advertising-related technical information, and age-related information are processed for distinct purposes.</p>
+
+<h3>2.4 Restrictions on Unrelated Use of PDF Information</h3>
+
+<div class="notice">
+<strong>Document Privacy Protection Principles</strong>
+<ul>
+  <li>No automatic upload of user-selected PDF files to Developer-operated servers.</li>
+  <li>No direct provision of PDF document contents to advertising SDKs.</li>
+  <li>No advertising targeting based on PDF text, images, or metadata.</li>
+  <li>No advertising use of document names, storage paths, or access references.</li>
+  <li>No commercial profiling based on recent file history or last viewed pages.</li>
+  <li>No commercial inference of health conditions, financial status, religion, political views, or other sensitive characteristics from PDF contents.</li>
+  <li>No sale or rental of user documents or reading history.</li>
+  <li>No AI model training or commercial data product development using user documents.</li>
+  <li>No commercial analysis combining Google Play Age Signals information with PDF documents or reading history.</li>
+</ul>
+</div>
+
+<p>The Developer may review ordinary aggregated advertising performance and revenue reports but does not combine those reports with individual PDF documents, reading history, or age information.</p>
+
+<h2 id="en-3">3. PDF Files and Local Storage</h2>
+
+<h3>3.1 Local PDF Processing</h3>
+
+<p>PDF documents selected by users are opened and processed locally on their devices.</p>
+
+<p>The Developer does not operate a separate server for automatically collecting, storing, rendering, or analyzing users' PDF documents.</p>
+
+<p>The Developer does not remotely read or manually review PDF documents stored exclusively on users' devices.</p>
+
+<h3>3.2 Recent File History</h3>
+
+<p>The App may retain limited file information necessary to display recent PDF history and reopen previously selected documents.</p>
+
+<p>Such information may include file names, local paths or system-provided access references, and last viewed page information, depending on the actual implementation.</p>
+
+<p>Recent file history is used for supported document reading and management functionality, not for advertising targeting or commercial analysis of users' reading habits.</p>
+
+<h3>3.3 Original PDF Files</h3>
+
+<div class="notice">
+<strong>Deleting Recent History Does Not Delete Original Documents</strong>
+<p>Deleting recent PDF history through the App removes the relevant local history information. It does not delete the original PDF document.</p>
+<p>Original PDF documents remain under the user's control and may be managed separately through Android file management applications or the relevant storage provider.</p>
+</div>
+
+<h3>3.4 Theme and Language Settings</h3>
+
+<p>The App may store language preferences, theme preferences, and other necessary configuration information locally to maintain the user's preferred reading environment.</p>
+
+<h3>3.5 Temporary Document Processing</h3>
+
+<p>PDF rendering may involve temporary processing in memory or the creation of temporary local cache data, depending on the App's implementation and the PDF rendering components used.</p>
+
+<p>Such processing is intended to display documents and support requested functionality, not advertising, user profiling, or external document collection.</p>
+
+<p>The retention and deletion of temporary data depend on the actual implementation and Android storage management.</p>
+
+<p>Local processing does not necessarily mean that every document cache, rendered page, thumbnail, or temporary file is separately encrypted.</p>
+
+<h3>3.6 PDF Metadata</h3>
+
+<p>PDF documents may contain metadata such as author names, creation dates, document titles, modification information, and other personal information.</p>
+
+<p>The Developer does not use such metadata for advertising targeting, commercial profiling, or age estimation.</p>
+
+<p>The App does not guarantee automatic removal of all document metadata.</p>
+
+<h3>3.7 External File Providers</h3>
+
+<p>Depending on the system file provider selected by the user, a PDF document may originate from local storage, removable storage, or an independently configured cloud storage service.</p>
+
+<p>Such external providers may use network connectivity to make documents available to the App and may process information under their own privacy policies.</p>
+
+<p>This is distinct from automatically uploading PDF documents to a Developer-operated server.</p>
+
+<h2 id="en-4">4. Advertising</h2>
+
+<p>The current advertising-enabled configuration uses Unity LevelPlay and Meta Audience Network to support free App operation and ongoing maintenance.</p>
+
+<h3>4.1 Advertising Mediation and Advertising Network</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>An advertising mediation platform supporting advertisement requests, advertising network integration, advertising management, ordinary performance measurement, and fraud prevention.</p>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>The sole advertising delivery network in the current configuration, supporting advertising delivery, performance measurement, service security, and fraud prevention.</p>
+</div>
+
+<p>Google AdMob, Google Mobile Ads SDK, Unity Ads, ironSource Ads, Unity AdQuality, AppLovin, and Pangle are not part of the intended current advertising delivery configuration.</p>
+
+<h3>4.2 Advertising Formats</h3>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>The current configuration does not provide rewarded advertisements, rewarded feature unlocks, temporary advertising exemptions obtained by watching advertisements, advertisements presented specifically to support the Developer, or interstitial advertisements triggered by App exit.</p>
+
+<p>The intended current configuration does not include separate cross-promotional features advertising the Developer's other applications or web utilities.</p>
+
+<h3>4.3 Interstitial Advertising Interval</h3>
+
+<div class="notice">
+<strong>Minimum Interstitial Advertising Interval</strong>
+<ul>
+  <li>Minimum interval: three minutes (180 seconds).</li>
+  <li>Reference time: actual display time of the preceding interstitial advertisement.</li>
+  <li>The interval is designed to continue elapsing while the App is closed or not being used.</li>
+  <li>Restarting the App is designed not to reset the remaining interval.</li>
+  <li>Failed advertisement displays are distinguished from successful displays.</li>
+  <li>Expiration of the interval does not automatically trigger or guarantee an advertisement.</li>
+</ul>
+</div>
+
+<p>Interstitial advertisements may appear at natural functional transitions when applicable display conditions are satisfied.</p>
+
+<p>Advertising presentation is intended to avoid unnecessary disruption to document selection and essential PDF reading functionality.</p>
+
+<p>Actual advertisement availability may depend on advertising readiness, network connectivity, privacy choices, and applicable protective measures.</p>
+
+<h3>4.4 Advertising-Related Information</h3>
+
+<p>Unity LevelPlay, Meta Audience Network, and associated advertising technology providers may process the following information depending on SDK configuration, device settings, geographic region, privacy choices, and applicable laws.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Advertising information">
+<table>
+<thead>
+<tr>
+  <th scope="col">Category</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Advertising identifiers</td><td>Android Advertising ID and permitted identifiers</td><td>Ad delivery and measurement</td></tr>
+<tr><td>Network information</td><td>IP addresses and connectivity</td><td>Advertising and security</td></tr>
+<tr><td>Approximate location</td><td>Regions inferred from IP addresses</td><td>Service operations</td></tr>
+<tr><td>Device information</td><td>Device model, manufacturer, and operating system</td><td>Compatibility and operations</td></tr>
+<tr><td>App information</td><td>App identifiers, versions, and SDK information</td><td>Advertising operations</td></tr>
+<tr><td>Advertising interactions</td><td>Requests, impressions, clicks, and related events</td><td>Performance measurement</td></tr>
+<tr><td>Diagnostics</td><td>Errors, performance, and stability information</td><td>Service reliability</td></tr>
+<tr><td>Security information</td><td>Invalid traffic and fraud-related information</td><td>Fraud prevention</td></tr>
+<tr><td>Privacy choices</td><td>Consent and restriction status, where applicable</td><td>Respecting user choices</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These categories are examples of information that may be processed. Not every category is necessarily processed on every device.</p>
+
+<p>The Developer does not directly collect advertising identifiers to create its own user profiles based on users' PDF documents or reading habits.</p>
+
+<h3>4.5 Separation of PDF Information and Advertising Data</h3>
+
+<div class="notice">
+<strong>Information Not Directly Provided to Advertising SDKs</strong>
+<ul>
+  <li>Original PDF documents and document contents.</li>
+  <li>Text, images, tables, and other information contained in PDF documents.</li>
+  <li>PDF file names and storage paths.</li>
+  <li>Document metadata and file access references.</li>
+  <li>Recent PDF file history.</li>
+  <li>Last viewed page information.</li>
+  <li>Rendered PDF pages and temporary document processing data.</li>
+  <li>Personal or sensitive information contained within documents.</li>
+  <li>Google Play Age Signals information and age confirmation status.</li>
+</ul>
+<p>The Developer does not directly provide such information as advertising service inputs or use it for advertising targeting, marketing, user tracking, commercial profiling, or AI model training.</p>
+</div>
+
+<h3>4.6 Advertising Personalization and Privacy Choices</h3>
+
+<p>Advertising services may provide personalized or non-personalized advertisements depending on applicable laws, geographic regions, device settings, service configurations, consent, and user privacy choices.</p>
+
+<p>Users may manage supported advertising identifier reset, deletion, and advertising personalization settings through Android privacy controls.</p>
+
+<p>Where Unity LevelPlay or Meta provides additional privacy choice mechanisms, users may use those mechanisms.</p>
+
+<p>Restricting personalized advertising or deleting an advertising identifier does not necessarily stop all advertisements or all advertising-related information processing.</p>
+
+<p>Where applicable laws require separate prior consent, opt-out, withdrawal, or processing restriction mechanisms, those requirements and user choices must be respected.</p>
+
+<p>Installing the App, reading this Privacy Policy, or confirming adult status does not itself satisfy separately required advertising-related privacy consent procedures.</p>
+
+<h3>4.7 Core Functionality During Advertising Restrictions</h3>
+
+<p>When advertising is unavailable or restricted, core PDF reading, recent file management, restoration of supported reading positions, and preference management are designed to remain available, subject to applicable laws and platform eligibility requirements.</p>
+
+<h3>4.8 Previous App Versions</h3>
+
+<p>Previous App versions may have used Google AdMob to display advertisements.</p>
+
+<p>Users continuing to use earlier releases may remain subject to the information processing practices of advertising services included in those releases.</p>
+
+<p>Previous Google advertising privacy resources remain available at:</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Privacy Information</a></li>
+</ul>
+
+<p>This revised Privacy Policy describes the current configuration using Meta Audience Network through Unity LevelPlay.</p>
+
+<h2 id="en-5">5. Permissions and Third-Party Services</h2>
+
+<h3>5.1 File Access</h3>
+
+<p>The App may request file access permissions or use Android system file selection capabilities when necessary to open PDF documents selected by users.</p>
+
+<p>Document access is intended to be limited to the files and permissions necessary for supported PDF viewing functionality.</p>
+
+<p>Where supported by Android and the App implementation, file access references may be retained locally to allow previously selected documents to be reopened.</p>
+
+<p>The App is not intended to automatically upload or commercially analyze documents found on the user's device.</p>
+
+<h3>5.2 Permissions and System Capabilities</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="App permissions and purposes">
+<table>
+<thead>
+<tr>
+  <th scope="col">Permission or Capability</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>android.permission.INTERNET</code></td><td>Advertising requests and necessary platform communications.</td></tr>
+<tr><td><code>android.permission.ACCESS_NETWORK_STATE</code></td><td>Network connectivity checks.</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Permitted advertising identifier access and measurement.</td></tr>
+<tr><td>Android file access or system file picker</td><td>Opening user-selected PDF documents.</td></tr>
+<tr><td>Android App-specific storage</td><td>Recent file history, reading positions, preferences, and necessary local data.</td></tr>
+<tr><td>Google Play platform functionality</td><td>App distribution and applicable age-related safeguards.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These are examples of permissions and capabilities that may be used. Actual inclusion depends on the installed App version, Android version, and SDK configurations.</p>
+
+<p>Core PDF reading functionality does not require access to contacts, microphones, precise GPS locations, biometric information, or financial accounts.</p>
+
+<p>Users may manage supported permissions through Android settings. Functionality requiring particular permissions may be limited when those permissions are unavailable.</p>
+
+<h3>5.3 Third-Party Services</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>Purpose: Advertising mediation, advertising management, ordinary performance measurement, and fraud prevention.</p>
+<ul>
+  <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>Purpose: Banner and interstitial advertising delivery, measurement, service security, and fraud prevention.</p>
+<ul>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+  <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Google Play and Android</strong>
+<p>Purpose: App distribution, system functionality, document access capabilities, and applicable age-related safeguards.</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+</ul>
+</div>
+
+<h3>5.4 External Links and Applications</h3>
+
+<p>Advertisements, privacy policy links, system file providers, or supported external document links may lead to third-party websites or applications.</p>
+
+<p>External services operate under their respective privacy policies, terms, and security practices.</p>
+
+<p>External advertisements do not constitute official product endorsements or security certifications by the Developer.</p>
+
+<p>Users should exercise caution before opening unfamiliar links contained in PDF documents or external advertisements.</p>
+
+<h2 id="en-6">6. Data Sharing and International Processing</h2>
+
+<h3>6.1 Restrictions on Sharing PDF Information</h3>
+
+<p>The Developer does not sell, rent, or automatically collect user-selected PDF documents through Developer-operated servers.</p>
+
+<p>PDF contents, file names, file access references, recent reading history, and last viewed page information are not directly provided to advertising service providers.</p>
+
+<p>The Developer does not operate a separate document database for remotely reviewing users' locally stored PDF documents.</p>
+
+<h3>6.2 Advertising Information Sharing</h3>
+
+<p>Unity LevelPlay, Meta Audience Network, and associated providers may process or share advertising-related technical information for advertising delivery, measurement, service security, and fraud prevention.</p>
+
+<p>Such processing is governed by the respective providers' privacy policies and applicable laws.</p>
+
+<p>In certain jurisdictions, disclosure of advertising identifiers may constitute a sale, sharing, or targeted advertising under applicable privacy laws. Relevant opt-out and processing restriction rights may apply.</p>
+
+<h3>6.3 International Data Processing</h3>
+
+<p>Unity, Meta, Google, and associated global service providers may process or retain technical information necessary for their services outside users' countries of residence.</p>
+
+<p>Such information may include advertising identifiers, IP addresses, device information, App identifiers, advertising interactions, and technical diagnostics.</p>
+
+<p>Specific processing locations, transfer arrangements, retention periods, and safeguards depend on actual service configurations and the respective providers' privacy resources.</p>
+
+<p>The Developer does not internationally transmit users' PDF documents, reading history, or Google Play Age Signals information for storage on its own servers.</p>
+
+<p>Where applicable laws require separate international transfer notices, consent, or safeguards, those requirements apply.</p>
+
+<h3>6.4 User-Initiated Sharing</h3>
+
+<p>Users may independently share PDF documents, screenshots, or other information through supported Android functionality or external applications.</p>
+
+<p>Information transferred by users may be separately stored or processed by the receiving individuals or services under their respective privacy policies.</p>
+
+<p>Deleting recent history in the App does not delete externally shared documents or screenshots.</p>
+
+<h3>6.5 Legally Required Disclosure</h3>
+
+<p>Information actually held by the Developer may be disclosed to competent authorities to the extent necessary to comply with lawful requests or legal obligations.</p>
+
+<p>The Developer cannot remotely retrieve PDF documents stored exclusively on users' devices.</p>
+
+<h2 id="en-7">7. Data Retention and Deletion</h2>
+
+<h3>7.1 Local Data Retention</h3>
+
+<p>Recent PDF history, last viewed page information, and App preferences may remain on users' devices for as long as necessary for functionality or until deleted by users.</p>
+
+<p>Advertising display times and necessary frequency-control state may be retained locally to reduce excessive advertising.</p>
+
+<p>Age-related information processing is limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</p>
+
+<h3>7.2 Local Data Deletion</h3>
+
+<p>Users may manage or delete locally stored App data through the following methods:</p>
+
+<ul>
+  <li>Use the App's supported recent history deletion functionality.</li>
+  <li>Manage supported App settings and preferences.</li>
+  <li>Clear App data through Android settings.</li>
+  <li>Uninstall the App.</li>
+</ul>
+
+<p>Clearing cache alone may not remove all recent file history, last viewed page information, or App preferences.</p>
+
+<p>Clearing App data or uninstalling the App generally removes App-specific local data.</p>
+
+<div class="notice">
+<strong>Original PDF Documents</strong>
+<p>Deleting recent history removes only local App history and does not delete original PDF documents.</p>
+<p>Documents stored independently of the App may remain after App uninstallation.</p>
+<p>Users should separately manage original documents using the appropriate file manager or storage service.</p>
+</div>
+
+<h3>7.3 Backup and Restoration</h3>
+
+<p>Android backup and restoration settings, device transfer functionality, and the App's backup configuration may allow certain local preferences or records to be backed up or restored.</p>
+
+<p>The Developer does not provide a separate Developer-operated cloud PDF backup service.</p>
+
+<p>Restored recent file references may become unavailable if original PDF documents have been moved, renamed, deleted, or are no longer accessible.</p>
+
+<p>Externally saved documents, screenshots, and independently created backups may require separate deletion.</p>
+
+<h3>7.4 Third-Party Retention and Deletion</h3>
+
+<p>Retention periods and deletion procedures for information processed by Unity, Meta, Google, and other third-party providers depend on their respective privacy policies and applicable laws.</p>
+
+<p>Clearing local App data or uninstalling the App does not automatically delete information previously processed or retained by those providers.</p>
+
+<h3>7.5 Account Deletion and Remote Access</h3>
+
+<p>The App does not create separate Developer-operated user accounts and therefore does not provide an independent account-deletion procedure.</p>
+
+<p>The Developer cannot remotely access, modify, restore, or delete PDF documents and reading history stored exclusively on users' devices.</p>
+
+<h3>7.6 Applicable Privacy Rights</h3>
+
+<p>Depending on applicable privacy laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion of personal information.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>Requests concerning information actually processed or held by the Developer may be submitted using the contact information described in Section 11.</p>
+
+<p>For information independently processed by Unity, Meta, or Google, users may also consult the respective providers' privacy request procedures.</p>
+
+<p>These limitations do not exclude the Developer's applicable privacy protection obligations.</p>
+
+<h2 id="en-8">8. Children's Privacy and Age-Related Safeguards</h2>
+
+<p>The App is a general-purpose PDF reading utility and is not primarily directed toward children.</p>
+
+<p>However, children or minors may use the App to read educational materials, textbooks, personal documents, or other PDF files.</p>
+
+<p>The Developer does not intentionally require children to submit direct personal identifiers for core PDF reading functionality.</p>
+
+<p>Additional safeguards may apply according to the actual target audience, content rating, distribution regions, Google Play policies, and applicable laws.</p>
+
+<h3>8.1 Google Play Age Signals API</h3>
+
+<p>The App may use Google Play Age Signals API to support legal compliance and age-appropriate App experiences.</p>
+
+<p>Age ranges, age-related status, and associated signals supplied through Google Play are processed locally to the extent necessary for these purposes.</p>
+
+<p>Signal availability and contents may vary according to geographic regions, Google Play account status, platform settings, and applicable laws.</p>
+
+<p>The Developer does not directly request exact dates of birth, government-issued identification numbers, identity documents, or identity document photographs for age confirmation.</p>
+
+<p>PDF contents, document metadata, file names, photographs contained in documents, and reading history are not analyzed to infer users' actual ages or identities.</p>
+
+<h3>8.2 Age Confirmation and Protective Measures</h3>
+
+<p>The App is designed to apply age-related safeguards for children and minors within the scope permitted by applicable laws and platform requirements.</p>
+
+<p>When a user is identified as under 18, or when the user's age cannot be established, the App is designed to restrict:</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>Necessary restrictions are designed to remain in effect while age confirmation is pending, when necessary age signals are unavailable, or when an age confirmation error occurs.</p>
+
+<p>Necessary safeguards may continue to apply when users postpone age confirmation.</p>
+
+<p>Any separately supported self-reported adult confirmation procedure may be used only where permitted by applicable laws and platform requirements. It does not replace mandatory age verification or parental approval procedures.</p>
+
+<p>Where age confirmation is not required, applicable laws, platform requirements, and protective App settings continue to govern necessary safeguards.</p>
+
+<p>These restrictions concern application-initiated SDK initialization, advertisement requests, and displays. Independent SDK initialization and internal network communications depend on the actual technical configuration of the relevant release.</p>
+
+<div class="notice">
+<strong>Core PDF Reading Functionality During Advertising Restrictions</strong>
+<p>When advertising is unavailable or restricted, the following functionality is designed to remain available, subject to applicable laws and platform eligibility requirements:</p>
+<ul>
+  <li>Selection and opening of supported PDF documents.</li>
+  <li>Local PDF document rendering and reading.</li>
+  <li>Navigation between PDF pages.</li>
+  <li>Supported recent PDF file management.</li>
+  <li>Restoration of supported last viewed page information.</li>
+  <li>Language and theme preference management.</li>
+</ul>
+</div>
+
+<h3>8.3 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals Processing Principles</strong>
+<p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+<p>Age signals are not used as advertising service inputs, advertising targeting criteria, or monetization optimization data.</p>
+<p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, user tracking, or profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or performance analysis.</li>
+  <li>No commercial optimization of advertising placement, frequency, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No commercial analysis combining age information with PDF documents, file names, metadata, reading history, or last viewed pages.</li>
+  <li>No commercial evaluation of users' reading habits, educational attainment, health conditions, or financial circumstances using age information.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+  <li>No use as proof of legal identity, document ownership, or parental consent.</li>
+</ul>
+
+<p>Age-related information processing is limited to the scope and duration necessary for legal compliance and age-appropriate safeguards.</p>
+
+<h3>8.4 Separation of Age Information and PDF Processing</h3>
+
+<p>Google Play Age Signals information is not used as an input for ordinary PDF rendering, page navigation, document interpretation, or reading history management algorithms.</p>
+
+<p>Age information is not used to commercially modify or manipulate the contents of PDF documents or displayed document pages.</p>
+
+<p>A date of birth, identity document, photograph, or other personal information contained in a PDF does not establish the actual App user's age or identity.</p>
+
+<p>The contents of PDF documents are not used to override age-related safeguards or confirm adult status.</p>
+
+<p>Age confirmation does not establish legal ownership of a document or authorization to access, reproduce, or distribute it.</p>
+
+<h3>8.5 Age Confirmation and Privacy Consent</h3>
+
+<p>Age confirmation and advertising-related privacy consent are separate matters.</p>
+
+<p>Confirmation of adult status does not satisfy separately required privacy consent procedures or mandatory parental approval requirements.</p>
+
+<h3>8.6 Parents and Legal Guardians</h3>
+
+<p>Parents and legal guardians may use supported Android and Google Play parental controls.</p>
+
+<p>Users should respect the privacy and legal rights of children and other individuals whose information appears in PDF documents.</p>
+
+<p>Concerns regarding inappropriate processing of children's or minors' personal information may be submitted using the Developer contact information described in Section 11.</p>
+
+<p>The Developer will review appropriate protective and deletion measures in accordance with applicable laws.</p>
+
+<p>Where Google Play Families requirements apply, relevant advertising SDK, advertisement content, personal information processing, and parental requirements must be satisfied separately.</p>
+
+<p>Age-related safeguards alone do not establish compliance with every Families or content rating requirement.</p>
+
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></p>
+
+<h2 id="en-9">9. Security and Important Notices</h2>
+
+<h3>9.1 Information Protection Measures</h3>
+
+<p>The Developer seeks to protect information processed by the App by minimizing unnecessary information processing and permissions and maintaining reasonable technical and organizational safeguards.</p>
+
+<p>Local document processing reduces the need to transmit documents to Developer-operated servers.</p>
+
+<p>However, local processing and storage alone do not establish that every document, reading record, or temporary file is separately encrypted.</p>
+
+<p>No application, device, electronic storage method, or communication method can guarantee absolute security.</p>
+
+<h3>9.2 Sensitive PDF Documents</h3>
+
+<div class="warning">
+<strong>Protection of Confidential Documents</strong>
+<p>PDF documents may contain sensitive or confidential information, including:</p>
+<ul>
+  <li>Government identification documents.</li>
+  <li>Financial statements and account information.</li>
+  <li>Medical records and health information.</li>
+  <li>Employment records and educational materials.</li>
+  <li>Contracts and legal documents.</li>
+  <li>Confidential business information.</li>
+  <li>Personal photographs and children's personal information.</li>
+</ul>
+<p>Users should ensure that they have lawful authorization to access these documents and maintain appropriate device security.</p>
+</div>
+
+<h3>9.3 Recent History and Display Privacy</h3>
+
+<p>Recent file names and last viewed page information may reveal information about documents previously opened by users.</p>
+
+<p>Such information may be visible to other individuals who have access to the same device or App interface.</p>
+
+<p>Users should delete unnecessary recent history and protect their devices against unauthorized access.</p>
+
+<p>Screenshots, screen recordings, and photographs of the device display may create separate copies of document contents outside the App's control.</p>
+
+<h3>9.4 PDF Rendering Limitations</h3>
+
+<p>The App provides general-purpose PDF reading functionality.</p>
+
+<p>Document rendering may be affected by PDF format variations, damaged files, unsupported features, embedded fonts, document restrictions, device limitations, and rendering component behavior.</p>
+
+<p>The App does not guarantee that every PDF document will be displayed completely or identically to every other PDF reader.</p>
+
+<p>Users should verify important legal, financial, medical, contractual, or technical documents using appropriate reference sources and validated tools.</p>
+
+<h3>9.5 Document Authenticity and Security Limitations</h3>
+
+<p>The App is not provided as a certified document authenticity verification service, electronic signature validation service, secure document vault, malware detection system, or forensic document examination tool.</p>
+
+<p>Successfully opening a PDF does not establish that its contents are authentic, accurate, legally valid, complete, or free from security risks.</p>
+
+<p>Users should avoid opening suspicious documents from untrusted sources and exercise caution when interacting with embedded links or external resources.</p>
+
+<h3>9.6 Copyright and Intellectual Property</h3>
+
+<p>Rights in original software code, user interfaces, designs, icons, and independently created App content belong to JCraft Studio or their respective lawful rights holders.</p>
+
+<p>The Developer does not claim ownership of users' PDF documents, document contents, or personal reading records.</p>
+
+<p>Users must respect applicable copyright, privacy, confidentiality, and other legal obligations when accessing, reproducing, or sharing documents.</p>
+
+<p>Android, Google Play, Unity, Unity LevelPlay, Meta, and Meta Audience Network are names or trademarks belonging to their respective lawful owners.</p>
+
+<h3>9.7 Service Limitations and Liability</h3>
+
+<p>The Developer makes reasonable efforts to provide stable operation but does not guarantee uninterrupted or error-free functionality on every device or under every usage condition.</p>
+
+<p>Storage errors, device failure, damaged documents, permission changes, operating system updates, or other technical issues may affect document access and local reading history.</p>
+
+<p>Responsibility for data loss, unauthorized access, rendering errors, or other losses is determined according to applicable laws and the specific circumstances involved.</p>
+
+<p>Nothing in this Privacy Policy excludes or restricts Developer liability, privacy obligations, or user rights that cannot lawfully be excluded or restricted.</p>
+
+<h2 id="en-10">10. Changes to This Privacy Policy</h2>
+
+<p>This Privacy Policy may be updated to reflect changes in:</p>
+
+<ul>
+  <li>PDF reading and document management functionality.</li>
+  <li>Local file access and storage practices.</li>
+  <li>Recent history and reading position management.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Advertising intervals and frequency-control practices.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>App permissions and third-party service configurations.</li>
+  <li>Applicable privacy laws and Google Play policies.</li>
+</ul>
+
+<p>Updated versions will be published on this page with a revised last-updated date.</p>
+
+<p>Material changes will involve additional notices or separate consent procedures where required by applicable law.</p>
+
+<p>Google Play Data safety disclosures will be reviewed and updated to reflect actual information processing, App permissions, and SDK configurations.</p>
+
+<div class="service-box">
+<strong>Revision History</strong>
+<p>Previous Update: May 28, 2026</p>
+<p><strong>Last Updated: December 11, 2026</strong></p>
+<p>This revision reflects the transition from Google AdMob to Unity LevelPlay with Meta Audience Network, advertising interval management, Google Play Age Signals API, enhanced document privacy safeguards, international processing, and applicable user privacy rights.</p>
+</div>
+
+<h2 id="en-11">11. Developer Information and Contact</h2>
+
+<div class="service-box">
+<p><strong>Developer:</strong> JCraft Studio</p>
+<p><strong>Application:</strong> PDF Viewer - PDF Reader</p>
+<p><strong>Platform:</strong> Google Play (Android)</p>
+<p><strong>Contact:</strong> Developer contact information published on the App's official Google Play Store listing.</p>
+</div>
+
+<p>For privacy-related inquiries, data deletion requests, exercise of privacy rights, or App support, please use the Developer contact information published on Google Play.</p>
+
+<p>Contact information, inquiry contents, and attachments voluntarily submitted by users may be processed for the scope and duration necessary to respond to inquiries and comply with applicable legal obligations.</p>
+
+<p>Information submitted through support inquiries is not used for advertising targeting, commercial profiling, or AI model training.</p>
+
+<p>Inquiry-related information that is no longer necessary will be appropriately deleted, except where retention is required by applicable law.</p>
+
+<div class="warning">
+<strong>Protect Confidential Documents When Requesting Support</strong>
+<p>Do not unnecessarily submit actual identity documents, confidential contracts, financial records, medical records, or PDF files containing sensitive personal information.</p>
+<p>When reporting errors, use fictional sample PDFs, non-sensitive test documents, or screenshots with personal information removed whenever possible.</p>
+</div>
+
+<h3>11.1 Privacy Policy Webpage</h3>
+
+<p>This webpage uses browser language settings and URL language selections to display the English or Korean Privacy Policy.</p>
+
+<p>This HTML document itself does not contain separate cookies, Local Storage, advertisements, or visitor-tracking analytics scripts.</p>
+
+<p>The hosting provider may independently process IP addresses, access times, and request-related technical information for webpage delivery and security.</p>
+
+<h3>11.2 Applicable Laws</h3>
+
+<p>Applicable laws of the Republic of Korea and mandatory privacy and consumer protection laws in countries and regions where the App is offered may apply.</p>
+
+<p>Nothing in this Privacy Policy excludes users' rights or the Developer's applicable privacy protection obligations.</p>
+
+<p class="updated">
+Previous Update: May 28, 2026<br>
+Last Updated: December 11, 2026
+</p>
+
+<a class="top-link" href="#top">Back to top</a>
+
+</article>
+</section>
+
+<!-- ========================================== -->
+<!-- KOREAN PRIVACY POLICY                      -->
+<!-- ========================================== -->
+
+<section id="ko" class="policy" lang="ko"
+         aria-label="한국어 개인정보처리방침">
+
+<header class="hero">
+  <div class="hero-icon" aria-hidden="true">PDF</div>
+  <h1>개인정보처리방침</h1>
+  <p><strong>PDF Viewer - PDF Reader</strong></p>
+  <p>로컬 PDF 열람 · 문서 개인정보 보호 · JCraft Studio</p>
+  <div class="meta-row">
+    <span class="meta">이전 수정일: 2026-05-28</span>
+    <span class="meta">최종 수정일: 2026-12-11</span>
+  </div>
+</header>
+
+<article class="document">
+
+<p>본 개인정보처리방침은 JCraft Studio(이하 "개발자")가 독립적으로 개발하고 운영하는 PDF Viewer - PDF Reader(이하 "앱")에서 이용자의 정보가 어떻게 처리되는지 설명합니다.</p>
+
+<div class="notice">
+<strong>개인정보 처리 핵심 안내</strong>
+<ul>
+  <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+  <li>사용자가 선택한 PDF 문서는 기기 내부에서 열람하고 처리합니다.</li>
+  <li>PDF 문서를 개발자 운영 서버로 자동 업로드하지 않습니다.</li>
+  <li>최근 파일 기록, 마지막 열람 페이지, 언어 및 테마 설정은 로컬에 저장될 수 있습니다.</li>
+  <li>최근 파일 기록을 삭제하더라도 원본 PDF 문서는 삭제되지 않습니다.</li>
+  <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 사용합니다.</li>
+  <li>배너 및 전면광고를 사용하며 보상형 광고를 제공하지 않습니다.</li>
+  <li>전면광고에는 최소 3분의 표시 간격을 적용하도록 설계되었습니다.</li>
+  <li>PDF 문서 내용과 열람 기록을 광고 타기팅이나 AI 모델 학습에 사용하지 않습니다.</li>
+  <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+</ul>
+</div>
+
+<div class="warning">
+<strong>중요한 문서 개인정보 보호 안내</strong>
+<p>PDF 문서에는 신분증, 금융기록, 의료정보, 계약서, 업무상 기밀 또는 기타 민감한 정보가 포함될 수 있습니다.</p>
+<p>이용자는 기기의 보안을 유지하고 기밀 문서 또는 화면 캡처를 외부 서비스에 불필요하게 공유하지 않도록 주의하시기 바랍니다.</p>
+<p>본 앱은 일반적인 PDF 열람 도구이며 공식 인증을 받은 보안 문서 보관함 또는 기업용 문서 보호 시스템으로 제공되는 것이 아닙니다.</p>
+</div>
+
+<nav class="toc" aria-label="목차">
+<strong>목차</strong>
+<ol>
+  <li><a href="#ko-1">개요</a></li>
+  <li><a href="#ko-2">정보 수집 및 처리</a></li>
+  <li><a href="#ko-3">PDF 파일 및 로컬 저장</a></li>
+  <li><a href="#ko-4">광고</a></li>
+  <li><a href="#ko-5">권한 및 제3자 서비스</a></li>
+  <li><a href="#ko-6">데이터 공유 및 국외 처리</a></li>
+  <li><a href="#ko-7">데이터 보관 및 삭제</a></li>
+  <li><a href="#ko-8">아동 및 연령 정보 보호</a></li>
+  <li><a href="#ko-9">보안 및 중요 고지</a></li>
+  <li><a href="#ko-10">개인정보처리방침 변경</a></li>
+  <li><a href="#ko-11">개발자 정보 및 문의</a></li>
+</ol>
+</nav>
+
+<h2 id="ko-1">1. 개요</h2>
+
+<p>PDF Viewer - PDF Reader는 사용자가 기기에 저장하거나 지원되는 시스템 파일 제공업체를 통해 선택한 PDF 문서를 열고 읽을 수 있도록 지원하는 일반적인 유틸리티 앱입니다.</p>
+
+<p>본 앱은 PDF 문서의 로컬 열람, 최근 파일 관리, 지원되는 마지막 열람 위치 복원 및 사용자 환경설정 관리 기능을 제공하도록 설계되었습니다.</p>
+
+<p>기본적인 PDF 열람 기능은 별도의 개발자 운영 문서 처리 서버 없이 작동하도록 설계되었습니다. 다만 광고, 시스템 파일 제공업체 및 적용되는 Google Play 플랫폼 기능은 인터넷 연결을 사용할 수 있습니다.</p>
+
+<p>본 개인정보처리방침은 로컬 문서 처리, 광고 서비스, 연령 관련 보호 조치, 정보 보관 및 삭제, 보안의 한계 및 이용자의 개인정보 보호 권리를 설명합니다.</p>
+
+<h2 id="ko-2">2. 정보 수집 및 처리</h2>
+
+<h3>2.1 개발자가 직접 요구하지 않는 정보</h3>
+
+<p>본 앱은 기본적인 PDF 열람 기능을 이용하기 위해 별도의 회원가입이나 로그인을 요구하지 않습니다.</p>
+
+<p>이용자는 다음 정보를 개발자에게 직접 제공할 필요가 없습니다.</p>
+
+<ul>
+  <li>법적 성명 및 개인 연락처</li>
+  <li>이메일 주소 및 전화번호</li>
+  <li>거주지 주소</li>
+  <li>연락처 목록</li>
+  <li>주민등록번호 및 정부 발급 신분증</li>
+  <li>개인 사진 또는 동영상</li>
+  <li>정확한 GPS 위치정보</li>
+  <li>금융 계좌 및 결제정보</li>
+  <li>생체인식 정보 및 외부 계정 인증 정보</li>
+</ul>
+
+<p>다만 이용자가 선택한 PDF 문서 자체에 개인정보, 사진, 신원정보 또는 기타 민감한 내용이 포함되어 있을 수 있습니다. 해당 정보는 선택된 문서를 화면에 표시하기 위해 필요한 범위에서 기기 내부에서 처리합니다.</p>
+
+<h3>2.2 기기 내부에서 처리하는 정보</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="로컬 정보 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>사용자가 선택한 PDF 문서</td><td>문서 열기 및 표시</td><td>로컬 처리</td></tr>
+<tr><td>PDF 문서 내용</td><td>문서 렌더링</td><td>로컬 처리</td></tr>
+<tr><td>파일명 및 파일 접근 참조 정보</td><td>지원되는 최근 파일 관리</td><td>로컬 처리 또는 저장</td></tr>
+<tr><td>최근 PDF 파일 기록</td><td>이전에 열람한 문서 다시 열기</td><td>로컬 저장</td></tr>
+<tr><td>마지막 열람 페이지 정보</td><td>이전 열람 위치 복원</td><td>로컬 저장</td></tr>
+<tr><td>테마 및 언어 설정</td><td>사용자 환경설정 유지</td><td>로컬 저장</td></tr>
+<tr><td>임시 렌더링 데이터</td><td>선택한 PDF 페이지 표시</td><td>필요한 로컬 처리</td></tr>
+<tr><td>광고 표시 시각</td><td>광고 표시 빈도 관리</td><td>필요한 로컬 처리</td></tr>
+<tr><td>연령 관련 정보</td><td>법령 준수 및 연령 보호</td><td>필요한 범위의 로컬 처리</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>실제 처리 및 저장 항목은 설치된 앱 버전 및 이용하는 기능에 따라 달라질 수 있습니다.</p>
+
+<h3>2.3 정보 이용 목적</h3>
+
+<ul>
+  <li>사용자가 선택한 PDF 문서 열기 및 표시</li>
+  <li>최근 PDF 파일 기록 관리</li>
+  <li>지원되는 마지막 열람 페이지 정보 복원</li>
+  <li>언어, 테마 및 기타 환경설정 유지</li>
+  <li>배너 및 전면광고 제공</li>
+  <li>광고 표시 빈도 관리 및 일반적인 광고 성과 측정</li>
+  <li>서비스 안정성 유지 및 광고 부정행위 방지</li>
+  <li>관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공</li>
+</ul>
+
+<p>모든 정보가 위의 모든 목적으로 사용되는 것은 아닙니다. 문서 정보, 광고 관련 기술 정보 및 연령 관련 정보는 각각의 처리 목적에 따라 구분합니다.</p>
+
+<h3>2.4 PDF 정보의 목적 외 사용 제한</h3>
+
+<div class="notice">
+<strong>문서 개인정보 보호 원칙</strong>
+<ul>
+  <li>사용자가 선택한 PDF 문서를 개발자 운영 서버로 자동 업로드하지 않습니다.</li>
+  <li>PDF 문서 내용을 광고 SDK에 직접 전달하지 않습니다.</li>
+  <li>PDF 문서의 텍스트, 이미지 또는 메타데이터를 광고 타기팅에 사용하지 않습니다.</li>
+  <li>문서명, 저장 경로 또는 파일 접근 참조 정보를 광고 목적으로 사용하지 않습니다.</li>
+  <li>최근 파일 기록이나 마지막 열람 페이지 정보를 이용하여 상업적 사용자 프로파일을 생성하지 않습니다.</li>
+  <li>PDF 문서 내용에서 건강 상태, 금융 상태, 종교, 정치적 견해 또는 기타 민감한 특성을 상업적으로 추론하지 않습니다.</li>
+  <li>사용자 문서 및 열람 기록을 판매하거나 임대하지 않습니다.</li>
+  <li>사용자 문서를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>Google Play Age Signals 정보와 PDF 문서 또는 열람 기록을 결합하여 상업적으로 분석하지 않습니다.</li>
+</ul>
+</div>
+
+<p>개발자는 일반적인 집계 광고 성과 및 수익 보고서를 확인할 수 있으나 이를 개별 이용자의 PDF 문서, 열람 기록 또는 연령 정보와 결합하여 분석하지 않습니다.</p>
+
+<h2 id="ko-3">3. PDF 파일 및 로컬 저장</h2>
+
+<h3>3.1 PDF 문서의 로컬 처리</h3>
+
+<p>사용자가 선택한 PDF 문서는 사용자 기기 내부에서 열고 처리합니다.</p>
+
+<p>개발자는 이용자의 PDF 문서를 자동 수집, 저장, 렌더링 또는 분석하기 위한 별도의 서버를 운영하지 않습니다.</p>
+
+<p>이용자의 기기에만 저장된 PDF 문서를 개발자가 원격으로 열람하거나 직접 검토하지 않습니다.</p>
+
+<h3>3.2 최근 파일 기록</h3>
+
+<p>앱은 최근 PDF 파일 기록을 표시하고 이전에 선택한 문서를 다시 열기 위해 필요한 제한적인 파일 정보를 보관할 수 있습니다.</p>
+
+<p>실제 앱 구현 방식에 따라 파일명, 로컬 경로 또는 시스템에서 제공하는 파일 접근 참조 정보 및 마지막 열람 페이지 정보가 포함될 수 있습니다.</p>
+
+<p>최근 파일 기록은 지원되는 문서 열람 및 관리 기능을 위해 사용하며 광고 타기팅이나 이용자의 열람 습관에 대한 상업적 분석에 사용하지 않습니다.</p>
+
+<h3>3.3 원본 PDF 파일</h3>
+
+<div class="notice">
+<strong>최근 기록을 삭제해도 원본 PDF 문서는 삭제되지 않습니다.</strong>
+<p>앱 내부에서 최근 PDF 기록을 삭제하면 해당 로컬 기록 정보만 삭제되며 원본 PDF 문서는 삭제되지 않습니다.</p>
+<p>원본 PDF 문서는 이용자의 관리 대상이며 Android 파일 관리 앱 또는 해당 저장 서비스에서 별도로 관리할 수 있습니다.</p>
+</div>
+
+<h3>3.4 테마 및 언어 설정</h3>
+
+<p>앱은 이용자가 선호하는 열람 환경을 유지하기 위해 언어 설정, 테마 설정 및 기타 필요한 구성 정보를 로컬에 저장할 수 있습니다.</p>
+
+<h3>3.5 임시 문서 처리</h3>
+
+<p>PDF 렌더링 과정에서 실제 앱 구현 방식 및 사용되는 PDF 렌더링 구성요소에 따라 메모리 내 임시 처리 또는 임시 로컬 캐시 데이터 생성이 이루어질 수 있습니다.</p>
+
+<p>이러한 처리는 문서 표시 및 이용자가 요청한 기능을 지원하기 위한 것이며 광고, 사용자 프로파일링 또는 외부 문서 수집을 위한 것이 아닙니다.</p>
+
+<p>임시 데이터의 보관 기간과 삭제 방식은 실제 앱 구현 및 Android 저장소 관리 방식에 따라 달라질 수 있습니다.</p>
+
+<p>로컬 처리 방식이 모든 문서 캐시, 렌더링된 페이지, 썸네일 또는 임시 파일에 별도의 암호화가 적용된다는 의미는 아닙니다.</p>
+
+<h3>3.6 PDF 메타데이터</h3>
+
+<p>PDF 문서에는 작성자 이름, 생성일, 문서 제목, 수정 정보 및 기타 개인정보 등의 메타데이터가 포함되어 있을 수 있습니다.</p>
+
+<p>개발자는 이러한 메타데이터를 광고 타기팅, 상업적 프로파일링 또는 연령 추정 목적으로 사용하지 않습니다.</p>
+
+<p>본 앱은 모든 문서 메타데이터를 자동으로 제거한다고 보장하지 않습니다.</p>
+
+<h3>3.7 외부 파일 제공업체</h3>
+
+<p>이용자가 선택한 시스템 파일 제공업체에 따라 PDF 문서는 기기의 로컬 저장소, 이동식 저장소 또는 이용자가 독립적으로 설정한 클라우드 저장 서비스에서 제공될 수 있습니다.</p>
+
+<p>해당 외부 제공업체는 앱에서 문서를 열 수 있도록 네트워크 연결을 이용할 수 있으며 자체 개인정보처리방침에 따라 정보를 처리할 수 있습니다.</p>
+
+<p>이는 PDF 문서를 개발자가 운영하는 서버로 자동 업로드하는 행위와 구분됩니다.</p>
+
+<h2 id="ko-4">4. 광고</h2>
+
+<p>본 앱의 최신 광고 활성화 구성에서는 무료 서비스 운영 및 지속적인 유지 관리를 위해 Unity LevelPlay 및 Meta Audience Network를 사용합니다.</p>
+
+<h3>4.1 광고 미디에이션 및 광고 네트워크</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>광고 요청, 광고 네트워크 연결, 광고 관리, 일반적인 광고 성과 측정 및 부정행위 방지를 지원하는 광고 미디에이션 플랫폼입니다.</p>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>최신 광고 구성의 단독 광고 제공 네트워크로 광고 콘텐츠 제공, 성과 측정, 서비스 보안 및 부정행위 방지를 지원합니다.</p>
+</div>
+
+<p>최신 광고 구성에서는 Google AdMob, Google Mobile Ads SDK, Unity Ads, ironSource Ads, Unity AdQuality, AppLovin 및 Pangle을 광고 제공에 사용하지 않는 것을 기준으로 합니다.</p>
+
+<h3>4.2 광고 유형</h3>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면 광고</li>
+</ul>
+
+<p>최신 광고 구성에서는 보상형 광고, 광고 시청에 따른 기능 해금, 일시적인 광고 면제, 개발자 응원 목적의 광고 시청 기능 및 앱 종료를 조건으로 하는 전면광고를 제공하지 않습니다.</p>
+
+<p>최신 앱 구성에는 개발자의 다른 앱이나 웹툴을 홍보하기 위한 별도의 교차 홍보 기능을 포함하지 않는 것을 기준으로 합니다.</p>
+
+<h3>4.3 전면광고 표시 간격</h3>
+
+<div class="notice">
+<strong>전면광고 최소 표시 간격</strong>
+<ul>
+  <li>최소 표시 간격: 3분(180초)</li>
+  <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+  <li>앱 종료 및 미사용 중에도 표시 간격이 경과하도록 설계되었습니다.</li>
+  <li>앱 재실행만으로 남은 표시 간격이 초기화되지 않도록 설계되었습니다.</li>
+  <li>광고 표시 실패는 실제 광고 표시와 구분합니다.</li>
+  <li>표시 간격이 경과하더라도 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</li>
+</ul>
+</div>
+
+<p>전면광고는 앱의 자연스러운 기능 전환 시점에 광고 표시 조건이 충족되는 경우 제공될 수 있습니다.</p>
+
+<p>문서 선택 및 핵심 PDF 열람 기능이 불필요하게 방해되지 않도록 광고 표시 시점을 관리하는 것을 원칙으로 합니다.</p>
+
+<p>실제 광고 표시 여부는 광고 준비 상태, 네트워크 연결, 개인정보 보호 선택 및 적용되는 보호 조치에 따라 달라질 수 있습니다.</p>
+
+<h3>4.4 광고 관련 정보 처리</h3>
+
+<p>Unity LevelPlay, Meta Audience Network 및 관련 광고 기술 제공업체는 SDK 구성, 기기 설정, 이용 지역, 개인정보 보호 선택 및 적용 법령에 따라 다음 정보를 처리할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="광고 관련 정보">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>광고 식별자</td><td>Android 광고 ID 및 허용된 식별자</td><td>광고 제공 및 측정</td></tr>
+<tr><td>네트워크 정보</td><td>IP 주소 및 연결 상태</td><td>광고 제공 및 보안</td></tr>
+<tr><td>대략적인 위치</td><td>IP 주소로 추정되는 지역</td><td>서비스 운영</td></tr>
+<tr><td>기기 정보</td><td>기기 모델, 제조사 및 운영체제</td><td>호환성 및 서비스 운영</td></tr>
+<tr><td>앱 정보</td><td>앱 식별자, 버전 및 SDK 정보</td><td>광고 서비스 운영</td></tr>
+<tr><td>광고 상호작용</td><td>광고 요청, 노출, 클릭 및 관련 이벤트</td><td>성과 측정</td></tr>
+<tr><td>진단 정보</td><td>오류, 성능 및 안정성 정보</td><td>서비스 안정성 유지</td></tr>
+<tr><td>보안 정보</td><td>무효 트래픽 및 부정행위 관련 정보</td><td>부정행위 방지</td></tr>
+<tr><td>개인정보 보호 선택</td><td>해당하는 경우 동의 및 처리 제한 상태</td><td>이용자 선택 반영</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>위 항목은 처리될 수 있는 정보의 예시이며 모든 항목이 모든 기기에서 항상 처리되는 것은 아닙니다.</p>
+
+<p>개발자는 이용자의 PDF 문서 또는 열람 습관에 관한 자체 사용자 프로파일을 생성하기 위해 광고 식별자를 직접 수집하지 않습니다.</p>
+
+<h3>4.5 PDF 정보와 광고 정보의 분리</h3>
+
+<div class="notice">
+<strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+<ul>
+  <li>원본 PDF 문서 및 문서 내용</li>
+  <li>PDF 문서에 포함된 텍스트, 이미지, 표 및 기타 정보</li>
+  <li>PDF 파일명 및 저장 경로</li>
+  <li>문서 메타데이터 및 파일 접근 참조 정보</li>
+  <li>최근 PDF 파일 기록</li>
+  <li>마지막 열람 페이지 정보</li>
+  <li>렌더링된 PDF 페이지 및 임시 문서 처리 데이터</li>
+  <li>문서에 포함된 개인정보 또는 민감정보</li>
+  <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+</ul>
+<p>개발자는 위 정보를 광고 서비스의 입력값으로 직접 제공하거나 광고 타기팅, 마케팅, 사용자 추적, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+</div>
+
+<h3>4.6 광고 개인화 및 개인정보 보호 선택</h3>
+
+<p>광고 서비스는 적용 법령, 이용 지역, 기기 설정, 서비스 구성, 동의 상태 및 이용자의 개인정보 보호 선택에 따라 맞춤형 또는 비개인 맞춤형 광고를 제공할 수 있습니다.</p>
+
+<p>이용자는 Android 개인정보 보호 설정에서 지원되는 광고 ID 재설정, 삭제 및 광고 개인화 관련 설정을 관리할 수 있습니다.</p>
+
+<p>Unity LevelPlay 또는 Meta에서 별도의 개인정보 보호 선택 기능을 제공하는 경우 해당 수단을 이용할 수 있습니다.</p>
+
+<p>광고 개인화를 제한하거나 광고 ID를 삭제하더라도 모든 광고 또는 모든 광고 관련 정보 처리가 중단되는 것은 아닙니다.</p>
+
+<p>관련 법령에서 별도의 사전 동의, 거부, 동의 철회 또는 처리 제한 수단을 요구하는 경우 해당 요구사항과 이용자의 선택이 존중되어야 합니다.</p>
+
+<p>앱 설치, 본 개인정보처리방침 열람 또는 성인 여부 확인만으로 별도로 요구되는 광고 관련 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+
+<h3>4.7 광고 제한 시 기본 기능</h3>
+
+<p>광고가 제공되지 않거나 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건에서 허용하는 범위에서 기본적인 PDF 열람, 최근 파일 관리, 지원되는 열람 위치 복원 및 환경설정 관리 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+
+<h3>4.8 이전 앱 버전</h3>
+
+<p>이전 앱 버전에서는 Google AdMob을 이용하여 광고를 제공하였을 수 있습니다.</p>
+
+<p>이전 버전을 계속 이용하는 경우 해당 버전에 포함된 광고 서비스의 개인정보 처리 방식이 적용될 수 있습니다.</p>
+
+<p>이전 Google 광고 서비스의 개인정보 보호 자료는 다음과 같습니다.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://policies.google.com/technologies/ads?hl=ko" target="_blank" rel="noopener noreferrer">Google 광고 개인정보 보호 안내</a></li>
+</ul>
+
+<p>본 개정 방침은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고 구성을 기준으로 작성되었습니다.</p>
+
+<h2 id="ko-5">5. 권한 및 제3자 서비스</h2>
+
+<h3>5.1 파일 접근</h3>
+
+<p>앱은 이용자가 선택한 PDF 문서를 열기 위해 필요한 경우 파일 접근 권한을 요청하거나 Android 시스템 파일 선택 기능을 사용할 수 있습니다.</p>
+
+<p>문서 접근은 지원되는 PDF 열람 기능에 필요한 파일 및 권한 범위로 제한하는 것을 원칙으로 합니다.</p>
+
+<p>Android 및 실제 앱 구현에서 지원되는 경우 이전에 선택한 문서를 다시 열기 위해 파일 접근 참조 정보를 로컬에 보관할 수 있습니다.</p>
+
+<p>본 앱은 이용자의 기기에서 발견되는 문서를 자동으로 업로드하거나 상업적으로 분석하기 위한 서비스가 아닙니다.</p>
+
+<h3>5.2 권한 및 시스템 기능</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="앱 권한 및 사용 목적">
+<table>
+<thead>
+<tr>
+  <th scope="col">권한 또는 기능</th>
+  <th scope="col">사용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>android.permission.INTERNET</code></td><td>광고 요청 및 필요한 플랫폼 통신</td></tr>
+<tr><td><code>android.permission.ACCESS_NETWORK_STATE</code></td><td>네트워크 연결 상태 확인</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>허용되는 광고 식별자 접근 및 광고 측정</td></tr>
+<tr><td>Android 파일 접근 또는 시스템 파일 선택기</td><td>사용자가 선택한 PDF 문서 열기</td></tr>
+<tr><td>Android 앱 전용 저장소</td><td>최근 파일 기록, 열람 위치, 환경설정 및 필요한 로컬 데이터 저장</td></tr>
+<tr><td>Google Play 플랫폼 기능</td><td>앱 배포 및 적용 가능한 연령 관련 보호 조치</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>위 항목은 사용될 수 있는 권한 및 시스템 기능의 예시이며 실제 포함 여부는 설치된 앱 버전, Android 버전 및 SDK 구성에 따라 달라질 수 있습니다.</p>
+
+<p>기본적인 PDF 열람 기능은 연락처, 마이크, 정확한 GPS 위치정보, 생체인식 정보 또는 금융 계좌에 대한 접근을 필요로 하지 않습니다.</p>
+
+<p>이용자는 Android 설정에서 지원되는 권한을 관리할 수 있습니다. 특정 권한을 사용할 수 없는 경우 해당 권한이 필요한 기능의 이용이 제한될 수 있습니다.</p>
+
+<h3>5.3 제3자 서비스</h3>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>이용 목적: 광고 미디에이션, 광고 관리, 일반적인 광고 성과 측정 및 부정행위 방지</p>
+<ul>
+  <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>이용 목적: 배너 및 전면광고 제공, 성과 측정, 서비스 보안 및 부정행위 방지</p>
+<ul>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+  <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Google Play 및 Android</strong>
+<p>이용 목적: 앱 배포, 시스템 기능, 문서 접근 기능 및 적용 가능한 연령 관련 보호 조치</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+</ul>
+</div>
+
+<h3>5.4 외부 링크 및 애플리케이션</h3>
+
+<p>광고, 개인정보처리방침 링크, 시스템 파일 제공업체 또는 지원되는 외부 문서 링크를 통해 제3자 웹사이트나 애플리케이션으로 이동할 수 있습니다.</p>
+
+<p>외부 서비스에는 각 서비스 제공업체의 개인정보처리방침, 이용약관 및 보안 정책이 적용됩니다.</p>
+
+<p>외부 광고의 표시는 개발자의 공식적인 상품 추천 또는 보안 인증을 의미하지 않습니다.</p>
+
+<p>이용자는 PDF 문서에 포함된 출처가 불분명한 링크 또는 외부 광고 링크를 열기 전에 주의하시기 바랍니다.</p>
+
+<h2 id="ko-6">6. 데이터 공유 및 개인정보 국외 처리</h2>
+
+<h3>6.1 PDF 정보의 공유 제한</h3>
+
+<p>개발자는 이용자가 선택한 PDF 문서를 판매, 임대하거나 개발자 운영 서버를 통해 자동 수집하지 않습니다.</p>
+
+<p>PDF 문서 내용, 파일명, 파일 접근 참조 정보, 최근 열람 기록 및 마지막 열람 페이지 정보를 광고 서비스 제공업체에 직접 제공하지 않습니다.</p>
+
+<p>개발자는 이용자의 로컬 PDF 문서를 원격으로 검토하기 위한 별도의 문서 데이터베이스를 운영하지 않습니다.</p>
+
+<h3>6.2 광고 관련 정보의 공유</h3>
+
+<p>Unity LevelPlay, Meta Audience Network 및 관련 제공업체는 광고 제공, 성과 측정, 서비스 보안 및 부정행위 방지를 위해 광고 관련 기술 정보를 처리하거나 공유할 수 있습니다.</p>
+
+<p>해당 정보 처리에는 각 제공업체의 개인정보처리방침 및 적용 법령이 적용됩니다.</p>
+
+<p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 관련 거부권 및 처리 제한 권리가 적용될 수 있습니다.</p>
+
+<h3>6.3 개인정보 국외 처리</h3>
+
+<p>Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는 이용자의 거주 국가 외부에서 서비스 제공에 필요한 기술 정보를 처리하거나 보관할 수 있습니다.</p>
+
+<p>해당 정보에는 광고 식별자, IP 주소, 기기 정보, 앱 식별 정보, 광고 상호작용 및 기술적 진단 정보 등이 포함될 수 있습니다.</p>
+
+<p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 실제 서비스 구성 및 각 제공업체의 개인정보 보호 자료에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 이용자의 PDF 문서, 열람 기록 또는 Google Play Age Signals 정보를 자체 서버에 저장하기 위해 국외로 전송하지 않습니다.</p>
+
+<p>관련 법령에서 국외 이전에 관한 별도의 고지, 동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
+
+<h3>6.4 이용자가 직접 공유하는 정보</h3>
+
+<p>이용자는 지원되는 Android 기능 또는 외부 애플리케이션을 통해 PDF 문서, 화면 캡처 및 기타 정보를 직접 공유할 수 있습니다.</p>
+
+<p>이용자가 전달한 정보는 이를 전달받은 사람 또는 서비스에 의해 별도로 저장되거나 처리될 수 있으며 해당 서비스의 개인정보처리방침이 적용될 수 있습니다.</p>
+
+<p>앱 내부의 최근 기록을 삭제하더라도 외부에 공유한 PDF 문서 또는 화면 캡처까지 삭제되는 것은 아닙니다.</p>
+
+<h3>6.5 법적 의무에 따른 제공</h3>
+
+<p>법령상 적법한 요청 또는 법적 의무가 있는 경우 개발자가 실제로 보유하는 정보 중 필요한 범위의 정보가 권한 있는 기관에 제공될 수 있습니다.</p>
+
+<p>개발자는 이용자의 기기에만 저장된 PDF 문서를 원격으로 조회하거나 제공할 수 없습니다.</p>
+
+<h2 id="ko-7">7. 데이터 보관 및 삭제</h2>
+
+<h3>7.1 로컬 데이터 보관 기간</h3>
+
+<p>최근 PDF 파일 기록, 마지막 열람 페이지 정보 및 앱 설정은 기능 제공에 필요한 기간 또는 이용자가 삭제할 때까지 기기에 남아 있을 수 있습니다.</p>
+
+<p>광고 표시 시각 및 필요한 광고 빈도 관리 상태는 과도한 광고 표시를 방지하기 위해 로컬에 보관될 수 있습니다.</p>
+
+<p>연령 관련 정보의 처리는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한합니다.</p>
+
+<h3>7.2 로컬 데이터 삭제 방법</h3>
+
+<p>이용자는 다음 방법으로 로컬 앱 데이터를 관리하거나 삭제할 수 있습니다.</p>
+
+<ul>
+  <li>앱에서 지원하는 최근 파일 기록 삭제 기능 이용</li>
+  <li>지원되는 앱 설정 및 환경설정 관리</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>캐시 삭제만으로 모든 최근 파일 기록, 마지막 열람 페이지 정보 및 환경설정이 삭제되는 것은 아닙니다.</p>
+
+<p>앱 데이터를 초기화하거나 앱을 제거하면 일반적으로 앱 전용 로컬 데이터가 삭제됩니다.</p>
+
+<div class="notice">
+<strong>원본 PDF 문서</strong>
+<p>최근 파일 기록 삭제 기능은 앱 내부 기록만 삭제하며 원본 PDF 문서를 삭제하지 않습니다.</p>
+<p>앱과 독립적으로 저장된 문서는 앱 제거 이후에도 남아 있을 수 있습니다.</p>
+<p>원본 문서를 삭제하려는 경우 해당 파일 관리자 또는 저장 서비스를 이용하여 별도로 관리하시기 바랍니다.</p>
+</div>
+
+<h3>7.3 백업 및 복원</h3>
+
+<p>Android 백업 및 복원 설정, 기기 이전 기능 및 실제 앱 백업 구성에 따라 일부 로컬 환경설정이나 기록이 백업되거나 복원될 수 있습니다.</p>
+
+<p>개발자는 별도의 개발자 운영 클라우드 PDF 백업 서비스를 제공하지 않습니다.</p>
+
+<p>원본 PDF 문서가 이동, 이름 변경, 삭제되거나 접근할 수 없는 상태가 된 경우 복원된 최근 파일 참조 정보가 작동하지 않을 수 있습니다.</p>
+
+<p>외부에 저장된 문서, 화면 캡처 및 별도로 생성한 백업은 해당 저장 위치에서 별도로 삭제해야 할 수 있습니다.</p>
+
+<h3>7.4 제3자 서비스의 보관 및 삭제</h3>
+
+<p>Unity, Meta, Google 및 기타 제3자 제공업체가 처리하는 정보의 보관 기간과 삭제 절차는 각 제공업체의 개인정보처리방침 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>로컬 앱 데이터를 삭제하거나 앱을 제거하더라도 해당 제공업체가 이미 처리하거나 보유한 정보까지 자동으로 삭제되는 것은 아닙니다.</p>
+
+<h3>7.5 계정 삭제 및 원격 접근</h3>
+
+<p>본 앱은 개발자가 운영하는 별도의 사용자 계정을 생성하지 않으므로 독립적인 계정 삭제 절차를 제공하지 않습니다.</p>
+
+<p>개발자는 이용자의 기기에만 저장된 PDF 문서 및 열람 기록을 원격으로 열람하거나 수정하거나 복구하거나 삭제할 수 없습니다.</p>
+
+<h3>7.6 이용자의 개인정보 보호 권리</h3>
+
+<p>이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고에 대한 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>개발자가 실제로 처리하거나 보유하는 개인정보에 관한 권리 행사는 제11조의 개발자 연락처를 이용하시기 바랍니다.</p>
+
+<p>Unity, Meta 또는 Google에서 독립적으로 처리하는 정보에 대해서는 해당 제공업체의 개인정보 보호 요청 절차도 이용하시기 바랍니다.</p>
+
+<p>이러한 제한은 관련 법령에 따른 개발자의 개인정보 보호 의무를 배제하지 않습니다.</p>
+
+<h2 id="ko-8">8. 아동 및 미성년자의 개인정보 보호</h2>
+
+<p>본 앱은 일반 사용자를 위한 PDF 열람 유틸리티이며 아동을 주요 대상으로 설계된 서비스가 아닙니다.</p>
+
+<p>다만 아동 또는 미성년자가 교육자료, 교과서, 개인 문서 및 기타 PDF 파일을 열람하기 위해 앱을 이용할 수 있습니다.</p>
+
+<p>개발자는 기본적인 PDF 열람 기능 제공을 위해 아동에게 직접적인 개인 식별 정보를 제출하도록 의도적으로 요구하지 않습니다.</p>
+
+<p>실제 대상 이용자층, 콘텐츠 등급, 배포 지역, Google Play 정책 및 적용 법령에 따라 추가적인 보호 요건이 적용될 수 있습니다.</p>
+
+<h3>8.1 Google Play Age Signals API</h3>
+
+<p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+<p>Google Play에서 제공하는 연령대, 연령 관련 상태 및 관련 신호는 해당 목적에 필요한 범위에서 기기 내부에서 처리합니다.</p>
+
+<p>연령 신호의 제공 여부 및 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 연령 확인을 위해 정확한 생년월일, 주민등록번호, 정부 발급 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+<p>PDF 문서 내용, 문서 메타데이터, 파일명, 문서에 포함된 사진 및 열람 기록을 분석하여 이용자의 실제 연령이나 신원을 추론하지 않습니다.</p>
+
+<h3>8.2 연령 확인 및 보호 조치</h3>
+
+<p>앱은 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서 아동 및 미성년자를 보호하기 위한 연령 관련 보호 조치를 적용하도록 설계되었습니다.</p>
+
+<p>이용자가 만 18세 미만으로 확인되거나 이용자의 연령을 확인할 수 없는 경우 다음 동작을 제한하도록 설계되었습니다.</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>연령 확인이 진행 중이거나 필요한 연령 신호를 받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도 필요한 보호 조치를 유지하도록 설계되었습니다.</p>
+
+<p>연령 확인을 완료하지 않고 나중에 진행하기로 선택하는 경우에도 필요한 보호 조치가 계속 적용될 수 있습니다.</p>
+
+<p>별도의 성인 여부 자체 확인 절차가 지원되는 경우 관련 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 사용할 수 있으며 법적으로 요구되는 연령 검증 또는 보호자 승인을 대체하지 않습니다.</p>
+
+<p>연령 확인이 요구되지 않는 이용 환경에서도 적용 법령, 플랫폼 요구사항 및 앱의 보호 설정에 따라 필요한 보호 조치를 적용합니다.</p>
+
+<p>이러한 제한은 앱 코드에서 직접 수행하는 광고 SDK 초기화, 광고 요청 및 표시를 제한하기 위한 것입니다. SDK 자체 초기화 및 내부 네트워크 통신 여부는 실제 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+
+<div class="notice">
+<strong>광고 제한 시 기본 PDF 열람 기능 유지</strong>
+<p>광고가 제공되지 않거나 제한되는 경우에도 관련 법령 및 플랫폼 이용 요건에서 허용하는 범위에서 다음 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+<ul>
+  <li>지원되는 PDF 문서 선택 및 열기</li>
+  <li>PDF 문서 로컬 렌더링 및 열람</li>
+  <li>PDF 페이지 이동</li>
+  <li>지원되는 최근 PDF 파일 관리</li>
+  <li>지원되는 마지막 열람 페이지 정보 복원</li>
+  <li>언어 및 테마 설정 관리</li>
+</ul>
+</div>
+
+<h3>8.3 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals 정보 처리 원칙</strong>
+<p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+<p>연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준 또는 수익화 최적화 자료로 사용하지 않습니다.</p>
+<p>연령 관련 보호 조치는 관련 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤형 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 사용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 배치, 광고 빈도 또는 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 PDF 문서, 파일명, 메타데이터, 열람 기록 또는 마지막 열람 페이지 정보와 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 이용하여 이용자의 독서 습관, 학업 수준, 건강 상태 또는 금융 상태를 상업적으로 평가하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원, 문서 소유권 또는 보호자 동의를 증명하는 수단으로 사용하지 않습니다.</li>
+</ul>
+
+<p>연령 관련 정보의 처리는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한합니다.</p>
+
+<h3>8.4 연령 정보와 PDF 처리 기능의 분리</h3>
+
+<p>Google Play Age Signals 정보는 일반적인 PDF 렌더링, 페이지 이동, 문서 해석 또는 열람 기록 관리 알고리즘의 입력값으로 사용하지 않습니다.</p>
+
+<p>연령 정보를 이용하여 PDF 문서의 내용이나 화면에 표시되는 문서 페이지를 상업적으로 변경하거나 조작하지 않습니다.</p>
+
+<p>PDF 문서에 포함된 생년월일, 신분증, 사진 및 기타 개인정보가 실제 앱 이용자의 연령이나 신원을 증명하는 것은 아닙니다.</p>
+
+<p>PDF 문서의 내용을 연령 관련 보호 조치 해제 또는 성인 여부 확인의 근거로 사용하지 않습니다.</p>
+
+<p>연령 확인은 문서의 법적 소유권이나 해당 문서를 열람, 복제 또는 배포할 수 있는 권한을 증명하는 수단이 아닙니다.</p>
+
+<h3>8.5 연령 확인과 개인정보 처리 동의</h3>
+
+<p>연령 확인과 광고 관련 개인정보 처리 동의는 서로 구분되는 사항입니다.</p>
+
+<p>성인 여부 확인만으로 별도로 요구되는 개인정보 처리 동의 또는 법적으로 요구되는 보호자 승인이 충족되는 것은 아닙니다.</p>
+
+<h3>8.6 보호자 및 법정대리인</h3>
+
+<p>보호자 또는 법정대리인은 Android 및 Google Play에서 지원하는 보호자 설정을 이용할 수 있습니다.</p>
+
+<p>이용자는 PDF 문서에 정보가 포함된 아동 및 다른 사람의 개인정보와 법적 권리를 존중해야 합니다.</p>
+
+<p>아동 또는 미성년자의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제11조의 개발자 연락처를 통해 문의할 수 있습니다.</p>
+
+<p>개발자는 관련 법령에 따라 필요한 보호 및 삭제 조치를 검토합니다.</p>
+
+<p>Google Play 가족 정책이 적용되는 경우 광고 SDK, 광고 콘텐츠, 개인정보 처리 및 보호자 관련 요구사항을 별도로 준수해야 합니다.</p>
+
+<p>연령 관련 보호 조치만으로 모든 가족 정책 및 콘텐츠 등급 요구사항이 충족되는 것은 아닙니다.</p>
+
+<p><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></p>
+
+<h2 id="ko-9">9. 보안 및 중요 고지</h2>
+
+<h3>9.1 정보 보호 조치</h3>
+
+<p>개발자는 앱에서 처리되는 정보를 보호하기 위해 불필요한 정보 처리 및 접근 권한을 최소화하고 합리적인 기술적·관리적 보호 조치를 유지하도록 노력합니다.</p>
+
+<p>문서의 로컬 처리 방식은 개발자 운영 서버로 문서를 전송할 필요성을 줄여줍니다.</p>
+
+<p>다만 로컬 처리 및 저장 방식 자체가 모든 문서, 열람 기록 또는 임시 파일에 별도의 암호화가 적용되었다는 의미는 아닙니다.</p>
+
+<p>어떠한 앱, 기기, 전자적 저장 방식 또는 통신 방식도 절대적인 보안을 보장할 수 없습니다.</p>
+
+<h3>9.2 민감한 PDF 문서</h3>
+
+<div class="warning">
+<strong>기밀 문서 보호 안내</strong>
+<p>PDF 문서에는 다음과 같은 민감하거나 기밀성이 요구되는 정보가 포함될 수 있습니다.</p>
+<ul>
+  <li>정부 발급 신분증</li>
+  <li>금융 명세서 및 계좌 관련 정보</li>
+  <li>의료기록 및 건강정보</li>
+  <li>고용 관련 기록 및 교육자료</li>
+  <li>계약서 및 법률 문서</li>
+  <li>기업 기밀 및 업무 관련 정보</li>
+  <li>개인 사진 및 아동의 개인정보</li>
+</ul>
+<p>이용자는 해당 문서를 열람할 수 있는 적법한 권한을 확보하고 적절한 기기 보안을 유지하시기 바랍니다.</p>
+</div>
+
+<h3>9.3 최근 기록 및 화면 개인정보 보호</h3>
+
+<p>최근 파일명 및 마지막 열람 페이지 정보는 이용자가 이전에 열람한 문서에 관한 정보를 드러낼 수 있습니다.</p>
+
+<p>동일한 기기 또는 앱 화면에 접근할 수 있는 다른 사람에게 해당 정보가 표시될 수 있습니다.</p>
+
+<p>이용자는 불필요한 최근 파일 기록을 삭제하고 다른 사람이 기기에 무단으로 접근하지 않도록 보호하시기 바랍니다.</p>
+
+<p>화면 캡처, 화면 녹화 및 다른 기기를 이용한 화면 촬영은 앱의 통제 범위 밖에 별도의 문서 내용 사본을 생성할 수 있습니다.</p>
+
+<h3>9.4 PDF 렌더링의 한계</h3>
+
+<p>본 앱은 일반적인 PDF 문서 열람 기능을 제공합니다.</p>
+
+<p>PDF 형식의 차이, 손상된 파일, 지원되지 않는 기능, 포함된 글꼴, 문서의 접근 제한, 기기의 성능 및 렌더링 구성요소의 동작 방식에 따라 문서 표시 결과가 달라질 수 있습니다.</p>
+
+<p>모든 PDF 문서가 완전하게 표시되거나 다른 모든 PDF 뷰어와 동일하게 표시된다고 보장하지 않습니다.</p>
+
+<p>법률, 금융, 의료, 계약 또는 기술 관련 중요 문서는 적절한 참고 자료 및 검증된 도구를 통해 내용을 별도로 확인하시기 바랍니다.</p>
+
+<h3>9.5 문서 진위 확인 및 보안의 한계</h3>
+
+<p>본 앱은 공식 인증을 받은 문서 진위 확인 서비스, 전자서명 검증 서비스, 보안 문서 보관함, 악성코드 탐지 시스템 또는 포렌식 문서 분석 도구로 제공되는 것이 아닙니다.</p>
+
+<p>PDF 문서를 정상적으로 열 수 있다는 사실만으로 문서 내용의 진위, 정확성, 법적 효력, 완전성 또는 보안 안전성이 확인되는 것은 아닙니다.</p>
+
+<p>이용자는 출처가 불분명한 의심스러운 문서를 열지 않도록 주의하고 문서에 포함된 링크나 외부 리소스와 상호작용할 때 주의하시기 바랍니다.</p>
+
+<h3>9.6 저작권 및 지식재산권</h3>
+
+<p>앱의 독창적인 프로그램 코드, 사용자 인터페이스, 디자인, 아이콘 및 자체 제작 콘텐츠에 관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+
+<p>개발자는 이용자의 PDF 문서, 문서 내용 또는 개인 열람 기록 자체에 대한 소유권을 주장하지 않습니다.</p>
+
+<p>이용자는 문서를 열람, 복제 또는 공유하는 과정에서 관련 저작권법, 개인정보 보호법, 비밀유지 의무 및 기타 법적 의무를 준수해야 합니다.</p>
+
+<p>Android, Google Play, Unity, Unity LevelPlay, Meta 및 Meta Audience Network의 명칭과 상표는 각 정당한 권리자에게 귀속됩니다.</p>
+
+<h3>9.7 서비스의 한계 및 책임 범위</h3>
+
+<p>개발자는 안정적인 서비스 제공을 위해 합리적인 노력을 기울이나 모든 기기 및 이용 환경에서 앱이 중단이나 오류 없이 작동한다고 보장하지 않습니다.</p>
+
+<p>저장소 오류, 기기 고장, 문서 손상, 권한 변경, 운영체제 업데이트 및 기타 기술적 문제로 문서 접근 또는 로컬 열람 기록에 영향을 줄 수 있습니다.</p>
+
+<p>데이터 손실, 무단 접근, 렌더링 오류 및 기타 손해에 관한 책임은 적용 법령과 구체적인 발생 원인에 따라 판단됩니다.</p>
+
+<p>본 개인정보처리방침은 관련 법령상 제한하거나 배제할 수 없는 개발자의 책임, 개인정보 보호 의무 또는 이용자의 권리를 제한하지 않습니다.</p>
+
+<h2 id="ko-10">10. 개인정보처리방침 변경</h2>
+
+<p>본 개인정보처리방침은 다음 사항의 변경에 따라 개정될 수 있습니다.</p>
+
+<ul>
+  <li>PDF 열람 및 문서 관리 기능</li>
+  <li>로컬 파일 접근 및 저장 방식</li>
+  <li>최근 파일 기록 및 열람 위치 관리 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리 방식</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>앱 권한 및 제3자 서비스 구성</li>
+  <li>관련 개인정보 보호 법령 및 Google Play 정책</li>
+</ul>
+
+<p>개정된 개인정보처리방침은 본 페이지에 게시하며 최종 수정일을 갱신합니다.</p>
+
+<p>관련 법령에서 요구하는 경우 중요한 변경사항에 대한 추가 고지 또는 별도의 동의 절차를 제공합니다.</p>
+
+<p>Google Play 데이터 보안 공개 내용은 실제 개인정보 처리 방식, 앱 권한 및 SDK 구성과 일치하도록 검토하고 갱신합니다.</p>
+
+<div class="service-box">
+<strong>개정 이력</strong>
+<p>이전 수정일: 2026년 5월 28일</p>
+<p><strong>최종 수정일: 2026년 12월 11일</strong></p>
+<p>본 개정에서는 기존 Google AdMob에서 Unity LevelPlay 및 Meta Audience Network 구성으로의 전환, 광고 표시 간격 관리, Google Play Age Signals API, 문서 개인정보 보호 강화, 개인정보 국외 처리 및 이용자의 개인정보 보호 권리에 관한 내용을 반영했습니다.</p>
+</div>
+
+<h2 id="ko-11">11. 개발자 정보 및 문의</h2>
+
+<div class="service-box">
+<p><strong>개발자:</strong> JCraft Studio</p>
+<p><strong>앱 이름:</strong> PDF Viewer - PDF Reader</p>
+<p><strong>플랫폼:</strong> Google Play (Android)</p>
+<p><strong>문의처:</strong> Google Play 스토어의 해당 앱 공식 등록정보에 게시된 개발자 연락처</p>
+</div>
+
+<p>개인정보 처리, 데이터 삭제, 개인정보 보호 권리 행사 및 앱 이용 관련 문의는 Google Play 스토어에 게시된 개발자 연락처를 이용하시기 바랍니다.</p>
+
+<p>이용자가 문의 과정에서 자발적으로 제공하는 연락처, 문의 내용 및 첨부파일은 문의 대응과 관련 법적 의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+<p>문의 과정에서 제공된 정보를 광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+
+<p>문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는 관련 법령상 보존 의무가 있는 경우를 제외하고 적절하게 삭제합니다.</p>
+
+<div class="warning">
+<strong>문의 시 기밀 문서 보호</strong>
+<p>실제 신분증, 기밀 계약서, 금융기록, 의료기록 또는 민감한 개인정보가 포함된 PDF 문서를 개발자에게 불필요하게 전송하지 마시기 바랍니다.</p>
+<p>오류를 설명할 때에는 가능한 경우 가상의 샘플 PDF, 민감하지 않은 테스트 문서 또는 개인정보가 제거된 스크린샷을 이용하시기 바랍니다.</p>
+</div>
+
+<h3>11.1 개인정보처리방침 웹페이지</h3>
+
+<p>본 웹페이지는 브라우저 언어 설정 및 URL의 언어 선택값을 이용하여 영어 또는 한국어 개인정보처리방침을 표시합니다.</p>
+
+<p>본 HTML 자체에는 별도의 쿠키, Local Storage, 광고 또는 방문자 추적용 분석 스크립트가 포함되어 있지 않습니다.</p>
+
+<p>호스팅 서비스는 웹페이지 제공 및 보안을 위해 IP 주소, 접속 시각 및 요청 관련 기술 정보를 독립적으로 처리할 수 있습니다.</p>
+
+<h3>11.2 적용 법령</h3>
+
+<p>대한민국의 관련 법령 및 앱이 제공되는 국가와 지역에서 강제적으로 적용되는 개인정보 보호법과 소비자 보호법이 적용될 수 있습니다.</p>
+
+<p>본 개인정보처리방침은 관련 법령에 따른 이용자의 권리와 개발자의 개인정보 보호 의무를 배제하지 않습니다.</p>
+
+<p class="updated">
+이전 수정일: 2026년 5월 28일<br>
+최종 수정일: 2026년 12월 11일
+</p>
+
+<a class="top-link" href="#top">페이지 위로 이동</a>
+
+</article>
+</section>
+
+<!-- ========================================== -->
+<!-- FOOTER                                     -->
+<!-- ========================================== -->
+
+<footer>
+  <p><strong>JCraft Studio</strong></p>
+  <p>PDF Viewer - PDF Reader</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Previous Update / 이전 수정일: 2026-05-28</p>
+  <p>Last Updated / 최종 수정일: 2026-12-11</p>
+  <p>&copy; <span id="current-year">2026</span> JCraft Studio. All rights reserved.</p>
+  <a class="top-link" href="#top"
+     data-ko="맨 위로 이동"
+     data-en="Back to top">Back to top</a>
+</footer>
+
+</main>
+
+<!-- ========================================== -->
+<!-- LANGUAGE SWITCHING                         -->
+<!-- ========================================== -->
+
+<script>
+(function () {
+  "use strict";
+
+  const languages = ["ko", "en"];
+
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("btn-ko"),
+    en: document.getElementById("btn-en")
+  };
+
+  function languageFromHash() {
+    const hash = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function getInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    const queryLanguage = new URLSearchParams(
+      window.location.search
+    ).get("lang");
+
+    if (languages.includes(queryLanguage)) {
+      return queryLanguage;
+    }
+
+    return (navigator.language || "en")
+      .toLowerCase()
+      .startsWith("ko") ? "ko" : "en";
+  }
+
+  function setLanguage(language) {
+    const selected = languages.includes(language)
+      ? language
+      : "en";
+
+    document.documentElement.lang = selected;
+
+    languages.forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      if (active) {
+        buttons[key].setAttribute("aria-current", "true");
+      } else {
+        buttons[key].removeAttribute("aria-current");
+      }
+    });
+
+    document.querySelectorAll("[data-ko][data-en]")
+      .forEach(function (element) {
+        const translation = element.dataset[selected];
+
+        if (translation) {
+          element.textContent = translation;
+        }
+      });
+
+    document.title = selected === "ko"
+      ? "개인정보처리방침 | PDF Viewer - PDF Reader | JCraft Studio"
+      : "Privacy Policy | PDF Viewer - PDF Reader | JCraft Studio";
+  }
+
+  function changeLanguage(language) {
+    setLanguage(language);
+
+    try {
+      const url = new URL(window.location.href);
+
+      url.searchParams.set("lang", language);
+      url.hash = language;
+
+      window.history.replaceState(null, "", url);
+    } catch (error) {
+      // Language switching remains available.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    if (!languageFromHash()) {
+      return;
+    }
+
+    let targetId = window.location.hash
+      .replace(/^#/, "")
+      .toLowerCase();
+
+    if (targetId === "korean") {
+      targetId = "ko";
+    }
+
+    if (targetId === "english") {
+      targetId = "en";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.ko.addEventListener("click", function (event) {
+    event.preventDefault();
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function (event) {
+    event.preventDefault();
+    changeLanguage("en");
+  });
+
+  window.addEventListener("hashchange", function () {
+    const language = languageFromHash();
+
+    if (language) {
+      setLanguage(language);
+      scrollToHashTarget();
+    }
+  });
+
+  window.addEventListener("popstate", function () {
+    setLanguage(getInitialLanguage());
+    scrollToHashTarget();
+  });
+
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+
+  setLanguage(getInitialLanguage());
+  scrollToHashTarget();
+})();
+</script>
 
 </body>
 </html>
