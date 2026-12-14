@@ -1,312 +1,2227 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Secure Notes - Privacy Policy</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, "Noto Sans KR", sans-serif;
-      line-height: 1.7;
-      color: #222;
-      background: #fafafa;
-    }
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 32px 18px 60px;
-      background: #fff;
-    }
-    h1, h2 {
-      color: #111;
-      line-height: 1.35;
-    }
-    h1 {
-      font-size: 28px;
-      margin-bottom: 8px;
-    }
-    h2 {
-      font-size: 20px;
-      margin-top: 34px;
-      border-top: 1px solid #eee;
-      padding-top: 22px;
-    }
-    p, li {
-      font-size: 15px;
-    }
-    .meta {
-      color: #666;
-      font-size: 14px;
-      margin-bottom: 28px;
-    }
-    .box {
-      background: #f7f7f7;
-      border: 1px solid #e7e7e7;
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin: 18px 0;
-    }
-    a {
-      color: #1a73e8;
-      word-break: break-word;
-    }
-    hr {
-      border: 0;
-      border-top: 2px solid #eee;
-      margin: 44px 0;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Secure Notes 개인정보처리방침. Privacy Policy for Secure Notes by JCraft Studio.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#172033">
+<title>Secure Notes | Privacy Policy</title>
+
+<style>
+:root {
+  color-scheme: light dark;
+  --primary: #2563eb;
+  --heading: #172033;
+  --background: #f5f7fa;
+  --surface: #ffffff;
+  --text: #252b35;
+  --secondary: #64748b;
+  --border: #e0e5ed;
+  --notice: #eff6ff;
+  --soft: #f8fafc;
+  --warning: #fff8e8;
+  --warning-border: #ead5a5;
+  --warning-text: #80571d;
+  --shadow: 0 6px 24px rgba(15,23,42,.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #93c5fd;
+    --heading: #e2e8f0;
+    --background: #10141c;
+    --surface: #1b2230;
+    --text: #e5eaf2;
+    --secondary: #a6b2c5;
+    --border: #364153;
+    --notice: #202f49;
+    --soft: #242d3b;
+    --warning: #352c20;
+    --warning-border: #705a35;
+    --warning-text: #f3d79d;
+    --shadow: none;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",
+    "Noto Sans KR","Malgun Gothic",Arial,sans-serif;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.container {
+  width: min(940px,calc(100% - 32px));
+  margin: 0 auto;
+  padding: 28px 0 48px;
+}
+
+.header {
+  padding: 34px;
+  margin-bottom: 22px;
+  border-radius: 22px;
+  background: linear-gradient(135deg,#0f172a,#1e293b,#31578c);
+  color: #ffffff;
+  box-shadow: 0 12px 30px rgba(15,23,42,.16);
+}
+
+.app-icon {
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  margin-bottom: 18px;
+  border-radius: 20px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.25);
+}
+
+.app-icon svg {
+  width: 46px;
+  height: 46px;
+}
+
+.header h1 {
+  margin: 0 0 12px;
+  font-size: clamp(25px,5vw,36px);
+  line-height: 1.35;
+  letter-spacing: -.03em;
+}
+
+.header p {
+  margin: 5px 0;
+  color: #dbeafe;
+}
+
+.app-name {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.date-group,.language-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.date-label {
+  padding: 7px 12px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.language-button {
+  min-width: 100px;
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.language-button:hover {
+  background: rgba(255,255,255,.22);
+}
+
+.language-button[aria-pressed="true"] {
+  background: #ffffff;
+  color: #172033;
+  border-color: #ffffff;
+}
+
+button:focus-visible,a:focus-visible {
+  outline: 3px solid #eab54e;
+  outline-offset: 4px;
+}
+
+.policy {
+  padding: clamp(20px,5vw,34px);
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  margin: 32px 0 14px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--border);
+  color: var(--heading);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+h3 {
+  margin: 23px 0 9px;
+  color: var(--heading);
+  font-size: 17px;
+}
+
+.policy > h2:first-child { margin-top: 0; }
+
+p { margin: 10px 0; }
+
+ul,ol {
+  margin: 10px 0 16px;
+  padding-left: 24px;
+}
+
+li { margin-bottom: 7px; }
+
+a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.notice,.warning,.service-box {
+  margin: 18px 0;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.notice {
+  background: var(--notice);
+  border-left: 4px solid var(--primary);
+}
+
+.warning {
+  background: var(--warning);
+  color: var(--warning-text);
+  border-color: var(--warning-border);
+  border-left: 4px solid #d6a244;
+}
+
+.service-box { background: var(--soft); }
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+}
+
+th,td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+th {
+  background: var(--notice);
+  color: var(--heading);
+}
+
+tr:last-child td { border-bottom: 0; }
+
+.toc {
+  margin: 22px 0;
+  padding: 16px 0;
+  border-block: 1px solid var(--border);
+}
+
+.toc ol {
+  columns: 2;
+  column-gap: 28px;
+}
+
+.toc li {
+  break-inside: avoid;
+  font-size: 14px;
+}
+
+.updated,.small {
+  color: var(--secondary);
+  font-size: 13px;
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.footer {
+  padding: 22px 12px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--secondary);
+  font-size: 13px;
+}
+
+.footer p { margin: 5px 0; }
+
+[hidden] { display: none !important; }
+
+@media (max-width:600px) {
+  .container {
+    width: calc(100% - 20px);
+    padding-top: 12px;
+  }
+  .header,.policy {
+    padding: 22px 16px;
+    border-radius: 15px;
+  }
+  .header { margin-bottom: 14px; }
+  h2 { font-size: 20px; }
+  h3 { font-size: 16px; }
+  .toc ol { columns: 1; }
+  .notice,.warning,.service-box { padding: 14px; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --primary: #2563eb;
+    --heading: #172033;
+    --background: #ffffff;
+    --surface: #ffffff;
+    --text: #111111;
+    --secondary: #555555;
+    --border: #dddddd;
+    --notice: #eff6ff;
+    --soft: #f8fafc;
+    --warning: #fff8e8;
+    --warning-border: #dddddd;
+    --warning-text: #80571d;
+    --shadow: none;
+  }
+  .container { width: 100%; padding: 0; }
+  .header {
+    background: #ffffff;
+    color: #111111;
+    padding: 12px 0;
+    box-shadow: none;
+  }
+  .header p,.date-label { color: #333333; }
+  .date-label { border: 0; padding: 2px; }
+  .app-icon,.language-buttons,.toc,.top-link { display: none; }
+  .policy { border: 0; padding: 0; box-shadow: none; }
+  .policy[hidden] { display: block !important; }
+  .policy + .policy { break-before: page; }
+  h2,h3 { break-after: avoid; }
+  table { min-width: 0; }
+  th,td { padding: 8px; font-size: 11px; }
+}
+</style>
 </head>
-<body>
-<main>
-  <h1>Secure Notes Privacy Policy</h1>
-  <p class="meta">Last updated: April 29, 2026</p>
 
-  <div class="box">
-    <p>
-      This Privacy Policy applies to the mobile application “Secure Notes” provided by JCraft Studio.
-      Developer information, contact information, and store listing details are available on the Google Play Store developer profile and app listing.
-    </p>
+<body id="top">
+<main class="container">
+
+<header class="header">
+  <div class="app-icon" aria-hidden="true">
+    <svg viewBox="0 0 48 48" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+      <rect x="6" y="4" width="29" height="39" rx="5"
+            stroke="#FFFFFF" stroke-width="2.5"/>
+      <path d="M13 13H27M13 20H27M13 27H21"
+            stroke="#93C5FD" stroke-width="2.5"
+            stroke-linecap="round"/>
+      <rect x="24" y="27" width="20" height="16" rx="4"
+            fill="#31578C" stroke="#FFFFFF" stroke-width="2"/>
+      <path d="M28 27V23C28 15 40 15 40 23V27"
+            stroke="#FFFFFF" stroke-width="2.5"
+            stroke-linecap="round"/>
+      <circle cx="34" cy="33" r="2" fill="#FFFFFF"/>
+      <path d="M34 34V37" stroke="#FFFFFF"
+            stroke-width="2" stroke-linecap="round"/>
+    </svg>
   </div>
 
-  <h2>1. Overview</h2>
-  <p>
-    Secure Notes is designed as a private note application that helps users create, manage, and protect notes on their device.
-    The app may include features such as PIN lock, auto lock, local note storage, and decoy PIN mode.
-  </p>
+  <h1 id="page-title">Secure Notes 개인정보처리방침</h1>
+  <p class="app-name">Secure Notes</p>
+  <p id="subtitle">개인 메모 및 보안 정보 보호 안내</p>
+  <p>JCraft Studio</p>
 
-  <h2>2. Information We Collect</h2>
-  <p>
-    Secure Notes does not require users to create an account and does not intentionally collect personally identifiable information such as name, phone number, address, or email address.
-  </p>
-  <p>
-    Notes, PIN-related settings, and app preferences are intended to be stored locally on the user’s device. The app does not intentionally upload note contents to an external server operated by the developer.
-  </p>
-
-  <h2>3. Local Data Storage</h2>
-  <p>
-    The app may store the following data locally on the device:
-  </p>
-  <ul>
-    <li>Notes created by the user</li>
-    <li>PIN or security-related settings</li>
-    <li>App settings such as language, theme, and lock preferences</li>
-  </ul>
-  <p>
-    Users are responsible for managing the content they store in the app. If the app is deleted or device data is cleared, locally stored data may be permanently lost.
-  </p>
-
-  <h2>4. Advertising</h2>
-  <p>
-    Secure Notes may display advertisements through Google AdMob or other advertising services.
-    Advertising providers may collect or use device identifiers, ad interaction data, approximate location, and other technical data in accordance with their own privacy policies.
-  </p>
-  <p>
-    For more information, please refer to Google’s privacy policy:
-    <br>
-    <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
-  </p>
-  <p>
-    You may also review how Google uses information from apps and sites that use its services:
-    <br>
-    <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>
-  </p>
-
-  <h2>5. Permissions</h2>
-  <p>
-    Secure Notes requests only the permissions necessary for the app’s features and advertising operations.
-    Permission requirements may vary depending on device, Android version, app version, and advertising SDK requirements.
-  </p>
-
-  <h2>6. Third-Party Services</h2>
-  <p>
-    The app may use third-party services such as Google AdMob, Google Play Services, or analytics/crash-related services if added in the future.
-    These services may process data according to their own terms and privacy policies.
-  </p>
-
-  <h2>7. User Content and Responsibility</h2>
-  <p>
-    Users are solely responsible for the text, notes, or other content they create and store in the app.
-    Users should not store unlawful, infringing, harmful, or unauthorized content.
-  </p>
-  <p>
-    The developer does not claim ownership of user-created note content.
-  </p>
-
-  <h2>8. Copyright and Intellectual Property</h2>
-  <p>
-    Secure Notes is a general-purpose note management tool.
-    Users are responsible for ensuring that any content they enter, store, copy, or manage through the app does not violate copyright, trademark, privacy, publicity, or other legal rights of third parties.
-  </p>
-  <p>
-    App names, logos, product names, and trademarks mentioned by third-party services belong to their respective owners.
-    Their use does not imply endorsement, sponsorship, or affiliation unless explicitly stated.
-  </p>
-
-  <h2>9. Data Sharing</h2>
-  <p>
-    The developer does not sell user note contents.
-    The app does not intentionally transmit note contents to the developer’s server.
-    However, third-party advertising services may process technical and advertising-related data as described in their own policies.
-  </p>
-
-  <h2>10. Children’s Privacy</h2>
-  <p>
-    Secure Notes is not specifically directed to children.
-    If you are a parent or guardian and believe that a child has provided personal information through the app, please contact the developer using the contact information available on the Google Play Store listing.
-  </p>
-
-  <h2>11. Security</h2>
-  <p>
-    Secure Notes provides privacy and lock features to help users protect their notes.
-    However, no method of electronic storage or device protection is completely secure.
-    Users should keep their device, operating system, and app updated and should not share their PIN with others.
-  </p>
-
-  <h2>12. Data Deletion</h2>
-  <p>
-    Users may delete notes within the app where deletion features are provided.
-    Users may also remove locally stored app data by uninstalling the app or clearing app data from device settings.
-    Deleted or cleared data may not be recoverable.
-  </p>
-
-  <h2>13. Changes to This Policy</h2>
-  <p>
-    This Privacy Policy may be updated from time to time.
-    Any changes will be posted on this page with an updated revision date.
-  </p>
-
-  <h2>14. Contact</h2>
-  <p>
-    For developer contact information, please refer to the Google Play Store app listing or the Google Play developer profile for JCraft Studio.
-  </p>
-
-  <hr>
-
-  <h1>Secure Notes 개인정보처리방침</h1>
-  <p class="meta">최종 업데이트: 2026년 4월 29일</p>
-
-  <div class="box">
-    <p>
-      본 개인정보처리방침은 JCraft Studio가 제공하는 모바일 애플리케이션 “Secure Notes”에 적용됩니다.
-      개발자 정보, 연락처, 앱 등록정보는 Google Play 스토어의 개발자 프로필 및 앱 등록정보를 참고해 주세요.
-    </p>
+  <div class="date-group">
+    <span class="date-label" id="previous-date">이전 수정일: 2026-04-29</span>
+    <span class="date-label" id="updated-date">최종 수정일: 2026-12-14</span>
   </div>
 
-  <h2>1. 개요</h2>
-  <p>
-    Secure Notes는 사용자가 기기에서 개인 메모를 작성, 관리, 보호할 수 있도록 돕는 보안 메모 앱입니다.
-    앱에는 PIN 잠금, 자동 잠금, 로컬 메모 저장, 가짜 PIN 모드 등의 기능이 포함될 수 있습니다.
-  </p>
+  <nav class="language-buttons" id="language-switcher"
+       aria-label="언어 선택 / Language selection" hidden>
+    <button type="button" class="language-button" id="ko-button"
+            lang="ko" aria-controls="ko" aria-pressed="false">
+      한국어
+    </button>
+    <button type="button" class="language-button" id="en-button"
+            lang="en" aria-controls="en" aria-pressed="false">
+      English
+    </button>
+  </nav>
+</header>
 
-  <h2>2. 수집하는 정보</h2>
-  <p>
-    Secure Notes는 사용자 계정 생성을 요구하지 않으며, 이름, 전화번호, 주소, 이메일 주소와 같은 개인식별정보를 의도적으로 수집하지 않습니다.
-  </p>
-  <p>
-    사용자가 작성한 메모, PIN 관련 설정, 앱 설정 정보는 사용자의 기기 내부에 저장되는 것을 기본 구조로 합니다.
-    앱은 사용자의 메모 내용을 개발자가 운영하는 외부 서버로 의도적으로 업로드하지 않습니다.
-  </p>
+<!-- ==================== 한국어 ==================== -->
 
-  <h2>3. 기기 내부 저장</h2>
-  <p>
-    앱은 다음 정보를 기기 내부에 저장할 수 있습니다.
-  </p>
+<article class="policy" id="ko" lang="ko">
+
+<h2>개인정보 처리 핵심 안내</h2>
+
+<p>본 개인정보처리방침은 JCraft Studio(이하 "개발자")가 독립적으로 개발하고 운영하는 모바일 애플리케이션 <strong>Secure Notes</strong>(이하 "앱")에 적용됩니다.</p>
+
+<div class="notice">
+  <strong>개인정보 보호 원칙</strong>
   <ul>
-    <li>사용자가 작성한 메모</li>
-    <li>PIN 또는 보안 관련 설정</li>
-    <li>언어, 테마, 잠금 설정 등 앱 환경설정</li>
+    <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+    <li>이용자가 작성한 메모는 원칙적으로 기기 내부에서 처리하고 저장합니다.</li>
+    <li>메모 내용, PIN 및 보안 설정을 개발자 운영 서버로 자동 전송하지 않습니다.</li>
+    <li>메모 내용 및 보안 정보를 광고 타기팅이나 AI 모델 학습에 사용하지 않습니다.</li>
+    <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 기준으로 합니다.</li>
+    <li>배너 및 전면광고를 사용하며 보상형 광고를 제공하지 않습니다.</li>
+    <li>전면광고는 최소 3분의 표시 간격을 적용하도록 설계되었습니다.</li>
+    <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
   </ul>
-  <p>
-    사용자는 앱에 저장하는 내용에 대해 직접 관리 책임을 가집니다.
-    앱을 삭제하거나 기기에서 앱 데이터를 삭제하는 경우, 기기 내부에 저장된 데이터는 영구적으로 삭제될 수 있습니다.
-  </p>
+</div>
 
-  <h2>4. 광고</h2>
-  <p>
-    Secure Notes는 Google AdMob 또는 기타 광고 서비스를 통해 광고를 표시할 수 있습니다.
-    광고 제공업체는 자체 개인정보처리방침에 따라 기기 식별자, 광고 상호작용 정보, 대략적인 위치 정보, 기술 정보를 수집하거나 사용할 수 있습니다.
-  </p>
-  <p>
-    Google 개인정보처리방침은 아래에서 확인할 수 있습니다.
-    <br>
-    <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
-  </p>
-  <p>
-    Google이 서비스 사용 앱 및 사이트의 정보를 사용하는 방식은 아래에서 확인할 수 있습니다.
-    <br>
-    <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>
-  </p>
+<div class="warning">
+  <strong>중요한 보안 안내</strong>
+  <p>PIN 잠금, 자동 잠금 및 가짜 PIN 모드와 같은 기능은 이용자의 메모 보호를 돕기 위한 기능입니다. 이러한 기능이 모든 형태의 무단 접근이나 데이터 유출을 완전히 방지한다는 의미는 아닙니다.</p>
+  <p>앱 접근 잠금과 저장된 메모의 암호화는 서로 다른 보안 조치입니다. PIN을 분실하거나 앱 데이터를 삭제하면 기존 메모에 접근하지 못하거나 데이터를 복구하지 못할 수 있습니다.</p>
+</div>
 
-  <h2>5. 권한</h2>
-  <p>
-    Secure Notes는 앱 기능 및 광고 운영에 필요한 범위 내에서 권한을 요청합니다.
-    필요한 권한은 기기, Android 버전, 앱 버전, 광고 SDK 요구사항에 따라 달라질 수 있습니다.
-  </p>
+<nav class="toc" aria-label="목차">
+  <strong>목차</strong>
+  <ol>
+    <li><a href="#ko-1">개요</a></li>
+    <li><a href="#ko-2">수집하는 정보</a></li>
+    <li><a href="#ko-3">기기 내부 저장</a></li>
+    <li><a href="#ko-4">광고</a></li>
+    <li><a href="#ko-5">권한</a></li>
+    <li><a href="#ko-6">제3자 서비스</a></li>
+    <li><a href="#ko-7">이용자 콘텐츠 및 책임</a></li>
+    <li><a href="#ko-8">저작권 및 지식재산권</a></li>
+    <li><a href="#ko-9">데이터 공유 및 국외 처리</a></li>
+    <li><a href="#ko-10">아동 개인정보 및 연령 보호</a></li>
+    <li><a href="#ko-11">보안</a></li>
+    <li><a href="#ko-12">데이터 삭제 및 이용자 권리</a></li>
+    <li><a href="#ko-13">개인정보처리방침 변경</a></li>
+    <li><a href="#ko-14">개발자 정보 및 문의</a></li>
+  </ol>
+</nav>
 
-  <h2>6. 제3자 서비스</h2>
-  <p>
-    앱은 Google AdMob, Google Play Services 또는 향후 추가될 수 있는 분석/오류 보고 관련 서비스를 사용할 수 있습니다.
-    이러한 서비스는 각자의 약관 및 개인정보처리방침에 따라 데이터를 처리할 수 있습니다.
-  </p>
+<section id="ko-1">
+<h2>1. 개요</h2>
 
-  <h2>7. 사용자 콘텐츠 및 책임</h2>
-  <p>
-    사용자는 앱에 작성하거나 저장하는 텍스트, 메모, 기타 콘텐츠에 대한 책임을 가집니다.
-    사용자는 불법적이거나, 권리를 침해하거나, 유해하거나, 권한 없는 콘텐츠를 저장해서는 안 됩니다.
-  </p>
-  <p>
-    개발자는 사용자가 작성한 메모 콘텐츠에 대한 소유권을 주장하지 않습니다.
-  </p>
+<p>Secure Notes는 이용자가 자신의 기기에서 개인적인 메모를 작성하고 관리하며 보호할 수 있도록 지원하는 보안 메모 유틸리티입니다.</p>
 
-  <h2>8. 저작권 및 지식재산권</h2>
-  <p>
-    Secure Notes는 일반적인 메모 관리 도구입니다.
-    사용자는 앱에 입력, 저장, 복사, 관리하는 내용이 제3자의 저작권, 상표권, 개인정보권, 초상권 또는 기타 법적 권리를 침해하지 않도록 해야 합니다.
-  </p>
-  <p>
-    제3자 서비스명, 제품명, 로고, 상표 등은 각 소유자의 자산입니다.
-    별도 명시가 없는 한, 해당 명칭의 사용은 제휴, 후원, 보증 관계를 의미하지 않습니다.
-  </p>
+<p>설치된 앱 버전에 따라 다음과 같은 기능이 제공될 수 있습니다.</p>
 
-  <h2>9. 데이터 공유</h2>
-  <p>
-    개발자는 사용자의 메모 내용을 판매하지 않습니다.
-    앱은 사용자의 메모 내용을 개발자 서버로 의도적으로 전송하지 않습니다.
-    다만, 제3자 광고 서비스는 자체 정책에 따라 기술 정보 및 광고 관련 데이터를 처리할 수 있습니다.
-  </p>
+<ul>
+  <li>개인 메모 작성, 수정 및 관리</li>
+  <li>기기 내부 메모 저장</li>
+  <li>PIN 기반 앱 접근 잠금</li>
+  <li>자동 잠금 기능</li>
+  <li>가짜 PIN 모드(Decoy PIN)</li>
+  <li>언어, 테마 및 잠금 환경설정 관리</li>
+</ul>
 
-  <h2>10. 아동의 개인정보</h2>
-  <p>
-    Secure Notes는 아동을 특별히 대상으로 하지 않습니다.
-    보호자가 아동이 앱을 통해 개인정보를 제공했다고 판단하는 경우, Google Play 스토어 등록정보에 기재된 개발자 연락처를 통해 문의할 수 있습니다.
-  </p>
+<p>기본적인 메모 작성 및 관리 기능은 별도의 개발자 운영 서버 없이 이용할 수 있도록 설계되었습니다. 광고 및 필요한 플랫폼 서비스는 인터넷 연결을 사용할 수 있습니다.</p>
 
-  <h2>11. 보안</h2>
-  <p>
-    Secure Notes는 사용자의 메모 보호를 돕기 위한 잠금 및 개인정보 보호 기능을 제공합니다.
-    그러나 전자적 저장 방식이나 기기 보호 방식이 완전히 안전하다고 보장할 수는 없습니다.
-    사용자는 기기와 앱을 최신 상태로 유지하고, PIN을 타인에게 공유하지 않아야 합니다.
-  </p>
+<p>본 앱은 일반적인 개인 메모 관리 도구이며 전문적인 비밀번호 관리 서비스, 기업용 보안 시스템 또는 인증된 기밀정보 보관 시스템을 대체하지 않습니다.</p>
 
-  <h2>12. 데이터 삭제</h2>
-  <p>
-    사용자는 앱 내에서 제공되는 삭제 기능을 통해 메모를 삭제할 수 있습니다.
-    또한 앱 삭제 또는 기기 설정의 앱 데이터 삭제를 통해 로컬 데이터를 제거할 수 있습니다.
-    삭제되거나 초기화된 데이터는 복구되지 않을 수 있습니다.
-  </p>
+<p>앱 설치, 앱 이용 또는 개인정보처리방침 열람 자체가 관계 법령에서 별도로 요구하는 개인정보 처리 동의를 의미하지는 않습니다.</p>
+</section>
 
-  <h2>13. 개인정보처리방침 변경</h2>
-  <p>
-    본 개인정보처리방침은 필요에 따라 변경될 수 있습니다.
-    변경 사항은 본 페이지에 업데이트 날짜와 함께 게시됩니다.
-  </p>
+<section id="ko-2">
+<h2>2. 수집하는 정보</h2>
 
-  <h2>14. 문의</h2>
-  <p>
-    개발자 연락처 및 관련 정보는 Google Play 스토어의 앱 등록정보 또는 JCraft Studio 개발자 프로필을 참고해 주세요.
-  </p>
+<h3>2.1 개발자가 직접 요구하지 않는 정보</h3>
+
+<p>본 앱은 별도의 사용자 계정 생성을 요구하지 않으며, 기본적인 메모 기능을 이용하기 위해 다음 정보를 개발자에게 직접 제출할 필요가 없습니다.</p>
+
+<ul>
+  <li>이용자의 법적 성명</li>
+  <li>이메일 주소 및 전화번호</li>
+  <li>거주지 주소</li>
+  <li>주민등록번호 및 정부 발급 신분증</li>
+  <li>외부 서비스 계정 및 비밀번호</li>
+  <li>은행계좌 및 결제카드 정보</li>
+  <li>연락처 목록, 통화기록 및 문자메시지</li>
+  <li>정확한 GPS 위치정보</li>
+  <li>의료정보 및 생체인식 정보</li>
+</ul>
+
+<p>광고 및 플랫폼 서비스는 제4조와 제10조에서 설명하는 기술 정보와 연령 관련 정보를 처리할 수 있습니다.</p>
+
+<p>이용자가 개발자에게 직접 문의하는 경우 자발적으로 제공한 연락처 및 문의 내용이 처리될 수 있습니다.</p>
+
+<h3>2.2 기기 내부에서 처리할 수 있는 정보</h3>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="로컬 정보 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>이용자가 작성한 메모</td><td>메모 작성 및 관리</td><td>로컬 처리 및 저장</td></tr>
+<tr><td>메모 제목 및 내용</td><td>메모 표시, 수정 및 조회</td><td>로컬 처리 및 저장</td></tr>
+<tr><td>메모 관련 기록</td><td>지원되는 메모 관리 기능</td><td>로컬 저장</td></tr>
+<tr><td>PIN 관련 정보</td><td>앱 접근 확인 및 제한</td><td>로컬 보안 처리</td></tr>
+<tr><td>가짜 PIN 관련 설정</td><td>지원되는 별도 잠금 모드 제공</td><td>로컬 보안 처리</td></tr>
+<tr><td>자동 잠금 및 보안 설정</td><td>앱 접근 보호</td><td>로컬 저장</td></tr>
+<tr><td>언어 및 테마 설정</td><td>앱 환경설정 유지</td><td>로컬 저장</td></tr>
+<tr><td>광고 표시 시각 및 상태</td><td>광고 표시 빈도 관리</td><td>필요한 로컬 처리</td></tr>
+<tr><td>연령 관련 정보</td><td>법령 준수 및 연령 보호</td><td>필요한 범위의 로컬 처리</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>실제 처리 및 저장 항목은 설치된 앱 버전과 이용하는 기능에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 이용자의 메모를 자동 수집하거나 중앙에서 관리하기 위한 별도의 온라인 메모 데이터베이스를 운영하지 않습니다.</p>
+
+<h3>2.3 메모에 포함되는 개인정보</h3>
+
+<p>이용자가 직접 작성하는 메모에는 이름, 연락처, 개인 일정, 업무정보, 가족 관련 정보, 금융정보, 건강정보 또는 기타 민감한 개인정보가 포함될 수 있습니다.</p>
+
+<p>개발자는 이러한 내용을 별도의 이용자 정보로 추출하거나 상업적으로 분석하지 않습니다.</p>
+
+<div class="notice">
+  <strong>메모 콘텐츠 보호 원칙</strong>
+  <ul>
+    <li>메모 제목과 본문을 개발자 운영 서버로 자동 전송하지 않습니다.</li>
+    <li>메모 내용, 개인 기록 및 보안 설정을 광고 SDK에 직접 제공하지 않습니다.</li>
+    <li>메모를 분석하여 이용자의 신원이나 연령을 추론하지 않습니다.</li>
+    <li>건강 상태, 경제적 상황, 종교, 정치적 성향 또는 사생활을 상업적으로 분석하지 않습니다.</li>
+    <li>메모 내용을 광고 타기팅, 마케팅 또는 이용자 추적에 사용하지 않습니다.</li>
+    <li>이용자가 작성한 메모를 판매하거나 임대하지 않습니다.</li>
+    <li>메모 및 보안 관련 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  </ul>
+</div>
+</section>
+
+<section id="ko-3">
+<h2>3. 기기 내부 저장</h2>
+
+<h3>3.1 로컬 데이터 저장 방식</h3>
+
+<p>이용자가 작성한 메모, PIN 관련 정보, 자동 잠금 설정 및 앱 환경설정은 원칙적으로 이용자의 기기 내부에 저장됩니다.</p>
+
+<p>개발자는 이러한 정보를 자체 운영 서버에 자동 업로드하거나 원격으로 관리하지 않습니다.</p>
+
+<p>로컬 데이터는 앱 기능 제공에 필요한 기간 또는 이용자가 삭제할 때까지 저장될 수 있습니다.</p>
+
+<h3>3.2 PIN 및 보안 관련 정보</h3>
+
+<p>PIN 관련 정보는 앱 접근 확인 및 잠금 기능을 제공하기 위해 필요한 범위에서 기기 내부에서 처리됩니다.</p>
+
+<p>개발자는 이용자의 PIN, 가짜 PIN, 잠금 설정, 인증 관련 데이터 및 실제 구현에서 사용되는 보안 키 자료를 광고 서비스에 직접 제공하거나 상업적으로 이용하지 않습니다.</p>
+
+<p>PIN의 구체적인 저장 방식과 메모 데이터에 대한 암호화 적용 여부는 실제 배포 버전의 보안 구현에 따라 달라질 수 있습니다.</p>
+
+<p>PIN 관련 정보가 기기에 저장된다는 설명은 PIN이 반드시 평문으로 저장된다는 의미가 아니며, 특정 암호화 알고리즘이나 보안 인증을 보장하는 의미도 아닙니다.</p>
+
+<h3>3.3 가짜 PIN 모드</h3>
+
+<p>가짜 PIN 모드가 지원되는 경우 일반 PIN과 구분되는 접근 환경 또는 별도로 구성된 메모 표시 환경을 제공할 수 있습니다.</p>
+
+<p>실제 메모의 표시 범위 및 데이터 분리 방식은 해당 기능의 구현에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 가짜 PIN의 사용 여부, 가짜 PIN 입력값 또는 해당 모드에서 표시되는 메모 내용을 광고 타기팅이나 사용자 프로파일링에 사용하지 않습니다.</p>
+
+<p>가짜 PIN 모드는 모든 상황에서 실제 데이터의 존재를 숨기거나 전문적인 디지털 포렌식 및 기기 분석을 방지한다고 보장하지 않습니다.</p>
+
+<h3>3.4 자동 잠금</h3>
+
+<p>자동 잠금 기능이 지원되는 경우 앱 미사용 시간, 앱 상태 변경 또는 이용자가 설정한 잠금 조건에 따라 앱 접근을 제한할 수 있습니다.</p>
+
+<p>실제 잠금 시점은 Android의 앱 생명주기, 운영체제 동작 및 앱 버전에 따라 달라질 수 있습니다.</p>
+
+<p>자동 잠금은 앱 화면에 대한 접근을 제한하기 위한 기능이며 그 자체로 모든 저장 데이터의 암호화 또는 삭제를 의미하지 않습니다.</p>
+
+<h3>3.5 백업 및 기기 이전</h3>
+
+<p>Android의 시스템 백업, 기기 이전 또는 이용자가 직접 수행한 파일 복사 등에 의해 일부 앱 데이터가 별도로 보관될 수 있습니다.</p>
+
+<p>백업 가능 여부와 복원 범위는 기기 설정, 실제 앱 백업 구성 및 보안 구현에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 별도의 온라인 메모 동기화 또는 원격 복구 서비스가 제공된다고 보장하지 않습니다.</p>
+
+<p>보안 관련 데이터와 메모가 동일하게 복원되지 않는 경우 기존 메모에 접근하지 못할 수 있습니다.</p>
+</section>
+
+<section id="ko-4">
+<h2>4. 광고</h2>
+
+<h3>4.1 최신 광고 구성</h3>
+
+<p>본 앱은 무료 서비스 운영과 지속적인 유지 관리를 위해 Unity LevelPlay와 Meta Audience Network를 이용하는 광고 구성을 사용하도록 설계되었습니다.</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>광고 미디에이션, 광고 요청 및 관리, 일반적인 광고 성과 측정과 부정행위 방지를 지원하는 플랫폼입니다.</p>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity 개인정보 보호 FAQ</a></li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>최신 광고 구성에서 사용하는 단독 광고 제공 네트워크로 광고 제공, 성과 측정, 보안 및 부정행위 방지를 지원합니다.</p>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta 개인정보처리방침</a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+  </ul>
+</div>
+
+<p>최신 광고 구성에서는 Google AdMob, Google Mobile Ads SDK, Unity Ads, ironSource Ads, Unity AdQuality, AppLovin 및 Pangle을 광고 제공에 사용하지 않는 것을 기준으로 합니다.</p>
+
+<h3>4.2 광고 유형</h3>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면광고</li>
+</ul>
+
+<p>최신 광고 구성에서는 다음 광고 기능을 제공하지 않습니다.</p>
+
+<ul>
+  <li>보상형 광고</li>
+  <li>광고 시청을 통한 기능 해금</li>
+  <li>광고 시청을 통한 일시적인 광고 면제</li>
+  <li>개발자 응원 목적의 광고 시청</li>
+  <li>앱 종료를 조건으로 하는 전면광고</li>
+</ul>
+
+<p>개발자의 다른 앱이나 웹툴을 홍보하기 위한 별도의 교차 홍보 기능도 포함하지 않는 것을 기준으로 합니다.</p>
+
+<h3>4.3 전면광고 표시 간격</h3>
+
+<div class="notice">
+  <strong>전면광고 최소 표시 간격</strong>
+  <ul>
+    <li>최소 표시 간격: 3분(180초)</li>
+    <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+    <li>앱 종료 및 미사용 중에도 표시 간격이 경과하도록 설계되었습니다.</li>
+    <li>앱 재실행만으로 남은 표시 간격이 초기화되지 않도록 설계되었습니다.</li>
+    <li>광고 표시 실패는 실제 광고 표시와 구분합니다.</li>
+    <li>표시 간격이 경과하더라도 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</li>
+  </ul>
+</div>
+
+<p>전면광고는 앱의 자연스러운 기능 전환 시점에 광고 표시 조건이 충족되는 경우 제공될 수 있습니다.</p>
+
+<p>PIN 인증, 잠금 기능 및 메모 작성 작업이 불필요하게 방해되지 않도록 광고 표시 시점을 관리하는 것을 원칙으로 합니다.</p>
+
+<p>광고 시청은 앱 잠금을 해제하거나 PIN 인증을 우회하기 위한 수단으로 사용하지 않습니다.</p>
+
+<h3>4.4 광고 관련 정보 처리</h3>
+
+<p>Unity LevelPlay, Meta Audience Network 및 관련 광고 기술 제공업체는 다음과 같은 정보를 처리할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="광고 정보 처리 항목">
+<table>
+<thead>
+<tr><th scope="col">정보 유형</th><th scope="col">정보 예시</th><th scope="col">처리 목적</th></tr>
+</thead>
+<tbody>
+<tr><td>식별자</td><td>Android 광고 ID 및 허용된 기기 식별자</td><td>광고 제공 및 측정</td></tr>
+<tr><td>네트워크 정보</td><td>IP 주소 및 연결 상태</td><td>광고 제공 및 보안</td></tr>
+<tr><td>대략적인 위치</td><td>IP 주소로 추정되는 지역</td><td>서비스 운영</td></tr>
+<tr><td>기기 정보</td><td>모델, 제조사, 운영체제 및 언어</td><td>호환성 및 운영</td></tr>
+<tr><td>앱 정보</td><td>앱 식별자, 버전 및 SDK 정보</td><td>광고 서비스 운영</td></tr>
+<tr><td>광고 상호작용</td><td>광고 요청, 노출 및 클릭</td><td>광고 성과 측정</td></tr>
+<tr><td>기술적 이용 정보</td><td>SDK 관련 이벤트 및 앱 활동</td><td>서비스 운영</td></tr>
+<tr><td>진단 정보</td><td>오류, 충돌 및 성능 정보</td><td>안정성 유지</td></tr>
+<tr><td>보안 정보</td><td>무효 트래픽 및 부정행위 관련 정보</td><td>부정행위 방지</td></tr>
+<tr><td>개인정보 보호 선택</td><td>해당하는 경우 동의 및 처리 제한 상태</td><td>이용자 선택 반영</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>실제 처리되는 정보는 SDK 버전, 광고 서비스 구성, 이용 지역, 기기 설정, 개인정보 보호 선택 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>광고 SDK에서 처리하는 앱 식별 정보는 해당 이용자가 보안 메모 앱을 사용한다는 사실을 나타낼 수 있습니다. 이는 메모 내용이나 PIN 정보를 직접 제공하는 것과 구분됩니다.</p>
+
+<h3>4.5 메모 및 보안 정보와 광고 정보의 분리</h3>
+
+<div class="notice">
+  <strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+  <ul>
+    <li>메모 제목 및 본문</li>
+    <li>개인 메모 기록 및 저장된 콘텐츠</li>
+    <li>일반 PIN 및 가짜 PIN 입력값</li>
+    <li>PIN 확인 및 인증에 사용되는 보안 관련 데이터</li>
+    <li>암호화 키 및 관련 보안 자료가 사용되는 경우 해당 정보</li>
+    <li>잠금 및 자동 잠금 관련 세부 설정</li>
+    <li>가짜 PIN 모드의 사용 상태 및 표시되는 콘텐츠</li>
+    <li>메모에 포함된 개인정보 및 민감정보</li>
+    <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+  </ul>
+  <p>개발자는 이러한 정보를 광고 타기팅, 마케팅, 사용자 추적, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+</div>
+
+<p>개발자는 일반적인 집계 광고 성과 및 수익 보고서를 확인할 수 있으나 이를 개별 메모, PIN 사용 정보, 보안 설정 또는 이용자 연령 정보와 결합하여 분석하지 않습니다.</p>
+
+<h3>4.6 광고 개인화 및 이용자 선택</h3>
+
+<p>광고 서비스는 이용 지역, 기기 설정, 서비스 구성, 개인정보 보호 선택 및 관련 법령에 따라 맞춤형 또는 비맞춤형 광고를 제공할 수 있습니다.</p>
+
+<p>이용자는 Android 개인정보 보호 설정에서 지원되는 광고 ID 재설정, 삭제 및 광고 관련 개인정보 보호 설정을 관리할 수 있습니다.</p>
+
+<p>앱 또는 광고 서비스에서 추가적인 개인정보 보호 선택 수단을 제공하는 경우 해당 수단을 이용할 수 있습니다.</p>
+
+<p>광고 개인화를 제한하거나 광고 ID를 삭제하더라도 모든 광고 또는 모든 기술 정보 처리가 중단되는 것은 아닙니다.</p>
+
+<p>관련 법령에서 사전 동의, 동의 철회, 거부 또는 처리 제한 수단을 요구하는 경우 해당 요구사항과 이용자의 선택을 존중해야 합니다.</p>
+
+<p>앱 설치, 개인정보처리방침 열람 또는 성인 여부 확인만으로 별도로 요구되는 광고 관련 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+
+<h3>4.7 광고 제한 시 기본 기능 유지</h3>
+
+<p>광고가 제공되지 않거나 광고 요청에 실패하거나 연령 관련 보호 조치에 의해 광고가 제한되는 경우에도 기본적인 메모 작성, 수정, 저장, 조회 및 지원되는 잠금 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+
+<p>다만 관계 법령 및 플랫폼 이용 요건에 따른 제한은 별도로 적용될 수 있습니다.</p>
+
+<h3>4.8 이전 앱 버전</h3>
+
+<p>이전 앱 버전에서는 Google AdMob 또는 기타 광고 서비스를 이용하여 광고를 제공하였을 수 있습니다.</p>
+
+<p>이전 버전을 계속 이용하는 경우 해당 버전에 포함된 광고 서비스의 개인정보 처리 방식이 적용될 수 있습니다.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener noreferrer">Google 서비스 사용 앱 및 사이트의 정보 처리 안내</a></li>
+</ul>
+</section>
+
+<section id="ko-5">
+<h2>5. 권한</h2>
+
+<p>본 앱은 지원되는 앱 기능과 광고 서비스 제공을 위해 필요한 Android 권한 또는 시스템 기능을 이용할 수 있습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="권한 및 사용 목적">
+<table>
+<thead>
+<tr><th scope="col">권한 또는 시스템 기능</th><th scope="col">이용 목적</th></tr>
+</thead>
+<tbody>
+<tr><td>인터넷 접근</td><td>광고 제공 및 필요한 플랫폼 통신</td></tr>
+<tr><td>네트워크 상태</td><td>네트워크 연결 상태 확인</td></tr>
+<tr><td>광고 ID</td><td>허용되는 광고 제공 및 측정</td></tr>
+<tr><td>앱 전용 저장공간</td><td>메모, 보안 관련 정보 및 환경설정 저장</td></tr>
+<tr><td>Android 보안 기능</td><td>지원되는 앱 접근 보호 기능</td></tr>
+<tr><td>Google Play 플랫폼 기능</td><td>앱 배포 및 연령 관련 보호 조치</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>위 항목은 사용될 수 있는 권한 및 시스템 기능의 예시이며 실제 포함 여부는 설치된 앱 버전, Android 버전 및 SDK 구성에 따라 달라질 수 있습니다.</p>
+
+<p>기본적인 메모 작성 및 PIN 잠금 기능은 연락처, 통화기록, 문자메시지, 마이크, 카메라 또는 정확한 GPS 위치정보 접근을 필요로 하지 않습니다.</p>
+
+<p>앱은 이용자가 요청한 기능과 무관한 목적으로 다른 앱의 개인 데이터 또는 기기의 개인 파일을 탐색하거나 수집하지 않도록 설계되었습니다.</p>
+
+<p>이용자는 Android 설정에서 지원되는 권한을 관리할 수 있으며 필요한 권한을 거부하면 관련 기능이 제한될 수 있습니다.</p>
+</section>
+
+<section id="ko-6">
+<h2>6. 제3자 서비스</h2>
+
+<p>최신 앱 구성은 다음 제3자 서비스 및 플랫폼 기능을 이용하도록 설계되었습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="제3자 서비스">
+<table>
+<thead>
+<tr><th scope="col">서비스</th><th scope="col">이용 목적</th></tr>
+</thead>
+<tbody>
+<tr><td>Unity LevelPlay</td><td>광고 미디에이션 및 광고 관리</td></tr>
+<tr><td>Meta Audience Network</td><td>배너 및 전면광고 제공</td></tr>
+<tr><td>Google Play 및 Android</td><td>앱 배포 및 필요한 플랫폼 기능 제공</td></tr>
+<tr><td>Google Play Age Signals API</td><td>법령 준수 및 연령에 적합한 이용 환경 제공</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>관련 서비스는 각자의 개인정보처리방침 및 적용 법령에 따라 정보를 처리할 수 있습니다.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></li>
+</ul>
+
+<p>향후 별도의 분석 또는 오류 보고 서비스가 추가되는 경우 실제 처리 정보와 이용 목적을 검토하고 필요한 개인정보처리방침 및 Google Play 데이터 보안 정보를 갱신합니다.</p>
+
+<p>별도의 분석 서비스가 향후 추가될 수 있다는 설명은 현재 해당 서비스가 적용되어 있다는 의미가 아닙니다.</p>
+
+<p>Google Play Age Signals 정보는 별도의 분석 서비스가 추가되더라도 일반적인 분석이나 상업적 목적에 사용하지 않습니다.</p>
+</section>
+
+<section id="ko-7">
+<h2>7. 이용자 콘텐츠 및 책임</h2>
+
+<p>이용자는 앱에 직접 작성하거나 저장하는 메모, 텍스트 및 기타 콘텐츠를 적절하게 관리해야 합니다.</p>
+
+<p>개발자는 이용자가 작성한 메모 콘텐츠에 대한 소유권을 주장하지 않습니다.</p>
+
+<p>이용자는 다른 사람의 개인정보나 업무상 기밀정보를 저장하는 경우 필요한 권한과 적법한 처리 근거를 확보해야 합니다.</p>
+
+<p>이용자는 불법적이거나 타인의 권리를 침해하는 목적으로 앱을 사용해서는 안 됩니다.</p>
+
+<div class="warning">
+  <strong>민감한 정보 저장 관련 주의사항</strong>
+  <p>금융기관 비밀번호, 복구용 시드 문구, 인증번호, 개인 암호화 키, 국가 식별번호 및 업무상 중요 기밀정보는 일반적인 메모 앱보다 해당 목적에 적합한 전문 보안 도구에 보관하는 것을 권장합니다.</p>
+  <p>PIN 잠금 기능만으로 저장된 모든 정보가 암호화되거나 전문적인 보안 기준을 충족한다고 가정해서는 안 됩니다.</p>
+</div>
+
+<p>이용자가 메모 내용을 직접 복사하거나 화면을 캡처하거나 외부 서비스에 공유하는 경우 해당 사본은 앱의 잠금 기능에 의해 보호되지 않을 수 있습니다.</p>
+</section>
+
+<section id="ko-8">
+<h2>8. 저작권 및 지식재산권</h2>
+
+<p>앱의 독창적인 프로그램 코드, 사용자 인터페이스, 디자인, 문구, 아이콘 및 개발자가 직접 제작한 콘텐츠에 관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.</p>
+
+<p>개발자는 이용자가 작성한 메모, 텍스트 및 개인 기록 자체에 대한 소유권을 주장하지 않습니다.</p>
+
+<p>이용자 콘텐츠에 관한 권리는 해당 이용자 또는 정당한 권리자에게 귀속되며 관계 법령에 따라 보호됩니다.</p>
+
+<p>이용자는 앱을 통해 작성, 저장, 복사 또는 관리하는 콘텐츠가 제3자의 저작권, 상표권, 개인정보권, 초상권 및 기타 법적 권리를 침해하지 않도록 해야 합니다.</p>
+
+<p>관계 법령에서 허용하는 경우를 제외하고 보호되는 앱 코드나 디자인을 무단 복제, 수정, 배포, 판매하거나 상업적으로 악용해서는 안 됩니다.</p>
+
+<p>Google, Google Play, Android, Unity, Unity LevelPlay, Meta 및 Meta Audience Network의 명칭과 상표는 각 정당한 권리자에게 귀속됩니다.</p>
+
+<p>별도의 명시가 없는 한 제3자 명칭의 사용은 공식 제휴, 후원 또는 보안 인증을 의미하지 않습니다.</p>
+</section>
+
+<section id="ko-9">
+<h2>9. 데이터 공유 및 개인정보 국외 처리</h2>
+
+<h3>9.1 이용자 메모 및 보안 정보 제공 제한</h3>
+
+<p>개발자는 이용자가 작성한 메모, PIN 관련 정보, 보안 설정 및 개인 기록을 판매하거나 임대하지 않습니다.</p>
+
+<p>이러한 정보를 광고주, 보험회사, 금융기관, 데이터 중개업체 또는 기타 외부 사업자에게 상업적인 목적으로 직접 제공하지 않습니다.</p>
+
+<h3>9.2 제3자 정보 처리</h3>
+
+<p>다음과 같은 경우 관계 법령에서 허용하는 범위에서 정보가 처리되거나 제공될 수 있습니다.</p>
+
+<ul>
+  <li>이용자가 직접 메모를 복사하거나 외부에 공유하는 경우</li>
+  <li>광고 및 플랫폼 서비스가 본 방침에 설명된 기술 정보를 처리하는 경우</li>
+  <li>관계 법령 또는 적법한 절차에 따라 개발자가 실제 보유하는 정보의 제공이 요구되는 경우</li>
+  <li>보안 사고 또는 법적 분쟁에 대응하기 위해 적법한 정보 처리가 필요한 경우</li>
+</ul>
+
+<p>개발자는 이용자의 기기에만 저장되어 개발자가 보유하지 않는 메모를 임의로 원격 조회하거나 제공할 수 없습니다.</p>
+
+<p>일부 관할 지역에서는 광고 식별자 등의 제공이 법률상 개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며 관련 거부권이 적용될 수 있습니다.</p>
+
+<p>Google Play Age Signals 정보에는 제10조에서 설명하는 별도의 목적 제한 및 제공 제한이 적용됩니다.</p>
+
+<h3>9.3 개인정보 국외 처리</h3>
+
+<p>Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는 서비스 제공에 필요한 기술 정보를 이용자의 거주 국가 또는 지역 외부에서 처리하거나 보관할 수 있습니다.</p>
+
+<p>해당 정보에는 광고 식별자, IP 주소, 기기 정보, 앱 식별 정보, 광고 상호작용 및 진단 정보 등이 포함될 수 있습니다.</p>
+
+<p>구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는 실제 서비스 구성과 각 제공업체의 개인정보 보호 자료에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 이용자의 메모, PIN, 가짜 PIN 관련 정보, 보안 설정 및 Google Play Age Signals 정보를 자체 서버에 저장하기 위해 국외로 전송하지 않습니다.</p>
+
+<p>이용자가 외부 서비스에 메모 사본을 직접 저장하거나 공유하는 경우 해당 서비스가 정보를 국외 처리할 수 있습니다.</p>
+
+<p>관련 법령에서 국외 이전에 관한 구체적인 고지, 동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.</p>
+
+<h3>9.4 외부 링크</h3>
+
+<p>광고, 개인정보 보호 자료 및 필요한 플랫폼 관련 링크를 통해 외부 웹사이트나 애플리케이션으로 이동할 수 있습니다.</p>
+
+<p>독립적인 외부 서비스에는 각 제공업체의 개인정보처리방침, 이용약관 및 보안 정책이 적용됩니다.</p>
+
+<p>외부 광고의 표시는 개발자의 공식 상품 추천, 안전성 인증 또는 공식 제휴를 의미하지 않습니다.</p>
+
+<p>개발자가 독립적인 외부 서비스의 처리 방식을 직접 통제하지 않는다는 사실은 관계 법령상 개발자의 개인정보 보호 의무를 배제하지 않습니다.</p>
+</section>
+
+<section id="ko-10">
+<h2>10. 아동 개인정보 및 연령 관련 보호 조치</h2>
+
+<h3>10.1 앱의 이용 대상</h3>
+
+<p>본 앱은 일반 이용자를 위한 개인 메모 관리 도구이며 아동을 특별히 대상으로 설계되지 않았습니다.</p>
+
+<p>다만 실제 대상 이용자층, 콘텐츠 등급, 배포 지역, Google Play 정책 및 관계 법령에 따라 추가적인 아동 개인정보 보호 요건이 적용될 수 있습니다.</p>
+
+<p>부모 또는 법정대리인은 아동이 불필요한 개인정보나 민감한 정보를 메모에 저장하거나 외부에 공유하지 않도록 지도하시기 바랍니다.</p>
+
+<h3>10.2 Google Play Age Signals API</h3>
+
+<p>앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.</p>
+
+<p>Google Play를 통해 제공받는 연령대, 연령 관련 상태 및 관련 신호는 해당 목적에 필요한 범위에서 기기 내부에서 처리합니다.</p>
+
+<p>연령 신호의 제공 여부 및 내용은 이용 지역, Google Play 계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 연령 확인을 위해 이용자의 정확한 생년월일, 주민등록번호, 정부 발급 신분증 또는 신분증 사진을 직접 요구하지 않습니다.</p>
+
+<p>메모 내용, PIN 및 보안 설정은 실제 이용자의 연령이나 신원을 확인하기 위한 자료로 사용하지 않습니다.</p>
+
+<h3>10.3 연령 관련 보호 조치</h3>
+
+<p>앱은 관계 법령 및 Google Play 요구사항에서 허용하는 범위에서 이용자가 만 18세 미만으로 확인되거나 필요한 연령 확인을 완료할 수 없는 경우 다음 동작을 제한하도록 설계되었습니다.</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>연령 확인이 진행 중이거나 필요한 연령 신호를 받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도 필요한 보호 조치를 유지하도록 설계되었습니다.</p>
+
+<p>이용자가 연령 확인을 나중에 진행하기로 선택하는 경우에도 필요한 보호 조치를 계속 적용할 수 있습니다.</p>
+
+<p>별도의 성인 여부 자체 확인 절차가 지원되는 경우 관계 법령 및 플랫폼 요구사항에서 허용하는 범위에서만 이용할 수 있으며 법적으로 요구되는 연령 검증 또는 보호자 승인을 대체하지 않습니다.</p>
+
+<p>연령 확인이 요구되지 않는 이용 환경에서도 적용 법령, 플랫폼 요구사항 및 앱의 보호 설정에 따라 필요한 보호 조치를 적용합니다.</p>
+
+<p>이러한 제한은 앱 코드에서 직접 수행하는 광고 SDK 초기화, 광고 요청 및 표시를 제한하기 위한 것입니다. SDK 자체 초기화 및 내부 네트워크 통신 여부는 실제 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.</p>
+
+<div class="notice">
+  <strong>광고 제한 시 메모 및 보안 기능 유지</strong>
+  <p>광고가 제공되지 않거나 제한되는 경우에도 관계 법령 및 플랫폼 이용 요건에서 허용하는 범위에서 다음 기능을 계속 이용할 수 있도록 설계되었습니다.</p>
+  <ul>
+    <li>개인 메모 작성 및 수정</li>
+    <li>기존 메모 저장 및 조회</li>
+    <li>지원되는 PIN 잠금 기능</li>
+    <li>지원되는 자동 잠금 기능</li>
+    <li>지원되는 가짜 PIN 모드</li>
+    <li>언어, 테마 및 환경설정 관리</li>
+  </ul>
+</div>
+
+<h3>10.4 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals 정보 처리 원칙</strong>
+  <p>개발자는 Google Play Age Signals API를 통해 제공받은 연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을 위한 목적으로만 처리하며, 그 밖의 목적으로 사용하지 않습니다.</p>
+  <p>연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준 또는 수익화 최적화 자료로 사용하지 않습니다.</p>
+  <p>연령 관련 보호 조치는 관계 법령 및 Google Play의 적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.</p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤형 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 사용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 빈도, 배치 또는 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 메모 또는 보안 관련 기록과 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원 또는 보호자 권한을 증명하는 수단으로 사용하지 않습니다.</li>
+</ul>
+
+<h3>10.5 연령 정보와 보안 기능의 분리</h3>
+
+<div class="notice">
+  <strong>연령 확인과 앱 잠금 인증은 별개의 절차입니다.</strong>
+  <p>Google Play Age Signals 정보는 실제 이용자의 연령 관련 보호 조치를 위해 처리되며 PIN 또는 메모 접근 권한을 대신하는 인증 수단이 아닙니다.</p>
+</div>
+
+<ul>
+  <li>연령 정보를 PIN 생성 또는 가짜 PIN 생성에 사용하지 않습니다.</li>
+  <li>연령 정보를 암호화 키 또는 보안 인증 자료의 생성에 사용하지 않습니다.</li>
+  <li>성인 여부 확인만으로 기존 PIN 잠금을 해제하지 않습니다.</li>
+  <li>연령 확인 상태를 변경하여 메모 접근 보호를 우회하도록 설계하지 않습니다.</li>
+  <li>메모에 포함된 생년월일이나 개인 기록을 실제 이용자의 연령 확인에 사용하지 않습니다.</li>
+  <li>연령 정보에 따라 저장된 메모 내용을 상업적으로 변경하거나 조작하지 않습니다.</li>
+</ul>
+
+<h3>10.6 부모 및 법정대리인의 권리</h3>
+
+<p>부모 또는 법정대리인은 Android 및 Google Play에서 지원하는 보호자 설정을 이용할 수 있습니다.</p>
+
+<p>아동의 개인정보가 부적절하게 처리되었다고 판단하는 경우 제14조의 개발자 연락처를 통해 문의할 수 있습니다.</p>
+
+<p>개발자는 필요한 경우 적법한 권한 확인을 거쳐 관계 법령에 따른 보호 및 삭제 조치를 검토합니다.</p>
+
+<p>개발자가 이용자의 기기에만 저장된 메모를 원격으로 삭제할 수 없는 경우 이용자가 직접 삭제할 수 있는 방법을 안내할 수 있습니다.</p>
+
+<p>Google Play 가족 정책이 적용되는 경우 광고 SDK, 광고 콘텐츠, 개인정보 처리 및 보호자 관련 요구사항을 별도로 충족해야 합니다. 연령 관련 보호 조치만으로 모든 가족 정책 요건이 충족되는 것은 아닙니다.</p>
+
+<p>관련 자료:
+<a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API 공식 문서</a></p>
+</section>
+
+<section id="ko-11">
+<h2>11. 보안</h2>
+
+<h3>11.1 데이터 보호</h3>
+
+<p>개발자는 불필요한 정보 접근 및 처리를 최소화하고 이용자의 메모와 보안 관련 정보를 보호하기 위해 합리적인 기술적·관리적 보호 조치를 적용하도록 노력합니다.</p>
+
+<p>다만 인터넷 통신, 모바일 기기, 운영체제 및 전자적 저장 방식은 절대적인 보안을 보장할 수 없습니다.</p>
+
+<p>기기 내부에 데이터가 저장된다는 사실만으로 모든 메모에 별도의 파일 또는 데이터베이스 암호화가 적용되었다고 판단해서는 안 됩니다.</p>
+
+<h3>11.2 PIN 잠금과 데이터 암호화의 구분</h3>
+
+<p>PIN 잠금은 앱 화면 및 지원되는 기능에 대한 접근을 제한하기 위한 보안 기능입니다.</p>
+
+<p>저장 데이터 암호화는 저장된 데이터를 별도의 암호화 처리로 보호하는 기술이며 앱 접근 잠금과는 구분됩니다.</p>
+
+<p>실제 보안 수준은 앱 구현, 운영체제의 보안 기능, 기기 설정 및 이용 환경에 따라 달라질 수 있습니다.</p>
+
+<p>개발자는 본 개인정보처리방침만으로 특정 암호화 알고리즘, 군사급 보안, 기업용 보안 인증 또는 모든 형태의 무단 접근 방지를 보장하지 않습니다.</p>
+
+<h3>11.3 PIN 분실 및 복구</h3>
+
+<p>이용자는 자신의 PIN 및 지원되는 보안 설정을 안전하게 관리해야 합니다.</p>
+
+<p>개발자가 이용자의 PIN이나 메모를 별도의 서버에 보관하지 않는 구조에서는 분실한 PIN을 원격으로 확인하거나 복구할 수 없을 수 있습니다.</p>
+
+<p>PIN 초기화 또는 접근 복구 기능의 제공 여부는 설치된 앱 버전의 실제 기능에 따라 달라질 수 있습니다.</p>
+
+<p>앱 데이터 초기화를 통한 접근 복구 시 기존 메모와 보안 관련 정보가 삭제될 수 있습니다.</p>
+
+<div class="warning">
+  <strong>PIN 관리 및 데이터 보호 안내</strong>
+  <ul>
+    <li>쉽게 추측할 수 있는 PIN을 사용하지 않도록 주의하시기 바랍니다.</li>
+    <li>일반 PIN과 가짜 PIN을 타인에게 공유하지 마시기 바랍니다.</li>
+    <li>PIN을 다른 서비스의 중요한 비밀번호와 동일하게 설정하지 않는 것을 권장합니다.</li>
+    <li>기기의 화면 잠금 기능을 함께 이용하시기 바랍니다.</li>
+    <li>앱과 운영체제를 최신 상태로 유지하시기 바랍니다.</li>
+    <li>중요한 정보는 적절한 보안 수단을 이용하여 별도로 보관하시기 바랍니다.</li>
+  </ul>
+</div>
+
+<h3>11.4 화면 캡처, 클립보드 및 외부 복사</h3>
+
+<p>이용자가 메모를 직접 복사하는 경우 운영체제의 클립보드 또는 다른 애플리케이션에 메모 내용이 남을 수 있습니다.</p>
+
+<p>화면 캡처, 화면 녹화 및 최근 실행 앱 화면을 통한 정보 노출 가능성은 운영체제와 실제 앱의 화면 보호 구현에 따라 달라질 수 있습니다.</p>
+
+<p>본 개인정보처리방침은 모든 화면 캡처, 화면 녹화, 클립보드 접근 또는 외부 복사를 완전히 차단한다고 보장하지 않습니다.</p>
+
+<p>외부에 복사하거나 공유한 메모 사본에는 본 앱의 PIN 잠금이나 자동 잠금 기능이 적용되지 않을 수 있습니다.</p>
+
+<h3>11.5 보안 기능의 한계</h3>
+
+<p>루팅된 기기, 악성 소프트웨어에 감염된 기기, 운영체제 보안 취약점, 물리적 기기 접근 또는 외부 백업 등을 통해 데이터가 노출될 수 있습니다.</p>
+
+<p>가짜 PIN 및 자동 잠금 기능은 모든 상황에서 데이터의 존재나 내용을 숨기거나 기기 분석을 방지한다고 보장하지 않습니다.</p>
+
+<p>기기 고장, 저장소 손상, 앱 데이터 초기화, 앱 제거 또는 운영체제 변경 등으로 인해 기존 메모가 손실될 수 있습니다.</p>
+
+<p>손해에 관한 책임은 적용 법령 및 구체적인 발생 원인에 따라 판단됩니다.</p>
+
+<p>본 개인정보처리방침은 관계 법령상 제한하거나 배제할 수 없는 개발자의 책임, 개인정보 보호 의무, 소비자 보호 및 이용자의 권리를 제한하거나 배제하지 않습니다.</p>
+</section>
+
+<section id="ko-12">
+<h2>12. 데이터 삭제 및 이용자 권리</h2>
+
+<h3>12.1 로컬 데이터 삭제</h3>
+
+<p>이용자는 다음 방법을 이용하여 메모 및 앱 데이터를 관리하거나 삭제할 수 있습니다.</p>
+
+<ul>
+  <li>앱에서 지원하는 메모 개별 삭제 기능</li>
+  <li>지원되는 기록 및 환경설정 관리 기능</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>캐시 삭제만으로 모든 메모, PIN 관련 정보 및 환경설정이 삭제되는 것은 아닙니다.</p>
+
+<p>앱 데이터를 삭제하거나 앱을 제거하면 일반적으로 앱 전용 로컬 데이터가 삭제됩니다.</p>
+
+<p>다만 Android 백업 설정, 기기 이전 기능 및 실제 앱 백업 구성에 따라 일부 데이터가 복원될 수 있습니다.</p>
+
+<p>삭제된 데이터는 복구되지 않을 수 있으며 일반적인 파일 또는 앱 데이터 삭제가 모든 형태의 전문적인 데이터 복구를 방지하는 안전한 완전 삭제를 의미하지는 않습니다.</p>
+
+<h3>12.2 외부에 저장한 데이터</h3>
+
+<p>이용자가 외부에 별도로 복사한 메모, 화면 캡처, 백업 파일, 클립보드 기록 및 다른 앱에 공유한 사본은 앱을 제거한 이후에도 남아 있을 수 있습니다.</p>
+
+<p>이러한 데이터는 해당 기기 기능 또는 외부 서비스를 통해 별도로 관리하고 삭제해야 할 수 있습니다.</p>
+
+<h3>12.3 회원계정 및 원격 삭제</h3>
+
+<p>본 앱은 별도의 개발자 운영 회원계정 시스템을 제공하지 않으므로 개발자에게 별도로 삭제를 요청해야 하는 독립적인 앱 계정은 존재하지 않습니다.</p>
+
+<p>개발자는 이용자의 기기에만 저장된 메모, PIN 및 보안 관련 정보를 원격으로 조회, 수정, 복구 또는 삭제할 수 없습니다.</p>
+
+<h3>12.4 제3자 데이터 보관 및 삭제</h3>
+
+<p>Unity, Meta, Google 및 기타 제3자 서비스가 처리하는 정보의 보관 기간과 삭제 절차는 각 제공업체의 개인정보처리방침 및 적용 법령에 따릅니다.</p>
+
+<p>앱 데이터를 삭제하거나 앱을 제거하더라도 제3자 서비스가 이전에 처리하거나 보관한 정보가 자동으로 삭제되는 것은 아닙니다.</p>
+
+<p>연령 관련 정보는 법령 준수 및 연령에 적합한 보호 조치에 필요한 범위와 기간으로 제한하여 처리합니다.</p>
+
+<h3>12.5 이용자의 개인정보 보호 권리</h3>
+
+<p>이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>개발자가 실제로 처리하거나 보유하는 개인정보에 관한 권리 행사는 제14조에 명시된 연락처를 이용하시기 바랍니다.</p>
+
+<p>Unity, Meta, Google 및 기타 제3자가 독립적으로 관리하는 정보에 대해서는 해당 제공업체의 개인정보 보호 요청 절차도 이용할 수 있습니다.</p>
+</section>
+
+<section id="ko-13">
+<h2>13. 개인정보처리방침 변경</h2>
+
+<p>본 개인정보처리방침은 다음 사항의 변경을 반영하기 위해 개정될 수 있습니다.</p>
+
+<ul>
+  <li>메모 작성 및 관리 기능</li>
+  <li>PIN, 자동 잠금 및 가짜 PIN 관련 기능</li>
+  <li>로컬 저장 및 데이터 보호 방식</li>
+  <li>데이터 보관, 백업 및 삭제 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리 방식</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>기기 권한 및 제3자 서비스 구성</li>
+  <li>관계 법령 및 Google Play 정책</li>
+</ul>
+
+<p>개정된 개인정보처리방침은 본 페이지에 게시하며 최종 수정일을 갱신합니다.</p>
+
+<p>관계 법령에서 요구하는 경우 중요한 변경사항에 대한 별도의 안내 또는 동의 절차를 제공합니다.</p>
+
+<p>앱을 계속 이용한다는 사실만으로 관계 법령상 별도로 요구되는 개인정보 처리 동의가 충족되는 것은 아닙니다.</p>
+
+<p>Google Play 데이터 보안 공개 내용은 실제 앱의 개인정보 처리 방식, 보안 구현, 앱 권한 및 SDK 구성과 일치하도록 검토하고 갱신합니다.</p>
+
+<div class="service-box">
+  <strong>개정 이력</strong>
+  <p>이전 수정일: 2026년 4월 29일</p>
+  <p><strong>최종 수정일: 2026년 12월 14일</strong></p>
+  <p>본 개정에서는 Unity LevelPlay 및 Meta Audience Network 광고 구성으로의 전환 기준, 광고 표시 간격, Google Play Age Signals API, 메모 및 PIN 관련 정보 보호, 가짜 PIN 모드, 데이터 보안의 한계, 개인정보 국외 처리 및 이용자 권리를 반영했습니다.</p>
+</div>
+</section>
+
+<section id="ko-14">
+<h2>14. 개발자 정보 및 문의</h2>
+
+<div class="service-box">
+  <p><strong>개발자명:</strong> JCraft Studio</p>
+  <p><strong>앱명:</strong> Secure Notes</p>
+  <p><strong>플랫폼:</strong> Google Play (Android)</p>
+  <p><strong>문의처:</strong> Google Play 스토어 해당 앱의 공식 등록정보 또는 JCraft Studio 개발자 프로필에 표시된 연락처 및 앱 지원 항목</p>
+</div>
+
+<p>개인정보 처리, 데이터 삭제, 이용자 권리 행사 및 앱 이용 관련 문의는 Google Play에 공개된 개발자 연락처를 통해 제출할 수 있습니다.</p>
+
+<p>이용자가 문의 과정에서 자발적으로 제공하는 연락처, 문의 내용 및 첨부파일은 문의 대응과 관계 법령상 의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.</p>
+
+<p>문의 과정에서 제공된 메모 또는 개인정보를 광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에 사용하지 않습니다.</p>
+
+<p>문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는 법령상 보존 의무가 있는 경우를 제외하고 적절하게 삭제합니다.</p>
+
+<div class="warning">
+  <strong>문의 시 보안 정보 보호</strong>
+  <p>기술적인 오류를 문의할 때에는 앱 버전, 기기 모델, Android 버전 및 오류 내용을 제공하시기 바랍니다.</p>
+  <p>실제 PIN, 가짜 PIN, 비밀번호, 암호화 키, 개인 메모 내용, 금융정보 또는 기타 민감한 정보를 개발자에게 보내지 마시기 바랍니다.</p>
+  <p>가능한 경우 가상의 테스트용 메모 또는 개인정보가 제거된 스크린샷을 이용하시기 바랍니다.</p>
+</div>
+
+<h3>14.1 개인정보처리방침 웹페이지</h3>
+
+<p>본 웹페이지는 브라우저 언어 설정 및 URL 언어 선택값을 이용하여 한국어 또는 영어 개인정보처리방침을 표시합니다.</p>
+
+<p>본 HTML 자체에는 광고 스크립트, 방문자 추적용 분석 스크립트, 추적용 쿠키 또는 브라우저 로컬 저장소를 사용하는 코드가 포함되어 있지 않습니다.</p>
+
+<p>호스팅 서비스는 웹페이지 제공 및 보안을 위해 IP 주소, 접속 시각 및 요청 관련 기술 정보를 독립적으로 처리할 수 있습니다.</p>
+
+<h3>14.2 적용 법령 및 언어</h3>
+
+<p>본 개인정보처리방침은 대한민국의 관련 법령을 기본으로 해석하며 앱이 제공되는 국가 및 이용자의 거주 지역에서 강제적으로 적용되는 개인정보 보호법과 소비자 보호법이 적용될 수 있습니다.</p>
+
+<p>본 개인정보처리방침은 한국어와 영어로 제공되며 두 언어 버전은 동일한 정보 처리 방식을 설명하기 위한 것입니다.</p>
+
+<p>관계 법령에서 특정 언어 버전이 우선하도록 요구하는 경우 해당 요건이 적용됩니다. 언어의 차이가 이용자의 법적 권리를 제한하지 않습니다.</p>
+
+<p class="updated">
+  이전 수정일: 2026-04-29<br>
+  최종 수정일: 2026-12-14
+</p>
+
+<a class="top-link" href="#top">페이지 위로 이동</a>
+</section>
+
+</article>
+
+<!-- ==================== ENGLISH ==================== -->
+
+<article class="policy" id="en" lang="en">
+
+<h2>Privacy Summary</h2>
+
+<p>This Privacy Policy applies to the mobile application <strong>Secure Notes</strong> (the "App"), independently developed and operated by JCraft Studio (the "Developer," "we," "us," or "our").</p>
+
+<div class="notice">
+  <strong>Privacy Protection Principles</strong>
+  <ul>
+    <li>No separate account registration or login is required.</li>
+    <li>User-created notes are generally processed and stored locally.</li>
+    <li>Note contents, PINs, and security settings are not automatically transmitted to Developer-operated servers.</li>
+    <li>Note contents and security information are not used for advertising targeting or AI model training.</li>
+    <li>The intended current advertising configuration uses Meta Audience Network as its sole advertising network through Unity LevelPlay.</li>
+    <li>Banner and interstitial advertisements are used. Rewarded advertisements are not provided.</li>
+    <li>Interstitial advertisements are designed to have a minimum three-minute display interval.</li>
+    <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+  </ul>
+</div>
+
+<div class="warning">
+  <strong>Important Security Notice</strong>
+  <p>PIN locks, automatic locking, and decoy PIN functionality are intended to help users protect their notes. These features do not guarantee protection against every form of unauthorized access or data disclosure.</p>
+  <p>App access locking and encryption of stored notes are distinct security measures. Losing a PIN or clearing App data may result in loss of access to existing notes or permanent data loss.</p>
+</div>
+
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#en-1">Overview</a></li>
+    <li><a href="#en-2">Information We Collect</a></li>
+    <li><a href="#en-3">Local Data Storage</a></li>
+    <li><a href="#en-4">Advertising</a></li>
+    <li><a href="#en-5">Permissions</a></li>
+    <li><a href="#en-6">Third-Party Services</a></li>
+    <li><a href="#en-7">User Content and Responsibility</a></li>
+    <li><a href="#en-8">Copyright and Intellectual Property</a></li>
+    <li><a href="#en-9">Data Sharing and International Processing</a></li>
+    <li><a href="#en-10">Children's Privacy and Age Safeguards</a></li>
+    <li><a href="#en-11">Security</a></li>
+    <li><a href="#en-12">Data Deletion and User Rights</a></li>
+    <li><a href="#en-13">Changes to This Policy</a></li>
+    <li><a href="#en-14">Developer Information and Contact</a></li>
+  </ol>
+</nav>
+
+<section id="en-1">
+<h2>1. Overview</h2>
+
+<p>Secure Notes is a private note management utility designed to help users create, manage, and protect personal notes on their devices.</p>
+
+<p>Depending on the installed App version, functionality may include:</p>
+
+<ul>
+  <li>Creating, editing, and managing personal notes.</li>
+  <li>Local note storage.</li>
+  <li>PIN-based App access locking.</li>
+  <li>Automatic locking.</li>
+  <li>Decoy PIN mode.</li>
+  <li>Managing language, theme, and lock preferences.</li>
+</ul>
+
+<p>Core note creation and management functionality is designed to operate without a separate Developer-operated server. Advertising and necessary platform services may require Internet connectivity.</p>
+
+<p>The App is a general-purpose personal note management utility. It is not a substitute for a specialized password manager, enterprise security system, or certified confidential information storage system.</p>
+
+<p>Installing or using the App, or reading this Privacy Policy, does not itself constitute consent where separate privacy consent is required by applicable law.</p>
+</section>
+
+<section id="en-2">
+<h2>2. Information We Collect</h2>
+
+<h3>2.1 Information Not Directly Required</h3>
+
+<p>The App does not require separate user account creation. Users are not required to directly provide the following information to the Developer for core note functionality:</p>
+
+<ul>
+  <li>Legal names.</li>
+  <li>Email addresses and telephone numbers.</li>
+  <li>Residential addresses.</li>
+  <li>Government identification numbers or identity documents.</li>
+  <li>External service accounts and passwords.</li>
+  <li>Bank account or payment card information.</li>
+  <li>Contact lists, call logs, or SMS contents.</li>
+  <li>Precise GPS location.</li>
+  <li>Medical information or biometric information.</li>
+</ul>
+
+<p>Advertising and platform services may process technical information and age-related information as described in Sections 4 and 10.</p>
+
+<p>Contact information and inquiry contents voluntarily submitted to the Developer during support requests may also be processed.</p>
+
+<h3>2.2 Information Processed Locally</h3>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Local information processing">
+<table>
+<thead>
+<tr><th scope="col">Information</th><th scope="col">Purpose</th><th scope="col">Processing</th></tr>
+</thead>
+<tbody>
+<tr><td>User-created notes</td><td>Creating and managing notes</td><td>Local processing and storage</td></tr>
+<tr><td>Note titles and contents</td><td>Viewing and editing notes</td><td>Local processing and storage</td></tr>
+<tr><td>Note-related records</td><td>Supported note management functionality</td><td>Local storage</td></tr>
+<tr><td>PIN-related information</td><td>App access verification and restrictions</td><td>Local security processing</td></tr>
+<tr><td>Decoy PIN settings</td><td>Providing supported alternative lock modes</td><td>Local security processing</td></tr>
+<tr><td>Automatic lock and security settings</td><td>Protecting App access</td><td>Local storage</td></tr>
+<tr><td>Language and theme settings</td><td>Maintaining App preferences</td><td>Local storage</td></tr>
+<tr><td>Advertising display times and state</td><td>Advertising frequency management</td><td>Necessary local processing</td></tr>
+<tr><td>Age-related information</td><td>Legal compliance and age safeguards</td><td>Necessary local processing</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Actual processing and storage may vary depending on the installed App version and functionality used.</p>
+
+<p>The Developer does not operate a separate online note database for automatically collecting or centrally managing user-created notes.</p>
+
+<h3>2.3 Personal Information Contained in Notes</h3>
+
+<p>Notes created by users may contain names, contact details, personal schedules, business information, family information, financial information, health information, or other sensitive personal information.</p>
+
+<p>The Developer does not extract such contents into a separate user information database or commercially analyze them.</p>
+
+<div class="notice">
+  <strong>Note Content Protection Principles</strong>
+  <ul>
+    <li>No automatic transmission of note titles or contents to Developer-operated servers.</li>
+    <li>No direct provision of note contents, personal records, or security settings to advertising SDKs.</li>
+    <li>No inference of user identity or age through note analysis.</li>
+    <li>No commercial analysis of health conditions, financial circumstances, religious beliefs, political views, or private life.</li>
+    <li>No advertising targeting, marketing, or user tracking based on note contents.</li>
+    <li>No sale or rental of user-created notes.</li>
+    <li>No AI model training or commercial data product development using note contents or security-related information.</li>
+  </ul>
+</div>
+</section>
+
+<section id="en-3">
+<h2>3. Local Data Storage</h2>
+
+<h3>3.1 Local Storage Structure</h3>
+
+<p>User-created notes, PIN-related information, automatic lock settings, and App preferences are generally stored locally on users' devices.</p>
+
+<p>The Developer does not automatically upload such information to its own servers or remotely manage it.</p>
+
+<p>Local information may remain stored for as long as necessary to provide functionality or until deleted by users.</p>
+
+<h3>3.2 PIN and Security Information</h3>
+
+<p>PIN-related information is processed locally to the extent necessary to provide App access verification and locking functionality.</p>
+
+<p>The Developer does not directly provide users' PINs, decoy PINs, lock preferences, authentication-related information, or security key material used by the actual implementation to advertising services or use such information commercially.</p>
+
+<p>The specific storage method for PIN-related information and whether encryption is applied to note data depend on the actual security implementation of the distributed App version.</p>
+
+<p>Local storage of PIN-related information does not necessarily mean that PINs are stored in plain text, nor does it establish the use of any particular encryption algorithm or security certification.</p>
+
+<h3>3.3 Decoy PIN Mode</h3>
+
+<p>Where supported, decoy PIN mode may provide an alternative access environment or a separately configured note display environment distinct from ordinary PIN access.</p>
+
+<p>The actual scope of displayed notes and the method of separating data depend on the feature implementation.</p>
+
+<p>The Developer does not use decoy PIN usage, decoy PIN inputs, or note contents displayed in that mode for advertising targeting or user profiling.</p>
+
+<p>Decoy PIN mode does not guarantee concealment of the existence of actual data in every circumstance or protection against professional digital forensic examination or device analysis.</p>
+
+<h3>3.4 Automatic Locking</h3>
+
+<p>Where supported, automatic locking may restrict App access according to periods of inactivity, App state changes, or lock conditions selected by users.</p>
+
+<p>Actual locking times may vary depending on the Android App lifecycle, operating-system behavior, and App version.</p>
+
+<p>Automatic locking is intended to restrict access to the App interface. It does not itself establish encryption or deletion of all stored data.</p>
+
+<h3>3.5 Backups and Device Transfers</h3>
+
+<p>Some App data may be separately retained through Android system backups, device transfers, or file copies independently created by users.</p>
+
+<p>Backup availability and restoration scope depend on device settings, actual App backup configuration, and security implementation.</p>
+
+<p>The Developer does not guarantee the availability of a separate online note synchronization or remote recovery service.</p>
+
+<p>Users may lose access to existing notes if security-related information and note data are not restored together as required by the actual implementation.</p>
+</section>
+
+<section id="en-4">
+<h2>4. Advertising</h2>
+
+<h3>4.1 Current Advertising Configuration</h3>
+
+<p>The App is designed to use Unity LevelPlay and Meta Audience Network to support free service operation and ongoing maintenance.</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>An advertising mediation platform supporting advertisement requests, advertising management, ordinary performance measurement, and fraud prevention.</p>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq" target="_blank" rel="noopener noreferrer">Unity Privacy FAQ</a></li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>The sole advertising delivery network in the intended current advertising configuration, supporting advertisement delivery, performance measurement, security, and fraud prevention.</p>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/" target="_blank" rel="noopener noreferrer">Meta Audience Network</a></li>
+  </ul>
+</div>
+
+<p>Google AdMob, Google Mobile Ads SDK, Unity Ads, ironSource Ads, Unity AdQuality, AppLovin, and Pangle are not part of the intended current advertising delivery configuration.</p>
+
+<h3>4.2 Advertising Formats</h3>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>The current advertising configuration does not provide:</p>
+
+<ul>
+  <li>Rewarded advertisements.</li>
+  <li>Rewarded feature unlocks.</li>
+  <li>Temporary advertising exemptions obtained through advertisement viewing.</li>
+  <li>Advertisement viewing specifically intended to support the Developer.</li>
+  <li>Interstitial advertisements triggered by App exit.</li>
+</ul>
+
+<p>The intended current configuration does not include separate cross-promotional features for the Developer's other applications or web utilities.</p>
+
+<h3>4.3 Interstitial Advertising Interval</h3>
+
+<div class="notice">
+  <strong>Minimum Interstitial Advertising Interval</strong>
+  <ul>
+    <li>Minimum interval: three minutes (180 seconds).</li>
+    <li>Reference time: actual display time of the preceding interstitial advertisement.</li>
+    <li>The interval is designed to continue elapsing while the App is closed or unused.</li>
+    <li>Restarting the App is designed not to reset the remaining interval.</li>
+    <li>Failed advertisement displays are distinguished from successful displays.</li>
+    <li>Expiration of the interval does not automatically trigger or guarantee an advertisement.</li>
+  </ul>
+</div>
+
+<p>Interstitial advertisements may appear at natural functional transitions when applicable display conditions are satisfied.</p>
+
+<p>Advertising presentation is intended to avoid unnecessary interference with PIN authentication, locking functionality, and note creation.</p>
+
+<p>Advertisement viewing is not used as a mechanism to unlock the App or bypass PIN authentication.</p>
+
+<h3>4.4 Advertising-Related Information</h3>
+
+<p>Unity LevelPlay, Meta Audience Network, and associated advertising technology providers may process information such as:</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Advertising information processing">
+<table>
+<thead>
+<tr><th scope="col">Information</th><th scope="col">Examples</th><th scope="col">Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td>Identifiers</td><td>Android Advertising ID and permitted device identifiers</td><td>Advertising and measurement</td></tr>
+<tr><td>Network information</td><td>IP address and connectivity</td><td>Advertising and security</td></tr>
+<tr><td>Approximate location</td><td>Region inferred from IP address</td><td>Service operation</td></tr>
+<tr><td>Device information</td><td>Model, manufacturer, operating system, and language</td><td>Compatibility and operations</td></tr>
+<tr><td>App information</td><td>App identifiers, versions, and SDK information</td><td>Advertising operations</td></tr>
+<tr><td>Advertising interactions</td><td>Requests, impressions, and clicks</td><td>Performance measurement</td></tr>
+<tr><td>Technical usage</td><td>SDK-related events and App activity</td><td>Service operation</td></tr>
+<tr><td>Diagnostics</td><td>Errors, crashes, and performance information</td><td>Service reliability</td></tr>
+<tr><td>Security information</td><td>Invalid traffic and fraud-related information</td><td>Fraud prevention</td></tr>
+<tr><td>Privacy choices</td><td>Consent and restriction status, where applicable</td><td>Respecting user choices</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Actual information processing may vary according to SDK versions, advertising service configurations, geographic regions, device settings, privacy choices, and applicable laws.</p>
+
+<p>App identification information processed by advertising SDKs may indicate that a user uses a private note application. This is distinct from directly providing note contents or PIN information.</p>
+
+<h3>4.5 Separation of Note and Security Information from Advertising Information</h3>
+
+<div class="notice">
+  <strong>Information Not Directly Provided to Advertising SDKs</strong>
+  <ul>
+    <li>Note titles and contents.</li>
+    <li>Personal note records and saved content.</li>
+    <li>Ordinary PIN and decoy PIN inputs.</li>
+    <li>Security-related information used for PIN verification and authentication.</li>
+    <li>Encryption keys and associated security material, where used.</li>
+    <li>Detailed lock and automatic lock settings.</li>
+    <li>Decoy PIN usage status and content displayed in that mode.</li>
+    <li>Personal and sensitive information contained in notes.</li>
+    <li>Google Play Age Signals information and age confirmation status.</li>
+  </ul>
+  <p>The Developer does not use such information for advertising targeting, marketing, user tracking, commercial profiling, or AI model training.</p>
+</div>
+
+<p>The Developer may review ordinary aggregated advertising performance and revenue reports without combining them with individual notes, PIN usage information, security settings, or user age information.</p>
+
+<h3>4.6 Advertising Personalization and User Choices</h3>
+
+<p>Advertising services may provide personalized or non-personalized advertisements depending on geographic regions, device settings, service configurations, privacy choices, and applicable laws.</p>
+
+<p>Users may manage supported advertising identifier reset, deletion, and advertising privacy settings through Android.</p>
+
+<p>Additional privacy choice mechanisms may be used where available through the App or advertising service providers.</p>
+
+<p>Restricting personalized advertising or deleting an advertising identifier does not necessarily stop all advertisements or all technical information processing.</p>
+
+<p>Where applicable laws require prior consent, withdrawal, opt-out, or processing restriction mechanisms, those requirements and user choices must be respected.</p>
+
+<p>Installing the App, reading this Privacy Policy, or confirming adult status does not itself satisfy separately required advertising-related privacy consent procedures.</p>
+
+<h3>4.7 Core Functionality During Advertising Restrictions</h3>
+
+<p>Core note creation, editing, saving, viewing, and supported locking functionality is designed to remain available when advertisements are unavailable, advertising requests fail, or advertising is restricted by age-related safeguards.</p>
+
+<p>This remains subject to applicable laws and platform eligibility requirements.</p>
+
+<h3>4.8 Previous App Versions</h3>
+
+<p>Previous App versions may have used Google AdMob or other advertising services.</p>
+
+<p>Users continuing to use earlier releases may remain subject to the data processing practices of advertising services included in those releases.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Apps and Sites That Use Its Services</a></li>
+</ul>
+</section>
+
+<section id="en-5">
+<h2>5. Permissions</h2>
+
+<p>The App may use Android permissions or system capabilities necessary to provide supported App functionality and advertising services.</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Permissions and purposes">
+<table>
+<thead>
+<tr><th scope="col">Permission or Capability</th><th scope="col">Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td>Internet access</td><td>Advertising and necessary platform communications.</td></tr>
+<tr><td>Network state</td><td>Checking network connectivity.</td></tr>
+<tr><td>Advertising ID</td><td>Permitted advertising delivery and measurement.</td></tr>
+<tr><td>App-specific storage</td><td>Storing notes, security-related information, and preferences.</td></tr>
+<tr><td>Android security capabilities</td><td>Supported App access protection functionality.</td></tr>
+<tr><td>Google Play platform functionality</td><td>App distribution and applicable age-related safeguards.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These are examples of permissions and capabilities that may be used. Actual inclusion depends on the installed App version, Android version, and SDK configuration.</p>
+
+<p>Core note creation and PIN locking functionality does not require access to contacts, call logs, SMS contents, microphones, cameras, or precise GPS location.</p>
+
+<p>The App is designed not to browse or collect personal information from other applications or personal device files for purposes unrelated to functionality requested by users.</p>
+
+<p>Users may manage supported permissions through Android settings. Denying necessary permissions may restrict associated functionality.</p>
+</section>
+
+<section id="en-6">
+<h2>6. Third-Party Services</h2>
+
+<p>The intended current App configuration uses the following third-party services and platform capabilities:</p>
+
+<div class="table-wrap" role="region" tabindex="0" aria-label="Third-party services">
+<table>
+<thead>
+<tr><th scope="col">Service</th><th scope="col">Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td>Unity LevelPlay</td><td>Advertising mediation and management.</td></tr>
+<tr><td>Meta Audience Network</td><td>Banner and interstitial advertisement delivery.</td></tr>
+<tr><td>Google Play and Android</td><td>App distribution and necessary platform functionality.</td></tr>
+<tr><td>Google Play Age Signals API</td><td>Legal compliance and age-appropriate App experiences.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Relevant services may process information according to their respective privacy policies and applicable laws.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+  <li><a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></li>
+</ul>
+
+<p>If separate analytics or crash reporting services are introduced in the future, actual processed information and processing purposes will be reviewed, and necessary Privacy Policy and Google Play Data safety disclosures will be updated.</p>
+
+<p>The possibility of adding analytics services in the future does not establish that such services are currently included.</p>
+
+<p>Google Play Age Signals information will not be used for general analytics or commercial purposes even if separate analytics services are introduced.</p>
+</section>
+
+<section id="en-7">
+<h2>7. User Content and Responsibility</h2>
+
+<p>Users are responsible for appropriately managing notes, text, and other content they create or store in the App.</p>
+
+<p>The Developer does not claim ownership of user-created note content.</p>
+
+<p>Users storing other individuals' personal information or confidential business information must have the necessary authorization and lawful basis for processing.</p>
+
+<p>Users must not use the App for unlawful purposes or purposes that infringe the rights of others.</p>
+
+<div class="warning">
+  <strong>Caution Regarding Sensitive Information</strong>
+  <p>Financial account passwords, recovery seed phrases, verification codes, private cryptographic keys, national identification numbers, and important confidential business information should be stored using specialized security tools appropriate for those purposes.</p>
+  <p>Users should not assume that PIN locking alone establishes encryption of all stored information or compliance with specialized security standards.</p>
+</div>
+
+<p>Copies created by users through copying note contents, capturing screenshots, or sharing notes externally may not be protected by the App's locking functionality.</p>
+</section>
+
+<section id="en-8">
+<h2>8. Copyright and Intellectual Property</h2>
+
+<p>Intellectual property rights relating to original App software, user interfaces, designs, text, icons, and independently created content belong to JCraft Studio or their respective lawful rights holders.</p>
+
+<p>The Developer does not claim ownership of notes, text, or personal records created by users.</p>
+
+<p>Rights in user content remain with the relevant users or lawful rights holders, subject to applicable laws.</p>
+
+<p>Users must ensure that content created, stored, copied, or managed through the App does not violate third-party copyrights, trademarks, privacy rights, publicity rights, or other legal rights.</p>
+
+<p>Except where permitted by applicable law, users may not unlawfully copy, modify, distribute, sell, or commercially exploit protected App software or designs.</p>
+
+<p>Google, Google Play, Android, Unity, Unity LevelPlay, Meta, and Meta Audience Network are names or trademarks belonging to their respective lawful owners.</p>
+
+<p>Unless expressly stated, the use of third-party names does not imply official affiliation, sponsorship, or security certification.</p>
+</section>
+
+<section id="en-9">
+<h2>9. Data Sharing and International Processing</h2>
+
+<h3>9.1 Restrictions on Sharing Notes and Security Information</h3>
+
+<p>The Developer does not sell or rent user-created notes, PIN-related information, security settings, or personal records.</p>
+
+<p>Such information is not directly provided to advertisers, insurance companies, financial institutions, data brokers, or other external businesses for commercial purposes.</p>
+
+<h3>9.2 Third-Party Information Processing</h3>
+
+<p>Information may be processed or disclosed in the following circumstances, subject to applicable laws:</p>
+
+<ul>
+  <li>When users independently copy or externally share notes.</li>
+  <li>When advertising or platform services process technical information described in this Privacy Policy.</li>
+  <li>When disclosure of information actually held by the Developer is required by law or valid legal process.</li>
+  <li>When lawful processing is necessary to address security incidents or legal disputes.</li>
+</ul>
+
+<p>The Developer cannot independently remotely access or disclose notes stored exclusively on users' devices that are not held by the Developer.</p>
+
+<p>In certain jurisdictions, disclosure of advertising identifiers may constitute sale, sharing, or targeted advertising under applicable privacy laws. Relevant opt-out rights may apply.</p>
+
+<p>Google Play Age Signals information is subject to the separate purpose and disclosure restrictions described in Section 10.</p>
+
+<h3>9.3 International Data Processing</h3>
+
+<p>Unity, Meta, Google, and associated global service providers may process or retain technical information outside users' countries or regions.</p>
+
+<p>Such information may include advertising identifiers, IP addresses, device information, App identifiers, advertising interactions, and diagnostic information.</p>
+
+<p>Specific processing countries, transfer arrangements, retention periods, and safeguards depend on actual service configurations and provider privacy resources.</p>
+
+<p>The Developer does not internationally transmit user notes, PINs, decoy PIN information, security settings, or Google Play Age Signals information for storage on its own servers.</p>
+
+<p>When users independently save or share copies of notes through external services, those services may process information internationally.</p>
+
+<p>Where applicable laws require specific international transfer notices, consent, or safeguards, those requirements apply.</p>
+
+<h3>9.4 External Links</h3>
+
+<p>Advertisements, privacy resources, and necessary platform links may open external websites or applications.</p>
+
+<p>Independent external services are governed by their respective privacy policies, terms, and security practices.</p>
+
+<p>External advertisements do not represent the Developer's official product endorsements, safety certifications, or official affiliations.</p>
+
+<p>The Developer's lack of direct control over independent external processing does not exclude applicable legal privacy obligations.</p>
+</section>
+
+<section id="en-10">
+<h2>10. Children's Privacy and Age-Related Safeguards</h2>
+
+<h3>10.1 Intended App Users</h3>
+
+<p>The App is a general-purpose private note management utility and is not specifically directed toward children.</p>
+
+<p>Additional child privacy requirements may apply depending on actual target audiences, content ratings, distribution regions, Google Play requirements, and applicable laws.</p>
+
+<p>Parents and legal guardians should help prevent children from unnecessarily storing or externally sharing personal or sensitive information in notes.</p>
+
+<h3>10.2 Google Play Age Signals API</h3>
+
+<p>The App may use Google Play Age Signals API to support legal compliance and age-appropriate App experiences.</p>
+
+<p>Age ranges, age-related status, and associated signals supplied through Google Play are processed locally to the extent necessary for those purposes.</p>
+
+<p>Signal availability and contents may vary according to geographic regions, Google Play account status, platform settings, and applicable laws.</p>
+
+<p>The Developer does not directly request users' exact dates of birth, government identification numbers, identity documents, or identity document photographs for age confirmation.</p>
+
+<p>Note contents, PINs, and security settings are not used as evidence of actual user age or identity.</p>
+
+<h3>10.3 Age-Related Protective Measures</h3>
+
+<p>Within the scope permitted by applicable laws and Google Play requirements, the App is designed to restrict the following operations when a user is identified as under 18 or required age confirmation cannot be completed:</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>Necessary safeguards are designed to remain in effect while age confirmation is pending, when necessary age signals are unavailable, or when an age confirmation error occurs.</p>
+
+<p>Necessary safeguards may continue to apply when users postpone age confirmation.</p>
+
+<p>Where separately supported, self-reported adult confirmation may be used only where legally and contractually permitted. It does not replace mandatory age verification or parental approval procedures.</p>
+
+<p>Where age confirmation is not required, applicable laws, platform requirements, and protective App settings continue to govern necessary safeguards.</p>
+
+<p>These restrictions concern application-initiated SDK initialization, advertisement requests, and displays. Independent SDK initialization and internal network communications depend on the actual technical configuration of the relevant release.</p>
+
+<div class="notice">
+  <strong>Note and Security Functionality During Advertising Restrictions</strong>
+  <p>When advertisements are unavailable or restricted, the following functionality is designed to remain available, subject to applicable laws and platform eligibility requirements:</p>
+  <ul>
+    <li>Creating and editing personal notes.</li>
+    <li>Saving and viewing existing notes.</li>
+    <li>Supported PIN locking functionality.</li>
+    <li>Supported automatic locking functionality.</li>
+    <li>Supported decoy PIN mode.</li>
+    <li>Managing language, theme, and App preferences.</li>
+  </ul>
+</div>
+
+<h3>10.4 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals Processing Principles</strong>
+  <p>The Developer processes age-related information received through the Google Play Age Signals API solely for compliance with applicable laws and the provision of age-appropriate App experiences, and does not use such information for any other purpose.</p>
+  <p>Age signals are not used as advertising service inputs, advertising targeting criteria, or monetization optimization data.</p>
+  <p>Age-related safeguards are applied only within the scope permitted by applicable laws and relevant Google Play requirements.</p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, user tracking, or profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+  <li>No commercial optimization of advertising frequency, placement, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No commercial analysis combining age information with notes or security-related records.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+  <li>No use as proof of legal identity or parental authority.</li>
+</ul>
+
+<h3>10.5 Separation of Age Information and Security Functionality</h3>
+
+<div class="notice">
+  <strong>Age confirmation and App lock authentication are separate procedures.</strong>
+  <p>Google Play Age Signals information is processed for age-related safeguards and is not an authentication mechanism replacing a PIN or note access authorization.</p>
+</div>
+
+<ul>
+  <li>No use of age information to generate PINs or decoy PINs.</li>
+  <li>No use of age information to generate encryption keys or security authentication material.</li>
+  <li>No unlocking of existing PIN protection solely through adult status confirmation.</li>
+  <li>No intended bypass of note access protection through changes in age confirmation status.</li>
+  <li>No use of birth dates or personal records contained in notes to verify actual user age.</li>
+  <li>No commercial alteration or manipulation of saved note contents based on age information.</li>
+</ul>
+
+<h3>10.6 Parents' and Legal Representatives' Rights</h3>
+
+<p>Parents and legal guardians may use supported Android and Google Play parental controls.</p>
+
+<p>Concerns regarding inappropriate processing of children's personal information may be submitted using the Developer contact information described in Section 14.</p>
+
+<p>Where necessary, the Developer may verify lawful authorization and review appropriate protective and deletion measures under applicable laws.</p>
+
+<p>Where the Developer cannot remotely delete notes stored exclusively on users' devices, the Developer may provide guidance concerning available local deletion methods.</p>
+
+<p>Where Google Play Families requirements apply, relevant advertising SDK, advertisement content, privacy, and parental requirements must be satisfied separately. Age-related safeguards alone do not establish compliance with every Families requirement.</p>
+
+<p>Additional information:
+<a href="https://developer.android.com/google/play/age-signals/overview" target="_blank" rel="noopener noreferrer">Google Play Age Signals API Documentation</a></p>
+</section>
+
+<section id="en-11">
+<h2>11. Security</h2>
+
+<h3>11.1 Data Protection</h3>
+
+<p>The Developer makes reasonable efforts to minimize unnecessary information access and processing and apply appropriate technical and organizational safeguards to protect notes and security-related information.</p>
+
+<p>No method of Internet transmission, mobile-device operation, operating-system operation, or electronic storage can guarantee absolute security.</p>
+
+<p>Local storage alone does not establish that all notes are separately encrypted at the file or database level.</p>
+
+<h3>11.2 Distinction Between PIN Locking and Data Encryption</h3>
+
+<p>PIN locking is a security feature intended to restrict access to the App interface and supported functionality.</p>
+
+<p>Encryption of stored data is a distinct technical measure that protects stored information through cryptographic processing.</p>
+
+<p>Actual security levels depend on App implementation, operating-system security features, device settings, and usage environments.</p>
+
+<p>This Privacy Policy does not itself establish or guarantee any particular encryption algorithm, military-grade security, enterprise security certification, or protection against every form of unauthorized access.</p>
+
+<h3>11.3 Lost PINs and Recovery</h3>
+
+<p>Users must appropriately protect their PINs and supported security settings.</p>
+
+<p>Where the Developer does not retain users' PINs or notes on a separate server, the Developer may be unable to remotely retrieve or recover lost PINs.</p>
+
+<p>The availability of PIN reset or access recovery functionality depends on the actual features of the installed App version.</p>
+
+<p>Restoring access by clearing App data may result in deletion of existing notes and security-related information.</p>
+
+<div class="warning">
+  <strong>PIN Management and Data Protection</strong>
+  <ul>
+    <li>Avoid using easily guessed PINs.</li>
+    <li>Do not share ordinary or decoy PINs with others.</li>
+    <li>Avoid reusing important passwords from other services as App PINs.</li>
+    <li>Use device screen-lock functionality.</li>
+    <li>Keep the operating system and App updated.</li>
+    <li>Maintain important information separately using appropriate security measures.</li>
+  </ul>
+</div>
+
+<h3>11.4 Screenshots, Clipboard, and External Copies</h3>
+
+<p>When users independently copy notes, note contents may remain in the operating-system clipboard or other applications.</p>
+
+<p>Potential disclosure through screenshots, screen recordings, or recent-app previews depends on the operating system and actual App screen protection implementation.</p>
+
+<p>This Privacy Policy does not guarantee complete prevention of screenshots, screen recordings, clipboard access, or external copying.</p>
+
+<p>Copies of notes shared or stored externally may not be protected by the App's PIN locking or automatic locking functionality.</p>
+
+<h3>11.5 Security Limitations</h3>
+
+<p>Data may be exposed through rooted devices, malware infections, operating-system security vulnerabilities, physical device access, or external backups.</p>
+
+<p>Decoy PIN and automatic locking functionality does not guarantee concealment of data existence or contents in every circumstance or protection against device examination.</p>
+
+<p>Device failure, storage corruption, clearing App data, App removal, or operating-system changes may result in loss of existing notes.</p>
+
+<p>Responsibility for losses is determined according to applicable laws and the specific circumstances involved.</p>
+
+<p>Nothing in this Privacy Policy excludes or restricts liability, privacy obligations, consumer protections, or user rights that cannot lawfully be excluded or restricted.</p>
+</section>
+
+<section id="en-12">
+<h2>12. Data Deletion and User Rights</h2>
+
+<h3>12.1 Local Data Deletion</h3>
+
+<p>Users may manage or delete notes and App data through:</p>
+
+<ul>
+  <li>Supported in-app individual note deletion functionality.</li>
+  <li>Supported record and preference management functionality.</li>
+  <li>Clearing App data through Android settings.</li>
+  <li>Uninstalling the App.</li>
+</ul>
+
+<p>Clearing cache alone may not remove all notes, PIN-related information, or App preferences.</p>
+
+<p>Clearing App data or uninstalling the App generally removes App-specific local data.</p>
+
+<p>However, some information may be restored depending on Android backup settings, device transfer functionality, and the App's actual backup configuration.</p>
+
+<p>Deleted information may not be recoverable. Ordinary file or App data deletion does not necessarily constitute secure erasure preventing every form of professional data recovery.</p>
+
+<h3>12.2 Externally Stored Data</h3>
+
+<p>Copies of notes, screenshots, backup files, clipboard records, and copies shared with other applications may remain after the App is uninstalled.</p>
+
+<p>Such information may require separate management and deletion through relevant device capabilities or external services.</p>
+
+<h3>12.3 User Accounts and Remote Deletion</h3>
+
+<p>The App does not provide a separate Developer-operated account system. Accordingly, there is no independent App account requiring a separate deletion request to the Developer.</p>
+
+<p>The Developer cannot remotely access, modify, restore, or delete notes, PINs, or security-related information stored exclusively on users' devices.</p>
+
+<h3>12.4 Third-Party Data Retention and Deletion</h3>
+
+<p>Retention periods and deletion procedures for information processed by Unity, Meta, Google, and other third-party services are governed by their respective privacy policies and applicable laws.</p>
+
+<p>Clearing App data or uninstalling the App does not automatically delete information previously processed or retained by third-party services.</p>
+
+<p>Age-related information is processed only within the scope and duration necessary for legal compliance and age-appropriate safeguards.</p>
+
+<h3>12.5 User Privacy Rights</h3>
+
+<p>Depending on applicable privacy laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>Requests concerning personal information actually processed or held by the Developer may be submitted using the contact information described in Section 14.</p>
+
+<p>For information independently managed by Unity, Meta, Google, or other third parties, users may also consult the respective providers' privacy request procedures.</p>
+</section>
+
+<section id="en-13">
+<h2>13. Changes to This Policy</h2>
+
+<p>This Privacy Policy may be revised to reflect changes in:</p>
+
+<ul>
+  <li>Note creation and management functionality.</li>
+  <li>PIN, automatic locking, and decoy PIN functionality.</li>
+  <li>Local storage and data protection mechanisms.</li>
+  <li>Data retention, backups, and deletion practices.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Advertising display intervals and frequency management.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>Device permissions and third-party service configurations.</li>
+  <li>Applicable laws and Google Play requirements.</li>
+</ul>
+
+<p>Updated versions will be published on this page with a revised last-updated date.</p>
+
+<p>Material changes will involve additional notices or separate consent procedures where required by applicable laws.</p>
+
+<p>Continued use of the App does not itself constitute consent where separate privacy consent is required by applicable law.</p>
+
+<p>Google Play Data safety disclosures will be reviewed and updated to reflect actual information processing practices, security implementation, App permissions, and SDK configurations.</p>
+
+<div class="service-box">
+  <strong>Revision History</strong>
+  <p>Previous Update: April 29, 2026</p>
+  <p><strong>Last Updated: December 14, 2026</strong></p>
+  <p>This revision reflects the intended transition to Unity LevelPlay with Meta Audience Network, advertising interval management, Google Play Age Signals API, protection of note and PIN-related information, decoy PIN functionality, security limitations, international data processing, and applicable user privacy rights.</p>
+</div>
+</section>
+
+<section id="en-14">
+<h2>14. Developer Information and Contact</h2>
+
+<div class="service-box">
+  <p><strong>Developer:</strong> JCraft Studio</p>
+  <p><strong>Application:</strong> Secure Notes</p>
+  <p><strong>Platform:</strong> Google Play (Android)</p>
+  <p><strong>Contact:</strong> Developer contact information and App support details published on the App's official Google Play Store listing or the JCraft Studio developer profile.</p>
+</div>
+
+<p>Privacy inquiries, data deletion requests, exercise of privacy rights, and App support inquiries may be submitted through the Developer contact information published on Google Play.</p>
+
+<p>Contact information, inquiry contents, and attachments voluntarily provided during support requests may be processed for the scope and duration necessary to respond to inquiries and comply with applicable legal obligations.</p>
+
+<p>Notes or personal information submitted through support requests are not used for advertising targeting, commercial profiling, or AI model training.</p>
+
+<p>Information no longer necessary for inquiry handling will be appropriately deleted, except where retention is required by applicable laws.</p>
+
+<div class="warning">
+  <strong>Protect Security Information When Requesting Support</strong>
+  <p>When reporting technical problems, provide the App version, device model, Android version, and a description of the issue.</p>
+  <p>Do not send actual PINs, decoy PINs, passwords, encryption keys, private note contents, financial information, or other sensitive information to the Developer.</p>
+  <p>Where possible, use fictional test notes or screenshots from which personal information has been removed.</p>
+</div>
+
+<h3>14.1 Privacy Policy Webpage</h3>
+
+<p>This webpage uses browser language settings and URL language selections to display the Korean or English Privacy Policy.</p>
+
+<p>This HTML document does not contain advertising scripts, visitor-tracking analytics scripts, tracking cookies, or code that uses browser local storage.</p>
+
+<p>The hosting provider may independently process IP addresses, access times, and technical request information for webpage delivery and security.</p>
+
+<h3>14.2 Applicable Laws and Language</h3>
+
+<p>This Privacy Policy is generally interpreted in accordance with applicable laws of the Republic of Korea. Mandatory privacy and consumer protection laws in users' countries or regions, or countries where the App is distributed, may also apply.</p>
+
+<p>This Privacy Policy is available in Korean and English. Both language versions are intended to describe the same information processing practices.</p>
+
+<p>Where mandatory applicable laws require one language version to take priority, those requirements apply. Language differences do not restrict mandatory legal rights.</p>
+
+<p class="updated">
+  Previous Update: 2026-04-29<br>
+  Last Updated: 2026-12-14
+</p>
+
+<a class="top-link" href="#top">Back to top</a>
+</section>
+
+</article>
+
+<!-- ==================== FOOTER ==================== -->
+
+<footer class="footer">
+  <p><strong>JCraft Studio</strong></p>
+  <p>Secure Notes</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Previous Update / 이전 수정일: 2026-04-29</p>
+  <p>Last Updated / 최종 수정일: 2026-12-14</p>
+  <p>&copy; <span id="current-year">2026</span> JCraft Studio. All rights reserved.</p>
+  <a class="top-link" href="#top" id="footer-top-link">맨 위로 이동</a>
+</footer>
+
 </main>
+
+<!-- ==================== LANGUAGE SWITCH ==================== -->
+
+<script>
+(function () {
+  "use strict";
+
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("ko-button"),
+    en: document.getElementById("en-button")
+  };
+
+  const translations = {
+    ko: {
+      title: "Secure Notes 개인정보처리방침",
+      subtitle: "개인 메모 및 보안 정보 보호 안내",
+      previous: "이전 수정일: 2026-04-29",
+      updated: "최종 수정일: 2026-12-14",
+      top: "맨 위로 이동",
+      documentTitle: "Secure Notes 개인정보처리방침 | JCraft Studio"
+    },
+    en: {
+      title: "Secure Notes Privacy Policy",
+      subtitle: "Private Notes and Security Information Protection",
+      previous: "Previous Update: 2026-04-29",
+      updated: "Last Updated: 2026-12-14",
+      top: "Back to top",
+      documentTitle: "Secure Notes Privacy Policy | JCraft Studio"
+    }
+  };
+
+  let currentLanguage = "ko";
+
+  function isValidLanguage(language) {
+    return language === "ko" || language === "en";
+  }
+
+  function languageFromHash() {
+    const hash = window.location.hash.slice(1).toLowerCase();
+
+    if (hash === "ko" ||
+        hash === "korean" ||
+        hash.startsWith("ko-")) {
+      return "ko";
+    }
+
+    if (hash === "en" ||
+        hash === "english" ||
+        hash.startsWith("en-")) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function getInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    const queryLanguage = new URLSearchParams(
+      window.location.search
+    ).get("lang");
+
+    if (isValidLanguage(queryLanguage)) {
+      return queryLanguage;
+    }
+
+    return (navigator.language || "ko")
+      .toLowerCase().startsWith("ko") ? "ko" : "en";
+  }
+
+  function setLanguage(language) {
+    const selected = isValidLanguage(language)
+      ? language
+      : "ko";
+
+    const translation = translations[selected];
+
+    currentLanguage = selected;
+    document.documentElement.lang = selected;
+
+    ["ko", "en"].forEach(function (key) {
+      const active = key === selected;
+      sections[key].hidden = !active;
+      buttons[key].setAttribute("aria-pressed", String(active));
+    });
+
+    document.getElementById("page-title").textContent =
+      translation.title;
+
+    document.getElementById("subtitle").textContent =
+      translation.subtitle;
+
+    document.getElementById("previous-date").textContent =
+      translation.previous;
+
+    document.getElementById("updated-date").textContent =
+      translation.updated;
+
+    document.getElementById("footer-top-link").textContent =
+      translation.top;
+
+    document.title = translation.documentTitle;
+  }
+
+  function changeLanguage(language) {
+    if (!isValidLanguage(language)) {
+      return;
+    }
+
+    setLanguage(language);
+
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("lang", language);
+      url.hash = "";
+      window.history.replaceState(null, "", url);
+    } catch (error) {
+      // Language switching remains available without URL updates.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    let targetId = window.location.hash.slice(1);
+    const normalized = targetId.toLowerCase();
+
+    if (normalized === "korean") {
+      targetId = "ko";
+    }
+
+    if (normalized === "english") {
+      targetId = "en";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.ko.addEventListener("click", function () {
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  window.addEventListener("hashchange", function () {
+    const language = languageFromHash();
+
+    setLanguage(language || currentLanguage);
+    scrollToHashTarget();
+  });
+
+  window.addEventListener("popstate", function () {
+    setLanguage(getInitialLanguage());
+    scrollToHashTarget();
+  });
+
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+
+  setLanguage(getInitialLanguage());
+
+  document.getElementById("language-switcher").hidden = false;
+
+  if (window.location.hash) {
+    scrollToHashTarget();
+  }
+})();
+</script>
+
 </body>
 </html>
