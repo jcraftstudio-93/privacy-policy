@@ -1,349 +1,3506 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Privacy Policy / 개인정보처리방침 – QR Scan Log</title>
-  <meta name="description" content="Privacy Policy (EN/KR) for the QR Scan Log app." />
-  <style>
-    :root { --fg:#0f172a; --bg:#ffffff; --muted:#475569; --card:#f8fafc; --border:#e2e8f0; }
-    @media (prefers-color-scheme: dark) {
-      :root { --fg:#e5e7eb; --bg:#0b1220; --muted:#94a3b8; --card:#0f172a; --border:#1f2937; }
-    }
-    html,body { margin:0; padding:0; background:var(--bg); color:var(--fg);
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
-                   Apple SD Gothic Neo, Noto Sans KR, "맑은 고딕", sans-serif; }
-    a { color: inherit; }
-    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 16px 56px; }
-    .top { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; }
-    h1 { font-size: 24px; margin: 0; }
-    .lang { display:flex; gap:8px; }
-    .btn {
-      cursor:pointer; border:1px solid var(--border); background:var(--card); color:var(--fg);
-      padding:8px 12px; border-radius: 999px; font-weight:700; font-size: 13px;
-    }
-    .btn[aria-pressed="true"] { outline: 2px solid rgba(99,102,241,.35); }
-    .pill { display:inline-block; padding: 4px 10px; border:1px solid var(--border); border-radius:999px; font-size: 12px; color: var(--muted); }
-    .card { background: var(--card); border:1px solid var(--border); border-radius: 18px; padding: 18px; margin: 14px 0; }
-    h2 { font-size: 18px; margin: 0 0 10px; }
-    p,li { line-height: 1.68; color: var(--muted); }
-    .muted { color: var(--muted); }
-    code { background: rgba(148,163,184,.18); padding: 2px 6px; border-radius: 8px; }
-    .footer { margin-top:18px; color: var(--muted); font-size: 13px; }
-    .hide { display:none !important; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#312e81">
+<meta name="description" content="QR Scan Log Privacy Policy / 개인정보처리방침">
+<title>Privacy Policy | QR Scan Log</title>
+
+<style>
+:root {
+  color-scheme: light dark;
+  --fg:#0f172a;
+  --bg:#f4f6fb;
+  --muted:#475569;
+  --card:#ffffff;
+  --border:#e2e8f0;
+  --heading:#312e81;
+  --accent:#6366f1;
+  --link:#4338ca;
+  --notice:#eef2ff;
+  --soft:#f8fafc;
+  --warning:#fff8e8;
+  --warning-text:#80571d;
+  --warning-border:#ead5a5;
+  --shadow:0 6px 24px rgba(15,23,42,.06);
+}
+
+@media (prefers-color-scheme:dark) {
+  :root {
+    --fg:#e5e7eb;
+    --bg:#0b1220;
+    --muted:#a8b5c8;
+    --card:#0f172a;
+    --border:#334155;
+    --heading:#c7d2fe;
+    --accent:#818cf8;
+    --link:#a5b4fc;
+    --notice:#25264b;
+    --soft:#1e293b;
+    --warning:#352d20;
+    --warning-text:#f3d79d;
+    --warning-border:#705a35;
+    --shadow:none;
+  }
+}
+
+* { box-sizing:border-box; }
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:20px;
+}
+
+body {
+  margin:0;
+  padding:0;
+  background:var(--bg);
+  color:var(--fg);
+  font-family:ui-sans-serif,system-ui,-apple-system,
+    "Segoe UI",Roboto,Helvetica,Arial,
+    "Apple SD Gothic Neo","Noto Sans KR","맑은 고딕",sans-serif;
+  line-height:1.8;
+  overflow-wrap:anywhere;
+}
+
+.wrap {
+  max-width:960px;
+  margin:0 auto;
+  padding:24px 16px 48px;
+}
+
+.hero {
+  padding:30px;
+  margin-bottom:20px;
+  border-radius:24px;
+  background:linear-gradient(135deg,#172554,#312e81,#4f46e5);
+  color:#fff;
+  box-shadow:0 12px 30px rgba(49,46,129,.18);
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+
+.logo {
+  display:grid;
+  place-items:center;
+  width:70px;
+  height:70px;
+  flex-shrink:0;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;
+}
+
+.logo svg {
+  width:46px;
+  height:46px;
+}
+
+h1 {
+  margin:0;
+  font-size:clamp(24px,5vw,32px);
+  line-height:1.4;
+  letter-spacing:-.025em;
+}
+
+.subtitle {
+  margin:6px 0 0;
+  color:#e0e7ff;
+  font-size:14px;
+}
+
+.developer {
+  margin-top:16px;
+  font-size:14px;
+  font-weight:700;
+}
+
+.pill {
+  display:inline-block;
+  margin-top:12px;
+  padding:6px 12px;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:999px;
+  background:rgba(255,255,255,.10);
+  font-size:13px;
+}
+
+.lang {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:18px;
+}
+
+.btn {
+  cursor:pointer;
+  min-width:100px;
+  min-height:44px;
+  border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);
+  color:#fff;
+  padding:9px 16px;
+  border-radius:12px;
+  font:inherit;
+  font-size:14px;
+  font-weight:700;
+}
+
+.btn:hover {
+  background:rgba(255,255,255,.22);
+}
+
+.btn[aria-pressed="true"] {
+  background:#fff;
+  color:#312e81;
+  border-color:#fff;
+}
+
+button:focus-visible,a:focus-visible {
+  outline:3px solid #eab308;
+  outline-offset:4px;
+}
+
+.card {
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:clamp(18px,4vw,28px);
+  margin:14px 0;
+  box-shadow:var(--shadow);
+}
+
+h2 {
+  margin:0 0 14px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--border);
+  color:var(--heading);
+  font-size:21px;
+  line-height:1.45;
+}
+
+h3 {
+  margin:22px 0 8px;
+  color:var(--heading);
+  font-size:17px;
+}
+
+p {
+  margin:10px 0 14px;
+}
+
+ul,ol {
+  padding-left:24px;
+  margin:10px 0 16px;
+}
+
+li {
+  margin-bottom:6px;
+}
+
+a {
+  color:var(--link);
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+
+.notice,.warning,.service-box {
+  padding:15px 17px;
+  margin:16px 0;
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+.notice {
+  background:var(--notice);
+  border-left:4px solid var(--accent);
+}
+
+.warning {
+  background:var(--warning);
+  color:var(--warning-text);
+  border-color:var(--warning-border);
+  border-left:4px solid #d6a244;
+}
+
+.service-box {
+  background:var(--soft);
+}
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom:0;
+}
+
+.table-wrap {
+  margin:16px 0;
+  overflow-x:auto;
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+table {
+  width:100%;
+  min-width:380px;
+  border-collapse:collapse;
+}
+
+th,td {
+  padding:11px 12px;
+  border-bottom:1px solid var(--border);
+  text-align:left;
+  vertical-align:top;
+  font-size:14px;
+}
+
+th {
+  color:var(--heading);
+  background:var(--notice);
+}
+
+tr:last-child td {
+  border-bottom:0;
+}
+
+.toc ol {
+  columns:2;
+  column-gap:30px;
+}
+
+.toc li {
+  break-inside:avoid;
+  font-size:14px;
+}
+
+.muted {
+  color:var(--muted);
+}
+
+code {
+  background:rgba(148,163,184,.18);
+  padding:2px 6px;
+  border-radius:6px;
+}
+
+.footer {
+  margin-top:24px;
+  padding:22px 12px;
+  border-top:1px solid var(--border);
+  color:var(--muted);
+  font-size:13px;
+  text-align:center;
+}
+
+.footer p {
+  margin:5px 0;
+}
+
+.top-link {
+  display:inline-block;
+  margin-top:12px;
+  font-weight:700;
+  font-size:13px;
+}
+
+[hidden] {
+  display:none !important;
+}
+
+@media (max-width:600px) {
+  .wrap { padding:12px 10px 32px; }
+  .hero,.card { padding:20px 16px; border-radius:16px; }
+  .logo { width:54px; height:54px; border-radius:15px; }
+  .logo svg { width:36px; height:36px; }
+  .brand { gap:12px; }
+  h2 { font-size:19px; }
+  h3 { font-size:16px; }
+  .toc ol { columns:1; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+}
+
+@media print {
+  :root {
+    color-scheme:light;
+    --fg:#111;
+    --bg:#fff;
+    --card:#fff;
+    --muted:#555;
+    --border:#ddd;
+    --heading:#312e81;
+    --link:#4338ca;
+    --notice:#eef2ff;
+    --soft:#f8fafc;
+    --warning:#fff8e8;
+    --warning-text:#80571d;
+    --warning-border:#ddd;
+    --shadow:none;
+  }
+  .wrap { max-width:none; padding:0; }
+  .hero { background:#fff; color:#111; padding:10px 0; box-shadow:none; }
+  .subtitle,.pill { color:#333; }
+  .logo,.lang,.toc,.top-link { display:none; }
+  .card { padding:12px 0; border:0; box-shadow:none; }
+  #sec-en[hidden],#sec-ko[hidden] { display:block !important; }
+  #sec-en { break-before:page; }
+  h2,h3 { break-after:avoid; }
+  table { min-width:0; }
+  th,td { font-size:11px; padding:8px; }
+}
+</style>
 </head>
-<body>
-  <div class="wrap">
-    <div class="top">
-      <h1>
-        <span data-i18n="title_en">Privacy Policy</span>
-        <span class="muted"> / </span>
-        <span data-i18n="title_ko">개인정보처리방침</span>
-        <span class="pill">QR Scan Log</span>
-      </h1>
 
-      <div class="lang" role="group" aria-label="Language selector">
-        <button class="btn" id="btn-en" type="button" aria-pressed="true">English</button>
-        <button class="btn" id="btn-ko" type="button" aria-pressed="false">한국어</button>
-      </div>
+<body id="top">
+<main class="wrap">
+
+<header class="hero">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none"
+           xmlns="http://www.w3.org/2000/svg">
+        <rect x="5" y="5" width="14" height="14" rx="2"
+              stroke="#fff" stroke-width="2.5"/>
+        <rect x="29" y="5" width="14" height="14" rx="2"
+              stroke="#fff" stroke-width="2.5"/>
+        <rect x="5" y="29" width="14" height="14" rx="2"
+              stroke="#fff" stroke-width="2.5"/>
+        <rect x="10" y="10" width="4" height="4" fill="#fff"/>
+        <rect x="34" y="10" width="4" height="4" fill="#fff"/>
+        <rect x="10" y="34" width="4" height="4" fill="#fff"/>
+        <path d="M29 29H35V35H43V43H35V39H29V29Z"
+              fill="#c7d2fe"/>
+        <path d="M3 24H45" stroke="#a5b4fc"
+              stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
     </div>
-
-    <!-- EN -->
-    <section id="sec-en">
-      <p class="muted">
-        This Privacy Policy explains how the QR Scan Log app (“App”) collects, uses, and shares information.
-        Developer/contact details are provided on the Google Play Store listing (“Developer” section).
-      </p>
-
-      <div class="card">
-        <h2>1) Summary</h2>
-        <ul>
-          <li>The App stores your scan history and favorites <strong>locally on your device</strong> (on-device storage).</li>
-          <li>The App does <strong>not</strong> require account creation.</li>
-          <li>The App may show ads via Google Mobile Ads (AdMob). Ad services may collect data as described below.</li>
-          <li>If you choose to open a scanned link, your device may connect to that website.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>2) Information You Provide</h2>
-        <p>The App may store the following on your device:</p>
-        <ul>
-          <li>Scanned content (e.g., a URL or text value)</li>
-          <li>Scan time (timestamp)</li>
-          <li>Favorite status</li>
-          <li>Optional short memo/tag you enter</li>
-          <li>App settings (e.g., language selection, “confirm before opening links”)</li>
-        </ul>
-        <p>The developer does not receive this information directly from the App.</p>
-      </div>
-
-      <div class="card">
-        <h2>3) Automatically Collected Information</h2>
-        <p>
-          The App itself does not intentionally collect personal information to the developer’s servers.
-          However, third-party services used by the App (such as advertising) may collect certain information automatically:
-        </p>
-        <ul>
-          <li>Device identifiers (e.g., Advertising ID), IP address, and coarse location derived from IP</li>
-          <li>Ad measurement data (impressions/clicks) and related diagnostics</li>
-          <li>Approximate device information (OS version, device model, language)</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>4) Advertising (Google Mobile Ads / AdMob)</h2>
-        <p>
-          The App uses Google Mobile Ads (AdMob) to display ads. AdMob may collect and use data to provide and measure ads,
-          and (depending on your settings and region) personalize advertising.
-        </p>
-        <p>
-          Learn more:
-          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Ads &amp; technologies</a>
-          and
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>5) Opening Links / External Websites</h2>
-        <p>When you open a scanned URL in an external browser:</p>
-        <ul>
-          <li>Your device connects to the destination website directly.</li>
-          <li>The destination website’s privacy policy and data practices apply.</li>
-        </ul>
-        <p>
-          The App may display a heuristic “domain safety” label. This is informational only and not a security guarantee.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>6) Data Storage &amp; Retention</h2>
-        <p>
-          Your data is stored locally on your device. The App may limit the number of stored items (e.g., by removing the oldest item when
-          storage reaches a cap). You can delete items or clear all saved records within the App. Uninstalling the App typically removes local data.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>7) Sharing of Information</h2>
-        <p>The developer does not sell your personal information.</p>
-        <p>Information may be shared only in these cases:</p>
-        <ul>
-          <li><strong>Advertising providers</strong> (e.g., Google Mobile Ads/AdMob) to serve and measure ads</li>
-          <li><strong>Legal requirements</strong> if required by law or to protect rights and safety</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>8) Children’s Privacy</h2>
-        <p>
-          The App is not intended for children under 13 (or the minimum required age in your country), and the developer does not knowingly
-          collect personal information from children.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>9) Security</h2>
-        <p>
-          The App stores data locally on your device. While reasonable measures are taken, no method of storage or transmission is 100% secure.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>10) Your Choices</h2>
-        <ul>
-          <li>Clear saved history/favorites from within the App.</li>
-          <li>Disable ad personalization through your Google and device settings (where available).</li>
-          <li>Choose whether to open scanned links and whether to enable confirmation prompts.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>11) Changes to This Policy</h2>
-        <p>
-          This policy may be updated from time to time. The latest version will be available at the URL where this policy is hosted.
-          Continued use of the App after changes means you accept the updated policy.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>12) Contact</h2>
-        <p>
-          For developer contact information, please refer to the Google Play Store listing page for this App (Developer section).
-        </p>
-      </div>
-
-      <div class="footer">
-        Effective date: <span id="eff-en"></span>
-      </div>
-    </section>
-
-    <!-- KO -->
-    <section id="sec-ko" class="hide">
-      <p class="muted">
-        본 개인정보처리방침은 QR Scan Log 앱(이하 “앱”)이 어떤 정보를 수집·이용·제공하는지 설명합니다.
-        개발자(사업자) 및 연락처 정보는 Google Play 스토어의 해당 앱 상세 페이지(개발자 정보)를 참고해 주세요.
-      </p>
-
-      <div class="card">
-        <h2>1) 요약</h2>
-        <ul>
-          <li>앱은 스캔 기록/즐겨찾기 등을 <strong>사용자 기기 내(로컬)</strong>에 저장합니다.</li>
-          <li>앱은 회원가입/로그인이 필요하지 않습니다.</li>
-          <li>앱은 Google Mobile Ads(AdMob) 광고를 표시할 수 있으며, 광고 서비스는 아래와 같은 정보를 수집할 수 있습니다.</li>
-          <li>사용자가 스캔한 링크를 열면, 해당 웹사이트로 연결될 수 있습니다.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>2) 사용자가 제공하는 정보(기기 내 저장)</h2>
-        <p>앱은 다음 정보를 사용자의 기기 내에 저장할 수 있습니다.</p>
-        <ul>
-          <li>스캔한 내용(예: URL 또는 텍스트)</li>
-          <li>스캔 시각(타임스탬프)</li>
-          <li>즐겨찾기 여부</li>
-          <li>사용자가 입력한 태그/메모(선택)</li>
-          <li>앱 설정(예: 언어 선택, “링크 열기 전 확인” 등)</li>
-        </ul>
-        <p>위 정보는 기본적으로 로컬 저장되며, 개발자가 앱을 통해 직접 수집·수신하지 않습니다.</p>
-      </div>
-
-      <div class="card">
-        <h2>3) 자동으로 수집될 수 있는 정보</h2>
-        <p>
-          앱은 개발자 서버로 개인정보를 전송하도록 설계되어 있지 않습니다.
-          다만, 앱에서 사용하는 제3자 서비스(예: 광고 SDK)가 아래와 같은 정보를 자동 수집할 수 있습니다.
-        </p>
-        <ul>
-          <li>광고 식별자(Advertising ID 등), IP 주소 및 IP 기반의 대략적 위치 정보</li>
-          <li>광고 노출/클릭 등 광고 성과 측정 및 진단 정보</li>
-          <li>기기 정보(OS 버전, 기기 모델, 언어 등)</li>
-        </ul>
-        <p class="muted">수집 범위는 사용자 기기 설정(예: 광고 개인화 설정) 및 SDK 정책에 따라 달라질 수 있습니다.</p>
-      </div>
-
-      <div class="card">
-        <h2>4) 광고(Google Mobile Ads / AdMob)</h2>
-        <p>
-          앱은 Google Mobile Ads(AdMob)를 통해 광고를 표시합니다. AdMob은 광고 제공 및 측정을 위해 정보를 수집·이용할 수 있으며,
-          지역/설정에 따라 맞춤형 광고(개인화 광고)를 제공할 수 있습니다.
-        </p>
-        <p>
-          Google의 정책은 아래에서 확인할 수 있습니다:
-          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 광고/기술</a>,
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>5) 링크 열기 / 외부 웹사이트</h2>
-        <p>앱에서 스캔한 URL을 외부 브라우저로 열 경우:</p>
-        <ul>
-          <li>사용자 기기가 해당 웹사이트로 직접 연결됩니다.</li>
-          <li>해당 웹사이트의 개인정보처리방침 및 데이터 처리 정책이 적용됩니다.</li>
-        </ul>
-        <p>
-          앱은 참고용으로 “도메인 안전도” 라벨을 표시할 수 있으나, 이는 휴리스틱(추정)이며 보안을 보장하지 않습니다.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>6) 보유 및 이용기간</h2>
-        <p>
-          앱 데이터는 사용자 기기 내에 저장됩니다. 앱은 성능/안정성을 위해 저장 개수에 상한을 둘 수 있으며,
-          상한 도달 시 오래된 기록을 삭제하고 새 기록을 저장할 수 있습니다.
-          사용자는 앱 내 기능을 통해 개별 삭제 또는 전체 삭제를 할 수 있고, 앱 삭제 시 일반적으로 로컬 데이터도 삭제됩니다.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>7) 제3자 제공 및 위탁</h2>
-        <p>개발자는 사용자의 개인정보를 판매하지 않습니다.</p>
-        <p>다만, 아래 경우에 한해 제3자에게 정보가 제공될 수 있습니다.</p>
-        <ul>
-          <li><strong>광고 제공자</strong>(예: Google Mobile Ads/AdMob): 광고 제공 및 성과 측정</li>
-          <li><strong>법적 의무</strong>: 법령 준수 또는 권리/안전 보호를 위해 필요한 경우</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>8) 아동의 개인정보</h2>
-        <p>
-          본 앱은 만 13세 미만 아동(또는 국가별 최소 동의 연령 미만)을 대상으로 하지 않으며,
-          개발자는 아동의 개인정보를 고의로 수집하지 않습니다.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>9) 보안</h2>
-        <p>
-          앱은 정보를 기기 내에 저장합니다. 개발자는 합리적인 보안 조치를 위해 노력하지만,
-          어떤 저장/전송 방식도 100% 안전하다고 보장할 수는 없습니다.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>10) 이용자의 선택권</h2>
-        <ul>
-          <li>앱 내에서 기록/즐겨찾기 삭제 또는 전체 삭제를 할 수 있습니다.</li>
-          <li>가능한 경우, Google/기기 설정에서 광고 개인화를 관리할 수 있습니다.</li>
-          <li>링크 열기 여부 및 “열기 전 확인” 설정을 사용자가 선택할 수 있습니다.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>11) 방침 변경</h2>
-        <p>
-          본 방침은 필요 시 변경될 수 있으며, 변경된 방침은 본 문서가 게시된 URL에서 확인할 수 있습니다.
-          변경 후 앱을 계속 이용하는 경우, 변경된 방침에 동의한 것으로 봅니다.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>12) 문의</h2>
-        <p>
-          개발자(사업자) 및 연락처 정보는 Google Play 스토어의 해당 앱 상세 페이지(개발자 정보)를 참고해 주세요.
-        </p>
-      </div>
-
-      <div class="footer">
-        시행일자: <span id="eff-ko"></span>
-      </div>
-    </section>
+    <div>
+      <h1 id="page-title">Privacy Policy</h1>
+      <p class="subtitle" id="subtitle">QR Scan Log</p>
+    </div>
   </div>
 
-  <script>
-    (function () {
-      function setLang(lang) {
-        var isEN = (lang === 'en');
-        document.getElementById('sec-en').classList.toggle('hide', !isEN);
-        document.getElementById('sec-ko').classList.toggle('hide', isEN);
-        document.getElementById('btn-en').setAttribute('aria-pressed', isEN ? 'true' : 'false');
-        document.getElementById('btn-ko').setAttribute('aria-pressed', isEN ? 'false' : 'true');
-        document.documentElement.lang = isEN ? 'en' : 'ko';
-        try { localStorage.setItem('pp_lang', lang); } catch (_) {}
-      }
+  <div class="developer">JCraft Studio</div>
 
-      // effective date
-      var d = new Date();
-      var y = d.getFullYear();
-      var m = String(d.getMonth() + 1).padStart(2, '0');
-      var day = String(d.getDate()).padStart(2, '0');
-      var iso = y + '-' + m + '-' + day;
-      document.getElementById('eff-en').textContent = iso;
-      document.getElementById('eff-ko').textContent = iso;
+  <span class="pill" id="updated-date">
+    Last updated: 2026-12-14
+  </span>
 
-      // default language: saved -> browser
-      var saved = null;
-      try { saved = localStorage.getItem('pp_lang'); } catch (_) {}
-      var browser = (navigator.language || 'en').toLowerCase().startsWith('ko') ? 'ko' : 'en';
-      setLang(saved || browser);
+  <nav class="lang" id="language-switcher"
+       aria-label="Language selection / 언어 선택" hidden>
+    <button class="btn" id="btn-en" type="button"
+            lang="en" aria-controls="sec-en"
+            aria-pressed="false">English</button>
+    <button class="btn" id="btn-ko" type="button"
+            lang="ko" aria-controls="sec-ko"
+            aria-pressed="false">한국어</button>
+  </nav>
+</header>
 
-      document.getElementById('btn-en').addEventListener('click', function(){ setLang('en'); });
-      document.getElementById('btn-ko').addEventListener('click', function(){ setLang('ko'); });
-    })();
-  </script>
+<!-- ========================================= -->
+<!-- 한국어 개인정보처리방침                    -->
+<!-- ========================================= -->
+
+<article id="sec-ko" lang="ko">
+
+<div class="card">
+  <h2>개인정보 처리 핵심 안내</h2>
+  <p>
+    본 개인정보처리방침은 JCraft Studio(이하 "개발자")가
+    제공하는 모바일 애플리케이션
+    <strong>QR Scan Log</strong>(이하 "앱")에 적용됩니다.
+  </p>
+  <p>
+    앱은 QR코드의 내용을 인식하고 스캔 기록, 즐겨찾기,
+    메모 및 태그를 관리하기 위한 독립적인 유틸리티입니다.
+  </p>
+
+  <div class="notice">
+    <strong>개인정보 보호 원칙</strong>
+    <ul>
+      <li>별도의 회원가입 및 로그인이 필요하지 않습니다.</li>
+      <li>스캔 기록과 즐겨찾기는 사용자 기기에 저장합니다.</li>
+      <li>스캔한 URL, 텍스트 및 메모를 개발자 서버로 자동 전송하지 않습니다.</li>
+      <li>QR코드의 내용을 광고 타기팅이나 AI 모델 학습에 사용하지 않습니다.</li>
+      <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 기준으로 합니다.</li>
+      <li>배너 및 전면광고를 사용하며 보상형 광고는 제공하지 않습니다.</li>
+      <li>전면광고는 최소 3분의 표시 간격을 적용하도록 설계되었습니다.</li>
+      <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+    </ul>
+  </div>
+
+  <div class="warning">
+    <strong>QR코드 및 외부 링크 보안 안내</strong>
+    <p>
+      QR코드에는 악성 웹사이트 주소, 피싱 링크,
+      개인 인증정보 또는 결제 관련 정보가 포함될 수 있습니다.
+      앱에서 QR코드를 정상적으로 인식했다는 사실은
+      해당 내용이 안전하거나 신뢰할 수 있다는 의미가 아닙니다.
+    </p>
+    <p>
+      도메인 안전도 표시는 참고용 추정 정보이며
+      웹사이트의 안전성을 인증하거나 보장하지 않습니다.
+    </p>
+  </div>
+</div>
+
+<nav class="card toc" aria-label="목차">
+  <h2>목차</h2>
+  <ol>
+    <li><a href="#ko-1">개요 및 요약</a></li>
+    <li><a href="#ko-2">사용자가 제공하는 정보</a></li>
+    <li><a href="#ko-3">자동으로 처리되는 정보</a></li>
+    <li><a href="#ko-4">광고 및 제3자 광고 서비스</a></li>
+    <li><a href="#ko-5">링크 열기 및 외부 웹사이트</a></li>
+    <li><a href="#ko-6">데이터 보관 및 삭제</a></li>
+    <li><a href="#ko-7">정보 제공 및 공유</a></li>
+    <li><a href="#ko-8">아동 개인정보 및 연령 보호</a></li>
+    <li><a href="#ko-9">정보 보안 및 책임 범위</a></li>
+    <li><a href="#ko-10">이용자의 선택권 및 권리</a></li>
+    <li><a href="#ko-11">개인정보처리방침 변경</a></li>
+    <li><a href="#ko-12">개발자 정보 및 문의</a></li>
+  </ol>
+</nav>
+
+<section class="card" id="ko-1">
+<h2>1. 개요 및 요약</h2>
+
+<p>
+QR Scan Log는 QR코드의 내용을 확인하고
+스캔 결과를 기록 및 관리하기 위한 앱입니다.
+</p>
+
+<p>앱에서 지원하는 주요 기능은 다음과 같습니다.</p>
+
+<ul>
+  <li>QR코드 인식 및 내용 확인</li>
+  <li>URL 또는 텍스트 스캔 결과 저장</li>
+  <li>스캔 시각 기록</li>
+  <li>스캔 기록 및 즐겨찾기 관리</li>
+  <li>사용자가 입력한 메모 및 태그 관리</li>
+  <li>스캔 기록 개별 삭제 및 전체 삭제</li>
+  <li>링크 열기 전 확인 설정</li>
+  <li>지원되는 도메인 안전도 참고 표시</li>
+  <li>언어 및 앱 환경설정 관리</li>
+</ul>
+
+<p>
+핵심적인 스캔 기록 관리 기능은 별도의 개발자 운영
+서버 없이 기기 내부에서 동작하도록 설계되었습니다.
+광고, 필요한 플랫폼 기능 및 이용자가 선택한 외부
+웹사이트 연결은 인터넷을 사용할 수 있습니다.
+</p>
+
+<p>
+로컬 저장 방식은 앱 전체에서 모든 네트워크 통신이
+발생하지 않는다는 의미가 아닙니다.
+</p>
+</section>
+
+<section class="card" id="ko-2">
+<h2>2. 사용자가 제공하는 정보</h2>
+
+<h3>2.1 회원가입 및 직접적인 개인정보 수집</h3>
+
+<p>
+앱은 별도의 회원가입 또는 로그인 기능을 제공하지 않습니다.
+기본적인 스캔 및 기록 관리 기능을 이용하기 위해
+성명, 전화번호, 이메일 주소 또는 신분증 정보를
+개발자에게 직접 제출할 필요가 없습니다.
+</p>
+
+<p>
+다만 QR코드에 포함된 내용이나 이용자가 입력한
+메모 및 태그에는 개인정보 또는 민감한 인증정보가
+포함될 수 있습니다.
+</p>
+
+<p>
+이러한 정보는 이용자가 요청한 기능 제공을 위해
+기기 내부에서 처리하며 개발자는 이를 자체 서버로
+자동 수집하지 않습니다.
+</p>
+
+<h3>2.2 로컬에서 처리 및 저장하는 정보</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="정보 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>QR코드 인식 내용</td>
+  <td>URL 및 텍스트 확인</td>
+  <td>로컬 처리 및 저장</td>
+</tr>
+<tr>
+  <td>스캔 시각</td>
+  <td>스캔 기록 관리</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>즐겨찾기 상태</td>
+  <td>기록 분류 및 관리</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>이용자가 입력한 태그 및 메모</td>
+  <td>기록 관리 및 구분</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>언어 설정</td>
+  <td>이용자 환경 유지</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>링크 열기 전 확인 설정</td>
+  <td>외부 링크 이용 관리</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>광고 표시 시각 및 상태</td>
+  <td>광고 빈도 관리</td>
+  <td>필요한 로컬 처리</td>
+</tr>
+<tr>
+  <td>연령 관련 정보</td>
+  <td>법령 준수 및 연령 보호</td>
+  <td>필요한 범위의 로컬 처리</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+실제 처리 및 저장 항목은 설치된 앱 버전과 이용하는
+기능에 따라 달라질 수 있습니다.
+</p>
+
+<h3>2.3 카메라 및 QR코드 인식</h3>
+
+<p>
+카메라를 이용한 QR코드 스캔 기능이 지원되는 경우
+앱은 QR코드 인식을 위해 카메라 접근 권한을
+요청할 수 있습니다.
+</p>
+
+<p>
+카메라 입력은 이용자가 요청한 QR코드 인식을 위한
+목적으로 처리하며, 개발자는 카메라 영상이나
+QR코드 이미지를 자체 서버로 자동 업로드하거나
+광고 서비스에 직접 제공하지 않는 것을 원칙으로 합니다.
+</p>
+
+<p>
+앱은 QR코드 인식을 이용하여 얼굴 인식,
+생체정보 수집, 이용자의 실제 연령 추정 또는
+지속적인 주변 환경 감시를 수행하지 않습니다.
+</p>
+
+<p>
+이용자는 Android 설정에서 카메라 접근 권한을
+관리하거나 철회할 수 있습니다.
+권한을 허용하지 않는 경우 해당 권한이 필요한
+스캔 기능이 제한될 수 있습니다.
+</p>
+
+<h3>2.4 QR코드에 포함될 수 있는 개인정보</h3>
+
+<p>
+QR코드의 내용에 따라 다음과 같은 정보가
+스캔 결과에 포함될 수 있습니다.
+</p>
+
+<ul>
+  <li>웹사이트 주소 및 URL 매개변수</li>
+  <li>이름, 이메일 주소 및 연락처 정보</li>
+  <li>계정 관련 정보 및 인증용 문자열</li>
+  <li>Wi-Fi 접속 정보</li>
+  <li>결제 관련 식별정보</li>
+  <li>티켓, 예약 및 입장권 관련 정보</li>
+  <li>기타 이용자가 스캔한 텍스트</li>
+</ul>
+
+<p>
+위 항목은 QR코드에 포함될 수 있는 데이터의 예시이며
+앱이 해당 정보를 별도로 요청하거나 모든 유형에 대한
+전용 기능을 제공한다는 의미는 아닙니다.
+</p>
+
+<div class="notice">
+  <strong>스캔 데이터 처리 제한</strong>
+  <ul>
+    <li>스캔 내용과 URL을 광고 SDK에 직접 전달하지 않습니다.</li>
+    <li>스캔 기록을 이용하여 맞춤형 광고를 선정하지 않습니다.</li>
+    <li>저장된 링크를 이용하여 방문 성향을 상업적으로 분석하지 않습니다.</li>
+    <li>QR코드에 포함된 인증정보를 이용하여 외부 계정에 대신 로그인하지 않습니다.</li>
+    <li>결제 정보, 티켓 정보 및 개인 기록을 상업적으로 프로파일링하지 않습니다.</li>
+    <li>사용자 기록을 판매하거나 AI 모델 학습에 사용하지 않습니다.</li>
+  </ul>
+</div>
+</section>
+
+<section class="card" id="ko-3">
+<h2>3. 자동으로 처리될 수 있는 정보</h2>
+
+<h3>3.1 광고 및 플랫폼 관련 정보</h3>
+
+<p>
+앱은 스캔 기록을 개발자 운영 서버로 자동 전송하도록
+설계되어 있지 않습니다.
+다만 광고 및 필요한 플랫폼 서비스는 다음 정보를
+자동으로 처리할 수 있습니다.
+</p>
+
+<ul>
+  <li>Android 광고 ID 및 허용된 기기 식별자</li>
+  <li>IP 주소 및 네트워크 연결 정보</li>
+  <li>IP 주소를 기반으로 추정되는 대략적인 위치</li>
+  <li>기기 모델, 제조사 및 운영체제 정보</li>
+  <li>언어, 앱 버전 및 SDK 관련 정보</li>
+  <li>광고 요청, 노출 및 클릭 정보</li>
+  <li>기술적 오류, 충돌 및 진단 정보</li>
+  <li>부정행위 및 무효 트래픽 방지 관련 정보</li>
+  <li>해당하는 경우 개인정보 보호 동의 및 처리 제한 상태</li>
+</ul>
+
+<p>
+실제 처리 범위는 설치된 SDK 버전, 광고 서비스 구성,
+기기 설정, 이용 지역, 개인정보 보호 선택 및
+관계 법령에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+광고 ID와 IP 주소는 이용자의 성명이 포함되지 않더라도
+관계 법령에 따라 개인정보에 해당할 수 있습니다.
+</p>
+
+<h3>3.2 정보 처리 목적</h3>
+
+<ul>
+  <li>QR코드 인식 및 스캔 결과 제공</li>
+  <li>스캔 기록, 즐겨찾기 및 메모 관리</li>
+  <li>이용자가 요청한 외부 링크 열기</li>
+  <li>앱 환경설정 유지</li>
+  <li>배너 및 전면광고 제공</li>
+  <li>일반적인 광고 성과 측정 및 빈도 관리</li>
+  <li>서비스 안정성 유지 및 기술적 오류 대응</li>
+  <li>무효 트래픽 및 부정행위 방지</li>
+  <li>이용자 문의 대응 및 법적 의무 이행</li>
+</ul>
+
+<p>
+스캔 기록, 광고 관련 기술 정보 및 연령 관련 정보는
+각각의 처리 목적에 따라 구분합니다.
+Google Play Age Signals 정보에는 제8조의 별도
+목적 제한이 적용됩니다.
+</p>
+</section>
+
+<section class="card" id="ko-4">
+<h2>4. 광고 및 제3자 광고 서비스</h2>
+
+<h3>4.1 최신 광고 구성</h3>
+
+<p>
+앱은 무료 서비스 운영 및 유지 관리를 위해
+Unity LevelPlay와 Meta Audience Network를 이용하는
+광고 구성을 사용하도록 설계되었습니다.
+</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>
+    광고 미디에이션, 광고 요청 및 관리,
+    일반적인 광고 성과 측정과 부정행위 방지를
+    지원하는 플랫폼입니다.
+  </p>
+  <ul>
+    <li>
+      <a href="https://unity.com/legal/privacy-policy"
+         target="_blank" rel="noopener noreferrer">
+        Unity 개인정보처리방침
+      </a>
+    </li>
+    <li>
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+         target="_blank" rel="noopener noreferrer">
+        Unity 게임 플레이어 및 앱 이용자 개인정보처리방침
+      </a>
+    </li>
+    <li>
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+         target="_blank" rel="noopener noreferrer">
+        Unity 개인정보 보호 FAQ
+      </a>
+    </li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>
+    최신 광고 구성에서 사용하는 단독 광고 제공
+    네트워크로 광고 제공, 광고 성과 측정,
+    서비스 보안 및 부정행위 방지를 지원합니다.
+  </p>
+  <ul>
+    <li>
+      <a href="https://www.facebook.com/privacy/policy/"
+         target="_blank" rel="noopener noreferrer">
+        Meta 개인정보처리방침
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/audiencenetwork/"
+         target="_blank" rel="noopener noreferrer">
+        Meta Audience Network
+      </a>
+    </li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Google Play 및 Android</strong>
+  <p>
+    앱 배포, 필요한 플랫폼 기능 및 적용 가능한
+    연령 관련 보호 조치를 지원합니다.
+  </p>
+  <ul>
+    <li>
+      <a href="https://policies.google.com/privacy?hl=ko"
+         target="_blank" rel="noopener noreferrer">
+        Google 개인정보처리방침
+      </a>
+    </li>
+    <li>
+      <a href="https://developer.android.com/google/play/age-signals/overview"
+         target="_blank" rel="noopener noreferrer">
+        Google Play Age Signals API
+      </a>
+    </li>
+  </ul>
+</div>
+
+<p>
+최신 광고 구성에서는 Google AdMob, Google Mobile Ads SDK,
+Unity Ads, ironSource Ads, Unity AdQuality,
+AppLovin 및 Pangle을 광고 제공에 사용하지 않는 것을
+기준으로 합니다.
+</p>
+
+<h3>4.2 광고 유형</h3>
+
+<p>최신 광고 구성에서 사용하는 광고 유형은 다음과 같습니다.</p>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면광고</li>
+</ul>
+
+<p>최신 광고 구성에서는 다음 기능을 제공하지 않습니다.</p>
+
+<ul>
+  <li>보상형 광고</li>
+  <li>광고 시청을 통한 기능 해금</li>
+  <li>광고 시청을 통한 일시적인 광고 면제</li>
+  <li>개발자 응원 목적의 광고 시청</li>
+  <li>앱 종료를 조건으로 하는 전면광고</li>
+</ul>
+
+<p>
+개발자의 다른 앱 및 웹툴을 홍보하기 위한
+별도의 교차 홍보 기능도 포함하지 않는 것을
+기준으로 합니다.
+</p>
+
+<h3>4.3 전면광고 표시 간격</h3>
+
+<div class="notice">
+  <strong>전면광고 최소 표시 간격</strong>
+  <ul>
+    <li>최소 표시 간격: 3분(180초)</li>
+    <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+    <li>앱 종료 및 미사용 중에도 표시 간격이 경과하도록 설계되었습니다.</li>
+    <li>앱 재실행만으로 남은 표시 간격이 초기화되지 않도록 설계되었습니다.</li>
+    <li>광고 표시 실패는 실제 광고 표시와 구분합니다.</li>
+    <li>표시 간격이 경과하더라도 광고가 반드시 표시되는 것은 아닙니다.</li>
+  </ul>
+</div>
+
+<p>
+전면광고는 앱의 자연스러운 기능 전환 시점에
+광고 표시 조건이 충족되는 경우 제공될 수 있습니다.
+QR코드 인식, 스캔 결과 확인 및 외부 링크 열기 확인
+절차가 불필요하게 방해되지 않도록 광고 표시 시점을
+관리하는 것을 원칙으로 합니다.
+</p>
+
+<h3>4.4 광고 정보와 스캔 기록의 분리</h3>
+
+<div class="notice">
+  <strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+  <ul>
+    <li>스캔한 QR코드 이미지 및 인식 내용</li>
+    <li>스캔한 웹사이트 주소 및 URL 매개변수</li>
+    <li>사용자가 스캔한 텍스트</li>
+    <li>개별 QR코드 스캔 기록 및 스캔 시각</li>
+    <li>즐겨찾기 목록</li>
+    <li>이용자가 입력한 메모 및 태그</li>
+    <li>QR코드에 포함된 개인 및 계정 관련 정보</li>
+    <li>QR코드에 포함된 결제 및 인증정보</li>
+    <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+  </ul>
+  <p>
+    개발자는 이러한 정보를 광고 타기팅, 마케팅,
+    이용자 추적, 상업적 프로파일링 또는 AI 모델
+    학습에 사용하지 않습니다.
+  </p>
+</div>
+
+<p>
+개발자는 일반적인 집계 광고 성과 및 수익 보고서를
+확인할 수 있으나 이를 개별 이용자의 스캔 기록,
+URL, 즐겨찾기 또는 연령 정보와 결합하여
+분석하지 않습니다.
+</p>
+
+<p>
+광고 서비스가 처리하는 앱 식별자 등의 기술 정보로
+QR코드 스캔 앱을 이용한다는 사실이 드러날 수 있습니다.
+이는 개별 스캔 내용을 광고 서비스에 직접 제공하는 것과
+구분됩니다.
+</p>
+
+<h3>4.5 광고 개인화 및 개인정보 보호 선택</h3>
+
+<p>
+광고 서비스는 이용 지역, 기기 설정, 서비스 구성,
+개인정보 보호 선택 및 관계 법령에 따라
+맞춤형 또는 비맞춤형 광고를 제공할 수 있습니다.
+</p>
+
+<p>
+이용자는 Android 개인정보 보호 설정에서 지원되는
+광고 ID 재설정, 삭제 및 광고 관련 개인정보 보호
+설정을 관리할 수 있습니다.
+</p>
+
+<p>
+앱 또는 광고 서비스가 추가적인 개인정보 보호
+선택 수단을 제공하는 경우 이를 이용할 수 있습니다.
+광고 개인화 제한이나 광고 ID 삭제가 모든 광고 및
+기술 정보 처리의 중단을 의미하지는 않습니다.
+</p>
+
+<p>
+관계 법령에서 사전 동의, 동의 철회 또는 거부
+수단을 요구하는 경우 해당 요건이 적용됩니다.
+앱 설치, 이용, 개인정보처리방침 열람 또는 성인 여부
+확인만으로 별도로 필요한 광고 관련 동의가
+충족되는 것은 아닙니다.
+</p>
+
+<h3>4.6 이전 앱 버전</h3>
+
+<p>
+이전 앱 버전에서는 Google AdMob 및
+Google Mobile Ads SDK를 이용하여 광고를 제공하였습니다.
+이전 버전을 이용하는 경우 해당 버전에 포함된
+광고 서비스의 정보 처리 방식이 적용될 수 있습니다.
+</p>
+
+<ul>
+  <li>
+    <a href="https://policies.google.com/privacy?hl=ko"
+       target="_blank" rel="noopener noreferrer">
+      Google 개인정보처리방침
+    </a>
+  </li>
+  <li>
+    <a href="https://policies.google.com/technologies/ads?hl=ko"
+       target="_blank" rel="noopener noreferrer">
+      Google 광고 개인정보 보호 안내
+    </a>
+  </li>
+</ul>
+</section>
+
+<section class="card" id="ko-5">
+<h2>5. 링크 열기 및 외부 웹사이트</h2>
+
+<h3>5.1 이용자가 선택한 외부 링크</h3>
+
+<p>
+이용자가 스캔한 URL을 외부 브라우저 또는
+지원되는 외부 앱으로 열면 이용자의 기기가
+해당 목적지 서비스에 연결될 수 있습니다.
+</p>
+
+<p>
+이 과정에서 목적지 웹사이트 또는 외부 서비스는
+다음 정보를 처리할 수 있습니다.
+</p>
+
+<ul>
+  <li>IP 주소 및 접속 시각</li>
+  <li>브라우저 및 기기 정보</li>
+  <li>이용자가 요청한 URL 및 URL 매개변수</li>
+  <li>해당 서비스의 쿠키 및 접속 기록</li>
+  <li>이용자가 외부 서비스에 직접 입력한 정보</li>
+</ul>
+
+<p>
+해당 정보에는 목적지 서비스의 개인정보처리방침,
+이용약관 및 보안 정책이 적용됩니다.
+</p>
+
+<p>
+이용자가 직접 링크를 열어 외부 서비스에 접속하는 것은
+개발자가 자체 운영 서버에 스캔 기록을 수집하는 것과
+구분됩니다.
+</p>
+
+<h3>5.2 링크 열기 전 확인 설정</h3>
+
+<p>
+이용자는 앱에서 지원하는 "링크 열기 전 확인"
+설정을 이용하여 외부 링크 열기 여부를 관리할 수 있습니다.
+</p>
+
+<p>
+중요한 계정정보, 결제 또는 인증정보와 관련된 링크는
+실제 목적지 주소를 확인한 후 이용하시기 바랍니다.
+</p>
+
+<h3>5.3 도메인 안전도 표시</h3>
+
+<p>
+앱은 참고용으로 도메인 안전도 또는
+URL 관련 추정 정보를 표시할 수 있습니다.
+</p>
+
+<p>
+이러한 표시는 휴리스틱 또는 지원되는 판단 기준에
+따른 참고 정보이며 전문적인 악성코드 분석,
+실시간 보안 검증 또는 공식 웹사이트 안전성 인증을
+대체하지 않습니다.
+</p>
+
+<div class="warning">
+  <strong>도메인 안전도 판단의 한계</strong>
+  <ul>
+    <li>안전하다고 표시된 주소에도 악성 콘텐츠가 포함될 수 있습니다.</li>
+    <li>정상적인 웹사이트가 위험한 주소로 표시될 수 있습니다.</li>
+    <li>단축 URL은 실제 목적지 주소를 숨길 수 있습니다.</li>
+    <li>웹사이트는 접속 후 다른 주소로 이동시킬 수 있습니다.</li>
+    <li>HTTPS 연결만으로 웹사이트의 신뢰성이 보장되지는 않습니다.</li>
+    <li>웹사이트의 콘텐츠나 보안 상태는 변경될 수 있습니다.</li>
+  </ul>
+</div>
+
+<p>
+도메인 안전도 표시 기능이 외부 네트워크 조회를
+사용하는 경우 조회에 필요한 정보 및 처리 방식은
+실제 적용된 기능과 관련 서비스 구성에 따릅니다.
+</p>
+
+<h3>5.4 피싱 및 악성 QR코드 주의</h3>
+
+<p>
+출처를 알 수 없는 QR코드에서 연결된 웹사이트가
+비밀번호, PIN, 일회용 인증번호, 금융기관 로그인
+정보 또는 결제정보를 요구하는 경우
+해당 서비스의 공식 주소와 신뢰성을 별도로
+확인하시기 바랍니다.
+</p>
+
+<p>
+앱을 통해 QR코드를 인식했다는 사실이 해당 QR코드의
+발급자, 상품, 결제 요청, 티켓 또는 웹사이트가
+공식적으로 인증되었다는 의미는 아닙니다.
+</p>
+
+<p>
+앱은 이용자를 대신하여 금융거래를 승인하거나
+외부 계정의 접근 권한을 인증하는 서비스가 아닙니다.
+</p>
+
+<h3>5.5 외부 광고 및 서비스</h3>
+
+<p>
+광고 또는 개인정보 보호 관련 링크를 통해
+외부 웹사이트나 애플리케이션으로 이동할 수 있습니다.
+외부 광고는 개발자의 공식적인 추천이나
+보안 인증을 의미하지 않습니다.
+</p>
+
+<p>
+독립적인 외부 서비스에 대한 개발자의 통제 범위가
+제한된다는 사실은 관계 법령상 개발자의 책임과
+개인정보 보호 의무를 배제하지 않습니다.
+</p>
+</section>
+
+<section class="card" id="ko-6">
+<h2>6. 데이터 보관 및 삭제</h2>
+
+<h3>6.1 로컬 저장 및 보관 기간</h3>
+
+<p>
+스캔 기록, 즐겨찾기, 메모, 태그 및 환경설정은
+이용자 기기 내부에 저장됩니다.
+데이터는 기능 제공에 필요한 기간 또는 이용자가
+삭제할 때까지 보관될 수 있습니다.
+</p>
+
+<p>
+앱은 성능 및 안정성을 위해 저장 가능한 기록 수에
+상한을 둘 수 있습니다.
+저장 상한에 도달하면 실제 앱의 저장 방식에 따라
+오래된 기록이 삭제되고 새로운 기록이 저장될 수 있습니다.
+</p>
+
+<p>
+광고 빈도 관리를 위해 직전 전면광고의 실제 표시
+시각 및 필요한 상태 정보가 로컬에 저장될 수 있습니다.
+</p>
+
+<p>
+연령 관련 정보는 법령 준수 및 연령에 적합한
+보호 조치에 필요한 범위와 기간으로 제한하여
+처리합니다.
+</p>
+
+<h3>6.2 데이터 삭제 방법</h3>
+
+<ul>
+  <li>앱 내 개별 스캔 기록 삭제</li>
+  <li>앱 내 즐겨찾기 및 저장 기록 관리</li>
+  <li>지원되는 전체 기록 삭제 기능</li>
+  <li>Android 설정에서 앱 데이터 또는 저장공간 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>
+캐시 삭제만으로 모든 스캔 기록 및 앱 설정이
+삭제되는 것은 아닙니다.
+</p>
+
+<p>
+앱 데이터를 삭제하거나 앱을 제거하면 일반적으로
+앱 전용 저장공간의 데이터가 삭제됩니다.
+</p>
+
+<h3>6.3 별도로 저장하거나 공유한 정보</h3>
+
+<p>
+이용자가 별도로 저장한 화면 캡처, 복사한 QR코드 내용,
+외부 서비스에 공유한 정보 및 브라우저 방문 기록은
+앱 데이터를 삭제하거나 앱을 제거한 이후에도
+남아 있을 수 있습니다.
+</p>
+
+<p>
+이러한 정보는 각 저장 위치, 브라우저 또는 외부 서비스에서
+직접 관리하거나 삭제해야 할 수 있습니다.
+</p>
+
+<h3>6.4 Android 시스템 백업 및 기기 이전</h3>
+
+<p>
+Android 시스템 백업, 기기 이전 및 이용자의
+백업 설정에 따라 일부 로컬 데이터가 별도로
+저장되거나 복원될 수 있습니다.
+</p>
+
+<p>
+실제 백업 범위는 앱의 백업 구성, 데이터 저장 방식
+및 기기 설정에 따라 달라질 수 있습니다.
+</p>
+
+<h3>6.5 계정 및 원격 복구</h3>
+
+<p>
+앱은 별도의 개발자 운영 회원계정 시스템을
+제공하지 않으므로 독립적인 앱 계정 삭제 절차는
+필요하지 않습니다.
+</p>
+
+<p>
+개발자는 이용자 기기에만 저장된 스캔 기록을
+원격으로 조회, 수정, 복구 또는 삭제할 수 없습니다.
+</p>
+
+<h3>6.6 제3자 데이터 보관 및 삭제</h3>
+
+<p>
+Unity, Meta, Google 및 외부 서비스가 처리하는 정보의
+보관 기간과 삭제 절차는 각 제공업체의 개인정보처리방침
+및 적용 법령에 따릅니다.
+</p>
+
+<p>
+앱을 제거하더라도 제3자 서비스가 이전에 처리한
+정보가 자동으로 삭제되는 것은 아닙니다.
+</p>
+</section>
+
+<section class="card" id="ko-7">
+<h2>7. 정보 제공 및 공유</h2>
+
+<h3>7.1 사용자 스캔 기록 보호</h3>
+
+<p>
+개발자는 이용자가 스캔한 QR코드 내용, 웹사이트 주소,
+텍스트, 즐겨찾기 및 개인 메모를 판매하거나
+임대하지 않습니다.
+</p>
+
+<p>
+해당 기록을 광고주, 데이터 중개업체,
+마케팅 업체 또는 기타 사업자에게 상업적인 목적으로
+직접 제공하지 않습니다.
+</p>
+
+<h3>7.2 제한적인 정보 제공</h3>
+
+<p>
+다음과 같은 경우 관계 법령에서 허용하는 범위에서
+정보가 처리되거나 제공될 수 있습니다.
+</p>
+
+<ul>
+  <li>광고 및 플랫폼 서비스가 본 방침에 설명된 기술 정보를 처리하는 경우</li>
+  <li>이용자가 직접 외부 링크를 열거나 외부 서비스에 정보를 제공하는 경우</li>
+  <li>이용자가 자발적으로 개발자에게 문의하거나 자료를 제공하는 경우</li>
+  <li>관계 법령 또는 적법한 절차에 따라 실제 보유하는 정보의 제공이 요구되는 경우</li>
+  <li>보안 사고 및 권리 보호를 위해 적법한 정보 처리가 필요한 경우</li>
+</ul>
+
+<p>
+일부 관할 지역에서는 광고 식별자 등의 제공이
+법률상 개인정보의 판매, 공유 또는 타기팅 광고에
+해당할 수 있으며 관련 거부권이 적용될 수 있습니다.
+</p>
+
+<p>
+Google Play Age Signals 정보에는 제8조의 별도
+목적 및 외부 제공 제한이 적용됩니다.
+</p>
+
+<h3>7.3 개인정보 국외 처리</h3>
+
+<p>
+Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는
+광고 제공, 앱 배포, 서비스 운영 및 보안에 필요한
+기술 정보를 이용자의 거주 국가 또는 지역 외부에서
+처리하거나 보관할 수 있습니다.
+</p>
+
+<p>해당 정보에는 다음 항목이 포함될 수 있습니다.</p>
+
+<ul>
+  <li>광고 식별자 및 허용된 기기 식별자</li>
+  <li>IP 주소 및 일반적인 접속 지역</li>
+  <li>기기 및 운영체제 정보</li>
+  <li>앱 식별자 및 버전 정보</li>
+  <li>광고 상호작용 및 기술적 진단 정보</li>
+</ul>
+
+<p>
+구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는
+실제 서비스 구성과 각 제공업체의 개인정보 보호 자료에
+따라 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 이용자의 스캔 기록, 즐겨찾기, 메모 및
+Google Play Age Signals 정보를 자체 서버에 저장하기
+위해 국외로 전송하지 않습니다.
+</p>
+
+<p>
+이용자가 외국에 위치한 웹사이트 또는 외부 서비스를
+직접 이용하거나 시스템 백업을 사용하는 경우
+해당 서비스가 정보를 국외 처리할 수 있습니다.
+</p>
+
+<p>
+관계 법령에서 국외 이전에 대한 별도의 고지,
+동의 또는 보호 조치를 요구하는 경우
+해당 요건이 적용됩니다.
+</p>
+</section>
+
+<section class="card" id="ko-8">
+<h2>8. 아동 개인정보 및 연령 관련 보호 조치</h2>
+
+<h3>8.1 아동의 개인정보 보호</h3>
+
+<p>
+본 앱은 일반 이용자를 위한 QR코드 스캔 및 기록
+관리 유틸리티이며 만 13세 미만 또는 해당 지역
+법령에서 정의하는 아동을 주요 대상으로
+설계되지 않았습니다.
+</p>
+
+<p>
+개발자는 아동에게 직접적인 개인정보 제출을
+유도하거나 아동의 개인정보를 의도적으로
+수집하기 위한 서비스를 운영하지 않습니다.
+</p>
+
+<p>
+실제 대상 이용자층, 콘텐츠 등급, 배포 지역 및
+관계 법령에 따라 추가적인 아동 개인정보 보호
+요건이 적용될 수 있습니다.
+</p>
+
+<h3>8.2 Google Play Age Signals API</h3>
+
+<p>
+앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경
+제공을 위해 Google Play Age Signals API를
+이용할 수 있습니다.
+</p>
+
+<p>
+Google Play를 통해 제공받는 연령대, 연령 관련 상태
+및 관련 신호는 해당 목적에 필요한 범위에서
+기기 내부에서 처리합니다.
+</p>
+
+<p>
+연령 신호의 제공 여부와 내용은 이용 지역,
+Google Play 계정 상태, 플랫폼 설정 및 관계 법령에
+따라 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 연령 확인을 위해 이용자의 정확한 생년월일,
+주민등록번호, 정부 발급 신분증 또는 신분증 사진을
+직접 요구하지 않습니다.
+</p>
+
+<h3>8.3 연령 관련 보호 조치</h3>
+
+<p>
+앱은 관계 법령 및 Google Play 요구사항에서
+허용하는 범위에서 이용자가 만 18세 미만으로 확인되거나
+필요한 연령 확인을 완료할 수 없는 경우
+다음 동작을 제한하도록 설계되었습니다.
+</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>
+필요한 연령 신호가 제공되지 않는 경우, 확인 오류가
+발생한 경우, 확인이 진행 중인 경우 및 이용자가
+필요한 연령 확인을 연기한 경우에도 필요한 보호 조치를
+유지하도록 설계되었습니다.
+</p>
+
+<p>
+별도의 성인 여부 자체 확인 기능이 지원되는 경우에도
+관계 법령 및 플랫폼 요구사항에서 허용하는 범위에서만
+이용할 수 있으며 법적으로 요구되는 연령 검증이나
+보호자 승인을 대체하지 않습니다.
+</p>
+
+<p>
+연령 확인이 요구되지 않는 환경에서도 적용 법령,
+플랫폼 요구사항 및 앱의 보호 설정에 따라
+필요한 보호 조치가 적용됩니다.
+</p>
+
+<p>
+이러한 제한은 앱 코드에서 직접 수행하는 광고 SDK 초기화,
+광고 요청 및 표시를 제한하기 위한 것입니다.
+SDK 자체 초기화 및 내부 네트워크 통신 여부는
+실제 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.
+</p>
+
+<div class="notice">
+  <strong>광고 제한 시 기본 기능 유지</strong>
+  <p>
+    광고가 제한되거나 제공되지 않는 경우에도
+    관계 법령 및 플랫폼 이용 요건에서 허용하는 범위에서
+    다음 기능을 계속 이용할 수 있도록 설계되었습니다.
+  </p>
+  <ul>
+    <li>QR코드 인식 및 결과 확인</li>
+    <li>스캔 기록 저장 및 관리</li>
+    <li>즐겨찾기 관리</li>
+    <li>메모 및 태그 관리</li>
+    <li>링크 열기 전 확인 설정</li>
+    <li>지원되는 도메인 안전도 참고 표시</li>
+    <li>개별 및 전체 기록 삭제</li>
+  </ul>
+</div>
+
+<h3>8.4 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals 정보 처리 원칙</strong>
+  <p>
+    개발자는 Google Play Age Signals API를 통해 제공받은
+    연령 관련 정보를 관련 법령 준수 및 연령에 적합한
+    앱 이용 환경 제공을 위한 목적으로만 처리하며,
+    그 밖의 목적으로 사용하지 않습니다.
+  </p>
+  <p>
+    연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준
+    또는 수익화 최적화 자료로 사용하지 않습니다.
+  </p>
+  <p>
+    연령 관련 보호 조치는 관계 법령 및 Google Play의
+    적용 가능한 요구사항에서 허용하는 범위에서만
+    수행합니다.
+  </p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 다른 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤형 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 이용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 빈도, 배치 및 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습이나 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+</ul>
+
+<h3>8.5 연령 정보와 QR코드 기능의 분리</h3>
+
+<ul>
+  <li>스캔한 QR코드 내용으로 이용자의 실제 연령을 추정하지 않습니다.</li>
+  <li>QR코드에 포함된 생년월일을 별도의 연령 검증을 대체하는 자료로 사용하지 않습니다.</li>
+  <li>연령 정보를 스캔 기록, 즐겨찾기 및 개인 메모와 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 스캔 결과에 삽입하지 않습니다.</li>
+  <li>연령 정보에 따라 QR코드 인식 결과를 상업적으로 변경하지 않습니다.</li>
+  <li>연령 정보를 이용하여 도메인 안전도 표시를 상업적으로 조작하지 않습니다.</li>
+  <li>연령 정보를 외부 웹사이트 URL의 매개변수로 전달하지 않습니다.</li>
+</ul>
+
+<p>
+Google Play Age Signals API의 연령 신호는
+외부 웹사이트의 이용 자격, 결제 권한, 계정 소유권
+또는 QR코드 발급자의 신원을 인증하는 정보가 아닙니다.
+</p>
+
+<h3>8.6 부모 및 법정대리인의 권리</h3>
+
+<p>
+부모 또는 법정대리인은 Android 및 Google Play에서
+지원하는 보호자 설정을 이용할 수 있습니다.
+</p>
+
+<p>
+아동의 개인정보가 부적절하게 처리되었다고 판단하는 경우
+제12조에 명시된 개발자 연락처를 통해 문의할 수 있습니다.
+개발자는 필요한 경우 적법한 권한 확인을 거쳐
+관계 법령에 따른 보호 및 삭제 조치를 검토합니다.
+</p>
+
+<p>
+Google Play 가족 정책이 적용되는 경우 광고 SDK,
+광고 콘텐츠, 개인정보 처리 및 보호자 관련 요건을
+별도로 충족해야 합니다.
+연령 관련 보호 조치만으로 모든 가족 정책 및
+콘텐츠 등급 요건이 충족되는 것은 아닙니다.
+</p>
+
+<p>
+관련 자료:
+<a href="https://developer.android.com/google/play/age-signals/overview"
+   target="_blank" rel="noopener noreferrer">
+  Google Play Age Signals API 공식 문서
+</a>
+</p>
+</section>
+
+<section class="card" id="ko-9">
+<h2>9. 정보 보안 및 책임 범위</h2>
+
+<h3>9.1 정보 보안</h3>
+
+<p>
+개발자는 불필요한 개인정보 접근 및 처리를 최소화하고
+이용자의 정보를 보호하기 위한 합리적인 기술적·관리적
+조치를 적용하도록 노력합니다.
+</p>
+
+<p>
+다만 어떠한 모바일 기기, 운영체제, 전자적 저장 또는
+인터넷 전송 방식도 절대적인 보안을 보장할 수 없습니다.
+</p>
+
+<p>
+로컬 저장 자체가 모든 스캔 기록에 별도의 데이터
+암호화가 적용되었다는 의미는 아닙니다.
+</p>
+
+<h3>9.2 기기 권한 및 시스템 기능</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="기기 권한 및 이용 목적">
+<table>
+<thead>
+<tr>
+  <th scope="col">권한 또는 시스템 기능</th>
+  <th scope="col">이용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>카메라 접근</td>
+  <td>지원되는 QR코드 인식 기능</td>
+</tr>
+<tr>
+  <td>앱 전용 저장공간</td>
+  <td>스캔 기록 및 환경설정 저장</td>
+</tr>
+<tr>
+  <td>인터넷 접근</td>
+  <td>광고 및 필요한 플랫폼 통신</td>
+</tr>
+<tr>
+  <td>네트워크 상태</td>
+  <td>네트워크 연결 상태 확인</td>
+</tr>
+<tr>
+  <td>광고 ID</td>
+  <td>허용되는 광고 제공 및 성과 측정</td>
+</tr>
+<tr>
+  <td>외부 브라우저 연결</td>
+  <td>이용자가 요청한 외부 링크 열기</td>
+</tr>
+<tr>
+  <td>Google Play 플랫폼 기능</td>
+  <td>앱 배포 및 적용 가능한 연령 보호</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+위 항목은 사용될 수 있는 권한 및 시스템 기능의 예시이며
+실제 포함 여부는 설치된 앱 버전, Android 버전 및
+SDK 구성에 따라 달라질 수 있습니다.
+</p>
+
+<h3>9.3 안전한 QR코드 이용을 위한 권장 사항</h3>
+
+<ul>
+  <li>출처를 확인할 수 있는 QR코드를 이용하시기 바랍니다.</li>
+  <li>가능한 경우 링크 열기 전 확인 설정을 사용하시기 바랍니다.</li>
+  <li>금융 및 인증 관련 링크는 공식 주소를 별도로 확인하시기 바랍니다.</li>
+  <li>민감한 인증정보가 포함된 스캔 기록을 장기간 보관하지 않도록 주의하시기 바랍니다.</li>
+  <li>기기의 화면 잠금 기능을 사용하시기 바랍니다.</li>
+  <li>앱과 운영체제를 최신 상태로 유지하시기 바랍니다.</li>
+  <li>불필요한 스캔 기록 및 화면 캡처는 삭제하시기 바랍니다.</li>
+</ul>
+
+<h3>9.4 스캔 결과의 정확성 및 한계</h3>
+
+<p>
+QR코드 인식 결과는 이미지 품질, 인쇄 상태,
+조명, 촬영 거리, 카메라 성능 및 인식 방식 등에
+영향을 받을 수 있습니다.
+</p>
+
+<p>
+개발자는 모든 QR코드가 정확하게 인식되거나
+스캔 결과가 항상 완전하게 제공된다고
+보장하지 않습니다.
+</p>
+
+<p>
+중요한 결제, 티켓 확인, 예약, 계정 인증 또는
+업무 관련 판단이 필요한 경우 공식 서비스 및
+원본 정보를 별도로 확인하시기 바랍니다.
+</p>
+
+<h3>9.5 저작권 및 사용자 데이터</h3>
+
+<p>
+앱의 독창적인 프로그램 코드, 사용자 인터페이스,
+디자인 및 개발자가 직접 제작한 콘텐츠에 관한 권리는
+JCraft Studio 또는 정당한 권리자에게 귀속됩니다.
+</p>
+
+<p>
+개발자는 이용자가 스캔하거나 저장한 QR코드 내용,
+URL, 텍스트, 메모 및 기록 자체에 대한 소유권을
+주장하지 않습니다.
+</p>
+
+<p>
+이용자는 타인의 개인정보 및 인증정보가 포함된
+QR코드를 처리할 때 관계 법령과 정당한 이용 권한을
+준수해야 합니다.
+</p>
+
+<p>
+앱에 표시되거나 언급되는 제3자의 상표, 명칭,
+로고 및 콘텐츠는 각 권리자에게 귀속됩니다.
+별도의 명시가 없는 한 본 앱은 정부기관,
+금융기관, 결제 서비스, 티켓 발급기관 또는
+QR코드 발급자와 공식적으로 제휴하거나
+인증받은 서비스가 아닙니다.
+</p>
+
+<h3>9.6 서비스 제공 및 책임 범위</h3>
+
+<p>
+본 앱은 일반적인 QR코드 인식 및 기록 관리 도구이며
+전문적인 악성코드 탐지 시스템, 피싱 차단 서비스,
+웹사이트 보안 인증 서비스 또는 금융 보안 시스템을
+대체하지 않습니다.
+</p>
+
+<p>
+기기 오류, 인식 오류, 외부 웹사이트 장애,
+악성 링크, 운영체제 제한 및 데이터 손실 등은
+앱 기능과 이용 결과에 영향을 줄 수 있습니다.
+</p>
+
+<p>
+앱 이용, 외부 링크 접근, 데이터 손실 및
+보안 사고로 발생하는 손해에 관한 책임은
+관계 법령과 구체적인 발생 원인에 따라 판단됩니다.
+</p>
+
+<p>
+본 개인정보처리방침은 관계 법령상 제한하거나
+배제할 수 없는 개발자의 책임, 개인정보 보호 의무,
+소비자 보호 및 이용자의 권리를 제한하거나
+배제하지 않습니다.
+</p>
+</section>
+
+<section class="card" id="ko-10">
+<h2>10. 이용자의 선택권 및 권리</h2>
+
+<h3>10.1 앱 내 데이터 관리</h3>
+
+<p>이용자는 지원되는 기능을 통해 다음 사항을 관리할 수 있습니다.</p>
+
+<ul>
+  <li>스캔 기록 삭제</li>
+  <li>즐겨찾기 관리 및 삭제</li>
+  <li>메모 및 태그 관리</li>
+  <li>전체 스캔 기록 삭제</li>
+  <li>외부 링크 열기 여부 선택</li>
+  <li>링크 열기 전 확인 설정</li>
+  <li>언어 및 앱 환경설정 관리</li>
+</ul>
+
+<h3>10.2 기기 및 광고 관련 선택권</h3>
+
+<ul>
+  <li>Android 설정에서 지원되는 앱 권한 관리</li>
+  <li>지원되는 광고 ID 재설정 및 삭제</li>
+  <li>광고 개인화 관련 개인정보 보호 설정 관리</li>
+  <li>별도의 브라우저 방문 기록 및 쿠키 관리</li>
+  <li>Android 백업 및 기기 이전 설정 관리</li>
+</ul>
+
+<h3>10.3 개인정보 보호 관련 권리</h3>
+
+<p>
+이용자는 관계 법령에 따라 다음 권리를
+행사할 수 있습니다.
+</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>
+개발자가 실제로 처리하거나 보유하는 개인정보에 관한
+권리 행사는 제12조의 연락처를 이용하시기 바랍니다.
+</p>
+
+<p>
+제3자가 독립적으로 처리하는 정보에 대해서는
+해당 제공업체의 개인정보 보호 요청 절차를
+이용할 수도 있습니다.
+</p>
+</section>
+
+<section class="card" id="ko-11">
+<h2>11. 개인정보처리방침 변경</h2>
+
+<h3>11.1 방침 변경</h3>
+
+<p>
+본 개인정보처리방침은 다음 사항의 변경을
+반영하기 위해 개정될 수 있습니다.
+</p>
+
+<ul>
+  <li>QR코드 인식 및 스캔 기록 관리 기능</li>
+  <li>즐겨찾기, 메모 및 태그 관리 기능</li>
+  <li>외부 링크 및 도메인 안전도 표시 기능</li>
+  <li>로컬 저장 및 데이터 삭제 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>기기 권한 및 제3자 서비스 구성</li>
+  <li>관계 법령 및 Google Play 정책</li>
+</ul>
+
+<p>
+개정된 방침은 본 페이지에 게시하며
+최종 수정일을 갱신합니다.
+관계 법령에서 요구하는 경우 중요한 변경사항에
+대한 별도의 안내 또는 동의 절차를 제공합니다.
+</p>
+
+<p>
+앱을 계속 이용한다는 사실만으로 관계 법령상
+별도로 요구되는 개인정보 처리 동의가
+충족되는 것은 아닙니다.
+</p>
+
+<p>
+Google Play 데이터 보안 공개 내용은 실제 앱의
+개인정보 처리 방식, 권한 및 SDK 구성과 일치하도록
+검토하고 갱신합니다.
+</p>
+
+<h3>11.2 개인정보처리방침 웹페이지</h3>
+
+<p>
+본 웹페이지는 한국어와 영어 개인정보처리방침을
+제공합니다.
+</p>
+
+<p>
+선택한 언어를 유지하기 위해 브라우저 로컬 저장소에
+<code>pp_lang</code>이라는 키로
+<code>ko</code> 또는 <code>en</code> 값을
+저장할 수 있습니다.
+</p>
+
+<p>
+해당 값은 언어 선택 기능에만 이용하며
+개인 식별, 광고 타기팅 및 방문자 추적에
+사용하지 않습니다.
+이용자는 브라우저의 사이트 데이터 삭제 기능으로
+해당 정보를 제거할 수 있습니다.
+</p>
+
+<p>
+본 HTML 자체에는 광고 스크립트, 방문자 추적용
+분석 스크립트 또는 추적용 쿠키를 사용하는
+코드가 포함되어 있지 않습니다.
+</p>
+
+<p>
+호스팅 서비스는 웹페이지 제공 및 보안을 위해
+IP 주소, 접속 시각 및 기술적 요청 정보를
+독립적으로 처리할 수 있습니다.
+</p>
+
+<h3>11.3 적용 법령 및 언어</h3>
+
+<p>
+본 개인정보처리방침은 대한민국의 관련 법령을
+기본으로 해석하며 이용자의 거주 지역 및 앱이
+제공되는 지역에서 강제적으로 적용되는
+개인정보 보호법과 소비자 보호법이 적용될 수 있습니다.
+</p>
+
+<p>
+한국어와 영어 버전은 동일한 정보 처리 방식을
+설명하기 위한 것입니다.
+언어의 차이가 이용자의 법적 권리를 제한하지 않습니다.
+</p>
+
+<div class="service-box">
+  <strong>개정 정보</strong>
+  <p>시행일: 본 개정 방침 게시일 기준</p>
+  <p><strong>최종 수정일: 2026년 12월 14일</strong></p>
+  <p>
+    본 개정에서는 Unity LevelPlay 및 Meta Audience Network
+    광고 구성으로의 전환 기준, Google Play Age Signals API,
+    QR코드 스캔 정보 보호, 외부 링크 및 보안 관련 안내,
+    개인정보 국외 처리, 데이터 삭제 및 이용자 권리를
+    반영했습니다.
+  </p>
+</div>
+</section>
+
+<section class="card" id="ko-12">
+<h2>12. 개발자 정보 및 문의</h2>
+
+<div class="service-box">
+  <p><strong>개발자:</strong> JCraft Studio</p>
+  <p><strong>앱명:</strong> QR Scan Log</p>
+  <p><strong>플랫폼:</strong> Google Play (Android)</p>
+  <p>
+    <strong>개발자 연락처 및 법적 정보:</strong>
+    Google Play 스토어의 해당 앱 공식 등록정보 및
+    개발자 프로필에 기재된 연락처, 앱 지원 및
+    법적 정보 항목을 참고하시기 바랍니다.
+  </p>
+</div>
+
+<p>
+개인정보 처리, 데이터 삭제, 이용자 권리 행사,
+QR코드 인식 오류 및 앱 이용 관련 문의는
+Google Play에 공개된 개발자 연락처를 통해
+제출할 수 있습니다.
+</p>
+
+<p>
+이용자가 문의 과정에서 자발적으로 제공하는 이메일 주소,
+문의 내용 및 첨부파일은 문의 대응과 관계 법령상
+의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.
+</p>
+
+<p>
+문의 과정에서 제공된 스캔 기록, 개인정보 및 첨부파일은
+광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에
+사용하지 않습니다.
+</p>
+
+<p>
+문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는
+법령상 보존 의무가 있는 경우를 제외하고
+적절하게 삭제합니다.
+</p>
+
+<div class="warning">
+  <strong>문의 시 개인정보 보호</strong>
+  <p>
+    QR코드 인식 오류를 문의하는 경우 앱 버전,
+    Android 버전, 기기 모델 및 오류 내용을 제공하면
+    문제 확인에 도움이 될 수 있습니다.
+  </p>
+  <p>
+    실제 계정 인증정보, 금융정보, 결제용 QR코드,
+    일회용 로그인 코드, 개인 티켓 및 기타 민감한
+    정보가 포함된 자료를 불필요하게 전송하지
+    마시기 바랍니다.
+  </p>
+  <p>
+    가능한 경우 테스트용 QR코드 또는 개인정보가
+    제거된 화면 캡처를 이용하시기 바랍니다.
+  </p>
+</div>
+
+<a class="top-link" href="#top">페이지 위로 이동</a>
+</section>
+
+</article>
+
+<!-- ========================================= -->
+<!-- ENGLISH PRIVACY POLICY                    -->
+<!-- ========================================= -->
+
+<article id="sec-en" lang="en">
+
+<div class="card">
+  <h2>Privacy Summary</h2>
+  <p>
+    This Privacy Policy applies to
+    <strong>QR Scan Log</strong> (the "App"),
+    developed and operated by JCraft Studio
+    (the "Developer," "we," "us," or "our").
+  </p>
+  <p>
+    The App is an independent utility for recognizing QR codes
+    and managing scan history, favorites, notes, and tags.
+  </p>
+
+  <div class="notice">
+    <strong>Privacy Protection Principles</strong>
+    <ul>
+      <li>No separate account registration or login is required.</li>
+      <li>Scan history and favorites are stored locally on users' devices.</li>
+      <li>Scanned URLs, text, and notes are not automatically transmitted to Developer-operated servers.</li>
+      <li>QR code contents are not used for advertising targeting or AI model training.</li>
+      <li>The intended current advertising configuration uses Meta Audience Network as its sole advertising network through Unity LevelPlay.</li>
+      <li>Banner and interstitial advertisements are used. Rewarded advertisements are not provided.</li>
+      <li>Interstitial advertisements are designed to have a minimum three-minute display interval.</li>
+      <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+    </ul>
+  </div>
+
+  <div class="warning">
+    <strong>QR Code and External Link Security Notice</strong>
+    <p>
+      QR codes may contain malicious website addresses,
+      phishing links, personal authentication information,
+      or payment-related information.
+      Successful recognition of a QR code does not establish
+      that its contents are safe or trustworthy.
+    </p>
+    <p>
+      Domain safety labels are informational estimates
+      and do not certify or guarantee website security.
+    </p>
+  </div>
+</div>
+
+<nav class="card toc" aria-label="Contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#en-1">Overview and Summary</a></li>
+    <li><a href="#en-2">Information You Provide</a></li>
+    <li><a href="#en-3">Automatically Processed Information</a></li>
+    <li><a href="#en-4">Advertising and Third-Party Services</a></li>
+    <li><a href="#en-5">Opening Links and External Websites</a></li>
+    <li><a href="#en-6">Data Storage, Retention, and Deletion</a></li>
+    <li><a href="#en-7">Sharing and Disclosure</a></li>
+    <li><a href="#en-8">Children's Privacy and Age Safeguards</a></li>
+    <li><a href="#en-9">Security and Scope of Liability</a></li>
+    <li><a href="#en-10">User Choices and Privacy Rights</a></li>
+    <li><a href="#en-11">Changes to This Privacy Policy</a></li>
+    <li><a href="#en-12">Developer Information and Contact</a></li>
+  </ol>
+</nav>
+
+<section class="card" id="en-1">
+<h2>1. Overview and Summary</h2>
+
+<p>
+QR Scan Log is a utility for recognizing QR code contents
+and maintaining scan records.
+</p>
+
+<p>Supported core functionality includes:</p>
+
+<ul>
+  <li>Recognizing QR codes and viewing their contents.</li>
+  <li>Saving scanned URLs or text values.</li>
+  <li>Recording scan timestamps.</li>
+  <li>Managing scan history and favorites.</li>
+  <li>Managing user-entered notes and tags.</li>
+  <li>Deleting individual records and clearing saved records.</li>
+  <li>Managing confirmation settings before opening links.</li>
+  <li>Displaying supported informational domain safety labels.</li>
+  <li>Managing language and App preferences.</li>
+</ul>
+
+<p>
+Core scan record management functionality is designed
+to operate locally without separate Developer-operated servers.
+Advertising, necessary platform functionality,
+and user-selected external website connections may
+require Internet connectivity.
+</p>
+
+<p>
+Local storage does not mean that the entire App
+operates without any network communications.
+</p>
+</section>
+
+<section class="card" id="en-2">
+<h2>2. Information You Provide</h2>
+
+<h3>2.1 Accounts and Direct Collection</h3>
+
+<p>
+The App does not provide a separate account registration
+or login system. Users are not required to directly submit
+their legal names, telephone numbers, email addresses,
+or identity documents to the Developer for core scanning
+and record management functionality.
+</p>
+
+<p>
+However, QR code contents, notes, and tags entered by users
+may contain personal information or sensitive authentication
+information.
+</p>
+
+<p>
+Such information is processed locally to provide requested
+functionality and is not automatically collected
+on Developer-operated servers.
+</p>
+
+<h3>2.2 Locally Processed and Stored Information</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Information processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Recognized QR code contents</td>
+  <td>Viewing URLs and text</td>
+  <td>Local processing and storage</td>
+</tr>
+<tr>
+  <td>Scan timestamps</td>
+  <td>Managing scan records</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Favorite status</td>
+  <td>Organizing saved records</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>User-entered tags and notes</td>
+  <td>Managing and distinguishing records</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Language settings</td>
+  <td>Maintaining user preferences</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Confirmation before opening links</td>
+  <td>Managing external link usage</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Advertising display times and state</td>
+  <td>Advertising frequency management</td>
+  <td>Necessary local processing</td>
+</tr>
+<tr>
+  <td>Age-related information</td>
+  <td>Legal compliance and age safeguards</td>
+  <td>Necessary local processing</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Actual processing and storage may vary depending on
+the installed App version and functionality used.
+</p>
+
+<h3>2.3 Camera Access and QR Code Recognition</h3>
+
+<p>
+Where camera-based QR code scanning is supported,
+the App may request camera access permission
+to recognize QR codes.
+</p>
+
+<p>
+Camera input is processed for QR code recognition
+requested by users. The Developer's intended practice
+is not to automatically upload camera footage or
+QR code images to its own servers or directly provide
+such information to advertising services.
+</p>
+
+<p>
+The App does not use QR code recognition for facial
+recognition, biometric information collection,
+estimation of users' actual ages, or continuous
+monitoring of users' surroundings.
+</p>
+
+<p>
+Users may manage or revoke camera access through
+Android settings. Functionality requiring camera access
+may be limited when permission is not granted.
+</p>
+
+<h3>2.4 Personal Information Within QR Codes</h3>
+
+<p>
+Depending on QR code contents, scan results may include
+information such as:
+</p>
+
+<ul>
+  <li>Website addresses and URL parameters.</li>
+  <li>Names, email addresses, and contact information.</li>
+  <li>Account-related information and authentication strings.</li>
+  <li>Wi-Fi connection information.</li>
+  <li>Payment-related identifiers.</li>
+  <li>Ticket, reservation, and admission-related information.</li>
+  <li>Other text scanned by users.</li>
+</ul>
+
+<p>
+These are examples of information that may be contained
+in QR codes. They do not mean that the App separately
+requests such information or provides dedicated functionality
+for every listed data type.
+</p>
+
+<div class="notice">
+  <strong>Restrictions on Scan Data Processing</strong>
+  <ul>
+    <li>No direct provision of scanned contents or URLs to advertising SDKs.</li>
+    <li>No personalized advertisement selection using scan records.</li>
+    <li>No commercial analysis of browsing preferences using saved links.</li>
+    <li>No signing into external accounts on behalf of users using authentication information contained in QR codes.</li>
+    <li>No commercial profiling using payment information, ticket information, or personal records.</li>
+    <li>No sale of user records or use of such records for AI model training.</li>
+  </ul>
+</div>
+</section>
+
+<section class="card" id="en-3">
+<h2>3. Automatically Processed Information</h2>
+
+<h3>3.1 Advertising and Platform Information</h3>
+
+<p>
+The App is not designed to automatically transmit
+scan history to Developer-operated servers.
+However, advertising and necessary platform services
+may automatically process information such as:
+</p>
+
+<ul>
+  <li>Android Advertising ID and permitted device identifiers.</li>
+  <li>IP addresses and network connectivity information.</li>
+  <li>Approximate location inferred from IP addresses.</li>
+  <li>Device models, manufacturers, and operating-system information.</li>
+  <li>Language, App version, and SDK information.</li>
+  <li>Advertisement requests, impressions, and clicks.</li>
+  <li>Technical errors, crashes, and diagnostic information.</li>
+  <li>Fraud prevention and invalid traffic-related information.</li>
+  <li>Privacy consent and restriction status, where applicable.</li>
+</ul>
+
+<p>
+Actual processing may vary according to installed SDK versions,
+advertising configurations, device settings, geographic regions,
+privacy choices, and applicable laws.
+</p>
+
+<p>
+Advertising identifiers and IP addresses may constitute
+personal information under applicable laws even when
+they do not contain a user's name.
+</p>
+
+<h3>3.2 Purposes of Processing</h3>
+
+<ul>
+  <li>Recognizing QR codes and providing scan results.</li>
+  <li>Managing scan records, favorites, and notes.</li>
+  <li>Opening external links requested by users.</li>
+  <li>Maintaining App preferences.</li>
+  <li>Providing banner and interstitial advertisements.</li>
+  <li>Ordinary advertising measurement and frequency management.</li>
+  <li>Maintaining service reliability and addressing technical errors.</li>
+  <li>Preventing invalid traffic and fraud.</li>
+  <li>Responding to user inquiries and complying with legal obligations.</li>
+</ul>
+
+<p>
+Scan records, advertising-related technical information,
+and age-related information are processed for distinct purposes.
+Google Play Age Signals information is subject to the separate
+purpose limitations described in Section 8.
+</p>
+</section>
+
+<section class="card" id="en-4">
+<h2>4. Advertising and Third-Party Services</h2>
+
+<h3>4.1 Current Advertising Configuration</h3>
+
+<p>
+The App is designed to use Unity LevelPlay and
+Meta Audience Network to support free service operation
+and ongoing maintenance.
+</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>
+    An advertising mediation platform supporting advertisement
+    requests, advertising management, ordinary performance
+    measurement, and fraud prevention.
+  </p>
+  <ul>
+    <li>
+      <a href="https://unity.com/legal/privacy-policy"
+         target="_blank" rel="noopener noreferrer">
+        Unity Privacy Policy
+      </a>
+    </li>
+    <li>
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+         target="_blank" rel="noopener noreferrer">
+        Unity Game Player and App User Privacy Policy
+      </a>
+    </li>
+    <li>
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+         target="_blank" rel="noopener noreferrer">
+        Unity Privacy FAQ
+      </a>
+    </li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>
+    The sole advertising delivery network in the intended
+    current configuration, supporting advertisement delivery,
+    performance measurement, security, and fraud prevention.
+  </p>
+  <ul>
+    <li>
+      <a href="https://www.facebook.com/privacy/policy/"
+         target="_blank" rel="noopener noreferrer">
+        Meta Privacy Policy
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/audiencenetwork/"
+         target="_blank" rel="noopener noreferrer">
+        Meta Audience Network
+      </a>
+    </li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Google Play and Android</strong>
+  <p>
+    Platform functionality supporting App distribution,
+    necessary system functionality, and applicable
+    age-related safeguards.
+  </p>
+  <ul>
+    <li>
+      <a href="https://policies.google.com/privacy"
+         target="_blank" rel="noopener noreferrer">
+        Google Privacy Policy
+      </a>
+    </li>
+    <li>
+      <a href="https://developer.android.com/google/play/age-signals/overview"
+         target="_blank" rel="noopener noreferrer">
+        Google Play Age Signals API
+      </a>
+    </li>
+  </ul>
+</div>
+
+<p>
+Google AdMob, Google Mobile Ads SDK, Unity Ads,
+ironSource Ads, Unity AdQuality, AppLovin, and Pangle
+are not part of the intended current advertising
+delivery configuration.
+</p>
+
+<h3>4.2 Advertising Formats</h3>
+
+<p>The current advertising configuration uses:</p>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>The current configuration does not provide:</p>
+
+<ul>
+  <li>Rewarded advertisements.</li>
+  <li>Rewarded feature unlocks.</li>
+  <li>Temporary advertising exemptions obtained through advertisement viewing.</li>
+  <li>Advertisement viewing specifically intended to support the Developer.</li>
+  <li>Interstitial advertisements triggered by App exit.</li>
+</ul>
+
+<p>
+The intended current configuration does not include
+separate cross-promotional features for the Developer's
+other applications or web utilities.
+</p>
+
+<h3>4.3 Interstitial Advertising Interval</h3>
+
+<div class="notice">
+  <strong>Minimum Interstitial Advertising Interval</strong>
+  <ul>
+    <li>Minimum interval: three minutes (180 seconds).</li>
+    <li>Reference time: actual display time of the preceding interstitial advertisement.</li>
+    <li>The interval is designed to continue elapsing while the App is closed or unused.</li>
+    <li>Restarting the App is designed not to reset the remaining interval.</li>
+    <li>Failed advertisement displays are distinguished from successful displays.</li>
+    <li>Expiration of the interval does not guarantee an advertisement.</li>
+  </ul>
+</div>
+
+<p>
+Interstitial advertisements may appear at natural functional
+transitions when applicable display conditions are satisfied.
+Advertising presentation is intended to avoid unnecessary
+interference with QR code recognition, scan result review,
+and external link confirmation procedures.
+</p>
+
+<h3>4.4 Separation of Scan Records from Advertising</h3>
+
+<div class="notice">
+  <strong>Information Not Directly Provided to Advertising SDKs</strong>
+  <ul>
+    <li>Scanned QR code images and recognized contents.</li>
+    <li>Scanned website addresses and URL parameters.</li>
+    <li>Text scanned by users.</li>
+    <li>Individual QR code scan records and timestamps.</li>
+    <li>Favorite lists.</li>
+    <li>User-entered notes and tags.</li>
+    <li>Personal and account-related information contained in QR codes.</li>
+    <li>Payment and authentication information contained in QR codes.</li>
+    <li>Google Play Age Signals information and age confirmation status.</li>
+  </ul>
+  <p>
+    The Developer does not use such information for
+    advertising targeting, marketing, user tracking,
+    commercial profiling, or AI model training.
+  </p>
+</div>
+
+<p>
+The Developer may review ordinary aggregated advertising
+performance and revenue reports without combining them
+with individual scan records, URLs, favorites,
+or user age information.
+</p>
+
+<p>
+Technical information such as App identifiers processed
+by advertising services may reveal that a QR code scanning
+application is being used.
+This is distinct from directly providing individual
+scan contents to advertising services.
+</p>
+
+<h3>4.5 Advertising Personalization and Privacy Choices</h3>
+
+<p>
+Advertising services may provide personalized or
+non-personalized advertisements depending on geographic
+regions, device settings, service configurations,
+privacy choices, and applicable laws.
+</p>
+
+<p>
+Users may manage supported advertising identifier reset,
+deletion, and advertising privacy settings through Android.
+</p>
+
+<p>
+Additional privacy choice mechanisms may be used where
+available through the App or advertising service providers.
+Restricting advertising personalization or deleting
+advertising identifiers does not necessarily stop all
+advertisements or all technical information processing.
+</p>
+
+<p>
+Where applicable laws require prior consent, withdrawal,
+or opt-out mechanisms, those requirements apply.
+Installing or using the App, reading this Privacy Policy,
+or confirming adult status does not itself satisfy
+separately required advertising-related consent procedures.
+</p>
+
+<h3>4.6 Previous App Versions</h3>
+
+<p>
+Previous App versions used Google AdMob and Google Mobile
+Ads SDK to provide advertisements.
+Users continuing to use earlier releases may remain subject
+to the information processing practices of advertising
+services included in those releases.
+</p>
+
+<ul>
+  <li>
+    <a href="https://policies.google.com/privacy"
+       target="_blank" rel="noopener noreferrer">
+      Google Privacy Policy
+    </a>
+  </li>
+  <li>
+    <a href="https://policies.google.com/technologies/ads"
+       target="_blank" rel="noopener noreferrer">
+      Google Advertising Privacy Information
+    </a>
+  </li>
+</ul>
+</section>
+
+<section class="card" id="en-5">
+<h2>5. Opening Links and External Websites</h2>
+
+<h3>5.1 External Links Selected by Users</h3>
+
+<p>
+When users open scanned URLs through external browsers
+or supported external applications, their devices may
+connect directly to destination services.
+</p>
+
+<p>
+Destination websites or external services may process
+information such as:
+</p>
+
+<ul>
+  <li>IP addresses and access times.</li>
+  <li>Browser and device information.</li>
+  <li>Requested URLs and URL parameters.</li>
+  <li>Cookies and access records maintained by those services.</li>
+  <li>Information entered directly by users into external services.</li>
+</ul>
+
+<p>
+Such information is subject to the destination service's
+privacy policy, terms, and security practices.
+</p>
+
+<p>
+User-initiated access to external services is distinct
+from the Developer collecting scan records on its own servers.
+</p>
+
+<h3>5.2 Confirmation Before Opening Links</h3>
+
+<p>
+Users may manage whether external links are opened
+through the App's supported confirmation settings.
+</p>
+
+<p>
+Before opening links involving important credentials,
+payments, or authentication information, users should
+review the actual destination address.
+</p>
+
+<h3>5.3 Domain Safety Labels</h3>
+
+<p>
+The App may display informational domain safety labels
+or estimated URL-related information.
+</p>
+
+<p>
+These labels are informational estimates based on heuristics
+or supported assessment criteria.
+They do not replace professional malware analysis,
+real-time security verification, or official website
+security certification.
+</p>
+
+<div class="warning">
+  <strong>Limitations of Domain Safety Assessments</strong>
+  <ul>
+    <li>Addresses labeled safe may still contain malicious content.</li>
+    <li>Legitimate websites may be incorrectly labeled as risky.</li>
+    <li>Shortened URLs may conceal actual destination addresses.</li>
+    <li>Websites may redirect users to different addresses.</li>
+    <li>HTTPS connectivity alone does not establish website trustworthiness.</li>
+    <li>Website content and security conditions may change.</li>
+  </ul>
+</div>
+
+<p>
+Where domain safety functionality uses external network
+lookups, information necessary for those lookups
+and related processing practices depend on the actual
+implementation and relevant service configuration.
+</p>
+
+<h3>5.4 Phishing and Malicious QR Code Precautions</h3>
+
+<p>
+If a website opened from an unfamiliar QR code requests
+passwords, PINs, one-time verification codes,
+financial institution login credentials, or payment
+information, independently verify its official address
+and legitimacy.
+</p>
+
+<p>
+Successful QR code recognition does not establish
+that the QR code issuer, product, payment request,
+ticket, or website has been officially authenticated.
+</p>
+
+<p>
+The App does not authorize financial transactions or
+certify external account access permissions on behalf of users.
+</p>
+
+<h3>5.5 External Advertisements and Services</h3>
+
+<p>
+Advertisements and privacy resources may open external
+websites or applications.
+External advertisements do not represent official
+recommendations or security certifications by the Developer.
+</p>
+
+<p>
+The Developer's limited control over independent external
+services does not exclude applicable legal responsibilities
+or privacy obligations.
+</p>
+</section>
+
+<section class="card" id="en-6">
+<h2>6. Data Storage, Retention, and Deletion</h2>
+
+<h3>6.1 Local Storage and Retention</h3>
+
+<p>
+Scan history, favorites, notes, tags, and preferences
+are stored locally on users' devices.
+Information may remain stored for as long as necessary
+to provide functionality or until deleted by users.
+</p>
+
+<p>
+The App may limit the number of saved records
+for performance and reliability purposes.
+When the storage limit is reached, older records may be
+removed and new records saved according to the App's
+actual storage implementation.
+</p>
+
+<p>
+The actual display time of the preceding interstitial
+advertisement and necessary frequency-control state
+may be stored locally.
+</p>
+
+<p>
+Age-related information is processed only within the scope
+and duration necessary for legal compliance and
+age-appropriate safeguards.
+</p>
+
+<h3>6.2 Data Deletion Methods</h3>
+
+<ul>
+  <li>Deleting individual scan records within the App.</li>
+  <li>Managing favorites and saved records.</li>
+  <li>Using supported clear-all-records functionality.</li>
+  <li>Clearing App data or storage through Android settings.</li>
+  <li>Uninstalling the App.</li>
+</ul>
+
+<p>
+Clearing cache alone may not remove all scan records
+or App preferences.
+</p>
+
+<p>
+Clearing App data or uninstalling the App generally removes
+information stored in App-specific storage.
+</p>
+
+<h3>6.3 Independently Saved or Shared Information</h3>
+
+<p>
+Independently saved screenshots, copied QR code contents,
+information shared with external services, and browser
+history may remain after App data is deleted
+or the App is uninstalled.
+</p>
+
+<p>
+Such information may need to be independently managed
+or deleted through its respective storage location,
+browser, or external service.
+</p>
+
+<h3>6.4 Android System Backups and Device Transfers</h3>
+
+<p>
+Some local information may be separately retained
+or restored through Android system backups,
+device transfers, and user backup settings.
+</p>
+
+<p>
+Actual backup scope depends on the App's backup
+configuration, storage implementation, and device settings.
+</p>
+
+<h3>6.5 Accounts and Remote Recovery</h3>
+
+<p>
+The App does not provide a separate Developer-operated
+account system. Accordingly, no independent App account
+deletion procedure is required.
+</p>
+
+<p>
+The Developer cannot remotely access, modify, recover,
+or delete scan records stored exclusively on users' devices.
+</p>
+
+<h3>6.6 Third-Party Data Retention and Deletion</h3>
+
+<p>
+Retention periods and deletion procedures for information
+processed by Unity, Meta, Google, and external services
+are governed by their respective privacy policies
+and applicable laws.
+</p>
+
+<p>
+Uninstalling the App does not automatically delete
+information previously processed by third-party services.
+</p>
+</section>
+
+<section class="card" id="en-7">
+<h2>7. Sharing and Disclosure</h2>
+
+<h3>7.1 Protection of User Scan Records</h3>
+
+<p>
+The Developer does not sell or rent scanned QR code contents,
+website addresses, text, favorites, or personal notes.
+</p>
+
+<p>
+Such records are not directly provided to advertisers,
+data brokers, marketing companies, or other businesses
+for commercial purposes.
+</p>
+
+<h3>7.2 Limited Information Disclosure</h3>
+
+<p>
+Information may be processed or disclosed in the following
+circumstances, subject to applicable laws:
+</p>
+
+<ul>
+  <li>When advertising and platform services process technical information described in this Policy.</li>
+  <li>When users independently open external links or provide information to external services.</li>
+  <li>When users voluntarily contact the Developer or provide supporting information.</li>
+  <li>When disclosure of information actually held by the Developer is required by law or valid legal process.</li>
+  <li>When lawful processing is necessary to address security incidents or protect rights.</li>
+</ul>
+
+<p>
+In certain jurisdictions, disclosure of advertising identifiers
+may constitute sale, sharing, or targeted advertising
+under applicable privacy laws.
+Relevant opt-out rights may apply.
+</p>
+
+<p>
+Google Play Age Signals information is subject to the separate
+purpose and disclosure restrictions described in Section 8.
+</p>
+
+<h3>7.3 International Data Processing</h3>
+
+<p>
+Unity, Meta, Google, and associated global service providers
+may process or retain technical information outside users'
+countries or regions for advertising, App distribution,
+service operation, and security.
+</p>
+
+<p>Such information may include:</p>
+
+<ul>
+  <li>Advertising identifiers and permitted device identifiers.</li>
+  <li>IP addresses and general connection regions.</li>
+  <li>Device and operating-system information.</li>
+  <li>App identifiers and version information.</li>
+  <li>Advertising interactions and technical diagnostics.</li>
+</ul>
+
+<p>
+Specific processing countries, transfer arrangements,
+retention periods, and safeguards depend on actual service
+configurations and provider privacy resources.
+</p>
+
+<p>
+The Developer does not internationally transmit user scan records,
+favorites, notes, or Google Play Age Signals information
+for storage on its own servers.
+</p>
+
+<p>
+When users independently access foreign websites
+or external services, or use system backups,
+the relevant providers may process information internationally.
+</p>
+
+<p>
+Where applicable laws require specific international transfer
+notices, consent, or safeguards, those requirements apply.
+</p>
+</section>
+
+<section class="card" id="en-8">
+<h2>8. Children's Privacy and Age-Related Safeguards</h2>
+
+<h3>8.1 Children's Privacy</h3>
+
+<p>
+The App is a general-purpose QR code scanning and record
+management utility and is not primarily directed toward
+children under 13 or children as otherwise defined
+by applicable local laws.
+</p>
+
+<p>
+The Developer does not operate a service intended to
+induce children to submit personal information directly
+or knowingly collect personal information from children.
+</p>
+
+<p>
+Additional child privacy requirements may apply depending
+on actual target audiences, content ratings,
+distribution regions, and applicable laws.
+</p>
+
+<h3>8.2 Google Play Age Signals API</h3>
+
+<p>
+The App may use Google Play Age Signals API to support
+legal compliance and age-appropriate App experiences.
+</p>
+
+<p>
+Age ranges, age-related status, and associated signals
+supplied through Google Play are processed locally
+to the extent necessary for those purposes.
+</p>
+
+<p>
+Signal availability and contents may vary according to
+geographic regions, Google Play account status,
+platform settings, and applicable laws.
+</p>
+
+<p>
+The Developer does not directly request users' exact dates
+of birth, government identification numbers, identity
+documents, or identity document photographs
+for age confirmation.
+</p>
+
+<h3>8.3 Age-Related Protective Measures</h3>
+
+<p>
+Within the scope permitted by applicable laws and
+Google Play requirements, the App is designed to restrict
+the following operations when a user is identified as under 18
+or required age confirmation cannot be completed:
+</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>
+Necessary safeguards are designed to remain in effect
+when required age signals are unavailable,
+when confirmation errors occur, while confirmation
+is pending, or when required confirmation is postponed
+by the user.
+</p>
+
+<p>
+Where separately supported, self-reported adult confirmation
+may be used only where legally and contractually permitted.
+It does not replace mandatory age verification
+or parental approval procedures.
+</p>
+
+<p>
+Where age confirmation is not required, applicable laws,
+platform requirements, and protective App settings
+continue to govern necessary safeguards.
+</p>
+
+<p>
+These restrictions concern application-initiated advertising SDK
+initialization, advertisement requests, and displays.
+Independent SDK initialization and internal network
+communications depend on the actual technical configuration
+of the relevant release.
+</p>
+
+<div class="notice">
+  <strong>Core Functionality During Advertising Restrictions</strong>
+  <p>
+    When advertisements are restricted or unavailable,
+    the following functionality is designed to remain
+    available, subject to applicable laws and platform
+    eligibility requirements:
+  </p>
+  <ul>
+    <li>QR code recognition and result viewing.</li>
+    <li>Saving and managing scan records.</li>
+    <li>Managing favorites.</li>
+    <li>Managing notes and tags.</li>
+    <li>Confirmation settings before opening links.</li>
+    <li>Supported informational domain safety labels.</li>
+    <li>Deleting individual and all saved records.</li>
+  </ul>
+</div>
+
+<h3>8.4 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals Processing Principles</strong>
+  <p>
+    The Developer processes age-related information received
+    through the Google Play Age Signals API solely for
+    compliance with applicable laws and the provision of
+    age-appropriate App experiences, and does not use such
+    information for any other purpose.
+  </p>
+  <p>
+    Age signals are not used as advertising service inputs,
+    advertising targeting criteria, or monetization
+    optimization data.
+  </p>
+  <p>
+    Age-related safeguards are applied only within the scope
+    permitted by applicable laws and relevant
+    Google Play requirements.
+  </p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, user tracking, or profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+  <li>No commercial optimization of advertising frequency, placement, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+</ul>
+
+<h3>8.5 Separation of Age Information from QR Code Functionality</h3>
+
+<ul>
+  <li>No estimation of actual user age from scanned QR code contents.</li>
+  <li>No use of dates of birth contained in QR codes as substitutes for required age verification.</li>
+  <li>No commercial analysis combining age information with scan history, favorites, or personal notes.</li>
+  <li>No insertion of age information into scan results.</li>
+  <li>No commercial alteration of QR code recognition results based on age information.</li>
+  <li>No commercial manipulation of domain safety labels based on age information.</li>
+  <li>No transmission of age information through external website URL parameters.</li>
+</ul>
+
+<p>
+Google Play Age Signals information does not certify
+eligibility to use external websites, payment authorization,
+account ownership, or the identity of QR code issuers.
+</p>
+
+<h3>8.6 Parents' and Legal Representatives' Rights</h3>
+
+<p>
+Parents and legal guardians may use supported Android
+and Google Play parental controls.
+</p>
+
+<p>
+Concerns regarding inappropriate processing of children's
+personal information may be submitted using the Developer
+contact information described in Section 12.
+Where necessary, the Developer may verify lawful authorization
+and review appropriate protective and deletion measures.
+</p>
+
+<p>
+Where Google Play Families requirements apply, relevant
+advertising SDK, advertisement content, privacy,
+and parental requirements must be satisfied separately.
+Age-related safeguards alone do not establish compliance
+with every Families or content rating requirement.
+</p>
+
+<p>
+Additional information:
+<a href="https://developer.android.com/google/play/age-signals/overview"
+   target="_blank" rel="noopener noreferrer">
+  Google Play Age Signals API Documentation
+</a>
+</p>
+</section>
+
+<section class="card" id="en-9">
+<h2>9. Security and Scope of Liability</h2>
+
+<h3>9.1 Information Security</h3>
+
+<p>
+The Developer makes reasonable efforts to minimize
+unnecessary personal information access and processing
+and apply appropriate technical and organizational safeguards.
+</p>
+
+<p>
+No method of mobile-device operation, operating-system
+operation, electronic storage, or Internet transmission
+can guarantee absolute security.
+</p>
+
+<p>
+Local storage alone does not establish that all scan
+records are separately encrypted.
+</p>
+
+<h3>9.2 Device Permissions and System Capabilities</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Device permissions and purposes">
+<table>
+<thead>
+<tr>
+  <th scope="col">Permission or Capability</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Camera access</td>
+  <td>Supported QR code recognition functionality.</td>
+</tr>
+<tr>
+  <td>App-specific storage</td>
+  <td>Storing scan records and preferences.</td>
+</tr>
+<tr>
+  <td>Internet access</td>
+  <td>Advertising and necessary platform communications.</td>
+</tr>
+<tr>
+  <td>Network state</td>
+  <td>Checking network connectivity.</td>
+</tr>
+<tr>
+  <td>Advertising ID</td>
+  <td>Permitted advertising delivery and measurement.</td>
+</tr>
+<tr>
+  <td>External browser access</td>
+  <td>Opening external links requested by users.</td>
+</tr>
+<tr>
+  <td>Google Play platform functionality</td>
+  <td>App distribution and applicable age safeguards.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+These are examples of permissions and system capabilities
+that may be used. Actual inclusion depends on the installed
+App version, Android version, and SDK configuration.
+</p>
+
+<h3>9.3 Recommended QR Code Security Practices</h3>
+
+<ul>
+  <li>Use QR codes from identifiable and trustworthy sources.</li>
+  <li>Use confirmation settings before opening links where possible.</li>
+  <li>Independently verify official addresses for financial and authentication-related links.</li>
+  <li>Avoid unnecessarily retaining scan records containing sensitive authentication information.</li>
+  <li>Use device screen-lock functionality.</li>
+  <li>Keep the App and operating system updated.</li>
+  <li>Delete unnecessary scan records and screenshots.</li>
+</ul>
+
+<h3>9.4 Accuracy and Limitations of Scan Results</h3>
+
+<p>
+QR code recognition results may be affected by image quality,
+printing conditions, lighting, scanning distance,
+camera performance, and recognition methods.
+</p>
+
+<p>
+The Developer does not guarantee that every QR code
+will be accurately recognized or that every scan result
+will be complete.
+</p>
+
+<p>
+For important payments, ticket verification, reservations,
+account authentication, or business decisions,
+independently verify official services and original information.
+</p>
+
+<h3>9.5 Copyright and User Data</h3>
+
+<p>
+Intellectual property rights relating to original App software,
+user interfaces, designs, and independently created content
+belong to JCraft Studio or their respective lawful rights holders.
+</p>
+
+<p>
+The Developer does not claim ownership of QR code contents,
+URLs, text, notes, or records scanned or saved by users.
+</p>
+
+<p>
+Users must comply with applicable laws and lawful authorization
+requirements when processing QR codes containing
+other individuals' personal or authentication information.
+</p>
+
+<p>
+Third-party trademarks, names, logos, and content displayed
+or mentioned in the App belong to their respective rights holders.
+Unless expressly stated, the App is not officially affiliated with,
+endorsed by, or certified by government agencies,
+financial institutions, payment services, ticket issuers,
+or QR code issuers.
+</p>
+
+<h3>9.6 Availability and Scope of Liability</h3>
+
+<p>
+The App is a general QR code recognition and record
+management utility.
+It is not a substitute for professional malware detection,
+phishing prevention services, website security certification,
+or financial security systems.
+</p>
+
+<p>
+Device errors, recognition errors, external website failures,
+malicious links, operating-system restrictions, and data loss
+may affect App functionality and usage outcomes.
+</p>
+
+<p>
+Responsibility for damages arising from App use,
+external link access, data loss, or security incidents
+is determined according to applicable laws
+and the specific circumstances involved.
+</p>
+
+<p>
+Nothing in this Privacy Policy excludes or restricts
+liability, privacy obligations, consumer protections,
+or user rights that cannot lawfully be excluded or restricted.
+</p>
+</section>
+
+<section class="card" id="en-10">
+<h2>10. User Choices and Privacy Rights</h2>
+
+<h3>10.1 In-App Data Management</h3>
+
+<p>Users may manage the following through supported functionality:</p>
+
+<ul>
+  <li>Deleting scan history.</li>
+  <li>Managing and deleting favorites.</li>
+  <li>Managing notes and tags.</li>
+  <li>Clearing all saved scan records.</li>
+  <li>Choosing whether to open external links.</li>
+  <li>Managing confirmation settings before opening links.</li>
+  <li>Managing language and App preferences.</li>
+</ul>
+
+<h3>10.2 Device and Advertising Choices</h3>
+
+<ul>
+  <li>Managing supported App permissions through Android settings.</li>
+  <li>Resetting or deleting supported advertising identifiers.</li>
+  <li>Managing advertising personalization and privacy settings.</li>
+  <li>Independently managing browser history and cookies.</li>
+  <li>Managing Android backup and device transfer settings.</li>
+</ul>
+
+<h3>10.3 User Privacy Rights</h3>
+
+<p>Depending on applicable privacy laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>
+Requests concerning personal information actually processed
+or held by the Developer may be submitted using
+the contact information described in Section 12.
+</p>
+
+<p>
+For information independently processed by third parties,
+users may also consult the relevant providers'
+privacy request procedures.
+</p>
+</section>
+
+<section class="card" id="en-11">
+<h2>11. Changes to This Privacy Policy</h2>
+
+<h3>11.1 Policy Changes</h3>
+
+<p>This Privacy Policy may be revised to reflect changes in:</p>
+
+<ul>
+  <li>QR code recognition and scan record management.</li>
+  <li>Favorites, notes, and tag management.</li>
+  <li>External link and domain safety functionality.</li>
+  <li>Local storage and data deletion practices.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Advertising display intervals and frequency management.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>Device permissions and third-party service configurations.</li>
+  <li>Applicable laws and Google Play requirements.</li>
+</ul>
+
+<p>
+Updated versions will be published on this page with
+a revised last-updated date.
+Material changes will involve additional notices or
+separate consent procedures where required by applicable laws.
+</p>
+
+<p>
+Continued use of the App does not itself constitute consent
+where separate privacy consent is required by applicable law.
+</p>
+
+<p>
+Google Play Data safety disclosures will be reviewed
+and updated to reflect actual information processing practices,
+permissions, and SDK configurations.
+</p>
+
+<h3>11.2 Privacy Policy Webpage</h3>
+
+<p>
+This webpage provides Korean and English versions
+of the Privacy Policy.
+</p>
+
+<p>
+To remember the selected language, the webpage may store
+the value <code>ko</code> or <code>en</code>
+under the key <code>pp_lang</code> in browser local storage.
+</p>
+
+<p>
+This value is used solely for language selection and
+is not used for personal identification, advertising targeting,
+or visitor tracking.
+Users may remove it through their browser's site data controls.
+</p>
+
+<p>
+This HTML document does not contain advertising scripts,
+visitor-tracking analytics scripts,
+or code using tracking cookies.
+</p>
+
+<p>
+The hosting provider may independently process IP addresses,
+access times, and technical request information
+for webpage delivery and security.
+</p>
+
+<h3>11.3 Applicable Laws and Language</h3>
+
+<p>
+This Privacy Policy is generally interpreted in accordance
+with applicable laws of the Republic of Korea.
+Mandatory privacy and consumer protection laws in users'
+countries or regions, or regions where the App is distributed,
+may also apply.
+</p>
+
+<p>
+The Korean and English versions are intended to describe
+the same information processing practices.
+Language differences do not restrict mandatory legal rights.
+</p>
+
+<div class="service-box">
+  <strong>Revision Information</strong>
+  <p>Effective Date: Upon publication of this revised Privacy Policy.</p>
+  <p><strong>Last Updated: December 14, 2026</strong></p>
+  <p>
+    This revision reflects the intended transition to
+    Unity LevelPlay with Meta Audience Network,
+    Google Play Age Signals API, QR code scan data protection,
+    external link and security information,
+    international data processing, data deletion,
+    and applicable user privacy rights.
+  </p>
+</div>
+</section>
+
+<section class="card" id="en-12">
+<h2>12. Developer Information and Contact</h2>
+
+<div class="service-box">
+  <p><strong>Developer:</strong> JCraft Studio</p>
+  <p><strong>Application:</strong> QR Scan Log</p>
+  <p><strong>Platform:</strong> Google Play (Android)</p>
+  <p>
+    <strong>Developer Contact and Legal Information:</strong>
+    Contact details, App support information, and legal
+    information published on the App's official Google Play
+    listing and the Developer profile.
+  </p>
+</div>
+
+<p>
+Privacy inquiries, data deletion requests, exercise of
+privacy rights, QR code recognition issues, and App
+support inquiries may be submitted through the Developer
+contact information published on Google Play.
+</p>
+
+<p>
+Email addresses, inquiry contents, and attachments
+voluntarily provided during support requests may be
+processed for the scope and duration necessary to respond
+to inquiries and comply with applicable legal obligations.
+</p>
+
+<p>
+Scan records, personal information, and attachments
+submitted through support requests are not used for
+advertising targeting, commercial profiling,
+or AI model training.
+</p>
+
+<p>
+Information no longer necessary for inquiry handling
+will be appropriately deleted, except where retention
+is required by applicable laws.
+</p>
+
+<div class="warning">
+  <strong>Protect Personal Information When Requesting Support</strong>
+  <p>
+    When reporting QR code recognition issues, providing
+    the App version, Android version, device model,
+    and a description of the issue may assist
+    with technical review.
+  </p>
+  <p>
+    Do not unnecessarily submit actual authentication
+    credentials, financial information, payment QR codes,
+    one-time login codes, personal tickets,
+    or other sensitive information.
+  </p>
+  <p>
+    Where possible, use test QR codes or screenshots
+    from which personal information has been removed.
+  </p>
+</div>
+
+<a class="top-link" href="#top">Back to top</a>
+</section>
+
+</article>
+
+<!-- ========================================= -->
+<!-- FOOTER                                    -->
+<!-- ========================================= -->
+
+<footer class="footer">
+  <p><strong>JCraft Studio</strong></p>
+  <p>QR Scan Log</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Last Updated / 최종 수정일: 2026-12-14</p>
+  <p>
+    &copy; <span id="year">2026</span>
+    JCraft Studio. All rights reserved.
+  </p>
+  <a class="top-link" href="#top" id="footer-top">
+    Back to top
+  </a>
+</footer>
+
+</main>
+
+<!-- ========================================= -->
+<!-- LANGUAGE SWITCH                           -->
+<!-- ========================================= -->
+
+<script>
+(function () {
+  "use strict";
+
+  const STORAGE_KEY = "pp_lang";
+
+  const sections = {
+    en: document.getElementById("sec-en"),
+    ko: document.getElementById("sec-ko")
+  };
+
+  const buttons = {
+    en: document.getElementById("btn-en"),
+    ko: document.getElementById("btn-ko")
+  };
+
+  const translations = {
+    en: {
+      title: "Privacy Policy",
+      subtitle: "QR Scan Log",
+      date: "Last updated: 2026-12-14",
+      top: "Back to top",
+      documentTitle: "Privacy Policy | QR Scan Log"
+    },
+    ko: {
+      title: "개인정보처리방침",
+      subtitle: "QR Scan Log · QR코드 스캔 기록 관리",
+      date: "최종 수정일: 2026-12-14",
+      top: "맨 위로 이동",
+      documentTitle: "개인정보처리방침 | QR Scan Log"
+    }
+  };
+
+  let currentLanguage = "en";
+
+  function isValidLanguage(lang) {
+    return lang === "en" || lang === "ko";
+  }
+
+  function getSavedLanguage() {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      return isValidLanguage(saved) ? saved : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function saveLanguage(lang) {
+    try {
+      localStorage.setItem(STORAGE_KEY, lang);
+    } catch (_) {
+      // Language switching works without browser storage.
+    }
+  }
+
+  function languageFromHash() {
+    const hash = location.hash.slice(1).toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash === "sec-ko" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash === "sec-en" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function getInitialLanguage() {
+    const hashLang = languageFromHash();
+    if (hashLang) return hashLang;
+
+    const queryLang = new URLSearchParams(
+      location.search
+    ).get("lang");
+
+    if (isValidLanguage(queryLang)) return queryLang;
+
+    const saved = getSavedLanguage();
+    if (saved) return saved;
+
+    return (navigator.language || "en")
+      .toLowerCase()
+      .startsWith("ko") ? "ko" : "en";
+  }
+
+  function setLang(lang, persist) {
+    const selected = isValidLanguage(lang) ? lang : "en";
+    const text = translations[selected];
+
+    currentLanguage = selected;
+    document.documentElement.lang = selected;
+
+    ["en", "ko"].forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.getElementById("page-title").textContent =
+      text.title;
+
+    document.getElementById("subtitle").textContent =
+      text.subtitle;
+
+    document.getElementById("updated-date").textContent =
+      text.date;
+
+    document.getElementById("footer-top").textContent =
+      text.top;
+
+    document.title = text.documentTitle;
+
+    if (persist) {
+      saveLanguage(selected);
+    }
+  }
+
+  function changeLanguage(lang) {
+    if (!isValidLanguage(lang)) return;
+
+    setLang(lang, true);
+
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set("lang", lang);
+      url.hash = "";
+      history.replaceState(null, "", url);
+    } catch (_) {
+      // URL updates are optional.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    let targetId = location.hash.slice(1);
+    const normalized = targetId.toLowerCase();
+
+    if (normalized === "ko" || normalized === "korean") {
+      targetId = "sec-ko";
+    }
+
+    if (normalized === "en" || normalized === "english") {
+      targetId = "sec-en";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.en.addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  buttons.ko.addEventListener("click", function () {
+    changeLanguage("ko");
+  });
+
+  window.addEventListener("hashchange", function () {
+    setLang(languageFromHash() || currentLanguage, false);
+    scrollToHashTarget();
+  });
+
+  window.addEventListener("popstate", function () {
+    setLang(getInitialLanguage(), false);
+    scrollToHashTarget();
+  });
+
+  // Copyright year may change automatically.
+  // The policy revision date must remain fixed.
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+  setLang(getInitialLanguage(), false);
+
+  document.getElementById("language-switcher").hidden = false;
+
+  if (location.hash) {
+    scrollToHashTarget();
+  }
+})();
+</script>
+
 </body>
 </html>
