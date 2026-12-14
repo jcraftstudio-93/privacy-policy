@@ -1,353 +1,4000 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy | Protein Cooking Timer</title>
-  <style>
-    :root {
-      --bg: #f4fbf7;
-      --card: #ffffff;
-      --text: #183326;
-      --sub: #4e6a5b;
-      --line: #dbe9e1;
-      --accent: #2e8b57;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Protein Cooking Timer 개인정보처리방침 및 조리 안전 안내. Privacy Policy by JCraft Studio.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1f5d3c">
 
-    * {
-      box-sizing: border-box;
-    }
+<title>Protein Cooking Timer | Privacy Policy</title>
 
-    body {
-      margin: 0;
-      font-family: Arial, "Noto Sans KR", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f4fbf7;
+  --card: #ffffff;
+  --text: #183326;
+  --sub: #4e6a5b;
+  --muted: #647c6e;
+  --line: #dbe9e1;
+  --accent: #2e8b57;
+  --accent-soft: #edf7f1;
+  --heading: #1f5d3c;
+  --link: #176b43;
+  --soft: #f6faf7;
+  --warning: #fff8e8;
+  --warning-border: #ead5a5;
+  --warning-text: #80571d;
+  --shadow: 0 6px 24px rgba(24,51,38,.06);
+}
 
-    .wrap {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101b15;
+    --card: #192820;
+    --text: #e0eee5;
+    --sub: #bfd3c6;
+    --muted: #a0b9a9;
+    --line: #354d40;
+    --accent: #79d8a2;
+    --accent-soft: #203c2b;
+    --heading: #a9e8c3;
+    --link: #91e0b2;
+    --soft: #22342a;
+    --warning: #352d20;
+    --warning-border: #705a35;
+    --warning-text: #f3d79d;
+    --shadow: none;
+  }
+}
 
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 24px;
-      margin-bottom: 20px;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
-    }
+* { box-sizing: border-box; }
 
-    h1, h2, h3 {
-      margin-top: 0;
-      color: var(--text);
-    }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
 
-    h1 {
-      font-size: 28px;
-      margin-bottom: 8px;
-    }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Arial, "Noto Sans KR",
+    "Malgun Gothic", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
 
-    h2 {
-      font-size: 22px;
-      margin-bottom: 12px;
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 8px;
-    }
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
 
-    h3 {
-      font-size: 18px;
-      margin-bottom: 8px;
-    }
+.hero {
+  background: linear-gradient(135deg,#173c29,#246846,#2e8b57);
+  color: #ffffff;
+  border-radius: 24px;
+  padding: 32px;
+  margin-bottom: 20px;
+  box-shadow: 0 12px 30px rgba(23,60,41,.16);
+}
 
-    p, li {
-      color: var(--sub);
-      font-size: 15px;
-    }
+.app-icon {
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  margin-bottom: 18px;
+  border-radius: 20px;
+  background: rgba(255,255,255,.14);
+  border: 1px solid rgba(255,255,255,.28);
+}
 
-    ul {
-      padding-left: 20px;
-      margin: 8px 0 0;
-    }
+.app-icon svg {
+  width: 48px;
+  height: 48px;
+}
 
-    .top-note {
-      font-size: 14px;
-      color: var(--sub);
-      margin-bottom: 0;
-    }
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(25px,5vw,36px);
+  line-height: 1.35;
+  letter-spacing: -.03em;
+}
 
-    .lang-nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 14px;
-    }
+.hero p {
+  margin: 5px 0;
+  color: #e0f2e7;
+}
 
-    .lang-nav a {
-      display: inline-block;
-      padding: 10px 14px;
-      border-radius: 999px;
-      background: #edf7f1;
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 700;
-      border: 1px solid #d7eadf;
-    }
+.date-group,.lang-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
 
-    .lang-nav a:hover {
-      background: #e5f4eb;
-    }
+.date-label {
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.25);
+  font-size: 12px;
+  font-weight: 700;
+}
 
-    .section-label {
-      display: inline-block;
-      padding: 6px 10px;
-      border-radius: 999px;
-      background: #edf7f1;
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
+.lang-nav button {
+  min-width: 100px;
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  color: #ffffff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
 
-    .muted {
-      color: #6d8579;
-      font-size: 14px;
-    }
+.lang-nav button:hover {
+  background: rgba(255,255,255,.22);
+}
 
-    .footer {
-      text-align: center;
-      color: #6d8579;
-      font-size: 13px;
-      margin-top: 8px;
-    }
+.lang-nav button[aria-pressed="true"] {
+  background: #ffffff;
+  color: #1f5d3c;
+  border-color: #ffffff;
+}
 
-    .divider {
-      height: 1px;
-      background: var(--line);
-      margin: 18px 0;
-    }
+button:focus-visible,a:focus-visible {
+  outline: 3px solid #eab54e;
+  outline-offset: 4px;
+}
 
-    code {
-      background: #eef6f1;
-      padding: 2px 6px;
-      border-radius: 6px;
-      font-size: 13px;
-      color: #1f5d3c;
-    }
-  </style>
+.card {
+  padding: clamp(20px,5vw,34px);
+  margin-bottom: 24px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  margin: 32px 0 14px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line);
+  color: var(--heading);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+h3 {
+  margin: 23px 0 9px;
+  color: var(--heading);
+  font-size: 17px;
+}
+
+.card > h2:first-child { margin-top: 0; }
+
+p { margin: 10px 0 14px; }
+
+ul,ol {
+  margin: 10px 0 16px;
+  padding-left: 24px;
+}
+
+li { margin-bottom: 7px; }
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.notice,.warning,.service-box {
+  margin: 18px 0;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.notice {
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+}
+
+.warning {
+  background: var(--warning);
+  color: var(--warning-text);
+  border-color: var(--warning-border);
+  border-left: 4px solid #d6a244;
+}
+
+.service-box { background: var(--soft); }
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+}
+
+th,td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+th {
+  background: var(--accent-soft);
+  color: var(--heading);
+}
+
+tr:last-child td { border-bottom: 0; }
+
+.toc {
+  margin: 22px 0;
+  padding: 16px 0;
+  border-block: 1px solid var(--line);
+}
+
+.toc ol {
+  columns: 2;
+  column-gap: 28px;
+}
+
+.toc li {
+  break-inside: avoid;
+  font-size: 14px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.footer {
+  padding: 22px 12px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer p { margin: 5px 0; }
+
+[hidden] { display: none !important; }
+
+@media (max-width:600px) {
+  .wrap { padding: 12px 10px 32px; }
+
+  .hero,.card {
+    padding: 22px 16px;
+    border-radius: 16px;
+  }
+
+  h2 { font-size: 20px; }
+  h3 { font-size: 16px; }
+  .toc ol { columns: 1; }
+  .notice,.warning,.service-box { padding: 14px; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --card: #ffffff;
+    --text: #111111;
+    --sub: #333333;
+    --muted: #555555;
+    --line: #dddddd;
+    --accent: #2e8b57;
+    --accent-soft: #edf7f1;
+    --heading: #1f5d3c;
+    --link: #176b43;
+    --soft: #f6faf7;
+    --warning: #fff8e8;
+    --warning-border: #dddddd;
+    --warning-text: #80571d;
+    --shadow: none;
+  }
+
+  .wrap { max-width: none; padding: 0; }
+
+  .hero {
+    background: #ffffff;
+    color: #111111;
+    padding: 12px 0;
+    box-shadow: none;
+  }
+
+  .hero p,.date-label { color: #333333; }
+  .date-label { border: 0; padding: 2px; }
+
+  .app-icon,.lang-nav,.toc,.top-link {
+    display: none;
+  }
+
+  .card {
+    border: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .card[hidden] { display: block !important; }
+  .card + .card { break-before: page; }
+  h2,h3 { break-after: avoid; }
+  table { min-width: 0; }
+  th,td { padding: 8px; font-size: 11px; }
+}
+</style>
 </head>
-<body>
-  <div class="wrap">
-    <div class="card">
-      <div class="section-label">Protein Cooking Timer</div>
-      <h1>Privacy Policy / 개인정보처리방침</h1>
-      <p class="top-note">
-        This page provides the privacy policy for the Protein Cooking Timer app in English and Korean.
-        / 본 페이지는 Protein Cooking Timer 앱의 개인정보처리방침을 영어와 한국어로 제공합니다.
-      </p>
-      <div class="lang-nav">
-        <a href="#en">English</a>
-        <a href="#ko">한국어</a>
-      </div>
-    </div>
 
-    <div class="card" id="en">
-      <div class="section-label">English</div>
-      <h2>Privacy Policy</h2>
-      <p><strong>Effective date:</strong> 2026-03-31</p>
+<body id="top">
 
-      <p>
-        Protein Cooking Timer (“the App”) is provided to help users use cooking guide timers and cooking-related convenience features.
-        This Privacy Policy explains how the App handles information.
-      </p>
+<main class="wrap">
 
-      <h3>1. Information We Collect</h3>
-      <p>
-        The App itself does not require account sign-up and does not intentionally collect personally identifiable information directly from users.
-      </p>
-      <ul>
-        <li>Cooking-related settings and recent usage history may be stored locally on the user’s device.</li>
-        <li>Language preference and app usage settings may be stored locally for convenience.</li>
-        <li>This locally stored information is not sold by the developer.</li>
-      </ul>
+<header class="hero">
 
-      <h3>2. Local Storage on Device</h3>
-      <p>
-        The App may store limited app data on your device, such as recent cooking history, selected options, and app settings, to provide core functionality and improve user experience.
-        This data is generally stored locally on the device.
-      </p>
-
-      <h3>3. Advertising and Third-Party Services</h3>
-      <p>
-        The App may use third-party advertising or related services, such as Google AdMob, which may collect or process certain data in accordance with their own policies.
-        These third-party services may use device identifiers, usage information, or other technical data to provide, measure, or improve ads and related services.
-      </p>
-      <p>
-        The developer does not control how third-party service providers collect or process data through their own SDKs or systems.
-        Users should review the privacy policies of those third-party providers where applicable.
-      </p>
-
-      <h3>4. Personal Information</h3>
-      <p>
-        The App is not designed to intentionally collect sensitive personal information from users.
-        Please do not submit sensitive personal data through any channel related to the App unless clearly required by law or platform process.
-      </p>
-
-      <h3>5. Children</h3>
-      <p>
-        The App is not specifically directed to children for the purpose of collecting personal information.
-        If a parent or guardian believes that inappropriate personal data has been provided, they should contact the relevant platform or service provider as appropriate.
-      </p>
-
-      <h3>6. Data Security</h3>
-      <p>
-        Reasonable efforts may be made to maintain app integrity and basic security, but no method of storage, transmission, or electronic processing can be guaranteed to be completely secure.
-      </p>
-
-      <h3>7. External Services and Platform Operation</h3>
-      <p>
-        The App may depend on third-party services, app stores, mobile operating systems, advertising SDKs, analytics tools, or other infrastructure.
-        Availability and behavior of such services may change without notice.
-      </p>
-
-      <h3>8. Disclaimer</h3>
-      <p>
-        The App provides general cooking guide information and timer-related convenience features only.
-        Cooking times, doneness guidance, and related information are provided as general recommendations and may vary depending on ingredients, temperature, cookware, heat level, and real-world conditions.
-      </p>
-      <p>
-        Users are responsible for checking actual food condition and safe consumption.
-        The developer does not guarantee specific cooking results, food safety outcomes, or suitability for any particular purpose.
-      </p>
-
-      <h3>9. Intellectual Property and Content</h3>
-      <p>
-        Unless otherwise stated, the app design, text, and original materials provided by the developer are protected under applicable intellectual property laws.
-        Users may not copy, redistribute, or misuse protected content beyond what is permitted by law.
-      </p>
-      <p>
-        Third-party trademarks, service marks, and platform names remain the property of their respective owners.
-        Reference to third-party services does not imply endorsement, affiliation, or sponsorship unless explicitly stated.
-      </p>
-
-      <h3>10. Developer Information</h3>
-      <p>
-        For developer contact or operator information, please refer to the developer information listed on the official Google Play store page for the App.
-      </p>
-
-      <h3>11. Changes to This Policy</h3>
-      <p>
-        This Privacy Policy may be updated from time to time.
-        Changes become effective when the updated version is published on this page or otherwise made available through an official app listing or notice.
-      </p>
-
-      <h3>12. Contact</h3>
-      <p>
-        For official contact details, please refer to the developer contact information shown on the Google Play store listing.
-      </p>
-    </div>
-
-    <div class="card" id="ko">
-      <div class="section-label">한국어</div>
-      <h2>개인정보처리방침</h2>
-      <p><strong>시행일:</strong> 2026-03-31</p>
-
-      <p>
-        Protein Cooking Timer(이하 “앱”)은 조리 가이드 타이머 및 관련 편의 기능을 제공하기 위해 운영됩니다.
-        본 개인정보처리방침은 앱이 정보를 어떻게 처리하는지 설명합니다.
-      </p>
-
-      <h3>1. 수집하는 정보</h3>
-      <p>
-        앱은 회원가입을 요구하지 않으며, 개발자가 사용자의 개인정보를 직접적으로 의도 수집하도록 설계되어 있지 않습니다.
-      </p>
-      <ul>
-        <li>조리 관련 설정값 및 최근 사용 기록은 사용자 기기에 로컬 저장될 수 있습니다.</li>
-        <li>언어 설정 및 앱 사용 편의를 위한 일부 설정값이 기기에 저장될 수 있습니다.</li>
-        <li>이와 같은 로컬 저장 정보는 개발자에 의해 판매되지 않습니다.</li>
-      </ul>
-
-      <h3>2. 기기 내 로컬 저장</h3>
-      <p>
-        앱은 핵심 기능 제공 및 사용자 편의 향상을 위해 최근 조리 기록, 선택 옵션, 앱 설정 등의 제한된 데이터를 사용자 기기에 로컬로 저장할 수 있습니다.
-      </p>
-
-      <h3>3. 광고 및 제3자 서비스</h3>
-      <p>
-        앱은 Google AdMob 등 제3자 광고 서비스 또는 관련 서비스를 사용할 수 있으며, 이러한 서비스는 각자의 정책에 따라 일부 데이터 또는 기술 정보를 수집·처리할 수 있습니다.
-      </p>
-      <p>
-        제3자 서비스 제공자의 SDK 또는 시스템을 통한 데이터 처리 방식은 해당 제공자의 정책이 적용되며, 개발자가 이를 직접 통제하지 않습니다.
-        필요한 경우 각 제3자 서비스의 개인정보처리방침을 함께 확인하시기 바랍니다.
-      </p>
-
-      <h3>4. 개인정보</h3>
-      <p>
-        앱은 민감한 개인정보를 의도적으로 수집하도록 설계되지 않았습니다.
-        법령 또는 플랫폼 절차상 명확히 요구되지 않는 한, 민감한 개인정보를 앱 관련 경로를 통해 제출하지 마시기 바랍니다.
-      </p>
-
-      <h3>5. 아동 관련</h3>
-      <p>
-        앱은 개인정보 수집을 목적으로 아동을 특별히 대상으로 하지 않습니다.
-        부모 또는 법정대리인이 부적절한 개인정보 제공이 있었다고 판단하는 경우, 관련 플랫폼 또는 서비스 제공자 절차를 통해 문의하시기 바랍니다.
-      </p>
-
-      <h3>6. 데이터 보안</h3>
-      <p>
-        개발자는 앱의 무결성과 기본적인 보안 유지를 위해 합리적인 수준의 노력을 할 수 있으나,
-        모든 저장 방식, 전송 방식 또는 전자적 처리 방식이 완전한 보안을 보장하는 것은 아닙니다.
-      </p>
-
-      <h3>7. 외부 서비스 및 플랫폼 운영</h3>
-      <p>
-        앱은 제3자 서비스, 앱 마켓, 모바일 운영체제, 광고 SDK, 분석 도구 또는 기타 인프라에 의존할 수 있으며,
-        이러한 서비스의 제공 여부나 동작 방식은 사전 고지 없이 변경될 수 있습니다.
-      </p>
-
-      <h3>8. 면책 및 안내</h3>
-      <p>
-        앱은 일반적인 조리 가이드 정보와 타이머 편의 기능을 제공하는 용도입니다.
-        조리 시간, 익힘 정도 안내 및 관련 정보는 일반적인 권장값이며, 재료 상태, 온도, 조리도구, 화력, 실제 환경에 따라 달라질 수 있습니다.
-      </p>
-      <p>
-        사용자는 실제 식재료 상태와 안전한 섭취 가능 여부를 직접 확인해야 합니다.
-        개발자는 특정 조리 결과, 식품 안전 결과 또는 특정 목적 적합성을 보증하지 않습니다.
-      </p>
-
-      <h3>9. 저작권 및 지식재산권</h3>
-      <p>
-        별도 표시가 없는 한, 앱의 디자인, 문구 및 개발자가 제공한 원본 자료는 관련 법령에 따른 지식재산권 보호 대상이 될 수 있습니다.
-        법이 허용하는 범위를 초과하여 복제, 재배포 또는 오용해서는 안 됩니다.
-      </p>
-      <p>
-        제3자의 상표, 서비스표, 플랫폼 명칭은 각 권리자에게 권리가 있습니다.
-        제3자 서비스명을 언급하더라도 별도의 명시가 없는 한 제휴, 후원 또는 보증을 의미하지 않습니다.
-      </p>
-
-      <h3>10. 개발자 정보</h3>
-      <p>
-        개발자 연락처 및 운영자 정보는 앱의 공식 Google Play 스토어 등록정보에 기재된 개발자 정보를 참고해 주시기 바랍니다.
-      </p>
-
-      <h3>11. 정책 변경</h3>
-      <p>
-        본 개인정보처리방침은 필요에 따라 변경될 수 있습니다.
-        변경 사항은 본 페이지 또는 공식 앱 등록정보 등을 통해 공개되는 시점부터 효력이 발생합니다.
-      </p>
-
-      <h3>12. 문의</h3>
-      <p>
-        공식 문의처는 Google Play 스토어 등록정보에 표시된 개발자 연락처를 참고해 주시기 바랍니다.
-      </p>
-    </div>
-
-    <div class="footer">
-      © Protein Cooking Timer. All rights reserved.
-    </div>
+  <div class="app-icon" aria-hidden="true">
+    <svg viewBox="0 0 48 48" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+      <circle cx="24" cy="27" r="17"
+              stroke="#FFFFFF" stroke-width="2.8"/>
+      <path d="M19 4H29M24 4V10M36 12L40 8"
+            stroke="#FFFFFF" stroke-width="3"
+            stroke-linecap="round"/>
+      <path d="M24 17V27L31 32"
+            stroke="#A7F3D0" stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      <circle cx="24" cy="27" r="2.5" fill="#FFFFFF"/>
+    </svg>
   </div>
+
+  <h1 id="page-title">
+    Protein Cooking Timer 개인정보처리방침
+  </h1>
+
+  <p id="subtitle">조리 가이드 및 타이머 개인정보 보호 안내</p>
+  <p><strong>JCraft Studio</strong></p>
+
+  <div class="date-group">
+    <span class="date-label" id="effective-date">
+      최초 시행일: 2026-03-31
+    </span>
+    <span class="date-label" id="updated-date">
+      최종 수정일: 2026-12-14
+    </span>
+  </div>
+
+  <nav class="lang-nav" id="language-switcher"
+       aria-label="언어 선택 / Language selection" hidden>
+    <button type="button" id="ko-button"
+            lang="ko" aria-controls="ko" aria-pressed="false">
+      한국어
+    </button>
+    <button type="button" id="en-button"
+            lang="en" aria-controls="en" aria-pressed="false">
+      English
+    </button>
+  </nav>
+
+</header>
+
+<!-- ========================================= -->
+<!-- 한국어 개인정보처리방침                    -->
+<!-- ========================================= -->
+
+<article class="card" id="ko" lang="ko">
+
+<h2>개인정보 처리 핵심 안내</h2>
+
+<p>
+본 개인정보처리방침은 JCraft Studio(이하 "개발자")가
+독립적으로 개발하고 운영하는 모바일 애플리케이션
+<strong>Protein Cooking Timer</strong>(이하 "앱")에 적용됩니다.
+</p>
+
+<p>
+앱은 일반적인 조리 가이드, 조리 시간 및 익힘 정도 안내,
+타이머 관련 편의 기능을 제공하기 위해 운영됩니다.
+</p>
+
+<div class="notice">
+  <strong>개인정보 보호 원칙</strong>
+  <ul>
+    <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+    <li>조리 기록, 선택 옵션 및 환경설정은 원칙적으로 기기 내부에 저장합니다.</li>
+    <li>개인 조리 기록을 개발자 운영 서버로 자동 전송하지 않습니다.</li>
+    <li>조리 기록을 광고 타기팅, 식습관 분석 또는 AI 모델 학습에 사용하지 않습니다.</li>
+    <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 기준으로 합니다.</li>
+    <li>배너 및 전면광고를 사용하며 보상형 광고를 제공하지 않습니다.</li>
+    <li>전면광고는 최소 3분의 표시 간격을 적용하도록 설계되었습니다.</li>
+    <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+  </ul>
+</div>
+
+<div class="warning">
+  <strong>중요한 조리 및 식품 안전 안내</strong>
+  <p>
+    앱에서 제공하는 조리 시간과 익힘 정도는 일반적인 참고 정보입니다.
+    타이머 종료만으로 식품이 안전하게 조리되었거나
+    섭취 가능한 상태임을 보장하지 않습니다.
+  </p>
+  <p>
+    필요한 경우 식품용 온도계를 사용하여 식재료의 내부 온도를
+    확인하고 해당 식품의 공식 안전 조리 지침을 따르시기 바랍니다.
+  </p>
+</div>
+
+<nav class="toc" aria-label="목차">
+  <strong>목차</strong>
+  <ol>
+    <li><a href="#ko-1">수집하는 정보</a></li>
+    <li><a href="#ko-2">기기 내 로컬 저장</a></li>
+    <li><a href="#ko-3">광고 및 제3자 서비스</a></li>
+    <li><a href="#ko-4">개인정보 및 이용자 권리</a></li>
+    <li><a href="#ko-5">아동 개인정보 및 연령 보호</a></li>
+    <li><a href="#ko-6">데이터 보안 및 삭제</a></li>
+    <li><a href="#ko-7">외부 서비스 및 플랫폼 운영</a></li>
+    <li><a href="#ko-8">조리 안전 및 책임 범위</a></li>
+    <li><a href="#ko-9">저작권 및 지식재산권</a></li>
+    <li><a href="#ko-10">개발자 정보</a></li>
+    <li><a href="#ko-11">개인정보처리방침 변경</a></li>
+    <li><a href="#ko-12">문의</a></li>
+  </ol>
+</nav>
+
+<section id="ko-1">
+
+<h2>1. 수집하는 정보</h2>
+
+<h3>1.1 개발자가 직접 요구하지 않는 정보</h3>
+
+<p>
+본 앱은 별도의 회원가입 기능을 제공하지 않으며,
+기본적인 조리 가이드 및 타이머 기능을 이용하기 위해
+다음 정보를 개발자에게 직접 제출할 필요가 없습니다.
+</p>
+
+<ul>
+  <li>이용자의 법적 성명</li>
+  <li>이메일 주소 및 전화번호</li>
+  <li>거주지 주소</li>
+  <li>주민등록번호 및 정부 발급 신분증</li>
+  <li>은행계좌 및 결제카드 정보</li>
+  <li>연락처 목록, 통화기록 및 문자메시지</li>
+  <li>정확한 GPS 위치정보</li>
+  <li>의료기록, 질병 정보 및 생체인식 정보</li>
+</ul>
+
+<p>
+다만 광고 및 플랫폼 서비스는 제3조와 제5조에서
+설명하는 기술 정보 및 연령 관련 정보를 처리할 수 있습니다.
+</p>
+
+<p>
+이용자가 개발자에게 직접 문의하는 경우 자발적으로 제공한
+연락처, 문의 내용 및 첨부파일이 처리될 수 있습니다.
+</p>
+
+<h3>1.2 앱에서 처리할 수 있는 정보</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="정보 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>조리 관련 설정값</td>
+  <td>조리 가이드 및 타이머 제공</td>
+  <td>로컬 처리</td>
+</tr>
+<tr>
+  <td>선택한 식재료 및 조리 옵션</td>
+  <td>이용자가 요청한 조리 안내 제공</td>
+  <td>로컬 처리</td>
+</tr>
+<tr>
+  <td>조리 시간 및 익힘 정도 선택값</td>
+  <td>지원되는 조리 가이드 기능</td>
+  <td>로컬 처리</td>
+</tr>
+<tr>
+  <td>최근 조리 및 이용 기록</td>
+  <td>기록 확인 및 재이용</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>언어 및 앱 환경설정</td>
+  <td>이용자 설정 유지</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>광고 표시 시각 및 상태</td>
+  <td>광고 표시 빈도 관리</td>
+  <td>필요한 로컬 처리</td>
+</tr>
+<tr>
+  <td>광고 관련 기술 정보</td>
+  <td>광고 제공 및 측정</td>
+  <td>관련 광고 서비스 처리</td>
+</tr>
+<tr>
+  <td>연령 관련 정보</td>
+  <td>법령 준수 및 연령 보호</td>
+  <td>필요한 범위의 로컬 처리</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+실제 처리 및 저장 항목은 설치된 앱 버전과
+이용하는 기능에 따라 달라질 수 있습니다.
+</p>
+
+<h3>1.3 정보 처리 목적</h3>
+
+<ul>
+  <li>조리 가이드 및 타이머 기능 제공</li>
+  <li>최근 조리 기록 및 선택 옵션 관리</li>
+  <li>언어 및 앱 환경설정 유지</li>
+  <li>배너 및 전면광고 제공</li>
+  <li>일반적인 광고 성과 측정 및 광고 빈도 관리</li>
+  <li>기술적 오류 진단 및 서비스 안정성 유지</li>
+  <li>부정행위 및 무효 트래픽 방지</li>
+  <li>관계 법령 준수 및 이용자 권리 보호</li>
+</ul>
+
+<p>
+조리 관련 데이터, 광고 관련 기술 정보 및 연령 관련 정보는
+각각의 처리 목적에 따라 구분합니다.
+</p>
+
+<p>
+Google Play Age Signals 정보는 제5조에서 설명하는
+제한적인 목적으로만 처리합니다.
+</p>
+
+</section>
+
+<section id="ko-2">
+
+<h2>2. 기기 내 로컬 저장</h2>
+
+<h3>2.1 로컬 데이터 저장</h3>
+
+<p>
+앱은 핵심 기능 제공 및 이용 편의를 위해 다음과 같은
+정보를 이용자의 기기 내부에 저장할 수 있습니다.
+</p>
+
+<ul>
+  <li>최근 조리 기록</li>
+  <li>지원되는 식재료 및 조리 옵션 선택값</li>
+  <li>조리 시간과 타이머 관련 설정</li>
+  <li>언어 및 앱 환경설정</li>
+  <li>광고 표시 빈도 관리에 필요한 시각 및 상태 정보</li>
+</ul>
+
+<p>
+개발자는 이용자의 개인 조리 기록, 선택 옵션 및 환경설정을
+자체 운영 서버로 자동 업로드하지 않습니다.
+</p>
+
+<p>
+개별 이용자의 조리 기록을 자동으로 수집하거나
+중앙에서 관리하기 위한 별도의 온라인 데이터베이스를
+운영하지 않습니다.
+</p>
+
+<p>
+기본적인 조리 가이드 및 타이머 기능은 별도의 개발자 운영
+서버 없이 이용할 수 있도록 설계되었습니다.
+광고 및 필요한 플랫폼 서비스는 인터넷 연결을 사용할 수 있습니다.
+</p>
+
+<h3>2.2 조리 기록의 목적 외 사용 금지</h3>
+
+<div class="notice">
+  <strong>조리 관련 정보 보호 원칙</strong>
+  <ul>
+    <li>개인 조리 기록을 광고 SDK에 직접 제공하지 않습니다.</li>
+    <li>식재료 선택값을 이용하여 건강 상태나 질병을 추론하지 않습니다.</li>
+    <li>식습관, 영양 섭취 상태 및 식품 소비 성향을 상업적으로 분석하지 않습니다.</li>
+    <li>조리 기록을 이용하여 종교, 신념 또는 경제적 상황을 추론하지 않습니다.</li>
+    <li>조리 기록을 맞춤형 식품 광고 또는 상품 구매 유도에 사용하지 않습니다.</li>
+    <li>조리 기록 및 개인 설정을 판매하거나 임대하지 않습니다.</li>
+    <li>조리 기록을 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  </ul>
+</div>
+
+<p>
+이용자가 특정 식재료나 조리 방식을 선택했다는 사실만으로
+해당 이용자가 실제로 그 식품을 섭취하거나 특정한 건강 상태,
+종교 또는 생활 습관을 가지고 있다고 판단하지 않습니다.
+</p>
+
+<h3>2.3 Android 백업 및 기기 이전</h3>
+
+<p>
+Android 시스템 백업, 기기 이전 기능, 제조사 환경 및 이용자의
+백업 설정에 따라 일부 로컬 데이터가 별도로 보관되거나
+복원될 수 있습니다.
+</p>
+
+<p>
+실제 백업 가능 여부 및 복원 범위는 앱의 백업 구성과
+기기 설정에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 별도의 온라인 사용자 계정 동기화 또는
+원격 데이터 복구 서비스가 제공된다고 보장하지 않습니다.
+</p>
+
+</section>
+
+<section id="ko-3">
+
+<h2>3. 광고 및 제3자 서비스</h2>
+
+<h3>3.1 최신 광고 구성</h3>
+
+<p>
+본 앱은 무료 서비스 운영 및 지속적인 유지 관리를 위해
+Unity LevelPlay와 Meta Audience Network를 이용하는
+광고 구성을 사용하도록 설계되었습니다.
+</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>
+    광고 미디에이션, 광고 요청 및 관리,
+    일반적인 광고 성과 측정과 부정행위 방지를
+    지원하는 플랫폼입니다.
+  </p>
+  <ul>
+    <li>
+      <a href="https://unity.com/legal/privacy-policy"
+         target="_blank" rel="noopener noreferrer">
+        Unity 개인정보처리방침
+      </a>
+    </li>
+    <li>
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+         target="_blank" rel="noopener noreferrer">
+        Unity 게임 플레이어 및 앱 이용자 개인정보처리방침
+      </a>
+    </li>
+    <li>
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+         target="_blank" rel="noopener noreferrer">
+        Unity 개인정보 보호 FAQ
+      </a>
+    </li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>
+    최신 광고 구성에서 사용하는 단독 광고 제공 네트워크로
+    광고 제공, 광고 성과 측정, 서비스 보안 및
+    부정행위 방지를 지원합니다.
+  </p>
+  <ul>
+    <li>
+      <a href="https://www.facebook.com/privacy/policy/"
+         target="_blank" rel="noopener noreferrer">
+        Meta 개인정보처리방침
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/audiencenetwork/"
+         target="_blank" rel="noopener noreferrer">
+        Meta Audience Network
+      </a>
+    </li>
+  </ul>
+</div>
+
+<p>
+최신 광고 구성에서는 Google AdMob, Google Mobile Ads SDK,
+Unity Ads, ironSource Ads, Unity AdQuality, AppLovin 및
+Pangle을 광고 제공에 사용하지 않는 것을 기준으로 합니다.
+</p>
+
+<h3>3.2 광고 유형</h3>
+
+<p>최신 광고 구성에서 사용하는 광고 유형은 다음과 같습니다.</p>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면광고</li>
+</ul>
+
+<p>최신 광고 구성에서는 다음 기능을 제공하지 않습니다.</p>
+
+<ul>
+  <li>보상형 광고</li>
+  <li>광고 시청을 통한 기능 해금</li>
+  <li>광고 시청을 통한 일시적인 광고 면제</li>
+  <li>개발자 응원 목적의 광고 시청</li>
+  <li>앱 종료를 조건으로 하는 전면광고</li>
+</ul>
+
+<p>
+개발자의 다른 앱이나 웹툴을 홍보하기 위한
+별도의 교차 홍보 기능도 포함하지 않는 것을 기준으로 합니다.
+</p>
+
+<h3>3.3 전면광고 표시 간격</h3>
+
+<div class="notice">
+  <strong>전면광고 최소 표시 간격</strong>
+  <ul>
+    <li>최소 표시 간격: 3분(180초)</li>
+    <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+    <li>앱 종료 및 미사용 중에도 표시 간격이 경과하도록 설계되었습니다.</li>
+    <li>앱 재실행만으로 남은 표시 간격이 초기화되지 않도록 설계되었습니다.</li>
+    <li>광고 표시 실패는 실제 광고 표시와 구분합니다.</li>
+    <li>표시 간격이 경과하더라도 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</li>
+  </ul>
+</div>
+
+<p>
+전면광고는 앱의 자연스러운 기능 전환 시점에
+광고 표시 조건이 충족되는 경우 제공될 수 있습니다.
+</p>
+
+<p>
+진행 중인 조리 작업, 타이머 확인 및 안전 관련 정보 확인이
+불필요하게 방해되지 않도록 광고 표시 시점을 관리하는 것을
+원칙으로 합니다.
+</p>
+
+<p>
+광고 시청 여부는 식품의 익힘 정도 또는 안전한 섭취 가능
+여부를 판단하기 위한 기준으로 사용하지 않습니다.
+</p>
+
+<h3>3.4 광고 관련 정보 처리</h3>
+
+<p>
+Unity LevelPlay, Meta Audience Network 및 관련 광고 기술
+제공업체는 다음과 같은 정보를 처리할 수 있습니다.
+</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="광고 관련 정보 처리">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>식별자</td>
+  <td>Android 광고 ID 및 허용된 기기 식별자</td>
+  <td>광고 제공 및 측정</td>
+</tr>
+<tr>
+  <td>네트워크 정보</td>
+  <td>IP 주소 및 연결 상태</td>
+  <td>광고 제공 및 보안</td>
+</tr>
+<tr>
+  <td>대략적인 위치</td>
+  <td>IP 주소로 추정되는 일반 지역</td>
+  <td>서비스 운영</td>
+</tr>
+<tr>
+  <td>기기 정보</td>
+  <td>모델, 제조사, 운영체제 및 언어</td>
+  <td>호환성 및 운영</td>
+</tr>
+<tr>
+  <td>앱 정보</td>
+  <td>앱 식별자, 버전 및 SDK 정보</td>
+  <td>광고 서비스 운영</td>
+</tr>
+<tr>
+  <td>광고 상호작용</td>
+  <td>광고 요청, 노출 및 클릭</td>
+  <td>광고 성과 측정</td>
+</tr>
+<tr>
+  <td>기술적 이용 정보</td>
+  <td>SDK 관련 이벤트 및 앱 활동</td>
+  <td>서비스 운영</td>
+</tr>
+<tr>
+  <td>진단 정보</td>
+  <td>오류, 충돌 및 성능 정보</td>
+  <td>안정성 유지</td>
+</tr>
+<tr>
+  <td>보안 정보</td>
+  <td>무효 트래픽 및 부정행위 관련 신호</td>
+  <td>부정행위 방지</td>
+</tr>
+<tr>
+  <td>개인정보 보호 선택</td>
+  <td>해당하는 경우 동의 및 처리 제한 상태</td>
+  <td>이용자 선택 반영</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+실제 처리되는 정보는 SDK 버전, 광고 서비스 구성,
+이용 지역, 기기 설정, 개인정보 보호 선택 및
+적용 법령에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+광고 서비스에서 처리하는 앱 식별 정보는 이용자가
+조리 관련 애플리케이션을 이용한다는 사실을 나타낼 수 있습니다.
+이는 개인 조리 기록을 직접 제공하는 것과 구분됩니다.
+</p>
+
+<h3>3.5 조리 기록과 광고 정보의 분리</h3>
+
+<div class="notice">
+  <strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+  <ul>
+    <li>개별 이용자의 최근 조리 기록</li>
+    <li>이용자가 선택한 식재료 및 음식 종류</li>
+    <li>개인별 조리 시간 설정값</li>
+    <li>선택한 익힘 정도 및 조리 옵션</li>
+    <li>개인별 타이머 이용 기록</li>
+    <li>조리 기록에서 추론한 식습관 및 건강 관련 정보</li>
+    <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+  </ul>
+  <p>
+    개발자는 이러한 정보를 광고 타기팅, 마케팅,
+    이용자 추적, 상업적 프로파일링 또는 AI 모델 학습에
+    사용하지 않습니다.
+  </p>
+</div>
+
+<p>
+개발자는 일반적인 집계 광고 성과 및 수익 보고서를
+확인할 수 있으나 이를 개별 이용자의 조리 기록,
+식습관 또는 연령 정보와 결합하여 분석하지 않습니다.
+</p>
+
+<h3>3.6 광고 개인화 및 이용자 선택</h3>
+
+<p>
+광고 서비스는 이용 지역, 기기 설정, 서비스 구성,
+개인정보 보호 선택 및 적용 법령에 따라
+맞춤형 또는 비맞춤형 광고를 제공할 수 있습니다.
+</p>
+
+<p>
+이용자는 Android 개인정보 보호 설정에서 지원되는
+광고 ID 재설정, 삭제 및 광고 관련 개인정보 보호
+설정을 관리할 수 있습니다.
+</p>
+
+<p>
+앱 또는 광고 서비스에서 추가적인 개인정보 보호
+선택 수단을 제공하는 경우 해당 수단을 이용할 수 있습니다.
+</p>
+
+<p>
+광고 개인화를 제한하거나 광고 ID를 삭제하더라도
+모든 광고 또는 모든 기술 정보 처리가
+중단되는 것은 아닙니다.
+</p>
+
+<p>
+관계 법령에서 사전 동의, 동의 철회, 거부 또는
+처리 제한 수단을 요구하는 경우 해당 요구사항과
+이용자의 선택을 존중해야 합니다.
+</p>
+
+<p>
+앱 설치, 앱 이용, 개인정보처리방침 열람 또는
+성인 여부 확인만으로 별도로 요구되는 광고 관련
+개인정보 처리 동의가 충족되는 것은 아닙니다.
+</p>
+
+<h3>3.7 광고 제한 시 기본 기능 유지</h3>
+
+<p>
+광고가 제공되지 않거나 광고 요청에 실패하거나
+연령 관련 보호 조치에 의해 광고가 제한되는 경우에도
+기본적인 조리 가이드, 타이머 및 지원되는 기록 관리 기능을
+계속 이용할 수 있도록 설계되었습니다.
+</p>
+
+<p>
+다만 관계 법령 및 플랫폼 이용 요건에 따른
+제한은 별도로 적용될 수 있습니다.
+</p>
+
+<h3>3.8 이전 앱 버전</h3>
+
+<p>
+이전 앱 버전에서는 Google AdMob 또는 기타 광고 서비스를
+이용하여 광고를 제공하였을 수 있습니다.
+</p>
+
+<p>
+이전 버전을 계속 이용하는 경우 해당 버전에 포함된
+광고 서비스의 개인정보 처리 방식이 적용될 수 있습니다.
+</p>
+
+<ul>
+  <li>
+    <a href="https://policies.google.com/privacy?hl=ko"
+       target="_blank" rel="noopener noreferrer">
+      Google 개인정보처리방침
+    </a>
+  </li>
+  <li>
+    <a href="https://policies.google.com/technologies/ads?hl=ko"
+       target="_blank" rel="noopener noreferrer">
+      Google 광고 개인정보 보호 안내
+    </a>
+  </li>
+</ul>
+
+</section>
+
+<section id="ko-4">
+
+<h2>4. 개인정보 및 이용자 권리</h2>
+
+<h3>4.1 민감한 개인정보 처리 제한</h3>
+
+<p>
+앱은 이용자의 민감한 개인정보를 의도적으로
+수집하기 위한 서비스가 아닙니다.
+</p>
+
+<p>
+개발자는 조리 기록을 이용하여 이용자의 건강 상태,
+질병, 체중, 식품 알레르기, 영양 상태, 종교적 식이 제한
+또는 기타 민감한 개인적 특성을 상업적으로 분석하지 않습니다.
+</p>
+
+<p>
+법령 또는 플랫폼 절차상 명확히 요구되지 않는 한
+의료기록, 신분증, 금융정보 및 기타 민감한 개인정보를
+개발자에게 불필요하게 제출하지 마시기 바랍니다.
+</p>
+
+<h3>4.2 개인정보의 제3자 제공</h3>
+
+<p>
+개발자는 이용자의 개인 조리 기록, 선택 옵션 및
+환경설정을 판매하거나 임대하지 않습니다.
+</p>
+
+<p>
+해당 정보를 식품 제조업체, 식당, 보험회사, 의료기관,
+건강관리 사업자, 광고주 또는 데이터 중개업체에
+상업적인 목적으로 직접 제공하지 않습니다.
+</p>
+
+<p>
+다음과 같은 경우 관계 법령에서 허용하는 범위에서
+정보가 처리되거나 제공될 수 있습니다.
+</p>
+
+<ul>
+  <li>이용자가 직접 외부 서비스에 정보를 제공하는 경우</li>
+  <li>광고 및 플랫폼 서비스가 본 방침에 설명된 기술 정보를 처리하는 경우</li>
+  <li>관계 법령 또는 적법한 절차에 따라 개발자가 실제 보유하는 정보의 제공이 요구되는 경우</li>
+  <li>보안 사고 또는 법적 분쟁에 대응하기 위해 적법한 정보 처리가 필요한 경우</li>
+</ul>
+
+<p>
+일부 관할 지역에서는 광고 식별자 등의 제공이
+법률상 개인정보의 판매, 공유 또는 타기팅 광고에
+해당할 수 있으며 관련 거부권이 적용될 수 있습니다.
+</p>
+
+<p>
+Google Play Age Signals 정보에는 제5조에서 설명하는
+별도의 목적 제한 및 제공 제한이 적용됩니다.
+</p>
+
+<h3>4.3 이용자의 개인정보 보호 권리</h3>
+
+<p>이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를 행사할 수 있습니다.</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>
+개발자가 실제로 처리하거나 보유하는 개인정보에 관한
+권리 행사는 제12조에 명시된 연락처를 이용하시기 바랍니다.
+</p>
+
+<p>
+Unity, Meta, Google 및 기타 제3자가 독립적으로 관리하는
+정보에 대해서는 각 제공업체의 개인정보 보호 요청 절차도
+이용할 수 있습니다.
+</p>
+
+</section>
+
+<section id="ko-5">
+
+<h2>5. 아동 개인정보 및 연령 관련 보호 조치</h2>
+
+<h3>5.1 앱의 이용 대상</h3>
+
+<p>
+본 앱은 일반 이용자를 위한 조리 가이드 및 타이머
+유틸리티이며 아동을 주요 대상으로 설계되지 않았습니다.
+</p>
+
+<p>
+개발자는 아동에게 직접적인 개인정보 제출을 유도하거나
+아동의 개인정보를 의도적으로 수집하기 위한
+서비스를 운영하지 않습니다.
+</p>
+
+<p>
+다만 실제 대상 이용자층, 콘텐츠 등급, 배포 지역,
+Google Play 정책 및 관계 법령에 따라 추가적인
+아동 개인정보 보호 요건이 적용될 수 있습니다.
+</p>
+
+<p>
+아동이 실제 조리 작업을 수행하는 경우 부모 또는
+보호자의 적절한 감독과 도움을 받아야 합니다.
+앱의 조리 안내 또는 타이머는 보호자의 감독을
+대체하지 않습니다.
+</p>
+
+<h3>5.2 Google Play Age Signals API</h3>
+
+<p>
+앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경
+제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.
+</p>
+
+<p>
+Google Play를 통해 제공받는 연령대, 연령 관련 상태 및
+관련 신호는 해당 목적에 필요한 범위에서
+기기 내부에서 처리합니다.
+</p>
+
+<p>
+연령 신호의 제공 여부와 내용은 이용 지역,
+Google Play 계정 상태, 플랫폼 설정 및
+적용 법령에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 연령 확인을 위해 이용자의 정확한 생년월일,
+주민등록번호, 정부 발급 신분증 또는 신분증 사진을
+직접 요구하지 않습니다.
+</p>
+
+<p>
+이용자의 조리 기록, 식재료 선택값 및 타이머 설정은
+실제 이용자의 연령을 확인하기 위한 자료로 사용하지 않습니다.
+</p>
+
+<h3>5.3 연령 관련 보호 조치</h3>
+
+<p>
+앱은 관계 법령 및 Google Play 요구사항에서
+허용하는 범위에서 이용자가 만 18세 미만으로
+확인되거나 필요한 연령 확인을 완료할 수 없는 경우
+다음 동작을 제한하도록 설계되었습니다.
+</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>
+연령 확인이 진행 중이거나 필요한 연령 신호를 받을 수
+없거나 확인 과정에서 오류가 발생하는 경우에도
+필요한 보호 조치를 유지하도록 설계되었습니다.
+</p>
+
+<p>
+이용자가 연령 확인을 나중에 진행하기로 선택하는 경우에도
+필요한 보호 조치를 계속 적용할 수 있습니다.
+</p>
+
+<p>
+별도의 성인 여부 자체 확인 절차가 지원되는 경우
+관계 법령 및 플랫폼 요구사항에서 허용하는 범위에서만
+이용할 수 있으며 법적으로 요구되는 연령 검증 또는
+보호자 승인을 대체하지 않습니다.
+</p>
+
+<p>
+연령 확인이 요구되지 않는 이용 환경에서도
+적용 법령, 플랫폼 요구사항 및 앱의 보호 설정에 따라
+필요한 보호 조치를 적용합니다.
+</p>
+
+<p>
+이러한 제한은 앱 코드에서 직접 수행하는 광고 SDK 초기화,
+광고 요청 및 표시를 제한하기 위한 것입니다.
+SDK 자체 초기화 및 내부 네트워크 통신 여부는
+실제 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.
+</p>
+
+<div class="notice">
+  <strong>광고 제한 시 기본 조리 기능 유지</strong>
+  <p>
+    광고가 제공되지 않거나 제한되는 경우에도 관계 법령 및
+    플랫폼 이용 요건에서 허용하는 범위에서 다음 기능을
+    계속 이용할 수 있도록 설계되었습니다.
+  </p>
+  <ul>
+    <li>일반적인 조리 가이드 확인</li>
+    <li>지원되는 식재료 및 조리 옵션 선택</li>
+    <li>조리 타이머 이용</li>
+    <li>최근 조리 기록 확인</li>
+    <li>언어 및 앱 환경설정 관리</li>
+  </ul>
+</div>
+
+<h3>5.4 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals 정보 처리 원칙</strong>
+  <p>
+    개발자는 Google Play Age Signals API를 통해 제공받은
+    연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용
+    환경 제공을 위한 목적으로만 처리하며,
+    그 밖의 목적으로 사용하지 않습니다.
+  </p>
+  <p>
+    연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준
+    또는 수익화 최적화 자료로 사용하지 않습니다.
+  </p>
+  <p>
+    연령 관련 보호 조치는 관계 법령 및 Google Play의
+    적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.
+  </p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤형 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 이용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 빈도, 배치 또는 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 개인 조리 기록과 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 식품 구매 유도 또는 맞춤형 상품 추천에 사용하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원 또는 보호자 권한을 증명하는 수단으로 사용하지 않습니다.</li>
+</ul>
+
+<h3>5.5 연령 정보와 조리 기능의 분리</h3>
+
+<p>
+Google Play Age Signals 정보는 이용자의 연령 관련
+보호 조치를 위해 처리되며 개별 식재료의 조리 조건이나
+안전한 섭취 가능 여부를 판단하는 자료가 아닙니다.
+</p>
+
+<ul>
+  <li>연령 정보를 근거로 조리 시간 또는 익힘 정도 안내를 상업적으로 변경하거나 조작하지 않습니다.</li>
+  <li>연령 정보를 식품의 안전한 내부 온도를 판단하는 기준으로 사용하지 않습니다.</li>
+  <li>연령 정보를 이용자의 영양 요구량이나 의료적 식이 제한을 추론하는 데 사용하지 않습니다.</li>
+  <li>연령 정보를 조리 능력이나 주방 기기 사용 자격의 증명으로 간주하지 않습니다.</li>
+  <li>이용자의 연령 정보와 실제 음식을 섭취할 사람의 연령은 별개의 정보로 구분합니다.</li>
+</ul>
+
+<p>
+성인 이용자가 아동을 위한 음식을 조리한다는 사실만으로
+해당 식품의 적합성 또는 안전성이 확인되는 것은 아닙니다.
+</p>
+
+<h3>5.6 부모 및 법정대리인의 권리</h3>
+
+<p>
+부모 또는 법정대리인은 Android 및 Google Play에서
+지원하는 보호자 설정을 이용할 수 있습니다.
+</p>
+
+<p>
+아동의 개인정보가 부적절하게 처리되었다고 판단하는 경우
+제12조의 개발자 연락처를 통해 문의할 수 있습니다.
+</p>
+
+<p>
+개발자는 필요한 경우 적법한 권한 확인을 거쳐
+관계 법령에 따른 보호 및 삭제 조치를 검토합니다.
+</p>
+
+<p>
+개발자가 이용자의 기기에만 저장된 정보를 원격으로
+삭제할 수 없는 경우 이용자가 직접 삭제할 수 있는
+방법을 안내할 수 있습니다.
+</p>
+
+<p>
+Google Play 가족 정책이 적용되는 경우 광고 SDK,
+광고 콘텐츠, 개인정보 처리 및 보호자 관련 요구사항을
+별도로 충족해야 합니다.
+연령 관련 보호 조치만으로 모든 가족 정책 및
+콘텐츠 등급 요건이 충족되는 것은 아닙니다.
+</p>
+
+<p>
+관련 자료:
+<a href="https://developer.android.com/google/play/age-signals/overview"
+   target="_blank" rel="noopener noreferrer">
+  Google Play Age Signals API 공식 문서
+</a>
+</p>
+
+</section>
+
+<section id="ko-6">
+
+<h2>6. 데이터 보안 및 삭제</h2>
+
+<h3>6.1 데이터 보안</h3>
+
+<p>
+개발자는 불필요한 정보 접근 및 처리를 최소화하고
+이용자의 개인정보를 보호하기 위해 합리적인
+기술적·관리적 보호 조치를 적용하도록 노력합니다.
+</p>
+
+<p>
+다만 모바일 기기, 운영체제, 인터넷 통신 및
+전자적 저장 방식은 절대적인 보안을 보장할 수 없습니다.
+</p>
+
+<p>
+로컬 저장 방식 자체가 모든 조리 기록과 환경설정에
+별도의 암호화가 적용되었다는 의미는 아닙니다.
+</p>
+
+<p>
+이용자는 기기의 화면 잠금 기능을 사용하고 앱과 운영체제를
+최신 상태로 유지하는 것을 권장합니다.
+</p>
+
+<h3>6.2 데이터 보관 기간</h3>
+
+<p>
+최근 조리 기록, 선택 옵션 및 앱 환경설정은 앱 기능 제공에
+필요한 기간 또는 이용자가 삭제할 때까지 기기에 저장될 수 있습니다.
+</p>
+
+<p>
+광고 표시 빈도를 관리하기 위해 직전 전면광고의
+실제 표시 시각 및 필요한 상태 정보가 로컬에 저장될 수 있습니다.
+</p>
+
+<p>
+연령 관련 정보는 법령 준수 및 연령에 적합한 보호 조치에
+필요한 범위와 기간으로 제한하여 처리합니다.
+</p>
+
+<h3>6.3 로컬 데이터 삭제</h3>
+
+<p>이용자는 다음 방법을 이용하여 앱 데이터를 관리하거나 삭제할 수 있습니다.</p>
+
+<ul>
+  <li>앱에서 지원하는 조리 기록 삭제 또는 관리 기능</li>
+  <li>지원되는 환경설정 초기화 기능</li>
+  <li>Android 설정에서 앱 캐시 삭제</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>
+캐시 삭제만으로 모든 조리 기록 및 환경설정이
+삭제되는 것은 아닙니다.
+</p>
+
+<p>
+앱 데이터를 삭제하거나 앱을 제거하면 일반적으로
+앱 전용 로컬 데이터가 삭제됩니다.
+</p>
+
+<p>
+다만 Android 백업 설정, 기기 이전 기능 및 실제 앱의
+백업 구성에 따라 일부 데이터가 복원될 수 있습니다.
+</p>
+
+<p>
+이용자가 별도로 보관한 화면 캡처, 외부 공유 데이터 및
+시스템 백업 데이터는 앱 제거 이후에도 남아 있을 수 있습니다.
+</p>
+
+<h3>6.4 회원계정 및 원격 데이터 삭제</h3>
+
+<p>
+본 앱은 별도의 개발자 운영 회원계정 시스템을 제공하지
+않으므로 개발자에게 별도로 삭제를 요청해야 하는
+독립적인 앱 계정은 존재하지 않습니다.
+</p>
+
+<p>
+개발자는 이용자의 기기에만 저장된 조리 기록 및 환경설정을
+원격으로 조회, 수정, 복구 또는 삭제할 수 없습니다.
+</p>
+
+<h3>6.5 제3자 데이터 보관 및 삭제</h3>
+
+<p>
+Unity, Meta, Google 및 기타 제3자 서비스가 처리하는
+정보의 보관 기간과 삭제 절차는 각 제공업체의
+개인정보처리방침 및 적용 법령에 따릅니다.
+</p>
+
+<p>
+앱 데이터를 삭제하거나 앱을 제거하더라도 제3자 서비스가
+이전에 처리하거나 보관한 정보가 자동으로 삭제되는
+것은 아닙니다.
+</p>
+
+</section>
+
+<section id="ko-7">
+
+<h2>7. 외부 서비스 및 플랫폼 운영</h2>
+
+<h3>7.1 제3자 서비스</h3>
+
+<p>최신 앱 구성은 다음 서비스 및 플랫폼 기능을 이용하도록 설계되었습니다.</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="제3자 서비스">
+<table>
+<thead>
+<tr>
+  <th scope="col">서비스</th>
+  <th scope="col">이용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Unity LevelPlay</td>
+  <td>광고 미디에이션 및 광고 관리</td>
+</tr>
+<tr>
+  <td>Meta Audience Network</td>
+  <td>배너 및 전면광고 제공</td>
+</tr>
+<tr>
+  <td>Google Play 및 Android</td>
+  <td>앱 배포 및 필요한 플랫폼 기능 제공</td>
+</tr>
+<tr>
+  <td>Google Play Age Signals API</td>
+  <td>법령 준수 및 연령에 적합한 이용 환경 제공</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<ul>
+  <li>
+    <a href="https://policies.google.com/privacy?hl=ko"
+       target="_blank" rel="noopener noreferrer">
+      Google 개인정보처리방침
+    </a>
+  </li>
+  <li>
+    <a href="https://developer.android.com/google/play/age-signals/overview"
+       target="_blank" rel="noopener noreferrer">
+      Google Play Age Signals API 공식 문서
+    </a>
+  </li>
+</ul>
+
+<p>
+제3자 서비스의 제공 여부 및 동작 방식은 해당 제공업체의
+정책, 기술적 구성 및 운영 환경에 따라 변경될 수 있습니다.
+</p>
+
+<p>
+향후 별도의 분석 또는 오류 보고 서비스가 추가되는 경우
+실제 처리 정보와 이용 목적을 검토하고 필요한
+개인정보처리방침 및 Google Play 데이터 보안 정보를 갱신합니다.
+</p>
+
+<p>
+이는 현재 별도의 분석 서비스가 적용되어 있다는 의미가
+아닙니다. Google Play Age Signals 정보는 별도의 분석 서비스가
+추가되더라도 일반적인 분석이나 상업적 목적으로 사용하지 않습니다.
+</p>
+
+<h3>7.2 기기 권한 및 시스템 기능</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="기기 권한 및 이용 목적">
+<table>
+<thead>
+<tr>
+  <th scope="col">권한 또는 시스템 기능</th>
+  <th scope="col">이용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>인터넷 접근</td>
+  <td>광고 제공 및 필요한 플랫폼 통신</td>
+</tr>
+<tr>
+  <td>네트워크 상태</td>
+  <td>네트워크 연결 상태 확인</td>
+</tr>
+<tr>
+  <td>광고 ID</td>
+  <td>허용되는 광고 제공 및 측정</td>
+</tr>
+<tr>
+  <td>앱 전용 저장공간</td>
+  <td>조리 기록 및 환경설정 저장</td>
+</tr>
+<tr>
+  <td>타이머 및 시간 관련 시스템 기능</td>
+  <td>지원되는 조리 시간 관리 기능</td>
+</tr>
+<tr>
+  <td>알림, 소리 및 진동 기능</td>
+  <td>해당 기능을 지원하는 경우 타이머 상태 안내</td>
+</tr>
+<tr>
+  <td>Google Play 플랫폼 기능</td>
+  <td>앱 배포 및 연령 관련 보호 조치</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+위 항목은 사용될 수 있는 권한 및 시스템 기능의 예시이며
+실제 포함 여부는 설치된 앱 버전, Android 버전 및
+SDK 구성에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+기본적인 조리 가이드와 타이머 기능은 정확한 GPS 위치정보,
+연락처, 통화기록, 문자메시지, 카메라 또는
+마이크 접근을 필요로 하지 않습니다.
+</p>
+
+<p>
+이용자는 Android 설정에서 지원되는 권한을 관리할 수 있으며
+필요한 권한을 거부하면 관련 기능이 제한될 수 있습니다.
+</p>
+
+<h3>7.3 개인정보 국외 처리</h3>
+
+<p>
+Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는
+서비스 제공에 필요한 기술 정보를 이용자의 거주 국가
+또는 지역 외부에서 처리하거나 보관할 수 있습니다.
+</p>
+
+<p>해당 정보에는 다음 항목이 포함될 수 있습니다.</p>
+
+<ul>
+  <li>광고 식별자 및 허용된 기기 식별자</li>
+  <li>IP 주소 및 일반적인 접속 지역 정보</li>
+  <li>기기 및 운영체제 정보</li>
+  <li>앱 식별자 및 버전 정보</li>
+  <li>광고 요청, 노출 및 클릭 정보</li>
+  <li>오류 및 기술적 진단 정보</li>
+</ul>
+
+<p>
+구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는
+실제 서비스 구성과 각 제공업체의 개인정보 보호 자료에
+따라 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 이용자의 개인 조리 기록, 선택 옵션 및
+Google Play Age Signals 정보를 자체 서버에 저장하기 위해
+국외로 전송하지 않습니다.
+</p>
+
+<p>
+이용자가 외부 클라우드 서비스 또는 시스템 백업 기능을
+직접 이용하는 경우 해당 서비스가 정보를 국외 처리할 수 있습니다.
+</p>
+
+<p>
+관련 법령에서 국외 이전에 관한 구체적인 고지,
+동의 또는 보호 조치를 요구하는 경우 해당 요구사항이 적용됩니다.
+</p>
+
+<h3>7.4 외부 링크 및 광고</h3>
+
+<p>
+광고, 개인정보 보호 자료 및 필요한 플랫폼 관련 링크를 통해
+외부 웹사이트나 애플리케이션으로 이동할 수 있습니다.
+</p>
+
+<p>
+독립적인 외부 서비스에는 각 제공업체의 개인정보처리방침,
+이용약관 및 보안 정책이 적용됩니다.
+</p>
+
+<p>
+외부 광고에 표시되는 식품, 조리도구, 영양 제품 또는 기타 상품은
+개발자의 공식 추천, 식품 안전 인증 또는 공식 제휴를 의미하지 않습니다.
+</p>
+
+<p>
+개발자가 독립적인 외부 서비스의 처리 방식을 직접
+통제하지 않는다는 사실은 관계 법령상 개발자의
+개인정보 보호 의무를 배제하지 않습니다.
+</p>
+
+</section>
+
+<section id="ko-8">
+
+<h2>8. 조리 안전 및 책임 범위</h2>
+
+<h3>8.1 앱 정보의 성격</h3>
+
+<p>
+Protein Cooking Timer는 일반적인 조리 가이드,
+권장 조리 시간, 익힘 정도 안내 및 타이머 편의 기능을
+제공하기 위한 유틸리티입니다.
+</p>
+
+<p>본 앱은 다음 장비 또는 전문 서비스를 대체하지 않습니다.</p>
+
+<ul>
+  <li>실제 식품 내부 온도를 측정하는 식품용 온도계</li>
+  <li>전문적인 식품 안전 검사 장비</li>
+  <li>식품의 미생물 및 오염 여부 검사</li>
+  <li>전문적인 식품 안전 인증 서비스</li>
+  <li>의사, 영양사 또는 식품 안전 전문가의 개별적인 자문</li>
+  <li>식품 제조업체 및 조리기기 제조사의 공식 사용 지침</li>
+</ul>
+
+<h3>8.2 조리 시간 및 익힘 정도의 한계</h3>
+
+<p>
+앱에서 제공하는 조리 시간과 익힘 정도 안내는
+일반적인 참고값이며 실제 조리 환경에 따라
+결과가 달라질 수 있습니다.
+</p>
+
+<p>실제 조리 결과에 영향을 주는 요인은 다음과 같습니다.</p>
+
+<ul>
+  <li>식재료의 종류 및 상태</li>
+  <li>식재료의 두께, 크기 및 중량</li>
+  <li>냉장 또는 냉동 상태와 초기 온도</li>
+  <li>해동 상태 및 수분 함량</li>
+  <li>조리기구의 종류 및 열전달 특성</li>
+  <li>화력 및 실제 조리 온도</li>
+  <li>조리 환경 및 조리 방식</li>
+  <li>식재료의 보관 상태 및 신선도</li>
+</ul>
+
+<p>
+동일한 조리 시간을 적용하더라도 모든 식재료에서
+동일한 조리 결과가 발생한다고 보장하지 않습니다.
+</p>
+
+<h3>8.3 식품 안전 및 내부 온도 확인</h3>
+
+<div class="warning">
+  <strong>타이머 종료는 식품 안전 확인을 의미하지 않습니다.</strong>
+  <p>
+    앱에서 제공한 권장 조리 시간이 경과하더라도
+    식품의 내부까지 충분히 가열되었다는 의미는 아닙니다.
+  </p>
+  <p>
+    특히 육류, 가금류, 생선, 달걀 및 기타 식중독 위험이
+    있는 식품은 해당 식품에 적용되는 공식 안전 조리 지침을
+    확인하고 필요한 경우 식품용 온도계를 사용하여
+    내부 온도를 직접 확인하시기 바랍니다.
+  </p>
+</div>
+
+<p>이용자는 실제 조리 및 식품 섭취 과정에서 다음 사항을 확인해야 합니다.</p>
+
+<ul>
+  <li>식재료의 소비기한 및 보관 상태</li>
+  <li>적절한 냉장, 냉동 및 해동 조건</li>
+  <li>해당 식품의 안전한 내부 온도 및 필요한 유지 시간</li>
+  <li>교차 오염 방지를 위한 조리도구와 작업 환경 관리</li>
+  <li>식품 제조업체의 공식 조리 지침</li>
+  <li>거주 지역의 공인 식품 안전기관에서 제공하는 지침</li>
+</ul>
+
+<p>
+식품의 색상, 외관, 냄새 또는 익힘 정도만으로
+모든 유해 미생물의 제거 여부를 확인할 수는 없습니다.
+</p>
+
+<p>
+조리 과정에서 안전성이 불확실한 경우 앱의 권장 시간만으로
+섭취 가능 여부를 결정하지 마시기 바랍니다.
+</p>
+
+<h3>8.4 익힘 정도 및 개인 취향</h3>
+
+<p>
+앱에서 제공하는 익힘 정도 선택값은 일반적인 조리 취향이나
+조리 가이드에 관한 참고 정보입니다.
+</p>
+
+<p>
+특정 익힘 정도가 모든 식재료에서 안전하다는 의미는 아니며,
+식품 안전 기준은 개인적인 조리 취향보다 우선하여
+고려해야 합니다.
+</p>
+
+<p>
+아동, 임산부, 고령자, 면역력이 저하된 사람 등
+식중독에 취약할 수 있는 사람을 위한 음식을 준비하는 경우
+공식 식품 안전 지침과 필요한 전문적인 안내를
+별도로 확인하시기 바랍니다.
+</p>
+
+<h3>8.5 타이머 정확성 및 작동 한계</h3>
+
+<p>
+앱은 조리 시간 관리를 지원하는 편의 도구이며
+전문적인 안전 감시 장치 또는 조리기기 자동 제어 장치를
+대체하지 않습니다.
+</p>
+
+<p>타이머 및 지원되는 종료 안내 기능은 다음 요인의 영향을 받을 수 있습니다.</p>
+
+<ul>
+  <li>Android의 백그라운드 실행 제한</li>
+  <li>배터리 절약 및 최적화 설정</li>
+  <li>앱 강제 종료 또는 운영체제에 의한 프로세스 종료</li>
+  <li>기기 재부팅 및 전원 종료</li>
+  <li>기기 시간 설정 변경 및 시스템 오류</li>
+  <li>알림 권한 및 소리 관련 설정</li>
+  <li>기기 성능 및 운영체제 버전</li>
+</ul>
+
+<p>
+타이머 및 종료 안내의 실제 작동 범위는 앱 버전의
+기술적 구현과 기기 환경에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+기기가 종료되거나 앱이 강제 종료되는 모든 상황에서
+타이머가 정확하게 유지되거나 종료 안내가 반드시
+제공된다고 보장하지 않습니다.
+</p>
+
+<div class="warning">
+  <strong>조리 중 화재 및 사고 예방</strong>
+  <ul>
+    <li>가열 중인 조리기구를 장시간 방치하지 마시기 바랍니다.</li>
+    <li>앱 타이머만을 신뢰하여 화구나 조리기구를 방치하지 마시기 바랍니다.</li>
+    <li>실제 조리 상태를 지속적으로 확인하시기 바랍니다.</li>
+    <li>조리기기 제조사의 안전 지침을 따르시기 바랍니다.</li>
+    <li>타이머나 알림 오류가 발생한 경우 실제 조리 상태와 별도의 시간 확인 수단을 이용하시기 바랍니다.</li>
+  </ul>
+</div>
+
+<h3>8.6 영양, 식이요법 및 의료적 판단</h3>
+
+<p>
+본 앱은 일반적인 조리 가이드 및 타이머 유틸리티이며
+의료 서비스 또는 개인 맞춤형 영양 상담 서비스가 아닙니다.
+</p>
+
+<p>
+앱의 명칭 또는 조리 안내에서 단백질 식품을 다룬다는 사실이
+이용자의 적정 단백질 섭취량, 영양 상태, 체중 관리,
+질병 치료 또는 의학적 식이요법을 판단한다는 의미는 아닙니다.
+</p>
+
+<p>
+개인별 영양 요구사항, 식품 알레르기, 질병 관련 식이 제한 및
+의료적 식품 섭취 판단은 관련 전문가의 안내를
+별도로 확인하시기 바랍니다.
+</p>
+
+<p>
+본 앱은 식품의 알레르기 유발 성분을 검출하거나
+알레르기 반응의 발생 여부를 보장하지 않습니다.
+</p>
+
+<h3>8.7 정보의 정확성 및 서비스 제공</h3>
+
+<p>
+개발자는 정확하고 유용한 참고 정보를 제공하기 위해
+합리적인 노력을 기울입니다.
+</p>
+
+<p>
+다만 모든 조리 안내의 정확성, 완전성, 최신성,
+특정 조리 결과 또는 특정 목적 적합성을
+무조건 보장하지 않습니다.
+</p>
+
+<p>
+실제 결과는 이용자의 조리 환경 및 식재료 상태에 따라
+달라질 수 있으며 이용자는 해당 조건을 직접 확인해야 합니다.
+</p>
+
+<h3>8.8 책임의 범위</h3>
+
+<p>다음과 같은 상황이 앱 이용 또는 실제 조리 결과에 영향을 줄 수 있습니다.</p>
+
+<ul>
+  <li>식재료의 실제 상태와 일반적인 조리 가이드의 차이</li>
+  <li>부적절한 식품 보관 및 해동</li>
+  <li>조리 시간 또는 익힘 정도의 오인</li>
+  <li>조리기구 및 전기·가스 설비의 오류</li>
+  <li>타이머, 알림 또는 운영체제의 기술적 장애</li>
+  <li>이용자 기기의 고장 및 데이터 손실</li>
+  <li>외부 서비스 장애</li>
+  <li>이용자의 오용 또는 관계 법령 위반</li>
+</ul>
+
+<p>
+식품 손실, 조리 실패, 식중독, 알레르기 반응,
+재산상 손해 또는 기타 손해에 관한 책임은
+적용 법령과 구체적인 발생 원인에 따라 판단됩니다.
+</p>
+
+<p>
+본 개인정보처리방침은 관계 법령상 제한하거나 배제할 수 없는
+개발자의 책임, 개인정보 보호 의무, 소비자 보호 및
+이용자의 권리를 제한하거나 배제하지 않습니다.
+</p>
+
+</section>
+
+<section id="ko-9">
+
+<h2>9. 저작권 및 지식재산권</h2>
+
+<p>
+앱의 독창적인 프로그램 코드, 사용자 인터페이스,
+디자인, 문구, 아이콘 및 개발자가 직접 제작한 콘텐츠에 관한
+권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.
+</p>
+
+<p>
+개발자는 일반적인 조리 원리, 식재료의 명칭,
+일반적인 조리 방법, 시간 단위 또는 공개된 식품 안전 기준
+자체에 대한 독점적인 소유권을 주장하지 않습니다.
+</p>
+
+<p>
+개발자는 이용자가 생성한 개인 조리 기록 및 환경설정
+자체에 대한 소유권을 주장하지 않습니다.
+</p>
+
+<p>
+관계 법령에서 허용하는 경우를 제외하고 보호되는 앱 코드,
+디자인 및 독창적인 콘텐츠를 무단 복제, 수정, 배포,
+판매하거나 상업적으로 악용해서는 안 됩니다.
+</p>
+
+<p>
+Google, Google Play, Android, Unity, Unity LevelPlay,
+Meta 및 Meta Audience Network의 명칭과 상표는
+각 정당한 권리자에게 귀속됩니다.
+</p>
+
+<p>
+본 앱은 독립적으로 운영되는 유틸리티입니다.
+별도의 명시가 없는 한 정부 식품 안전기관, 의료기관,
+영양 관련 전문기관, 식품 제조업체 또는 조리기기 제조사와의
+공식 제휴, 후원 또는 인증을 의미하지 않습니다.
+</p>
+
+</section>
+
+<section id="ko-10">
+
+<h2>10. 개발자 정보</h2>
+
+<div class="service-box">
+  <p><strong>개발자명:</strong> JCraft Studio</p>
+  <p><strong>앱명:</strong> Protein Cooking Timer</p>
+  <p><strong>플랫폼:</strong> Google Play (Android)</p>
+  <p>
+    <strong>개발자 연락처:</strong>
+    Google Play 스토어 해당 앱의 공식 등록정보 또는
+    JCraft Studio 개발자 프로필에 표시된 연락처
+    및 앱 지원 항목
+  </p>
+</div>
+
+<p>
+본 앱은 JCraft Studio가 독립적으로 개발하고 운영합니다.
+</p>
+
+<p>
+개발자에 관한 추가적인 정보는 Google Play 스토어에
+공개된 공식 앱 등록정보를 참고하시기 바랍니다.
+</p>
+
+</section>
+
+<section id="ko-11">
+
+<h2>11. 개인정보처리방침 변경</h2>
+
+<p>
+본 개인정보처리방침은 다음 사항의 변경을 반영하기 위해
+개정될 수 있습니다.
+</p>
+
+<ul>
+  <li>조리 가이드 및 타이머 관련 기능</li>
+  <li>최근 조리 기록 및 환경설정 관리 방식</li>
+  <li>로컬 저장, 데이터 보관 및 삭제 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리 방식</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>기기 권한 및 제3자 서비스 구성</li>
+  <li>식품 안전 및 조리 관련 안내</li>
+  <li>관계 법령 및 Google Play 정책</li>
+</ul>
+
+<p>
+개정된 개인정보처리방침은 본 페이지 또는 공식 앱 등록정보를
+통해 공개하며 최종 수정일을 갱신합니다.
+</p>
+
+<p>
+관계 법령에서 요구하는 경우 중요한 변경사항에 대한
+별도의 안내 또는 동의 절차를 제공합니다.
+</p>
+
+<p>
+앱을 계속 이용한다는 사실만으로 관계 법령상 별도로
+요구되는 개인정보 처리 동의가 충족되는 것은 아닙니다.
+</p>
+
+<p>
+Google Play 데이터 보안 공개 내용은 실제 앱의
+개인정보 처리 방식, 앱 권한 및 SDK 구성과 일치하도록
+검토하고 갱신합니다.
+</p>
+
+<div class="service-box">
+  <strong>개정 이력</strong>
+  <p>최초 시행일: 2026년 3월 31일</p>
+  <p><strong>최종 수정일: 2026년 12월 14일</strong></p>
+  <p>
+    본 개정에서는 Unity LevelPlay 및 Meta Audience Network
+    광고 구성으로의 전환 기준, 광고 표시 간격,
+    Google Play Age Signals API, 개인 조리 기록 보호,
+    개인정보 국외 처리, 데이터 삭제 및 이용자 권리,
+    식품 안전과 타이머 작동 한계에 관한 안내를 반영했습니다.
+  </p>
+</div>
+
+</section>
+
+<section id="ko-12">
+
+<h2>12. 문의</h2>
+
+<p>
+개인정보 처리, 데이터 삭제, 이용자 권리 행사,
+조리 가이드 정보 오류 및 앱 이용 관련 문의는
+Google Play에 공개된 개발자 연락처를 통해 제출할 수 있습니다.
+</p>
+
+<p>
+이용자가 문의 과정에서 자발적으로 제공하는 연락처,
+문의 내용 및 첨부파일은 문의 대응과 관계 법령상
+의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.
+</p>
+
+<p>
+문의 과정에서 제공된 개인정보 및 조리 관련 기록을
+광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에
+사용하지 않습니다.
+</p>
+
+<p>
+문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는
+법령상 보존 의무가 있는 경우를 제외하고 적절하게 삭제합니다.
+</p>
+
+<div class="warning">
+  <strong>문의 시 개인정보 보호 및 안전 안내</strong>
+  <p>
+    기술적인 오류를 문의하는 경우 앱 버전, 기기 모델,
+    Android 버전 및 오류 내용을 제공하면 문제 확인에
+    도움이 될 수 있습니다.
+  </p>
+  <p>
+    의료기록, 질병 정보, 신분증, 금융정보 및 기타
+    민감한 개인정보를 불필요하게 전송하지 마시기 바랍니다.
+  </p>
+  <p>
+    개발자 문의처는 의료 상담, 식중독 진단,
+    응급 상황 또는 화재 사고에 대응하기 위한 서비스가 아닙니다.
+    긴급한 상황에서는 해당 지역의 응급기관 또는
+    관련 전문가에게 도움을 요청하시기 바랍니다.
+  </p>
+</div>
+
+<h3>12.1 개인정보처리방침 웹페이지</h3>
+
+<p>
+본 웹페이지는 브라우저 언어 설정 및 URL 언어 선택값을
+이용하여 한국어 또는 영어 개인정보처리방침을 표시합니다.
+</p>
+
+<p>
+본 HTML 자체에는 광고 스크립트, 방문자 추적용 분석 스크립트,
+추적용 쿠키 또는 브라우저 로컬 저장소를 사용하는 코드가
+포함되어 있지 않습니다.
+</p>
+
+<p>
+호스팅 서비스는 웹페이지 제공 및 보안을 위해 IP 주소,
+접속 시각 및 요청 관련 기술 정보를 독립적으로 처리할 수 있습니다.
+</p>
+
+<h3>12.2 적용 법령 및 언어</h3>
+
+<p>
+본 개인정보처리방침은 대한민국의 관련 법령을 기본으로
+해석하며 앱이 제공되는 국가 및 이용자의 거주 지역에서
+강제적으로 적용되는 개인정보 보호법과
+소비자 보호법이 적용될 수 있습니다.
+</p>
+
+<p>
+본 개인정보처리방침은 한국어와 영어로 제공되며
+두 언어 버전은 동일한 정보 처리 방식을 설명하기 위한 것입니다.
+</p>
+
+<p>
+관계 법령에서 특정 언어 버전이 우선하도록 요구하는 경우
+해당 요건이 적용됩니다.
+언어의 차이가 이용자의 법적 권리를 제한하지 않습니다.
+</p>
+
+<p class="muted">
+  최초 시행일: 2026-03-31<br>
+  최종 수정일: 2026-12-14
+</p>
+
+<a class="top-link" href="#top">페이지 위로 이동</a>
+
+</section>
+
+</article>
+
+<!-- ========================================= -->
+<!-- ENGLISH PRIVACY POLICY                    -->
+<!-- ========================================= -->
+
+<article class="card" id="en" lang="en">
+
+<h2>Privacy Summary</h2>
+
+<p>
+This Privacy Policy applies to the mobile application
+<strong>Protein Cooking Timer</strong> (the "App"),
+independently developed and operated by JCraft Studio
+(the "Developer," "we," "us," or "our").
+</p>
+
+<p>
+The App provides general cooking guidance, cooking time
+and doneness information, and timer-related convenience
+features.
+</p>
+
+<div class="notice">
+  <strong>Privacy Protection Principles</strong>
+  <ul>
+    <li>No separate account registration or login is required.</li>
+    <li>Cooking records, selected options, and preferences are generally stored locally.</li>
+    <li>Personal cooking records are not automatically transmitted to Developer-operated servers.</li>
+    <li>Cooking records are not used for advertising targeting, dietary profiling, or AI model training.</li>
+    <li>The intended current advertising configuration uses Meta Audience Network as its sole advertising network through Unity LevelPlay.</li>
+    <li>Banner and interstitial advertisements are used. Rewarded advertisements are not provided.</li>
+    <li>Interstitial advertisements are designed to have a minimum three-minute display interval.</li>
+    <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+  </ul>
+</div>
+
+<div class="warning">
+  <strong>Important Cooking and Food Safety Notice</strong>
+  <p>
+    Cooking times and doneness information provided by
+    the App are general reference information.
+    Timer completion does not guarantee that food has
+    been safely cooked or is safe for consumption.
+  </p>
+  <p>
+    Where appropriate, use a food thermometer to verify
+    internal food temperature and follow official
+    safe cooking guidelines applicable to the food.
+  </p>
+</div>
+
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#en-1">Information We Collect</a></li>
+    <li><a href="#en-2">Local Storage on Device</a></li>
+    <li><a href="#en-3">Advertising and Third-Party Services</a></li>
+    <li><a href="#en-4">Personal Information and User Rights</a></li>
+    <li><a href="#en-5">Children's Privacy and Age Safeguards</a></li>
+    <li><a href="#en-6">Data Security and Deletion</a></li>
+    <li><a href="#en-7">External Services and Platform Operation</a></li>
+    <li><a href="#en-8">Cooking Safety and Scope of Liability</a></li>
+    <li><a href="#en-9">Intellectual Property and Content</a></li>
+    <li><a href="#en-10">Developer Information</a></li>
+    <li><a href="#en-11">Changes to This Policy</a></li>
+    <li><a href="#en-12">Contact</a></li>
+  </ol>
+</nav>
+
+<section id="en-1">
+
+<h2>1. Information We Collect</h2>
+
+<h3>1.1 Information Not Directly Required</h3>
+
+<p>
+The App does not require separate user account registration.
+Users are not required to directly provide the following
+information to the Developer for core cooking guidance
+and timer functionality:
+</p>
+
+<ul>
+  <li>Legal names.</li>
+  <li>Email addresses and telephone numbers.</li>
+  <li>Residential addresses.</li>
+  <li>Government identification numbers or identity documents.</li>
+  <li>Bank account or payment card information.</li>
+  <li>Contact lists, call logs, or SMS contents.</li>
+  <li>Precise GPS location.</li>
+  <li>Medical records, disease information, or biometric information.</li>
+</ul>
+
+<p>
+Advertising and platform services may process technical
+information and age-related information as described
+in Sections 3 and 5.
+</p>
+
+<p>
+Contact information, inquiry contents, and attachments
+voluntarily submitted to the Developer during support
+requests may also be processed.
+</p>
+
+<h3>1.2 Information That May Be Processed</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Information processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cooking-related settings</td>
+  <td>Providing cooking guidance and timers</td>
+  <td>Local processing</td>
+</tr>
+<tr>
+  <td>Selected ingredients and cooking options</td>
+  <td>Providing requested cooking guidance</td>
+  <td>Local processing</td>
+</tr>
+<tr>
+  <td>Cooking times and selected doneness levels</td>
+  <td>Supported cooking guidance features</td>
+  <td>Local processing</td>
+</tr>
+<tr>
+  <td>Recent cooking and usage history</td>
+  <td>Reviewing and reusing records</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Language and App preferences</td>
+  <td>Maintaining user settings</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Advertising display times and state</td>
+  <td>Advertising frequency management</td>
+  <td>Necessary local processing</td>
+</tr>
+<tr>
+  <td>Advertising-related technical information</td>
+  <td>Advertising and measurement</td>
+  <td>Relevant advertising services</td>
+</tr>
+<tr>
+  <td>Age-related information</td>
+  <td>Legal compliance and age safeguards</td>
+  <td>Necessary local processing</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Actual processing and storage may vary depending
+on the installed App version and functionality used.
+</p>
+
+<h3>1.3 Purposes of Processing</h3>
+
+<ul>
+  <li>Providing cooking guidance and timer functionality.</li>
+  <li>Managing recent cooking records and selected options.</li>
+  <li>Maintaining language and App preferences.</li>
+  <li>Providing banner and interstitial advertisements.</li>
+  <li>Ordinary advertising performance measurement and frequency management.</li>
+  <li>Diagnosing technical errors and maintaining service stability.</li>
+  <li>Preventing fraud and invalid traffic.</li>
+  <li>Complying with applicable laws and protecting user rights.</li>
+</ul>
+
+<p>
+Cooking-related information, advertising-related technical
+information, and age-related information are processed
+for distinct purposes.
+</p>
+
+<p>
+Google Play Age Signals information is processed only
+for the limited purposes described in Section 5.
+</p>
+
+</section>
+
+<section id="en-2">
+
+<h2>2. Local Storage on Device</h2>
+
+<h3>2.1 Local Data Storage</h3>
+
+<p>
+The App may store information locally on users' devices
+to provide core functionality and improve convenience,
+including:
+</p>
+
+<ul>
+  <li>Recent cooking records.</li>
+  <li>Supported ingredient and cooking option selections.</li>
+  <li>Cooking time and timer-related settings.</li>
+  <li>Language and App preferences.</li>
+  <li>Times and state information necessary for advertising frequency management.</li>
+</ul>
+
+<p>
+The Developer does not automatically upload personal
+cooking records, selected options, or preferences
+to its own servers.
+</p>
+
+<p>
+The Developer does not operate a separate online database
+for automatically collecting or centrally managing
+individual cooking records.
+</p>
+
+<p>
+Core cooking guidance and timer functionality is designed
+to operate without a separate Developer-operated server.
+Advertising and necessary platform services may require
+Internet connectivity.
+</p>
+
+<h3>2.2 Restrictions on Unrelated Use of Cooking Records</h3>
+
+<div class="notice">
+  <strong>Cooking Information Protection Principles</strong>
+  <ul>
+    <li>No direct provision of personal cooking records to advertising SDKs.</li>
+    <li>No inference of health conditions or diseases from ingredient selections.</li>
+    <li>No commercial analysis of dietary habits, nutritional intake, or food consumption preferences.</li>
+    <li>No inference of religion, beliefs, or financial circumstances from cooking records.</li>
+    <li>No personalized food advertising or purchase incentives based on cooking records.</li>
+    <li>No sale or rental of cooking records or personal preferences.</li>
+    <li>No AI model training or commercial data product development using cooking records.</li>
+  </ul>
+</div>
+
+<p>
+Selecting a particular ingredient or cooking method
+does not establish that a user actually consumes that food
+or has a particular health condition, religion, or lifestyle.
+</p>
+
+<h3>2.3 Android Backups and Device Transfers</h3>
+
+<p>
+Some local information may be separately retained or
+restored through Android system backups, device transfers,
+manufacturer environments, and user backup settings.
+</p>
+
+<p>
+Actual backup availability and restoration scope depend
+on the App's backup configuration and device settings.
+</p>
+
+<p>
+The Developer does not guarantee the availability of
+separate online user account synchronization or
+remote data recovery services.
+</p>
+
+</section>
+
+<section id="en-3">
+
+<h2>3. Advertising and Third-Party Services</h2>
+
+<h3>3.1 Current Advertising Configuration</h3>
+
+<p>
+The App is designed to use Unity LevelPlay and
+Meta Audience Network to support free service
+operation and ongoing maintenance.
+</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>
+    An advertising mediation platform supporting
+    advertisement requests, advertising management,
+    ordinary performance measurement, and fraud prevention.
+  </p>
+  <ul>
+    <li>
+      <a href="https://unity.com/legal/privacy-policy"
+         target="_blank" rel="noopener noreferrer">
+        Unity Privacy Policy
+      </a>
+    </li>
+    <li>
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+         target="_blank" rel="noopener noreferrer">
+        Unity Game Player and App User Privacy Policy
+      </a>
+    </li>
+    <li>
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+         target="_blank" rel="noopener noreferrer">
+        Unity Privacy FAQ
+      </a>
+    </li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>
+    The sole advertising delivery network in the
+    intended current advertising configuration,
+    supporting advertisement delivery, performance
+    measurement, security, and fraud prevention.
+  </p>
+  <ul>
+    <li>
+      <a href="https://www.facebook.com/privacy/policy/"
+         target="_blank" rel="noopener noreferrer">
+        Meta Privacy Policy
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/audiencenetwork/"
+         target="_blank" rel="noopener noreferrer">
+        Meta Audience Network
+      </a>
+    </li>
+  </ul>
+</div>
+
+<p>
+Google AdMob, Google Mobile Ads SDK, Unity Ads,
+ironSource Ads, Unity AdQuality, AppLovin, and Pangle
+are not part of the intended current advertising
+delivery configuration.
+</p>
+
+<h3>3.2 Advertising Formats</h3>
+
+<p>The current advertising configuration uses:</p>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>The current configuration does not provide:</p>
+
+<ul>
+  <li>Rewarded advertisements.</li>
+  <li>Rewarded feature unlocks.</li>
+  <li>Temporary advertising exemptions obtained through advertisement viewing.</li>
+  <li>Advertisement viewing specifically intended to support the Developer.</li>
+  <li>Interstitial advertisements triggered by App exit.</li>
+</ul>
+
+<p>
+The intended current configuration does not include
+separate cross-promotional features for the Developer's
+other applications or web utilities.
+</p>
+
+<h3>3.3 Interstitial Advertising Interval</h3>
+
+<div class="notice">
+  <strong>Minimum Interstitial Advertising Interval</strong>
+  <ul>
+    <li>Minimum interval: three minutes (180 seconds).</li>
+    <li>Reference time: actual display time of the preceding interstitial advertisement.</li>
+    <li>The interval is designed to continue elapsing while the App is closed or unused.</li>
+    <li>Restarting the App is designed not to reset the remaining interval.</li>
+    <li>Failed advertisement displays are distinguished from successful displays.</li>
+    <li>Expiration of the interval does not automatically trigger or guarantee an advertisement.</li>
+  </ul>
+</div>
+
+<p>
+Interstitial advertisements may appear at natural
+functional transitions when applicable display
+conditions are satisfied.
+</p>
+
+<p>
+Advertising presentation is intended to avoid unnecessary
+interference with ongoing cooking activities,
+timer monitoring, and access to safety information.
+</p>
+
+<p>
+Advertisement viewing is not used as a criterion for
+determining food doneness or whether food is safe
+for consumption.
+</p>
+
+<h3>3.4 Advertising-Related Information</h3>
+
+<p>
+Unity LevelPlay, Meta Audience Network, and associated
+advertising technology providers may process
+information such as:
+</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Advertising information processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Identifiers</td>
+  <td>Android Advertising ID and permitted device identifiers</td>
+  <td>Advertising and measurement</td>
+</tr>
+<tr>
+  <td>Network information</td>
+  <td>IP address and connectivity</td>
+  <td>Advertising and security</td>
+</tr>
+<tr>
+  <td>Approximate location</td>
+  <td>General region inferred from IP address</td>
+  <td>Service operation</td>
+</tr>
+<tr>
+  <td>Device information</td>
+  <td>Model, manufacturer, operating system, and language</td>
+  <td>Compatibility and operations</td>
+</tr>
+<tr>
+  <td>App information</td>
+  <td>App identifiers, versions, and SDK information</td>
+  <td>Advertising operations</td>
+</tr>
+<tr>
+  <td>Advertising interactions</td>
+  <td>Requests, impressions, and clicks</td>
+  <td>Performance measurement</td>
+</tr>
+<tr>
+  <td>Technical usage</td>
+  <td>SDK-related events and App activity</td>
+  <td>Service operation</td>
+</tr>
+<tr>
+  <td>Diagnostics</td>
+  <td>Errors, crashes, and performance information</td>
+  <td>Service reliability</td>
+</tr>
+<tr>
+  <td>Security information</td>
+  <td>Invalid traffic and fraud-related signals</td>
+  <td>Fraud prevention</td>
+</tr>
+<tr>
+  <td>Privacy choices</td>
+  <td>Consent and restriction status, where applicable</td>
+  <td>Respecting user choices</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Actual information processing may vary according to
+SDK versions, advertising service configurations,
+geographic regions, device settings, privacy choices,
+and applicable laws.
+</p>
+
+<p>
+App identification information processed by advertising
+services may indicate that a user uses a cooking-related
+application. This is distinct from directly providing
+personal cooking records.
+</p>
+
+<h3>3.5 Separation of Cooking Records from Advertising</h3>
+
+<div class="notice">
+  <strong>Information Not Directly Provided to Advertising SDKs</strong>
+  <ul>
+    <li>Individual users' recent cooking records.</li>
+    <li>Ingredients and food categories selected by users.</li>
+    <li>Personal cooking time settings.</li>
+    <li>Selected doneness levels and cooking options.</li>
+    <li>Individual timer usage records.</li>
+    <li>Dietary habits or health-related information inferred from cooking records.</li>
+    <li>Google Play Age Signals information and age confirmation status.</li>
+  </ul>
+  <p>
+    The Developer does not use such information for
+    advertising targeting, marketing, user tracking,
+    commercial profiling, or AI model training.
+  </p>
+</div>
+
+<p>
+The Developer may review ordinary aggregated advertising
+performance and revenue reports without combining them
+with individual cooking records, dietary habits,
+or user age information.
+</p>
+
+<h3>3.6 Advertising Personalization and User Choices</h3>
+
+<p>
+Advertising services may provide personalized or
+non-personalized advertisements depending on geographic
+regions, device settings, service configurations,
+privacy choices, and applicable laws.
+</p>
+
+<p>
+Users may manage supported advertising identifier reset,
+deletion, and advertising privacy settings through Android.
+</p>
+
+<p>
+Additional privacy choice mechanisms may be used where
+available through the App or advertising service providers.
+</p>
+
+<p>
+Restricting personalized advertising or deleting an
+advertising identifier does not necessarily stop all
+advertisements or all technical information processing.
+</p>
+
+<p>
+Where applicable laws require prior consent, withdrawal,
+opt-out, or processing restriction mechanisms,
+those requirements and user choices must be respected.
+</p>
+
+<p>
+Installing or using the App, reading this Privacy Policy,
+or confirming adult status does not itself satisfy
+separately required advertising-related privacy
+consent procedures.
+</p>
+
+<h3>3.7 Core Functionality During Advertising Restrictions</h3>
+
+<p>
+Core cooking guidance, timer functionality, and supported
+record management are designed to remain available
+when advertisements are unavailable, advertising requests
+fail, or advertising is restricted by age-related safeguards.
+</p>
+
+<p>
+This remains subject to applicable laws and
+platform eligibility requirements.
+</p>
+
+<h3>3.8 Previous App Versions</h3>
+
+<p>
+Previous App versions may have used Google AdMob
+or other advertising services.
+</p>
+
+<p>
+Users continuing to use earlier releases may remain
+subject to the data processing practices of advertising
+services included in those releases.
+</p>
+
+<ul>
+  <li>
+    <a href="https://policies.google.com/privacy"
+       target="_blank" rel="noopener noreferrer">
+      Google Privacy Policy
+    </a>
+  </li>
+  <li>
+    <a href="https://policies.google.com/technologies/ads"
+       target="_blank" rel="noopener noreferrer">
+      Google Advertising Privacy Information
+    </a>
+  </li>
+</ul>
+
+</section>
+
+<section id="en-4">
+
+<h2>4. Personal Information and User Rights</h2>
+
+<h3>4.1 Restrictions on Sensitive Personal Information</h3>
+
+<p>
+The App is not designed as a service for intentionally
+collecting sensitive personal information from users.
+</p>
+
+<p>
+The Developer does not use cooking records to commercially
+analyze health conditions, diseases, body weight,
+food allergies, nutritional status, religious dietary
+restrictions, or other sensitive personal characteristics.
+</p>
+
+<p>
+Unless clearly required by law or platform procedures,
+do not unnecessarily submit medical records,
+identity documents, financial information, or other
+sensitive personal information to the Developer.
+</p>
+
+<h3>4.2 Sharing with Third Parties</h3>
+
+<p>
+The Developer does not sell or rent users' personal
+cooking records, selected options, or preferences.
+</p>
+
+<p>
+Such information is not directly provided to food
+manufacturers, restaurants, insurance companies,
+medical institutions, wellness businesses, advertisers,
+or data brokers for commercial purposes.
+</p>
+
+<p>
+Information may be processed or disclosed in the
+following circumstances, subject to applicable laws:
+</p>
+
+<ul>
+  <li>When users independently provide information to external services.</li>
+  <li>When advertising or platform services process technical information described in this Privacy Policy.</li>
+  <li>When disclosure of information actually held by the Developer is required by law or valid legal process.</li>
+  <li>When lawful processing is necessary to address security incidents or legal disputes.</li>
+</ul>
+
+<p>
+In certain jurisdictions, disclosure of advertising
+identifiers may constitute sale, sharing, or targeted
+advertising under applicable privacy laws.
+Relevant opt-out rights may apply.
+</p>
+
+<p>
+Google Play Age Signals information is subject to
+the separate purpose and disclosure restrictions
+described in Section 5.
+</p>
+
+<h3>4.3 User Privacy Rights</h3>
+
+<p>Depending on applicable privacy laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>
+Requests concerning personal information actually processed
+or held by the Developer may be submitted using the
+contact information described in Section 12.
+</p>
+
+<p>
+For information independently managed by Unity, Meta,
+Google, or other third parties, users may also consult
+the respective providers' privacy request procedures.
+</p>
+
+</section>
+
+<section id="en-5">
+
+<h2>5. Children's Privacy and Age-Related Safeguards</h2>
+
+<h3>5.1 Intended App Users</h3>
+
+<p>
+The App is a general-purpose cooking guidance and timer
+utility and is not primarily directed toward children.
+</p>
+
+<p>
+The Developer does not operate a service intended to
+induce children to submit personal information directly
+or knowingly collect personal information from children.
+</p>
+
+<p>
+Additional child privacy requirements may apply depending
+on actual target audiences, content ratings, distribution
+regions, Google Play requirements, and applicable laws.
+</p>
+
+<p>
+Children performing actual cooking activities should
+receive appropriate supervision and assistance from
+parents or guardians. The App's cooking guidance and
+timer functionality do not replace adult supervision.
+</p>
+
+<h3>5.2 Google Play Age Signals API</h3>
+
+<p>
+The App may use Google Play Age Signals API to support
+legal compliance and age-appropriate App experiences.
+</p>
+
+<p>
+Age ranges, age-related status, and associated signals
+supplied through Google Play are processed locally
+to the extent necessary for those purposes.
+</p>
+
+<p>
+Signal availability and contents may vary according
+to geographic regions, Google Play account status,
+platform settings, and applicable laws.
+</p>
+
+<p>
+The Developer does not directly request users' exact
+dates of birth, government identification numbers,
+identity documents, or identity document photographs
+for age confirmation.
+</p>
+
+<p>
+Users' cooking records, ingredient selections,
+and timer settings are not used as evidence
+of actual user age.
+</p>
+
+<h3>5.3 Age-Related Protective Measures</h3>
+
+<p>
+Within the scope permitted by applicable laws and
+Google Play requirements, the App is designed to restrict
+the following operations when a user is identified
+as under 18 or required age confirmation cannot
+be completed:
+</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>
+Necessary safeguards are designed to remain in effect
+while age confirmation is pending, when necessary
+age signals are unavailable, or when an age confirmation
+error occurs.
+</p>
+
+<p>
+Necessary safeguards may continue to apply when users
+postpone age confirmation.
+</p>
+
+<p>
+Where separately supported, self-reported adult confirmation
+may be used only where legally and contractually permitted.
+It does not replace mandatory age verification
+or parental approval procedures.
+</p>
+
+<p>
+Where age confirmation is not required, applicable laws,
+platform requirements, and protective App settings
+continue to govern necessary safeguards.
+</p>
+
+<p>
+These restrictions concern application-initiated SDK
+initialization, advertisement requests, and displays.
+Independent SDK initialization and internal network
+communications depend on the actual technical
+configuration of the relevant release.
+</p>
+
+<div class="notice">
+  <strong>Core Cooking Functionality During Advertising Restrictions</strong>
+  <p>
+    When advertisements are unavailable or restricted,
+    the following functionality is designed to remain
+    available, subject to applicable laws and
+    platform eligibility requirements:
+  </p>
+  <ul>
+    <li>General cooking guidance.</li>
+    <li>Supported ingredient and cooking option selections.</li>
+    <li>Cooking timer functionality.</li>
+    <li>Recent cooking record review.</li>
+    <li>Language and App preference management.</li>
+  </ul>
+</div>
+
+<h3>5.4 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals Processing Principles</strong>
+  <p>
+    The Developer processes age-related information received
+    through the Google Play Age Signals API solely for
+    compliance with applicable laws and the provision
+    of age-appropriate App experiences, and does not use
+    such information for any other purpose.
+  </p>
+  <p>
+    Age signals are not used as advertising service inputs,
+    advertising targeting criteria, or monetization
+    optimization data.
+  </p>
+  <p>
+    Age-related safeguards are applied only within
+    the scope permitted by applicable laws and
+    relevant Google Play requirements.
+  </p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, user tracking, or profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+  <li>No commercial optimization of advertising frequency, placement, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No commercial analysis combining age information with personal cooking records.</li>
+  <li>No food purchase incentives or personalized product recommendations using age information.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+  <li>No use as proof of legal identity or parental authority.</li>
+</ul>
+
+<h3>5.5 Separation of Age Information and Cooking Functionality</h3>
+
+<p>
+Google Play Age Signals information is processed for
+age-related safeguards and is not used to determine
+the cooking conditions of individual ingredients
+or whether food is safe for consumption.
+</p>
+
+<ul>
+  <li>No commercial alteration or manipulation of cooking times or doneness guidance based on age information.</li>
+  <li>No use of age information to determine safe internal food temperatures.</li>
+  <li>No inference of nutritional requirements or medical dietary restrictions using age information.</li>
+  <li>No treatment of age information as proof of cooking competence or eligibility to operate kitchen equipment.</li>
+  <li>The App user's age is distinct from the age of the person who will actually consume the food.</li>
+</ul>
+
+<p>
+An adult preparing food for a child does not itself
+establish that the food is suitable or safe for that child.
+</p>
+
+<h3>5.6 Parents' and Legal Representatives' Rights</h3>
+
+<p>
+Parents and legal guardians may use supported Android
+and Google Play parental controls.
+</p>
+
+<p>
+Concerns regarding inappropriate processing of children's
+personal information may be submitted using the
+Developer contact information described in Section 12.
+</p>
+
+<p>
+Where necessary, the Developer may verify lawful
+authorization and review appropriate protective
+and deletion measures under applicable laws.
+</p>
+
+<p>
+Where the Developer cannot remotely delete information
+stored exclusively on users' devices, the Developer may
+provide guidance concerning available local deletion methods.
+</p>
+
+<p>
+Where Google Play Families requirements apply,
+relevant advertising SDK, advertisement content,
+privacy, and parental requirements must be satisfied
+separately. Age-related safeguards alone do not
+establish compliance with every Families or
+content rating requirement.
+</p>
+
+<p>
+Additional information:
+<a href="https://developer.android.com/google/play/age-signals/overview"
+   target="_blank" rel="noopener noreferrer">
+  Google Play Age Signals API Documentation
+</a>
+</p>
+
+</section>
+
+<section id="en-6">
+
+<h2>6. Data Security and Deletion</h2>
+
+<h3>6.1 Data Security</h3>
+
+<p>
+The Developer makes reasonable efforts to minimize
+unnecessary information access and processing and
+apply appropriate technical and organizational
+safeguards to protect user information.
+</p>
+
+<p>
+No method of mobile-device operation, operating-system
+operation, Internet transmission, or electronic storage
+can guarantee absolute security.
+</p>
+
+<p>
+Local storage alone does not establish that all
+cooking records and preferences are separately encrypted.
+</p>
+
+<p>
+Users are encouraged to use device screen-lock
+functionality and keep the App and operating system updated.
+</p>
+
+<h3>6.2 Data Retention</h3>
+
+<p>
+Recent cooking records, selected options, and App
+preferences may remain stored locally for as long as
+necessary to provide functionality or until deleted by users.
+</p>
+
+<p>
+The actual display time of the preceding interstitial
+advertisement and necessary frequency-control state
+may be stored locally.
+</p>
+
+<p>
+Age-related information is processed only within
+the scope and duration necessary for legal compliance
+and age-appropriate safeguards.
+</p>
+
+<h3>6.3 Local Data Deletion</h3>
+
+<p>Users may manage or delete App data through:</p>
+
+<ul>
+  <li>Supported in-app cooking record deletion or management functionality.</li>
+  <li>Supported preference reset functionality.</li>
+  <li>Clearing App cache through Android settings.</li>
+  <li>Clearing App data through Android settings.</li>
+  <li>Uninstalling the App.</li>
+</ul>
+
+<p>
+Clearing cache alone may not remove all cooking records
+or App preferences.
+</p>
+
+<p>
+Clearing App data or uninstalling the App generally
+removes App-specific local data.
+</p>
+
+<p>
+However, some information may be restored depending
+on Android backup settings, device transfer functionality,
+and the App's actual backup configuration.
+</p>
+
+<p>
+Screenshots, externally shared information, and
+system backup data independently retained by users
+may remain after the App is uninstalled.
+</p>
+
+<h3>6.4 User Accounts and Remote Data Deletion</h3>
+
+<p>
+The App does not provide a separate Developer-operated
+account system. Accordingly, there is no independent
+App account requiring a separate deletion request
+to the Developer.
+</p>
+
+<p>
+The Developer cannot remotely access, modify, restore,
+or delete cooking records and preferences stored
+exclusively on users' devices.
+</p>
+
+<h3>6.5 Third-Party Data Retention and Deletion</h3>
+
+<p>
+Retention periods and deletion procedures for information
+processed by Unity, Meta, Google, and other third-party
+services are governed by their respective privacy
+policies and applicable laws.
+</p>
+
+<p>
+Clearing App data or uninstalling the App does not
+automatically delete information previously processed
+or retained by third-party services.
+</p>
+
+</section>
+
+<section id="en-7">
+
+<h2>7. External Services and Platform Operation</h2>
+
+<h3>7.1 Third-Party Services</h3>
+
+<p>
+The intended current App configuration uses the following
+services and platform capabilities:
+</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Third-party services">
+<table>
+<thead>
+<tr>
+  <th scope="col">Service</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Unity LevelPlay</td>
+  <td>Advertising mediation and management.</td>
+</tr>
+<tr>
+  <td>Meta Audience Network</td>
+  <td>Banner and interstitial advertisement delivery.</td>
+</tr>
+<tr>
+  <td>Google Play and Android</td>
+  <td>App distribution and necessary platform functionality.</td>
+</tr>
+<tr>
+  <td>Google Play Age Signals API</td>
+  <td>Legal compliance and age-appropriate App experiences.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<ul>
+  <li>
+    <a href="https://policies.google.com/privacy"
+       target="_blank" rel="noopener noreferrer">
+      Google Privacy Policy
+    </a>
+  </li>
+  <li>
+    <a href="https://developer.android.com/google/play/age-signals/overview"
+       target="_blank" rel="noopener noreferrer">
+      Google Play Age Signals API Documentation
+    </a>
+  </li>
+</ul>
+
+<p>
+Third-party service availability and behavior may change
+according to provider policies, technical configurations,
+and operating environments.
+</p>
+
+<p>
+If separate analytics or crash reporting services are
+introduced in the future, actual processed information
+and processing purposes will be reviewed, and necessary
+Privacy Policy and Google Play Data safety disclosures
+will be updated.
+</p>
+
+<p>
+This does not establish that separate analytics services
+are currently included. Google Play Age Signals information
+will not be used for general analytics or commercial purposes
+even if separate analytics services are introduced.
+</p>
+
+<h3>7.2 Device Permissions and System Capabilities</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Device permissions and purposes">
+<table>
+<thead>
+<tr>
+  <th scope="col">Permission or Capability</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Internet access</td>
+  <td>Advertising and necessary platform communications.</td>
+</tr>
+<tr>
+  <td>Network state</td>
+  <td>Checking network connectivity.</td>
+</tr>
+<tr>
+  <td>Advertising ID</td>
+  <td>Permitted advertising delivery and measurement.</td>
+</tr>
+<tr>
+  <td>App-specific storage</td>
+  <td>Storing cooking records and preferences.</td>
+</tr>
+<tr>
+  <td>Timer and time-related system capabilities</td>
+  <td>Supported cooking time management functionality.</td>
+</tr>
+<tr>
+  <td>Notification, sound, and vibration capabilities</td>
+  <td>Timer status notifications where such functionality is supported.</td>
+</tr>
+<tr>
+  <td>Google Play platform functionality</td>
+  <td>App distribution and applicable age-related safeguards.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+These are examples of permissions and capabilities that
+may be used. Actual inclusion depends on the installed
+App version, Android version, and SDK configuration.
+</p>
+
+<p>
+Core cooking guidance and timer functionality does not
+require access to precise GPS location, contacts,
+call logs, SMS contents, cameras, or microphones.
+</p>
+
+<p>
+Users may manage supported permissions through Android
+settings. Denying necessary permissions may restrict
+associated functionality.
+</p>
+
+<h3>7.3 International Data Processing</h3>
+
+<p>
+Unity, Meta, Google, and associated global service
+providers may process or retain technical information
+outside users' countries or regions.
+</p>
+
+<p>Such information may include:</p>
+
+<ul>
+  <li>Advertising identifiers and permitted device identifiers.</li>
+  <li>IP addresses and general connection region information.</li>
+  <li>Device and operating-system information.</li>
+  <li>App identifiers and version information.</li>
+  <li>Advertising requests, impressions, and clicks.</li>
+  <li>Errors and technical diagnostic information.</li>
+</ul>
+
+<p>
+Specific processing countries, transfer arrangements,
+retention periods, and safeguards depend on actual
+service configurations and provider privacy resources.
+</p>
+
+<p>
+The Developer does not internationally transmit personal
+cooking records, selected options, or Google Play Age Signals
+information for storage on its own servers.
+</p>
+
+<p>
+When users independently use external cloud services
+or system backup functionality, those services may
+process information internationally.
+</p>
+
+<p>
+Where applicable laws require specific international
+transfer notices, consent, or safeguards,
+those requirements apply.
+</p>
+
+<h3>7.4 External Links and Advertisements</h3>
+
+<p>
+Advertisements, privacy resources, and necessary
+platform links may open external websites or applications.
+</p>
+
+<p>
+Independent external services are governed by their
+respective privacy policies, terms, and security practices.
+</p>
+
+<p>
+Food products, cooking equipment, nutritional products,
+or other products displayed in external advertisements
+do not represent the Developer's official recommendations,
+food safety certifications, or official affiliations.
+</p>
+
+<p>
+The Developer's lack of direct control over independent
+external processing does not exclude applicable
+legal privacy obligations.
+</p>
+
+</section>
+
+<section id="en-8">
+
+<h2>8. Cooking Safety and Scope of Liability</h2>
+
+<h3>8.1 Nature of App Information</h3>
+
+<p>
+Protein Cooking Timer is a utility providing general
+cooking guidance, suggested cooking times, doneness
+information, and timer-related convenience features.
+</p>
+
+<p>The App is not a substitute for:</p>
+
+<ul>
+  <li>Food thermometers measuring actual internal food temperatures.</li>
+  <li>Professional food safety inspection equipment.</li>
+  <li>Microbiological or contamination testing of food.</li>
+  <li>Professional food safety certification services.</li>
+  <li>Individualized advice from physicians, dietitians, or food safety professionals.</li>
+  <li>Official instructions from food and cooking equipment manufacturers.</li>
+</ul>
+
+<h3>8.2 Limitations of Cooking Times and Doneness Guidance</h3>
+
+<p>
+Cooking times and doneness information provided by
+the App are general reference values. Actual cooking
+results may vary according to real-world conditions.
+</p>
+
+<p>Factors affecting actual cooking results may include:</p>
+
+<ul>
+  <li>Ingredient type and condition.</li>
+  <li>Ingredient thickness, size, and weight.</li>
+  <li>Refrigerated or frozen condition and initial temperature.</li>
+  <li>Thawing conditions and moisture content.</li>
+  <li>Cookware types and heat transfer characteristics.</li>
+  <li>Heat levels and actual cooking temperatures.</li>
+  <li>Cooking environments and methods.</li>
+  <li>Food storage conditions and freshness.</li>
+</ul>
+
+<p>
+Applying identical cooking times does not guarantee
+identical results for every ingredient.
+</p>
+
+<h3>8.3 Food Safety and Internal Temperature Verification</h3>
+
+<div class="warning">
+  <strong>Timer Completion Does Not Establish Food Safety</strong>
+  <p>
+    Expiration of a suggested cooking time does not
+    establish that the food has been adequately heated
+    throughout its interior.
+  </p>
+  <p>
+    For meat, poultry, fish, eggs, and other foods
+    associated with foodborne illness risks, follow
+    applicable official safe cooking guidelines and,
+    where appropriate, verify internal temperatures
+    using a food thermometer.
+  </p>
+</div>
+
+<p>
+Users should verify the following during actual food
+preparation and consumption:
+</p>
+
+<ul>
+  <li>Food expiration dates and storage conditions.</li>
+  <li>Appropriate refrigeration, freezing, and thawing conditions.</li>
+  <li>Applicable safe internal temperatures and required holding times.</li>
+  <li>Cooking equipment and work area hygiene to prevent cross-contamination.</li>
+  <li>Official cooking instructions from food manufacturers.</li>
+  <li>Guidance provided by recognized local food safety authorities.</li>
+</ul>
+
+<p>
+Food color, appearance, smell, or perceived doneness
+alone cannot establish that all harmful microorganisms
+have been eliminated.
+</p>
+
+<p>
+Where food safety remains uncertain, users should not
+determine whether food is safe to consume solely
+from the App's suggested cooking times.
+</p>
+
+<h3>8.4 Doneness and Personal Preferences</h3>
+
+<p>
+Doneness selections provided by the App are general
+reference information regarding cooking preferences
+or cooking guidance.
+</p>
+
+<p>
+A particular doneness level does not establish safety
+for every type of ingredient. Food safety requirements
+should take precedence over personal cooking preferences.
+</p>
+
+<p>
+When preparing food for children, pregnant individuals,
+older adults, immunocompromised individuals, or other
+people who may be vulnerable to foodborne illness,
+users should consult official food safety guidance
+and appropriate professional advice.
+</p>
+
+<h3>8.5 Timer Accuracy and Operational Limitations</h3>
+
+<p>
+The App provides convenience features for cooking
+time management and is not a substitute for professional
+safety monitoring equipment or automatic cooking
+appliance control systems.
+</p>
+
+<p>
+Timer functionality and supported completion alerts
+may be affected by:
+</p>
+
+<ul>
+  <li>Android background execution restrictions.</li>
+  <li>Battery-saving and optimization settings.</li>
+  <li>Forced App termination or operating-system process termination.</li>
+  <li>Device restarts and power-off conditions.</li>
+  <li>Device time setting changes and system errors.</li>
+  <li>Notification permissions and sound settings.</li>
+  <li>Device performance and operating-system versions.</li>
+</ul>
+
+<p>
+Actual timer and completion alert behavior depends on
+the technical implementation of the relevant App version
+and the device environment.
+</p>
+
+<p>
+The Developer does not guarantee that timers will
+remain accurate or completion alerts will always be
+delivered in every circumstance involving device
+shutdown or forced App termination.
+</p>
+
+<div class="warning">
+  <strong>Fire and Accident Prevention During Cooking</strong>
+  <ul>
+    <li>Do not leave actively heated cooking equipment unattended for prolonged periods.</li>
+    <li>Do not leave stovetops or cooking appliances unattended based solely on the App's timer.</li>
+    <li>Regularly monitor actual cooking conditions.</li>
+    <li>Follow official cooking appliance safety instructions.</li>
+    <li>If timer or notification errors occur, verify actual cooking conditions and use an independent time-checking method.</li>
+  </ul>
+</div>
+
+<h3>8.6 Nutrition, Dietary Restrictions, and Medical Decisions</h3>
+
+<p>
+The App is a general cooking guidance and timer utility,
+not a medical service or individualized nutritional
+counseling service.
+</p>
+
+<p>
+References to protein foods in the App's name or cooking
+guidance do not establish that the App determines
+appropriate individual protein intake, nutritional status,
+weight management, disease treatment, or medical diets.
+</p>
+
+<p>
+Users should obtain appropriate professional guidance
+regarding individual nutritional requirements,
+food allergies, disease-related dietary restrictions,
+and medical food consumption decisions.
+</p>
+
+<p>
+The App does not detect food allergens or guarantee
+the occurrence or absence of allergic reactions.
+</p>
+
+<h3>8.7 Information Accuracy and Service Availability</h3>
+
+<p>
+The Developer makes reasonable efforts to provide
+accurate and useful reference information.
+</p>
+
+<p>
+However, the Developer does not unconditionally guarantee
+the accuracy, completeness, timeliness, particular
+cooking results, or fitness for a particular purpose
+of all cooking guidance.
+</p>
+
+<p>
+Actual results may vary according to users' cooking
+environments and ingredient conditions.
+Users must independently verify such conditions.
+</p>
+
+<h3>8.8 Scope of Liability</h3>
+
+<p>
+The following circumstances may affect App functionality
+or actual cooking results:
+</p>
+
+<ul>
+  <li>Differences between actual ingredient conditions and general cooking guidance.</li>
+  <li>Improper food storage or thawing.</li>
+  <li>Misinterpretation of cooking times or doneness levels.</li>
+  <li>Defects in cooking equipment, electrical installations, or gas appliances.</li>
+  <li>Technical failures involving timers, notifications, or operating systems.</li>
+  <li>Device failures and data loss.</li>
+  <li>External service failures.</li>
+  <li>User misuse or violation of applicable laws.</li>
+</ul>
+
+<p>
+Responsibility for food loss, unsuccessful cooking,
+foodborne illness, allergic reactions, property damage,
+or other losses is determined according to applicable
+laws and the specific circumstances involved.
+</p>
+
+<p>
+Nothing in this Privacy Policy excludes or restricts
+liability, privacy obligations, consumer protections,
+or user rights that cannot lawfully be excluded
+or restricted.
+</p>
+
+</section>
+
+<section id="en-9">
+
+<h2>9. Intellectual Property and Content</h2>
+
+<p>
+Intellectual property rights relating to original App
+software, user interfaces, designs, text, icons,
+and independently created content belong to
+JCraft Studio or their respective lawful rights holders.
+</p>
+
+<p>
+The Developer does not claim exclusive ownership
+of general cooking principles, ingredient names,
+ordinary cooking methods, units of time,
+or publicly available food safety standards.
+</p>
+
+<p>
+The Developer does not claim ownership of personal
+cooking records or preferences created by users.
+</p>
+
+<p>
+Except where permitted by applicable law, users may not
+unlawfully copy, modify, distribute, sell, or commercially
+exploit protected App software, designs, or original content.
+</p>
+
+<p>
+Google, Google Play, Android, Unity, Unity LevelPlay,
+Meta, and Meta Audience Network are names or trademarks
+belonging to their respective lawful owners.
+</p>
+
+<p>
+The App is an independently operated utility.
+Unless expressly stated, it is not officially affiliated
+with, endorsed by, sponsored by, or certified by
+government food safety authorities, medical institutions,
+nutrition organizations, food manufacturers,
+or cooking equipment manufacturers.
+</p>
+
+</section>
+
+<section id="en-10">
+
+<h2>10. Developer Information</h2>
+
+<div class="service-box">
+  <p><strong>Developer:</strong> JCraft Studio</p>
+  <p><strong>Application:</strong> Protein Cooking Timer</p>
+  <p><strong>Platform:</strong> Google Play (Android)</p>
+  <p>
+    <strong>Developer Contact:</strong>
+    Developer contact information and App support details
+    published on the App's official Google Play Store
+    listing or the JCraft Studio developer profile.
+  </p>
+</div>
+
+<p>
+The App is independently developed and operated
+by JCraft Studio.
+</p>
+
+<p>
+For additional Developer information, please refer
+to the official App listing published on Google Play.
+</p>
+
+</section>
+
+<section id="en-11">
+
+<h2>11. Changes to This Privacy Policy</h2>
+
+<p>This Privacy Policy may be revised to reflect changes in:</p>
+
+<ul>
+  <li>Cooking guidance and timer-related functionality.</li>
+  <li>Recent cooking records and preference management.</li>
+  <li>Local storage, retention, and data deletion practices.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Advertising display intervals and frequency management.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>Device permissions and third-party service configurations.</li>
+  <li>Food safety and cooking-related guidance.</li>
+  <li>Applicable laws and Google Play requirements.</li>
+</ul>
+
+<p>
+Updated versions will be published on this page or
+through the official App listing with a revised
+last-updated date.
+</p>
+
+<p>
+Material changes will involve additional notices or
+separate consent procedures where required
+by applicable laws.
+</p>
+
+<p>
+Continued use of the App does not itself constitute
+consent where separate privacy consent is
+required by applicable law.
+</p>
+
+<p>
+Google Play Data safety disclosures will be reviewed
+and updated to reflect actual information processing
+practices, App permissions, and SDK configurations.
+</p>
+
+<div class="service-box">
+  <strong>Revision History</strong>
+  <p>Original Effective Date: March 31, 2026</p>
+  <p><strong>Last Updated: December 14, 2026</strong></p>
+  <p>
+    This revision reflects the intended transition
+    to Unity LevelPlay with Meta Audience Network,
+    advertising interval management,
+    Google Play Age Signals API, protection of personal
+    cooking records, international data processing,
+    data deletion, applicable user privacy rights,
+    food safety guidance, and timer limitations.
+  </p>
+</div>
+
+</section>
+
+<section id="en-12">
+
+<h2>12. Contact</h2>
+
+<p>
+Privacy inquiries, data deletion requests, exercise of
+privacy rights, cooking guidance corrections, and
+App support inquiries may be submitted through the
+Developer contact information published on Google Play.
+</p>
+
+<p>
+Contact information, inquiry contents, and attachments
+voluntarily provided during support requests may be
+processed for the scope and duration necessary
+to respond to inquiries and comply with
+applicable legal obligations.
+</p>
+
+<p>
+Personal information or cooking-related records submitted
+through support requests are not used for advertising
+targeting, commercial profiling, or AI model training.
+</p>
+
+<p>
+Information no longer necessary for inquiry handling
+will be appropriately deleted, except where retention
+is required by applicable laws.
+</p>
+
+<div class="warning">
+  <strong>Protect Personal Information and Safety When Requesting Support</strong>
+  <p>
+    When reporting technical problems, providing the
+    App version, device model, Android version,
+    and a description of the error may assist
+    with technical review.
+  </p>
+  <p>
+    Do not unnecessarily submit medical records,
+    disease information, identity documents,
+    financial information, or other sensitive
+    personal information.
+  </p>
+  <p>
+    The Developer contact channel is not intended
+    for medical consultation, foodborne illness diagnosis,
+    emergency response, or fire incident assistance.
+    In urgent situations, seek assistance from appropriate
+    local emergency services or relevant professionals.
+  </p>
+</div>
+
+<h3>12.1 Privacy Policy Webpage</h3>
+
+<p>
+This webpage uses browser language settings and
+URL language selections to display the Korean
+or English Privacy Policy.
+</p>
+
+<p>
+This HTML document does not contain advertising
+scripts, visitor-tracking analytics scripts,
+tracking cookies, or code that uses browser local storage.
+</p>
+
+<p>
+The hosting provider may independently process IP addresses,
+access times, and technical request information
+for webpage delivery and security.
+</p>
+
+<h3>12.2 Applicable Laws and Language</h3>
+
+<p>
+This Privacy Policy is generally interpreted in
+accordance with applicable laws of the Republic of Korea.
+Mandatory privacy and consumer protection laws
+in users' countries or regions, or countries where
+the App is distributed, may also apply.
+</p>
+
+<p>
+This Privacy Policy is available in Korean and English.
+Both language versions are intended to describe
+the same information processing practices.
+</p>
+
+<p>
+Where mandatory applicable laws require one language
+version to take priority, those requirements apply.
+Language differences do not restrict mandatory legal rights.
+</p>
+
+<p class="muted">
+  Original Effective Date: 2026-03-31<br>
+  Last Updated: 2026-12-14
+</p>
+
+<a class="top-link" href="#top">Back to top</a>
+
+</section>
+
+</article>
+
+<!-- ========================================= -->
+<!-- FOOTER                                    -->
+<!-- ========================================= -->
+
+<footer class="footer">
+  <p><strong>JCraft Studio</strong></p>
+  <p>Protein Cooking Timer</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Original Effective Date / 최초 시행일: 2026-03-31</p>
+  <p>Last Updated / 최종 수정일: 2026-12-14</p>
+  <p>
+    &copy; <span id="current-year">2026</span>
+    JCraft Studio. All rights reserved.
+  </p>
+  <a class="top-link" href="#top" id="footer-top-link">
+    맨 위로 이동
+  </a>
+</footer>
+
+</main>
+
+<!-- ========================================= -->
+<!-- LANGUAGE SWITCHING                        -->
+<!-- ========================================= -->
+
+<script>
+(function () {
+  "use strict";
+
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("ko-button"),
+    en: document.getElementById("en-button")
+  };
+
+  const translations = {
+    ko: {
+      title: "Protein Cooking Timer 개인정보처리방침",
+      subtitle: "조리 가이드 및 타이머 개인정보 보호 안내",
+      effective: "최초 시행일: 2026-03-31",
+      updated: "최종 수정일: 2026-12-14",
+      top: "맨 위로 이동",
+      documentTitle:
+        "Protein Cooking Timer 개인정보처리방침 | JCraft Studio"
+    },
+    en: {
+      title: "Protein Cooking Timer Privacy Policy",
+      subtitle: "Cooking Guidance, Timer Functionality, and Privacy Protection",
+      effective: "Original Effective Date: 2026-03-31",
+      updated: "Last Updated: 2026-12-14",
+      top: "Back to top",
+      documentTitle:
+        "Protein Cooking Timer Privacy Policy | JCraft Studio"
+    }
+  };
+
+  let currentLanguage = "ko";
+
+  function isValidLanguage(language) {
+    return language === "ko" || language === "en";
+  }
+
+  function languageFromHash() {
+    const hash = window.location.hash
+      .slice(1)
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function getInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    const queryLanguage = new URLSearchParams(
+      window.location.search
+    ).get("lang");
+
+    if (isValidLanguage(queryLanguage)) {
+      return queryLanguage;
+    }
+
+    return (navigator.language || "ko")
+      .toLowerCase()
+      .startsWith("ko") ? "ko" : "en";
+  }
+
+  function setLanguage(language) {
+    const selected = isValidLanguage(language)
+      ? language
+      : "ko";
+
+    currentLanguage = selected;
+
+    const translation = translations[selected];
+
+    document.documentElement.lang = selected;
+
+    ["ko", "en"].forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.getElementById("page-title").textContent =
+      translation.title;
+
+    document.getElementById("subtitle").textContent =
+      translation.subtitle;
+
+    document.getElementById("effective-date").textContent =
+      translation.effective;
+
+    document.getElementById("updated-date").textContent =
+      translation.updated;
+
+    document.getElementById("footer-top-link").textContent =
+      translation.top;
+
+    document.title = translation.documentTitle;
+  }
+
+  function changeLanguage(language) {
+    if (!isValidLanguage(language)) {
+      return;
+    }
+
+    setLanguage(language);
+
+    try {
+      const url = new URL(window.location.href);
+
+      url.searchParams.set("lang", language);
+      url.hash = "";
+
+      window.history.replaceState(null, "", url);
+    } catch (error) {
+      // Language switching remains available
+      // even when URL updates are restricted.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    let targetId = window.location.hash.slice(1);
+
+    const normalized = targetId.toLowerCase();
+
+    if (normalized === "korean") {
+      targetId = "ko";
+    }
+
+    if (normalized === "english") {
+      targetId = "en";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.ko.addEventListener("click", function () {
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  window.addEventListener("hashchange", function () {
+    setLanguage(languageFromHash() || currentLanguage);
+    scrollToHashTarget();
+  });
+
+  window.addEventListener("popstate", function () {
+    setLanguage(getInitialLanguage());
+    scrollToHashTarget();
+  });
+
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+
+  setLanguage(getInitialLanguage());
+
+  document.getElementById("language-switcher").hidden = false;
+
+  if (window.location.hash) {
+    scrollToHashTarget();
+  }
+})();
+</script>
+
 </body>
 </html>
