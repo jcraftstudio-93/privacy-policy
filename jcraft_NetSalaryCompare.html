@@ -2,177 +2,3446 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy / 개인정보 처리방침</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="연봉 실수령 비교기 개인정보처리방침 / Net Salary Compare Privacy Policy">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#065f46">
+
+<title>Privacy Policy | Net Salary Compare – Offer</title>
+
 <style>
-body{
-  font-family: Arial, Helvetica, sans-serif;
-  line-height:1.6;
-  padding:20px;
-  max-width:900px;
-  margin:auto;
-  background:#ffffff;
-  color:#111;
+:root {
+  color-scheme: light dark;
+  --bg: #f3f7f5;
+  --card: #ffffff;
+  --text: #303b36;
+  --heading: #065f46;
+  --muted: #64746c;
+  --line: #dce7e1;
+  --accent: #059669;
+  --link: #047857;
+  --notice: #ecfdf5;
+  --soft: #f6f9f7;
+  --warning: #fff8e8;
+  --warning-text: #80571d;
+  --warning-border: #ead5a5;
+  --shadow: 0 6px 24px rgba(15,45,32,.06);
 }
-h1,h2{
-  margin-top:30px;
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101915;
+    --card: #1b2822;
+    --text: #e2ebe6;
+    --heading: #a7f3d0;
+    --muted: #a3b6ab;
+    --line: #35483e;
+    --accent: #34d399;
+    --link: #6ee7b7;
+    --notice: #18382b;
+    --soft: #25362d;
+    --warning: #352d20;
+    --warning-text: #f3d79d;
+    --warning-border: #705a35;
+    --shadow: none;
+  }
 }
-hr{
-  margin:40px 0;
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
 }
-.lang{
-  margin-top:60px;
+
+body {
+  margin: 0;
+  font-family: system-ui,-apple-system,BlinkMacSystemFont,
+    "Segoe UI",Roboto,Arial,"Noto Sans KR","Malgun Gothic",sans-serif;
+  line-height: 1.8;
+  background: var(--bg);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.hero {
+  padding: 30px;
+  margin-bottom: 20px;
+  border-radius: 24px;
+  color: #ffffff;
+  background: linear-gradient(135deg,#064e3b,#047857,#059669);
+  box-shadow: 0 12px 30px rgba(6,95,70,.18);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  border: 1px solid rgba(255,255,255,.28);
+  border-radius: 20px;
+  background: rgba(255,255,255,.14);
+}
+
+.logo svg {
+  width: 48px;
+  height: 48px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(24px,5vw,34px);
+  line-height: 1.4;
+  letter-spacing: -.025em;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: #d1fae5;
+}
+
+.developer {
+  margin: 18px 0 0;
+  color: #ecfdf5;
+  font-weight: 700;
+}
+
+.date-label {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 6px 13px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.lang-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.lang-nav button {
+  min-width: 100px;
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 12px;
+  background: rgba(255,255,255,.12);
+  color: #ffffff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lang-nav button:hover {
+  background: rgba(255,255,255,.22);
+}
+
+.lang-nav button[aria-pressed="true"] {
+  background: #ffffff;
+  color: #065f46;
+  border-color: #ffffff;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #f0b84b;
+  outline-offset: 4px;
+}
+
+.card {
+  padding: clamp(20px,5vw,34px);
+  margin-bottom: 24px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  margin: 30px 0 12px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line);
+  color: var(--heading);
+  font-size: 21px;
+  line-height: 1.45;
+}
+
+h3 {
+  margin: 23px 0 9px;
+  color: var(--heading);
+  font-size: 17px;
+}
+
+.card > h2:first-child { margin-top: 0; }
+
+p { margin: 10px 0 14px; }
+
+ul,ol {
+  margin: 10px 0 16px;
+  padding-left: 24px;
+}
+
+li { margin-bottom: 6px; }
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.notice,.warning,.service-box {
+  margin: 18px 0;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.notice {
+  background: var(--notice);
+  border-left: 4px solid var(--accent);
+}
+
+.warning {
+  background: var(--warning);
+  color: var(--warning-text);
+  border-color: var(--warning-border);
+  border-left: 4px solid #d6a244;
+}
+
+.service-box {
+  background: var(--soft);
+}
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  min-width: 380px;
+  border-collapse: collapse;
+}
+
+th,td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+th {
+  background: var(--notice);
+  color: var(--heading);
+}
+
+tr:last-child td { border-bottom: 0; }
+
+.toc {
+  margin: 22px 0;
+  padding: 16px 0;
+  border-block: 1px solid var(--line);
+}
+
+.toc ol {
+  columns: 2;
+  column-gap: 28px;
+}
+
+.toc li {
+  break-inside: avoid;
+  font-size: 14px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.footer {
+  padding: 22px 12px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer p { margin: 5px 0; }
+
+[hidden] { display: none !important; }
+
+@media (max-width: 600px) {
+  .wrap { padding: 12px 10px 32px; }
+
+  .hero,.card {
+    padding: 22px 16px;
+    border-radius: 16px;
+  }
+
+  .brand { gap: 12px; }
+  .logo { width: 54px; height: 54px; border-radius: 15px; }
+  .logo svg { width: 36px; height: 36px; }
+  h2 { font-size: 19px; }
+  h3 { font-size: 16px; }
+  .toc ol { columns: 1; }
+  .notice,.warning,.service-box { padding: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --card: #ffffff;
+    --text: #111111;
+    --heading: #065f46;
+    --muted: #555555;
+    --line: #dddddd;
+    --notice: #ecfdf5;
+    --soft: #f6f9f7;
+    --link: #047857;
+    --warning: #fff8e8;
+    --warning-text: #80571d;
+    --warning-border: #dddddd;
+    --shadow: none;
+  }
+
+  .wrap { max-width: none; padding: 0; }
+  .hero {
+    background: #ffffff;
+    color: #111111;
+    padding: 12px 0;
+    box-shadow: none;
+  }
+
+  .subtitle,.developer,.date-label { color: #333333; }
+  .logo,.lang-nav,.toc,.top-link { display: none; }
+  .card { border: 0; padding: 0; box-shadow: none; }
+  .card[hidden] { display: block !important; }
+  .card + .card { break-before: page; }
+  h2,h3 { break-after: avoid; }
+  table { min-width: 0; }
+  th,td { padding: 8px; font-size: 11px; }
 }
 </style>
 </head>
 
-<body>
+<body id="top">
+<main class="wrap">
 
-<h1>개인정보 처리방침 (Privacy Policy)</h1>
-<p>본 개인정보 처리방침은 JCraft Studio(이하 "개발자")가 제공하는 모바일 애플리케이션 
-<strong>“연봉 실수령 비교기 – 이직·연봉협상 필수”</strong>(이하 "앱")의 이용과 관련하여 적용됩니다.</p>
+<header class="hero">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none"
+           xmlns="http://www.w3.org/2000/svg">
+        <rect x="5" y="5" width="38" height="38" rx="10"
+              stroke="#FFFFFF" stroke-width="2.3"/>
+        <path d="M13 34V25M24 34V18M35 34V11"
+              stroke="#FFFFFF" stroke-width="4"
+              stroke-linecap="round"/>
+        <path d="M11 19L21 11L28 14L37 6"
+              stroke="#A7F3D0" stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"/>
+      </svg>
+    </div>
 
-<h2>1. 수집하는 개인정보</h2>
-<p>본 앱은 사용자의 개인정보를 직접 수집하거나 저장하지 않습니다.</p>
+    <div>
+      <h1 id="pageTitle">개인정보처리방침</h1>
+      <p class="subtitle" id="subtitle">
+        연봉 실수령 비교기 – 이직·연봉협상 필수
+      </p>
+    </div>
+  </div>
+
+  <p class="developer">JCraft Studio</p>
+
+  <span class="date-label" id="dateLabel">
+    최종 수정일: 2026-12-14
+  </span>
+
+  <nav class="lang-nav" id="languageSwitcher"
+       aria-label="언어 선택 / Language selection" hidden>
+    <button type="button" id="btnKo"
+            lang="ko" aria-controls="ko"
+            aria-pressed="false">한국어</button>
+
+    <button type="button" id="btnEn"
+            lang="en" aria-controls="en"
+            aria-pressed="false">English</button>
+  </nav>
+</header>
+
+<!-- ===================================== -->
+<!-- 한국어 개인정보처리방침                -->
+<!-- ===================================== -->
+
+<article class="card" id="ko" lang="ko">
+
+<h2>개인정보 처리 핵심 안내</h2>
+
+<p>
+본 개인정보처리방침은 JCraft Studio(이하 "개발자")가
+개발하고 운영하는 모바일 애플리케이션
+<strong>연봉 실수령 비교기 – 이직·연봉협상 필수
+(Net Salary Compare – Offer)</strong>
+(이하 "앱")에 적용됩니다.
+</p>
+
+<p>
+본 앱은 이용자가 입력한 연봉 정보를 바탕으로
+예상 실수령액을 계산하고 연봉 조건을 비교할 수 있도록
+제공되는 일반적인 계산 및 비교 유틸리티입니다.
+</p>
+
+<div class="notice">
+  <strong>개인정보 보호 원칙</strong>
+  <ul>
+    <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+    <li>연봉 및 실수령액 계산은 이용자의 기기 내부에서 처리합니다.</li>
+    <li>연봉 비교 데이터는 개발자 운영 서버로 자동 전송하지 않습니다.</li>
+    <li>연봉 및 소득 관련 정보를 광고 타기팅에 사용하지 않습니다.</li>
+    <li>이용자의 연봉 정보를 AI 모델 학습에 사용하지 않습니다.</li>
+    <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 기준으로 합니다.</li>
+    <li>배너 및 전면광고를 사용하며 보상형 광고를 제공하지 않습니다.</li>
+    <li>전면광고는 최소 3분의 표시 간격을 적용하도록 설계되었습니다.</li>
+    <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+  </ul>
+</div>
+
+<div class="warning">
+  <strong>연봉 및 실수령액 계산 안내</strong>
+  <p>
+    앱의 계산 결과는 이용자가 입력한 조건과 앱에 적용된
+    계산 기준을 바탕으로 산출되는 추정값입니다.
+    실제 급여명세서, 세금 신고 자료 또는 회사의 공식적인
+    급여 산정 결과와 다를 수 있습니다.
+  </p>
+  <p>
+    중요한 이직, 연봉협상, 근로계약 및 재정 관련 결정을
+    내리기 전에는 실제 근로계약 조건과 공식 자료를
+    확인하시기 바랍니다.
+  </p>
+</div>
+
+<nav class="toc" aria-label="목차">
+  <strong>목차</strong>
+  <ol>
+    <li><a href="#ko-1">수집 및 처리하는 정보</a></li>
+    <li><a href="#ko-2">광고 및 제3자 서비스</a></li>
+    <li><a href="#ko-3">데이터 저장 및 이용자 권리</a></li>
+    <li><a href="#ko-4">아동 개인정보 및 연령 보호</a></li>
+    <li><a href="#ko-5">계산 결과 및 책임 범위</a></li>
+    <li><a href="#ko-6">저작권 및 사용자 데이터</a></li>
+    <li><a href="#ko-7">개인정보처리방침 변경</a></li>
+    <li><a href="#ko-8">개발자 정보 및 문의</a></li>
+  </ol>
+</nav>
+
+<section id="ko-1">
+<h2>1. 수집 및 처리하는 정보</h2>
+
+<h3>1.1 개발자가 직접 요구하지 않는 정보</h3>
+
+<p>
+본 앱은 별도의 회원가입 및 로그인 기능을 제공하지 않습니다.
+기본적인 연봉 비교 및 실수령액 계산 기능을 이용하기 위해
+다음 정보를 개발자에게 직접 제출할 필요가 없습니다.
+</p>
 
 <ul>
-<li>회원가입 기능 없음</li>
-<li>서버 전송되는 개인정보 없음</li>
-<li>사용자가 입력한 연봉 정보는 기기 내에서만 처리됨</li>
-<li>외부 서버로 전송되지 않음</li>
+  <li>법적 성명</li>
+  <li>이메일 주소 및 전화번호</li>
+  <li>거주지 주소 및 정확한 GPS 위치정보</li>
+  <li>주민등록번호 및 정부 발급 신분증</li>
+  <li>은행계좌 및 결제카드 정보</li>
+  <li>인터넷뱅킹 및 금융기관 로그인 정보</li>
+  <li>회사 인사시스템 로그인 정보</li>
+  <li>연락처 목록 및 통화기록</li>
 </ul>
 
-<p>단, 아래의 제3자 서비스는 비식별 정보를 자동 수집할 수 있습니다.</p>
+<p>
+이용자가 앱에 입력하는 연봉 정보는 개인의 소득 및
+경제적 상황과 관련된 개인정보가 될 수 있습니다.
+개발자는 해당 정보를 별도의 자체 서버에 수집하는 대신
+요청된 계산 및 비교 기능을 제공하기 위해 기기 내부에서
+처리하도록 설계하고 있습니다.
+</p>
 
+<h3>1.2 앱에서 처리할 수 있는 정보</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="정보 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>이용자가 입력한 연봉</td>
+  <td>예상 실수령액 계산</td>
+  <td>로컬 처리</td>
+</tr>
+<tr>
+  <td>비교 대상 연봉 정보</td>
+  <td>급여 조건 비교</td>
+  <td>로컬 처리 및 저장</td>
+</tr>
+<tr>
+  <td>지원되는 세금 및 공제 조건</td>
+  <td>실수령액 계산</td>
+  <td>로컬 처리</td>
+</tr>
+<tr>
+  <td>예상 실수령액 및 비교 결과</td>
+  <td>계산 결과 제공</td>
+  <td>로컬 처리</td>
+</tr>
+<tr>
+  <td>저장된 연봉 비교 데이터</td>
+  <td>이용 편의 기능 제공</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>지원되는 앱 환경설정</td>
+  <td>이용자 설정 유지</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>광고 표시 시각 및 상태</td>
+  <td>광고 표시 빈도 관리</td>
+  <td>필요한 로컬 처리</td>
+</tr>
+<tr>
+  <td>광고 관련 기술 정보</td>
+  <td>광고 제공 및 측정</td>
+  <td>관련 광고 서비스 처리</td>
+</tr>
+<tr>
+  <td>연령 관련 정보</td>
+  <td>법령 준수 및 연령 보호</td>
+  <td>필요한 범위의 로컬 처리</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+실제 처리 및 저장 항목은 설치된 앱 버전과 이용하는
+기능에 따라 달라질 수 있습니다.
+</p>
+
+<h3>1.3 연봉 및 경제적 정보 보호</h3>
+
+<p>
+연봉, 예상 실수령액, 급여 조건 및 연봉 비교 결과는
+개인의 소득 수준, 고용 상태 및 경제적 상황과 관련된
+정보가 될 수 있습니다.
+</p>
+
+<div class="notice">
+  <strong>연봉 및 경제적 정보 처리 원칙</strong>
+  <ul>
+    <li>개별 이용자의 연봉 정보를 개발자 운영 서버에 자동 업로드하지 않습니다.</li>
+    <li>이용자의 연봉을 수집하는 별도의 온라인 데이터베이스를 운영하지 않습니다.</li>
+    <li>연봉 및 실수령액을 광고 SDK에 직접 전달하지 않습니다.</li>
+    <li>연봉 수준에 따라 맞춤형 광고를 선정하지 않습니다.</li>
+    <li>개인의 소득 수준이나 경제적 상황을 상업적으로 평가하지 않습니다.</li>
+    <li>신용도, 대출 가능성 및 금융상품 가입 가능성을 상업적으로 추론하지 않습니다.</li>
+    <li>이직 의향, 고용 상태 및 연봉협상 성향을 상업적으로 분석하지 않습니다.</li>
+    <li>이용자 기록을 금융기관, 보험회사, 채용업체 또는 데이터 중개업체에 판매하지 않습니다.</li>
+    <li>이용자가 입력한 연봉 및 비교 기록을 AI 모델 학습에 사용하지 않습니다.</li>
+  </ul>
+</div>
+
+<p>
+앱에서 제공하는 연봉 비교 및 계산 기능은 이용자가
+직접 요청한 기능입니다.
+이는 개발자가 이용자의 경제적 상황을 외부에서
+수집하거나 상업적으로 평가하는 것과 구분됩니다.
+</p>
+
+<h3>1.4 정보 처리 목적</h3>
+
+<ul>
+  <li>이용자가 입력한 연봉 정보 처리</li>
+  <li>예상 세금, 공제 및 실수령액 계산</li>
+  <li>연봉 및 급여 조건 비교</li>
+  <li>지원되는 비교 데이터 저장 및 표시</li>
+  <li>지원되는 앱 환경설정 유지</li>
+  <li>배너 및 전면광고 제공</li>
+  <li>일반적인 광고 성과 측정 및 광고 빈도 관리</li>
+  <li>기술적 오류 진단 및 서비스 안정성 유지</li>
+  <li>무효 트래픽 및 부정행위 방지</li>
+  <li>이용자 문의 대응 및 법적 의무 이행</li>
+</ul>
+
+<p>
+연봉 정보, 광고 관련 기술 정보 및 연령 관련 정보는
+각각의 처리 목적에 따라 구분합니다.
+Google Play Age Signals 정보는 제4조에서 설명하는
+제한적인 목적으로만 처리합니다.
+</p>
+</section>
+
+<section id="ko-2">
 <h2>2. 광고 및 제3자 서비스</h2>
-<p>본 앱은 Google AdMob 광고 서비스를 사용할 수 있습니다.</p>
 
-<p>Google은 광고 제공을 위해 아래 정보를 자동 수집할 수 있습니다:</p>
-<ul>
-<li>기기 정보</li>
-<li>광고 ID</li>
-<li>앱 사용 통계</li>
-<li>쿠키 및 비식별 추적 데이터</li>
-</ul>
-
-<p>이는 앱 개발자가 직접 수집하는 정보가 아니며, Google의 정책에 따릅니다.</p>
+<h3>2.1 최신 광고 구성</h3>
 
 <p>
-Google 개인정보 정책:<br>
-https://policies.google.com/privacy
+앱은 무료 서비스 운영 및 지속적인 유지 관리를 위해
+Unity LevelPlay와 Meta Audience Network를 이용하는
+광고 구성을 사용하도록 설계되었습니다.
 </p>
 
-<h2>3. 데이터 저장</h2>
-<p>앱 내에서 사용자가 입력하거나 저장하는 연봉 비교 데이터는 사용자 기기 내부 저장소에만 저장되며 외부 서버로 전송되지 않습니다.</p>
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>
+    광고 미디에이션, 광고 요청 및 관리, 일반적인 광고
+    성과 측정과 부정행위 방지를 지원하는 플랫폼입니다.
+  </p>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity 개인정보처리방침</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+           target="_blank" rel="noopener noreferrer">
+      Unity 개인정보 보호 FAQ</a></li>
+  </ul>
+</div>
 
-<p>앱 삭제 시 해당 데이터는 함께 삭제됩니다.</p>
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>
+    최신 광고 구성에서 사용하는 단독 광고 제공 네트워크로,
+    광고 제공, 광고 성과 측정, 서비스 보안 및
+    부정행위 방지를 지원합니다.
+  </p>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/"
+           target="_blank" rel="noopener noreferrer">
+      Meta 개인정보처리방침</a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/"
+           target="_blank" rel="noopener noreferrer">
+      Meta Audience Network</a></li>
+  </ul>
+</div>
 
-<h2>4. 아동 개인정보</h2>
-<p>본 앱은 13세 미만 아동을 대상으로 하지 않으며, 고의로 아동의 개인정보를 수집하지 않습니다.</p>
-
-<h2>5. 책임 제한 및 면책 조항</h2>
-<p>본 앱은 연봉 비교 및 실수령 계산을 위한 참고용 도구입니다.</p>
-
-<ul>
-<li>모든 계산 결과는 추정값이며 실제 급여와 차이가 있을 수 있습니다.</li>
-<li>세금, 공제, 회사 정책에 따라 실제 실수령액은 달라질 수 있습니다.</li>
-<li>본 앱의 정보는 재정·법률·세무 자문이 아닙니다.</li>
-</ul>
-
-<p>개발자는 다음에 대해 책임을 지지 않습니다:</p>
-<ul>
-<li>앱 계산 결과를 기반으로 한 의사결정</li>
-<li>이직, 연봉 협상, 투자, 계약 등의 결과</li>
-<li>데이터 손실 또는 기기 문제</li>
-<li>제3자 광고 또는 외부 서비스</li>
-</ul>
-
-<p>사용자는 본 앱을 전적으로 자신의 책임 하에 사용합니다.</p>
-
-<h2>6. 저작권</h2>
-<p>앱 및 모든 콘텐츠의 저작권은 개발자에게 있습니다.</p>
-<p>앱 UI, 텍스트, 구조를 무단 복제·배포하는 행위를 금지합니다.</p>
-
-<h2>7. 정책 변경</h2>
-<p>본 개인정보 처리방침은 필요 시 업데이트될 수 있습니다.</p>
-<p>변경 사항은 앱 또는 스토어 페이지를 통해 공지됩니다.</p>
-
-<h2>8. 문의</h2>
-<p>개인정보 관련 문의는 아래 이메일로 연락 바랍니다.</p>
-<p>Email: jcraftstudio111@gmail.com</p>
-
-<hr class="lang">
-
-<h1>Privacy Policy (English)</h1>
-
-<p>This Privacy Policy applies to the mobile application 
-<strong>"Net Salary Compare – Offer"</strong> (the "App") developed by JCraft Studio ("Developer").</p>
-
-<h2>1. Information We Collect</h2>
-<p>This app does NOT collect or store personal information directly.</p>
-
-<ul>
-<li>No account or sign-up required</li>
-<li>No personal data stored on external servers</li>
-<li>Salary data entered by users remains only on the device</li>
-</ul>
-
-<h2>2. Ads and Third-Party Services</h2>
-<p>The app may use Google AdMob advertising.</p>
-
-<p>Google may automatically collect:</p>
-<ul>
-<li>Device information</li>
-<li>Advertising ID</li>
-<li>Usage statistics</li>
-<li>Cookies or non-personal identifiers</li>
-</ul>
-
-<p>This data is managed by Google according to its policies.</p>
+<div class="service-box">
+  <strong>Google Play 및 Android</strong>
+  <p>
+    앱 배포, 필요한 플랫폼 기능 및 적용 가능한
+    연령 관련 보호 조치를 지원합니다.
+  </p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy?hl=ko"
+           target="_blank" rel="noopener noreferrer">
+      Google 개인정보처리방침</a></li>
+    <li><a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank" rel="noopener noreferrer">
+      Google Play Age Signals API 공식 문서</a></li>
+  </ul>
+</div>
 
 <p>
-Google Privacy Policy:<br>
-https://policies.google.com/privacy
+최신 광고 구성에서는 Google AdMob, Google Mobile Ads SDK,
+Unity Ads, ironSource Ads, Unity AdQuality, AppLovin 및
+Pangle을 광고 제공에 사용하지 않는 것을 기준으로 합니다.
 </p>
 
-<h2>3. Local Storage</h2>
-<p>All salary comparison data entered by users is stored locally on the device only.</p>
-<p>No data is transmitted to external servers.</p>
-<p>Deleting the app will remove all stored data.</p>
+<h3>2.2 광고 유형</h3>
 
-<h2>4. Children's Privacy</h2>
-<p>This app is not intended for children under 13 and does not knowingly collect personal data from children.</p>
-
-<h2>5. Disclaimer & Limitation of Liability</h2>
-<p>This app is provided for informational and comparison purposes only.</p>
+<p>최신 광고 구성에서 사용하는 광고 유형은 다음과 같습니다.</p>
 
 <ul>
-<li>All salary calculations are estimates</li>
-<li>Actual take-home pay may differ</li>
-<li>Not financial, tax, or legal advice</li>
+  <li>배너 광고</li>
+  <li>전면광고</li>
 </ul>
 
-<p>The developer shall NOT be liable for:</p>
+<p>최신 광고 구성에서는 다음 기능을 제공하지 않습니다.</p>
+
 <ul>
-<li>Decisions made based on app results</li>
-<li>Job changes or salary negotiations</li>
-<li>Financial or employment outcomes</li>
-<li>Data loss or device issues</li>
-<li>Third-party ads or services</li>
+  <li>보상형 광고</li>
+  <li>광고 시청을 통한 기능 해금</li>
+  <li>광고 시청을 통한 일시적인 광고 면제</li>
+  <li>개발자 응원 목적의 광고 시청</li>
+  <li>앱 종료를 조건으로 하는 전면광고</li>
 </ul>
 
-<p>Use of the app is at the user's own risk.</p>
+<p>
+개발자의 다른 앱 또는 웹툴을 홍보하기 위한 별도의
+교차 홍보 기능도 포함하지 않는 것을 기준으로 합니다.
+</p>
 
-<h2>6. Copyright</h2>
-<p>All app content and design are owned by the developer.</p>
-<p>Unauthorized copying or redistribution is prohibited.</p>
+<h3>2.3 전면광고 표시 간격</h3>
 
-<h2>7. Policy Updates</h2>
-<p>This Privacy Policy may be updated when necessary.</p>
-<p>Changes will be posted within the app or store listing.</p>
+<div class="notice">
+  <strong>전면광고 최소 표시 간격</strong>
+  <ul>
+    <li>최소 표시 간격: 3분(180초)</li>
+    <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+    <li>앱 종료 및 미사용 중에도 표시 간격이 경과하도록 설계되었습니다.</li>
+    <li>앱 재실행만으로 남은 표시 간격이 초기화되지 않도록 설계되었습니다.</li>
+    <li>광고 표시 실패는 실제 광고 표시와 구분합니다.</li>
+    <li>표시 간격이 경과하더라도 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</li>
+  </ul>
+</div>
 
-<h2>8. Contact</h2>
-<p>Email: jcraftstudio111@gmail.com</p>
+<p>
+전면광고는 앱의 자연스러운 기능 전환 시점에 광고 표시
+조건이 충족되는 경우 제공될 수 있습니다.
+연봉 입력 및 계산 결과 확인이 불필요하게 방해되지 않도록
+광고 표시 시점을 관리하는 것을 원칙으로 합니다.
+</p>
+
+<p>
+광고 시청 여부, 광고 클릭 여부 또는 광고 수익 정보를
+기준으로 연봉, 공제액, 예상 실수령액 및 비교 결과를
+변경하지 않습니다.
+</p>
+
+<h3>2.4 광고 관련 정보 처리</h3>
+
+<p>
+Unity LevelPlay, Meta Audience Network 및 관련 광고 기술
+제공업체는 다음과 같은 정보를 처리할 수 있습니다.
+</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="광고 관련 정보 처리">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>식별자</td>
+  <td>Android 광고 ID 및 허용된 기기 식별자</td>
+  <td>광고 제공 및 측정</td>
+</tr>
+<tr>
+  <td>네트워크 정보</td>
+  <td>IP 주소 및 연결 상태</td>
+  <td>광고 제공 및 보안</td>
+</tr>
+<tr>
+  <td>대략적인 위치</td>
+  <td>IP 주소로 추정되는 일반 지역</td>
+  <td>서비스 운영</td>
+</tr>
+<tr>
+  <td>기기 정보</td>
+  <td>모델, 제조사, 운영체제 및 언어</td>
+  <td>호환성 및 운영</td>
+</tr>
+<tr>
+  <td>앱 정보</td>
+  <td>앱 식별자, 버전 및 SDK 정보</td>
+  <td>광고 서비스 운영</td>
+</tr>
+<tr>
+  <td>광고 상호작용</td>
+  <td>광고 요청, 노출 및 클릭</td>
+  <td>광고 성과 측정</td>
+</tr>
+<tr>
+  <td>기술적 이용 정보</td>
+  <td>SDK 관련 이벤트 및 앱 활동</td>
+  <td>서비스 운영</td>
+</tr>
+<tr>
+  <td>진단 정보</td>
+  <td>오류, 충돌 및 성능 정보</td>
+  <td>안정성 유지</td>
+</tr>
+<tr>
+  <td>보안 정보</td>
+  <td>무효 트래픽 및 부정행위 관련 신호</td>
+  <td>부정행위 방지</td>
+</tr>
+<tr>
+  <td>개인정보 보호 선택</td>
+  <td>해당하는 경우 동의 및 처리 제한 상태</td>
+  <td>이용자 선택 반영</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+실제 처리되는 정보는 SDK 버전, 광고 서비스 구성,
+이용 지역, 기기 설정, 개인정보 보호 선택 및 적용 법령에
+따라 달라질 수 있습니다.
+</p>
+
+<p>
+광고 ID, IP 주소 및 기타 기기 식별 정보는 이용자의 이름이
+포함되지 않더라도 적용 법령에 따라 개인정보에 해당할 수
+있습니다.
+</p>
+
+<h3>2.5 연봉 정보와 광고 정보의 분리</h3>
+
+<div class="notice">
+  <strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+  <ul>
+    <li>이용자가 입력한 현재 연봉</li>
+    <li>비교 대상 연봉 및 제안받은 급여 조건</li>
+    <li>예상 실수령액 및 급여 차이</li>
+    <li>지원되는 세금 및 공제 계산 조건</li>
+    <li>개별 연봉 비교 기록 및 계산 결과</li>
+    <li>개인의 소득 및 경제적 상황에 관한 정보</li>
+    <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+  </ul>
+  <p>
+    개발자는 이러한 정보를 광고 타기팅, 마케팅,
+    이용자 추적, 상업적 프로파일링 또는 AI 모델 학습에
+    사용하지 않습니다.
+  </p>
+</div>
+
+<p>
+개발자는 일반적인 집계 광고 성과 및 수익 보고서를
+확인할 수 있으나 이를 개별 이용자의 연봉, 실수령액,
+급여 비교 결과 또는 연령 정보와 결합하여 분석하지 않습니다.
+</p>
+
+<p>
+다만 광고 서비스가 처리하는 앱 식별자 등의 기술 정보로
+연봉 계산 관련 앱을 이용하고 있다는 사실이 드러날 수
+있습니다. 이는 개별 이용자의 실제 연봉이나 경제적 상황을
+광고 서비스에 직접 제공하는 것과 구분됩니다.
+</p>
+
+<h3>2.6 광고 개인화 및 이용자 선택</h3>
+
+<p>
+광고 서비스는 이용 지역, 기기 설정, 서비스 구성,
+개인정보 보호 선택 및 적용 법령에 따라 맞춤형 또는
+비맞춤형 광고를 제공할 수 있습니다.
+</p>
+
+<p>
+이용자는 Android 개인정보 보호 설정에서 지원되는
+광고 ID 재설정, 삭제 및 광고 관련 개인정보 보호 설정을
+관리할 수 있습니다.
+</p>
+
+<p>
+앱 또는 광고 서비스에서 추가적인 개인정보 보호 선택
+수단을 제공하는 경우 해당 수단을 이용할 수 있습니다.
+광고 개인화를 제한하거나 광고 ID를 삭제하더라도
+모든 광고 또는 모든 기술 정보 처리가 중단되는 것은
+아닙니다.
+</p>
+
+<p>
+관계 법령에서 사전 동의, 동의 철회, 거부 또는 처리 제한
+수단을 요구하는 경우 해당 요구사항과 이용자의 선택을
+존중해야 합니다.
+</p>
+
+<p>
+앱 설치, 앱 이용, 개인정보처리방침 열람 또는 성인 여부
+확인만으로 별도로 요구되는 광고 관련 개인정보 처리
+동의가 충족되는 것은 아닙니다.
+</p>
+
+<h3>2.7 광고 제한 시 기본 기능 유지</h3>
+
+<p>
+광고가 제공되지 않거나 광고 요청에 실패하거나
+연령 관련 보호 조치에 의해 광고가 제한되는 경우에도
+연봉 입력, 예상 실수령액 계산 및 연봉 비교 등
+지원되는 기본 기능을 계속 이용할 수 있도록
+설계되었습니다.
+</p>
+
+<p>
+다만 관계 법령 및 플랫폼 이용 요건에 따른 제한은
+별도로 적용될 수 있습니다.
+</p>
+
+<h3>2.8 이전 앱 버전</h3>
+
+<p>
+이전 앱 버전에서는 Google AdMob 및 Google Mobile Ads SDK를
+이용하여 광고를 제공하였을 수 있습니다.
+이전 버전을 계속 이용하는 경우 해당 버전에 포함된 광고
+서비스의 개인정보 처리 방식이 적용될 수 있습니다.
+</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko"
+         target="_blank" rel="noopener noreferrer">
+    Google 개인정보처리방침</a></li>
+  <li><a href="https://policies.google.com/technologies/ads?hl=ko"
+         target="_blank" rel="noopener noreferrer">
+    Google 광고 개인정보 보호 안내</a></li>
+</ul>
+
+<h3>2.9 정보의 공유 및 제공</h3>
+
+<p>
+개발자는 이용자가 입력한 연봉, 실수령액 계산 결과 및
+연봉 비교 데이터를 판매하거나 임대하지 않습니다.
+이를 광고주, 금융기관, 보험회사, 고용주, 채용업체 및
+기타 외부 사업자에게 상업적인 목적으로 직접 제공하지
+않습니다.
+</p>
+
+<p>
+다음과 같은 경우 적용 법령에서 허용하는 범위에서
+정보가 처리되거나 제공될 수 있습니다.
+</p>
+
+<ul>
+  <li>광고 및 플랫폼 서비스가 본 방침에 설명된 기술 정보를 처리하는 경우</li>
+  <li>이용자가 자발적으로 개발자에게 문의하거나 자료를 제공하는 경우</li>
+  <li>이용자가 직접 화면 캡처 또는 정보를 외부 서비스에 제공하는 경우</li>
+  <li>관계 법령 또는 적법한 절차에 따라 실제 보유하는 정보의 제공이 요구되는 경우</li>
+  <li>보안 사고 및 법적 분쟁에 대응하기 위해 적법한 정보 처리가 필요한 경우</li>
+</ul>
+
+<p>
+일부 관할 지역에서는 광고 식별자 등의 제공이 법률상
+개인정보의 판매, 공유 또는 타기팅 광고에 해당할 수 있으며
+관련 거부권이 적용될 수 있습니다.
+</p>
+
+<p>
+Google Play Age Signals 정보에는 제4조에서 설명하는
+별도의 목적 및 외부 제공 제한이 적용됩니다.
+</p>
+
+<h3>2.10 개인정보 국외 처리</h3>
+
+<p>
+Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는
+광고 제공, 앱 배포, 서비스 운영 및 보안에 필요한 기술
+정보를 이용자의 거주 국가 또는 지역 외부에서 처리하거나
+보관할 수 있습니다.
+</p>
+
+<p>해당 정보에는 다음 항목이 포함될 수 있습니다.</p>
+
+<ul>
+  <li>광고 식별자 및 허용된 기기 식별자</li>
+  <li>IP 주소 및 일반적인 접속 지역 정보</li>
+  <li>기기 및 운영체제 정보</li>
+  <li>앱 식별자 및 버전 정보</li>
+  <li>광고 요청, 노출 및 클릭 정보</li>
+  <li>오류 및 기술적 진단 정보</li>
+</ul>
+
+<p>
+구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는
+실제 서비스 구성과 각 제공업체의 개인정보 보호 자료에
+따라 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 이용자의 연봉 비교 데이터 및 Google Play Age
+Signals 정보를 자체 서버에 저장하기 위해 국외로
+전송하지 않습니다.
+</p>
+
+<p>
+이용자가 외부 서비스 또는 Android 시스템 백업 기능을
+직접 이용하는 경우 해당 서비스에서 정보를 국외 처리할
+수 있습니다.
+</p>
+
+<p>
+관계 법령에서 구체적인 국외 이전 고지, 동의 또는 보호
+조치를 요구하는 경우 해당 요구사항이 적용됩니다.
+</p>
+
+<h3>2.11 기기 권한 및 시스템 기능</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="기기 권한 및 이용 목적">
+<table>
+<thead>
+<tr>
+  <th scope="col">권한 또는 시스템 기능</th>
+  <th scope="col">이용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>인터넷 접근</td>
+  <td>광고 제공 및 필요한 플랫폼 통신</td>
+</tr>
+<tr>
+  <td>네트워크 상태</td>
+  <td>네트워크 연결 상태 확인</td>
+</tr>
+<tr>
+  <td>광고 ID</td>
+  <td>허용되는 광고 제공 및 성과 측정</td>
+</tr>
+<tr>
+  <td>앱 전용 저장공간</td>
+  <td>연봉 비교 데이터 및 환경설정 저장</td>
+</tr>
+<tr>
+  <td>Google Play 플랫폼 기능</td>
+  <td>앱 배포 및 적용 가능한 연령 보호 조치</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+위 항목은 사용될 수 있는 권한 및 시스템 기능의 예시이며
+실제 포함 여부는 설치된 앱 버전, Android 버전 및
+SDK 구성에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+기본적인 연봉 계산 기능은 연락처, 통화기록, 카메라,
+마이크 또는 정확한 GPS 위치정보에 대한 접근을
+필요로 하지 않습니다.
+</p>
+
+<h3>2.12 외부 서비스 및 광고 링크</h3>
+
+<p>
+광고 및 개인정보 보호 자료를 통해 외부 웹사이트 또는
+애플리케이션으로 이동할 수 있습니다.
+독립적인 외부 서비스에는 해당 제공업체의 개인정보처리방침,
+이용약관 및 보안 정책이 적용됩니다.
+</p>
+
+<p>
+외부 광고에 표시되는 금융상품, 대출, 보험, 투자상품,
+채용정보, 이직 서비스 및 기타 상품은 개발자의 공식 추천,
+안전성 인증 또는 공식 제휴를 의미하지 않습니다.
+</p>
+
+<p>
+개발자가 독립적인 외부 서비스의 처리 방식을 직접
+통제하지 않는다는 사실은 관계 법령상 개발자의 개인정보
+보호 의무를 배제하지 않습니다.
+</p>
+</section>
+
+<section id="ko-3">
+<h2>3. 데이터 저장 및 이용자 권리</h2>
+
+<h3>3.1 로컬 데이터 저장</h3>
+
+<p>
+이용자가 입력하거나 저장하는 연봉 비교 데이터 및
+지원되는 앱 환경설정은 사용자 기기 내부에 저장됩니다.
+</p>
+
+<p>
+기본적인 연봉 계산 및 비교 기능은 별도의 개발자 운영
+서버나 금융기관 연결 없이 동작하도록 설계되었습니다.
+다만 광고 및 필요한 Google Play 플랫폼 기능은 인터넷
+연결을 사용할 수 있습니다.
+</p>
+
+<p>
+개발자는 이용자의 기기에만 저장된 연봉 비교 데이터를
+원격으로 조회하거나 수정하지 않습니다.
+</p>
+
+<h3>3.2 데이터 보관 기간</h3>
+
+<p>
+로컬에 저장된 연봉 비교 데이터 및 환경설정은 기능 제공에
+필요한 기간 또는 이용자가 삭제할 때까지 보관될 수 있습니다.
+</p>
+
+<p>
+광고 표시 빈도를 관리하기 위해 직전 전면광고의 실제 표시
+시각 및 필요한 상태 정보가 기기에 저장될 수 있습니다.
+</p>
+
+<p>
+연령 관련 정보는 법령 준수 및 연령에 적합한 보호 조치에
+필요한 범위와 기간으로 제한하여 처리합니다.
+</p>
+
+<h3>3.3 데이터 삭제</h3>
+
+<p>
+이용자는 다음 방법을 이용하여 앱 관련 데이터를
+관리하거나 삭제할 수 있습니다.
+</p>
+
+<ul>
+  <li>앱에서 지원하는 기록 및 데이터 삭제 기능</li>
+  <li>Android 설정에서 앱 데이터 또는 저장공간 삭제</li>
+  <li>앱 제거</li>
+  <li>별도로 저장한 화면 캡처 및 파일의 직접 삭제</li>
+</ul>
+
+<p>
+캐시 삭제만으로 모든 연봉 비교 데이터 및 환경설정이
+삭제되는 것은 아닙니다.
+</p>
+
+<p>
+앱 데이터를 삭제하거나 앱을 제거하면 일반적으로 앱 전용
+저장공간의 데이터가 삭제됩니다.
+다만 별도로 저장하거나 공유한 자료, 화면 캡처 및 백업
+사본은 앱 제거 이후에도 남아 있을 수 있습니다.
+</p>
+
+<h3>3.4 Android 백업 및 기기 이전</h3>
+
+<p>
+Android 시스템 백업, 기기 이전 기능 및 이용자의 백업
+설정에 따라 일부 로컬 데이터가 별도로 보관되거나
+복원될 수 있습니다.
+실제 백업 범위는 앱의 백업 구성 및 기기 설정에 따라
+달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 별도의 온라인 연봉 기록 동기화 서비스 또는
+원격 데이터 복구 서비스를 제공한다고 보장하지 않습니다.
+</p>
+
+<h3>3.5 계정 및 제3자 데이터 삭제</h3>
+
+<p>
+앱은 별도의 개발자 운영 회원계정 시스템을 제공하지
+않으므로 별도로 삭제를 요청해야 하는 독립적인 앱 계정은
+존재하지 않습니다.
+</p>
+
+<p>
+개발자는 이용자의 기기에만 저장된 연봉 기록을 원격으로
+조회, 수정, 복구 또는 삭제할 수 없습니다.
+</p>
+
+<p>
+Unity, Meta, Google 및 기타 제3자 서비스가 처리하는
+정보의 보관 기간과 삭제 절차는 각 제공업체의
+개인정보처리방침 및 적용 법령에 따릅니다.
+</p>
+
+<p>
+앱을 삭제하더라도 제3자 서비스가 이전에 처리하거나
+보관한 정보가 자동으로 삭제되는 것은 아닙니다.
+</p>
+
+<h3>3.6 정보 보안</h3>
+
+<p>
+개발자는 불필요한 개인정보 접근 및 처리를 최소화하고
+이용자의 정보를 보호하기 위해 합리적인 기술적·관리적
+보호 조치를 적용하도록 노력합니다.
+</p>
+
+<p>
+다만 모바일 기기, 운영체제, 인터넷 통신 및 전자적 저장
+방식은 절대적인 보안을 보장할 수 없습니다.
+로컬 저장 자체가 별도의 데이터 암호화 적용을 의미하지는
+않습니다.
+</p>
+
+<div class="warning">
+  <strong>연봉 정보 보호를 위한 권장 사항</strong>
+  <ul>
+    <li>기기의 화면 잠금 기능을 사용하시기 바랍니다.</li>
+    <li>앱 및 운영체제를 최신 상태로 유지하시기 바랍니다.</li>
+    <li>불필요한 개인정보 및 회사 기밀정보를 입력하지 마시기 바랍니다.</li>
+    <li>공용 기기에서 연봉 비교 기록이 노출되지 않도록 주의하시기 바랍니다.</li>
+    <li>연봉 계산 결과를 공유하기 전에 포함된 정보를 확인하시기 바랍니다.</li>
+    <li>더 이상 필요하지 않은 비교 데이터를 삭제하시기 바랍니다.</li>
+  </ul>
+</div>
+
+<h3>3.7 이용자의 개인정보 보호 권리</h3>
+
+<p>
+이용자는 적용되는 개인정보 보호 법령에 따라 다음 권리를
+행사할 수 있습니다.
+</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>
+개발자가 실제로 처리하거나 보유하는 개인정보에 관한 권리
+행사는 제8조에 명시된 개발자 연락처를 이용하시기 바랍니다.
+</p>
+
+<p>
+제3자가 독립적으로 관리하는 정보에 대해서는 해당 제공업체의
+개인정보 보호 요청 절차를 이용할 수도 있습니다.
+</p>
+</section>
+
+<section id="ko-4">
+<h2>4. 아동 개인정보 및 연령 관련 보호 조치</h2>
+
+<h3>4.1 앱의 이용 대상</h3>
+
+<p>
+본 앱은 일반적인 연봉 계산 및 급여 조건 비교를 위한
+유틸리티이며 만 13세 미만 또는 해당 지역 법령에서
+정의하는 아동을 주요 대상으로 설계되지 않았습니다.
+</p>
+
+<p>
+개발자는 아동에게 직접적인 개인정보 제출을 유도하거나
+아동의 개인정보를 의도적으로 수집하기 위한 서비스를
+운영하지 않습니다.
+</p>
+
+<p>
+실제 대상 이용자층, 콘텐츠 등급, 배포 지역 및 관계 법령에
+따라 추가적인 아동 개인정보 보호 요건이 적용될 수 있습니다.
+</p>
+
+<h3>4.2 Google Play Age Signals API</h3>
+
+<p>
+앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경 제공을
+위해 Google Play Age Signals API를 이용할 수 있습니다.
+</p>
+
+<p>
+Google Play를 통해 제공받는 연령대, 연령 관련 상태 및
+관련 신호는 해당 목적에 필요한 범위에서 기기 내부에서
+처리합니다.
+</p>
+
+<p>
+연령 신호의 제공 여부와 내용은 이용 지역, Google Play
+계정 상태, 플랫폼 설정 및 적용 법령에 따라 달라질 수
+있습니다.
+</p>
+
+<p>
+개발자는 연령 확인을 위해 이용자의 정확한 생년월일,
+주민등록번호, 정부 발급 신분증 또는 신분증 사진을
+직접 요구하지 않습니다.
+</p>
+
+<h3>4.3 연령 관련 보호 조치</h3>
+
+<p>
+앱은 관계 법령 및 Google Play 요구사항에서 허용하는 범위에서
+이용자가 만 18세 미만으로 확인되거나 필요한 연령 확인을
+완료할 수 없는 경우 다음 동작을 제한하도록 설계되었습니다.
+</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>
+연령 확인이 진행 중이거나 필요한 연령 신호를 받을 수 없는
+경우, 확인 오류가 발생한 경우 및 이용자가 필요한 연령
+확인을 나중으로 연기한 경우에도 필요한 보호 조치를
+유지하도록 설계되었습니다.
+</p>
+
+<p>
+별도의 성인 여부 자체 확인 절차가 지원되는 경우 관계
+법령 및 플랫폼 요구사항에서 허용하는 범위에서만 이용할
+수 있으며, 법적으로 요구되는 연령 검증 또는 보호자
+승인을 대체하지 않습니다.
+</p>
+
+<p>
+연령 확인이 요구되지 않는 이용 환경에서도 적용 법령,
+플랫폼 요구사항 및 앱의 보호 설정에 따라 필요한 보호
+조치를 적용합니다.
+</p>
+
+<p>
+이러한 제한은 앱 코드에서 직접 수행하는 광고 SDK 초기화,
+광고 요청 및 표시를 제한하기 위한 것입니다.
+SDK 자체 초기화 및 내부 네트워크 통신 여부는 실제 배포
+버전의 기술적 구성에 따라 달라질 수 있습니다.
+</p>
+
+<div class="notice">
+  <strong>광고 제한 시 기본 기능 유지</strong>
+  <p>
+    광고가 제공되지 않거나 제한되는 경우에도 관계 법령 및
+    플랫폼 이용 요건에서 허용하는 범위에서 다음 기능을
+    계속 이용할 수 있도록 설계되었습니다.
+  </p>
+  <ul>
+    <li>연봉 정보 입력</li>
+    <li>예상 실수령액 계산</li>
+    <li>연봉 및 급여 조건 비교</li>
+    <li>지원되는 비교 데이터 저장 및 관리</li>
+  </ul>
+</div>
+
+<h3>4.4 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals 정보 처리 원칙</strong>
+  <p>
+    개발자는 Google Play Age Signals API를 통해 제공받은
+    연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱
+    이용 환경 제공을 위한 목적으로만 처리하며,
+    그 밖의 목적으로 사용하지 않습니다.
+  </p>
+  <p>
+    연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준
+    또는 수익화 최적화 자료로 사용하지 않습니다.
+  </p>
+  <p>
+    연령 관련 보호 조치는 관계 법령 및 Google Play의 적용
+    가능한 요구사항에서 허용하는 범위에서만 수행합니다.
+  </p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤형 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 이용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 빈도, 배치 또는 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+</ul>
+
+<h3>4.5 연령 정보와 연봉 계산 기능의 분리</h3>
+
+<p>
+Google Play Age Signals API에서 제공되는 정보는 해당
+앱 이용 환경과 관련된 연령 신호입니다.
+개인의 실제 고용 상태, 경제적 능력, 세금 납부 조건
+또는 신용도를 나타내는 정보가 아닙니다.
+</p>
+
+<ul>
+  <li>연봉 및 실수령액을 이용하여 실제 이용자의 연령을 추정하지 않습니다.</li>
+  <li>연령 정보를 연봉 및 급여 비교 데이터와 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>Age Signals 정보를 급여, 세금 및 실수령액 계산 공식의 입력값으로 사용하지 않습니다.</li>
+  <li>연령 정보에 따라 연봉 비교 결과를 상업적으로 변경하거나 조작하지 않습니다.</li>
+  <li>연령 정보를 신용평가, 대출 심사 및 보험 심사에 사용하지 않습니다.</li>
+  <li>연령 정보를 채용 가능성, 근로 능력 및 고용 적합성 평가에 사용하지 않습니다.</li>
+  <li>성인 여부 확인을 법적 근로 자격, 계약 체결 능력 또는 금융상품 가입 자격의 증명으로 간주하지 않습니다.</li>
+</ul>
+
+<h3>4.6 부모 및 법정대리인의 권리</h3>
+
+<p>
+부모 또는 법정대리인은 Android 및 Google Play에서
+지원하는 보호자 설정을 이용할 수 있습니다.
+</p>
+
+<p>
+아동의 개인정보가 부적절하게 처리되었다고 판단하는
+경우 제8조의 개발자 연락처를 통해 문의할 수 있습니다.
+개발자는 필요한 경우 적법한 권한 확인을 거쳐 관계
+법령에 따른 보호 및 삭제 조치를 검토합니다.
+</p>
+
+<p>
+Google Play 가족 정책이 적용되는 경우 광고 SDK,
+광고 콘텐츠, 개인정보 처리 및 보호자 관련 요구사항을
+별도로 충족해야 합니다.
+연령 관련 보호 조치만으로 모든 가족 정책 및 콘텐츠
+등급 요건이 충족되는 것은 아닙니다.
+</p>
+
+<p>
+관련 자료:
+<a href="https://developer.android.com/google/play/age-signals/overview"
+   target="_blank" rel="noopener noreferrer">
+  Google Play Age Signals API 공식 문서
+</a>
+</p>
+</section>
+
+<section id="ko-5">
+<h2>5. 계산 결과 및 책임 범위</h2>
+
+<h3>5.1 앱의 제공 목적</h3>
+
+<p>
+본 앱은 연봉 비교, 예상 실수령액 계산 및 급여 조건
+검토를 위한 일반적인 참고 도구입니다.
+</p>
+
+<p>본 앱은 다음과 같은 전문 서비스를 제공하지 않습니다.</p>
+
+<ul>
+  <li>공식적인 급여 지급 및 급여 정산 서비스</li>
+  <li>급여명세서의 법적 인증</li>
+  <li>세금 신고 및 세무 대행</li>
+  <li>금융상품 판매 및 투자 중개</li>
+  <li>대출 심사 및 신용평가</li>
+  <li>채용 중개 및 고용계약 체결</li>
+  <li>전문적인 재정·법률·세무 자문</li>
+</ul>
+
+<h3>5.2 실수령액 계산의 한계</h3>
+
+<p>
+앱에서 제공하는 연봉 및 실수령액 계산 결과는
+이용자가 입력한 정보와 앱에 적용된 계산 기준을
+바탕으로 산출되는 추정값입니다.
+</p>
+
+<p>
+실제 급여와 예상 실수령액은 다음과 같은 요인에 따라
+달라질 수 있습니다.
+</p>
+
+<ul>
+  <li>적용되는 국가 및 지역의 세금 제도</li>
+  <li>적용 연도의 세율 및 공제 기준</li>
+  <li>소득세 및 지방세 관련 조건</li>
+  <li>사회보험 가입 조건 및 보험료</li>
+  <li>비과세 소득 및 각종 수당</li>
+  <li>부양가족 및 개인별 공제 조건</li>
+  <li>상여금, 성과급 및 기타 급여 지급 방식</li>
+  <li>퇴직금 포함 여부 및 근로계약 조건</li>
+  <li>회사별 급여 정책 및 공제 방식</li>
+  <li>연말정산 및 추가적인 세금 정산</li>
+  <li>계산 과정의 반올림 및 절사 방식</li>
+</ul>
+
+<p>
+위 항목은 실제 급여에 영향을 줄 수 있는 일반적인
+요인을 설명하기 위한 것이며, 앱이 모든 항목을 입력받거나
+모든 계산 방식을 지원한다는 의미는 아닙니다.
+</p>
+
+<p>
+세법, 사회보험 제도 및 관련 기준은 변경될 수 있으며
+앱의 계산 기준이 모든 변경사항을 즉시 반영하거나
+모든 개인의 급여 조건을 완전하게 반영한다고 보장하지
+않습니다.
+</p>
+
+<h3>5.3 연봉 비교 및 이직 관련 안내</h3>
+
+<p>
+앱에서 표시되는 연봉 차이 및 실수령액 차이는
+입력된 급여 조건에 따른 계산 결과입니다.
+이직 또는 근로계약 변경에 따른 전체적인 경제적 이익을
+보장하는 정보가 아닙니다.
+</p>
+
+<p>
+실제 이직 및 연봉협상 과정에서는 다음 사항을 별도로
+검토해야 할 수 있습니다.
+</p>
+
+<ul>
+  <li>기본급 및 성과급 지급 조건</li>
+  <li>복리후생 및 각종 수당</li>
+  <li>퇴직금 및 퇴직연금 조건</li>
+  <li>근로시간 및 초과근무 조건</li>
+  <li>고용 안정성 및 계약 기간</li>
+  <li>통근 비용 및 기타 생활비 변화</li>
+  <li>세금 및 사회보험 부담의 변화</li>
+</ul>
+
+<p>
+앱의 계산 결과만으로 특정 직장, 고용 조건 또는
+이직 제안이 반드시 유리하다고 판단해서는 안 됩니다.
+</p>
+
+<h3>5.4 실제 급여 및 공식 자료 확인</h3>
+
+<div class="warning">
+  <strong>중요한 의사결정 전 확인 사항</strong>
+  <p>
+    실제 급여액, 세금, 공제액 또는 고용계약 조건을
+    확인해야 하는 경우 회사의 공식 급여명세서,
+    근로계약서, 세무 당국 및 관련 기관의 공식 자료를
+    확인하시기 바랍니다.
+  </p>
+  <p>
+    전문적인 재정·세무·법률 판단이 필요한 경우
+    적절한 자격을 갖춘 전문가의 도움을 받으시기 바랍니다.
+  </p>
+</div>
+
+<p>
+본 앱의 계산 결과는 소득 증명서, 재직증명서,
+공식 급여명세서, 세금 납부 증명 또는 금융기관 제출용
+증빙 자료를 대체하지 않습니다.
+</p>
+
+<h3>5.5 실제 금융거래 및 고용 서비스 미제공</h3>
+
+<p>
+본 앱은 연봉 및 실수령액 비교를 위한 계산 유틸리티이며
+이용자를 대신하여 급여를 지급하거나 송금, 투자 거래,
+금융상품 가입 또는 근로계약을 체결하는 서비스가 아닙니다.
+</p>
+
+<p>
+개발자는 이용자의 실제 은행계좌, 증권계좌 또는
+회사 인사시스템에 연결하여 연봉 정보를 수집하는
+서비스를 제공하지 않습니다.
+</p>
+
+<h3>5.6 서비스 제공 및 책임 범위</h3>
+
+<p>
+개발자는 안정적인 앱 제공을 위해 합리적인 노력을
+기울이나 모든 기기에서 오류 없이 동작하거나 모든
+계산 결과가 실제 급여와 일치한다고 보장하지 않습니다.
+</p>
+
+<p>
+다음과 같은 상황은 앱 이용 또는 계산 결과에 영향을
+줄 수 있습니다.
+</p>
+
+<ul>
+  <li>이용자가 입력한 정보의 오류</li>
+  <li>세율 및 공제 기준 변경</li>
+  <li>계산 공식 및 지원되는 기능의 한계</li>
+  <li>회사별 급여 및 근로계약 조건 차이</li>
+  <li>기기 오류 및 운영체제 제한</li>
+  <li>데이터 손실 및 앱 이용 중단</li>
+  <li>제3자 광고 및 외부 서비스 관련 문제</li>
+</ul>
+
+<p>
+앱의 계산 결과를 이용한 이직, 연봉협상, 투자,
+계약 및 기타 의사결정에 관한 책임은 적용 법령과
+구체적인 발생 원인에 따라 판단됩니다.
+</p>
+
+<p>
+본 개인정보처리방침은 관계 법령상 제한하거나 배제할
+수 없는 개발자의 책임, 개인정보 보호 의무, 소비자 보호
+및 이용자의 권리를 제한하거나 배제하지 않습니다.
+</p>
+</section>
+
+<section id="ko-6">
+<h2>6. 저작권 및 사용자 데이터</h2>
+
+<h3>6.1 앱의 지식재산권</h3>
+
+<p>
+앱의 독창적인 프로그램 코드, 사용자 인터페이스,
+디자인, 문구, 아이콘 및 개발자가 직접 제작한 콘텐츠에
+관한 권리는 JCraft Studio 또는 정당한 권리자에게
+귀속됩니다.
+</p>
+
+<p>
+관계 법령 또는 해당 라이선스에서 허용하는 경우를
+제외하고 개발자의 독창적인 콘텐츠를 무단 복제하거나
+배포하는 행위를 금지합니다.
+</p>
+
+<h3>6.2 사용자 데이터의 권리</h3>
+
+<p>
+개발자는 이용자가 입력하거나 생성한 연봉 정보,
+실수령액 계산 결과 및 연봉 비교 기록 자체에 대한
+소유권을 주장하지 않습니다.
+</p>
+
+<p>
+다른 사람의 연봉이나 회사 내부 급여 자료를 입력하는
+경우 이용자는 해당 정보에 대한 적법한 이용 권한을
+확보해야 합니다.
+</p>
+
+<p>
+타인의 개인정보 또는 회사 기밀정보를 무단으로
+수집하거나 공개하는 목적으로 앱을 사용해서는 안 됩니다.
+</p>
+
+<h3>6.3 공개 정보 및 제3자 상표</h3>
+
+<p>
+개발자는 일반적인 수학 공식, 공개된 세율,
+법령에 규정된 공제 기준 및 일반적인 급여 계산 원리
+자체에 대한 독점적인 소유권을 주장하지 않습니다.
+</p>
+
+<p>
+앱에서 언급되는 제3자의 상표, 명칭 및 서비스 관련
+권리는 각 정당한 권리자에게 귀속됩니다.
+</p>
+
+<p>
+별도의 명시가 없는 한 본 앱은 정부기관, 세무 당국,
+사회보험기관, 금융기관, 채용업체 또는 특정 기업과
+공식적으로 제휴하거나 인증받은 서비스가 아닙니다.
+</p>
+</section>
+
+<section id="ko-7">
+<h2>7. 개인정보처리방침 변경</h2>
+
+<p>
+본 개인정보처리방침은 다음 사항의 변경을 반영하기
+위해 개정될 수 있습니다.
+</p>
+
+<ul>
+  <li>연봉 및 실수령액 계산 기능</li>
+  <li>연봉 비교 및 로컬 데이터 관리 기능</li>
+  <li>데이터 보관 및 삭제 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리 방식</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>기기 권한 및 제3자 서비스 구성</li>
+  <li>관계 법령 및 Google Play 정책</li>
+</ul>
+
+<p>
+개정된 개인정보처리방침은 본 페이지에 게시하며
+최종 수정일을 갱신합니다.
+필요한 경우 앱 또는 Google Play 등록정보를 통해
+변경사항을 안내할 수 있습니다.
+</p>
+
+<p>
+관계 법령에서 요구하는 경우 중요한 변경사항에 대한
+별도의 안내 또는 동의 절차를 제공합니다.
+앱을 계속 이용한다는 사실만으로 관계 법령상 별도로
+요구되는 개인정보 처리 동의가 충족되는 것은 아닙니다.
+</p>
+
+<p>
+Google Play 데이터 보안 공개 내용은 실제 앱의 개인정보
+처리 방식, 권한 및 SDK 구성과 일치하도록 검토하고
+갱신합니다.
+</p>
+
+<h3>7.1 개인정보처리방침 웹페이지</h3>
+
+<p>
+본 웹페이지는 브라우저 언어 설정 및 URL 언어 선택값을
+이용하여 한국어 또는 영어 개인정보처리방침을 표시합니다.
+</p>
+
+<p>
+본 HTML 자체에는 광고 스크립트, 방문자 추적용 분석
+스크립트, 추적용 쿠키 또는 브라우저 로컬 저장소를
+사용하는 코드가 포함되어 있지 않습니다.
+</p>
+
+<p>
+호스팅 서비스는 웹페이지 제공 및 보안을 위해 IP 주소,
+접속 시각 및 기술적 요청 정보를 독립적으로 처리할 수
+있습니다.
+</p>
+
+<h3>7.2 적용 법령 및 언어</h3>
+
+<p>
+본 개인정보처리방침은 대한민국의 관련 법령을 기본으로
+해석하며 앱이 제공되는 국가 및 이용자의 거주 지역에서
+강제적으로 적용되는 개인정보 보호법과 소비자 보호법이
+적용될 수 있습니다.
+</p>
+
+<p>
+본 개인정보처리방침은 한국어와 영어로 제공되며
+두 언어 버전은 동일한 정보 처리 방식을 설명하기 위한
+것입니다. 언어의 차이가 이용자의 법적 권리를
+제한하지 않습니다.
+</p>
+
+<div class="service-box">
+  <strong>개정 내용</strong>
+  <p>시행일: 본 개정 방침 게시일 기준</p>
+  <p><strong>최종 수정일: 2026년 12월 14일</strong></p>
+  <p>
+    본 개정에서는 Unity LevelPlay 및 Meta Audience Network
+    광고 구성으로의 전환 기준, Google Play Age Signals API,
+    연봉 및 경제적 정보 보호, 개인정보 국외 처리,
+    데이터 삭제 및 이용자 권리, 연봉 및 실수령액 계산의
+    한계를 반영했습니다.
+  </p>
+</div>
+</section>
+
+<section id="ko-8">
+<h2>8. 개발자 정보 및 문의</h2>
+
+<div class="service-box">
+  <p><strong>개발자:</strong> JCraft Studio</p>
+  <p><strong>앱명:</strong> 연봉 실수령 비교기 – 이직·연봉협상 필수</p>
+  <p><strong>영문명:</strong> Net Salary Compare – Offer</p>
+  <p><strong>플랫폼:</strong> Google Play (Android)</p>
+  <p>
+    추가 개발자 정보는 Google Play 스토어의 해당 앱
+    공식 등록정보를 참고하시기 바랍니다.
+  </p>
+</div>
+
+<p>
+개인정보 처리, 데이터 삭제, 이용자 권리 행사,
+계산 오류 및 앱 이용 관련 문의는 위 이메일을 통해
+제출할 수 있습니다.
+</p>
+
+<p>
+이용자가 문의 과정에서 자발적으로 제공하는 이메일 주소,
+문의 내용 및 첨부파일은 문의 대응과 관계 법령상 의무
+이행에 필요한 범위와 기간 동안 처리될 수 있습니다.
+</p>
+
+<p>
+문의 과정에서 제공된 연봉 정보, 급여 관련 자료,
+개인정보 및 첨부파일을 광고 타기팅, 상업적 프로파일링
+또는 AI 모델 학습에 사용하지 않습니다.
+</p>
+
+<p>
+문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는
+법령상 보존 의무가 있는 경우를 제외하고 적절하게
+삭제합니다.
+</p>
+
+<div class="warning">
+  <strong>문의 시 개인정보 보호</strong>
+  <p>
+    계산 오류를 문의하는 경우 앱 버전, Android 버전,
+    기기 모델, 계산 조건 및 오류 내용을 제공하면
+    문제 확인에 도움이 될 수 있습니다.
+  </p>
+  <p>
+    실제 급여명세서, 근로계약서, 주민등록번호,
+    은행계좌 정보 및 회사 기밀자료를 불필요하게
+    전송하지 마시기 바랍니다.
+  </p>
+  <p>
+    가능한 경우 가상의 연봉 정보로 오류를 재현하거나
+    개인정보 및 회사 정보가 제거된 화면 캡처를
+    이용하시기 바랍니다.
+  </p>
+  <p>
+    개발자 문의 연락처는 전문적인 재정·세무·법률
+    상담을 제공하는 연락처가 아닙니다.
+  </p>
+</div>
+
+<a class="top-link" href="#top">페이지 위로 이동</a>
+</section>
+
+</article>
+
+<!-- ===================================== -->
+<!-- ENGLISH PRIVACY POLICY                -->
+<!-- ===================================== -->
+
+<article class="card" id="en" lang="en">
+
+<h2>Privacy Summary</h2>
+
+<p>
+This Privacy Policy applies to the mobile application
+<strong>Net Salary Compare – Offer</strong> (the "App"),
+developed and operated by JCraft Studio
+(the "Developer," "we," "us," or "our").
+</p>
+
+<p>
+The App is a general calculation and comparison utility
+that allows users to estimate take-home pay and compare
+salary conditions using information entered by users.
+</p>
+
+<div class="notice">
+  <strong>Privacy Protection Principles</strong>
+  <ul>
+    <li>No separate account registration or login is required.</li>
+    <li>Salary and take-home pay calculations are performed locally on users' devices.</li>
+    <li>Salary comparison data is not automatically transmitted to Developer-operated servers.</li>
+    <li>Salary and income-related information is not used for advertising targeting.</li>
+    <li>User salary information is not used for AI model training.</li>
+    <li>The intended current advertising configuration uses Meta Audience Network as its sole advertising network through Unity LevelPlay.</li>
+    <li>Banner and interstitial advertisements are used. Rewarded advertisements are not provided.</li>
+    <li>Interstitial advertisements are designed to have a minimum three-minute display interval.</li>
+    <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+  </ul>
+</div>
+
+<div class="warning">
+  <strong>Salary and Take-Home Pay Calculation Notice</strong>
+  <p>
+    Calculation results are estimates based on user-entered
+    information and calculation criteria implemented in the App.
+    Results may differ from actual payslips, tax records,
+    or official payroll calculations.
+  </p>
+  <p>
+    Verify actual employment contract terms and official
+    information before making important career changes,
+    salary negotiations, employment, or financial decisions.
+  </p>
+</div>
+
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#en-1">Information Collection and Processing</a></li>
+    <li><a href="#en-2">Advertising and Third-Party Services</a></li>
+    <li><a href="#en-3">Data Storage and User Rights</a></li>
+    <li><a href="#en-4">Children's Privacy and Age Safeguards</a></li>
+    <li><a href="#en-5">Calculation Results and Liability</a></li>
+    <li><a href="#en-6">Copyright and User Data</a></li>
+    <li><a href="#en-7">Changes to This Privacy Policy</a></li>
+    <li><a href="#en-8">Developer Information and Contact</a></li>
+  </ol>
+</nav>
+
+<section id="en-1">
+<h2>1. Information Collection and Processing</h2>
+
+<h3>1.1 Information Not Directly Required</h3>
+
+<p>
+The App does not provide separate account registration or
+login functionality. Users are not required to directly
+provide the following information to the Developer for
+core salary comparison and take-home pay calculations:
+</p>
+
+<ul>
+  <li>Legal names.</li>
+  <li>Email addresses or telephone numbers.</li>
+  <li>Residential addresses or precise GPS location.</li>
+  <li>Government identification numbers or identity documents.</li>
+  <li>Bank account or payment card information.</li>
+  <li>Online banking or financial institution login credentials.</li>
+  <li>Employer human resources system login credentials.</li>
+  <li>Contact lists or call logs.</li>
+</ul>
+
+<p>
+Salary information entered by users may constitute personal
+information relating to their income and economic circumstances.
+The App is designed to process such information locally for
+requested calculations and comparisons rather than collect
+it on separate Developer-operated servers.
+</p>
+
+<h3>1.2 Information That May Be Processed</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Information processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>User-entered annual salary</td>
+  <td>Estimating take-home pay</td>
+  <td>Local processing</td>
+</tr>
+<tr>
+  <td>Salary comparison information</td>
+  <td>Comparing compensation conditions</td>
+  <td>Local processing and storage</td>
+</tr>
+<tr>
+  <td>Supported tax and deduction conditions</td>
+  <td>Calculating estimated take-home pay</td>
+  <td>Local processing</td>
+</tr>
+<tr>
+  <td>Estimated net salary and comparison results</td>
+  <td>Providing calculation results</td>
+  <td>Local processing</td>
+</tr>
+<tr>
+  <td>Saved salary comparison data</td>
+  <td>Providing usability features</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Supported App preferences</td>
+  <td>Maintaining user settings</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Advertising display times and state</td>
+  <td>Advertising frequency management</td>
+  <td>Necessary local processing</td>
+</tr>
+<tr>
+  <td>Advertising-related technical information</td>
+  <td>Advertising and measurement</td>
+  <td>Relevant advertising services</td>
+</tr>
+<tr>
+  <td>Age-related information</td>
+  <td>Legal compliance and age safeguards</td>
+  <td>Necessary local processing</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Actual processing and storage may vary depending on the
+installed App version and functionality used.
+</p>
+
+<h3>1.3 Protection of Salary and Economic Information</h3>
+
+<p>
+Salary amounts, estimated take-home pay, compensation
+conditions, and salary comparison results may relate
+to an individual's income, employment circumstances,
+and economic situation.
+</p>
+
+<div class="notice">
+  <strong>Salary and Economic Information Protection Principles</strong>
+  <ul>
+    <li>No automatic upload of individual salary information to Developer-operated servers.</li>
+    <li>No separate online database for collecting individual users' salary information.</li>
+    <li>No direct provision of salary or take-home pay information to advertising SDKs.</li>
+    <li>No personalized advertisement selection based on salary levels.</li>
+    <li>No commercial assessment of individual income levels or economic circumstances.</li>
+    <li>No commercial inference of creditworthiness, loan eligibility, or financial product eligibility.</li>
+    <li>No commercial analysis of job-change intentions, employment status, or salary negotiation preferences.</li>
+    <li>No sale of user records to financial institutions, insurance companies, recruitment agencies, or data brokers.</li>
+    <li>No AI model training using user-entered salary information or comparison records.</li>
+  </ul>
+</div>
+
+<p>
+Salary comparison and calculation functionality is requested
+directly by users. Such functionality is distinct from
+external collection or commercial assessment of users'
+economic circumstances by the Developer.
+</p>
+
+<h3>1.4 Purposes of Processing</h3>
+
+<ul>
+  <li>Processing salary information entered by users.</li>
+  <li>Estimating taxes, deductions, and take-home pay.</li>
+  <li>Comparing salary and compensation conditions.</li>
+  <li>Saving and displaying supported comparison data.</li>
+  <li>Maintaining supported App preferences.</li>
+  <li>Providing banner and interstitial advertisements.</li>
+  <li>Ordinary advertising performance measurement and frequency management.</li>
+  <li>Diagnosing technical errors and maintaining service reliability.</li>
+  <li>Preventing invalid traffic and fraud.</li>
+  <li>Responding to user inquiries and complying with legal obligations.</li>
+</ul>
+
+<p>
+Salary information, advertising-related technical information,
+and age-related information are processed for distinct purposes.
+Google Play Age Signals information is processed solely for
+the limited purposes described in Section 4.
+</p>
+</section>
+
+<section id="en-2">
+<h2>2. Advertising and Third-Party Services</h2>
+
+<h3>2.1 Current Advertising Configuration</h3>
+
+<p>
+The App is designed to use Unity LevelPlay and Meta Audience
+Network to support free service operation and ongoing maintenance.
+</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>
+    An advertising mediation platform supporting advertisement
+    requests, advertising management, ordinary performance
+    measurement, and fraud prevention.
+  </p>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity Game Player and App User Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+           target="_blank" rel="noopener noreferrer">
+      Unity Privacy FAQ</a></li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>
+    The sole advertising delivery network in the intended
+    current configuration, supporting advertisement delivery,
+    performance measurement, security, and fraud prevention.
+  </p>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/"
+           target="_blank" rel="noopener noreferrer">
+      Meta Privacy Policy</a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/"
+           target="_blank" rel="noopener noreferrer">
+      Meta Audience Network</a></li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Google Play and Android</strong>
+  <p>
+    App distribution, necessary platform functionality,
+    and applicable age-related safeguards.
+  </p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+      Google Privacy Policy</a></li>
+    <li><a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank" rel="noopener noreferrer">
+      Google Play Age Signals API Documentation</a></li>
+  </ul>
+</div>
+
+<p>
+Google AdMob, Google Mobile Ads SDK, Unity Ads,
+ironSource Ads, Unity AdQuality, AppLovin, and Pangle
+are not part of the intended current advertising
+delivery configuration.
+</p>
+
+<h3>2.2 Advertising Formats</h3>
+
+<p>The current advertising configuration uses:</p>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>The current configuration does not provide:</p>
+
+<ul>
+  <li>Rewarded advertisements.</li>
+  <li>Rewarded feature unlocks.</li>
+  <li>Temporary advertising exemptions obtained through advertisement viewing.</li>
+  <li>Advertisement viewing specifically intended to support the Developer.</li>
+  <li>Interstitial advertisements triggered by App exit.</li>
+</ul>
+
+<p>
+The intended current configuration does not include
+separate cross-promotional features for the Developer's
+other applications or web utilities.
+</p>
+
+<h3>2.3 Interstitial Advertising Interval</h3>
+
+<div class="notice">
+  <strong>Minimum Interstitial Advertising Interval</strong>
+  <ul>
+    <li>Minimum interval: three minutes (180 seconds).</li>
+    <li>Reference time: actual display time of the preceding interstitial advertisement.</li>
+    <li>The interval is designed to continue elapsing while the App is closed or unused.</li>
+    <li>Restarting the App is designed not to reset the remaining interval.</li>
+    <li>Failed advertisement displays are distinguished from successful displays.</li>
+    <li>Expiration of the interval does not automatically trigger or guarantee an advertisement.</li>
+  </ul>
+</div>
+
+<p>
+Interstitial advertisements may appear at natural functional
+transitions when applicable display conditions are satisfied.
+Advertising presentation is intended to avoid unnecessary
+interference with salary input and calculation results.
+</p>
+
+<p>
+Advertisement viewing, advertisement clicks, and advertising
+revenue information are not used as criteria for changing
+salary amounts, deductions, estimated take-home pay,
+or comparison results.
+</p>
+
+<h3>2.4 Advertising-Related Information</h3>
+
+<p>
+Unity LevelPlay, Meta Audience Network, and associated
+advertising technology providers may process information
+such as:
+</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Advertising information processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Identifiers</td>
+  <td>Android Advertising ID and permitted device identifiers</td>
+  <td>Advertising and measurement</td>
+</tr>
+<tr>
+  <td>Network information</td>
+  <td>IP address and connectivity</td>
+  <td>Advertising and security</td>
+</tr>
+<tr>
+  <td>Approximate location</td>
+  <td>General region inferred from IP address</td>
+  <td>Service operation</td>
+</tr>
+<tr>
+  <td>Device information</td>
+  <td>Model, manufacturer, operating system, and language</td>
+  <td>Compatibility and operations</td>
+</tr>
+<tr>
+  <td>App information</td>
+  <td>App identifiers, versions, and SDK information</td>
+  <td>Advertising operations</td>
+</tr>
+<tr>
+  <td>Advertising interactions</td>
+  <td>Requests, impressions, and clicks</td>
+  <td>Performance measurement</td>
+</tr>
+<tr>
+  <td>Technical usage</td>
+  <td>SDK-related events and App activity</td>
+  <td>Service operation</td>
+</tr>
+<tr>
+  <td>Diagnostics</td>
+  <td>Errors, crashes, and performance information</td>
+  <td>Service reliability</td>
+</tr>
+<tr>
+  <td>Security information</td>
+  <td>Invalid traffic and fraud-related signals</td>
+  <td>Fraud prevention</td>
+</tr>
+<tr>
+  <td>Privacy choices</td>
+  <td>Consent and restriction status, where applicable</td>
+  <td>Respecting user choices</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Actual processing may vary according to SDK versions,
+advertising service configurations, geographic regions,
+device settings, privacy choices, and applicable laws.
+</p>
+
+<p>
+Advertising identifiers, IP addresses, and other device
+identifiers may constitute personal information under
+applicable laws even if they do not contain a user's name.
+</p>
+
+<h3>2.5 Separation of Salary Information from Advertising</h3>
+
+<div class="notice">
+  <strong>Information Not Directly Provided to Advertising SDKs</strong>
+  <ul>
+    <li>Current salary amounts entered by users.</li>
+    <li>Comparison salaries and proposed compensation conditions.</li>
+    <li>Estimated take-home pay and salary differences.</li>
+    <li>Supported tax and deduction calculation conditions.</li>
+    <li>Individual salary comparison records and calculation results.</li>
+    <li>Information relating to individual income and economic circumstances.</li>
+    <li>Google Play Age Signals information and age confirmation status.</li>
+  </ul>
+  <p>
+    The Developer does not use such information for advertising
+    targeting, marketing, user tracking, commercial profiling,
+    or AI model training.
+  </p>
+</div>
+
+<p>
+The Developer may review ordinary aggregated advertising
+performance and revenue reports without combining them
+with individual salary amounts, take-home pay, compensation
+comparison results, or user age information.
+</p>
+
+<p>
+However, technical information such as App identifiers
+processed by advertising services may reveal that a salary
+calculation application is being used. This is distinct from
+directly providing individual users' actual salary information
+or economic circumstances to advertising services.
+</p>
+
+<h3>2.6 Advertising Personalization and User Choices</h3>
+
+<p>
+Advertising services may provide personalized or
+non-personalized advertisements depending on geographic
+regions, device settings, service configurations,
+privacy choices, and applicable laws.
+</p>
+
+<p>
+Users may manage supported advertising identifier reset,
+deletion, and advertising privacy settings through Android.
+</p>
+
+<p>
+Additional privacy choice mechanisms may be used where
+available through the App or advertising service providers.
+Restricting personalized advertising or deleting an
+advertising identifier does not necessarily stop all
+advertisements or all technical information processing.
+</p>
+
+<p>
+Where applicable laws require prior consent, withdrawal,
+opt-out, or processing restriction mechanisms, those
+requirements and user choices must be respected.
+</p>
+
+<p>
+Installing or using the App, reading this Privacy Policy,
+or confirming adult status does not itself satisfy
+separately required advertising-related privacy consent
+procedures.
+</p>
+
+<h3>2.7 Core Functionality During Advertising Restrictions</h3>
+
+<p>
+Supported core functionality, including salary input,
+take-home pay calculations, and salary comparisons, is
+designed to remain available when advertisements are
+unavailable, advertising requests fail, or advertising
+is restricted by age-related safeguards.
+</p>
+
+<p>
+This remains subject to applicable laws and platform
+eligibility requirements.
+</p>
+
+<h3>2.8 Previous App Versions</h3>
+
+<p>
+Previous App versions may have used Google AdMob and
+Google Mobile Ads SDK to provide advertisements.
+Users continuing to use earlier releases may remain subject
+to the data processing practices of advertising services
+included in those releases.
+</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy"
+         target="_blank" rel="noopener noreferrer">
+    Google Privacy Policy</a></li>
+  <li><a href="https://policies.google.com/technologies/ads"
+         target="_blank" rel="noopener noreferrer">
+    Google Advertising Privacy Information</a></li>
+</ul>
+
+<h3>2.9 Sharing and Disclosure</h3>
+
+<p>
+The Developer does not sell or rent salary information,
+take-home pay calculation results, or salary comparison
+data entered by users. Such information is not directly
+provided to advertisers, financial institutions, insurance
+companies, employers, recruitment agencies, or other
+external businesses for commercial purposes.
+</p>
+
+<p>
+Information may be processed or disclosed in the following
+circumstances, subject to applicable laws:
+</p>
+
+<ul>
+  <li>When advertising and platform services process technical information described in this Policy.</li>
+  <li>When users voluntarily contact the Developer or provide supporting information.</li>
+  <li>When users independently provide screenshots or information to external services.</li>
+  <li>When disclosure of information actually held by the Developer is required by law or valid legal process.</li>
+  <li>When lawful processing is necessary to address security incidents or legal disputes.</li>
+</ul>
+
+<p>
+In certain jurisdictions, disclosure of advertising
+identifiers may constitute sale, sharing, or targeted
+advertising under applicable privacy laws.
+Relevant opt-out rights may apply.
+</p>
+
+<p>
+Google Play Age Signals information is subject to the
+separate purpose and disclosure restrictions described
+in Section 4.
+</p>
+
+<h3>2.10 International Data Processing</h3>
+
+<p>
+Unity, Meta, Google, and associated global service providers
+may process or retain technical information outside users'
+countries or regions for advertising, App distribution,
+service operation, and security.
+</p>
+
+<p>Such information may include:</p>
+
+<ul>
+  <li>Advertising identifiers and permitted device identifiers.</li>
+  <li>IP addresses and general connection region information.</li>
+  <li>Device and operating-system information.</li>
+  <li>App identifiers and version information.</li>
+  <li>Advertising requests, impressions, and clicks.</li>
+  <li>Errors and technical diagnostic information.</li>
+</ul>
+
+<p>
+Specific processing countries, transfer arrangements,
+retention periods, and safeguards depend on actual
+service configurations and provider privacy resources.
+</p>
+
+<p>
+The Developer does not internationally transmit user
+salary comparison data or Google Play Age Signals
+information for storage on its own servers.
+</p>
+
+<p>
+When users independently use external services or Android
+system backup functionality, those providers may process
+information internationally.
+</p>
+
+<p>
+Where applicable laws require specific international transfer
+notices, consent, or safeguards, those requirements apply.
+</p>
+
+<h3>2.11 Device Permissions and System Capabilities</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Device permissions and purposes">
+<table>
+<thead>
+<tr>
+  <th scope="col">Permission or Capability</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Internet access</td>
+  <td>Advertising and necessary platform communications.</td>
+</tr>
+<tr>
+  <td>Network state</td>
+  <td>Checking network connectivity.</td>
+</tr>
+<tr>
+  <td>Advertising ID</td>
+  <td>Permitted advertising delivery and measurement.</td>
+</tr>
+<tr>
+  <td>App-specific storage</td>
+  <td>Storing salary comparison data and preferences.</td>
+</tr>
+<tr>
+  <td>Google Play platform functionality</td>
+  <td>App distribution and applicable age safeguards.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+These are examples of permissions and capabilities that
+may be used. Actual inclusion depends on the installed
+App version, Android version, and SDK configuration.
+</p>
+
+<p>
+Core salary calculation functionality does not require
+access to contacts, call logs, cameras, microphones,
+or precise GPS location.
+</p>
+
+<h3>2.12 External Services and Advertisement Links</h3>
+
+<p>
+Advertisements and privacy resources may open external
+websites or applications. Independent external services
+are governed by their respective privacy policies,
+terms, and security practices.
+</p>
+
+<p>
+Financial products, loans, insurance, investments,
+recruitment information, job-change services, or other
+products displayed in external advertisements do not
+represent the Developer's official recommendations,
+safety certifications, or official affiliations.
+</p>
+
+<p>
+The Developer's lack of direct control over independent
+external processing does not exclude applicable
+legal privacy obligations.
+</p>
+</section>
+
+<section id="en-3">
+<h2>3. Data Storage and User Rights</h2>
+
+<h3>3.1 Local Data Storage</h3>
+
+<p>
+Salary comparison information entered or saved by users
+and supported App preferences are stored locally
+on users' devices.
+</p>
+
+<p>
+Core salary calculation and comparison functionality
+is designed to operate without separate Developer-operated
+servers or connections to financial institutions.
+Advertising and necessary Google Play platform functionality
+may require Internet connectivity.
+</p>
+
+<p>
+The Developer does not remotely access or modify salary
+comparison information stored exclusively on users' devices.
+</p>
+
+<h3>3.2 Data Retention</h3>
+
+<p>
+Locally stored salary comparison data and preferences
+may remain on the device for as long as necessary
+to provide functionality or until deleted by users.
+</p>
+
+<p>
+The actual display time of the preceding interstitial
+advertisement and necessary frequency-control state
+may be stored locally.
+</p>
+
+<p>
+Age-related information is processed only within the
+scope and duration necessary for legal compliance
+and age-appropriate safeguards.
+</p>
+
+<h3>3.3 Data Deletion</h3>
+
+<p>Users may manage or delete App-related information through:</p>
+
+<ul>
+  <li>Supported in-app record and data deletion functionality.</li>
+  <li>Clearing App data or storage through Android settings.</li>
+  <li>Uninstalling the App.</li>
+  <li>Independently deleting saved screenshots and files.</li>
+</ul>
+
+<p>
+Clearing cache alone may not remove all salary comparison
+data or App preferences.
+</p>
+
+<p>
+Clearing App data or uninstalling the App generally removes
+data stored in App-specific storage. However, independently
+saved or shared information, screenshots, and backup copies
+may remain after the App is uninstalled.
+</p>
+
+<h3>3.4 Android Backups and Device Transfers</h3>
+
+<p>
+Some local information may be separately retained or
+restored through Android system backups, device transfers,
+and user backup settings. Actual backup scope depends
+on the App's backup configuration and device settings.
+</p>
+
+<p>
+The Developer does not guarantee the availability of separate
+online salary record synchronization or remote data recovery
+services.
+</p>
+
+<h3>3.5 Account and Third-Party Data Deletion</h3>
+
+<p>
+The App does not provide a separate Developer-operated
+account system. Accordingly, there is no independent App
+account requiring a separate deletion request.
+</p>
+
+<p>
+The Developer cannot remotely access, modify, restore,
+or delete salary records stored exclusively on users' devices.
+</p>
+
+<p>
+Retention periods and deletion procedures for information
+processed by Unity, Meta, Google, and other third-party
+services are governed by their respective privacy policies
+and applicable laws.
+</p>
+
+<p>
+Uninstalling the App does not automatically delete information
+previously processed or retained by third-party services.
+</p>
+
+<h3>3.6 Information Security</h3>
+
+<p>
+The Developer makes reasonable efforts to minimize
+unnecessary access to and processing of personal information
+and apply appropriate technical and organizational safeguards.
+</p>
+
+<p>
+No method of mobile-device operation, operating-system
+operation, Internet transmission, or electronic storage
+can guarantee absolute security.
+Local storage alone does not establish that separate data
+encryption has been applied.
+</p>
+
+<div class="warning">
+  <strong>Recommended Salary Information Protection Practices</strong>
+  <ul>
+    <li>Use device screen-lock functionality.</li>
+    <li>Keep the App and operating system updated.</li>
+    <li>Avoid entering unnecessary personal or confidential business information.</li>
+    <li>Avoid exposing salary comparison records on shared devices.</li>
+    <li>Review information contained in calculation results before sharing.</li>
+    <li>Delete comparison records that are no longer necessary.</li>
+  </ul>
+</div>
+
+<h3>3.7 User Privacy Rights</h3>
+
+<p>Depending on applicable privacy laws, users may have rights to:</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>
+Requests concerning personal information actually processed
+or held by the Developer may be submitted using the contact
+information described in Section 8.
+</p>
+
+<p>
+For information independently managed by third parties,
+users may also consult the respective providers'
+privacy request procedures.
+</p>
+</section>
+
+<section id="en-4">
+<h2>4. Children's Privacy and Age-Related Safeguards</h2>
+
+<h3>4.1 Intended App Users</h3>
+
+<p>
+The App is a general-purpose utility for salary calculations
+and compensation comparisons. It is not primarily directed
+toward children under 13 or children as otherwise defined
+by applicable local laws.
+</p>
+
+<p>
+The Developer does not operate a service intended to induce
+children to submit personal information directly or knowingly
+collect personal information from children.
+</p>
+
+<p>
+Additional child privacy requirements may apply depending
+on actual target audiences, content ratings, distribution
+regions, and applicable laws.
+</p>
+
+<h3>4.2 Google Play Age Signals API</h3>
+
+<p>
+The App may use Google Play Age Signals API to support
+legal compliance and age-appropriate App experiences.
+</p>
+
+<p>
+Age ranges, age-related status, and associated signals
+supplied through Google Play are processed locally to
+the extent necessary for those purposes.
+</p>
+
+<p>
+Signal availability and contents may vary according to
+geographic regions, Google Play account status, platform
+settings, and applicable laws.
+</p>
+
+<p>
+The Developer does not directly request users' exact dates
+of birth, government identification numbers, identity
+documents, or identity document photographs for
+age confirmation.
+</p>
+
+<h3>4.3 Age-Related Protective Measures</h3>
+
+<p>
+Within the scope permitted by applicable laws and Google Play
+requirements, the App is designed to restrict the following
+operations when a user is identified as under 18 or required
+age confirmation cannot be completed:
+</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>
+Necessary safeguards are designed to remain in effect while
+age confirmation is pending, when necessary age signals
+are unavailable, when a confirmation error occurs, or when
+required age confirmation is postponed by the user.
+</p>
+
+<p>
+Where separately supported, self-reported adult confirmation
+may be used only where legally and contractually permitted.
+It does not replace mandatory age verification or parental
+approval procedures.
+</p>
+
+<p>
+Where age confirmation is not required, applicable laws,
+platform requirements, and protective App settings continue
+to govern necessary safeguards.
+</p>
+
+<p>
+These restrictions concern application-initiated advertising
+SDK initialization, advertisement requests, and displays.
+Independent SDK initialization and internal network
+communications depend on the actual technical configuration
+of the relevant release.
+</p>
+
+<div class="notice">
+  <strong>Core Functionality During Advertising Restrictions</strong>
+  <p>
+    When advertisements are unavailable or restricted,
+    the following functionality is designed to remain
+    available, subject to applicable laws and platform
+    eligibility requirements:
+  </p>
+  <ul>
+    <li>Entering salary information.</li>
+    <li>Calculating estimated take-home pay.</li>
+    <li>Comparing salary and compensation conditions.</li>
+    <li>Saving and managing supported comparison data.</li>
+  </ul>
+</div>
+
+<h3>4.4 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals Processing Principles</strong>
+  <p>
+    The Developer processes age-related information received
+    through the Google Play Age Signals API solely for
+    compliance with applicable laws and the provision of
+    age-appropriate App experiences, and does not use such
+    information for any other purpose.
+  </p>
+  <p>
+    Age signals are not used as advertising service inputs,
+    advertising targeting criteria, or monetization
+    optimization data.
+  </p>
+  <p>
+    Age-related safeguards are applied only within the scope
+    permitted by applicable laws and relevant Google Play
+    requirements.
+  </p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, user tracking, or profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+  <li>No commercial optimization of advertising frequency, placement, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+</ul>
+
+<h3>4.5 Separation of Age Information from Salary Calculations</h3>
+
+<p>
+Age-related information supplied through Google Play Age
+Signals API relates to the relevant App usage environment.
+It does not establish individual employment status,
+economic capacity, tax conditions, or creditworthiness.
+</p>
+
+<ul>
+  <li>No estimation of actual user age from salary or take-home pay information.</li>
+  <li>No commercial analysis combining age information with salary or compensation comparison data.</li>
+  <li>No use of Age Signals information as an input to salary, tax, or take-home pay calculation formulas.</li>
+  <li>No commercial alteration or manipulation of salary comparison results based on age information.</li>
+  <li>No use of age information for credit assessment, loan evaluation, or insurance underwriting.</li>
+  <li>No use of age information to assess recruitment eligibility, working ability, or employment suitability.</li>
+  <li>No treatment of adult status confirmation as proof of legal employment eligibility, contractual capacity, or financial product eligibility.</li>
+</ul>
+
+<h3>4.6 Parents' and Legal Representatives' Rights</h3>
+
+<p>
+Parents and legal guardians may use supported Android
+and Google Play parental controls.
+</p>
+
+<p>
+Concerns regarding inappropriate processing of children's
+personal information may be submitted using the Developer
+contact information described in Section 8.
+Where necessary, the Developer may verify lawful authorization
+and review appropriate protective and deletion measures
+under applicable laws.
+</p>
+
+<p>
+Where Google Play Families requirements apply, relevant
+advertising SDK, advertisement content, privacy, and
+parental requirements must be satisfied separately.
+Age-related safeguards alone do not establish compliance
+with every Families or content rating requirement.
+</p>
+
+<p>
+Additional information:
+<a href="https://developer.android.com/google/play/age-signals/overview"
+   target="_blank" rel="noopener noreferrer">
+  Google Play Age Signals API Documentation
+</a>
+</p>
+</section>
+
+<section id="en-5">
+<h2>5. Calculation Results and Scope of Liability</h2>
+
+<h3>5.1 Nature of the App</h3>
+
+<p>
+The App is a general informational utility for salary
+comparisons, estimated take-home pay calculations,
+and compensation condition reviews.
+</p>
+
+<p>The App does not provide professional services such as:</p>
+
+<ul>
+  <li>Official payroll payment or payroll settlement services.</li>
+  <li>Legal certification of payslips.</li>
+  <li>Tax filing or professional tax representation.</li>
+  <li>Financial product sales or investment brokerage.</li>
+  <li>Loan underwriting or credit assessment.</li>
+  <li>Employment brokerage or execution of employment contracts.</li>
+  <li>Professional financial, legal, or tax advice.</li>
+</ul>
+
+<h3>5.2 Limitations of Take-Home Pay Calculations</h3>
+
+<p>
+Salary and take-home pay results displayed by the App
+are estimates calculated from user-entered information
+and calculation criteria implemented in the App.
+</p>
+
+<p>
+Actual salary and take-home pay may vary according
+to factors such as:
+</p>
+
+<ul>
+  <li>Applicable national and regional tax systems.</li>
+  <li>Tax rates and deduction criteria for the relevant year.</li>
+  <li>Income tax and local tax conditions.</li>
+  <li>Social insurance eligibility and contributions.</li>
+  <li>Tax-exempt income and allowances.</li>
+  <li>Dependents and individual deduction conditions.</li>
+  <li>Bonuses, incentives, and other compensation arrangements.</li>
+  <li>Severance pay arrangements and employment contract terms.</li>
+  <li>Employer-specific payroll policies and deductions.</li>
+  <li>Year-end tax adjustments and additional tax settlements.</li>
+  <li>Rounding and truncation methods used in calculations.</li>
+</ul>
+
+<p>
+These examples describe general factors that may affect
+actual compensation. They do not mean that the App collects
+every listed item or supports every possible calculation method.
+</p>
+
+<p>
+Tax laws, social insurance systems, and related criteria
+may change. The Developer does not guarantee that App
+calculation criteria immediately reflect every change
+or fully account for every individual's payroll circumstances.
+</p>
+
+<h3>5.3 Salary Comparison and Career Decisions</h3>
+
+<p>
+Salary differences and take-home pay differences displayed
+by the App are calculation results based on entered
+compensation conditions. They do not guarantee the overall
+economic benefits of changing jobs or employment contracts.
+</p>
+
+<p>
+Actual career changes and salary negotiations may require
+separate consideration of:
+</p>
+
+<ul>
+  <li>Base salary and incentive payment conditions.</li>
+  <li>Employee benefits and allowances.</li>
+  <li>Severance pay and retirement benefit arrangements.</li>
+  <li>Working hours and overtime conditions.</li>
+  <li>Employment stability and contract duration.</li>
+  <li>Commuting costs and other living expense changes.</li>
+  <li>Changes in taxes and social insurance contributions.</li>
+</ul>
+
+<p>
+Users should not rely solely on App calculations to determine
+that a particular employer, employment arrangement,
+or job offer is necessarily more favorable.
+</p>
+
+<h3>5.4 Verification of Actual Compensation and Official Information</h3>
+
+<div class="warning">
+  <strong>Verification Before Important Decisions</strong>
+  <p>
+    When actual salary amounts, taxes, deductions, or
+    employment contract conditions must be confirmed,
+    consult official employer payslips, employment contracts,
+    tax authorities, and relevant official resources.
+  </p>
+  <p>
+    Where professional financial, tax, or legal judgment
+    is required, consult an appropriately qualified professional.
+  </p>
+</div>
+
+<p>
+App calculation results do not replace official income
+certificates, employment certificates, payslips, tax payment
+certificates, or supporting documentation required by
+financial institutions.
+</p>
+
+<h3>5.5 No Actual Financial Transactions or Employment Services</h3>
+
+<p>
+The App is a calculation utility for comparing salaries
+and estimated take-home pay. It does not pay salaries,
+transfer funds, execute investment transactions, enroll
+users in financial products, or conclude employment
+contracts on behalf of users.
+</p>
+
+<p>
+The Developer does not provide a service that collects
+salary information by connecting to users' actual bank
+accounts, brokerage accounts, or employer human
+resources systems.
+</p>
+
+<h3>5.6 Availability and Scope of Liability</h3>
+
+<p>
+The Developer makes reasonable efforts to provide stable
+App operation but does not guarantee error-free operation
+on every device or that every calculation result will
+correspond to actual compensation.
+</p>
+
+<p>
+The following circumstances may affect App functionality
+or calculation results:
+</p>
+
+<ul>
+  <li>Incorrect information entered by users.</li>
+  <li>Changes in tax rates or deduction criteria.</li>
+  <li>Limitations of calculation formulas and supported features.</li>
+  <li>Differences in employer payroll and employment contract conditions.</li>
+  <li>Device errors and operating-system limitations.</li>
+  <li>Data loss or interruption of App functionality.</li>
+  <li>Issues involving third-party advertisements or external services.</li>
+</ul>
+
+<p>
+Responsibility for career changes, salary negotiations,
+investments, contracts, and other decisions made using
+App calculation results is determined according to
+applicable laws and the specific circumstances involved.
+</p>
+
+<p>
+Nothing in this Privacy Policy excludes or restricts
+liability, privacy obligations, consumer protections,
+or user rights that cannot lawfully be excluded
+or restricted.
+</p>
+</section>
+
+<section id="en-6">
+<h2>6. Copyright and User Data</h2>
+
+<h3>6.1 App Intellectual Property</h3>
+
+<p>
+Intellectual property rights relating to original App software,
+user interfaces, designs, text, icons, and independently
+created content belong to JCraft Studio or their respective
+lawful rights holders.
+</p>
+
+<p>
+Unauthorized copying or redistribution of original Developer
+content is prohibited except where permitted by applicable
+laws or relevant licenses.
+</p>
+
+<h3>6.2 Rights in User Data</h3>
+
+<p>
+The Developer does not claim ownership of salary information,
+take-home pay calculation results, or salary comparison
+records entered or generated by users.
+</p>
+
+<p>
+Users entering another person's salary or confidential
+employer payroll information must have lawful authorization
+to use such information.
+</p>
+
+<p>
+The App must not be used for unauthorized collection
+or disclosure of another person's personal information
+or confidential business information.
+</p>
+
+<h3>6.3 Public Information and Third-Party Trademarks</h3>
+
+<p>
+The Developer does not claim exclusive ownership of
+general mathematical formulas, publicly available tax rates,
+statutory deduction criteria, or ordinary payroll
+calculation principles.
+</p>
+
+<p>
+Rights relating to third-party trademarks, names,
+and services mentioned in the App belong to their
+respective lawful rights holders.
+</p>
+
+<p>
+Unless expressly stated, the App is not officially
+affiliated with, endorsed by, or certified by government
+authorities, tax authorities, social insurance agencies,
+financial institutions, recruitment agencies, or any
+particular employer.
+</p>
+</section>
+
+<section id="en-7">
+<h2>7. Changes to This Privacy Policy</h2>
+
+<p>
+This Privacy Policy may be revised to reflect changes in:
+</p>
+
+<ul>
+  <li>Salary and take-home pay calculation functionality.</li>
+  <li>Salary comparison and local data management functionality.</li>
+  <li>Data retention and deletion practices.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Advertising display intervals and frequency management.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>Device permissions and third-party service configurations.</li>
+  <li>Applicable laws and Google Play requirements.</li>
+</ul>
+
+<p>
+Updated versions will be published on this page with a
+revised last-updated date. Additional information may be
+provided through the App or Google Play listing where
+necessary.
+</p>
+
+<p>
+Material changes will involve additional notices or separate
+consent procedures where required by applicable laws.
+Continued use of the App does not itself constitute consent
+where separate privacy consent is required by law.
+</p>
+
+<p>
+Google Play Data safety disclosures will be reviewed and
+updated to reflect actual information processing practices,
+permissions, and SDK configurations.
+</p>
+
+<h3>7.1 Privacy Policy Webpage</h3>
+
+<p>
+This webpage uses browser language settings and URL language
+selections to display the Korean or English Privacy Policy.
+</p>
+
+<p>
+This HTML document does not contain advertising scripts,
+visitor-tracking analytics scripts, tracking cookies,
+or code using browser local storage.
+</p>
+
+<p>
+The hosting provider may independently process IP addresses,
+access times, and technical request information for webpage
+delivery and security.
+</p>
+
+<h3>7.2 Applicable Laws and Language</h3>
+
+<p>
+This Privacy Policy is generally interpreted in accordance
+with applicable laws of the Republic of Korea.
+Mandatory privacy and consumer protection laws in users'
+countries or regions, or countries where the App is
+distributed, may also apply.
+</p>
+
+<p>
+This Privacy Policy is available in Korean and English.
+Both language versions are intended to describe the same
+information processing practices.
+Language differences do not restrict mandatory legal rights.
+</p>
+
+<div class="service-box">
+  <strong>Revision Summary</strong>
+  <p>Effective Date: Upon publication of this revised Privacy Policy.</p>
+  <p><strong>Last Updated: December 14, 2026</strong></p>
+  <p>
+    This revision reflects the intended transition to Unity
+    LevelPlay with Meta Audience Network, Google Play Age
+    Signals API, salary and economic information protection,
+    international data processing, data deletion, applicable
+    user privacy rights, and limitations of salary and
+    take-home pay calculations.
+  </p>
+</div>
+</section>
+
+<section id="en-8">
+<h2>8. Developer Information and Contact</h2>
+
+<div class="service-box">
+  <p><strong>Developer:</strong> JCraft Studio</p>
+  <p><strong>Application:</strong> Net Salary Compare – Offer</p>
+  <p><strong>Platform:</strong> Google Play (Android)</p>
+  <p>
+    Additional Developer information is available on the
+    App's official Google Play Store listing.
+  </p>
+</div>
+
+<p>
+Privacy inquiries, data deletion requests, exercise of
+privacy rights, calculation issues, and App support
+inquiries may be submitted using the email address above.
+</p>
+
+<p>
+Email addresses, inquiry contents, and attachments
+voluntarily provided during support requests may be
+processed for the scope and duration necessary to respond
+to inquiries and comply with applicable legal obligations.
+</p>
+
+<p>
+Salary information, compensation-related documents,
+personal information, and attachments submitted through
+support requests are not used for advertising targeting,
+commercial profiling, or AI model training.
+</p>
+
+<p>
+Information no longer necessary for inquiry handling will
+be appropriately deleted, except where retention is
+required by applicable laws.
+</p>
+
+<div class="warning">
+  <strong>Protect Personal Information When Requesting Support</strong>
+  <p>
+    When reporting calculation errors, providing the App
+    version, Android version, device model, calculation
+    conditions, and a description of the error may assist
+    with technical review.
+  </p>
+  <p>
+    Do not unnecessarily submit actual payslips,
+    employment contracts, government identification numbers,
+    bank account information, or confidential business documents.
+  </p>
+  <p>
+    Where possible, reproduce errors using fictional salary
+    information or provide screenshots from which personal
+    and employer information has been removed.
+  </p>
+  <p>
+    The Developer contact channel does not provide professional
+    financial, tax, or legal consultation services.
+  </p>
+</div>
+
+<a class="top-link" href="#top">Back to top</a>
+</section>
+
+</article>
+
+<!-- ===================================== -->
+<!-- FOOTER                                -->
+<!-- ===================================== -->
+
+<footer class="footer">
+  <p><strong>JCraft Studio</strong></p>
+  <p>Net Salary Compare – Offer</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Last Updated / 최종 수정일: 2026-12-14</p>
+  <p>
+    &copy; <span id="currentYear">2026</span>
+    JCraft Studio. All rights reserved.
+  </p>
+  <a class="top-link" href="#top" id="footerTopLink">
+    맨 위로 이동
+  </a>
+</footer>
+
+</main>
+
+<!-- ===================================== -->
+<!-- LANGUAGE SWITCH                       -->
+<!-- ===================================== -->
+
+<script>
+(function () {
+  "use strict";
+
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("btnKo"),
+    en: document.getElementById("btnEn")
+  };
+
+  const translations = {
+    ko: {
+      title: "개인정보처리방침",
+      subtitle: "연봉 실수령 비교기 – 이직·연봉협상 필수",
+      date: "최종 수정일: 2026-12-14",
+      top: "맨 위로 이동",
+      documentTitle:
+        "연봉 실수령 비교기 개인정보처리방침 | JCraft Studio"
+    },
+    en: {
+      title: "Privacy Policy",
+      subtitle: "Net Salary Compare – Offer",
+      date: "Last Updated: 2026-12-14",
+      top: "Back to top",
+      documentTitle:
+        "Net Salary Compare – Offer Privacy Policy | JCraft Studio"
+    }
+  };
+
+  let currentLanguage = "ko";
+
+  function isValidLanguage(lang) {
+    return lang === "ko" || lang === "en";
+  }
+
+  function languageFromHash() {
+    const hash = location.hash.slice(1).toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function getInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    const queryLanguage = new URLSearchParams(
+      location.search
+    ).get("lang");
+
+    if (isValidLanguage(queryLanguage)) {
+      return queryLanguage;
+    }
+
+    return (navigator.language || "ko")
+      .toLowerCase()
+      .startsWith("ko") ? "ko" : "en";
+  }
+
+  function setLanguage(lang) {
+    const selected = isValidLanguage(lang) ? lang : "ko";
+    const text = translations[selected];
+
+    currentLanguage = selected;
+    document.documentElement.lang = selected;
+
+    ["ko", "en"].forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.getElementById("pageTitle").textContent =
+      text.title;
+
+    document.getElementById("subtitle").textContent =
+      text.subtitle;
+
+    document.getElementById("dateLabel").textContent =
+      text.date;
+
+    document.getElementById("footerTopLink").textContent =
+      text.top;
+
+    document.title = text.documentTitle;
+  }
+
+  function changeLanguage(lang) {
+    if (!isValidLanguage(lang)) {
+      return;
+    }
+
+    setLanguage(lang);
+
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set("lang", lang);
+      url.hash = "";
+      history.replaceState(null, "", url);
+    } catch (error) {
+      // Language switching remains available
+      // when URL updates are restricted.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    let targetId = location.hash.slice(1);
+    const normalized = targetId.toLowerCase();
+
+    if (normalized === "korean") {
+      targetId = "ko";
+    }
+
+    if (normalized === "english") {
+      targetId = "en";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.ko.addEventListener("click", function () {
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  window.addEventListener("hashchange", function () {
+    setLanguage(languageFromHash() || currentLanguage);
+    scrollToHashTarget();
+  });
+
+  window.addEventListener("popstate", function () {
+    setLanguage(getInitialLanguage());
+    scrollToHashTarget();
+  });
+
+  document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+  setLanguage(getInitialLanguage());
+
+  document.getElementById("languageSwitcher").hidden = false;
+
+  if (location.hash) {
+    scrollToHashTarget();
+  }
+})();
+</script>
 
 </body>
 </html>
