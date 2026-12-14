@@ -1,241 +1,3627 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>Privacy Policy - Countdown Board</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Countdown Board 개인정보처리방침 및 카운트다운 일정 보호 안내">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#312e81">
+
+<title>Countdown Board | Privacy Policy</title>
 
 <style>
-body{
-font-family: Arial, sans-serif;
-max-width:900px;
-margin:auto;
-padding:20px;
-line-height:1.6;
-color:#333;
+:root {
+  color-scheme: light dark;
+  --bg: #f5f6fa;
+  --card: #ffffff;
+  --text: #303345;
+  --heading: #312e81;
+  --muted: #6b7280;
+  --line: #e0e3ed;
+  --accent: #6366f1;
+  --link: #4338ca;
+  --notice: #eef2ff;
+  --soft: #f8f9fc;
+  --warning: #fff8e8;
+  --warning-text: #80571d;
+  --warning-border: #ead5a5;
+  --shadow: 0 6px 24px rgba(49,46,129,.06);
 }
 
-h1,h2{
-margin-top:30px;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #10121c;
+    --card: #1c2030;
+    --text: #e3e5f0;
+    --heading: #c7d2fe;
+    --muted: #a5adc0;
+    --line: #363c51;
+    --accent: #a5b4fc;
+    --link: #a5b4fc;
+    --notice: #292e4c;
+    --soft: #252a3c;
+    --warning: #352d20;
+    --warning-text: #f3d79d;
+    --warning-border: #705a35;
+    --shadow: none;
+  }
 }
 
-.lang{
-margin-top:50px;
-padding-top:30px;
-border-top:1px solid #ddd;
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
 }
 
-.notice{
-background:#f5f5f5;
-padding:15px;
-border-radius:6px;
-margin:20px 0;
+body {
+  margin: 0;
+  font-family: system-ui,-apple-system,BlinkMacSystemFont,
+    "Segoe UI",Roboto,"Noto Sans KR","Malgun Gothic",Arial,sans-serif;
+  line-height: 1.8;
+  background: var(--bg);
+  color: var(--text);
+  overflow-wrap: anywhere;
 }
 
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.hero {
+  padding: 32px;
+  margin-bottom: 20px;
+  border-radius: 24px;
+  color: #ffffff;
+  background: linear-gradient(135deg,#1e1b4b,#4338ca,#6366f1);
+  box-shadow: 0 12px 30px rgba(49,46,129,.16);
+}
+
+.app-icon {
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(255,255,255,.28);
+  border-radius: 20px;
+  background: rgba(255,255,255,.14);
+}
+
+.app-icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(25px,5vw,36px);
+  line-height: 1.35;
+  letter-spacing: -.03em;
+}
+
+.hero p {
+  margin: 5px 0;
+  color: #e0e7ff;
+}
+
+.date-label {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 7px 13px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.lang-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.lang-nav button {
+  min-width: 100px;
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  color: #ffffff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lang-nav button:hover {
+  background: rgba(255,255,255,.22);
+}
+
+.lang-nav button[aria-pressed="true"] {
+  background: #ffffff;
+  color: #312e81;
+  border-color: #ffffff;
+}
+
+button:focus-visible,a:focus-visible {
+  outline: 3px solid #eab54e;
+  outline-offset: 4px;
+}
+
+.card {
+  padding: clamp(20px,5vw,34px);
+  margin-bottom: 24px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  margin: 32px 0 14px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line);
+  color: var(--heading);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+h3 {
+  margin: 23px 0 9px;
+  color: var(--heading);
+  font-size: 17px;
+}
+
+.card > h2:first-child { margin-top: 0; }
+
+p { margin: 10px 0 14px; }
+
+ul,ol {
+  margin: 10px 0 16px;
+  padding-left: 24px;
+}
+
+li { margin-bottom: 7px; }
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.notice,.warning,.service-box {
+  margin: 18px 0;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.notice {
+  background: var(--notice);
+  border-left: 4px solid var(--accent);
+}
+
+.warning {
+  background: var(--warning);
+  color: var(--warning-text);
+  border-color: var(--warning-border);
+  border-left: 4px solid #d6a244;
+}
+
+.service-box {
+  background: var(--soft);
+}
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  min-width: 400px;
+  border-collapse: collapse;
+}
+
+th,td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+th {
+  background: var(--notice);
+  color: var(--heading);
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+.toc {
+  margin: 22px 0;
+  padding: 16px 0;
+  border-block: 1px solid var(--line);
+}
+
+.toc ol {
+  columns: 2;
+  column-gap: 28px;
+}
+
+.toc li {
+  break-inside: avoid;
+  font-size: 14px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.top-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.footer {
+  padding: 22px 12px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer p { margin: 5px 0; }
+
+[hidden] { display: none !important; }
+
+@media (max-width:600px) {
+  .wrap { padding: 12px 10px 32px; }
+
+  .hero,.card {
+    padding: 22px 16px;
+    border-radius: 16px;
+  }
+
+  h2 { font-size: 20px; }
+  h3 { font-size: 16px; }
+  .toc ol { columns: 1; }
+  .notice,.warning,.service-box { padding: 14px; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --card: #ffffff;
+    --text: #111111;
+    --heading: #312e81;
+    --muted: #555555;
+    --line: #dddddd;
+    --notice: #eef2ff;
+    --soft: #f8f9fc;
+    --link: #4338ca;
+    --warning: #fff8e8;
+    --warning-text: #80571d;
+    --warning-border: #dddddd;
+    --shadow: none;
+  }
+
+  .wrap { max-width: none; padding: 0; }
+
+  .hero {
+    background: #ffffff;
+    color: #111111;
+    padding: 12px 0;
+    box-shadow: none;
+  }
+
+  .hero p,.date-label { color: #333333; }
+  .date-label { border: 0; padding: 2px; }
+
+  .app-icon,.lang-nav,.toc,.top-link {
+    display: none;
+  }
+
+  .card {
+    border: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .card[hidden] { display: block !important; }
+  .card + .card { break-before: page; }
+  h2,h3 { break-after: avoid; }
+  table { min-width: 0; }
+  th,td { padding: 8px; font-size: 11px; }
+}
 </style>
 </head>
 
-<body>
+<body id="top">
 
-<h1>Privacy Policy</h1>
+<main class="wrap">
 
-<p>This privacy policy applies to the mobile application <strong>Countdown Board</strong> provided by JCraft Studio.</p>
+<header class="hero">
 
-<div class="notice">
-For developer contact information, please refer to the developer information listed on the official Google Play Store page.
-</div>
+  <div class="app-icon" aria-hidden="true">
+    <svg viewBox="0 0 48 48" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="7" width="40" height="35" rx="7"
+            stroke="#FFFFFF" stroke-width="2.5"/>
+      <path d="M4 16H44M14 4V11M34 4V11"
+            stroke="#FFFFFF" stroke-width="3"
+            stroke-linecap="round"/>
+      <circle cx="24" cy="28" r="9"
+              stroke="#C7D2FE" stroke-width="2.5"/>
+      <path d="M24 22V28L28 31"
+            stroke="#FFFFFF" stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </svg>
+  </div>
 
-<h2>1. Information Collection</h2>
+  <h1 id="page-title">Countdown Board 개인정보처리방침</h1>
+  <p id="subtitle">카운트다운 일정 및 이용자 개인정보 보호 안내</p>
+  <p><strong>JCraft Studio</strong></p>
 
-<p>This application is designed to operate primarily on the user's device.</p>
+  <span class="date-label" id="updated-date">
+    최종 수정일: 2026-12-14
+  </span>
 
-<p>The app itself does <strong>not collect, store, or transmit personal information</strong> such as:</p>
+  <nav class="lang-nav" id="language-switcher"
+       aria-label="언어 선택 / Language selection" hidden>
+    <button type="button" id="ko-button"
+            lang="ko" aria-controls="ko" aria-pressed="false">
+      한국어
+    </button>
+    <button type="button" id="en-button"
+            lang="en" aria-controls="en" aria-pressed="false">
+      English
+    </button>
+  </nav>
 
-<ul>
-<li>Name</li>
-<li>Email address</li>
-<li>Phone number</li>
-<li>Location data</li>
-<li>Contacts</li>
-</ul>
+</header>
 
-<p>All countdown events created by the user are stored locally on the device and are not transmitted to external servers.</p>
+<!-- ==================== 한국어 ==================== -->
 
-<h2>2. Local Data Storage</h2>
+<article class="card" id="ko" lang="ko">
 
-<p>The application may store certain information locally on the user's device in order to provide core functionality, including:</p>
+<h2>개인정보 처리 핵심 안내</h2>
 
-<ul>
-<li>Countdown event information</li>
-<li>Display preferences</li>
-<li>Language settings</li>
-<li>Application configuration</li>
-</ul>
+<p>
+본 개인정보처리방침은 JCraft Studio(이하 "개발자")가
+독립적으로 개발하고 운영하는 모바일 애플리케이션
+<strong>Countdown Board</strong>(이하 "앱")에 적용됩니다.
+</p>
 
-<p>This information remains on the user's device and is not shared externally by the application.</p>
-
-<h2>3. Third-Party Services</h2>
-
-<p>The application may use third-party services that may collect information used to identify users.</p>
-
-<p>These services operate under their own privacy policies.</p>
-
-<p>Third-party services used by the app may include:</p>
-
-<ul>
-<li>Google AdMob (advertising service)</li>
-</ul>
-
-<p>These services may collect certain device identifiers, usage data, or advertising identifiers according to their own privacy policies.</p>
-
-<p>Please refer to the privacy policy of these providers for more details.</p>
-
-<h2>4. Advertising</h2>
-
-<p>This application may display advertisements provided by third-party advertising networks.</p>
-
-<p>Advertising providers may collect and use certain information such as:</p>
-
-<ul>
-<li>Device identifiers</li>
-<li>Advertising ID</li>
-<li>App interaction data</li>
-</ul>
-
-<p>This data is used for ad delivery, ad performance measurement, and improving advertising services.</p>
-
-<h2>5. Children's Privacy</h2>
-
-<p>This application is not specifically directed at children under the age of 13.</p>
-
-<p>The developer does not knowingly collect personal information from children.</p>
-
-<p>If you believe that a child has provided personal information through the app, please contact the developer through the information provided on the app's Google Play page.</p>
-
-<h2>6. Data Security</h2>
-
-<p>We strive to use commercially acceptable means to protect user information. However, no method of electronic storage or transmission over the internet is 100% secure.</p>
-
-<h2>7. Copyright and Intellectual Property</h2>
-
-<p>All trademarks, product names, and logos mentioned in this application belong to their respective owners.</p>
-
-<p>This application is an independent utility tool and is not affiliated with, endorsed by, or officially connected to any third-party companies unless explicitly stated.</p>
-
-<h2>8. Limitation of Liability</h2>
-
-<p>The application is provided on an "as is" basis without warranties of any kind.</p>
-
-<p>The developer shall not be held responsible for any direct, indirect, incidental, or consequential damages resulting from the use of the application.</p>
-
-<h2>9. Changes to This Policy</h2>
-
-<p>This Privacy Policy may be updated from time to time.</p>
-
-<p>Users are advised to review this page periodically for any changes.</p>
-
-<h2>10. Contact</h2>
-
-<p>For developer contact information, please refer to the developer contact details provided on the official Google Play Store listing.</p>
-
-
-
-<div class="lang">
-
-<h1>개인정보 처리방침 (한국어)</h1>
-
-<p>본 개인정보 처리방침은 JCraft Studio에서 제공하는 모바일 애플리케이션 <strong>Countdown Board</strong>에 적용됩니다.</p>
+<p>
+앱은 이용자가 설정한 일정과 목표 날짜를 기준으로
+카운트다운 정보를 표시하고 관리하기 위한 유틸리티입니다.
+개발자는 불필요한 개인정보 수집 및 처리를 최소화하도록
+앱을 설계합니다.
+</p>
 
 <div class="notice">
-개발자 연락처 및 정보는 Google Play 스토어에 등록된 개발자 정보를 참고하시기 바랍니다.
+  <strong>개인정보 보호 원칙</strong>
+  <ul>
+    <li>별도의 회원가입이나 로그인이 필요하지 않습니다.</li>
+    <li>카운트다운 일정 및 환경설정은 원칙적으로 기기 내부에 저장합니다.</li>
+    <li>개인 일정 데이터를 개발자 운영 서버로 자동 전송하지 않습니다.</li>
+    <li>일정 제목, 날짜 및 기록을 광고 타기팅이나 AI 모델 학습에 사용하지 않습니다.</li>
+    <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 기준으로 합니다.</li>
+    <li>배너 및 전면광고를 사용하며 보상형 광고를 제공하지 않습니다.</li>
+    <li>전면광고는 최소 3분의 표시 간격을 적용하도록 설계되었습니다.</li>
+    <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+  </ul>
 </div>
+
+<nav class="toc" aria-label="목차">
+  <strong>목차</strong>
+  <ol>
+    <li><a href="#ko-1">개인정보 수집</a></li>
+    <li><a href="#ko-2">로컬 데이터 저장</a></li>
+    <li><a href="#ko-3">제3자 서비스</a></li>
+    <li><a href="#ko-4">광고 및 개인정보 보호 선택</a></li>
+    <li><a href="#ko-5">아동 개인정보 및 연령 보호</a></li>
+    <li><a href="#ko-6">데이터 보안 및 삭제</a></li>
+    <li><a href="#ko-7">저작권 및 지식재산권</a></li>
+    <li><a href="#ko-8">카운트다운 및 책임 범위</a></li>
+    <li><a href="#ko-9">개인정보처리방침 변경</a></li>
+    <li><a href="#ko-10">개발자 정보 및 문의</a></li>
+  </ol>
+</nav>
+
+<section id="ko-1">
 
 <h2>1. 개인정보 수집</h2>
 
-<p>본 애플리케이션은 기본적으로 사용자 기기에서 동작하도록 설계되었습니다.</p>
+<h3>1.1 개발자가 직접 요구하지 않는 정보</h3>
 
-<p>앱 자체적으로 다음과 같은 개인정보를 수집하거나 저장하지 않습니다.</p>
+<p>
+본 앱은 별도의 회원가입 및 로그인 기능을 제공하지 않습니다.
+기본적인 카운트다운 기능을 이용하기 위해 다음 정보를
+개발자에게 직접 제출할 필요가 없습니다.
+</p>
 
 <ul>
-<li>이름</li>
-<li>이메일 주소</li>
-<li>전화번호</li>
-<li>위치 정보</li>
-<li>연락처</li>
+  <li>이용자의 법적 성명</li>
+  <li>이메일 주소 및 전화번호</li>
+  <li>거주지 주소</li>
+  <li>주민등록번호 및 정부 발급 신분증</li>
+  <li>은행계좌 및 결제카드 정보</li>
+  <li>연락처 목록, 통화기록 및 문자메시지</li>
+  <li>정확한 GPS 위치정보</li>
+  <li>의료정보 및 생체인식 정보</li>
 </ul>
 
-<p>사용자가 생성한 카운트다운 일정 데이터는 기기 내부에만 저장되며 외부 서버로 전송되지 않습니다.</p>
+<p>
+다만 이용자가 직접 입력하는 일정 제목이나 날짜에는
+개인정보가 포함될 수 있습니다.
+해당 정보는 이용자가 요청한 카운트다운 기능을
+제공하기 위해 필요한 범위에서 기기 내부에서 처리됩니다.
+</p>
+
+<p>
+광고 및 플랫폼 서비스는 제3조부터 제5조에서 설명하는
+기술 정보 및 연령 관련 정보를 처리할 수 있습니다.
+</p>
+
+<p>
+이용자가 개발자에게 직접 문의하는 경우 자발적으로 제공한
+연락처, 문의 내용 및 첨부파일이 처리될 수 있습니다.
+</p>
+
+<h3>1.2 앱에서 처리할 수 있는 정보</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="정보 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>카운트다운 일정 제목</td>
+  <td>일정 구분 및 표시</td>
+  <td>로컬 처리 및 저장</td>
+</tr>
+<tr>
+  <td>목표 날짜 및 시간</td>
+  <td>남은 기간 및 시간 계산</td>
+  <td>로컬 처리 및 저장</td>
+</tr>
+<tr>
+  <td>카운트다운 일정 정보</td>
+  <td>일정 관리 및 재확인</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>표시 옵션 및 환경설정</td>
+  <td>이용자 설정 유지</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>언어 설정</td>
+  <td>지원 언어 표시</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>기기 날짜, 시간 및 시간대</td>
+  <td>카운트다운 계산</td>
+  <td>기기 내부 처리</td>
+</tr>
+<tr>
+  <td>광고 표시 시각 및 상태</td>
+  <td>광고 표시 빈도 관리</td>
+  <td>필요한 로컬 처리</td>
+</tr>
+<tr>
+  <td>광고 관련 기술 정보</td>
+  <td>광고 제공 및 측정</td>
+  <td>관련 광고 서비스 처리</td>
+</tr>
+<tr>
+  <td>연령 관련 정보</td>
+  <td>법령 준수 및 연령 보호</td>
+  <td>필요한 범위의 로컬 처리</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+실제 처리 및 저장 항목은 설치된 앱 버전과
+이용하는 기능에 따라 달라질 수 있습니다.
+</p>
+
+<h3>1.3 정보 처리 목적</h3>
+
+<ul>
+  <li>카운트다운 일정 생성 및 관리</li>
+  <li>목표 날짜까지 남은 시간 계산 및 표시</li>
+  <li>기존 일정 확인 및 수정</li>
+  <li>표시 옵션, 언어 및 환경설정 유지</li>
+  <li>배너 및 전면광고 제공</li>
+  <li>일반적인 광고 성과 측정 및 광고 빈도 관리</li>
+  <li>기술적 오류 진단 및 서비스 안정성 유지</li>
+  <li>부정행위 및 무효 트래픽 방지</li>
+  <li>관계 법령 준수 및 이용자 권리 보호</li>
+</ul>
+
+<p>
+개인 일정 데이터, 광고 관련 기술 정보 및 연령 관련 정보는
+각각의 처리 목적에 따라 구분합니다.
+Google Play Age Signals 정보는 제5조에서 설명하는
+제한적인 목적으로만 처리합니다.
+</p>
+
+</section>
+
+<section id="ko-2">
 
 <h2>2. 로컬 데이터 저장</h2>
 
-<p>앱 기능 제공을 위해 일부 데이터가 사용자 기기에 로컬로 저장될 수 있습니다.</p>
+<h3>2.1 기기 내부 저장</h3>
+
+<p>
+앱은 핵심 기능 제공 및 이용 편의를 위해
+다음 정보를 이용자의 기기 내부에 저장할 수 있습니다.
+</p>
 
 <ul>
-<li>카운트다운 일정 정보</li>
-<li>앱 설정</li>
-<li>언어 설정</li>
-<li>표시 옵션</li>
+  <li>이용자가 생성한 카운트다운 일정</li>
+  <li>일정 제목 및 목표 날짜</li>
+  <li>지원되는 일정 관련 설정</li>
+  <li>화면 표시 옵션 및 앱 환경설정</li>
+  <li>언어 설정</li>
+  <li>광고 표시 빈도 관리에 필요한 시각 및 상태 정보</li>
 </ul>
 
-<p>이 정보는 사용자 기기 내부에만 저장되며 외부 서버로 전송되지 않습니다.</p>
+<p>
+개발자는 이용자의 개인 일정, 날짜, 제목 및 환경설정을
+자체 운영 서버로 자동 업로드하지 않습니다.
+개별 이용자의 일정을 중앙에서 수집하거나 관리하기 위한
+별도의 온라인 일정 데이터베이스를 운영하지 않습니다.
+</p>
+
+<p>
+기본적인 카운트다운 기능은 별도의 개발자 운영 서버 없이
+이용할 수 있도록 설계되었습니다.
+다만 광고 및 필요한 플랫폼 서비스는 인터넷 연결을
+사용할 수 있습니다.
+</p>
+
+<h3>2.2 일정에 포함될 수 있는 개인정보</h3>
+
+<p>
+이용자가 직접 생성하는 카운트다운 일정에는 다음과 같은
+개인적 정보가 포함될 수 있습니다.
+</p>
+
+<ul>
+  <li>생일 및 기념일</li>
+  <li>결혼식 및 가족 행사 일정</li>
+  <li>시험일 및 입학·졸업 예정일</li>
+  <li>여행 예정일</li>
+  <li>업무 일정 및 프로젝트 마감일</li>
+  <li>개인적인 목표 날짜</li>
+  <li>병원 방문 또는 기타 민감한 개인 일정</li>
+</ul>
+
+<p>
+이러한 정보는 이용자가 요청한 일정 표시 및
+카운트다운 계산을 위해 처리되며, 해당 일정의 내용이
+실제 이용자의 신원이나 개인적 특성을 증명하는 것은 아닙니다.
+</p>
+
+<div class="notice">
+  <strong>개인 일정 데이터 보호 원칙</strong>
+  <ul>
+    <li>일정 제목과 목표 날짜를 광고 SDK에 직접 제공하지 않습니다.</li>
+    <li>생일 및 기념일 정보를 맞춤형 광고 선정에 사용하지 않습니다.</li>
+    <li>일정 데이터를 이용하여 이용자의 실제 연령을 추론하지 않습니다.</li>
+    <li>가족관계, 결혼 여부, 직업 또는 경제적 상황을 상업적으로 분석하지 않습니다.</li>
+    <li>병원 방문 일정 등으로 이용자의 건강 상태나 질병을 추론하지 않습니다.</li>
+    <li>시험 일정으로 학업 능력이나 성취도를 평가하지 않습니다.</li>
+    <li>여행 일정으로 실제 위치나 이동 경로를 추적하지 않습니다.</li>
+    <li>개인 일정 및 생활 패턴을 광고 타기팅에 사용하지 않습니다.</li>
+    <li>개인 일정 데이터를 판매하거나 임대하지 않습니다.</li>
+    <li>일정 데이터를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  </ul>
+</div>
+
+<h3>2.3 다른 사람의 개인정보 입력</h3>
+
+<p>
+이용자는 가족, 친구, 자녀 또는 직장 동료와 관련된
+일정을 생성할 수 있습니다.
+다른 사람의 개인정보를 입력하는 경우 관계 법령에 따른
+필요한 권한 또는 적법한 처리 근거를 확보해야 합니다.
+</p>
+
+<div class="warning">
+  <strong>일정 입력 및 화면 표시 시 개인정보 보호</strong>
+  <p>
+    주민등록번호, 계정 비밀번호, 금융정보, 상세 의료기록 등
+    불필요하게 민감한 정보를 일정 제목에 입력하지 마시기 바랍니다.
+  </p>
+  <p>
+    공용 화면, 전광판 형태의 화면 또는 화면 캡처를 통해
+    개인 일정이 다른 사람에게 노출될 수 있으므로
+    공개적인 장소에서 앱을 이용할 때 주의하시기 바랍니다.
+  </p>
+</div>
+
+<h3>2.4 Android 백업 및 기기 이전</h3>
+
+<p>
+Android 시스템 백업, 기기 이전 기능, 제조사 환경 및
+이용자의 백업 설정에 따라 일부 로컬 데이터가 별도로
+보관되거나 복원될 수 있습니다.
+</p>
+
+<p>
+실제 백업 가능 여부 및 복원 범위는 앱의 백업 구성과
+기기 설정에 따라 달라질 수 있습니다.
+개발자는 별도의 온라인 일정 동기화 또는 원격 데이터
+복구 서비스를 제공한다고 보장하지 않습니다.
+</p>
+
+</section>
+
+<section id="ko-3">
 
 <h2>3. 제3자 서비스</h2>
 
-<p>본 애플리케이션은 다음과 같은 제3자 서비스를 사용할 수 있습니다.</p>
+<p>
+앱은 무료 서비스 운영 및 지속적인 유지 관리를 위해
+다음과 같은 제3자 서비스를 이용하도록 설계되었습니다.
+</p>
 
-<ul>
-<li>Google AdMob (광고 서비스)</li>
-</ul>
-
-<p>이러한 서비스는 광고 제공 및 서비스 개선을 위해 다음과 같은 정보를 수집할 수 있습니다.</p>
-
-<ul>
-<li>기기 식별자</li>
-<li>광고 ID</li>
-<li>앱 사용 정보</li>
-</ul>
-
-<p>자세한 내용은 해당 서비스 제공자의 개인정보 처리방침을 참고하시기 바랍니다.</p>
-
-<h2>4. 광고</h2>
-
-<p>본 애플리케이션은 제3자 광고 네트워크에서 제공하는 광고를 표시할 수 있습니다.</p>
-
-<p>광고 제공자는 광고 제공 및 성과 측정을 위해 일부 정보를 사용할 수 있습니다.</p>
-
-<h2>5. 아동의 개인정보 보호</h2>
-
-<p>본 애플리케이션은 만 13세 미만 아동을 대상으로 설계되지 않았습니다.</p>
-
-<p>개발자는 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
-
-<h2>6. 데이터 보안</h2>
-
-<p>개발자는 사용자 정보 보호를 위해 합리적인 방법을 사용합니다. 그러나 전자 저장 방식이나 인터넷 전송 방식은 100% 안전을 보장할 수 없습니다.</p>
-
-<h2>7. 저작권 및 상표</h2>
-
-<p>본 애플리케이션에 언급되는 상표 및 서비스 명칭은 각 소유자의 자산입니다.</p>
-
-<p>본 애플리케이션은 특정 기업 또는 서비스와 공식적으로 제휴하거나 승인받은 앱이 아닙니다.</p>
-
-<h2>8. 책임 제한</h2>
-
-<p>본 애플리케이션은 "있는 그대로" 제공됩니다.</p>
-
-<p>앱 사용으로 인해 발생할 수 있는 직간접적 손해에 대해 개발자는 책임을 지지 않습니다.</p>
-
-<h2>9. 정책 변경</h2>
-
-<p>본 개인정보 처리방침은 필요에 따라 변경될 수 있습니다.</p>
-
-<p>변경 사항은 본 페이지를 통해 공지됩니다.</p>
-
-<h2>10. 문의</h2>
-
-<p>개발자 문의 및 연락처는 Google Play 스토어의 개발자 정보를 참고하시기 바랍니다.</p>
-
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>
+    광고 미디에이션, 광고 요청 및 관리,
+    일반적인 광고 성과 측정 및 부정행위 방지를
+    지원하는 플랫폼입니다.
+  </p>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity 개인정보처리방침</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+           target="_blank" rel="noopener noreferrer">
+      Unity 개인정보 보호 FAQ</a></li>
+  </ul>
 </div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>
+    최신 광고 구성에서 사용하는 단독 광고 제공 네트워크로,
+    광고 제공, 광고 성과 측정, 서비스 보안 및
+    부정행위 방지를 지원합니다.
+  </p>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/"
+           target="_blank" rel="noopener noreferrer">
+      Meta 개인정보처리방침</a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/"
+           target="_blank" rel="noopener noreferrer">
+      Meta Audience Network</a></li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Google Play 및 Android</strong>
+  <p>
+    앱 배포, 필요한 플랫폼 기능 및 적용 가능한
+    연령 관련 보호 조치를 지원합니다.
+  </p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy?hl=ko"
+           target="_blank" rel="noopener noreferrer">
+      Google 개인정보처리방침</a></li>
+    <li><a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank" rel="noopener noreferrer">
+      Google Play Age Signals API 공식 문서</a></li>
+  </ul>
+</div>
+
+<p>
+최신 광고 구성에서는 Google AdMob, Google Mobile Ads SDK,
+Unity Ads, ironSource Ads, Unity AdQuality,
+AppLovin 및 Pangle을 광고 제공에 사용하지 않는 것을
+기준으로 합니다.
+</p>
+
+<h3>3.1 제3자 서비스의 정보 처리</h3>
+
+<p>
+제3자 서비스는 광고 제공, 서비스 안정성 유지,
+광고 성과 측정 및 부정행위 방지 등에 필요한
+기술 정보를 처리할 수 있습니다.
+</p>
+
+<p>
+실제 정보 처리 범위는 SDK 버전, 서비스 구성,
+이용 지역, 기기 설정 및 개인정보 보호 선택에 따라
+달라질 수 있습니다.
+</p>
+
+<h3>3.2 정보의 공유 및 제공</h3>
+
+<p>
+개발자는 이용자의 개인 일정, 목표 날짜, 일정 제목 및
+환경설정을 판매하거나 임대하지 않습니다.
+해당 정보를 광고주, 보험회사, 의료기관, 여행사,
+교육기관 또는 데이터 중개업체에 상업적인 목적으로
+직접 제공하지 않습니다.
+</p>
+
+<p>
+다만 다음과 같은 경우 관계 법령에서 허용하는 범위에서
+정보가 처리되거나 제공될 수 있습니다.
+</p>
+
+<ul>
+  <li>이용자가 직접 외부 서비스에 일정 또는 화면 캡처를 제공한 경우</li>
+  <li>광고 및 플랫폼 서비스가 본 방침에 설명된 기술 정보를 처리하는 경우</li>
+  <li>관계 법령 또는 적법한 절차에 따라 개발자가 실제 보유하는 정보의 제공이 요구되는 경우</li>
+  <li>보안 사고 또는 법적 분쟁에 대응하기 위해 적법한 정보 처리가 필요한 경우</li>
+</ul>
+
+<p>
+일부 관할 지역에서는 광고 식별자 등의 제공이
+법률상 개인정보의 판매, 공유 또는 타기팅 광고에
+해당할 수 있으며 관련 거부권이 적용될 수 있습니다.
+</p>
+
+<p>
+Google Play Age Signals 정보에는 제5조에서 설명하는
+별도의 목적 및 제공 제한이 적용됩니다.
+</p>
+
+<h3>3.3 개인정보 국외 처리</h3>
+
+<p>
+Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는
+서비스 제공에 필요한 기술 정보를 이용자의 거주 국가
+또는 지역 외부에서 처리하거나 보관할 수 있습니다.
+</p>
+
+<p>해당 정보에는 다음 항목이 포함될 수 있습니다.</p>
+
+<ul>
+  <li>광고 식별자 및 허용된 기기 식별자</li>
+  <li>IP 주소 및 일반적인 접속 지역 정보</li>
+  <li>기기 및 운영체제 정보</li>
+  <li>앱 식별자 및 버전 정보</li>
+  <li>광고 요청, 노출 및 클릭 정보</li>
+  <li>오류 및 기술적 진단 정보</li>
+</ul>
+
+<p>
+구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는
+실제 서비스 구성과 각 제공업체의 개인정보 보호 자료에
+따라 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 이용자의 개인 일정, 목표 날짜 및
+Google Play Age Signals 정보를 자체 서버에 저장하기 위해
+국외로 전송하지 않습니다.
+</p>
+
+<p>
+이용자가 외부 클라우드 서비스 또는 시스템 백업 기능을
+직접 이용하는 경우 해당 서비스가 정보를 국외 처리할 수 있습니다.
+관계 법령에서 구체적인 국외 이전 고지, 동의 또는
+보호 조치를 요구하는 경우 해당 요건이 적용됩니다.
+</p>
+
+<h3>3.4 이전 앱 버전</h3>
+
+<p>
+이전 앱 버전에서는 Google AdMob 및 Google Mobile Ads SDK를
+이용하여 광고를 제공하였을 수 있습니다.
+이전 버전을 계속 이용하는 경우 해당 버전에 포함된
+광고 서비스의 개인정보 처리 방식이 적용될 수 있습니다.
+</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ko"
+         target="_blank" rel="noopener noreferrer">
+    Google 개인정보처리방침</a></li>
+  <li><a href="https://policies.google.com/technologies/ads?hl=ko"
+         target="_blank" rel="noopener noreferrer">
+    Google 광고 개인정보 보호 안내</a></li>
+</ul>
+
+</section>
+
+<section id="ko-4">
+
+<h2>4. 광고 및 개인정보 보호 선택</h2>
+
+<h3>4.1 광고 유형</h3>
+
+<p>
+최신 앱의 광고 구성은 Unity LevelPlay를 통한
+Meta Audience Network 단독 광고를 기준으로 합니다.
+</p>
+
+<p>사용하는 광고 유형은 다음과 같습니다.</p>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면광고</li>
+</ul>
+
+<p>최신 광고 구성에서는 다음 기능을 제공하지 않습니다.</p>
+
+<ul>
+  <li>보상형 광고</li>
+  <li>광고 시청을 통한 기능 해금</li>
+  <li>광고 시청을 통한 일시적인 광고 면제</li>
+  <li>개발자 응원 목적의 광고 시청</li>
+  <li>앱 종료를 조건으로 하는 전면광고</li>
+</ul>
+
+<p>
+개발자의 다른 앱이나 웹툴을 홍보하기 위한
+별도의 교차 홍보 기능도 포함하지 않는 것을 기준으로 합니다.
+</p>
+
+<h3>4.2 전면광고 표시 간격</h3>
+
+<div class="notice">
+  <strong>전면광고 최소 표시 간격</strong>
+  <ul>
+    <li>최소 표시 간격: 3분(180초)</li>
+    <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+    <li>앱 종료 및 미사용 중에도 표시 간격이 경과하도록 설계되었습니다.</li>
+    <li>앱 재실행만으로 남은 표시 간격이 초기화되지 않도록 설계되었습니다.</li>
+    <li>광고 표시 실패는 실제 광고 표시와 구분합니다.</li>
+    <li>표시 간격이 경과하더라도 광고가 자동으로 표시되거나 반드시 표시되는 것은 아닙니다.</li>
+  </ul>
+</div>
+
+<p>
+전면광고는 앱의 자연스러운 기능 전환 시점에
+광고 표시 조건이 충족되는 경우 제공될 수 있습니다.
+</p>
+
+<p>
+일정 확인 및 진행 중인 카운트다운이 불필요하게
+방해되지 않도록 광고 표시 시점을 관리하는 것을
+원칙으로 합니다.
+</p>
+
+<p>
+광고 시청 여부, 광고 클릭 여부 또는 광고 수익 정보는
+카운트다운 목표 날짜와 남은 시간 계산 결과를
+변경하는 기준으로 사용하지 않습니다.
+</p>
+
+<h3>4.3 광고 관련 정보 처리</h3>
+
+<p>
+Unity LevelPlay, Meta Audience Network 및 관련 광고 기술
+제공업체는 다음과 같은 정보를 처리할 수 있습니다.
+</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="광고 관련 정보 처리">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>식별자</td>
+  <td>Android 광고 ID 및 허용된 기기 식별자</td>
+  <td>광고 제공 및 측정</td>
+</tr>
+<tr>
+  <td>네트워크 정보</td>
+  <td>IP 주소 및 연결 상태</td>
+  <td>광고 제공 및 보안</td>
+</tr>
+<tr>
+  <td>대략적인 위치</td>
+  <td>IP 주소로 추정되는 일반 지역</td>
+  <td>서비스 운영</td>
+</tr>
+<tr>
+  <td>기기 정보</td>
+  <td>모델, 제조사, 운영체제 및 언어</td>
+  <td>호환성 및 운영</td>
+</tr>
+<tr>
+  <td>앱 정보</td>
+  <td>앱 식별자, 버전 및 SDK 정보</td>
+  <td>광고 서비스 운영</td>
+</tr>
+<tr>
+  <td>광고 상호작용</td>
+  <td>광고 요청, 노출 및 클릭</td>
+  <td>광고 성과 측정</td>
+</tr>
+<tr>
+  <td>기술적 이용 정보</td>
+  <td>SDK 관련 이벤트 및 앱 활동</td>
+  <td>서비스 운영</td>
+</tr>
+<tr>
+  <td>진단 정보</td>
+  <td>오류, 충돌 및 성능 정보</td>
+  <td>안정성 유지</td>
+</tr>
+<tr>
+  <td>보안 정보</td>
+  <td>무효 트래픽 및 부정행위 관련 신호</td>
+  <td>부정행위 방지</td>
+</tr>
+<tr>
+  <td>개인정보 보호 선택</td>
+  <td>해당하는 경우 동의 및 처리 제한 상태</td>
+  <td>이용자 선택 반영</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+실제 처리되는 정보는 SDK 버전, 광고 서비스 구성,
+이용 지역, 기기 설정, 개인정보 보호 선택 및
+적용 법령에 따라 달라질 수 있습니다.
+</p>
+
+<h3>4.4 개인 일정과 광고 정보의 분리</h3>
+
+<div class="notice">
+  <strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+  <ul>
+    <li>이용자가 생성한 카운트다운 일정 목록</li>
+    <li>개별 일정의 제목 및 내용</li>
+    <li>목표 날짜 및 목표 시간</li>
+    <li>생일, 기념일, 가족 행사 및 개인적인 목표</li>
+    <li>시험, 업무, 여행 및 기타 개인 일정</li>
+    <li>일정에 포함된 다른 사람의 개인정보</li>
+    <li>일정 데이터에서 추론한 생활 패턴 및 개인적 특성</li>
+    <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+  </ul>
+  <p>
+    개발자는 이러한 정보를 광고 타기팅, 마케팅,
+    이용자 추적, 상업적 프로파일링 또는 AI 모델 학습에
+    사용하지 않습니다.
+  </p>
+</div>
+
+<p>
+개발자는 일반적인 집계 광고 성과 및 수익 보고서를
+확인할 수 있으나 이를 개별 이용자의 일정,
+생활 패턴 또는 연령 정보와 결합하여 분석하지 않습니다.
+</p>
+
+<h3>4.5 광고 개인화 및 이용자 선택</h3>
+
+<p>
+광고 서비스는 이용 지역, 기기 설정, 서비스 구성,
+개인정보 보호 선택 및 적용 법령에 따라 맞춤형 또는
+비맞춤형 광고를 제공할 수 있습니다.
+</p>
+
+<p>
+이용자는 Android 개인정보 보호 설정에서 지원되는
+광고 ID 재설정, 삭제 및 광고 관련 개인정보 보호
+설정을 관리할 수 있습니다.
+</p>
+
+<p>
+앱 또는 광고 서비스에서 추가적인 개인정보 보호
+선택 수단을 제공하는 경우 해당 수단을 이용할 수 있습니다.
+</p>
+
+<p>
+광고 개인화를 제한하거나 광고 ID를 삭제하더라도
+모든 광고 또는 모든 기술 정보 처리가
+중단되는 것은 아닙니다.
+</p>
+
+<p>
+관계 법령에서 사전 동의, 동의 철회, 거부 또는
+처리 제한 수단을 요구하는 경우 해당 요구사항과
+이용자의 선택을 존중해야 합니다.
+</p>
+
+<p>
+앱 설치, 앱 이용, 개인정보처리방침 열람 또는
+성인 여부 확인만으로 별도로 요구되는 광고 관련
+개인정보 처리 동의가 충족되는 것은 아닙니다.
+</p>
+
+<h3>4.6 광고 제한 시 기본 기능 유지</h3>
+
+<p>
+광고가 제공되지 않거나 광고 요청에 실패하거나
+연령 관련 보호 조치에 의해 광고가 제한되는 경우에도
+카운트다운 일정 생성, 일정 관리, 남은 시간 표시 및
+환경설정 등 기본 기능을 계속 이용할 수 있도록
+설계되었습니다.
+</p>
+
+<p>
+다만 관계 법령 및 플랫폼 이용 요건에 따른 제한은
+별도로 적용될 수 있습니다.
+</p>
+
+<h3>4.7 기기 권한 및 시스템 기능</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="기기 권한 및 이용 목적">
+<table>
+<thead>
+<tr>
+  <th scope="col">권한 또는 시스템 기능</th>
+  <th scope="col">이용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>인터넷 접근</td>
+  <td>광고 제공 및 필요한 플랫폼 통신</td>
+</tr>
+<tr>
+  <td>네트워크 상태</td>
+  <td>네트워크 연결 상태 확인</td>
+</tr>
+<tr>
+  <td>광고 ID</td>
+  <td>허용되는 광고 제공 및 성과 측정</td>
+</tr>
+<tr>
+  <td>앱 전용 저장공간</td>
+  <td>카운트다운 일정 및 환경설정 저장</td>
+</tr>
+<tr>
+  <td>기기 날짜 및 시간</td>
+  <td>카운트다운 시간 계산</td>
+</tr>
+<tr>
+  <td>기기 언어 설정</td>
+  <td>지원 언어 선택</td>
+</tr>
+<tr>
+  <td>Google Play 플랫폼 기능</td>
+  <td>앱 배포 및 연령 관련 보호 조치</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+위 항목은 사용될 수 있는 권한 및 시스템 기능의 예시이며,
+실제 포함 여부는 설치된 앱 버전, Android 버전 및
+SDK 구성에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+기본적인 카운트다운 기능은 연락처, 카메라, 마이크,
+통화기록, 문자메시지 또는 정확한 GPS 위치정보
+접근을 필요로 하지 않습니다.
+</p>
+
+<p>
+일정 데이터를 기기 외부의 캘린더 또는 다른 서비스로
+자동 전송하거나 동기화하는 기능이 제공된다고
+보장하지 않습니다.
+</p>
+
+</section>
+
+<section id="ko-5">
+
+<h2>5. 아동 개인정보 및 연령 관련 보호 조치</h2>
+
+<h3>5.1 앱의 이용 대상</h3>
+
+<p>
+본 앱은 일반 이용자를 위한 카운트다운 유틸리티이며
+만 13세 미만 아동 또는 해당 국가에서 정의하는 아동을
+주요 대상으로 설계되지 않았습니다.
+</p>
+
+<p>
+개발자는 아동에게 직접적인 개인정보 제출을 유도하거나
+아동의 개인정보를 의도적으로 수집하기 위한 서비스를
+운영하지 않습니다.
+</p>
+
+<p>
+다만 아동 또는 미성년자가 앱을 이용하거나 부모 또는
+보호자가 아동과 관련된 일정을 생성할 수 있습니다.
+실제 대상 이용자층, 콘텐츠 등급, 배포 지역,
+Google Play 정책 및 관계 법령에 따라 추가적인
+아동 개인정보 보호 요건이 적용될 수 있습니다.
+</p>
+
+<h3>5.2 Google Play Age Signals API</h3>
+
+<p>
+앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경
+제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.
+</p>
+
+<p>
+Google Play를 통해 제공받는 연령대, 연령 관련 상태 및
+관련 신호는 해당 목적에 필요한 범위에서
+기기 내부에서 처리합니다.
+</p>
+
+<p>
+연령 신호의 제공 여부와 내용은 이용 지역,
+Google Play 계정 상태, 플랫폼 설정 및 적용 법령에
+따라 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 연령 확인을 위해 이용자의 정확한 생년월일,
+주민등록번호, 정부 발급 신분증 또는 신분증 사진을
+직접 요구하지 않습니다.
+</p>
+
+<p>
+카운트다운 일정에 입력된 생일, 기념일 또는 기타 날짜는
+실제 이용자의 연령이나 신원을 확인하기 위한
+대체 자료로 사용하지 않습니다.
+</p>
+
+<h3>5.3 연령 관련 보호 조치</h3>
+
+<p>
+앱은 관계 법령 및 Google Play 요구사항에서 허용하는
+범위에서 이용자가 만 18세 미만으로 확인되거나
+필요한 연령 확인을 완료할 수 없는 경우
+다음 동작을 제한하도록 설계되었습니다.
+</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>
+연령 확인이 진행 중이거나 필요한 연령 신호를
+받을 수 없거나 확인 과정에서 오류가 발생하는 경우에도
+필요한 보호 조치를 유지하도록 설계되었습니다.
+</p>
+
+<p>
+이용자가 연령 확인을 나중에 진행하기로 선택하는 경우에도
+필요한 보호 조치를 계속 적용할 수 있습니다.
+</p>
+
+<p>
+별도의 성인 여부 자체 확인 절차가 지원되는 경우
+관계 법령 및 플랫폼 요구사항에서 허용하는 범위에서만
+이용할 수 있으며 법적으로 요구되는 연령 검증 또는
+보호자 승인을 대체하지 않습니다.
+</p>
+
+<p>
+연령 확인이 요구되지 않는 이용 환경에서도 적용 법령,
+플랫폼 요구사항 및 앱의 보호 설정에 따라
+필요한 보호 조치를 적용합니다.
+</p>
+
+<p>
+이러한 제한은 앱 코드에서 직접 수행하는 광고 SDK
+초기화, 광고 요청 및 표시를 제한하기 위한 것입니다.
+SDK 자체 초기화 및 내부 네트워크 통신 여부는
+실제 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.
+</p>
+
+<div class="notice">
+  <strong>광고 제한 시 기본 카운트다운 기능 유지</strong>
+  <p>
+    광고가 제공되지 않거나 제한되는 경우에도 관계 법령 및
+    플랫폼 이용 요건에서 허용하는 범위에서 다음 기능을
+    계속 이용할 수 있도록 설계되었습니다.
+  </p>
+  <ul>
+    <li>카운트다운 일정 생성</li>
+    <li>일정 제목 및 목표 날짜 설정</li>
+    <li>남은 기간 및 시간 확인</li>
+    <li>기존 일정 관리</li>
+    <li>표시 옵션 및 언어 설정 관리</li>
+  </ul>
+</div>
+
+<h3>5.4 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals 정보 처리 원칙</strong>
+  <p>
+    개발자는 Google Play Age Signals API를 통해 제공받은
+    연령 관련 정보를 관련 법령 준수 및 연령에 적합한 앱 이용
+    환경 제공을 위한 목적으로만 처리하며,
+    그 밖의 목적으로 사용하지 않습니다.
+  </p>
+  <p>
+    연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준
+    또는 수익화 최적화 자료로 사용하지 않습니다.
+  </p>
+  <p>
+    연령 관련 보호 조치는 관계 법령 및 Google Play의
+    적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.
+  </p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤형 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 이용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 빈도, 배치 또는 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 카운트다운 일정 및 개인 기록과 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습 또는 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+  <li>연령 정보를 법적 신원 또는 보호자 권한을 증명하는 수단으로 사용하지 않습니다.</li>
+</ul>
+
+<h3>5.5 이용자의 연령과 일정 날짜의 구분</h3>
+
+<p>
+Google Play Age Signals API에서 제공되는 연령 관련 정보는
+해당 앱 이용 환경에 관한 신호입니다.
+카운트다운 일정에 포함된 날짜나 다른 사람의 생년월일을
+나타내는 정보가 아닙니다.
+</p>
+
+<p>
+이용자가 자녀의 생일, 가족의 기념일 또는 다른 사람의
+일정을 입력하더라도 해당 날짜를 실제 앱 이용자의
+생년월일이나 연령으로 판단하지 않습니다.
+</p>
+
+<ul>
+  <li>생일 및 기념일 정보를 이용하여 실제 이용자의 연령을 추정하지 않습니다.</li>
+  <li>연령 정보를 카운트다운 계산 알고리즘의 입력값으로 사용하지 않습니다.</li>
+  <li>연령 정보를 근거로 이용자가 설정한 목표 날짜를 변경하지 않습니다.</li>
+  <li>연령 정보에 따라 남은 시간 또는 카운트다운 결과를 상업적으로 변경하거나 조작하지 않습니다.</li>
+  <li>연령 정보를 개인 일정 데이터에 추가하지 않습니다.</li>
+  <li>연령 확인 결과를 일정의 실제 소유자 또는 개인정보 처리 권한의 증명으로 사용하지 않습니다.</li>
+</ul>
+
+<h3>5.6 부모 및 법정대리인의 권리</h3>
+
+<p>
+부모 또는 법정대리인은 Android 및 Google Play에서
+지원하는 보호자 설정을 이용할 수 있습니다.
+</p>
+
+<p>
+아동의 개인정보가 부적절하게 처리되었다고 판단하는 경우
+제10조의 개발자 연락처를 통해 문의할 수 있습니다.
+개발자는 필요한 경우 적법한 권한 확인을 거쳐
+관계 법령에 따른 보호 및 삭제 조치를 검토합니다.
+</p>
+
+<p>
+개발자가 이용자의 기기에만 저장된 정보를 원격으로
+삭제할 수 없는 경우 이용자가 직접 삭제할 수 있는
+방법을 안내할 수 있습니다.
+</p>
+
+<p>
+Google Play 가족 정책이 적용되는 경우 광고 SDK,
+광고 콘텐츠, 개인정보 처리 및 보호자 관련 요구사항을
+별도로 충족해야 합니다.
+연령 관련 보호 조치만으로 모든 가족 정책 및
+콘텐츠 등급 요건이 충족되는 것은 아닙니다.
+</p>
+
+<p>
+관련 자료:
+<a href="https://developer.android.com/google/play/age-signals/overview"
+   target="_blank" rel="noopener noreferrer">
+  Google Play Age Signals API 공식 문서
+</a>
+</p>
+
+</section>
+
+<section id="ko-6">
+
+<h2>6. 데이터 보안 및 삭제</h2>
+
+<h3>6.1 데이터 보안</h3>
+
+<p>
+개발자는 불필요한 정보 접근 및 처리를 최소화하고
+이용자의 개인정보를 보호하기 위해 합리적인
+기술적·관리적 보호 조치를 적용하도록 노력합니다.
+</p>
+
+<p>
+다만 모바일 기기, 운영체제, 인터넷 통신 및 전자적
+저장 방식은 절대적인 보안을 보장할 수 없습니다.
+</p>
+
+<p>
+로컬 저장 방식 자체가 모든 일정 데이터와 환경설정에
+별도의 암호화가 적용되었다는 의미는 아닙니다.
+</p>
+
+<div class="warning">
+  <strong>권장 개인정보 보호 방법</strong>
+  <ul>
+    <li>기기의 화면 잠금 기능을 사용하시기 바랍니다.</li>
+    <li>앱 및 운영체제를 최신 상태로 유지하시기 바랍니다.</li>
+    <li>민감한 개인정보를 일정 제목에 불필요하게 입력하지 마시기 바랍니다.</li>
+    <li>공용 화면에서 개인 일정이 노출되지 않도록 주의하시기 바랍니다.</li>
+    <li>중요한 일정과 마감일은 별도의 안전한 수단으로 기록하시기 바랍니다.</li>
+    <li>더 이상 필요하지 않은 일정은 삭제하시기 바랍니다.</li>
+  </ul>
+</div>
+
+<h3>6.2 데이터 보관 기간</h3>
+
+<p>
+카운트다운 일정, 목표 날짜, 표시 옵션 및 환경설정은
+앱 기능 제공에 필요한 기간 또는 이용자가 삭제할 때까지
+기기에 저장될 수 있습니다.
+</p>
+
+<p>
+목표 날짜가 경과하였다는 사실만으로 해당 일정이
+자동으로 삭제되는 것은 아닙니다.
+실제 일정 보관 방식은 앱 버전에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+광고 표시 빈도를 관리하기 위해 직전 전면광고의
+실제 표시 시각 및 필요한 상태 정보가 로컬에 저장될 수 있습니다.
+</p>
+
+<p>
+연령 관련 정보는 법령 준수 및 연령에 적합한 보호 조치에
+필요한 범위와 기간으로 제한하여 처리합니다.
+</p>
+
+<h3>6.3 로컬 데이터 삭제</h3>
+
+<p>
+이용자는 다음 방법을 이용하여 앱 데이터를 관리하거나
+삭제할 수 있습니다.
+</p>
+
+<ul>
+  <li>앱에서 지원하는 개별 카운트다운 일정 삭제 기능</li>
+  <li>지원되는 환경설정 초기화 기능</li>
+  <li>Android 설정에서 앱 캐시 삭제</li>
+  <li>Android 설정에서 앱 데이터 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>
+캐시 삭제만으로 모든 일정 및 환경설정이
+삭제되는 것은 아닙니다.
+</p>
+
+<p>
+앱 데이터를 삭제하거나 앱을 제거하면 일반적으로
+앱 전용 로컬 데이터가 삭제됩니다.
+다만 Android 백업 설정, 기기 이전 기능 및
+실제 앱의 백업 구성에 따라 일부 데이터가 복원될 수 있습니다.
+</p>
+
+<p>
+이용자가 별도로 저장한 화면 캡처, 외부에 공유한 일정 정보
+및 백업 데이터는 앱 제거 이후에도 남아 있을 수 있으며,
+해당 위치에서 별도로 관리하고 삭제해야 할 수 있습니다.
+</p>
+
+<h3>6.4 회원계정 및 원격 데이터 삭제</h3>
+
+<p>
+본 앱은 별도의 개발자 운영 회원계정 시스템을 제공하지
+않으므로 개발자에게 별도로 삭제를 요청해야 하는
+독립적인 앱 계정은 존재하지 않습니다.
+</p>
+
+<p>
+개발자는 이용자의 기기에만 저장된 카운트다운 일정 및
+환경설정을 원격으로 조회, 수정, 복구 또는 삭제할 수 없습니다.
+</p>
+
+<h3>6.5 제3자 데이터 보관 및 삭제</h3>
+
+<p>
+Unity, Meta, Google 및 기타 제3자 서비스가 처리하는
+정보의 보관 기간 및 삭제 절차는 각 제공업체의
+개인정보처리방침과 적용 법령에 따릅니다.
+</p>
+
+<p>
+앱 데이터를 삭제하거나 앱을 제거하더라도 제3자 서비스가
+이전에 처리하거나 보관한 정보가 자동으로 삭제되는
+것은 아닙니다.
+</p>
+
+<h3>6.6 이용자의 개인정보 보호 권리</h3>
+
+<p>
+이용자는 적용되는 개인정보 보호 법령에 따라
+다음 권리를 행사할 수 있습니다.
+</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 개인정보 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>
+개발자가 실제로 처리하거나 보유하는 개인정보에 관한
+권리 행사는 제10조에 명시된 연락처를 이용하시기 바랍니다.
+</p>
+
+<p>
+Unity, Meta, Google 및 기타 제3자가 독립적으로 관리하는
+정보에 대해서는 각 제공업체의 개인정보 보호 요청 절차도
+이용할 수 있습니다.
+</p>
+
+</section>
+
+<section id="ko-7">
+
+<h2>7. 저작권 및 지식재산권</h2>
+
+<p>
+앱의 독창적인 프로그램 코드, 사용자 인터페이스,
+디자인, 문구, 아이콘 및 개발자가 직접 제작한 콘텐츠에
+관한 권리는 JCraft Studio 또는 정당한 권리자에게 귀속됩니다.
+</p>
+
+<p>
+개발자는 이용자가 생성한 개인 일정, 일정 제목,
+목표 날짜 및 기타 개인 기록 자체에 대한 소유권을
+주장하지 않습니다.
+해당 정보에 관한 권리는 정당한 권리자에게 귀속됩니다.
+</p>
+
+<p>
+개발자는 일반적인 날짜 계산 원리, 시간 단위,
+달력 체계 및 일반적인 카운트다운 방식 자체에 대한
+독점적인 소유권을 주장하지 않습니다.
+</p>
+
+<p>
+관계 법령에서 허용하는 경우를 제외하고 보호되는 앱 코드,
+디자인 및 독창적인 콘텐츠를 무단 복제, 수정, 배포하거나
+상업적으로 악용해서는 안 됩니다.
+</p>
+
+<p>
+Google, Google Play, Android, Unity, Unity LevelPlay,
+Meta 및 Meta Audience Network의 명칭과 상표는
+각 정당한 권리자에게 귀속됩니다.
+</p>
+
+<p>
+본 앱은 독립적으로 운영되는 유틸리티입니다.
+별도의 명시가 없는 한 특정 기업, 정부기관, 교육기관,
+행사 운영기관 또는 공식 일정 관리 서비스와의
+제휴, 후원 또는 인증을 의미하지 않습니다.
+</p>
+
+</section>
+
+<section id="ko-8">
+
+<h2>8. 카운트다운 및 책임 범위</h2>
+
+<h3>8.1 앱의 제공 목적</h3>
+
+<p>
+Countdown Board는 이용자가 직접 설정한 목표 날짜와
+시간을 기준으로 남은 기간을 확인하고 개인 일정을
+관리하기 위한 일반적인 편의 도구입니다.
+</p>
+
+<p>본 앱은 다음 서비스를 제공하는 전문 시스템이 아닙니다.</p>
+
+<ul>
+  <li>국가 또는 공공기관의 공식 일정 관리 시스템</li>
+  <li>법적 기한 및 소송 관련 마감일 계산 인증 서비스</li>
+  <li>공식 시험 및 입학 일정 관리 시스템</li>
+  <li>항공편 또는 교통 운행 정보의 실시간 확인 서비스</li>
+  <li>의료기기 또는 복약 안전 관리 시스템</li>
+  <li>긴급 상황 및 재난 대응 시스템</li>
+  <li>공인된 정밀 시간 측정 장비</li>
+</ul>
+
+<h3>8.2 카운트다운 계산의 기준 및 한계</h3>
+
+<p>
+카운트다운 결과는 이용자가 입력한 목표 날짜,
+지원되는 시간 설정 및 기기의 시간 정보를
+기준으로 계산됩니다.
+</p>
+
+<p>
+실제 표시되는 남은 기간은 다음 요인의 영향을
+받을 수 있습니다.
+</p>
+
+<ul>
+  <li>이용자가 입력한 목표 날짜 및 시간</li>
+  <li>시스템 날짜 및 시간 설정</li>
+  <li>시간대 변경</li>
+  <li>해외 이동에 따른 현지 시간 변경</li>
+  <li>일광절약시간제 적용 및 해제</li>
+  <li>날짜 포함 여부 및 표시 단위</li>
+  <li>운영체제 및 앱의 날짜 계산 방식</li>
+  <li>기기 시간 동기화 오류</li>
+</ul>
+
+<p>
+이용자가 생각하는 남은 날짜 계산 방식과 앱의 표시 방식이
+다를 수 있으므로 중요한 일정에 이용할 때는
+목표 날짜와 시간 및 표시 기준을 직접 확인해야 합니다.
+</p>
+
+<h3>8.3 앱 종료 및 백그라운드 작동</h3>
+
+<p>
+앱의 카운트다운 화면 갱신 및 관련 기능은 다음과 같은
+기기 환경의 영향을 받을 수 있습니다.
+</p>
+
+<ul>
+  <li>Android 백그라운드 실행 제한</li>
+  <li>배터리 절약 및 최적화 설정</li>
+  <li>앱 강제 종료 또는 운영체제에 의한 프로세스 종료</li>
+  <li>기기 재부팅 및 전원 종료</li>
+  <li>기기 날짜 또는 시간대 변경</li>
+  <li>운영체제 버전 및 기기 성능</li>
+</ul>
+
+<p>
+앱이 종료되어 있거나 기기가 꺼져 있는 동안에도
+카운트다운 화면이 실시간으로 갱신되거나
+별도의 작업이 항상 실행된다고 보장하지 않습니다.
+</p>
+
+<p>
+광고 표시 간격이 앱 종료 중에도 경과하도록 설계된다는
+사실은 카운트다운 화면이 백그라운드에서 계속
+실행된다는 의미와 구분됩니다.
+</p>
+
+<div class="warning">
+  <strong>중요한 일정 및 마감일 관리 안내</strong>
+  <p>
+    시험, 항공편, 계약, 세금 신고, 의료 일정 및 법적 기한 등
+    중요한 일정을 본 앱에만 의존하여 관리하지 마시기 바랍니다.
+  </p>
+  <p>
+    반드시 해당 기관의 공식 일정과 마감 시간을 확인하고,
+    필요한 경우 별도의 달력, 알람 또는 일정 관리 수단을
+    함께 이용하시기 바랍니다.
+  </p>
+</div>
+
+<h3>8.4 목표 날짜 및 일정의 정확성</h3>
+
+<p>
+앱에 입력된 생일, 기념일, 시험일 또는 기타 목표 날짜가
+실제 공식 일정과 일치하는지는 이용자가 직접 확인해야 합니다.
+</p>
+
+<p>
+앱은 이용자가 생성한 일정 자체의 사실 여부,
+공식 승인 여부 또는 법적인 유효성을 인증하지 않습니다.
+</p>
+
+<p>
+일정이 변경되거나 취소된 경우 앱에 저장된 일정도
+필요에 따라 이용자가 직접 수정해야 합니다.
+외부 기관의 일정 변경이 앱에 자동 반영된다고
+보장하지 않습니다.
+</p>
+
+<h3>8.5 외부 서비스 및 광고</h3>
+
+<p>
+광고, 개인정보 보호 자료 및 필요한 플랫폼 관련 링크를
+통해 외부 웹사이트 또는 애플리케이션으로 이동할 수 있습니다.
+</p>
+
+<p>
+독립적인 외부 서비스에는 각 제공업체의 개인정보처리방침,
+이용약관 및 보안 정책이 적용됩니다.
+</p>
+
+<p>
+외부 광고의 표시는 개발자의 공식 상품 추천,
+안전성 인증 또는 공식 제휴를 의미하지 않습니다.
+</p>
+
+<h3>8.6 서비스 제공 및 책임 범위</h3>
+
+<p>
+개발자는 안정적인 앱 제공을 위해 합리적인 노력을
+기울이나 모든 기기에서 모든 기능이 중단이나
+오류 없이 작동하거나 특정 목적에 적합하다고
+무조건 보장하지 않습니다.
+</p>
+
+<p>
+다음과 같은 상황이 앱 이용 또는 실제 일정 관리에
+영향을 줄 수 있습니다.
+</p>
+
+<ul>
+  <li>이용자의 잘못된 날짜 및 시간 입력</li>
+  <li>시스템 시간 및 시간대 오류</li>
+  <li>카운트다운 계산 방식의 오인</li>
+  <li>외부 기관의 일정 변경 또는 취소</li>
+  <li>기기 오류 및 앱 데이터 손실</li>
+  <li>앱 강제 종료 또는 운영체제의 기술적 제한</li>
+  <li>외부 서비스 장애</li>
+  <li>이용자의 오용 또는 관계 법령 위반</li>
+</ul>
+
+<p>
+일정 누락, 마감일 경과, 데이터 손실, 업무상 손해 및
+기타 손해에 관한 책임은 적용 법령과
+구체적인 발생 원인에 따라 판단됩니다.
+</p>
+
+<p>
+본 개인정보처리방침은 관계 법령상 제한하거나 배제할 수 없는
+개발자의 책임, 개인정보 보호 의무, 소비자 보호 및
+이용자의 권리를 제한하거나 배제하지 않습니다.
+</p>
+
+</section>
+
+<section id="ko-9">
+
+<h2>9. 개인정보처리방침 변경</h2>
+
+<p>
+본 개인정보처리방침은 다음 사항의 변경을 반영하기 위해
+개정될 수 있습니다.
+</p>
+
+<ul>
+  <li>카운트다운 일정 관련 기능</li>
+  <li>날짜 및 시간 계산 방식</li>
+  <li>로컬 저장, 보관 및 데이터 삭제 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리 방식</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>기기 권한 및 제3자 서비스 구성</li>
+  <li>관계 법령 및 Google Play 정책</li>
+</ul>
+
+<p>
+개정된 개인정보처리방침은 본 페이지에 게시하며
+최종 수정일을 갱신합니다.
+</p>
+
+<p>
+관계 법령에서 요구하는 경우 중요한 변경사항에 대한
+별도의 안내 또는 동의 절차를 제공합니다.
+앱을 계속 이용한다는 사실만으로 관계 법령상
+별도로 요구되는 개인정보 처리 동의가 충족되는 것은 아닙니다.
+</p>
+
+<p>
+Google Play 데이터 보안 공개 내용은 실제 앱의
+개인정보 처리 방식, 앱 권한 및 SDK 구성과
+일치하도록 검토하고 갱신합니다.
+</p>
+
+<div class="service-box">
+  <strong>개정 내용</strong>
+  <p>시행일: 본 개정 방침 게시일 기준</p>
+  <p><strong>최종 수정일: 2026년 12월 14일</strong></p>
+  <p>
+    본 개정에서는 Unity LevelPlay 및 Meta Audience Network
+    광고 구성으로의 전환 기준, 광고 표시 간격,
+    Google Play Age Signals API, 개인 일정 보호,
+    개인정보 국외 처리, 데이터 삭제 및 이용자 권리,
+    카운트다운 계산과 시간 관련 기능의 한계를 반영했습니다.
+  </p>
+</div>
+
+</section>
+
+<section id="ko-10">
+
+<h2>10. 개발자 정보 및 문의</h2>
+
+<div class="service-box">
+  <p><strong>개발자명:</strong> JCraft Studio</p>
+  <p><strong>앱명:</strong> Countdown Board</p>
+  <p><strong>플랫폼:</strong> Google Play (Android)</p>
+  <p>
+    <strong>개발자 연락처:</strong>
+    Google Play 스토어 해당 앱의 공식 등록정보 또는
+    JCraft Studio 개발자 프로필에 표시된 연락처 및
+    앱 지원 항목
+  </p>
+</div>
+
+<p>
+개인정보 처리, 데이터 삭제, 이용자 권리 행사,
+카운트다운 계산 오류 및 앱 이용 관련 문의는
+Google Play에 공개된 개발자 연락처를 통해
+제출할 수 있습니다.
+</p>
+
+<p>
+이용자가 문의 과정에서 자발적으로 제공하는 연락처,
+문의 내용 및 첨부파일은 문의 대응과 관계 법령상
+의무 이행에 필요한 범위와 기간 동안 처리될 수 있습니다.
+</p>
+
+<p>
+문의 과정에서 제공된 개인정보 또는 개인 일정 데이터를
+광고 타기팅, 상업적 프로파일링 또는 AI 모델 학습에
+사용하지 않습니다.
+</p>
+
+<p>
+문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는
+법령상 보존 의무가 있는 경우를 제외하고 적절하게 삭제합니다.
+</p>
+
+<div class="warning">
+  <strong>문의 시 개인정보 보호</strong>
+  <p>
+    기술적인 오류를 문의하는 경우 앱 버전, 기기 모델,
+    Android 버전, 기기 시간대 및 오류 내용을 제공하면
+    문제 확인에 도움이 될 수 있습니다.
+  </p>
+  <p>
+    실제 생년월일, 가족의 개인정보, 의료 일정,
+    회사 내부 일정 및 기타 민감한 정보는
+    불필요하게 전송하지 마시기 바랍니다.
+  </p>
+  <p>
+    가능한 경우 가상의 일정으로 오류를 재현하거나
+    개인정보가 제거된 화면 캡처를 이용하시기 바랍니다.
+  </p>
+</div>
+
+<h3>10.1 개인정보처리방침 웹페이지</h3>
+
+<p>
+본 웹페이지는 브라우저 언어 설정 및 URL 언어 선택값을
+이용하여 한국어 또는 영어 개인정보처리방침을 표시합니다.
+</p>
+
+<p>
+본 HTML 자체에는 광고 스크립트, 방문자 추적용 분석 스크립트,
+추적용 쿠키 또는 브라우저 로컬 저장소를 사용하는 코드가
+포함되어 있지 않습니다.
+</p>
+
+<p>
+호스팅 서비스는 웹페이지 제공 및 보안을 위해 IP 주소,
+접속 시각 및 요청 관련 기술 정보를 독립적으로
+처리할 수 있습니다.
+</p>
+
+<h3>10.2 적용 법령 및 언어</h3>
+
+<p>
+본 개인정보처리방침은 대한민국의 관련 법령을 기본으로
+해석하며 앱이 제공되는 국가 및 이용자의 거주 지역에서
+강제적으로 적용되는 개인정보 보호법과 소비자 보호법이
+적용될 수 있습니다.
+</p>
+
+<p>
+본 개인정보처리방침은 한국어와 영어로 제공되며
+두 언어 버전은 동일한 정보 처리 방식을 설명하기 위한 것입니다.
+언어의 차이가 이용자의 법적 권리를 제한하지 않습니다.
+</p>
+
+<p class="muted">
+  시행일: 본 개정 방침 게시일 기준<br>
+  최종 수정일: 2026-12-14
+</p>
+
+<a class="top-link" href="#top">페이지 위로 이동</a>
+
+</section>
+</article>
+
+<!-- ==================== ENGLISH ==================== -->
+
+<article class="card" id="en" lang="en">
+
+<h2>Privacy Summary</h2>
+
+<p>
+This Privacy Policy applies to the mobile application
+<strong>Countdown Board</strong> (the "App"), independently
+developed and operated by JCraft Studio
+(the "Developer," "we," "us," or "our").
+</p>
+
+<p>
+The App provides countdown displays and event management
+functionality based on target dates selected by users.
+The App is designed to minimize unnecessary collection
+and processing of personal information.
+</p>
+
+<div class="notice">
+  <strong>Privacy Protection Principles</strong>
+  <ul>
+    <li>No separate account registration or login is required.</li>
+    <li>Countdown events and preferences are generally stored locally.</li>
+    <li>Personal event data is not automatically transmitted to Developer-operated servers.</li>
+    <li>Event titles, dates, and records are not used for advertising targeting or AI model training.</li>
+    <li>The intended current advertising configuration uses Meta Audience Network as its sole advertising network through Unity LevelPlay.</li>
+    <li>Banner and interstitial advertisements are used. Rewarded advertisements are not provided.</li>
+    <li>Interstitial advertisements are designed to have a minimum three-minute display interval.</li>
+    <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+  </ul>
+</div>
+
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#en-1">Information Collection</a></li>
+    <li><a href="#en-2">Local Data Storage</a></li>
+    <li><a href="#en-3">Third-Party Services</a></li>
+    <li><a href="#en-4">Advertising and Privacy Choices</a></li>
+    <li><a href="#en-5">Children's Privacy and Age Safeguards</a></li>
+    <li><a href="#en-6">Data Security and Deletion</a></li>
+    <li><a href="#en-7">Copyright and Intellectual Property</a></li>
+    <li><a href="#en-8">Countdown Functionality and Liability</a></li>
+    <li><a href="#en-9">Changes to This Privacy Policy</a></li>
+    <li><a href="#en-10">Developer Information and Contact</a></li>
+  </ol>
+</nav>
+
+<section id="en-1">
+
+<h2>1. Information Collection</h2>
+
+<h3>1.1 Information Not Directly Required</h3>
+
+<p>
+The App does not provide separate account registration
+or login functionality. Users are not required to directly
+provide the following information to the Developer
+for core countdown functionality:
+</p>
+
+<ul>
+  <li>Legal names.</li>
+  <li>Email addresses and telephone numbers.</li>
+  <li>Residential addresses.</li>
+  <li>Government identification numbers or identity documents.</li>
+  <li>Bank account or payment card information.</li>
+  <li>Contact lists, call logs, or SMS contents.</li>
+  <li>Precise GPS location.</li>
+  <li>Medical information or biometric information.</li>
+</ul>
+
+<p>
+However, event titles or dates entered directly by users
+may contain personal information.
+Such information is processed locally to the extent necessary
+to provide the requested countdown functionality.
+</p>
+
+<p>
+Advertising and platform services may process technical
+information and age-related information as described
+in Sections 3 through 5.
+</p>
+
+<p>
+Contact information, inquiry contents, and attachments
+voluntarily submitted to the Developer during support
+requests may also be processed.
+</p>
+
+<h3>1.2 Information That May Be Processed</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Information processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Countdown event titles</td>
+  <td>Identifying and displaying events</td>
+  <td>Local processing and storage</td>
+</tr>
+<tr>
+  <td>Target dates and times</td>
+  <td>Calculating remaining periods and time</td>
+  <td>Local processing and storage</td>
+</tr>
+<tr>
+  <td>Countdown event information</td>
+  <td>Managing and reviewing events</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Display options and preferences</td>
+  <td>Maintaining user settings</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Language preferences</td>
+  <td>Displaying supported languages</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Device date, time, and time zone</td>
+  <td>Countdown calculations</td>
+  <td>Local processing</td>
+</tr>
+<tr>
+  <td>Advertising display times and state</td>
+  <td>Advertising frequency management</td>
+  <td>Necessary local processing</td>
+</tr>
+<tr>
+  <td>Advertising-related technical information</td>
+  <td>Advertising and measurement</td>
+  <td>Relevant advertising services</td>
+</tr>
+<tr>
+  <td>Age-related information</td>
+  <td>Legal compliance and age safeguards</td>
+  <td>Necessary local processing</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Actual processing and storage may vary depending
+on the installed App version and functionality used.
+</p>
+
+<h3>1.3 Purposes of Processing</h3>
+
+<ul>
+  <li>Creating and managing countdown events.</li>
+  <li>Calculating and displaying time remaining until target dates.</li>
+  <li>Reviewing and modifying existing events.</li>
+  <li>Maintaining display options, language, and preferences.</li>
+  <li>Providing banner and interstitial advertisements.</li>
+  <li>Ordinary advertising performance measurement and frequency management.</li>
+  <li>Diagnosing technical errors and maintaining service stability.</li>
+  <li>Preventing fraud and invalid traffic.</li>
+  <li>Complying with applicable laws and protecting user rights.</li>
+</ul>
+
+<p>
+Personal event data, advertising-related technical information,
+and age-related information are processed for distinct purposes.
+Google Play Age Signals information is processed only for
+the limited purposes described in Section 5.
+</p>
+
+</section>
+
+<section id="en-2">
+
+<h2>2. Local Data Storage</h2>
+
+<h3>2.1 Local Storage on User Devices</h3>
+
+<p>
+The App may store information locally on users' devices
+to provide core functionality and convenience, including:
+</p>
+
+<ul>
+  <li>Countdown events created by users.</li>
+  <li>Event titles and target dates.</li>
+  <li>Supported event-related settings.</li>
+  <li>Display options and App preferences.</li>
+  <li>Language preferences.</li>
+  <li>Times and state information necessary for advertising frequency management.</li>
+</ul>
+
+<p>
+The Developer does not automatically upload personal events,
+dates, titles, or preferences to its own servers.
+The Developer does not operate a separate online event database
+for centrally collecting or managing individual users' schedules.
+</p>
+
+<p>
+Core countdown functionality is designed to operate without
+a separate Developer-operated server.
+Advertising and necessary platform services may require
+Internet connectivity.
+</p>
+
+<h3>2.2 Personal Information Contained in Events</h3>
+
+<p>
+Countdown events created directly by users may contain
+personal information such as:
+</p>
+
+<ul>
+  <li>Birthdays and anniversaries.</li>
+  <li>Weddings and family events.</li>
+  <li>Examination, admission, and graduation dates.</li>
+  <li>Planned travel dates.</li>
+  <li>Work schedules and project deadlines.</li>
+  <li>Personal target dates.</li>
+  <li>Medical appointments or other sensitive personal events.</li>
+</ul>
+
+<p>
+Such information is processed to provide requested event
+displays and countdown calculations.
+The contents of an event do not establish a user's
+actual identity or personal characteristics.
+</p>
+
+<div class="notice">
+  <strong>Personal Event Data Protection Principles</strong>
+  <ul>
+    <li>No direct provision of event titles or target dates to advertising SDKs.</li>
+    <li>No personalized advertising selection using birthdays or anniversaries.</li>
+    <li>No inference of actual user age from event data.</li>
+    <li>No commercial analysis of family relationships, marital status, occupation, or financial circumstances.</li>
+    <li>No inference of health conditions or diseases from medical appointments.</li>
+    <li>No assessment of academic abilities or achievements from examination schedules.</li>
+    <li>No tracking of actual locations or movement histories from travel schedules.</li>
+    <li>No advertising targeting using personal schedules or lifestyle patterns.</li>
+    <li>No sale or rental of personal event data.</li>
+    <li>No AI model training or commercial data product development using event data.</li>
+  </ul>
+</div>
+
+<h3>2.3 Entering Other Individuals' Personal Information</h3>
+
+<p>
+Users may create events relating to family members,
+friends, children, or colleagues.
+When entering other individuals' personal information,
+users must have appropriate authorization or another
+lawful basis where required by applicable laws.
+</p>
+
+<div class="warning">
+  <strong>Privacy When Entering and Displaying Events</strong>
+  <p>
+    Do not unnecessarily enter government identification
+    numbers, account passwords, financial information,
+    or detailed medical records into event titles.
+  </p>
+  <p>
+    Personal schedules may become visible to other people
+    through shared screens, display-board presentations,
+    or screenshots. Exercise caution when using the App
+    in public locations.
+  </p>
+</div>
+
+<h3>2.4 Android Backups and Device Transfers</h3>
+
+<p>
+Some local information may be separately retained or restored
+through Android system backups, device transfers,
+manufacturer environments, and user backup settings.
+</p>
+
+<p>
+Actual backup availability and restoration scope depend
+on the App's backup configuration and device settings.
+The Developer does not guarantee the availability of
+separate online event synchronization or remote recovery services.
+</p>
+
+</section>
+
+<section id="en-3">
+
+<h2>3. Third-Party Services</h2>
+
+<p>
+The App is designed to use the following third-party
+services to support free service operation and
+ongoing maintenance.
+</p>
+
+<div class="service-box">
+  <strong>Unity LevelPlay</strong>
+  <p>
+    An advertising mediation platform supporting
+    advertisement requests, advertising management,
+    ordinary performance measurement, and fraud prevention.
+  </p>
+  <ul>
+    <li><a href="https://unity.com/legal/privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+           target="_blank" rel="noopener noreferrer">
+      Unity Game Player and App User Privacy Policy</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+           target="_blank" rel="noopener noreferrer">
+      Unity Privacy FAQ</a></li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Meta Audience Network</strong>
+  <p>
+    The sole advertising delivery network in the
+    intended current advertising configuration,
+    supporting advertisement delivery, performance
+    measurement, security, and fraud prevention.
+  </p>
+  <ul>
+    <li><a href="https://www.facebook.com/privacy/policy/"
+           target="_blank" rel="noopener noreferrer">
+      Meta Privacy Policy</a></li>
+    <li><a href="https://www.facebook.com/audiencenetwork/"
+           target="_blank" rel="noopener noreferrer">
+      Meta Audience Network</a></li>
+  </ul>
+</div>
+
+<div class="service-box">
+  <strong>Google Play and Android</strong>
+  <p>
+    App distribution, necessary platform functionality,
+    and applicable age-related safeguards.
+  </p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+      Google Privacy Policy</a></li>
+    <li><a href="https://developer.android.com/google/play/age-signals/overview"
+           target="_blank" rel="noopener noreferrer">
+      Google Play Age Signals API Documentation</a></li>
+  </ul>
+</div>
+
+<p>
+Google AdMob, Google Mobile Ads SDK, Unity Ads,
+ironSource Ads, Unity AdQuality, AppLovin, and Pangle
+are not part of the intended current advertising
+delivery configuration.
+</p>
+
+<h3>3.1 Information Processing by Third-Party Services</h3>
+
+<p>
+Third-party services may process technical information
+necessary for advertising, service reliability,
+advertising performance measurement, and fraud prevention.
+</p>
+
+<p>
+Actual processing may vary according to SDK versions,
+service configurations, geographic regions,
+device settings, and privacy choices.
+</p>
+
+<h3>3.2 Sharing and Disclosure</h3>
+
+<p>
+The Developer does not sell or rent users' personal events,
+target dates, event titles, or preferences.
+Such information is not directly provided to advertisers,
+insurance companies, medical institutions, travel agencies,
+educational institutions, or data brokers for commercial purposes.
+</p>
+
+<p>
+Information may be processed or disclosed in the following
+circumstances, subject to applicable laws:
+</p>
+
+<ul>
+  <li>When users independently provide event information or screenshots to external services.</li>
+  <li>When advertising or platform services process technical information described in this Privacy Policy.</li>
+  <li>When disclosure of information actually held by the Developer is required by law or valid legal process.</li>
+  <li>When lawful processing is necessary to address security incidents or legal disputes.</li>
+</ul>
+
+<p>
+In certain jurisdictions, disclosure of advertising identifiers
+may constitute sale, sharing, or targeted advertising under
+applicable privacy laws. Relevant opt-out rights may apply.
+</p>
+
+<p>
+Google Play Age Signals information is subject to the separate
+purpose and disclosure restrictions described in Section 5.
+</p>
+
+<h3>3.3 International Data Processing</h3>
+
+<p>
+Unity, Meta, Google, and associated global service providers
+may process or retain technical information outside users'
+countries or regions.
+</p>
+
+<p>Such information may include:</p>
+
+<ul>
+  <li>Advertising identifiers and permitted device identifiers.</li>
+  <li>IP addresses and general connection region information.</li>
+  <li>Device and operating-system information.</li>
+  <li>App identifiers and version information.</li>
+  <li>Advertising requests, impressions, and clicks.</li>
+  <li>Errors and technical diagnostic information.</li>
+</ul>
+
+<p>
+Specific processing countries, transfer arrangements,
+retention periods, and safeguards depend on actual service
+configurations and provider privacy resources.
+</p>
+
+<p>
+The Developer does not internationally transmit personal
+events, target dates, or Google Play Age Signals information
+for storage on its own servers.
+</p>
+
+<p>
+When users independently use external cloud services or
+system backup functionality, those services may process
+information internationally.
+Where applicable laws require specific international
+transfer notices, consent, or safeguards,
+those requirements apply.
+</p>
+
+<h3>3.4 Previous App Versions</h3>
+
+<p>
+Previous App versions may have used Google AdMob and
+Google Mobile Ads SDK to provide advertisements.
+Users continuing to use earlier releases may remain subject
+to the data processing practices of advertising services
+included in those releases.
+</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy"
+         target="_blank" rel="noopener noreferrer">
+    Google Privacy Policy</a></li>
+  <li><a href="https://policies.google.com/technologies/ads"
+         target="_blank" rel="noopener noreferrer">
+    Google Advertising Privacy Information</a></li>
+</ul>
+
+</section>
+
+<section id="en-4">
+
+<h2>4. Advertising and Privacy Choices</h2>
+
+<h3>4.1 Advertising Formats</h3>
+
+<p>
+The intended current advertising configuration uses
+Meta Audience Network as its sole advertising network
+through Unity LevelPlay.
+</p>
+
+<p>The current configuration uses:</p>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>The current configuration does not provide:</p>
+
+<ul>
+  <li>Rewarded advertisements.</li>
+  <li>Rewarded feature unlocks.</li>
+  <li>Temporary advertising exemptions obtained through advertisement viewing.</li>
+  <li>Advertisement viewing specifically intended to support the Developer.</li>
+  <li>Interstitial advertisements triggered by App exit.</li>
+</ul>
+
+<p>
+The intended current configuration does not include
+separate cross-promotional features for the Developer's
+other applications or web utilities.
+</p>
+
+<h3>4.2 Interstitial Advertising Interval</h3>
+
+<div class="notice">
+  <strong>Minimum Interstitial Advertising Interval</strong>
+  <ul>
+    <li>Minimum interval: three minutes (180 seconds).</li>
+    <li>Reference time: actual display time of the preceding interstitial advertisement.</li>
+    <li>The interval is designed to continue elapsing while the App is closed or unused.</li>
+    <li>Restarting the App is designed not to reset the remaining interval.</li>
+    <li>Failed advertisement displays are distinguished from successful displays.</li>
+    <li>Expiration of the interval does not automatically trigger or guarantee an advertisement.</li>
+  </ul>
+</div>
+
+<p>
+Interstitial advertisements may appear at natural
+functional transitions when applicable display
+conditions are satisfied.
+</p>
+
+<p>
+Advertising presentation is intended to avoid unnecessary
+interference with event reviews and ongoing countdown displays.
+</p>
+
+<p>
+Advertisement viewing, advertisement clicks, and advertising
+revenue information are not used as criteria for changing
+countdown target dates or remaining-time calculations.
+</p>
+
+<h3>4.3 Advertising-Related Information</h3>
+
+<p>
+Unity LevelPlay, Meta Audience Network, and associated
+advertising technology providers may process
+information such as:
+</p>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Advertising information processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Identifiers</td>
+  <td>Android Advertising ID and permitted device identifiers</td>
+  <td>Advertising and measurement</td>
+</tr>
+<tr>
+  <td>Network information</td>
+  <td>IP address and connectivity</td>
+  <td>Advertising and security</td>
+</tr>
+<tr>
+  <td>Approximate location</td>
+  <td>General region inferred from IP address</td>
+  <td>Service operation</td>
+</tr>
+<tr>
+  <td>Device information</td>
+  <td>Model, manufacturer, operating system, and language</td>
+  <td>Compatibility and operations</td>
+</tr>
+<tr>
+  <td>App information</td>
+  <td>App identifiers, versions, and SDK information</td>
+  <td>Advertising operations</td>
+</tr>
+<tr>
+  <td>Advertising interactions</td>
+  <td>Requests, impressions, and clicks</td>
+  <td>Performance measurement</td>
+</tr>
+<tr>
+  <td>Technical usage</td>
+  <td>SDK-related events and App activity</td>
+  <td>Service operation</td>
+</tr>
+<tr>
+  <td>Diagnostics</td>
+  <td>Errors, crashes, and performance information</td>
+  <td>Service reliability</td>
+</tr>
+<tr>
+  <td>Security information</td>
+  <td>Invalid traffic and fraud-related signals</td>
+  <td>Fraud prevention</td>
+</tr>
+<tr>
+  <td>Privacy choices</td>
+  <td>Consent and restriction status, where applicable</td>
+  <td>Respecting user choices</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Actual information processing may vary according to
+SDK versions, advertising service configurations,
+geographic regions, device settings, privacy choices,
+and applicable laws.
+</p>
+
+<h3>4.4 Separation of Personal Events from Advertising</h3>
+
+<div class="notice">
+  <strong>Information Not Directly Provided to Advertising SDKs</strong>
+  <ul>
+    <li>Countdown event lists created by users.</li>
+    <li>Individual event titles and contents.</li>
+    <li>Target dates and target times.</li>
+    <li>Birthdays, anniversaries, family events, and personal goals.</li>
+    <li>Examination, work, travel, and other personal schedules.</li>
+    <li>Other individuals' personal information contained in events.</li>
+    <li>Lifestyle patterns and personal characteristics inferred from event data.</li>
+    <li>Google Play Age Signals information and age confirmation status.</li>
+  </ul>
+  <p>
+    The Developer does not use such information for advertising
+    targeting, marketing, user tracking, commercial profiling,
+    or AI model training.
+  </p>
+</div>
+
+<p>
+The Developer may review ordinary aggregated advertising
+performance and revenue reports without combining them
+with individual events, lifestyle patterns,
+or user age information.
+</p>
+
+<h3>4.5 Advertising Personalization and User Choices</h3>
+
+<p>
+Advertising services may provide personalized or
+non-personalized advertisements depending on geographic
+regions, device settings, service configurations,
+privacy choices, and applicable laws.
+</p>
+
+<p>
+Users may manage supported advertising identifier reset,
+deletion, and advertising privacy settings through Android.
+</p>
+
+<p>
+Additional privacy choice mechanisms may be used where
+available through the App or advertising service providers.
+</p>
+
+<p>
+Restricting personalized advertising or deleting an
+advertising identifier does not necessarily stop all
+advertisements or all technical information processing.
+</p>
+
+<p>
+Where applicable laws require prior consent, withdrawal,
+opt-out, or processing restriction mechanisms,
+those requirements and user choices must be respected.
+</p>
+
+<p>
+Installing or using the App, reading this Privacy Policy,
+or confirming adult status does not itself satisfy
+separately required advertising-related privacy
+consent procedures.
+</p>
+
+<h3>4.6 Core Functionality During Advertising Restrictions</h3>
+
+<p>
+Core countdown event creation, event management,
+remaining-time displays, and preference management are
+designed to remain available when advertisements are unavailable,
+advertising requests fail, or advertising is restricted
+by age-related safeguards.
+</p>
+
+<p>
+This remains subject to applicable laws and
+platform eligibility requirements.
+</p>
+
+<h3>4.7 Device Permissions and System Capabilities</h3>
+
+<div class="table-wrap" role="region" tabindex="0"
+     aria-label="Device permissions and purposes">
+<table>
+<thead>
+<tr>
+  <th scope="col">Permission or Capability</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Internet access</td>
+  <td>Advertising and necessary platform communications.</td>
+</tr>
+<tr>
+  <td>Network state</td>
+  <td>Checking network connectivity.</td>
+</tr>
+<tr>
+  <td>Advertising ID</td>
+  <td>Permitted advertising delivery and measurement.</td>
+</tr>
+<tr>
+  <td>App-specific storage</td>
+  <td>Storing countdown events and preferences.</td>
+</tr>
+<tr>
+  <td>Device date and time</td>
+  <td>Countdown calculations.</td>
+</tr>
+<tr>
+  <td>Device language settings</td>
+  <td>Supported-language selection.</td>
+</tr>
+<tr>
+  <td>Google Play platform functionality</td>
+  <td>App distribution and applicable age-related safeguards.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+These are examples of permissions and system capabilities
+that may be used. Actual inclusion depends on the installed
+App version, Android version, and SDK configuration.
+</p>
+
+<p>
+Core countdown functionality does not require access to
+contacts, cameras, microphones, call logs, SMS contents,
+or precise GPS location.
+</p>
+
+<p>
+The Developer does not guarantee the availability of
+automatic transmission or synchronization of event data
+with external calendars or other services.
+</p>
+
+</section>
+
+<section id="en-5">
+
+<h2>5. Children's Privacy and Age-Related Safeguards</h2>
+
+<h3>5.1 Intended App Users</h3>
+
+<p>
+The App is a general-purpose countdown utility and is not
+primarily directed toward children under 13 or children
+as otherwise defined by applicable local laws.
+</p>
+
+<p>
+The Developer does not operate a service intended to
+induce children to submit personal information directly
+or knowingly collect personal information from children.
+</p>
+
+<p>
+Children or minors may nevertheless use the App, and parents
+or guardians may create events relating to children.
+Additional child privacy requirements may apply depending
+on actual target audiences, content ratings, distribution
+regions, Google Play requirements, and applicable laws.
+</p>
+
+<h3>5.2 Google Play Age Signals API</h3>
+
+<p>
+The App may use Google Play Age Signals API to support
+legal compliance and age-appropriate App experiences.
+</p>
+
+<p>
+Age ranges, age-related status, and associated signals
+supplied through Google Play are processed locally
+to the extent necessary for those purposes.
+</p>
+
+<p>
+Signal availability and contents may vary according to
+geographic regions, Google Play account status,
+platform settings, and applicable laws.
+</p>
+
+<p>
+The Developer does not directly request users' exact dates
+of birth, government identification numbers, identity documents,
+or identity document photographs for age confirmation.
+</p>
+
+<p>
+Birthdays, anniversaries, or other dates entered into
+countdown events are not used as substitute evidence
+of actual user age or identity.
+</p>
+
+<h3>5.3 Age-Related Protective Measures</h3>
+
+<p>
+Within the scope permitted by applicable laws and
+Google Play requirements, the App is designed to restrict
+the following operations when a user is identified as
+under 18 or required age confirmation cannot be completed:
+</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>
+Necessary safeguards are designed to remain in effect
+while age confirmation is pending, when necessary age
+signals are unavailable, or when an age confirmation
+error occurs.
+</p>
+
+<p>
+Necessary safeguards may continue to apply when users
+postpone age confirmation.
+</p>
+
+<p>
+Where separately supported, self-reported adult confirmation
+may be used only where legally and contractually permitted.
+It does not replace mandatory age verification or
+parental approval procedures.
+</p>
+
+<p>
+Where age confirmation is not required, applicable laws,
+platform requirements, and protective App settings
+continue to govern necessary safeguards.
+</p>
+
+<p>
+These restrictions concern application-initiated advertising
+SDK initialization, advertisement requests, and displays.
+Independent SDK initialization and internal network communications
+depend on the actual technical configuration of the relevant release.
+</p>
+
+<div class="notice">
+  <strong>Core Countdown Functionality During Advertising Restrictions</strong>
+  <p>
+    When advertisements are unavailable or restricted,
+    the following functionality is designed to remain
+    available, subject to applicable laws and
+    platform eligibility requirements:
+  </p>
+  <ul>
+    <li>Creating countdown events.</li>
+    <li>Setting event titles and target dates.</li>
+    <li>Viewing remaining periods and time.</li>
+    <li>Managing existing events.</li>
+    <li>Managing display options and language preferences.</li>
+  </ul>
+</div>
+
+<h3>5.4 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+  <strong>Google Play Age Signals Processing Principles</strong>
+  <p>
+    The Developer processes age-related information received
+    through the Google Play Age Signals API solely for
+    compliance with applicable laws and the provision of
+    age-appropriate App experiences, and does not use such
+    information for any other purpose.
+  </p>
+  <p>
+    Age signals are not used as advertising service inputs,
+    advertising targeting criteria, or monetization
+    optimization data.
+  </p>
+  <p>
+    Age-related safeguards are applied only within the scope
+    permitted by applicable laws and relevant Google Play requirements.
+  </p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, user tracking, or profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+  <li>No commercial optimization of advertising frequency, placement, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No commercial analysis combining age information with countdown events or personal records.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+  <li>No use as proof of legal identity or parental authority.</li>
+</ul>
+
+<h3>5.5 Distinction Between User Age and Event Dates</h3>
+
+<p>
+Age-related information supplied through Google Play Age Signals
+API relates to the relevant App usage environment.
+It does not represent dates contained in countdown events
+or the dates of birth of other individuals.
+</p>
+
+<p>
+When users enter a child's birthday, a family anniversary,
+or an event concerning another person, the App does not treat
+that date as the actual App user's date of birth or age.
+</p>
+
+<ul>
+  <li>No estimation of actual user age from birthdays or anniversaries.</li>
+  <li>No use of age information as an input to countdown calculation algorithms.</li>
+  <li>No alteration of user-selected target dates based on age information.</li>
+  <li>No commercial alteration or manipulation of remaining-time calculations or countdown results based on age information.</li>
+  <li>No insertion of age information into personal event data.</li>
+  <li>No use of age confirmation results as proof of event ownership or authorization to process personal information.</li>
+</ul>
+
+<h3>5.6 Parents' and Legal Representatives' Rights</h3>
+
+<p>
+Parents and legal guardians may use supported Android
+and Google Play parental controls.
+</p>
+
+<p>
+Concerns regarding inappropriate processing of children's
+personal information may be submitted using the
+Developer contact information described in Section 10.
+Where necessary, the Developer may verify lawful authorization
+and review appropriate protective and deletion measures
+under applicable laws.
+</p>
+
+<p>
+Where the Developer cannot remotely delete information
+stored exclusively on users' devices, the Developer may
+provide guidance concerning available local deletion methods.
+</p>
+
+<p>
+Where Google Play Families requirements apply, relevant
+advertising SDK, advertisement content, privacy, and
+parental requirements must be satisfied separately.
+Age-related safeguards alone do not establish compliance
+with every Families or content rating requirement.
+</p>
+
+<p>
+Additional information:
+<a href="https://developer.android.com/google/play/age-signals/overview"
+   target="_blank" rel="noopener noreferrer">
+  Google Play Age Signals API Documentation
+</a>
+</p>
+
+</section>
+
+<section id="en-6">
+
+<h2>6. Data Security and Deletion</h2>
+
+<h3>6.1 Data Security</h3>
+
+<p>
+The Developer makes reasonable efforts to minimize unnecessary
+information access and processing and apply appropriate
+technical and organizational safeguards to protect user information.
+</p>
+
+<p>
+No method of mobile-device operation, operating-system operation,
+Internet transmission, or electronic storage can guarantee
+absolute security.
+</p>
+
+<p>
+Local storage alone does not establish that all event data
+and preferences are separately encrypted.
+</p>
+
+<div class="warning">
+  <strong>Recommended Privacy Practices</strong>
+  <ul>
+    <li>Use device screen-lock functionality.</li>
+    <li>Keep the App and operating system updated.</li>
+    <li>Avoid unnecessarily entering sensitive personal information into event titles.</li>
+    <li>Avoid exposing private schedules on shared screens.</li>
+    <li>Maintain separate, secure records of important events and deadlines.</li>
+    <li>Delete events that are no longer necessary.</li>
+  </ul>
+</div>
+
+<h3>6.2 Data Retention</h3>
+
+<p>
+Countdown events, target dates, display options, and preferences
+may remain stored locally for as long as necessary to provide
+functionality or until deleted by users.
+</p>
+
+<p>
+Passing a target date does not necessarily cause the
+associated event to be automatically deleted.
+Actual retention behavior may vary according to the App version.
+</p>
+
+<p>
+The actual display time of the preceding interstitial
+advertisement and necessary frequency-control state
+may be stored locally.
+</p>
+
+<p>
+Age-related information is processed only within the scope
+and duration necessary for legal compliance and
+age-appropriate safeguards.
+</p>
+
+<h3>6.3 Local Data Deletion</h3>
+
+<p>Users may manage or delete App data through:</p>
+
+<ul>
+  <li>Supported in-app individual countdown event deletion functionality.</li>
+  <li>Supported preference reset functionality.</li>
+  <li>Clearing App cache through Android settings.</li>
+  <li>Clearing App data through Android settings.</li>
+  <li>Uninstalling the App.</li>
+</ul>
+
+<p>
+Clearing cache alone may not remove all events or preferences.
+</p>
+
+<p>
+Clearing App data or uninstalling the App generally removes
+App-specific local data.
+However, some information may be restored depending on
+Android backup settings, device transfer functionality,
+and the App's actual backup configuration.
+</p>
+
+<p>
+Screenshots, externally shared event information, and backup
+data independently retained by users may remain after the
+App is uninstalled and may require separate management
+and deletion at their respective locations.
+</p>
+
+<h3>6.4 User Accounts and Remote Data Deletion</h3>
+
+<p>
+The App does not provide a separate Developer-operated
+account system. Accordingly, there is no independent App
+account requiring a separate deletion request to the Developer.
+</p>
+
+<p>
+The Developer cannot remotely access, modify, restore,
+or delete countdown events and preferences stored
+exclusively on users' devices.
+</p>
+
+<h3>6.5 Third-Party Data Retention and Deletion</h3>
+
+<p>
+Retention periods and deletion procedures for information
+processed by Unity, Meta, Google, and other third-party services
+are governed by their respective privacy policies and applicable laws.
+</p>
+
+<p>
+Clearing App data or uninstalling the App does not
+automatically delete information previously processed
+or retained by third-party services.
+</p>
+
+<h3>6.6 User Privacy Rights</h3>
+
+<p>
+Depending on applicable privacy laws, users may have rights to:
+</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>
+Requests concerning personal information actually processed
+or held by the Developer may be submitted using the
+contact information described in Section 10.
+</p>
+
+<p>
+For information independently managed by Unity, Meta,
+Google, or other third parties, users may also consult
+the respective providers' privacy request procedures.
+</p>
+
+</section>
+
+<section id="en-7">
+
+<h2>7. Copyright and Intellectual Property</h2>
+
+<p>
+Intellectual property rights relating to original App software,
+user interfaces, designs, text, icons, and independently
+created content belong to JCraft Studio or their
+respective lawful rights holders.
+</p>
+
+<p>
+The Developer does not claim ownership of personal events,
+event titles, target dates, or other personal records
+created by users.
+Rights in such information remain with their lawful rights holders.
+</p>
+
+<p>
+The Developer does not claim exclusive ownership of general
+date calculation principles, units of time, calendar systems,
+or ordinary countdown methods.
+</p>
+
+<p>
+Except where permitted by applicable law, users may not unlawfully
+copy, modify, distribute, or commercially exploit protected
+App software, designs, or original content.
+</p>
+
+<p>
+Google, Google Play, Android, Unity, Unity LevelPlay,
+Meta, and Meta Audience Network are names or trademarks
+belonging to their respective lawful owners.
+</p>
+
+<p>
+The App is an independently operated utility.
+Unless expressly stated, it is not officially affiliated with,
+endorsed by, sponsored by, or certified by any company,
+government authority, educational institution, event operator,
+or official scheduling service.
+</p>
+
+</section>
+
+<section id="en-8">
+
+<h2>8. Countdown Functionality and Scope of Liability</h2>
+
+<h3>8.1 Nature of the App</h3>
+
+<p>
+Countdown Board is a general-purpose convenience utility
+for reviewing remaining periods and managing personal events
+based on target dates and times entered by users.
+</p>
+
+<p>The App is not a professional system providing:</p>
+
+<ul>
+  <li>Official government or public institution scheduling.</li>
+  <li>Certified legal deadline or litigation deadline calculations.</li>
+  <li>Official examination or admission scheduling.</li>
+  <li>Real-time flight or transportation schedule verification.</li>
+  <li>Medical equipment or medication safety management.</li>
+  <li>Emergency or disaster response services.</li>
+  <li>Certified precision time-measurement equipment.</li>
+</ul>
+
+<h3>8.2 Countdown Calculation Basis and Limitations</h3>
+
+<p>
+Countdown results are calculated using target dates,
+supported time settings, and device time information.
+</p>
+
+<p>
+Displayed remaining periods may be affected by:
+</p>
+
+<ul>
+  <li>Target dates and times entered by users.</li>
+  <li>System date and time settings.</li>
+  <li>Time zone changes.</li>
+  <li>Local time changes resulting from international travel.</li>
+  <li>Daylight saving time transitions.</li>
+  <li>Inclusive date counting and display units.</li>
+  <li>Operating-system and App date calculation methods.</li>
+  <li>Device time synchronization errors.</li>
+</ul>
+
+<p>
+A user's expected date-counting method may differ from
+the App's display method.
+Users should independently verify target dates, times,
+and calculation conventions when managing important events.
+</p>
+
+<h3>8.3 App Closure and Background Operation</h3>
+
+<p>
+Countdown display updates and associated functionality
+may be affected by device conditions such as:
+</p>
+
+<ul>
+  <li>Android background execution restrictions.</li>
+  <li>Battery-saving and optimization settings.</li>
+  <li>Forced App termination or operating-system process termination.</li>
+  <li>Device restarts and power-off conditions.</li>
+  <li>Device date or time zone changes.</li>
+  <li>Operating-system versions and device performance.</li>
+</ul>
+
+<p>
+The Developer does not guarantee continuous real-time
+countdown display updates or uninterrupted background
+operations while the App is closed or the device is powered off.
+</p>
+
+<p>
+The fact that advertising frequency intervals are designed
+to continue elapsing while the App is closed does not establish
+that countdown displays continuously run in the background.
+</p>
+
+<div class="warning">
+  <strong>Important Events and Deadlines</strong>
+  <p>
+    Do not rely exclusively on the App to manage important
+    events such as examinations, flights, contracts,
+    tax filings, medical appointments, or legal deadlines.
+  </p>
+  <p>
+    Verify official schedules and deadlines with the
+    relevant institutions and, where necessary,
+    use independent calendars, alarms, or scheduling tools.
+  </p>
+</div>
+
+<h3>8.4 Accuracy of Target Dates and Events</h3>
+
+<p>
+Users must independently verify whether birthdays,
+anniversaries, examination dates, or other target dates
+entered into the App correspond to actual official schedules.
+</p>
+
+<p>
+The App does not certify the factual accuracy,
+official approval, or legal validity of events created by users.
+</p>
+
+<p>
+When an event changes or is canceled, users must update the
+stored event as necessary.
+The Developer does not guarantee automatic reflection of
+schedule changes made by external institutions.
+</p>
+
+<h3>8.5 External Services and Advertisements</h3>
+
+<p>
+Advertisements, privacy resources, and necessary platform links
+may open external websites or applications.
+</p>
+
+<p>
+Independent external services are governed by their
+respective privacy policies, terms, and security practices.
+</p>
+
+<p>
+External advertisements do not represent the Developer's
+official product endorsements, safety certifications,
+or official affiliations.
+</p>
+
+<h3>8.6 Availability and Scope of Liability</h3>
+
+<p>
+The Developer makes reasonable efforts to provide stable
+operation but does not unconditionally guarantee uninterrupted
+or error-free functionality on every device or fitness
+for a particular purpose.
+</p>
+
+<p>
+The following circumstances may affect App functionality
+or actual event management:
+</p>
+
+<ul>
+  <li>Incorrect date or time entries by users.</li>
+  <li>System time or time zone errors.</li>
+  <li>Misinterpretation of countdown calculation methods.</li>
+  <li>Schedule changes or cancellations by external institutions.</li>
+  <li>Device errors or App data loss.</li>
+  <li>Forced App termination or technical operating-system limitations.</li>
+  <li>External service failures.</li>
+  <li>User misuse or violation of applicable laws.</li>
+</ul>
+
+<p>
+Responsibility for missed events, expired deadlines,
+data loss, business losses, or other damages is determined
+according to applicable laws and the specific circumstances involved.
+</p>
+
+<p>
+Nothing in this Privacy Policy excludes or restricts liability,
+privacy obligations, consumer protections, or user rights
+that cannot lawfully be excluded or restricted.
+</p>
+
+</section>
+
+<section id="en-9">
+
+<h2>9. Changes to This Privacy Policy</h2>
+
+<p>
+This Privacy Policy may be revised to reflect changes in:
+</p>
+
+<ul>
+  <li>Countdown event functionality.</li>
+  <li>Date and time calculation methods.</li>
+  <li>Local storage, retention, and data deletion practices.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Advertising display intervals and frequency management.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>Device permissions and third-party service configurations.</li>
+  <li>Applicable laws and Google Play requirements.</li>
+</ul>
+
+<p>
+Updated versions will be published on this page
+with a revised last-updated date.
+</p>
+
+<p>
+Material changes will involve additional notices or separate
+consent procedures where required by applicable laws.
+Continued use of the App does not itself constitute consent
+where separate privacy consent is required by applicable law.
+</p>
+
+<p>
+Google Play Data safety disclosures will be reviewed and updated
+to reflect actual information processing practices,
+App permissions, and SDK configurations.
+</p>
+
+<div class="service-box">
+  <strong>Revision Summary</strong>
+  <p>Effective Date: Upon publication of this revised Privacy Policy.</p>
+  <p><strong>Last Updated: December 14, 2026</strong></p>
+  <p>
+    This revision reflects the intended transition to Unity LevelPlay
+    with Meta Audience Network, advertising interval management,
+    Google Play Age Signals API, personal event data protection,
+    international data processing, data deletion, applicable user
+    privacy rights, and countdown calculation and timing limitations.
+  </p>
+</div>
+
+</section>
+
+<section id="en-10">
+
+<h2>10. Developer Information and Contact</h2>
+
+<div class="service-box">
+  <p><strong>Developer:</strong> JCraft Studio</p>
+  <p><strong>Application:</strong> Countdown Board</p>
+  <p><strong>Platform:</strong> Google Play (Android)</p>
+  <p>
+    <strong>Developer Contact:</strong>
+    Developer contact information and App support details
+    published on the App's official Google Play Store listing
+    or the JCraft Studio developer profile.
+  </p>
+</div>
+
+<p>
+Privacy inquiries, data deletion requests, exercise of privacy rights,
+countdown calculation issues, and App support inquiries may be
+submitted through the Developer contact information published
+on Google Play.
+</p>
+
+<p>
+Contact information, inquiry contents, and attachments voluntarily
+provided during support requests may be processed for the scope
+and duration necessary to respond to inquiries and comply with
+applicable legal obligations.
+</p>
+
+<p>
+Personal information or personal event data submitted through
+support requests is not used for advertising targeting,
+commercial profiling, or AI model training.
+</p>
+
+<p>
+Information no longer necessary for inquiry handling will be
+appropriately deleted, except where retention is required
+by applicable laws.
+</p>
+
+<div class="warning">
+  <strong>Protect Personal Information When Requesting Support</strong>
+  <p>
+    When reporting technical problems, providing the App version,
+    device model, Android version, device time zone, and a description
+    of the error may assist with technical review.
+  </p>
+  <p>
+    Do not unnecessarily submit actual dates of birth,
+    family members' personal information, medical appointments,
+    confidential company schedules, or other sensitive information.
+  </p>
+  <p>
+    Where possible, reproduce errors using fictional events or
+    provide screenshots from which personal information has been removed.
+  </p>
+</div>
+
+<h3>10.1 Privacy Policy Webpage</h3>
+
+<p>
+This webpage uses browser language settings and URL language
+selections to display the Korean or English Privacy Policy.
+</p>
+
+<p>
+This HTML document does not contain advertising scripts,
+visitor-tracking analytics scripts, tracking cookies,
+or code that uses browser local storage.
+</p>
+
+<p>
+The hosting provider may independently process IP addresses,
+access times, and technical request information for webpage
+delivery and security.
+</p>
+
+<h3>10.2 Applicable Laws and Language</h3>
+
+<p>
+This Privacy Policy is generally interpreted in accordance
+with applicable laws of the Republic of Korea.
+Mandatory privacy and consumer protection laws in users'
+countries or regions, or countries where the App is
+distributed, may also apply.
+</p>
+
+<p>
+This Privacy Policy is available in Korean and English.
+Both language versions are intended to describe the same
+information processing practices.
+Language differences do not restrict mandatory legal rights.
+</p>
+
+<p class="muted">
+  Effective Date: Upon publication of this revised Privacy Policy.<br>
+  Last Updated: 2026-12-14
+</p>
+
+<a class="top-link" href="#top">Back to top</a>
+
+</section>
+</article>
+
+<!-- ==================== FOOTER ==================== -->
+
+<footer class="footer">
+  <p><strong>JCraft Studio</strong></p>
+  <p>Countdown Board</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Last Updated / 최종 수정일: 2026-12-14</p>
+  <p>
+    &copy; <span id="current-year">2026</span>
+    JCraft Studio. All rights reserved.
+  </p>
+  <a class="top-link" href="#top" id="footer-top-link">
+    맨 위로 이동
+  </a>
+</footer>
+
+</main>
+
+<!-- ==================== LANGUAGE SWITCH ==================== -->
+
+<script>
+(function () {
+  "use strict";
+
+  const sections = {
+    ko: document.getElementById("ko"),
+    en: document.getElementById("en")
+  };
+
+  const buttons = {
+    ko: document.getElementById("ko-button"),
+    en: document.getElementById("en-button")
+  };
+
+  const translations = {
+    ko: {
+      title: "Countdown Board 개인정보처리방침",
+      subtitle: "카운트다운 일정 및 이용자 개인정보 보호 안내",
+      updated: "최종 수정일: 2026-12-14",
+      top: "맨 위로 이동",
+      documentTitle:
+        "Countdown Board 개인정보처리방침 | JCraft Studio"
+    },
+    en: {
+      title: "Countdown Board Privacy Policy",
+      subtitle: "Countdown Events and User Privacy Protection",
+      updated: "Last Updated: 2026-12-14",
+      top: "Back to top",
+      documentTitle:
+        "Countdown Board Privacy Policy | JCraft Studio"
+    }
+  };
+
+  let currentLanguage = "ko";
+
+  function isValidLanguage(language) {
+    return language === "ko" || language === "en";
+  }
+
+  function languageFromHash() {
+    const hash = window.location.hash.slice(1).toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function getInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    const queryLanguage = new URLSearchParams(
+      window.location.search
+    ).get("lang");
+
+    if (isValidLanguage(queryLanguage)) {
+      return queryLanguage;
+    }
+
+    return (navigator.language || "ko")
+      .toLowerCase()
+      .startsWith("ko") ? "ko" : "en";
+  }
+
+  function setLanguage(language) {
+    const selected = isValidLanguage(language)
+      ? language
+      : "ko";
+
+    currentLanguage = selected;
+
+    const translation = translations[selected];
+
+    document.documentElement.lang = selected;
+
+    ["ko", "en"].forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.getElementById("page-title").textContent =
+      translation.title;
+
+    document.getElementById("subtitle").textContent =
+      translation.subtitle;
+
+    document.getElementById("updated-date").textContent =
+      translation.updated;
+
+    document.getElementById("footer-top-link").textContent =
+      translation.top;
+
+    document.title = translation.documentTitle;
+  }
+
+  function changeLanguage(language) {
+    if (!isValidLanguage(language)) {
+      return;
+    }
+
+    setLanguage(language);
+
+    try {
+      const url = new URL(window.location.href);
+
+      url.searchParams.set("lang", language);
+      url.hash = "";
+
+      window.history.replaceState(null, "", url);
+    } catch (error) {
+      // Language switching remains available even
+      // if URL updates are restricted.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    let targetId = window.location.hash.slice(1);
+    const normalized = targetId.toLowerCase();
+
+    if (normalized === "korean") {
+      targetId = "ko";
+    }
+
+    if (normalized === "english") {
+      targetId = "en";
+    }
+
+    const target = document.getElementById(targetId);
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.ko.addEventListener("click", function () {
+    changeLanguage("ko");
+  });
+
+  buttons.en.addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  window.addEventListener("hashchange", function () {
+    setLanguage(languageFromHash() || currentLanguage);
+    scrollToHashTarget();
+  });
+
+  window.addEventListener("popstate", function () {
+    setLanguage(getInitialLanguage());
+    scrollToHashTarget();
+  });
+
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+
+  setLanguage(getInitialLanguage());
+
+  document.getElementById("language-switcher").hidden = false;
+
+  if (window.location.hash) {
+    scrollToHashTarget();
+  }
+})();
+</script>
 
 </body>
 </html>
