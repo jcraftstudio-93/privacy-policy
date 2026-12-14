@@ -1,823 +1,4011 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light dark">
-  <meta name="description" content="JCraft Tactics Lab 개인정보처리방침 / Privacy Policy">
-  <title>개인정보처리방침 | JCraft Tactics Lab</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #ffffff;
-      --fg: #1b2633;
-      --muted: #586678;
-      --line: #e0e6eb;
-      --panel: #f5f8fa;
-      --accent: #087e75;
-    }
-    @media (prefers-color-scheme:dark) {
-      :root {
-        --bg: #0d1722;
-        --fg: #eef4f8;
-        --muted: #b8c6d2;
-        --line: #304353;
-        --panel: #172633;
-        --accent: #71e5c8;
-      }
-    }
-    * { box-sizing:border-box; }
-    body {
-      margin:0;
-      background:var(--bg);
-      color:var(--fg);
-      font-family:system-ui,-apple-system,"Segoe UI",
-        Roboto,"Noto Sans KR",sans-serif;
-      line-height:1.75;
-      overflow-wrap:anywhere;
-    }
-    .wrap {
-      max-width:880px;
-      margin:0 auto;
-      padding:26px 18px 54px;
-    }
-    header {
-      border-bottom:1px solid var(--line);
-      padding-bottom:20px;
-    }
-    h1 {
-      font-size:clamp(24px,5vw,32px);
-      line-height:1.3;
-      margin:0 0 8px;
-    }
-    h2 {
-      font-size:19px;
-      line-height:1.4;
-      margin:28px 0 10px;
-    }
-    p { margin:9px 0; }
-    ul { padding-left:23px; margin:8px 0 14px; }
-    li { margin:6px 0; }
-    a {
-      color:var(--accent);
-      text-underline-offset:3px;
-    }
-    .meta,.small {
-      color:var(--muted);
-      font-size:14px;
-    }
-    .language-switch {
-      display:flex;
-      gap:8px;
-      flex-wrap:wrap;
-      margin-top:16px;
-    }
-    .language-switch button {
-      cursor:pointer;
-      border:1px solid var(--line);
-      background:var(--panel);
-      color:var(--fg);
-      padding:9px 18px;
-      border-radius:10px;
-      font:inherit;
-      font-weight:650;
-    }
-    .language-switch button[aria-pressed="true"] {
-      background:var(--accent);
-      color:var(--bg);
-      border-color:var(--accent);
-    }
-    .notice {
-      margin:20px 0;
-      padding:15px 17px;
-      background:var(--panel);
-      border-radius:12px;
-      border:1px solid var(--line);
-    }
-    section { margin:0 0 8px; }
-    [hidden] { display:none !important; }
-    footer {
-      border-top:1px solid var(--line);
-      margin-top:32px;
-      padding-top:18px;
-      color:var(--muted);
-      font-size:13px;
-    }
-    button:focus-visible,
-    a:focus-visible {
-      outline:3px solid var(--accent);
-      outline-offset:3px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#087e75">
+<meta name="description" content="JCraft Tactics Lab 개인정보처리방침 / Privacy Policy">
+<title>개인정보처리방침 | JCraft Tactics Lab</title>
+
+<style>
+:root {
+  color-scheme:light dark;
+  --bg:#f4f8f7;
+  --fg:#1b2633;
+  --muted:#586678;
+  --line:#dce7e4;
+  --card:#ffffff;
+  --panel:#f5f8fa;
+  --accent:#087e75;
+  --heading:#126056;
+  --notice:#eaf7f3;
+  --warning:#fff8e8;
+  --warning-text:#80571d;
+  --warning-line:#ead5a5;
+  --shadow:0 6px 24px rgba(8,126,117,.06);
+}
+
+@media(prefers-color-scheme:dark) {
+  :root {
+    --bg:#0d1722;
+    --fg:#eef4f8;
+    --muted:#b8c6d2;
+    --line:#304353;
+    --card:#14212e;
+    --panel:#172633;
+    --accent:#71e5c8;
+    --heading:#a7e5ce;
+    --notice:#173b36;
+    --warning:#352d20;
+    --warning-text:#f3d79d;
+    --warning-line:#705a35;
+    --shadow:none;
+  }
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:20px;
+}
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  font-family:system-ui,-apple-system,"Segoe UI",
+    Roboto,"Noto Sans KR","Malgun Gothic",Arial,sans-serif;
+  line-height:1.8;
+  overflow-wrap:anywhere;
+}
+
+.wrap {
+  max-width:960px;
+  margin:0 auto;
+  padding:24px 16px 48px;
+}
+
+.hero {
+  padding:30px;
+  margin-bottom:20px;
+  border-radius:24px;
+  background:linear-gradient(135deg,#102c30,#075e56,#087e75);
+  color:#ffffff;
+  box-shadow:0 12px 30px rgba(8,126,117,.18);
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+
+.logo {
+  width:76px;
+  height:76px;
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;
+}
+
+.logo svg {
+  width:52px;
+  height:52px;
+}
+
+h1 {
+  font-size:clamp(24px,5vw,34px);
+  line-height:1.35;
+  margin:0;
+  letter-spacing:-.025em;
+}
+
+.subtitle {
+  color:#ccfbef;
+  font-size:14px;
+  margin:6px 0 0;
+}
+
+.developer {
+  margin:18px 0 0;
+  font-size:14px;
+  font-weight:700;
+}
+
+.date-label {
+  display:inline-block;
+  margin-top:12px;
+  padding:6px 12px;
+  border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;
+  background:rgba(255,255,255,.12);
+  font-size:13px;
+}
+
+.language-switch {
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.language-switch button {
+  cursor:pointer;
+  min-width:100px;
+  min-height:44px;
+  border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);
+  color:#ffffff;
+  padding:9px 18px;
+  border-radius:12px;
+  font:inherit;
+  font-size:14px;
+  font-weight:700;
+}
+
+.language-switch button:hover {
+  background:rgba(255,255,255,.22);
+}
+
+.language-switch button[aria-pressed="true"] {
+  background:#ffffff;
+  color:#075e56;
+  border-color:#ffffff;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline:3px solid #eab308;
+  outline-offset:4px;
+}
+
+.card {
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:clamp(18px,4vw,28px);
+  margin:16px 0;
+  box-shadow:var(--shadow);
+}
+
+h2 {
+  font-size:21px;
+  line-height:1.45;
+  margin:0 0 14px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--line);
+  color:var(--heading);
+}
+
+h3 {
+  font-size:17px;
+  color:var(--heading);
+  margin:22px 0 8px;
+}
+
+p {
+  margin:10px 0 14px;
+}
+
+ul,ol {
+  padding-left:24px;
+  margin:10px 0 16px;
+}
+
+li {
+  margin-bottom:6px;
+}
+
+a {
+  color:var(--accent);
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+
+.notice,.warning,.service-box {
+  margin:16px 0;
+  padding:15px 17px;
+  border:1px solid var(--line);
+  border-radius:12px;
+}
+
+.notice {
+  background:var(--notice);
+  border-left:4px solid var(--accent);
+}
+
+.warning {
+  background:var(--warning);
+  color:var(--warning-text);
+  border-color:var(--warning-line);
+  border-left:4px solid #d6a244;
+}
+
+.service-box {
+  background:var(--panel);
+}
+
+.notice > :last-child,
+.warning > :last-child,
+.service-box > :last-child {
+  margin-bottom:0;
+}
+
+.table-wrap {
+  overflow-x:auto;
+  margin:16px 0;
+  border:1px solid var(--line);
+  border-radius:12px;
+}
+
+table {
+  width:100%;
+  min-width:360px;
+  border-collapse:collapse;
+}
+
+th,td {
+  padding:11px 12px;
+  text-align:left;
+  vertical-align:top;
+  font-size:14px;
+  border-bottom:1px solid var(--line);
+}
+
+th {
+  background:var(--notice);
+  color:var(--heading);
+}
+
+tr:last-child td {
+  border-bottom:0;
+}
+
+.toc ol {
+  columns:2;
+  column-gap:28px;
+}
+
+.toc li {
+  break-inside:avoid;
+  font-size:14px;
+}
+
+.muted {
+  color:var(--muted);
+  font-size:14px;
+}
+
+code {
+  padding:2px 6px;
+  border-radius:6px;
+  background:var(--panel);
+  font-family:ui-monospace,Consolas,monospace;
+}
+
+.top-link {
+  display:inline-block;
+  margin-top:12px;
+  font-size:13px;
+  font-weight:700;
+}
+
+footer {
+  margin-top:28px;
+  padding:22px 12px;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:13px;
+  text-align:center;
+}
+
+footer p {
+  margin:5px 0;
+}
+
+[hidden] {
+  display:none !important;
+}
+
+@media(max-width:600px) {
+  .wrap {
+    padding:12px 10px 32px;
+  }
+
+  .hero,.card {
+    padding:20px 16px;
+    border-radius:16px;
+  }
+
+  .brand {
+    gap:12px;
+  }
+
+  .logo {
+    width:56px;
+    height:56px;
+    border-radius:15px;
+  }
+
+  .logo svg {
+    width:40px;
+    height:40px;
+  }
+
+  h2 {
+    font-size:19px;
+  }
+
+  h3 {
+    font-size:16px;
+  }
+
+  .toc ol {
+    columns:1;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior:auto;
+  }
+}
+
+@media print {
+  :root {
+    color-scheme:light;
+    --bg:#ffffff;
+    --card:#ffffff;
+    --fg:#111111;
+    --muted:#555555;
+    --line:#dddddd;
+    --accent:#087e75;
+    --heading:#126056;
+    --panel:#f5f8fa;
+    --notice:#eaf7f3;
+    --warning:#fff8e8;
+    --warning-text:#80571d;
+    --warning-line:#dddddd;
+    --shadow:none;
+  }
+
+  .wrap {
+    max-width:none;
+    padding:0;
+  }
+
+  .hero {
+    background:#ffffff;
+    color:#111111;
+    padding:12px 0;
+    box-shadow:none;
+  }
+
+  .subtitle,.date-label {
+    color:#333333;
+  }
+
+  .logo,.language-switch,.toc,.top-link {
+    display:none;
+  }
+
+  .card {
+    border:0;
+    padding:12px 0;
+    box-shadow:none;
+  }
+
+  article[hidden] {
+    display:block !important;
+  }
+
+  #policy-en {
+    break-before:page;
+  }
+
+  h2,h3 {
+    break-after:avoid;
+  }
+
+  table {
+    min-width:0;
+  }
+
+  th,td {
+    font-size:11px;
+    padding:8px;
+  }
+}
+</style>
 </head>
-<body>
+
+<body id="top">
 <div class="wrap">
-  <header>
-    <h1 id="page-title">개인정보처리방침</h1>
-    <p class="meta">JCraft Tactics Lab · JCraft Studio</p>
-    <p class="meta" id="updated-label">
-      최종 수정일: 2026년 11월 10일
-    </p>
-    <nav class="language-switch" aria-label="Language / 언어">
-      <button id="lang-ko-btn" type="button"
-        aria-pressed="true" onclick="setLanguage('ko')">
-        한국어
-      </button>
-      <button id="lang-en-btn" type="button"
-        aria-pressed="false" onclick="setLanguage('en')">
-        English
-      </button>
-    </nav>
-  </header>
 
-  <main>
-    <article id="policy-ko" lang="ko">
-      <div class="notice">
-        <strong>핵심 안내:</strong>
-        전술 프로젝트·선수명·포메이션·장면 정보는
-        기본적으로 이용자 기기에 저장됩니다.
-        개발자는 이를 자체 서버로 업로드하는
-        기능을 운영하지 않습니다.
-        다만 광고를 제공하는 Unity LevelPlay 및
-        Unity Ads와 관련 광고 파트너가 기기 정보와
-        광고 관련 데이터를 처리할 수 있습니다.
-      </div>
+<header class="hero">
+  <div class="brand">
 
-      <section>
-        <h2>1. 적용 범위 및 운영자</h2>
-        <p>
-          본 개인정보처리방침은
-          <strong>JCraft Studio</strong>
-          (이하 “개발자”)가 제공하는
-          <strong>JCraft Tactics Lab</strong>
-          (이하 “앱”)에서 정보를 어떻게 처리하는지
-          설명합니다.
-          앱은 축구 포메이션, 선수 및 공의 움직임을
-          작성·재생·보관하는 전술 설계 도구입니다.
-        </p>
-        <p>
-          기본 기능은 회원가입이나 로그인 없이
-          사용할 수 있습니다.
-          앱의 핵심 기능과 광고 서비스의 정보 처리는
-          구분됩니다.
-        </p>
-      </section>
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 56 56" fill="none"
+           xmlns="http://www.w3.org/2000/svg">
 
-      <section>
-        <h2>2. 기기에 저장하는 정보</h2>
-        <p>
-          앱은 기능을 제공하기 위해 다음 데이터를
-          사용자 기기의 앱 저장 영역에 보관할 수 있습니다.
-        </p>
-        <ul>
-          <li>전술 프로젝트 이름, 생성·수정 시각 및 기록 목록</li>
-          <li>팀 이름, 포메이션, 선수 이름·포지션</li>
-          <li>장면별 선수·공 좌표, 이동 경로 및 애니메이션 재생 시간</li>
-          <li>언어·화면 테마 설정, 보상형 광고로 부여된 전면광고 면제 종료 시각</li>
-        </ul>
-        <p>
-          이러한 정보는 앱의 로컬 저장 기능을 위해
-          사용되며, 개발자의 별도 사용자 계정이나
-          전술 데이터 서버로 자동 전송하지 않습니다.
-        </p>
-        <p>
-          이용자가 전술 JSON을 복사하거나 가져오는 경우
-          해당 내용은 이용자의 선택에 따라 클립보드를
-          거칠 수 있습니다.
-          복사된 데이터는 운영체제 또는 사용자가
-          붙여넣은 다른 앱의 처리 정책에 영향을
-          받을 수 있습니다.
-          타인의 민감한 개인정보를 선수명이나 메모 등에
-          입력하지 않는 것을 권장합니다.
-        </p>
-      </section>
+        <rect x="5" y="7" width="46" height="42" rx="5"
+              stroke="#ffffff" stroke-width="2"/>
 
-      <section>
-        <h2>3. 광고 SDK가 처리할 수 있는 정보</h2>
-        <p>
-          앱은 광고 표시를 위해
-          <strong>Unity LevelPlay</strong> 광고 미디에이션과
-          <strong>Unity Ads</strong>를 사용합니다.
-          SDK 및 실제 연동된 광고 파트너는
-          서비스 제공 방식과 이용자 설정에 따라
-          다음 정보를 수집·이용·공유할 수 있습니다.
-        </p>
-        <ul>
-          <li>광고 식별자(Android Advertising ID), 기타 기기·앱 식별 정보</li>
-          <li>IP 주소, 국가·지역 등 IP 주소에서 추정되는 대략적 위치</li>
-          <li>기기 모델, 운영체제, 언어, 앱 버전 및 기술적 진단 정보</li>
-          <li>광고 요청·노출·클릭·시청, 보상형 광고 완료 등 광고 상호작용 정보</li>
-          <li>광고 성과 분석, 빈도 관리 및 부정행위 방지에 필요한 정보</li>
-        </ul>
-        <p>
-          광고 네트워크는 관련 법령과 이용자 선택에 따라
-          맞춤형 광고를 위해 데이터를 처리하거나
-          파트너와 공유할 수 있습니다.
-          여기 기재한 항목이 모든 이용자에게 항상
-          수집된다는 의미는 아닙니다.
-        </p>
-        <p>
-          자세한 내용:
-          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank" rel="noopener noreferrer">
-            Unity 앱 이용자 개인정보처리방침
-          </a>,
-          <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
-            target="_blank" rel="noopener noreferrer">
-            Unity 개인정보 FAQ
-          </a>.
-        </p>
-      </section>
+        <path d="M28 7V49"
+              stroke="#ffffff" stroke-width="1.5"/>
 
-      <section>
-        <h2>4. 정보 이용 목적 및 제3자</h2>
-        <ul>
-          <li>
-            <strong>개발자:</strong>
-            전술 편집, 애니메이션 재생,
-            기록 저장·삭제, 앱 설정 유지
-          </li>
-          <li>
-            <strong>Unity 및 실제 연동 광고 파트너:</strong>
-            배너·전면·보상형 광고 제공, 측정,
-            보안 및 부정행위 방지
-          </li>
-        </ul>
-        <p>
-          개발자는 로컬 전술 기록을 광고 목적으로
-          외부 업체에 직접 판매하지 않습니다.
-          다만 광고 SDK를 통한 데이터의 제공·공유는
-          별개이며 Unity의 정책과 적용되는
-          광고 파트너의 정책에 따릅니다.
-        </p>
-        <p>
-          광고 관련 정보는 국외에 위치한
-          서비스 제공업체의 시스템에서 처리될 수 있습니다.
-          실제 처리 주체, 국가, 보관·삭제 기간은
-          해당 사업자의 최신 공지와 적용 법령을 따릅니다.
-        </p>
-      </section>
+        <circle cx="28" cy="28" r="7"
+                stroke="#ffffff" stroke-width="1.5"/>
 
-      <section>
-        <h2>5. 접근 권한</h2>
-        <p>
-          앱은 광고 및 네트워크 서비스를 위해
-          인터넷·네트워크 상태 관련 기능과
-          광고 식별자를 사용할 수 있습니다.
-          축구 전술 편집 자체에는 카메라, 마이크,
-          연락처 또는 정밀 위치 권한이 필요하지 않습니다.
-          실제 권한은 설치 버전과 포함된 SDK의
-          최종 권한 목록에 따라 달라질 수 있습니다.
-        </p>
-      </section>
+        <rect x="5" y="18" width="9" height="20"
+              stroke="#ffffff" stroke-width="1.5"/>
 
-      <section>
-        <h2>6. 보관 기간 및 삭제 방법</h2>
-        <ul>
-          <li>
-            전술 기록은 이용자가 앱에서 개별 삭제하거나
-            전체 삭제하기 전까지 기기에 보관될 수 있습니다.
-          </li>
-          <li>
-            앱 설정 및 보상형 광고 면제 기록은
-            앱 데이터 삭제 시 제거할 수 있습니다.
-            면제 혜택은 설정된 시간이 지나면 만료됩니다.
-          </li>
-          <li>
-            기기 설정에서 앱 데이터를 삭제하거나
-            앱을 제거하면 일반적으로 기기에 저장된
-            앱 데이터가 삭제됩니다.
-          </li>
-          <li>
-            운영체제 백업·복원 기능,
-            사용자가 별도로 복사한 JSON 또는
-            클립보드 데이터는 별도로 남을 수 있습니다.
-          </li>
-          <li>
-            광고 SDK가 처리한 정보는 개발자의
-            로컬 기록 삭제와 별도로 해당 광고 서비스
-            제공업체의 보관·삭제 정책을 따릅니다.
-          </li>
-        </ul>
-        <p>
-          앱은 회원 계정을 생성하지 않으므로
-          별도의 계정 삭제 절차는 없습니다.
-          데이터 관련 추가 문의는 아래 문의처를
-          이용해 주세요.
-        </p>
-      </section>
+        <rect x="42" y="18" width="9" height="20"
+              stroke="#ffffff" stroke-width="1.5"/>
 
-      <section>
-        <h2>7. 이용자의 권리 및 광고 선택</h2>
-        <p>
-          이용자는 전술 기록을 확인·수정·삭제하고,
-          기기 설정에서 광고 식별자 및 관련
-          개인정보 선택을 관리할 수 있습니다.
-          Unity 광고에서 개인정보 설정 기능이 제공되면
-          해당 기능을 통해 맞춤형 광고 관련 선택을
-          변경할 수 있습니다.
-        </p>
-        <p>
-          Unity가 처리하는 개인정보의
-          열람·정정·삭제 등의 요청은
-          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank" rel="noopener noreferrer">
-            Unity의 개인정보 안내
-          </a>에 기재된 절차를 참고할 수 있습니다.
-          적용 법령에 따른 권리 행사와
-          개발자 문의도 가능합니다.
-        </p>
-      </section>
+        <g fill="#a7f3d0">
+          <circle cx="17" cy="16" r="3"/>
+          <circle cx="17" cy="40" r="3"/>
+          <circle cx="24" cy="28" r="3"/>
+        </g>
 
-      <section>
-        <h2>8. 데이터 보안</h2>
-        <p>
-          앱은 주요 전술 데이터를 사용자 기기에 저장하여
-          개발자 서버로의 불필요한 전송을
-          줄이도록 설계되었습니다.
-          광고 서비스와의 통신 및 광고 데이터
-          보안 조치는 관련 SDK 제공업체의
-          기술적·관리적 보호조치와 정책에 따릅니다.
-          다만 어떠한 저장·전송 방식도
-          절대적인 보안을 보장하지는 않습니다.
-        </p>
-      </section>
+        <g fill="#ffffff">
+          <circle cx="39" cy="16" r="3"/>
+          <circle cx="39" cy="40" r="3"/>
+          <circle cx="34" cy="28" r="3"/>
+        </g>
 
-      <section>
-        <h2>9. 아동 관련 안내</h2>
-        <p>
-          앱의 핵심 기능은 이용자의 연령,
-          연락처나 실명 입력을 요구하지 않습니다.
-          아동이 앱을 사용하는 경우에도 광고 SDK의
-          데이터 처리는 해당 법령, Google Play 정책,
-          광고 서비스의 연령 관련 설정에 따라
-          달라질 수 있습니다.
-          보호자는 기기의 개인정보·광고 설정을 확인하고
-          필요한 경우 개발자에게 문의할 수 있습니다.
-        </p>
-      </section>
+        <path d="M20 36L29 20L36 14"
+              stroke="#fbbf24"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-dasharray="3 3"/>
 
-      <section>
-        <h2>10. 저작권 및 제3자 권리</h2>
-        <p>
-          앱의 자체 개발 소프트웨어,
-          인터페이스 및 독창적인 디자인에 관한 권리는
-          개발자 또는 정당한 권리자에게 있습니다.
-          이용자가 직접 작성한 전술 내용에 대한 권리 및
-          제3자 콘텐츠 사용 책임은 관련 법령과
-          원권리자의 권리에 따릅니다.
-        </p>
-        <p>
-          이용자는 권한이 없는 구단 로고, 선수 사진,
-          상표 또는 기타 저작물을 앱의 자료나
-          외부 공유 콘텐츠에 무단 사용하지 않아야 합니다.
-          본 앱은 특정 축구 구단·리그·협회·대회 운영기관의
-          공식 제품이 아니며, 별도 표시가 없는 한
-          제휴·후원·승인을 의미하지 않습니다.
-        </p>
-      </section>
+        <path d="M30 14H36V20"
+              stroke="#fbbf24"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"/>
 
-      <section>
-        <h2>11. 서비스 및 외부 광고에 관한 안내</h2>
-        <p>
-          앱은 이용자가 수동으로 축구 전술을 구성하고
-          시각화하기 위한 도구로,
-          실제 경기 결과, 전술의 성공 또는
-          전문적인 지도 성과를 보증하지 않습니다.
-          외부 광고나 연결된 사이트·서비스에는
-          해당 제3자의 정책이 적용될 수 있습니다.
-          본 안내는 적용 법령상 인정되는 이용자의
-          권리를 제한하지 않습니다.
-        </p>
-      </section>
-
-      <section>
-        <h2>12. 방침 변경</h2>
-        <p>
-          앱 기능, 광고 SDK, 적용 법령 또는
-          실제 정보 처리 방식이 변경되면
-          본 방침을 수정할 수 있습니다.
-          중요한 변경사항은 본 페이지 또는 앱을 통해
-          알리고, 수정일을 갱신합니다.
-        </p>
-      </section>
-
-      <section>
-        <h2>13. 개발자 및 문의</h2>
-        <p>
-          <strong>개발자:</strong> JCraft Studio
-        </p>
-        <p>
-          <strong>앱:</strong> JCraft Tactics Lab
-        </p>
-        <p>
-          개인정보 보호 및 앱 이용 관련 문의는
-          <strong>Google Play 스토어의
-          JCraft Tactics Lab 앱 상세 페이지</strong>에
-          표시된 <strong>‘앱 지원’ 또는
-          ‘개발자 연락처’</strong>를
-          참고해 주시기 바랍니다.
-        </p>
-      </section>
-    </article>
-
-    <!-- ENGLISH -->
-    <article id="policy-en" lang="en" hidden>
-      <div class="notice">
-        <strong>At a glance:</strong>
-        Tactical projects, player names,
-        formations and animation frames are
-        stored primarily on your device.
-        The Developer does not operate a server
-        that automatically uploads this content.
-        However, Unity LevelPlay, Unity Ads and
-        their advertising partners may process
-        device and advertising information.
-      </div>
-
-      <section>
-        <h2>1. Scope and Developer</h2>
-        <p>
-          This Privacy Policy describes how
-          <strong>JCraft Studio</strong>
-          (the “Developer”) handles information in
-          <strong>JCraft Tactics Lab</strong>
-          (the “App”), a tool for designing,
-          animating and saving soccer/football tactics.
-        </p>
-        <p>
-          The core features do not require
-          account registration or sign-in.
-          Local tactical data and advertising
-          data are handled separately.
-        </p>
-      </section>
-
-      <section>
-        <h2>2. Information Stored on Your Device</h2>
-        <p>
-          The App may save the following
-          information in its local app storage:
-        </p>
-        <ul>
-          <li>
-            Tactical project names, created or
-            updated times, and saved records
-          </li>
-          <li>
-            Team names, formations, player names
-            and positions
-          </li>
-          <li>
-            Player and ball coordinates,
-            movement paths and animation timing
-          </li>
-          <li>
-            Language and theme preferences,
-            and the expiry time of any
-            rewarded interstitial-ad exemption
-          </li>
-        </ul>
-        <p>
-          These data support local app features
-          and are not automatically uploaded
-          to a separate Developer-operated
-          account or tactics server.
-        </p>
-        <p>
-          If you copy or import tactics as JSON,
-          that content may pass through your
-          device clipboard at your direction.
-          Clipboard content may be accessible
-          according to your operating system
-          or the privacy practices of other apps
-          into which you paste it.
-          Please avoid entering sensitive
-          personal information about other people
-          in player names or other fields.
-        </p>
-      </section>
-
-      <section>
-        <h2>3. Information Advertising SDKs May Process</h2>
-        <p>
-          The App uses
-          <strong>Unity LevelPlay</strong> mediation
-          and <strong>Unity Ads</strong>
-          to display advertising.
-          Depending on SDK configuration,
-          active advertising partners,
-          device settings and applicable law,
-          these services may collect, use or share:
-        </p>
-        <ul>
-          <li>
-            Advertising identifiers
-            (such as the Android Advertising ID)
-            and other device/app identifiers
-          </li>
-          <li>
-            IP address and approximate location
-            inferred from it
-          </li>
-          <li>
-            Device model, operating system,
-            language, app version and
-            technical diagnostic data
-          </li>
-          <li>
-            Ad requests, impressions, clicks,
-            views and rewarded-ad completion events
-          </li>
-          <li>
-            Information needed for measurement,
-            frequency management and fraud prevention
-          </li>
-        </ul>
-        <p>
-          Ad networks may process or share
-          information with advertising partners
-          for personalized advertising where
-          permitted by law and user choices.
-          This does not mean every listed data
-          type is collected from every user
-          in every situation.
-        </p>
-        <p>
-          More information:
-          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank" rel="noopener noreferrer">
-            Unity Game Player and App User Privacy Policy
-          </a> and
-          <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
-            target="_blank" rel="noopener noreferrer">
-            Unity Privacy FAQ
-          </a>.
-        </p>
-      </section>
-
-      <section>
-        <h2>4. Purposes and Third Parties</h2>
-        <ul>
-          <li>
-            <strong>Developer:</strong>
-            tactical editing, animation playback,
-            local record storage/deletion and
-            preference management
-          </li>
-          <li>
-            <strong>Unity and active advertising partners:</strong>
-            banner, interstitial and rewarded ads,
-            measurement, security and fraud prevention
-          </li>
-        </ul>
-        <p>
-          The Developer does not directly sell
-          locally saved tactical records
-          for advertising purposes.
-          Advertising SDK processing and sharing
-          are separate activities governed by Unity's
-          and applicable partners' policies.
-        </p>
-        <p>
-          Advertising information may be processed
-          by service providers in other countries.
-          The relevant providers' current notices
-          and applicable laws govern the actual
-          recipients, locations, retention and
-          deletion practices.
-        </p>
-      </section>
-
-      <section>
-        <h2>5. Permissions</h2>
-        <p>
-          The App may use internet/network
-          connectivity and advertising identifiers
-          to deliver ads and related services.
-          Editing soccer tactics itself does
-          not require access to your camera,
-          microphone, contacts or precise location.
-          Actual permissions may depend on
-          the released version and SDKs
-          included in the final build.
-        </p>
-      </section>
-
-      <section>
-        <h2>6. Retention and Deletion</h2>
-        <ul>
-          <li>
-            Tactical records may remain on
-            your device until you delete
-            individual records or all records
-            in the App.
-          </li>
-          <li>
-            App preferences and rewarded-ad
-            exemption information can be removed
-            by clearing app data.
-            A rewarded exemption expires
-            at its configured time.
-          </li>
-          <li>
-            Clearing the App's storage or
-            uninstalling it generally removes
-            its locally stored data.
-          </li>
-          <li>
-            Operating-system backups,
-            separately copied JSON content and
-            clipboard data may remain independently.
-          </li>
-          <li>
-            Advertising data retained by SDK providers
-            is subject to their separate retention
-            and deletion procedures.
-          </li>
-        </ul>
-        <p>
-          The App does not create user accounts,
-          so there is no separate account-deletion process.
-          Please use the contact below for
-          additional questions.
-        </p>
-      </section>
-
-      <section>
-        <h2>7. Your Rights and Advertising Choices</h2>
-        <p>
-          You may view, edit and delete
-          tactical records.
-          You can also manage advertising identifiers
-          and related privacy choices
-          in your device settings.
-          Where a Unity ad provides privacy controls,
-          you may use them to manage certain
-          personalized advertising choices.
-        </p>
-        <p>
-          For requests regarding personal data
-          processed by Unity, including access,
-          correction or deletion, see
-          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
-            target="_blank" rel="noopener noreferrer">
-            Unity's privacy information
-          </a>.
-          You may also contact the Developer
-          to exercise rights available under
-          applicable law.
-        </p>
-      </section>
-
-      <section>
-        <h2>8. Data Security</h2>
-        <p>
-          The App stores core tactics locally
-          to reduce unnecessary transmission
-          to Developer-operated servers.
-          Security safeguards for advertising
-          communications and advertising-related
-          data are governed by the relevant
-          SDK providers' practices and policies.
-          No method of storage or transmission
-          can be guaranteed completely secure.
-        </p>
-      </section>
-
-      <section>
-        <h2>9. Children's Privacy</h2>
-        <p>
-          The App's core features do not ask
-          users to provide their age,
-          contact details or legal name.
-          Where children use the App,
-          advertising data practices may depend
-          on applicable laws, Google Play policies
-          and the advertising providers'
-          age-related settings.
-          Parents or guardians can review device
-          privacy and ad settings and contact
-          the Developer with questions.
-        </p>
-      </section>
-
-      <section>
-        <h2>10. Copyright and Third-Party Rights</h2>
-        <p>
-          Rights in the App's original software,
-          interface and original designs
-          belong to the Developer or their
-          legitimate rights holders.
-          Rights to tactics created by users,
-          and responsibility for third-party
-          materials used in them, remain subject
-          to applicable law and the rights
-          of their owners.
-        </p>
-        <p>
-          Users should not use club logos,
-          player photographs, trademarks or
-          other copyrighted materials without
-          appropriate rights or permissions.
-          The App is not an official product
-          of any particular football club,
-          league, association or competition
-          organizer and does not imply endorsement,
-          sponsorship or affiliation unless
-          expressly stated.
-        </p>
-      </section>
-
-      <section>
-        <h2>11. Service and External Advertising Notice</h2>
-        <p>
-          The App is a tool for manually
-          designing and visualizing tactics,
-          not a guarantee of match results,
-          tactical success or professional
-          coaching outcomes.
-          External advertisements and linked
-          services may be governed by their
-          respective third-party terms and policies.
-          This notice does not limit
-          non-waivable rights under applicable law.
-        </p>
-      </section>
-
-      <section>
-        <h2>12. Changes to This Policy</h2>
-        <p>
-          We may update this Policy if app
-          functionality, advertising SDKs,
-          applicable law or actual data
-          practices change.
-          Material updates will be communicated
-          through this page or the App,
-          and the revision date will be updated.
-        </p>
-      </section>
-
-      <section>
-        <h2>13. Developer and Contact</h2>
-        <p>
-          <strong>Developer:</strong> JCraft Studio
-        </p>
-        <p>
-          <strong>App:</strong> JCraft Tactics Lab
-        </p>
-        <p>
-          For privacy-related questions or
-          App support, please refer to the
-          <strong>‘App support’ or
-          ‘Developer contact’</strong> section of
-          the <strong>JCraft Tactics Lab
-          listing on the Google Play Store</strong>.
-        </p>
-      </section>
-    </article>
-  </main>
-
-  <footer>
-    <div>
-      © 2026 JCraft Studio.
-      All rights reserved in original app materials,
-      subject to applicable third-party rights.
+      </svg>
     </div>
+
     <div>
-      JCraft Tactics Lab · Privacy Policy · 2026-11-10
+      <h1 id="page-title">개인정보처리방침</h1>
+      <p class="subtitle" id="subtitle">
+        JCraft Tactics Lab · 축구 전술 설계
+      </p>
     </div>
-  </footer>
+
+  </div>
+
+  <p class="developer">JCraft Studio</p>
+
+  <span class="date-label" id="updated-label">
+    최종 수정일: 2026-12-14
+  </span>
+
+  <nav class="language-switch"
+       id="language-switcher"
+       aria-label="Language / 언어"
+       hidden>
+
+    <button id="lang-ko-btn"
+            type="button"
+            lang="ko"
+            aria-controls="policy-ko"
+            aria-pressed="false">
+      한국어
+    </button>
+
+    <button id="lang-en-btn"
+            type="button"
+            lang="en"
+            aria-controls="policy-en"
+            aria-pressed="false">
+      English
+    </button>
+
+  </nav>
+</header>
+
+<main>
+
+<!-- ======================================== -->
+<!-- 한국어 개인정보처리방침                   -->
+<!-- ======================================== -->
+
+<article id="policy-ko" lang="ko">
+
+<section class="card">
+<h2>개인정보 처리 핵심 안내</h2>
+
+<p>
+본 개인정보처리방침은 JCraft Studio(이하 "개발자")가
+제공하는 모바일 애플리케이션
+<strong>JCraft Tactics Lab</strong>(이하 "앱")에 적용됩니다.
+</p>
+
+<p>
+앱은 축구 포메이션, 선수 배치, 선수 및 공의 움직임을
+작성하고 애니메이션으로 재생하며 전술 프로젝트를
+보관하기 위한 독립적인 전술 설계 유틸리티입니다.
+</p>
+
+<div class="notice">
+<strong>개인정보 보호 원칙</strong>
+<ul>
+  <li>별도의 회원가입 및 로그인이 필요하지 않습니다.</li>
+  <li>전술 프로젝트와 선수 정보는 기기 내부에서 처리합니다.</li>
+  <li>전술 데이터를 개발자 서버로 자동 전송하지 않습니다.</li>
+  <li>전술 데이터를 광고 SDK에 직접 전달하지 않습니다.</li>
+  <li>선수 정보 및 전술 데이터를 광고 타기팅이나 AI 모델 학습에 사용하지 않습니다.</li>
+  <li>최신 광고 구성은 Unity LevelPlay를 통한 Meta Audience Network 단독 광고를 기준으로 합니다.</li>
+  <li>배너 및 전면광고를 사용하며 보상형 광고는 제공하지 않습니다.</li>
+  <li>전면광고는 최소 3분의 표시 간격을 적용하도록 설계되었습니다.</li>
+  <li>Google Play Age Signals 정보는 법령 준수 및 연령에 적합한 앱 이용 환경 제공 목적으로만 처리합니다.</li>
+</ul>
 </div>
 
+<div class="warning">
+<strong>전술 및 선수 정보 입력 시 주의사항</strong>
+<p>
+실제 선수명, 팀 내부 전술, 비공개 경기 전략 및
+이용자가 작성한 메모에는 타인의 개인정보나
+팀의 기밀정보가 포함될 수 있습니다.
+</p>
+<p>
+이용자는 해당 정보를 입력하거나 외부에 공유할 때
+정당한 이용 권한과 관련 법령을 확인해야 합니다.
+가능한 경우 선수 번호, 별칭 또는 가상의 이름을
+이용하시기 바랍니다.
+</p>
+</div>
+</section>
+
+<nav class="card toc" aria-label="목차">
+<h2>목차</h2>
+<ol>
+  <li><a href="#ko-1">적용 범위 및 운영자</a></li>
+  <li><a href="#ko-2">기기에 저장하는 정보</a></li>
+  <li><a href="#ko-3">광고 SDK 및 정보 처리</a></li>
+  <li><a href="#ko-4">정보 이용 목적 및 제3자</a></li>
+  <li><a href="#ko-5">접근 권한</a></li>
+  <li><a href="#ko-6">보관 기간 및 삭제 방법</a></li>
+  <li><a href="#ko-7">이용자의 권리 및 광고 선택</a></li>
+  <li><a href="#ko-8">데이터 보안</a></li>
+  <li><a href="#ko-9">아동 개인정보 및 연령 보호</a></li>
+  <li><a href="#ko-10">저작권 및 제3자 권리</a></li>
+  <li><a href="#ko-11">서비스 및 외부 광고 안내</a></li>
+  <li><a href="#ko-12">방침 변경</a></li>
+  <li><a href="#ko-13">개발자 및 문의</a></li>
+</ol>
+</nav>
+
+<section class="card" id="ko-1">
+<h2>1. 적용 범위 및 운영자</h2>
+
+<p>
+본 개인정보처리방침은 JCraft Studio가 제공하는
+JCraft Tactics Lab에서 정보를 처리하는 방식과
+이용자의 개인정보 보호 선택권을 설명합니다.
+</p>
+
+<p>앱의 주요 기능은 다음과 같습니다.</p>
+
+<ul>
+  <li>축구 전술 프로젝트 작성 및 저장</li>
+  <li>팀 이름과 포메이션 설정</li>
+  <li>선수 이름 및 포지션 설정</li>
+  <li>전술 장면별 선수 및 공의 배치</li>
+  <li>선수와 공의 이동 경로 작성</li>
+  <li>전술 애니메이션 작성 및 재생</li>
+  <li>전술 프로젝트 기록 조회 및 관리</li>
+  <li>전술 JSON 복사 및 가져오기</li>
+  <li>저장된 전술 기록 삭제</li>
+  <li>언어 및 화면 테마 설정</li>
+</ul>
+
+<p>
+앱의 핵심 기능은 별도의 회원가입이나 로그인 없이
+사용할 수 있으며, 개발자가 운영하는 전술 데이터
+서버 없이 기기 내부에서 동작하도록 설계되었습니다.
+</p>
+
+<p>
+광고 및 필요한 Google Play 플랫폼 기능은
+인터넷 연결을 사용할 수 있습니다.
+로컬 중심 앱이라는 설명은 앱 전체에서 모든 네트워크
+통신이 발생하지 않는다는 의미는 아닙니다.
+</p>
+
+<div class="service-box">
+<p><strong>개발자:</strong> JCraft Studio</p>
+<p><strong>앱명:</strong> JCraft Tactics Lab</p>
+<p><strong>플랫폼:</strong> Google Play (Android)</p>
+<p>
+<strong>개발자 연락처:</strong>
+Google Play 스토어의 해당 앱 상세 페이지에
+표시된 앱 지원 및 개발자 연락처를 참고하시기 바랍니다.
+</p>
+</div>
+</section>
+
+<section class="card" id="ko-2">
+<h2>2. 기기에 저장하는 정보</h2>
+
+<h3>2.1 직접적인 개인정보 수집</h3>
+
+<p>
+앱은 별도의 사용자 계정을 생성하지 않으며,
+핵심 전술 편집 기능을 이용하기 위해 다음 정보를
+개발자에게 직접 제출할 필요가 없습니다.
+</p>
+
+<ul>
+  <li>이용자의 법적 실명</li>
+  <li>전화번호 및 이메일 주소</li>
+  <li>주민등록번호 및 정부 발급 신분증</li>
+  <li>정확한 주소 및 GPS 위치정보</li>
+  <li>은행계좌 및 결제카드 정보</li>
+  <li>연락처 목록 및 통화기록</li>
+</ul>
+
+<p>
+다만 이용자가 선수 이름, 팀 이름, 프로젝트 이름 및
+기타 입력 항목에 직접 작성하는 내용에는 개인정보나
+비공개 정보가 포함될 수 있습니다.
+이러한 내용은 이용자가 요청한 기능을 제공하기 위해
+기기 내부에서 처리합니다.
+</p>
+
+<h3>2.2 로컬 처리 및 저장 항목</h3>
+
+<div class="table-wrap"
+     role="region"
+     tabindex="0"
+     aria-label="로컬 정보 처리 항목">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">처리 목적</th>
+  <th scope="col">처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>전술 프로젝트 이름</td>
+  <td>프로젝트 식별 및 관리</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>생성 및 수정 시각</td>
+  <td>프로젝트 기록 관리</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>팀 이름</td>
+  <td>전술 구성 및 표시</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>포메이션</td>
+  <td>선수 배치 및 전술 작성</td>
+  <td>로컬 처리 및 저장</td>
+</tr>
+<tr>
+  <td>선수 이름 및 포지션</td>
+  <td>선수 식별 및 전술 표시</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>장면별 선수 및 공 좌표</td>
+  <td>전술 장면 구성</td>
+  <td>로컬 처리 및 저장</td>
+</tr>
+<tr>
+  <td>선수 및 공의 이동 경로</td>
+  <td>전술 애니메이션 구성</td>
+  <td>로컬 처리 및 저장</td>
+</tr>
+<tr>
+  <td>애니메이션 재생 시간</td>
+  <td>장면 전환 및 재생</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>전술 JSON 데이터</td>
+  <td>프로젝트 복사 및 가져오기</td>
+  <td>이용자 요청에 따른 처리</td>
+</tr>
+<tr>
+  <td>언어 및 화면 테마</td>
+  <td>이용자 환경 유지</td>
+  <td>로컬 저장</td>
+</tr>
+<tr>
+  <td>광고 표시 시각 및 상태</td>
+  <td>광고 빈도 관리</td>
+  <td>필요한 로컬 처리</td>
+</tr>
+<tr>
+  <td>연령 관련 정보</td>
+  <td>법령 준수 및 연령 보호</td>
+  <td>필요한 범위의 로컬 처리</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+실제 처리 및 저장 항목은 설치된 앱 버전과
+이용하는 기능에 따라 달라질 수 있습니다.
+</p>
+
+<h3>2.3 전술 JSON 복사 및 가져오기</h3>
+
+<p>
+이용자는 지원되는 기능을 통해 전술 프로젝트를
+JSON 형식으로 복사하거나 가져올 수 있습니다.
+</p>
+
+<p>
+JSON 데이터에는 프로젝트 이름, 팀 이름, 선수명,
+포메이션, 선수 및 공의 좌표, 이동 경로,
+장면 정보 및 재생 시간 등이 포함될 수 있습니다.
+</p>
+
+<p>
+이용자가 전술 JSON을 복사하는 경우 해당 데이터는
+Android 운영체제의 클립보드를 거칠 수 있습니다.
+다른 앱에 붙여넣거나 외부 서비스를 통해 공유하는 경우
+해당 운영체제 또는 외부 서비스의 정보 처리 방식이
+적용될 수 있습니다.
+</p>
+
+<div class="warning">
+<strong>전술 데이터 공유 시 주의사항</strong>
+<ul>
+  <li>JSON 데이터에는 실제 선수명과 팀 내부 전술이 포함될 수 있습니다.</li>
+  <li>JSON 형식 자체는 별도의 데이터 암호화를 의미하지 않습니다.</li>
+  <li>메신저, 이메일 및 클라우드 서비스로 공유한 정보는 해당 서비스에 저장될 수 있습니다.</li>
+  <li>공유하기 전에 개인정보와 비공개 전술이 포함되어 있는지 확인하시기 바랍니다.</li>
+  <li>출처를 확인할 수 없는 JSON을 가져오는 경우 기존 프로젝트 및 입력값을 확인하시기 바랍니다.</li>
+</ul>
+</div>
+
+<p>
+이용자의 요청에 따른 JSON 복사 및 외부 공유는
+개발자가 자체 서버에 전술 데이터를 자동 수집하는 것과
+구분됩니다.
+</p>
+
+<h3>2.4 선수 좌표 및 실제 위치정보의 구분</h3>
+
+<p>
+앱의 선수 좌표와 공 좌표는 가상의 축구 경기장
+또는 전술 보드에서 배치 및 움직임을 표현하기 위한
+디지털 좌표입니다.
+</p>
+
+<p>
+이러한 좌표는 실제 선수의 GPS 위치정보,
+실시간 이동 추적 또는 생체정보를 의미하지 않습니다.
+앱의 기본 전술 작성 기능은 실제 선수의 위치를
+추적하거나 신체 활동을 측정하는 기능이 아닙니다.
+</p>
+
+<h3>2.5 전술 데이터 보호</h3>
+
+<div class="notice">
+<strong>전술 데이터의 목적 외 이용 제한</strong>
+<ul>
+  <li>전술 프로젝트를 개발자 서버로 자동 업로드하지 않습니다.</li>
+  <li>팀 이름, 선수명 및 포메이션을 광고 SDK에 직접 전달하지 않습니다.</li>
+  <li>선수 좌표 및 이동 경로를 광고 타기팅에 사용하지 않습니다.</li>
+  <li>선수 능력, 경기력 또는 신체 상태를 상업적으로 프로파일링하지 않습니다.</li>
+  <li>팀의 전술적 성향이나 비공개 경기 전략을 상업적으로 분석하지 않습니다.</li>
+  <li>이용자의 전술 데이터를 판매하거나 임대하지 않습니다.</li>
+  <li>전술 프로젝트 및 선수 정보를 AI 모델 학습이나 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="ko-3">
+<h2>3. 광고 SDK 및 제3자 정보 처리</h2>
+
+<h3>3.1 최신 광고 구성</h3>
+
+<p>
+앱은 무료 서비스 운영 및 지속적인 유지 관리를 위해
+Unity LevelPlay를 통한 Meta Audience Network 단독
+광고 구성을 사용하도록 설계되었습니다.
+</p>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>
+광고 미디에이션, 광고 요청 및 관리,
+일반적인 광고 성과 측정과 부정행위 방지를
+지원하는 플랫폼입니다.
+</p>
+
+<ul>
+  <li>
+    <a href="https://unity.com/legal/privacy-policy"
+       target="_blank" rel="noopener noreferrer">
+      Unity 개인정보처리방침
+    </a>
+  </li>
+  <li>
+    <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+       target="_blank" rel="noopener noreferrer">
+      Unity 게임 플레이어 및 앱 이용자 개인정보처리방침
+    </a>
+  </li>
+  <li>
+    <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+       target="_blank" rel="noopener noreferrer">
+      Unity 개인정보 보호 FAQ
+    </a>
+  </li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>
+최신 광고 구성의 단독 광고 제공 네트워크로,
+광고 제공, 광고 성과 측정, 서비스 보안 및
+부정행위 방지를 지원합니다.
+</p>
+
+<ul>
+  <li>
+    <a href="https://www.facebook.com/privacy/policy/"
+       target="_blank" rel="noopener noreferrer">
+      Meta 개인정보처리방침
+    </a>
+  </li>
+  <li>
+    <a href="https://www.facebook.com/audiencenetwork/"
+       target="_blank" rel="noopener noreferrer">
+      Meta Audience Network
+    </a>
+  </li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Google Play 및 Android</strong>
+<p>
+앱 배포, 필요한 플랫폼 기능 및 적용 가능한
+연령 관련 보호 조치를 지원합니다.
+</p>
+
+<ul>
+  <li>
+    <a href="https://policies.google.com/privacy?hl=ko"
+       target="_blank" rel="noopener noreferrer">
+      Google 개인정보처리방침
+    </a>
+  </li>
+  <li>
+    <a href="https://developer.android.com/google/play/age-signals/overview"
+       target="_blank" rel="noopener noreferrer">
+      Google Play Age Signals API 공식 문서
+    </a>
+  </li>
+</ul>
+</div>
+
+<p>
+최신 광고 구성에서는 Unity Ads, ironSource Ads,
+Google AdMob, Google Mobile Ads SDK, Unity AdQuality,
+AppLovin 및 Pangle을 광고 제공에 사용하지 않는 것을
+기준으로 합니다.
+</p>
+
+<h3>3.2 광고 유형</h3>
+
+<p>최신 광고 구성에서 사용하는 광고 유형은 다음과 같습니다.</p>
+
+<ul>
+  <li>배너 광고</li>
+  <li>전면광고</li>
+</ul>
+
+<p>최신 광고 구성에서는 다음 기능을 제공하지 않습니다.</p>
+
+<ul>
+  <li>보상형 광고</li>
+  <li>광고 시청을 통한 기능 해금</li>
+  <li>광고 시청을 통한 일시적인 전면광고 면제</li>
+  <li>개발자 응원 목적의 광고 시청</li>
+  <li>앱 종료를 조건으로 하는 전면광고</li>
+</ul>
+
+<p>
+개발자의 다른 앱 및 웹툴을 홍보하기 위한
+별도의 교차 홍보 기능도 포함하지 않는 것을
+기준으로 합니다.
+</p>
+
+<h3>3.3 전면광고 표시 간격</h3>
+
+<div class="notice">
+<strong>전면광고 최소 표시 간격</strong>
+<ul>
+  <li>최소 표시 간격: 3분(180초)</li>
+  <li>기준 시점: 직전 전면광고가 실제로 표시된 시각</li>
+  <li>앱 종료 및 미사용 중에도 표시 간격이 경과하도록 설계되었습니다.</li>
+  <li>앱 재실행만으로 남은 표시 간격이 초기화되지 않도록 설계되었습니다.</li>
+  <li>광고 표시 실패는 실제 광고 표시와 구분합니다.</li>
+  <li>표시 간격이 경과하더라도 광고가 반드시 표시되는 것은 아닙니다.</li>
+</ul>
+</div>
+
+<p>
+전면광고는 앱의 자연스러운 기능 전환 시점에
+광고 표시 조건이 충족되는 경우 제공될 수 있습니다.
+</p>
+
+<p>
+전술 편집, 선수 이동 경로 작성, 장면 구성,
+애니메이션 재생 및 프로젝트 저장 작업을
+불필요하게 방해하지 않도록 광고 표시 시점을
+관리하는 것을 원칙으로 합니다.
+</p>
+
+<h3>3.4 광고 관련 정보 처리</h3>
+
+<p>
+Unity LevelPlay, Meta Audience Network 및 관련
+광고 기술 제공업체는 서비스 운영 과정에서
+다음 정보를 처리할 수 있습니다.
+</p>
+
+<div class="table-wrap"
+     role="region"
+     tabindex="0"
+     aria-label="광고 관련 정보 처리">
+<table>
+<thead>
+<tr>
+  <th scope="col">정보 유형</th>
+  <th scope="col">정보 예시</th>
+  <th scope="col">처리 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>식별자</td>
+  <td>Android 광고 ID 및 허용된 기기 식별자</td>
+  <td>광고 제공 및 측정</td>
+</tr>
+<tr>
+  <td>네트워크 정보</td>
+  <td>IP 주소 및 연결 상태</td>
+  <td>광고 제공 및 보안</td>
+</tr>
+<tr>
+  <td>대략적인 위치</td>
+  <td>IP 기반 국가 또는 지역 추정</td>
+  <td>서비스 운영</td>
+</tr>
+<tr>
+  <td>기기 정보</td>
+  <td>기기 모델, 운영체제 및 언어</td>
+  <td>호환성 및 운영</td>
+</tr>
+<tr>
+  <td>앱 정보</td>
+  <td>앱 식별자, 버전 및 SDK 정보</td>
+  <td>광고 서비스 운영</td>
+</tr>
+<tr>
+  <td>광고 상호작용</td>
+  <td>광고 요청, 노출 및 클릭</td>
+  <td>광고 성과 측정</td>
+</tr>
+<tr>
+  <td>기술적 이용 정보</td>
+  <td>SDK 이벤트 및 앱 활동</td>
+  <td>서비스 운영</td>
+</tr>
+<tr>
+  <td>진단 정보</td>
+  <td>오류, 충돌 및 성능 관련 정보</td>
+  <td>서비스 안정성</td>
+</tr>
+<tr>
+  <td>보안 정보</td>
+  <td>무효 트래픽 및 부정행위 관련 신호</td>
+  <td>부정행위 방지</td>
+</tr>
+<tr>
+  <td>개인정보 보호 선택</td>
+  <td>해당하는 경우 동의 및 처리 제한 상태</td>
+  <td>이용자 선택 반영</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+실제 처리 범위는 설치된 SDK 버전, 광고 서비스 구성,
+이용 지역, 기기 설정, 개인정보 보호 선택 및
+관계 법령에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+광고 ID와 IP 주소는 성명이나 전화번호를 포함하지
+않더라도 관계 법령에 따라 개인정보에 해당할 수 있습니다.
+</p>
+
+<h3>3.5 전술 데이터와 광고 정보의 분리</h3>
+
+<div class="notice">
+<strong>광고 SDK에 직접 제공하지 않는 정보</strong>
+<ul>
+  <li>전술 프로젝트 이름 및 기록 목록</li>
+  <li>팀 이름 및 팀 내부 정보</li>
+  <li>선수 이름 및 포지션</li>
+  <li>포메이션 및 전술 장면</li>
+  <li>선수와 공의 좌표 및 이동 경로</li>
+  <li>애니메이션 재생 시간 및 세부 구성</li>
+  <li>전술 JSON 및 이용자가 복사한 내용</li>
+  <li>개별 이용자의 비공개 전술 전략</li>
+  <li>Google Play Age Signals 정보 및 연령 확인 상태</li>
+</ul>
+
+<p>
+개발자는 이러한 정보를 광고 타기팅, 마케팅,
+이용자 추적, 상업적 프로파일링 또는
+AI 모델 학습에 사용하지 않습니다.
+</p>
+</div>
+
+<p>
+광고 서비스가 처리하는 앱 식별자 등의 기술 정보로
+축구 전술 설계 앱을 이용하고 있다는 사실이
+드러날 수 있습니다.
+이는 실제 전술 프로젝트 내용을 광고 서비스에
+직접 제공하는 것과 구분됩니다.
+</p>
+
+<h3>3.6 광고 개인화 및 동의</h3>
+
+<p>
+광고 서비스는 이용 지역, 기기 설정, 서비스 구성,
+개인정보 보호 선택 및 관계 법령에 따라 맞춤형
+또는 비맞춤형 광고를 제공할 수 있습니다.
+</p>
+
+<p>
+이용자는 Android 개인정보 보호 설정에서 지원되는
+광고 ID 재설정, 삭제 및 광고 관련 설정을
+관리할 수 있습니다.
+</p>
+
+<p>
+광고 개인화 제한이나 광고 ID 삭제가 모든 광고 및
+모든 기술 정보 처리의 중단을 의미하지는 않습니다.
+</p>
+
+<p>
+관계 법령에서 사전 동의, 동의 철회, 거부 또는
+처리 제한 수단을 요구하는 경우 해당 요건이 적용됩니다.
+앱 설치, 이용, 개인정보처리방침 열람 또는
+성인 여부 확인만으로 별도로 요구되는 광고 관련
+개인정보 처리 동의가 충족되는 것은 아닙니다.
+</p>
+
+<h3>3.7 이전 광고 구성</h3>
+
+<p>
+이전 앱 구성에서는 Unity LevelPlay 및 Unity Ads를
+통해 배너, 전면 및 보상형 광고를 제공하도록
+설계되었습니다.
+</p>
+
+<p>
+이전 구성의 보상형 광고 시청에 따른 전면광고
+면제 기능 및 면제 종료 시각 관리는
+최신 광고 구성에서 사용하지 않습니다.
+</p>
+
+<p>
+이전 버전이 설치되어 있는 경우 해당 버전에 포함된
+광고 서비스의 정보 처리 방식이 적용될 수 있습니다.
+이전 버전에서 저장된 광고 면제 관련 값이 기기에
+남아 있더라도 최신 광고 구성의 신규 보상 기능에는
+이용하지 않습니다.
+</p>
+</section>
+
+<section class="card" id="ko-4">
+<h2>4. 정보 이용 목적 및 제3자</h2>
+
+<h3>4.1 정보 이용 목적</h3>
+
+<ul>
+  <li>축구 전술 프로젝트 생성 및 편집</li>
+  <li>팀 이름, 포메이션 및 선수 포지션 관리</li>
+  <li>선수와 공의 이동 경로 작성</li>
+  <li>장면 구성 및 애니메이션 재생</li>
+  <li>전술 프로젝트 기록 저장 및 삭제</li>
+  <li>이용자가 요청한 JSON 복사 및 가져오기</li>
+  <li>언어 및 화면 테마 설정 유지</li>
+  <li>배너 및 전면광고 제공</li>
+  <li>일반적인 광고 성과 측정 및 빈도 관리</li>
+  <li>서비스 안정성 유지 및 오류 대응</li>
+  <li>무효 트래픽 및 부정행위 방지</li>
+  <li>이용자 문의 대응 및 관계 법령 준수</li>
+</ul>
+
+<p>
+전술 데이터, 광고 관련 기술 정보 및 연령 관련 정보는
+각각의 처리 목적에 따라 구분합니다.
+Google Play Age Signals 정보에는 제9조의 별도
+목적 제한이 적용됩니다.
+</p>
+
+<p>
+개발자는 일반적인 집계 광고 성과 및 수익 보고서를
+확인할 수 있으나 이를 개별 이용자의 전술 프로젝트,
+선수 정보 또는 연령 정보와 결합하여 분석하지 않습니다.
+</p>
+
+<h3>4.2 제3자 제공 및 공유</h3>
+
+<p>
+개발자는 이용자가 작성한 전술 프로젝트 및 선수 정보를
+판매하거나 임대하지 않습니다.
+해당 정보를 광고주, 데이터 중개업체, 스포츠 구단,
+선수 모집 업체, 마케팅 업체 또는 기타 사업자에게
+상업적인 목적으로 직접 제공하지 않습니다.
+</p>
+
+<p>
+다음과 같은 경우 관계 법령에서 허용하는 범위에서
+정보가 처리되거나 제공될 수 있습니다.
+</p>
+
+<ul>
+  <li>광고 및 플랫폼 서비스가 본 방침에 설명된 기술 정보를 처리하는 경우</li>
+  <li>이용자가 직접 전술 JSON 또는 화면 캡처를 외부에 공유하는 경우</li>
+  <li>이용자가 자발적으로 개발자에게 문의하거나 자료를 제공하는 경우</li>
+  <li>관계 법령 또는 적법한 절차에 따라 실제 보유하는 정보의 제공이 요구되는 경우</li>
+  <li>보안 사고 및 권리 보호를 위해 적법한 처리가 필요한 경우</li>
+</ul>
+
+<p>
+일부 관할 지역에서는 광고 식별자 등의 제공이
+법률상 개인정보의 판매, 공유 또는 타기팅 광고에
+해당할 수 있으며 관련 거부권이 적용될 수 있습니다.
+</p>
+
+<p>
+Google Play Age Signals 정보에는 제9조의 별도
+목적 및 외부 제공 제한이 적용됩니다.
+</p>
+
+<h3>4.3 개인정보 국외 처리</h3>
+
+<p>
+Unity, Meta, Google 및 관련 글로벌 서비스 제공업체는
+광고 제공, 앱 배포, 서비스 운영 및 보안을 위한
+기술 정보를 이용자의 거주 국가 또는 지역 외부에서
+처리하거나 보관할 수 있습니다.
+</p>
+
+<p>해당 정보에는 다음 항목이 포함될 수 있습니다.</p>
+
+<ul>
+  <li>광고 식별자 및 허용된 기기 식별자</li>
+  <li>IP 주소 및 일반적인 접속 지역</li>
+  <li>기기 모델 및 운영체제 정보</li>
+  <li>앱 식별자 및 버전 정보</li>
+  <li>광고 요청, 노출 및 클릭 정보</li>
+  <li>기술적 오류 및 진단 정보</li>
+</ul>
+
+<p>
+구체적인 처리 국가, 이전 방식, 보관 기간 및 보호 조치는
+실제 서비스 구성과 각 제공업체의 개인정보 보호 자료에
+따라 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 이용자의 전술 프로젝트, 선수 정보 및
+Google Play Age Signals 정보를 자체 서버에
+저장하기 위해 국외로 전송하지 않습니다.
+</p>
+
+<p>
+이용자가 외부 메신저, 클라우드 서비스 또는
+운영체제 백업 기능을 직접 이용하는 경우
+관련 제공업체가 정보를 국외에서 처리할 수 있습니다.
+</p>
+
+<p>
+관계 법령에서 국외 이전에 관한 별도의 고지,
+동의 또는 보호 조치를 요구하는 경우
+해당 요건이 적용됩니다.
+</p>
+</section>
+
+<section class="card" id="ko-5">
+<h2>5. 접근 권한</h2>
+
+<p>
+앱은 기능 제공 및 광고 서비스 운영을 위해
+다음 권한 또는 시스템 기능을 사용할 수 있습니다.
+</p>
+
+<div class="table-wrap"
+     role="region"
+     tabindex="0"
+     aria-label="기기 권한 및 이용 목적">
+<table>
+<thead>
+<tr>
+  <th scope="col">권한 또는 시스템 기능</th>
+  <th scope="col">이용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>앱 전용 저장공간</td>
+  <td>전술 프로젝트 및 앱 환경설정 저장</td>
+</tr>
+<tr>
+  <td>클립보드</td>
+  <td>이용자가 요청한 전술 JSON 복사 및 가져오기</td>
+</tr>
+<tr>
+  <td>인터넷 접근</td>
+  <td>광고 제공 및 필요한 플랫폼 통신</td>
+</tr>
+<tr>
+  <td>네트워크 상태</td>
+  <td>네트워크 연결 상태 확인</td>
+</tr>
+<tr>
+  <td>광고 ID</td>
+  <td>허용되는 광고 제공 및 성과 측정</td>
+</tr>
+<tr>
+  <td>Google Play 플랫폼 기능</td>
+  <td>앱 배포 및 적용 가능한 연령 보호</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+축구 전술 편집 자체에는 카메라, 마이크,
+연락처 또는 정확한 GPS 위치정보에 대한
+접근이 필요하지 않습니다.
+</p>
+
+<p>
+클립보드는 이용자가 요청한 전술 JSON 복사 및
+가져오기 기능을 제공하기 위한 목적으로 사용하며,
+이용자의 클립보드 내용을 광고 목적으로
+수집하지 않습니다.
+</p>
+
+<p>
+위 항목은 이용될 수 있는 권한 및 시스템 기능이며,
+실제 포함 여부는 설치된 앱 버전, Android 버전 및
+최종 SDK 구성에 따라 달라질 수 있습니다.
+</p>
+</section>
+
+<section class="card" id="ko-6">
+<h2>6. 보관 기간 및 삭제 방법</h2>
+
+<h3>6.1 전술 프로젝트 및 환경설정 보관</h3>
+
+<p>
+전술 프로젝트, 팀 정보, 선수 정보, 포메이션,
+장면별 좌표, 이동 경로 및 애니메이션 정보는
+기능 제공에 필요한 기간 또는 이용자가 삭제할 때까지
+기기 내부에 보관될 수 있습니다.
+</p>
+
+<p>
+언어 및 화면 테마 설정, 광고 빈도 관리를 위한
+직전 전면광고 표시 시각 및 필요한 상태 정보도
+로컬에 저장될 수 있습니다.
+</p>
+
+<p>
+연령 관련 정보는 법령 준수 및 연령에 적합한
+보호 조치에 필요한 범위와 기간으로 제한하여 처리합니다.
+</p>
+
+<h3>6.2 데이터 삭제 방법</h3>
+
+<ul>
+  <li>앱 내 개별 전술 프로젝트 삭제</li>
+  <li>앱 내 전체 전술 기록 삭제</li>
+  <li>Android 설정에서 앱 데이터 또는 저장공간 삭제</li>
+  <li>앱 제거</li>
+</ul>
+
+<p>
+캐시 삭제만으로 모든 전술 프로젝트 및 앱 환경설정이
+삭제되는 것은 아닙니다.
+</p>
+
+<p>
+앱 데이터를 삭제하거나 앱을 제거하면 일반적으로
+앱 전용 저장공간에 저장된 정보가 삭제됩니다.
+</p>
+
+<h3>6.3 클립보드 및 별도로 공유한 데이터</h3>
+
+<p>
+이용자가 복사한 전술 JSON, 별도로 저장한 화면 캡처,
+외부 앱에 붙여넣은 전술 데이터 및 공유된 사본은
+앱 데이터를 삭제하거나 앱을 제거한 이후에도
+남아 있을 수 있습니다.
+</p>
+
+<p>
+이러한 정보는 클립보드, 개별 저장 위치 또는
+외부 서비스를 통해 직접 관리하거나 삭제해야 할 수 있습니다.
+</p>
+
+<h3>6.4 Android 시스템 백업 및 기기 이전</h3>
+
+<p>
+Android 시스템 백업, 기기 이전 및 이용자의
+백업 설정에 따라 일부 로컬 데이터가 별도로
+보관되거나 복원될 수 있습니다.
+</p>
+
+<p>
+실제 백업 범위는 앱의 백업 구성, 데이터 저장 방식
+및 이용자의 기기 설정에 따라 달라질 수 있습니다.
+</p>
+
+<h3>6.5 계정 삭제 및 원격 복구</h3>
+
+<p>
+앱은 별도의 개발자 운영 회원계정 시스템을 제공하지
+않으므로 독립적인 앱 계정 삭제 절차는 필요하지 않습니다.
+</p>
+
+<p>
+개발자는 이용자의 기기에만 저장된 전술 프로젝트를
+원격으로 열람, 수정, 복구 또는 삭제할 수 없습니다.
+</p>
+
+<div class="warning">
+<strong>중요한 전술 프로젝트 보관</strong>
+<p>
+기기 분실, 초기화, 앱 데이터 삭제 또는 저장소 오류가
+발생할 경우 별도로 보관한 유효한 데이터가 없다면
+기존 프로젝트를 복구하지 못할 수 있습니다.
+</p>
+<p>
+중요한 전술은 지원되는 JSON 복사 기능 등을 이용하여
+안전한 장소에 별도로 보관하시기 바랍니다.
+</p>
+</div>
+
+<h3>6.6 제3자 정보의 보관 및 삭제</h3>
+
+<p>
+Unity, Meta, Google 및 기타 외부 서비스가 처리하는
+정보의 보관 기간과 삭제 절차는 각 제공업체의
+개인정보처리방침 및 관계 법령에 따릅니다.
+</p>
+
+<p>
+앱을 제거하더라도 제3자 서비스가 이전에 처리한
+정보가 자동으로 삭제되는 것은 아닙니다.
+</p>
+</section>
+
+<section class="card" id="ko-7">
+<h2>7. 이용자의 권리 및 광고 선택</h2>
+
+<h3>7.1 앱 데이터 관리</h3>
+
+<p>
+이용자는 지원되는 기능을 통해 다음 사항을
+관리할 수 있습니다.
+</p>
+
+<ul>
+  <li>전술 프로젝트 조회 및 수정</li>
+  <li>팀 이름 및 선수 이름 수정</li>
+  <li>포메이션 및 전술 장면 수정</li>
+  <li>개별 및 전체 전술 기록 삭제</li>
+  <li>전술 JSON 복사 및 가져오기 여부 선택</li>
+  <li>언어 및 화면 테마 설정</li>
+  <li>Android 앱 데이터 및 저장공간 관리</li>
+</ul>
+
+<h3>7.2 광고 관련 선택권</h3>
+
+<ul>
+  <li>지원되는 Android 광고 ID 재설정 및 삭제</li>
+  <li>광고 개인화 관련 개인정보 보호 설정 관리</li>
+  <li>지원되는 광고 개인정보 보호 선택 기능 이용</li>
+  <li>해당하는 경우 광고 관련 동의 철회 및 거부</li>
+</ul>
+
+<p>
+앱 또는 광고 제공업체가 별도의 개인정보 보호
+선택 수단을 제공하는 경우 해당 수단을 이용할 수 있습니다.
+</p>
+
+<h3>7.3 개인정보 보호 관련 권리</h3>
+
+<p>
+이용자는 적용되는 개인정보 보호 법령에 따라
+다음 권리를 행사할 수 있습니다.
+</p>
+
+<ul>
+  <li>개인정보 처리에 관한 정보 및 열람 요청</li>
+  <li>개인정보 정정 및 삭제 요청</li>
+  <li>개인정보 처리 제한 또는 반대</li>
+  <li>동의에 근거한 처리에 대한 동의 철회</li>
+  <li>해당하는 경우 개인정보 이동 요청</li>
+  <li>해당하는 경우 개인정보 판매, 공유 및 타기팅 광고 거부</li>
+  <li>관할 개인정보 보호기관에 대한 민원 제기</li>
+</ul>
+
+<p>
+개발자가 실제로 처리하거나 보유하는 개인정보에 관한
+권리 행사는 제13조의 개발자 연락처를 이용하시기 바랍니다.
+</p>
+
+<p>
+Unity 및 Meta가 독립적으로 처리하는 정보에 대해서는
+다음 자료에 안내된 개인정보 보호 요청 절차를
+이용할 수도 있습니다.
+</p>
+
+<ul>
+  <li>
+    <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+       target="_blank" rel="noopener noreferrer">
+      Unity 개인정보 보호 안내
+    </a>
+  </li>
+  <li>
+    <a href="https://www.facebook.com/privacy/policy/"
+       target="_blank" rel="noopener noreferrer">
+      Meta 개인정보 보호 안내
+    </a>
+  </li>
+</ul>
+</section>
+
+<section class="card" id="ko-8">
+<h2>8. 데이터 보안</h2>
+
+<h3>8.1 로컬 데이터 보호</h3>
+
+<p>
+앱은 주요 전술 데이터를 이용자의 기기에 저장하여
+개발자 서버로의 불필요한 전송을 줄이도록 설계되었습니다.
+</p>
+
+<p>
+개발자는 불필요한 개인정보 접근 및 처리를 최소화하고
+합리적인 기술적·관리적 보호 조치를 적용하도록 노력합니다.
+</p>
+
+<p>
+다만 로컬 저장 자체가 모든 전술 데이터에 별도의
+암호화가 적용되었다는 의미는 아닙니다.
+어떠한 전자적 저장 또는 인터넷 전송 방식도
+절대적인 보안을 보장할 수 없습니다.
+</p>
+
+<h3>8.2 광고 서비스 보안</h3>
+
+<p>
+광고 서비스와의 통신 및 광고 관련 정보의 보호에는
+관련 SDK 제공업체의 기술적·관리적 보호 조치와
+개인정보 보호 정책이 적용됩니다.
+</p>
+
+<p>
+제3자 서비스가 독립적으로 정보를 처리한다는 사실은
+관계 법령상 개발자의 개인정보 보호 의무를
+배제하지 않습니다.
+</p>
+
+<h3>8.3 비공개 전술 및 선수 정보 보호</h3>
+
+<ul>
+  <li>가능한 경우 실제 선수명 대신 별칭이나 선수 번호를 사용하시기 바랍니다.</li>
+  <li>전술 작성에 불필요한 선수의 연락처나 신분증 정보를 입력하지 마시기 바랍니다.</li>
+  <li>선수의 건강정보, 부상 기록 및 기타 민감정보를 불필요하게 저장하지 마시기 바랍니다.</li>
+  <li>팀 내부의 비공개 전술을 공유하기 전에 정당한 권한을 확인하시기 바랍니다.</li>
+  <li>기기의 화면 잠금 기능을 사용하시기 바랍니다.</li>
+  <li>공용 기기에서는 개인 및 팀 정보가 노출되지 않도록 주의하시기 바랍니다.</li>
+  <li>불필요한 JSON 사본, 화면 캡처 및 클립보드 내용을 삭제하시기 바랍니다.</li>
+  <li>앱 및 운영체제를 최신 상태로 유지하시기 바랍니다.</li>
+</ul>
+</section>
+
+<section class="card" id="ko-9">
+<h2>9. 아동 개인정보 및 연령 관련 보호 조치</h2>
+
+<h3>9.1 아동의 개인정보 보호</h3>
+
+<p>
+앱은 축구 전술 작성 및 시각화를 위한
+일반 이용자 대상 유틸리티입니다.
+핵심 기능은 이용자의 실제 연령, 연락처 및
+법적 실명을 직접 제출하도록 요구하지 않습니다.
+</p>
+
+<p>
+개발자는 아동에게 개인정보 제출을 유도하거나
+아동의 직접 식별정보를 의도적으로 수집하기 위한
+서비스를 운영하지 않습니다.
+</p>
+
+<p>
+축구 전술 작성 기능은 여러 연령대에서 이용할 수 있으므로
+실제 대상 이용자층, 콘텐츠 등급, 배포 지역 및
+관계 법령에 따라 추가적인 아동 개인정보 보호 요건이
+적용될 수 있습니다.
+</p>
+
+<h3>9.2 Google Play Age Signals API</h3>
+
+<p>
+앱은 관련 법령 준수 및 연령에 적합한 앱 이용 환경
+제공을 위해 Google Play Age Signals API를 이용할 수 있습니다.
+</p>
+
+<p>
+Google Play를 통해 제공받는 연령대, 연령 관련 상태 및
+관련 신호는 해당 목적에 필요한 범위에서
+기기 내부에서 처리합니다.
+</p>
+
+<p>
+연령 신호의 제공 여부와 내용은 이용 지역,
+Google Play 계정 상태, 플랫폼 설정 및
+관계 법령에 따라 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 연령 확인을 위해 이용자의 정확한 생년월일,
+주민등록번호, 정부 발급 신분증 또는 신분증 사진을
+직접 요구하지 않습니다.
+</p>
+
+<h3>9.3 연령 관련 보호 조치</h3>
+
+<p>
+앱은 관계 법령 및 Google Play 요구사항에서
+허용하는 범위에서 이용자가 만 18세 미만으로 확인되거나
+필요한 연령 확인을 완료할 수 없는 경우
+다음 동작을 제한하도록 설계되었습니다.
+</p>
+
+<ul>
+  <li>앱 코드에서 직접 수행하는 광고 SDK 초기화 호출</li>
+  <li>배너광고 요청 및 표시</li>
+  <li>전면광고 요청 및 표시</li>
+</ul>
+
+<p>
+필요한 연령 신호를 받을 수 없는 경우,
+연령 확인 오류가 발생한 경우, 확인이 진행 중인 경우,
+이용자가 필요한 연령 확인을 나중으로 연기한 경우에도
+필요한 보호 조치를 유지하도록 설계되었습니다.
+</p>
+
+<p>
+별도의 성인 여부 자체 확인 절차가 지원되는 경우
+관계 법령 및 플랫폼 요구사항에서 허용하는 범위에서만
+이용할 수 있으며, 법적으로 요구되는 연령 검증 또는
+보호자 승인을 대체하지 않습니다.
+</p>
+
+<p>
+연령 확인이 요구되지 않는 환경에서도 적용 법령,
+플랫폼 요구사항 및 앱의 보호 설정에 따라
+필요한 보호 조치가 적용됩니다.
+</p>
+
+<p>
+이러한 제한은 앱 코드에서 직접 수행하는 광고 SDK
+초기화, 광고 요청 및 표시를 제한하기 위한 것입니다.
+SDK 자체 초기화 및 내부 네트워크 통신 여부는
+실제 배포 버전의 기술적 구성에 따라 달라질 수 있습니다.
+</p>
+
+<div class="notice">
+<strong>광고 제한 시 기본 전술 기능 유지</strong>
+
+<p>
+광고가 제한되거나 제공되지 않는 경우에도
+관계 법령 및 플랫폼 이용 요건에서 허용하는 범위에서
+다음 기능을 계속 이용할 수 있도록 설계되었습니다.
+</p>
+
+<ul>
+  <li>전술 프로젝트 생성 및 저장</li>
+  <li>팀 이름 및 선수 이름 설정</li>
+  <li>포메이션 및 선수 포지션 편집</li>
+  <li>선수 및 공의 배치와 이동 경로 작성</li>
+  <li>전술 장면 작성 및 애니메이션 재생</li>
+  <li>저장된 프로젝트 조회 및 삭제</li>
+  <li>전술 JSON 복사 및 가져오기</li>
+  <li>언어 및 화면 테마 설정</li>
+</ul>
+</div>
+
+<h3>9.4 연령 관련 정보의 목적 외 사용 금지</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals 정보 처리 원칙</strong>
+
+<p>
+개발자는 Google Play Age Signals API를 통해 제공받은
+연령 관련 정보를 관련 법령 준수 및 연령에 적합한
+앱 이용 환경 제공을 위한 목적으로만 처리하며,
+그 밖의 목적으로 사용하지 않습니다.
+</p>
+
+<p>
+연령 신호는 광고 서비스의 입력값, 광고 타기팅 기준
+또는 수익화 최적화 자료로 사용하지 않습니다.
+</p>
+
+<p>
+연령 관련 보호 조치는 관계 법령 및 Google Play의
+적용 가능한 요구사항에서 허용하는 범위에서만 수행합니다.
+</p>
+</div>
+
+<ul>
+  <li>연령 정보를 별도의 개발자 운영 서버로 전송하지 않습니다.</li>
+  <li>별도의 사용자 연령 데이터베이스를 운영하지 않습니다.</li>
+  <li>연령 정보 및 연령 확인 상태를 Unity LevelPlay, Meta Audience Network 또는 기타 광고 네트워크에 직접 전달하지 않습니다.</li>
+  <li>법령에서 요구하는 경우를 제외하고 연령 정보를 다른 제3자에게 제공하지 않습니다.</li>
+  <li>광고 타기팅 및 맞춤형 광고 선정에 사용하지 않습니다.</li>
+  <li>마케팅, 이용자 추적 및 프로파일링에 사용하지 않습니다.</li>
+  <li>일반 서비스 분석, 행동 분석 및 이용 통계에 사용하지 않습니다.</li>
+  <li>연령별 광고 수익, 클릭률 및 광고 성과 분석에 사용하지 않습니다.</li>
+  <li>광고 빈도, 배치 및 수익성의 상업적 최적화에 사용하지 않습니다.</li>
+  <li>연령 정보를 판매하거나 임대하지 않습니다.</li>
+  <li>연령 정보를 AI 모델 학습이나 상업적 데이터 상품 제작에 사용하지 않습니다.</li>
+</ul>
+
+<h3>9.5 연령 정보와 축구 전술 기능의 분리</h3>
+
+<ul>
+  <li>선수 이름, 팀 이름 및 전술 데이터를 이용하여 이용자의 실제 연령을 추정하지 않습니다.</li>
+  <li>연령 정보를 선수 또는 팀의 전술 기록과 결합하여 상업적으로 분석하지 않습니다.</li>
+  <li>연령 정보를 선수의 경기력이나 운동 능력을 평가하는 자료로 사용하지 않습니다.</li>
+  <li>연령 정보를 이용하여 포메이션을 상업적으로 변경하지 않습니다.</li>
+  <li>연령 정보에 따라 선수 및 공의 좌표와 이동 경로를 조작하지 않습니다.</li>
+  <li>연령 정보를 이용하여 애니메이션 재생 결과를 상업적으로 변경하지 않습니다.</li>
+  <li>연령 정보를 전술 프로젝트에 자동으로 삽입하지 않습니다.</li>
+  <li>연령 정보를 전술 JSON에 포함하여 외부에 전달하지 않습니다.</li>
+  <li>연령 정보를 선수 모집, 스카우팅 및 스포츠 관련 상품 홍보에 사용하지 않습니다.</li>
+</ul>
+
+<p>
+Google Play Age Signals API에서 제공되는 연령 신호는
+해당 앱 이용 환경에 관한 정보이며,
+전술 보드에 등록된 개별 선수 또는 팀 구성원의
+실제 연령을 나타내지 않습니다.
+</p>
+
+<p>
+연령 신호는 실제 선수의 신원, 선수 등록 자격,
+대회 참가 자격, 지도자 자격 또는 보호자 동의를
+증명하는 정보가 아닙니다.
+</p>
+
+<h3>9.6 유소년 선수 및 타인의 개인정보</h3>
+
+<p>
+지도자, 보호자 또는 팀 관리자가 유소년 선수의 이름이나
+기타 개인정보를 전술 프로젝트에 입력하는 경우
+관련 정보에 대한 정당한 처리 권한과 적용 법령을
+확인해야 합니다.
+</p>
+
+<p>
+가능한 경우 실제 성명 대신 선수 번호 또는 별칭을
+사용하고, 전술 작성에 불필요한 생년월일,
+건강정보 및 연락처를 입력하지 않는 것을 권장합니다.
+</p>
+
+<p>
+앱 이용자의 성인 여부가 다른 사람의 개인정보를
+처리하거나 공개할 수 있는 권한을 자동으로
+부여하는 것은 아닙니다.
+</p>
+
+<h3>9.7 부모 및 법정대리인의 권리</h3>
+
+<p>
+부모 또는 법정대리인은 Android 및 Google Play에서
+지원하는 보호자 설정을 이용할 수 있습니다.
+</p>
+
+<p>
+아동의 개인정보가 부적절하게 처리되었다고 판단하는 경우
+제13조에 명시된 개발자 연락처를 통해 문의할 수 있습니다.
+개발자는 필요한 경우 적법한 권한을 확인하고
+관계 법령에 따른 보호 및 삭제 조치를 검토합니다.
+</p>
+
+<p>
+Google Play 가족 정책이 적용되는 경우 광고 SDK,
+광고 콘텐츠, 개인정보 처리 및 보호자 관련 요건을
+별도로 충족해야 합니다.
+연령 관련 보호 조치만으로 모든 가족 정책 및
+콘텐츠 등급 요건이 충족되는 것은 아닙니다.
+</p>
+
+<p>
+관련 자료:
+<a href="https://developer.android.com/google/play/age-signals/overview"
+   target="_blank" rel="noopener noreferrer">
+  Google Play Age Signals API 공식 문서
+</a>
+</p>
+</section>
+
+<section class="card" id="ko-10">
+<h2>10. 저작권 및 제3자 권리</h2>
+
+<h3>10.1 앱의 지식재산권</h3>
+
+<p>
+앱의 독창적인 프로그램 코드, 사용자 인터페이스,
+디자인, 아이콘, 문구 및 개발자가 직접 제작한 콘텐츠에
+관한 권리는 JCraft Studio 또는 정당한 권리자에게
+귀속됩니다.
+</p>
+
+<p>
+관계 법령 또는 해당 라이선스에서 허용하는 경우를
+제외하고 개발자의 독창적인 콘텐츠를 무단 복제,
+배포하거나 상업적으로 이용하는 행위를 금지합니다.
+</p>
+
+<h3>10.2 이용자가 작성한 전술 콘텐츠</h3>
+
+<p>
+개발자는 이용자가 작성한 전술 프로젝트,
+선수 배치, 이동 경로 및 애니메이션 구성 자체에 대한
+소유권을 주장하지 않습니다.
+</p>
+
+<p>
+이용자 콘텐츠에 대한 권리 및 제3자 자료 사용에 관한
+책임은 관계 법령과 실제 권리자의 권리에 따릅니다.
+</p>
+
+<p>
+개발자는 일반적인 축구 규칙, 포메이션 체계,
+선수 포지션 명칭 및 공개된 전술 원리 자체에 대한
+독점적인 소유권을 주장하지 않습니다.
+</p>
+
+<h3>10.3 구단 및 선수 관련 권리</h3>
+
+<p>
+이용자는 정당한 권한이나 허락 없이 다음 자료를
+전술 프로젝트 또는 외부 공유 자료에 사용하지 않아야 합니다.
+</p>
+
+<ul>
+  <li>축구 구단의 로고 및 엠블럼</li>
+  <li>선수의 사진 및 초상</li>
+  <li>리그 및 대회의 공식 상표</li>
+  <li>제3자가 제작한 저작권 보호 콘텐츠</li>
+  <li>공개 권한이 없는 팀 내부 전술 및 기밀정보</li>
+</ul>
+
+<p>
+위 항목은 이용자가 콘텐츠를 작성하거나 외부에 공유할 때
+고려해야 할 권리의 예시이며, 앱이 모든 유형의
+외부 콘텐츠 가져오기 기능을 지원한다는 의미는 아닙니다.
+</p>
+
+<h3>10.4 비공식 독립 유틸리티</h3>
+
+<p>
+본 앱은 특정 축구 구단, 리그, 협회,
+국가대표팀 또는 대회 운영기관의 공식 제품이 아닙니다.
+</p>
+
+<p>
+별도의 명시가 없는 한 특정 구단, 스포츠 단체,
+축구 협회 또는 선수와 공식적으로 제휴하거나
+후원 또는 승인받은 서비스가 아닙니다.
+</p>
+
+<p>
+제3자의 상표, 명칭, 로고 및 기타 콘텐츠에 관한
+권리는 각각의 정당한 권리자에게 귀속됩니다.
+</p>
+</section>
+
+<section class="card" id="ko-11">
+<h2>11. 서비스 및 외부 광고에 관한 안내</h2>
+
+<h3>11.1 앱의 제공 목적</h3>
+
+<p>
+본 앱은 이용자가 수동으로 축구 전술을 구성하고
+선수 및 공의 움직임을 시각화하며,
+전술 프로젝트를 관리하기 위한 일반적인 도구입니다.
+</p>
+
+<p>
+전술 보드에서 표시되는 움직임은 이용자가 설정한
+좌표, 이동 경로 및 재생 시간을 기반으로 하는
+시뮬레이션입니다.
+</p>
+
+<p>
+이는 실제 선수의 운동 능력, 체력, 경기 상황,
+상대 팀의 대응 또는 실제 경기 결과를
+자동으로 검증한 정보가 아닙니다.
+</p>
+
+<h3>11.2 전술 시뮬레이션의 한계</h3>
+
+<div class="warning">
+<strong>전술 및 경기 결과 관련 안내</strong>
+<ul>
+  <li>전술 애니메이션은 실제 경기 상황을 완전하게 재현하지 않습니다.</li>
+  <li>앱은 특정 전술의 성공 또는 경기 승리를 보장하지 않습니다.</li>
+  <li>앱은 선수의 경기력이나 운동 능력을 공식적으로 인증하지 않습니다.</li>
+  <li>전술 보드의 결과는 전문적인 지도 및 경기 분석을 대체하지 않습니다.</li>
+  <li>실제 훈련 및 경기 적용은 지도자와 이용자의 판단에 따라 이루어져야 합니다.</li>
+</ul>
+</div>
+
+<p>
+기기 성능, 화면 크기, 운영체제 환경, 데이터 저장 상태
+및 애니메이션 구현 방식 등에 따라 전술 표시 및
+재생 결과가 달라질 수 있습니다.
+</p>
+
+<p>
+개발자는 광고 시청 여부, 광고 클릭 또는 광고 수익을
+기준으로 이용자가 작성한 전술 프로젝트,
+포메이션 및 이동 경로를 상업적으로 조작하지 않습니다.
+</p>
+
+<h3>11.3 외부 광고 및 서비스</h3>
+
+<p>
+앱에 표시되는 광고 및 광고를 통해 연결되는 외부 사이트,
+애플리케이션 또는 서비스는 해당 제공업체의
+개인정보처리방침, 이용약관 및 보안 정책에 따라
+운영될 수 있습니다.
+</p>
+
+<p>
+외부 광고에 표시되는 상품 및 서비스는 개발자의
+공식 추천, 보증 또는 공식 제휴를 의미하지 않습니다.
+</p>
+
+<h3>11.4 서비스 제공 및 책임 범위</h3>
+
+<p>
+개발자는 안정적인 앱 운영을 위해 합리적인 노력을
+기울이나 모든 기기 환경에서 오류 없는 동작,
+전술 데이터의 영구적인 보존 또는 중단 없는
+서비스 제공을 보장하지 않습니다.
+</p>
+
+<p>
+기기 오류, 앱 데이터 삭제, 저장소 문제,
+클립보드 데이터 손실, JSON 가져오기 오류,
+운영체제 제한 및 외부 광고 서비스 장애 등은
+앱 기능 및 이용 결과에 영향을 줄 수 있습니다.
+</p>
+
+<p>
+앱 이용으로 발생하는 데이터 손실, 기능 오류 및 기타
+손해에 관한 책임은 관계 법령과 구체적인
+발생 원인에 따라 판단됩니다.
+</p>
+
+<p>
+본 개인정보처리방침은 관계 법령상 제한하거나
+배제할 수 없는 개발자의 책임, 개인정보 보호 의무,
+소비자 보호 및 이용자의 권리를 제한하거나
+배제하지 않습니다.
+</p>
+</section>
+
+<section class="card" id="ko-12">
+<h2>12. 개인정보처리방침 변경</h2>
+
+<h3>12.1 방침 변경</h3>
+
+<p>
+본 개인정보처리방침은 다음 사항의 변경을 반영하기 위해
+개정될 수 있습니다.
+</p>
+
+<ul>
+  <li>전술 프로젝트 및 포메이션 관리 기능</li>
+  <li>선수 및 공의 이동 경로 작성 기능</li>
+  <li>전술 장면 및 애니메이션 재생 기능</li>
+  <li>JSON 복사 및 가져오기 기능</li>
+  <li>로컬 저장, 데이터 보관 및 삭제 방식</li>
+  <li>광고 SDK, 광고 네트워크 및 광고 유형</li>
+  <li>광고 표시 간격 및 빈도 관리 방식</li>
+  <li>연령 관련 정보 처리 및 보호 조치</li>
+  <li>기기 권한 및 제3자 서비스 구성</li>
+  <li>관계 법령 및 Google Play 정책</li>
+</ul>
+
+<p>
+개정된 방침은 본 페이지에 게시하며
+최종 수정일을 갱신합니다.
+관계 법령에서 요구하는 경우 중요한 변경사항에 관한
+별도의 안내 또는 동의 절차를 제공합니다.
+</p>
+
+<p>
+앱을 계속 이용한다는 사실만으로 관계 법령상
+별도로 요구되는 개인정보 처리 동의가
+충족되는 것은 아닙니다.
+</p>
+
+<p>
+Google Play 데이터 보안 공개 내용은 실제 앱의
+개인정보 처리 방식, 권한 및 SDK 구성과 일치하도록
+검토하고 갱신합니다.
+</p>
+
+<h3>12.2 개인정보처리방침 웹페이지</h3>
+
+<p>
+본 웹페이지는 한국어 및 영어 개인정보처리방침을 제공하며,
+브라우저 언어 설정 및 URL의 언어 선택값을 이용하여
+표시 언어를 결정할 수 있습니다.
+</p>
+
+<p>
+본 HTML 자체에는 광고 스크립트, 방문자 추적용
+분석 스크립트, 추적용 쿠키 또는 브라우저 로컬 저장소를
+사용하는 코드가 포함되어 있지 않습니다.
+</p>
+
+<p>
+호스팅 서비스는 웹페이지 제공 및 보안을 위해
+IP 주소, 접속 시각 및 기술적 요청 정보를
+독립적으로 처리할 수 있습니다.
+</p>
+
+<h3>12.3 적용 법령 및 언어</h3>
+
+<p>
+본 개인정보처리방침은 대한민국의 관련 법령을
+기본으로 해석하며 이용자의 거주 지역 또는
+앱이 제공되는 지역에서 강제적으로 적용되는
+개인정보 보호법과 소비자 보호법이 적용될 수 있습니다.
+</p>
+
+<p>
+한국어와 영어 버전은 동일한 정보 처리 방식을
+설명하기 위한 것입니다.
+언어의 차이가 이용자의 법적 권리를 제한하지 않습니다.
+</p>
+
+<div class="service-box">
+<strong>개정 이력</strong>
+<p>이전 수정일: 2026년 11월 10일</p>
+<p>개정 방침 시행일: 본 개정 방침 게시일 기준</p>
+<p><strong>최종 수정일: 2026년 12월 14일</strong></p>
+<p>
+본 개정에서는 Unity LevelPlay 및 Meta Audience Network
+광고 구성으로의 전환 기준, 보상형 광고 제거,
+Google Play Age Signals API, 전술 및 선수 정보 보호,
+JSON 및 클립보드 보안, 개인정보 국외 처리,
+데이터 삭제 및 이용자 권리를 반영했습니다.
+</p>
+</div>
+</section>
+
+<section class="card" id="ko-13">
+<h2>13. 개발자 및 문의</h2>
+
+<div class="service-box">
+<p><strong>개발자:</strong> JCraft Studio</p>
+<p><strong>앱명:</strong> JCraft Tactics Lab</p>
+<p><strong>플랫폼:</strong> Google Play (Android)</p>
+<p>
+<strong>개발자 연락처 및 법적 정보:</strong>
+Google Play 스토어의 JCraft Tactics Lab 공식 등록정보
+및 JCraft Studio 개발자 프로필에 기재된
+앱 지원, 개발자 연락처 및 법적 정보 항목을
+참고하시기 바랍니다.
+</p>
+</div>
+
+<p>
+개인정보 처리, 데이터 삭제, 이용자 권리 행사,
+전술 프로젝트 및 JSON 가져오기 오류 등과 관련한
+문의는 Google Play에 공개된 개발자 연락처를 통해
+제출할 수 있습니다.
+</p>
+
+<p>
+이용자가 문의 과정에서 자발적으로 제공하는
+이메일 주소, 문의 내용 및 첨부파일은 문의 대응과
+관계 법령상 의무 이행에 필요한 범위와 기간 동안
+처리될 수 있습니다.
+</p>
+
+<p>
+문의 과정에서 제공된 전술 프로젝트, 선수 정보 및
+첨부파일은 광고 타기팅, 상업적 프로파일링 또는
+AI 모델 학습에 사용하지 않습니다.
+</p>
+
+<p>
+문의 목적이 달성되어 더 이상 보유할 필요가 없는 정보는
+법령상 보존 의무가 있는 경우를 제외하고
+적절하게 삭제합니다.
+</p>
+
+<div class="warning">
+<strong>문의 시 개인정보 및 전술 보호</strong>
+<p>
+오류 확인을 위해 앱 버전, Android 버전,
+기기 모델 및 오류 발생 상황을 제공할 수 있습니다.
+</p>
+
+<p>
+실제 선수의 개인정보, 유소년 선수의 민감정보,
+팀 내부의 비공개 전술, 인증정보 및 기타 기밀정보가
+포함된 JSON이나 화면 캡처를 불필요하게
+전송하지 마시기 바랍니다.
+</p>
+
+<p>
+가능한 경우 가상의 선수명과 팀 이름으로 작성한
+테스트 프로젝트 또는 개인정보가 제거된
+화면 캡처를 이용하시기 바랍니다.
+</p>
+</div>
+
+<a class="top-link" href="#top">
+페이지 위로 이동
+</a>
+</section>
+
+</article>
+
+<!-- ======================================== -->
+<!-- ENGLISH PRIVACY POLICY                   -->
+<!-- ======================================== -->
+
+<article id="policy-en" lang="en">
+
+<section class="card">
+<h2>Privacy Summary</h2>
+
+<p>
+This Privacy Policy applies to
+<strong>JCraft Tactics Lab</strong> (the "App"),
+developed and operated by JCraft Studio
+(the "Developer," "we," "us," or "our").
+</p>
+
+<p>
+The App is an independent tactical design utility for creating,
+animating, and saving football/soccer formations,
+player positions, and player and ball movements.
+</p>
+
+<div class="notice">
+<strong>Privacy Protection Principles</strong>
+<ul>
+  <li>No separate account registration or login is required.</li>
+  <li>Tactical projects and player information are processed locally.</li>
+  <li>Tactical data is not automatically transmitted to Developer-operated servers.</li>
+  <li>Tactical data is not directly provided to advertising SDKs.</li>
+  <li>Player information and tactical data are not used for advertising targeting or AI model training.</li>
+  <li>The intended current advertising configuration uses Meta Audience Network as its sole advertising network through Unity LevelPlay.</li>
+  <li>Banner and interstitial advertisements are used. Rewarded advertisements are not provided.</li>
+  <li>Interstitial advertisements are designed to have a minimum three-minute display interval.</li>
+  <li>Google Play Age Signals information is processed solely for legal compliance and age-appropriate App experiences.</li>
+</ul>
+</div>
+
+<div class="warning">
+<strong>Precautions When Entering Tactical and Player Information</strong>
+<p>
+Actual player names, internal team tactics, confidential match
+strategies, and user-entered notes may contain personal
+information or confidential team information.
+</p>
+<p>
+Users should ensure lawful authorization and compliance with
+applicable laws before entering or sharing such information.
+Use player numbers, aliases, or fictional names where possible.
+</p>
+</div>
+</section>
+
+<nav class="card toc" aria-label="Contents">
+<h2>Contents</h2>
+<ol>
+  <li><a href="#en-1">Scope and Developer</a></li>
+  <li><a href="#en-2">Information Stored on Your Device</a></li>
+  <li><a href="#en-3">Advertising and Information Processing</a></li>
+  <li><a href="#en-4">Purposes and Third Parties</a></li>
+  <li><a href="#en-5">Permissions</a></li>
+  <li><a href="#en-6">Retention and Deletion</a></li>
+  <li><a href="#en-7">Your Rights and Advertising Choices</a></li>
+  <li><a href="#en-8">Data Security</a></li>
+  <li><a href="#en-9">Children's Privacy and Age Safeguards</a></li>
+  <li><a href="#en-10">Copyright and Third-Party Rights</a></li>
+  <li><a href="#en-11">Service and External Advertising Notice</a></li>
+  <li><a href="#en-12">Changes to This Policy</a></li>
+  <li><a href="#en-13">Developer and Contact</a></li>
+</ol>
+</nav>
+
+<section class="card" id="en-1">
+<h2>1. Scope and Developer</h2>
+
+<p>
+This Privacy Policy describes how JCraft Studio handles
+information in JCraft Tactics Lab and explains
+users' privacy choices.
+</p>
+
+<p>Supported core functionality includes:</p>
+
+<ul>
+  <li>Creating and saving football tactical projects.</li>
+  <li>Setting team names and formations.</li>
+  <li>Setting player names and positions.</li>
+  <li>Positioning players and balls within tactical scenes.</li>
+  <li>Creating player and ball movement paths.</li>
+  <li>Creating and playing tactical animations.</li>
+  <li>Viewing and managing saved tactical projects.</li>
+  <li>Copying and importing tactics as JSON.</li>
+  <li>Deleting saved tactical records.</li>
+  <li>Managing language and display theme preferences.</li>
+</ul>
+
+<p>
+Core App functionality does not require separate account
+registration or login and is designed to operate locally
+without a Developer-operated tactics server.
+</p>
+
+<p>
+Advertising and necessary Google Play platform functionality
+may require Internet connectivity.
+A local-first design does not mean that the entire App
+operates without any network communications.
+</p>
+
+<div class="service-box">
+<p><strong>Developer:</strong> JCraft Studio</p>
+<p><strong>Application:</strong> JCraft Tactics Lab</p>
+<p><strong>Platform:</strong> Google Play (Android)</p>
+<p>
+<strong>Developer Contact:</strong>
+Please refer to the App support and Developer contact information
+published on the App's official Google Play listing.
+</p>
+</div>
+</section>
+
+<section class="card" id="en-2">
+<h2>2. Information Stored on Your Device</h2>
+
+<h3>2.1 Direct Collection of Personal Information</h3>
+
+<p>
+The App does not create separate user accounts.
+Users are not required to directly submit the following
+information to the Developer for core tactical editing:
+</p>
+
+<ul>
+  <li>Users' legal names.</li>
+  <li>Telephone numbers or email addresses.</li>
+  <li>Government identification numbers or identity documents.</li>
+  <li>Precise addresses or GPS locations.</li>
+  <li>Bank account or payment card information.</li>
+  <li>Contact lists or call logs.</li>
+</ul>
+
+<p>
+However, information voluntarily entered into player names,
+team names, project names, or other input fields may contain
+personal or confidential information.
+Such information is processed locally to provide
+functionality requested by users.
+</p>
+
+<h3>2.2 Locally Processed and Stored Information</h3>
+
+<div class="table-wrap"
+     role="region"
+     tabindex="0"
+     aria-label="Local information processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Purpose</th>
+  <th scope="col">Processing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Tactical project names</td>
+  <td>Identifying and managing projects</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Creation and modification times</td>
+  <td>Project history management</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Team names</td>
+  <td>Tactical configuration and display</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Formations</td>
+  <td>Player positioning and tactical design</td>
+  <td>Local processing and storage</td>
+</tr>
+<tr>
+  <td>Player names and positions</td>
+  <td>Player identification and tactical display</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Player and ball coordinates by scene</td>
+  <td>Tactical scene configuration</td>
+  <td>Local processing and storage</td>
+</tr>
+<tr>
+  <td>Player and ball movement paths</td>
+  <td>Tactical animation configuration</td>
+  <td>Local processing and storage</td>
+</tr>
+<tr>
+  <td>Animation playback timing</td>
+  <td>Scene transitions and playback</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Tactical JSON data</td>
+  <td>Project copying and importing</td>
+  <td>User-requested processing</td>
+</tr>
+<tr>
+  <td>Language and display theme</td>
+  <td>Maintaining user preferences</td>
+  <td>Local storage</td>
+</tr>
+<tr>
+  <td>Advertising display times and state</td>
+  <td>Advertising frequency management</td>
+  <td>Necessary local processing</td>
+</tr>
+<tr>
+  <td>Age-related information</td>
+  <td>Legal compliance and age safeguards</td>
+  <td>Necessary local processing</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Actual processing and storage may vary depending on
+the installed App version and functionality used.
+</p>
+
+<h3>2.3 Copying and Importing Tactical JSON</h3>
+
+<p>
+Users may copy or import tactical projects in JSON format
+through supported App functionality.
+</p>
+
+<p>
+JSON data may include project names, team names,
+player names, formations, player and ball coordinates,
+movement paths, scene information, and playback timing.
+</p>
+
+<p>
+When users copy tactical JSON, the information may pass
+through the Android operating system clipboard.
+When content is pasted into another application
+or shared through an external service, the relevant
+operating-system or external-service processing practices
+may apply.
+</p>
+
+<div class="warning">
+<strong>Tactical Data Sharing Precautions</strong>
+<ul>
+  <li>JSON data may contain actual player names and confidential team tactics.</li>
+  <li>JSON formatting does not itself establish separate data encryption.</li>
+  <li>Information shared through messaging, email, or cloud services may be retained by those services.</li>
+  <li>Review shared data for personal information and confidential tactics.</li>
+  <li>When importing JSON from unfamiliar sources, review existing projects and imported values.</li>
+</ul>
+</div>
+
+<p>
+User-requested JSON copying and external sharing are
+distinct from automatic collection of tactical data
+on Developer-operated servers.
+</p>
+
+<h3>2.4 Player Coordinates and Actual Location Information</h3>
+
+<p>
+Player and ball coordinates represent digital positions
+and movements on a simulated football pitch
+or tactical board.
+</p>
+
+<p>
+These coordinates do not represent actual player GPS locations,
+real-time location tracking, or biometric information.
+Core tactical editing functionality does not track the actual
+locations of players or measure their physical activity.
+</p>
+
+<h3>2.5 Protection of Tactical Data</h3>
+
+<div class="notice">
+<strong>Restrictions on Tactical Data Processing</strong>
+<ul>
+  <li>No automatic upload of tactical projects to Developer-operated servers.</li>
+  <li>No direct provision of team names, player names, or formations to advertising SDKs.</li>
+  <li>No advertising targeting using player coordinates or movement paths.</li>
+  <li>No commercial profiling of player abilities, performance, or physical conditions.</li>
+  <li>No commercial analysis of confidential team tactics or match strategies.</li>
+  <li>No sale or rental of individual tactical data.</li>
+  <li>No AI model training or commercial data product development using tactical projects or player information.</li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="en-3">
+<h2>3. Advertising SDKs and Third-Party Processing</h2>
+
+<h3>3.1 Current Advertising Configuration</h3>
+
+<p>
+The App is designed to use Meta Audience Network as its sole
+advertising network through Unity LevelPlay to support
+free service operation and ongoing maintenance.
+</p>
+
+<div class="service-box">
+<strong>Unity LevelPlay</strong>
+<p>
+An advertising mediation platform supporting advertising
+requests, advertising management, ordinary performance
+measurement, and fraud prevention.
+</p>
+
+<ul>
+  <li>
+    <a href="https://unity.com/legal/privacy-policy"
+       target="_blank" rel="noopener noreferrer">
+      Unity Privacy Policy
+    </a>
+  </li>
+  <li>
+    <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+       target="_blank" rel="noopener noreferrer">
+      Unity Game Player and App User Privacy Policy
+    </a>
+  </li>
+  <li>
+    <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq"
+       target="_blank" rel="noopener noreferrer">
+      Unity Privacy FAQ
+    </a>
+  </li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Meta Audience Network</strong>
+<p>
+The sole advertising delivery network in the intended current
+configuration, supporting advertising delivery, performance
+measurement, service security, and fraud prevention.
+</p>
+
+<ul>
+  <li>
+    <a href="https://www.facebook.com/privacy/policy/"
+       target="_blank" rel="noopener noreferrer">
+      Meta Privacy Policy
+    </a>
+  </li>
+  <li>
+    <a href="https://www.facebook.com/audiencenetwork/"
+       target="_blank" rel="noopener noreferrer">
+      Meta Audience Network
+    </a>
+  </li>
+</ul>
+</div>
+
+<div class="service-box">
+<strong>Google Play and Android</strong>
+<p>
+Platform functionality supporting App distribution,
+necessary system capabilities, and applicable age safeguards.
+</p>
+
+<ul>
+  <li>
+    <a href="https://policies.google.com/privacy"
+       target="_blank" rel="noopener noreferrer">
+      Google Privacy Policy
+    </a>
+  </li>
+  <li>
+    <a href="https://developer.android.com/google/play/age-signals/overview"
+       target="_blank" rel="noopener noreferrer">
+      Google Play Age Signals API Documentation
+    </a>
+  </li>
+</ul>
+</div>
+
+<p>
+Unity Ads, ironSource Ads, Google AdMob, Google Mobile Ads SDK,
+Unity AdQuality, AppLovin, and Pangle are not part of
+the intended current advertising delivery configuration.
+</p>
+
+<h3>3.2 Advertising Formats</h3>
+
+<p>The current advertising configuration uses:</p>
+
+<ul>
+  <li>Banner advertisements.</li>
+  <li>Interstitial advertisements.</li>
+</ul>
+
+<p>The current configuration does not provide:</p>
+
+<ul>
+  <li>Rewarded advertisements.</li>
+  <li>Rewarded feature unlocks.</li>
+  <li>Temporary interstitial advertising exemptions obtained through advertisement viewing.</li>
+  <li>Advertisement viewing specifically intended to support the Developer.</li>
+  <li>Interstitial advertisements triggered by App exit.</li>
+</ul>
+
+<p>
+The intended current configuration does not include separate
+cross-promotional features for the Developer's other
+applications or web utilities.
+</p>
+
+<h3>3.3 Interstitial Advertising Interval</h3>
+
+<div class="notice">
+<strong>Minimum Interstitial Advertising Interval</strong>
+
+<ul>
+  <li>Minimum interval: three minutes (180 seconds).</li>
+  <li>Reference time: actual display time of the preceding interstitial advertisement.</li>
+  <li>The interval is designed to continue elapsing while the App is closed or unused.</li>
+  <li>Restarting the App is designed not to reset the remaining interval.</li>
+  <li>Failed advertisement displays are distinguished from successful displays.</li>
+  <li>Expiration of the interval does not guarantee an advertisement.</li>
+</ul>
+</div>
+
+<p>
+Interstitial advertisements may appear at natural functional
+transitions when applicable display conditions are satisfied.
+</p>
+
+<p>
+Advertising presentation is intended to avoid unnecessary
+interference with tactical editing, player movement path creation,
+scene configuration, animation playback, and project saving.
+</p>
+
+<h3>3.4 Advertising-Related Information</h3>
+
+<p>
+Unity LevelPlay, Meta Audience Network, and associated
+advertising technology providers may process information
+such as the following:
+</p>
+
+<div class="table-wrap"
+     role="region"
+     tabindex="0"
+     aria-label="Advertising information processing">
+<table>
+<thead>
+<tr>
+  <th scope="col">Information</th>
+  <th scope="col">Examples</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Identifiers</td>
+  <td>Android Advertising ID and permitted device identifiers</td>
+  <td>Advertising and measurement</td>
+</tr>
+<tr>
+  <td>Network information</td>
+  <td>IP address and connectivity</td>
+  <td>Advertising and security</td>
+</tr>
+<tr>
+  <td>Approximate location</td>
+  <td>Country or region inferred from IP address</td>
+  <td>Service operation</td>
+</tr>
+<tr>
+  <td>Device information</td>
+  <td>Device model, operating system, and language</td>
+  <td>Compatibility and operations</td>
+</tr>
+<tr>
+  <td>App information</td>
+  <td>App identifiers, versions, and SDK information</td>
+  <td>Advertising operations</td>
+</tr>
+<tr>
+  <td>Advertising interactions</td>
+  <td>Requests, impressions, and clicks</td>
+  <td>Performance measurement</td>
+</tr>
+<tr>
+  <td>Technical usage</td>
+  <td>SDK events and App activity</td>
+  <td>Service operation</td>
+</tr>
+<tr>
+  <td>Diagnostics</td>
+  <td>Errors, crashes, and performance information</td>
+  <td>Service reliability</td>
+</tr>
+<tr>
+  <td>Security information</td>
+  <td>Invalid traffic and fraud-related signals</td>
+  <td>Fraud prevention</td>
+</tr>
+<tr>
+  <td>Privacy choices</td>
+  <td>Consent and restriction status, where applicable</td>
+  <td>Respecting user choices</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Actual processing may vary depending on installed SDK versions,
+advertising configurations, geographic regions, device settings,
+privacy choices, and applicable laws.
+</p>
+
+<p>
+Advertising identifiers and IP addresses may constitute personal
+information under applicable laws even when they do not contain
+a user's name or telephone number.
+</p>
+
+<h3>3.5 Separation of Tactical Data from Advertising</h3>
+
+<div class="notice">
+<strong>Information Not Directly Provided to Advertising SDKs</strong>
+
+<ul>
+  <li>Tactical project names and saved project lists.</li>
+  <li>Team names and internal team information.</li>
+  <li>Player names and positions.</li>
+  <li>Formations and tactical scenes.</li>
+  <li>Player and ball coordinates and movement paths.</li>
+  <li>Animation playback timing and configurations.</li>
+  <li>Tactical JSON and user-copied content.</li>
+  <li>Individual users' confidential tactical strategies.</li>
+  <li>Google Play Age Signals information and age confirmation status.</li>
+</ul>
+
+<p>
+The Developer does not use such information for advertising
+targeting, marketing, user tracking, commercial profiling,
+or AI model training.
+</p>
+</div>
+
+<p>
+Technical information such as App identifiers processed
+by advertising services may reveal that a football tactical
+design application is being used.
+This is distinct from directly providing actual tactical
+project contents to advertising services.
+</p>
+
+<h3>3.6 Advertising Personalization and Consent</h3>
+
+<p>
+Advertising services may provide personalized or
+non-personalized advertisements depending on geographic
+regions, device settings, service configurations,
+privacy choices, and applicable laws.
+</p>
+
+<p>
+Users may manage supported advertising identifier reset,
+deletion, and advertising privacy settings through Android.
+</p>
+
+<p>
+Restricting advertising personalization or deleting advertising
+identifiers does not necessarily stop all advertisements
+or all technical information processing.
+</p>
+
+<p>
+Where applicable laws require prior consent, withdrawal,
+opt-out, or processing restriction mechanisms, those
+requirements apply.
+Installing or using the App, reading this Privacy Policy,
+or confirming adult status does not itself satisfy separately
+required advertising-related privacy consent procedures.
+</p>
+
+<h3>3.7 Previous Advertising Configurations</h3>
+
+<p>
+Previous App configurations were designed to provide
+banner, interstitial, and rewarded advertisements
+through Unity LevelPlay and Unity Ads.
+</p>
+
+<p>
+Rewarded interstitial advertisement exemptions and their
+expiry-time management are not used in the current
+advertising configuration.
+</p>
+
+<p>
+Where earlier versions are installed, the information
+processing practices of advertising services included in those
+versions may apply.
+Previously stored rewarded exemption values may remain locally,
+but are not used to provide new rewards in the current
+advertising configuration.
+</p>
+</section>
+
+<section class="card" id="en-4">
+<h2>4. Purposes and Third Parties</h2>
+
+<h3>4.1 Purposes of Processing</h3>
+
+<ul>
+  <li>Creating and editing football tactical projects.</li>
+  <li>Managing team names, formations, and player positions.</li>
+  <li>Creating player and ball movement paths.</li>
+  <li>Configuring scenes and playing animations.</li>
+  <li>Saving and deleting tactical project records.</li>
+  <li>Copying and importing JSON at the user's request.</li>
+  <li>Maintaining language and display theme preferences.</li>
+  <li>Providing banner and interstitial advertisements.</li>
+  <li>Ordinary advertising measurement and frequency management.</li>
+  <li>Maintaining service reliability and addressing technical errors.</li>
+  <li>Preventing invalid traffic and fraud.</li>
+  <li>Responding to inquiries and complying with applicable laws.</li>
+</ul>
+
+<p>
+Tactical data, advertising-related technical information,
+and age-related information are processed for distinct purposes.
+Google Play Age Signals information is subject to the separate
+purpose limitations described in Section 9.
+</p>
+
+<p>
+The Developer may review ordinary aggregated advertising
+performance and revenue reports without combining them
+with individual tactical projects, player information,
+or user age information.
+</p>
+
+<h3>4.2 Third-Party Sharing and Disclosure</h3>
+
+<p>
+The Developer does not sell or rent tactical projects
+or player information entered by users.
+Such information is not directly provided to advertisers,
+data brokers, sports clubs, recruitment companies,
+marketing companies, or other businesses for commercial purposes.
+</p>
+
+<p>
+Information may be processed or disclosed in the following
+circumstances, subject to applicable laws:
+</p>
+
+<ul>
+  <li>When advertising and platform services process technical information described in this Policy.</li>
+  <li>When users independently share tactical JSON or screenshots externally.</li>
+  <li>When users voluntarily contact the Developer or provide supporting information.</li>
+  <li>When disclosure of information actually held by the Developer is required by law or valid legal process.</li>
+  <li>When lawful processing is necessary to address security incidents or protect rights.</li>
+</ul>
+
+<p>
+In certain jurisdictions, disclosure of advertising identifiers
+may constitute sale, sharing, or targeted advertising under
+applicable privacy laws.
+Relevant opt-out rights may apply.
+</p>
+
+<p>
+Google Play Age Signals information is subject to the
+separate purpose and disclosure restrictions in Section 9.
+</p>
+
+<h3>4.3 International Data Processing</h3>
+
+<p>
+Unity, Meta, Google, and associated global service providers
+may process or retain technical information outside users'
+countries or regions for advertising, App distribution,
+service operation, and security.
+</p>
+
+<p>Such information may include:</p>
+
+<ul>
+  <li>Advertising identifiers and permitted device identifiers.</li>
+  <li>IP addresses and general connection regions.</li>
+  <li>Device models and operating-system information.</li>
+  <li>App identifiers and version information.</li>
+  <li>Advertisement requests, impressions, and clicks.</li>
+  <li>Technical errors and diagnostic information.</li>
+</ul>
+
+<p>
+Specific processing countries, transfer arrangements,
+retention periods, and safeguards depend on actual service
+configurations and provider privacy resources.
+</p>
+
+<p>
+The Developer does not internationally transmit tactical projects,
+player information, or Google Play Age Signals information
+for storage on its own servers.
+</p>
+
+<p>
+When users independently use external messaging services,
+cloud services, or operating-system backups,
+the relevant providers may process information internationally.
+</p>
+
+<p>
+Where applicable laws require specific international transfer
+notices, consent, or safeguards, those requirements apply.
+</p>
+</section>
+
+<section class="card" id="en-5">
+<h2>5. Permissions</h2>
+
+<p>
+The App may use the following permissions or system capabilities
+to provide functionality and advertising services.
+</p>
+
+<div class="table-wrap"
+     role="region"
+     tabindex="0"
+     aria-label="Device permissions and purposes">
+<table>
+<thead>
+<tr>
+  <th scope="col">Permission or Capability</th>
+  <th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>App-specific storage</td>
+  <td>Storing tactical projects and App preferences.</td>
+</tr>
+<tr>
+  <td>Clipboard</td>
+  <td>User-requested tactical JSON copying and importing.</td>
+</tr>
+<tr>
+  <td>Internet access</td>
+  <td>Advertising and necessary platform communications.</td>
+</tr>
+<tr>
+  <td>Network state</td>
+  <td>Checking network connectivity.</td>
+</tr>
+<tr>
+  <td>Advertising ID</td>
+  <td>Permitted advertising delivery and measurement.</td>
+</tr>
+<tr>
+  <td>Google Play platform functionality</td>
+  <td>App distribution and applicable age safeguards.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Core football tactical editing does not require access to
+the camera, microphone, contacts, or precise GPS location.
+</p>
+
+<p>
+Clipboard functionality is used for tactical JSON copying
+and importing requested by users.
+Clipboard contents are not collected for advertising purposes.
+</p>
+
+<p>
+These are permissions and system capabilities that may be used.
+Actual inclusion depends on the installed App version,
+Android version, and final SDK configuration.
+</p>
+</section>
+
+<section class="card" id="en-6">
+<h2>6. Retention and Deletion</h2>
+
+<h3>6.1 Tactical Project and Preference Retention</h3>
+
+<p>
+Tactical projects, team information, player information,
+formations, scene coordinates, movement paths, and animation
+information may remain stored locally for as long as necessary
+to provide functionality or until deleted by users.
+</p>
+
+<p>
+Language and display theme settings, the actual display time
+of the preceding interstitial advertisement, and necessary
+advertising frequency-control state may also be stored locally.
+</p>
+
+<p>
+Age-related information is processed only within the scope
+and duration necessary for legal compliance and
+age-appropriate safeguards.
+</p>
+
+<h3>6.2 Data Deletion Methods</h3>
+
+<ul>
+  <li>Deleting individual tactical projects within the App.</li>
+  <li>Clearing all tactical records within the App.</li>
+  <li>Clearing App data or storage through Android settings.</li>
+  <li>Uninstalling the App.</li>
+</ul>
+
+<p>
+Clearing cache alone may not remove all tactical projects
+or App preferences.
+</p>
+
+<p>
+Clearing App data or uninstalling the App generally removes
+information stored in App-specific storage.
+</p>
+
+<h3>6.3 Clipboard and Independently Shared Data</h3>
+
+<p>
+Copied tactical JSON, independently saved screenshots,
+tactical data pasted into other applications, and shared
+copies may remain after App data is deleted or the App
+is uninstalled.
+</p>
+
+<p>
+Such information may require separate management or deletion
+through the clipboard, relevant storage location,
+or external service.
+</p>
+
+<h3>6.4 Android System Backups and Device Transfers</h3>
+
+<p>
+Some local information may be separately retained or restored
+through Android system backups, device transfers,
+and user backup settings.
+</p>
+
+<p>
+Actual backup scope depends on the App's backup configuration,
+storage implementation, and device settings.
+</p>
+
+<h3>6.5 Account Deletion and Remote Recovery</h3>
+
+<p>
+The App does not provide a separate Developer-operated
+account system. Accordingly, no independent App account
+deletion procedure is required.
+</p>
+
+<p>
+The Developer cannot remotely access, modify, recover,
+or delete tactical projects stored exclusively on users' devices.
+</p>
+
+<div class="warning">
+<strong>Protecting Important Tactical Projects</strong>
+
+<p>
+Following device loss, device resets, App data deletion,
+or storage errors, existing projects may become unrecoverable
+if no separate valid data copy exists.
+</p>
+
+<p>
+Keep important tactics in a separate secure location using
+supported JSON copying functionality or other appropriate methods.
+</p>
+</div>
+
+<h3>6.6 Third-Party Data Retention and Deletion</h3>
+
+<p>
+Retention periods and deletion procedures for information
+processed by Unity, Meta, Google, and other external services
+are governed by their respective privacy policies
+and applicable laws.
+</p>
+
+<p>
+Uninstalling the App does not automatically delete information
+previously processed by third-party services.
+</p>
+</section>
+
+<section class="card" id="en-7">
+<h2>7. Your Rights and Advertising Choices</h2>
+
+<h3>7.1 App Data Management</h3>
+
+<p>Users may manage the following through supported functionality:</p>
+
+<ul>
+  <li>Viewing and editing tactical projects.</li>
+  <li>Editing team names and player names.</li>
+  <li>Editing formations and tactical scenes.</li>
+  <li>Deleting individual or all tactical records.</li>
+  <li>Choosing whether to copy or import tactical JSON.</li>
+  <li>Managing language and display theme preferences.</li>
+  <li>Managing Android App data and storage.</li>
+</ul>
+
+<h3>7.2 Advertising Choices</h3>
+
+<ul>
+  <li>Resetting or deleting supported Android advertising identifiers.</li>
+  <li>Managing advertising personalization and privacy settings.</li>
+  <li>Using supported advertising privacy choice mechanisms.</li>
+  <li>Withdrawing or refusing advertising-related consent where applicable.</li>
+</ul>
+
+<p>
+Additional privacy choice mechanisms may be used where
+available through the App or advertising service providers.
+</p>
+
+<h3>7.3 User Privacy Rights</h3>
+
+<p>
+Depending on applicable privacy laws, users may have rights to:
+</p>
+
+<ul>
+  <li>Request information about and access to personal information processing.</li>
+  <li>Request correction or deletion.</li>
+  <li>Restrict or object to processing.</li>
+  <li>Withdraw consent where processing relies on consent.</li>
+  <li>Request data portability where applicable.</li>
+  <li>Opt out of sale, sharing, or targeted advertising where applicable.</li>
+  <li>Submit complaints to competent privacy authorities.</li>
+</ul>
+
+<p>
+Requests concerning personal information actually processed
+or held by the Developer may be submitted using the
+Developer contact information described in Section 13.
+</p>
+
+<p>
+For information independently processed by Unity and Meta,
+users may also consult the privacy request procedures
+described in the following resources:
+</p>
+
+<ul>
+  <li>
+    <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+       target="_blank" rel="noopener noreferrer">
+      Unity Privacy Information
+    </a>
+  </li>
+  <li>
+    <a href="https://www.facebook.com/privacy/policy/"
+       target="_blank" rel="noopener noreferrer">
+      Meta Privacy Information
+    </a>
+  </li>
+</ul>
+</section>
+
+<section class="card" id="en-8">
+<h2>8. Data Security</h2>
+
+<h3>8.1 Local Data Protection</h3>
+
+<p>
+The App is designed to store core tactical data locally
+to reduce unnecessary transmission to Developer-operated servers.
+</p>
+
+<p>
+The Developer makes reasonable efforts to minimize unnecessary
+personal information access and processing and apply
+appropriate technical and organizational safeguards.
+</p>
+
+<p>
+Local storage alone does not establish that all tactical data
+is separately encrypted.
+No method of electronic storage or Internet transmission
+can guarantee absolute security.
+</p>
+
+<h3>8.2 Advertising Service Security</h3>
+
+<p>
+Communications with advertising services and the protection of
+advertising-related information are subject to the relevant
+SDK providers' technical and organizational safeguards
+and privacy policies.
+</p>
+
+<p>
+Independent processing by third-party services does not exclude
+applicable legal privacy obligations of the Developer.
+</p>
+
+<h3>8.3 Protection of Confidential Tactics and Player Information</h3>
+
+<ul>
+  <li>Use aliases or player numbers instead of actual player names where possible.</li>
+  <li>Avoid entering player contact details or identity documents unnecessary for tactical design.</li>
+  <li>Avoid unnecessarily storing player health information, injury records, or other sensitive information.</li>
+  <li>Confirm lawful authorization before sharing confidential team tactics.</li>
+  <li>Use device screen-lock functionality.</li>
+  <li>Avoid exposing personal or team information on shared devices.</li>
+  <li>Delete unnecessary JSON copies, screenshots, and clipboard contents.</li>
+  <li>Keep the App and operating system updated.</li>
+</ul>
+</section>
+
+<section class="card" id="en-9">
+<h2>9. Children's Privacy and Age-Related Safeguards</h2>
+
+<h3>9.1 Children's Privacy</h3>
+
+<p>
+The App is a general-purpose utility for football tactical
+design and visualization.
+Core functionality does not require users to directly submit
+their actual age, contact details, or legal name.
+</p>
+
+<p>
+The Developer does not operate a service intended to induce
+children to submit personal information or knowingly collect
+children's directly identifying information.
+</p>
+
+<p>
+Because football tactical design functionality may be used
+by individuals of different ages, additional child privacy
+requirements may apply depending on actual target audiences,
+content ratings, distribution regions, and applicable laws.
+</p>
+
+<h3>9.2 Google Play Age Signals API</h3>
+
+<p>
+The App may use Google Play Age Signals API to support
+legal compliance and age-appropriate App experiences.
+</p>
+
+<p>
+Age ranges, age-related status, and associated signals
+supplied through Google Play are processed locally
+to the extent necessary for those purposes.
+</p>
+
+<p>
+Signal availability and contents may vary according to
+geographic regions, Google Play account status,
+platform settings, and applicable laws.
+</p>
+
+<p>
+The Developer does not directly request users' exact dates
+of birth, government identification numbers, identity documents,
+or identity document photographs for age confirmation.
+</p>
+
+<h3>9.3 Age-Related Protective Measures</h3>
+
+<p>
+Within the scope permitted by applicable laws and Google Play
+requirements, the App is designed to restrict the following
+operations when a user is identified as under 18 or required
+age confirmation cannot be completed:
+</p>
+
+<ul>
+  <li>Application-initiated advertising SDK initialization calls.</li>
+  <li>Banner advertisement requests and displays.</li>
+  <li>Interstitial advertisement requests and displays.</li>
+</ul>
+
+<p>
+Necessary safeguards are designed to remain in effect when
+required age signals are unavailable, confirmation errors occur,
+confirmation is pending, or required confirmation is postponed
+by the user.
+</p>
+
+<p>
+Where separately supported, self-reported adult confirmation
+may be used only where permitted by applicable laws
+and platform requirements.
+It does not replace mandatory age verification
+or parental approval procedures.
+</p>
+
+<p>
+Where age confirmation is not required, applicable laws,
+platform requirements, and protective App settings continue
+to govern necessary safeguards.
+</p>
+
+<p>
+These restrictions concern application-initiated advertising SDK
+initialization, advertisement requests, and displays.
+Independent SDK initialization and internal network communications
+depend on the actual technical configuration of the relevant release.
+</p>
+
+<div class="notice">
+<strong>Core Tactical Functionality During Advertising Restrictions</strong>
+
+<p>
+When advertisements are restricted or unavailable,
+the following functionality is designed to remain available,
+subject to applicable laws and platform eligibility requirements:
+</p>
+
+<ul>
+  <li>Creating and saving tactical projects.</li>
+  <li>Setting team names and player names.</li>
+  <li>Editing formations and player positions.</li>
+  <li>Positioning players and balls and creating movement paths.</li>
+  <li>Creating tactical scenes and playing animations.</li>
+  <li>Viewing and deleting saved projects.</li>
+  <li>Copying and importing tactical JSON.</li>
+  <li>Managing language and display theme preferences.</li>
+</ul>
+</div>
+
+<h3>9.4 Purpose Limitation of Age Information</h3>
+
+<div class="notice">
+<strong>Google Play Age Signals Processing Principles</strong>
+
+<p>
+The Developer processes age-related information received
+through the Google Play Age Signals API solely for compliance
+with applicable laws and the provision of age-appropriate
+App experiences, and does not use such information
+for any other purpose.
+</p>
+
+<p>
+Age signals are not used as advertising service inputs,
+advertising targeting criteria, or monetization optimization data.
+</p>
+
+<p>
+Age-related safeguards are applied only within the scope
+permitted by applicable laws and relevant Google Play requirements.
+</p>
+</div>
+
+<ul>
+  <li>No transmission of age information to separate Developer-operated servers.</li>
+  <li>No separate user age database.</li>
+  <li>No direct provision of age information or age confirmation status to Unity LevelPlay, Meta Audience Network, or other advertising networks.</li>
+  <li>No disclosure to other third parties except where legally required.</li>
+  <li>No advertising targeting or personalized advertisement selection.</li>
+  <li>No marketing, user tracking, or profiling.</li>
+  <li>No general service analytics, behavioral analytics, or usage statistics.</li>
+  <li>No age-based advertising revenue, click-through rate, or advertising performance analysis.</li>
+  <li>No commercial optimization of advertising frequency, placement, or profitability.</li>
+  <li>No sale or rental of age information.</li>
+  <li>No AI model training or commercial data product development using age information.</li>
+</ul>
+
+<h3>9.5 Separation of Age Information from Tactical Functionality</h3>
+
+<ul>
+  <li>No estimation of actual user age from player names, team names, or tactical data.</li>
+  <li>No commercial analysis combining age information with player or team tactical records.</li>
+  <li>No use of age information to evaluate player performance or athletic ability.</li>
+  <li>No commercial modification of formations using age information.</li>
+  <li>No manipulation of player or ball coordinates and movement paths based on age information.</li>
+  <li>No commercial alteration of animation playback results using age information.</li>
+  <li>No automatic insertion of age information into tactical projects.</li>
+  <li>No inclusion of age information in tactical JSON for external transfer.</li>
+  <li>No use of age information for player recruitment, scouting, or sports-related product promotion.</li>
+</ul>
+
+<p>
+Age signals supplied through Google Play Age Signals API
+relate to the relevant App usage environment and do not
+represent the actual ages of individual players or team
+members entered into the tactical board.
+</p>
+
+<p>
+Age signals do not establish actual player identity,
+player registration eligibility, competition eligibility,
+coaching qualifications, or parental consent.
+</p>
+
+<h3>9.6 Youth Players and Other Individuals' Information</h3>
+
+<p>
+Coaches, parents, guardians, and team managers who enter
+youth player names or other personal information into tactical
+projects should ensure lawful authorization and compliance
+with applicable laws.
+</p>
+
+<p>
+Use player numbers or aliases instead of actual names where
+possible, and avoid entering dates of birth, health information,
+or contact details unnecessary for tactical design.
+</p>
+
+<p>
+An App user's adult status does not automatically establish
+authorization to process or disclose another individual's
+personal information.
+</p>
+
+<h3>9.7 Parents' and Legal Representatives' Rights</h3>
+
+<p>
+Parents and legal guardians may use supported Android
+and Google Play parental controls.
+</p>
+
+<p>
+Concerns regarding inappropriate processing of children's
+personal information may be submitted using the Developer
+contact information described in Section 13.
+Where necessary, the Developer may verify lawful authorization
+and review appropriate protective and deletion measures.
+</p>
+
+<p>
+Where Google Play Families requirements apply, relevant
+advertising SDK, advertisement content, privacy, and parental
+requirements must be satisfied separately.
+Age-related safeguards alone do not establish compliance
+with every Families or content rating requirement.
+</p>
+
+<p>
+Additional information:
+<a href="https://developer.android.com/google/play/age-signals/overview"
+   target="_blank" rel="noopener noreferrer">
+  Google Play Age Signals API Documentation
+</a>
+</p>
+</section>
+
+<section class="card" id="en-10">
+<h2>10. Copyright and Third-Party Rights</h2>
+
+<h3>10.1 App Intellectual Property</h3>
+
+<p>
+Intellectual property rights relating to original App software,
+user interfaces, designs, icons, text, and independently
+created content belong to JCraft Studio or their respective
+lawful rights holders.
+</p>
+
+<p>
+Unauthorized copying, redistribution, or commercial use of
+original Developer content is prohibited except where permitted
+by applicable laws or relevant licenses.
+</p>
+
+<h3>10.2 User-Created Tactical Content</h3>
+
+<p>
+The Developer does not claim ownership of tactical projects,
+player arrangements, movement paths, or animation
+configurations created by users.
+</p>
+
+<p>
+Rights in user-created content and responsibility for third-party
+materials remain subject to applicable laws and the rights
+of their actual owners.
+</p>
+
+<p>
+The Developer does not claim exclusive ownership of
+ordinary football rules, formation systems,
+player position terminology, or publicly available
+tactical principles.
+</p>
+
+<h3>10.3 Club and Player Rights</h3>
+
+<p>
+Users should not include the following materials in tactical
+projects or externally shared content without appropriate
+rights or permissions:
+</p>
+
+<ul>
+  <li>Football club logos and emblems.</li>
+  <li>Player photographs and likenesses.</li>
+  <li>Official league and competition trademarks.</li>
+  <li>Copyrighted content created by third parties.</li>
+  <li>Confidential team tactics or information not authorized for disclosure.</li>
+</ul>
+
+<p>
+These are examples of rights users should consider when
+creating or sharing content.
+They do not mean that the App supports importing
+every listed type of external content.
+</p>
+
+<h3>10.4 Independent and Unofficial Utility</h3>
+
+<p>
+The App is not an official product of any particular football
+club, league, association, national team,
+or competition organizer.
+</p>
+
+<p>
+Unless expressly stated, the App is not officially affiliated with,
+sponsored by, approved by, or endorsed by any particular
+football club, sports organization, football association, or player.
+</p>
+
+<p>
+Third-party trademarks, names, logos, and other content
+belong to their respective lawful rights holders.
+</p>
+</section>
+
+<section class="card" id="en-11">
+<h2>11. Service and External Advertising Notice</h2>
+
+<h3>11.1 Nature of the App</h3>
+
+<p>
+The App is a general-purpose utility for manually designing
+football tactics, visualizing player and ball movements,
+and managing tactical projects.
+</p>
+
+<p>
+Movements displayed on the tactical board are simulations
+based on user-configured coordinates, movement paths,
+and playback timing.
+</p>
+
+<p>
+These simulations do not automatically verify actual player
+abilities, physical fitness, match conditions,
+opponent responses, or actual match results.
+</p>
+
+<h3>11.2 Limitations of Tactical Simulations</h3>
+
+<div class="warning">
+<strong>Tactical and Match Result Notice</strong>
+<ul>
+  <li>Tactical animations do not fully reproduce actual match conditions.</li>
+  <li>The App does not guarantee tactical success or match victories.</li>
+  <li>The App does not officially certify player performance or athletic ability.</li>
+  <li>Tactical board results do not replace professional coaching or match analysis.</li>
+  <li>Application to actual training and matches remains subject to the judgment of coaches and users.</li>
+</ul>
+</div>
+
+<p>
+Device performance, screen size, operating-system environments,
+data storage conditions, and animation implementation may
+affect tactical displays and playback results.
+</p>
+
+<p>
+Advertisement viewing, advertisement clicks, and advertising
+revenue information are not used to commercially manipulate
+user-created tactical projects, formations, or movement paths.
+</p>
+
+<h3>11.3 External Advertisements and Services</h3>
+
+<p>
+Advertisements displayed in the App and websites,
+applications, or services linked through advertisements may
+operate under their respective providers' privacy policies,
+terms, and security practices.
+</p>
+
+<p>
+Products and services displayed in external advertisements
+do not represent official recommendations, guarantees,
+or official affiliations by the Developer.
+</p>
+
+<h3>11.4 Availability and Scope of Liability</h3>
+
+<p>
+The Developer makes reasonable efforts to provide stable App
+operation but does not guarantee error-free operation,
+permanent preservation of tactical data, or uninterrupted
+service availability on every device.
+</p>
+
+<p>
+Device errors, App data deletion, storage problems,
+clipboard data loss, JSON import errors,
+operating-system restrictions, and external advertising
+service failures may affect App functionality and usage outcomes.
+</p>
+
+<p>
+Responsibility for data loss, functional errors, or other damages
+arising from App use is determined according to applicable laws
+and the specific circumstances involved.
+</p>
+
+<p>
+Nothing in this Privacy Policy excludes or restricts liability,
+privacy obligations, consumer protections, or user rights
+that cannot lawfully be excluded or restricted.
+</p>
+</section>
+
+<section class="card" id="en-12">
+<h2>12. Changes to This Privacy Policy</h2>
+
+<h3>12.1 Policy Changes</h3>
+
+<p>This Privacy Policy may be revised to reflect changes in:</p>
+
+<ul>
+  <li>Tactical project and formation management functionality.</li>
+  <li>Player and ball movement path creation functionality.</li>
+  <li>Tactical scene and animation playback functionality.</li>
+  <li>JSON copying and importing functionality.</li>
+  <li>Local storage, retention, and deletion practices.</li>
+  <li>Advertising SDKs, networks, and formats.</li>
+  <li>Advertising display intervals and frequency management.</li>
+  <li>Age-related information processing and safeguards.</li>
+  <li>Device permissions and third-party service configurations.</li>
+  <li>Applicable laws and Google Play requirements.</li>
+</ul>
+
+<p>
+Updated versions will be published on this page
+with a revised last-updated date.
+Material changes will involve additional notices or
+separate consent procedures where required by applicable laws.
+</p>
+
+<p>
+Continued use of the App does not itself constitute consent
+where separate privacy consent is required by applicable law.
+</p>
+
+<p>
+Google Play Data safety disclosures will be reviewed
+and updated to reflect actual information processing practices,
+permissions, and SDK configurations.
+</p>
+
+<h3>12.2 Privacy Policy Webpage</h3>
+
+<p>
+This webpage provides Korean and English versions of the
+Privacy Policy and may use browser language settings
+and URL language selections to determine the displayed language.
+</p>
+
+<p>
+This HTML document does not contain advertising scripts,
+visitor-tracking analytics scripts, tracking cookies,
+or code using browser local storage.
+</p>
+
+<p>
+The hosting provider may independently process IP addresses,
+access times, and technical request information
+for webpage delivery and security.
+</p>
+
+<h3>12.3 Applicable Laws and Language</h3>
+
+<p>
+This Privacy Policy is generally interpreted in accordance
+with applicable laws of the Republic of Korea.
+Mandatory privacy and consumer protection laws in users'
+countries or regions, or regions where the App is distributed,
+may also apply.
+</p>
+
+<p>
+The Korean and English versions are intended to describe
+the same information processing practices.
+Language differences do not restrict mandatory legal rights.
+</p>
+
+<div class="service-box">
+<strong>Revision History</strong>
+<p>Previous Update: November 10, 2026</p>
+<p>Revised Policy Effective Date: Upon publication of this revision.</p>
+<p><strong>Last Updated: December 14, 2026</strong></p>
+<p>
+This revision reflects the intended transition to Unity LevelPlay
+with Meta Audience Network, removal of rewarded advertisements,
+Google Play Age Signals API, tactical and player information
+protection, JSON and clipboard security, international data
+processing, data deletion, and applicable user privacy rights.
+</p>
+</div>
+</section>
+
+<section class="card" id="en-13">
+<h2>13. Developer and Contact</h2>
+
+<div class="service-box">
+<p><strong>Developer:</strong> JCraft Studio</p>
+<p><strong>Application:</strong> JCraft Tactics Lab</p>
+<p><strong>Platform:</strong> Google Play (Android)</p>
+<p>
+<strong>Developer Contact and Legal Information:</strong>
+Please refer to the App support, Developer contact,
+and legal information sections published on the official
+JCraft Tactics Lab Google Play listing and the JCraft Studio
+developer profile.
+</p>
+</div>
+
+<p>
+Privacy inquiries, data deletion requests, exercise of privacy
+rights, tactical project issues, and JSON import problems
+may be submitted through the Developer contact information
+published on Google Play.
+</p>
+
+<p>
+Email addresses, inquiry contents, and attachments voluntarily
+provided during support requests may be processed for the scope
+and duration necessary to respond to inquiries
+and comply with applicable legal obligations.
+</p>
+
+<p>
+Tactical projects, player information, and attachments
+submitted through support requests are not used for advertising
+targeting, commercial profiling, or AI model training.
+</p>
+
+<p>
+Information no longer necessary for inquiry handling will be
+appropriately deleted, except where retention is required
+by applicable laws.
+</p>
+
+<div class="warning">
+<strong>Protect Personal and Tactical Information When Requesting Support</strong>
+
+<p>
+Providing the App version, Android version, device model,
+and a description of the issue may assist with technical review.
+</p>
+
+<p>
+Do not unnecessarily submit JSON data or screenshots containing
+actual player personal information, sensitive youth player
+information, confidential team tactics, authentication
+credentials, or other confidential information.
+</p>
+
+<p>
+Where possible, use test projects containing fictional
+player and team names or screenshots from which
+personal information has been removed.
+</p>
+</div>
+
+<a class="top-link" href="#top">
+Back to top
+</a>
+</section>
+
+</article>
+
+</main>
+
+<!-- ======================================== -->
+<!-- FOOTER                                   -->
+<!-- ======================================== -->
+
+<footer>
+  <p><strong>JCraft Studio</strong></p>
+  <p>JCraft Tactics Lab</p>
+  <p>Privacy Policy / 개인정보처리방침</p>
+  <p>Last Updated / 최종 수정일: 2026-12-14</p>
+
+  <p id="footer-contact">
+    개인정보 관련 문의는 Google Play에 등록된
+    개발자 연락처를 이용해 주세요.
+  </p>
+
+  <p>
+    &copy; <span id="current-year">2026</span>
+    JCraft Studio.
+  </p>
+
+  <p id="copyright-label">
+    자체 개발 콘텐츠에 관한 권리는
+    관련 제3자 권리를 존중하는 범위에서 보호됩니다.
+  </p>
+
+  <a class="top-link" href="#top" id="footer-top">
+    맨 위로 이동
+  </a>
+</footer>
+
+</div>
+
+<!-- ======================================== -->
+<!-- LANGUAGE SWITCH                          -->
+<!-- ======================================== -->
+
 <script>
-  function setLanguage(lang) {
-    var english = lang === 'en';
+(function () {
+  "use strict";
 
-    document.getElementById('policy-ko').hidden = english;
-    document.getElementById('policy-en').hidden = !english;
+  const sections = {
+    ko: document.getElementById("policy-ko"),
+    en: document.getElementById("policy-en")
+  };
 
-    document.getElementById('lang-ko-btn')
-      .setAttribute('aria-pressed', String(!english));
+  const buttons = {
+    ko: document.getElementById("lang-ko-btn"),
+    en: document.getElementById("lang-en-btn")
+  };
 
-    document.getElementById('lang-en-btn')
-      .setAttribute('aria-pressed', String(english));
+  const translations = {
+    ko: {
+      title: "개인정보처리방침",
+      subtitle: "JCraft Tactics Lab · 축구 전술 설계",
+      updated: "최종 수정일: 2026-12-14",
+      contact:
+        "개인정보 관련 문의는 Google Play에 등록된 개발자 연락처를 이용해 주세요.",
+      copyright:
+        "자체 개발 콘텐츠에 관한 권리는 관련 제3자 권리를 존중하는 범위에서 보호됩니다.",
+      top: "맨 위로 이동",
+      documentTitle:
+        "개인정보처리방침 | JCraft Tactics Lab"
+    },
+    en: {
+      title: "Privacy Policy",
+      subtitle: "JCraft Tactics Lab · Football Tactical Design",
+      updated: "Last updated: December 14, 2026",
+      contact:
+        "For privacy inquiries, use the Developer contact information published on Google Play.",
+      copyright:
+        "All rights reserved in original App materials, subject to applicable third-party rights.",
+      top: "Back to top",
+      documentTitle:
+        "Privacy Policy | JCraft Tactics Lab"
+    }
+  };
 
-    document.getElementById('page-title').textContent =
-      english ? 'Privacy Policy' : '개인정보처리방침';
+  let currentLanguage = "ko";
 
-    document.getElementById('updated-label').textContent =
-      english
-        ? 'Last updated: November 10, 2026'
-        : '최종 수정일: 2026년 11월 10일';
-
-    document.documentElement.lang = english ? 'en' : 'ko';
-
-    document.title = english
-      ? 'Privacy Policy | JCraft Tactics Lab'
-      : '개인정보처리방침 | JCraft Tactics Lab';
+  function isValidLanguage(lang) {
+    return lang === "ko" || lang === "en";
   }
+
+  function languageFromHash() {
+    const hash = location.hash
+      .slice(1)
+      .toLowerCase();
+
+    if (
+      hash === "ko" ||
+      hash === "korean" ||
+      hash === "policy-ko" ||
+      hash.startsWith("ko-")
+    ) {
+      return "ko";
+    }
+
+    if (
+      hash === "en" ||
+      hash === "english" ||
+      hash === "policy-en" ||
+      hash.startsWith("en-")
+    ) {
+      return "en";
+    }
+
+    return null;
+  }
+
+  function getInitialLanguage() {
+    const hashLanguage = languageFromHash();
+
+    if (hashLanguage) {
+      return hashLanguage;
+    }
+
+    const requested = new URLSearchParams(
+      location.search
+    ).get("lang");
+
+    if (isValidLanguage(requested)) {
+      return requested;
+    }
+
+    return (navigator.language || "ko")
+      .toLowerCase()
+      .startsWith("ko") ? "ko" : "en";
+  }
+
+  function setLanguage(lang) {
+    const selected = isValidLanguage(lang)
+      ? lang
+      : "ko";
+
+    const text = translations[selected];
+
+    currentLanguage = selected;
+
+    document.documentElement.lang = selected;
+
+    ["ko", "en"].forEach(function (key) {
+      const active = key === selected;
+
+      sections[key].hidden = !active;
+
+      buttons[key].setAttribute(
+        "aria-pressed",
+        String(active)
+      );
+    });
+
+    document.getElementById(
+      "page-title"
+    ).textContent = text.title;
+
+    document.getElementById(
+      "subtitle"
+    ).textContent = text.subtitle;
+
+    document.getElementById(
+      "updated-label"
+    ).textContent = text.updated;
+
+    document.getElementById(
+      "footer-contact"
+    ).textContent = text.contact;
+
+    document.getElementById(
+      "copyright-label"
+    ).textContent = text.copyright;
+
+    document.getElementById(
+      "footer-top"
+    ).textContent = text.top;
+
+    document.title = text.documentTitle;
+  }
+
+  function changeLanguage(lang) {
+    if (!isValidLanguage(lang)) {
+      return;
+    }
+
+    setLanguage(lang);
+
+    try {
+      const url = new URL(location.href);
+
+      url.searchParams.set("lang", lang);
+      url.hash = "";
+
+      history.replaceState(
+        null,
+        "",
+        url
+      );
+
+    } catch (_) {
+      // Language switching remains available
+      // even if URL modification is restricted.
+    }
+
+    window.scrollTo({
+      top: 0,
+      behavior: "auto"
+    });
+  }
+
+  function scrollToHashTarget() {
+    let targetId = location.hash.slice(1);
+
+    const normalized = targetId.toLowerCase();
+
+    if (
+      normalized === "ko" ||
+      normalized === "korean"
+    ) {
+      targetId = "policy-ko";
+    }
+
+    if (
+      normalized === "en" ||
+      normalized === "english"
+    ) {
+      targetId = "policy-en";
+    }
+
+    const target = document.getElementById(
+      targetId
+    );
+
+    if (target) {
+      target.scrollIntoView({
+        block: "start"
+      });
+    }
+  }
+
+  buttons.ko.addEventListener(
+    "click",
+    function () {
+      changeLanguage("ko");
+    }
+  );
+
+  buttons.en.addEventListener(
+    "click",
+    function () {
+      changeLanguage("en");
+    }
+  );
+
+  window.addEventListener(
+    "hashchange",
+    function () {
+      setLanguage(
+        languageFromHash() || currentLanguage
+      );
+
+      scrollToHashTarget();
+    }
+  );
+
+  window.addEventListener(
+    "popstate",
+    function () {
+      setLanguage(getInitialLanguage());
+      scrollToHashTarget();
+    }
+  );
+
+  // Only the copyright year changes automatically.
+  // The policy revision date remains fixed.
+
+  document.getElementById(
+    "current-year"
+  ).textContent = new Date().getFullYear();
+
+  setLanguage(getInitialLanguage());
+
+  document.getElementById(
+    "language-switcher"
+  ).hidden = false;
+
+  if (location.hash) {
+    scrollToHashTarget();
+  }
+
+})();
 </script>
+
 </body>
 </html>
